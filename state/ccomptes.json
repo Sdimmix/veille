@@ -206,7 +206,7 @@
   "title": "Communauté d’agglomération Châteauroux Métropole - Enquête inter-juridictions relative à \"la mobilisation et aux actions du programme européen LIFE en France\"",
   "first_seen": "2026-11-19",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/CVLR%202026-021%20-%20CA_CHATEAUROUX_METROPOLE_PROG_LIFE_ROD2_2026.pdf",
-  "file": "2026-11-19_ccomptes_communaute-d-agglomeration-chateauroux-metropole-enquete-inter-juridictions-rela.txt",
+  "file": null,
   "chars": 66641
  },
  "/fr/publications/departement-de-la-gironde-gironde-6": {
@@ -444,5 +444,12 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/20261126-S2026-1176-Marches-interministeriels-formation-agents-Etat.pdf",
   "file": "2026-11-28_ccomptes_les-marches-interministeriels-de-formation-des-agents-de-l-etat-un-usage-a-recen.txt",
   "chars": 336620
+ },
+ "/fr/publications/laction-de-lunion-europeenne-en-nouvelle-caledonie-nouvelle-caledonie": {
+  "title": "L'action de l'Union européenne en Nouvelle-Calédonie (Nouvelle-Calédonie)",
+  "first_seen": "2026-11-30",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ROD2_ActionUE.pdf",
+  "file": "2026-11-30_ccomptes_l-action-de-l-union-europeenne-en-nouvelle-caledonie-nouvelle-caledonie.txt",
+  "chars": 377651
  }
 }
