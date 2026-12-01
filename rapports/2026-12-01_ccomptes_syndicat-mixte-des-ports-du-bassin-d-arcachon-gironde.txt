@@ -1,0 +1,319 @@
+TITRE: Syndicat mixte des Ports du Bassin d’Arcachon (Gironde)
+PAGE: https://www.ccomptes.fr/fr/publications/syndicat-mixte-des-ports-du-bassin-darcachon-gironde
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/NAA2026-0129.pdf
+
+Sections réunies
+Séance du 21 octobre 2026
+
+
+
+                                                  AVIS N° 2026-0129
+
+                           Article L. 1612-14 du code général des collectivités territoriales
+
+                                           Déficit du compte financier 2025
+
+                                 Syndicat mixte des Ports du Bassin d’Arcachon
+
+                                             (Département de la Gironde)
+
+
+                  LA CHAMBRE RÉGIONALE DES COMPTES NOUVELLE-AQUITAINE,
+
+
+Vu :
+
+       - le code général des collectivités territoriales (CGCT), notamment ses articles L. 1612-14, L. 1612-4,
+          L. 3321-1 ; R. 1612-8 à R. 1612-14 et R. 1612-19 à R. 1612-31 ;
+       - le code des juridictions financières (CJF), notamment ses articles L. 232-1 ; L. 211-11, L. 244-1,
+         R. 232-1 et R. 244-1 à 4 ;
+       - les lois et règlements relatifs aux budgets et à la comptabilité des collectivités territoriales et de
+         leurs établissements publics ;
+       - la délibération du syndicat mixte des Ports du Bassin d’Arcachon (SMBPA) du 17 décembre 2025
+         adoptant le budget primitif (BP) 2026 ;
+       - la délibération du SMPBA du 7 mai 2026 approuvant le compte financier unique (CFU) 2025 ;
+       - la délibération du SMPBA du 7 mai 2026 portant affectation du résultat ;
+       - la délibération du SMPBA du 7 mai 2026 adoptant le budget supplémentaire (BS) 2025 ;
+       - la délibération du SMPBA du 15 septembre 2026 adoptant la décision modificative n° 1 du
+         budget 2026 ;
+       - la lettre du 29 septembre 2026, enregistrée le 30 septembre 2026 au greffe, par laquelle la préfète
+         de la région Nouvelle-Aquitaine, préfète de la Gironde a saisi la chambre régionale des comptes
+         Nouvelle-Aquitaine en application de l’article L. 1612-14 du CGCT pour déficit excessif du
+         CFU 2025 du SMPBA ;
+       - la lettre du 9 octobre 2026 du président de la chambre régionale des comptes Nouvelle-Aquitaine
+         invitant le président du SMBPA à produire ses observations ;
+
+
+
+                3, place des Grands Hommes - CS 30059 - 33064 BORDEAUX CEDEX - www.ccomptes.fr
+        - les informations et documents recueillis au cours de l’instruction, notamment lors de l’entretien en
+          date du 14 octobre 2026 avec le président et le directeur du SMPBA ;
+        - les échanges par téléphone et par mail avec le comptable et les services du syndicat mixte ;
+        - l’ensemble des pièces du dossier ;
+
+             Après avoir entendu Monsieur François Mesure, premier conseiller, en son rapport.
+
+
+Considérant ce qui suit :
+
+       I)         SUR LA RECEVABILITÉ DE LA SAISINE
+
+ (1)    La lettre de saisine de la chambre est signée par Madame Sophie Brocas, préfète de la région
+        Nouvelle-Aquitaine, préfète de la Gironde qui est l’autorité de saisine de la chambre expressément
+        mentionnée à l’article L. 1612-14 du CGCT.
+ (2)    La préfète a saisi la chambre régionale des comptes de Nouvelle-Aquitaine en application de l’article
+        L. 1612-14 du CGCT qui précise dans son alinéa premier que « lorsque l’approbation des comptes
+        des collectivités territoriales fait apparaître dans l’exécution du budget, après vérification de la
+        sincérité des inscriptions de recettes et de dépenses, un déficit égal ou supérieur à 10 % des recettes
+        de la section de fonctionnement s’il s’agit d’une commune de moins de 20 000 habitants et à 5 %
+        dans les autres cas, la chambre régionale des comptes, saisie par le représentant de l’État, propose
+        à la collectivité territoriale les mesures nécessaires au rétablissement de l’équilibre budgétaire, dans
+        le délai d’un mois à compter de cette saisine ».
+ (3)    Le CFU 2025 du SMPBA, objet de la saisine, a été adopté le 7 mai 2026 et transmis à la
+        représentante de l’État le même jour. Il comporte un unique budget principal.
+ (4)    La représentante de l’État, qui n’était pas soumise à un délai pour saisir la chambre sur le motif de
+        l’article L 1612-14, a transmis sa saisine par courrier du 29 septembre 2026, enregistrée au greffe le
+        30 septembre 2026. Cette dernière comprenait l’ensemble des pièces fixées par le CGCT et
+        nécessaires à son traitement.
+ (5)    La représentante de l’État mentionne dans son courrier de saisine que le déficit apparaissant au
+        CFU du SMPBA représente 17,64 % des recettes réelles de la section de fonctionnement et entre
+        ainsi dans les critères du déficit excessif au sens de l’article L. 1612-14 al. 1 du CGCT. Ce syndicat
+        mixte est situé dans le ressort de la chambre qui est donc territorialement compétente pour en
+        connaître.
+ (6)    Il ressort de l’ensemble de ces éléments que la saisine est recevable et complète au
+        30 septembre 2026 et que la chambre doit rendre son avis avant le 30 octobre 2026.
+
+       II)        SUR LE CONTEXTE DE LA SAISINE
+
+(7)     Depuis sa création par arrêté préfectoral en date du 11 juillet 2017 en application de la loi NOTRé et
+        du transfert de la compétence portuaire départementale, le SMPBA constitue l’autorité compétente
+        en termes de gestion portuaire, d’investissements, d’entretien maintenance et de police portuaire
+        sur 16 ports du Bassin d’Arcachon, dotant ainsi les ports d’une structure opérationnelle de proximité.
+(8)     Dans le cadre de ses missions le SMPBA réalise en maîtrise d’œuvre un grand nombre de projets
+        d’infrastructure, tels que la réfection de quais, de berges, de bassins ostréicoles et de voiries,
+
+
+
+                                                            2
+       l’aménagement d’espaces pour lutter contre l’ensablement en préservant la diversité végétale et
+       animale, la création d’aires de carénage, la réhabilitation de cabanes, l’entretien des corps-morts
+       avec la mise en place de systèmes innovants visant à préserver les herbiers de zostères, ainsi que
+       les opérations de dragage des ports dont il a la gestion.
+(9)    L’instruction de la saisine pour déficit excessif du CFU 2025 n’a pas révélé de situation financière
+       dégradée mais une organisation financière et comptable fragile. L’ordonnateur a en effet rencontré
+       des difficultés pour répondre aux demandes de la chambre et transmettre les documents dans les
+       délais impartis, notamment pour justifier les restes à réaliser (RAR) et les inscriptions nouvelles.
+(10) La chambre a constaté l’absence de l’état des contrôles du compte financier unique (ECCF) du
+       CFU 2025. Le contrôle d’éventuelles anomalies sur le périmètre des contrôles effectués portant sur
+       la cohérence des états patrimoniaux et la concordance de l’exécution budgétaire entre l’ordonnateur
+       et le comptable public n’a par conséquent pas pu être effectué.
+(11) Le calendrier budgétaire du SMPBA, avec un vote du budget primitif (BP) en décembre (sans reprise
+       des RAR ni de l’affectation des résultats) ne permet pas de disposer de suffisamment de visibilité
+       dans les opérations d’investissement à venir.
+(12) Le vote d’un budget supplémentaire (BS) au printemps vient intégrer comptablement les RAR au BP
+       et intégrer le résultat N-1 affecté par délibération de l’assemblée délibérante.
+(13) Le BS vient donc apporter des corrections budgétaires significatives au BP voté très tôt en
+       décembre N-1. Le BS prend en compte la reprogrammation des montants des opérations
+       effectivement réalisées sur l’année en cours.
+(14) La chambre relève que le SMPBA gagnerait à réorganiser son calendrier budgétaire en décalant le
+       vote du BP de l’année N qui doit, comme le prévoit la réglementation, faire l’objet d’un vote avant le
+       30 avril de l’exercice N. Ce calendrier permettrait d’intégrer au budget prévisionnel de l’exercice N,
+       le résultat de l’exercice N-1, les RAR et dépenses prévisionnelles d’investissement conformes à la
+       programmation effective des opérations d’investissement, ce qui contribuerait à soumettre au vote
+       de l’assemblée délibérante un BP plus exhaustif.
+
+      III)    SUR LE DÉFICIT DU COMPTE FINANCIER UNIQUE 2025
+
+ (15) Le CFU 2025 du SMPBA, adopté 7 mai 2026, présente un certain nombre de lacunes dans sa
+       version transmise au contrôle de légalité. Les bilans et comptes de résultat sont absents. Il en est
+       de même des vues détaillées présentant les dépenses et recettes de fonctionnement et
+       d’investissement et des états de contrôle. Ces manques nuisent gravement à l’appréciation et à
+       l’analyse des comptes du SMPBA par les élus. Une version complète du CFU pour 2025 a été
+       transmise à la chambre par le comptable lors de l’instruction budgétaire.
+ (16) L’alinéa 1 de l’article L. 1612-14 du CGCT, visé dans la saisine examinée, dispose : « Lorsque
+       l’arrêté des comptes des collectivités territoriales fait apparaître dans l’exécution du budget, après
+       vérification de la sincérité des inscriptions de recettes et de dépenses, un déficit égal ou supérieur à
+       10 % des recettes de la section de fonctionnement s’il s’agit d’une commune de moins de
+       20 000 habitants et à 5 % dans les autres cas, la chambre régionale des comptes, saisie par le
+       représentant de l’État, propose à la collectivité territoriale les mesures nécessaires au rétablissement
+       de l’équilibre budgétaire, dans le délai d’un mois à compter de cette saisine ».
+ (17) L’article R. 1612-52 précise : « I. Les restes à réaliser de la section d’investissement arrêtés à la
+       clôture de l’exercice correspondent aux dépenses engagées non mandatées et aux recettes
+       certaines n’ayant pas donné lieu à l’émission d’un titre.
+
+
+
+                                                           3
+       II. Les restes à réaliser de la section de fonctionnement arrêtés à la clôture de l’exercice
+       correspondent aux dépenses engagées non mandatées et non rattachées ainsi qu’aux recettes
+       certaines n’ayant pas donné lieu à l’émission d’un titre et non rattachées. Ils sont reportés au budget
+       de l’exercice suivant. ».
+ (18) Un état détaillé des RAR en investissement a été établi par l’ordonnateur le 6 mars 2026. Les RAR
+       recensés par cet état détaillé n’ont pu être inscrits au budget primitif car il a été voté avant la clôture
+       de l’exercice. En revanche, ils ont été intégrés par la suite au BS 2026.
+ (19) La saisine de la préfecture mentionne un écart de 20 148,18 € entre les RAR en dépenses inscrits
+       au BS 2026 (1 373 799,81 €) et ceux constatés par le comptable public (1 393 947,99 €). Après
+       instruction la chambre, constate que l’écart porte bien sur ce montant de 20 148,18 €. En effet, la
+       chambre constate que le SMPBA a repris cette dépense de 20 148,18 € concernant l’opération
+       CODIMER au compte 2313 « constructions » au BP puis au BS 2026 alors qu’elle aurait dû être
+       intégrée dans les RAR en dépenses d’équipement au CFU 2025. Elle est inscrite au budget 2026
+       parmi le montant des dépenses prévisionnelles d’investissement, et à la date de la saisine est
+       engagée mais non mandatée.
+ (20) La chambre constate que le montant des RAR en dépenses d’investissement pour l’exercice 2025
+       aurait dû s’élever à 1 393 947,99 €.
+ (21) Le syndicat mixte n’a pas déclaré de RAR en recettes d’investissement au titre de l’exercice 2025.
+ (22) Toutefois, après examen des comptes et un travail avec les services du syndicat mixte, la chambre
+       considère qu’il existait des RAR sur deux subventions pour lesquelles le syndicat a d’ores et déjà
+       touché des acomptes :
+         -   une subvention attribuée par le Cerema, objet d’une convention en date du 27 avril 2023 à
+             hauteur de 808 393 €, pour la rénovation du port du Betey à Andernos-les-Bains ;
+         -   une subvention pour le réaménagement du site de Codimer à Gujan-Mestras, objet d’une
+             convention « fonds vert 2024 » en date du 27 août 2024, pour un montant maximal de
+             514 407 €.
+(23)   Le montant restant à percevoir des subventions pour ces deux opérations s’élevait à 1 003 121,05 €
+       et aurait dû être inscrit en tant que RAR au CFU 2025.
+(24)   Après vérification, le montant exact de subventions restant à percevoir a été ramené à 791 600 €,
+       montant que la chambre considère comme sincère au regard du montant corrigé des dépenses
+       subventionnables en application des conventions précitées
+(25)   La chambre relève toutefois que ce montant n’a pas été repris dans l’état des RAR du CFU 2025,
+       mais qu’il a été inscrit, à tort, au titre des propositions nouvelles au sein du BS 2026.
+(26)   L’omission des RAR en recettes d’investissement au CFU 2025 est à l’origine du déficit apparent
+       constaté.
+
+       IV)     SUR LE CALCUL CORRIGÉ DU RÉSULTAT 2025
+
+(27)   L’absence de prise en compte des subventions restant à percevoir à la clôture de l’exercice 2025 au
+       titre des RAR, ainsi que l’absence d’exhaustivité des dépenses d’investissement à inscrire au titre
+       des RAR, a conduit à un calcul erroné du résultat 2025.
+(28)   Sans effet sur le résultat de la section de fonctionnement (déficit de 15 224,07 €), elle a en revanche
+       conduit à minorer de 791 600 € (montant actualisé au BS puis en DM1) le résultat de la section
+       d’investissement, les dépenses d’investissement restant à réaliser n’étant plus financées par les
+
+
+                                                             4
+       subventions restant à réaliser. Cette omission a conduit à un résultat déficitaire de la section
+       d’investissement de 622 284,26 €.
+(29)   Après correction du résultat, le CFU 2025 du SMPBA aurait dû se traduire par un excédent de la
+       section d’investissement de 169 315,74 € comme le détaille le tableau ci-dessous.
+
+                                   Tableau n° 1 : calcul corrigé du résultat 2025 – en €
+                                                                      Fonctionnement              Investissement
+                                                        Résultat de l’exercice
+         Dépenses 2025                                                         3 802 787,67              5 773 654,61
+         Recettes 2025                                                         3 614 030,80              2 950 826,24
+         Résultat                                                               -188 756,87             -2 822 828,37
+                                                        Résultats antérieurs
+         Excédent                                                                173 532,80              3 594 492,10
+                                                         Restes à réaliser
+         Dépenses                                                                         0              1 393 947,99
+         Recettes                                                                         0                         0
+                                                         Résultats cumulés
+         Déficit                                                                 -15 224,07               -622 284,26
+         Recettes corrigées omises (indiquées au BS 2026)                                                 +791 600,00
+         Avec prise en compte des restes à réaliser omis
+                                                                                 -15 224,07               +169 315,74
+         en recettes d’investissement
+                        Résultat cumulé des deux sections                          + 154 091,67
+       Source : délibération d’affectation du résultat 2025 du SMPBA
+
+
+       V)          SUR L’ABSENCE DE DÉFICIT EXCESSIF AU SENS DE L’ARTICLE L.1612-14 ALINÉA 1
+                   DU CGCT
+
+(30)   Le CFU, adopté par le syndicat mixte le 7 mai 2026, fait état d’un déficit de 637 508,33 €, sans prise
+       en compte des RAR en recettes d’investissement et avec une minoration de 20 148,18 € des RAR
+       en dépenses d’investissement.
+(31)   La prise en compte de ces deux corrections conduit la chambre à établir le résultat du CFU pour
+       2025 à 154 091,67 €, tel que retranscrit dans le tableau ci-dessus.
+(32)   La chambre constate que le résultat cumulé du CFU 2025 s’élève à 154 091,67 €, soit un excédent
+       correspondant à 4,26 % des recettes de fonctionnement.
+(33)   Le CFU 2025 du SMBPA ne présente donc pas de déficit et n’entre pas dans les critères du déficit
+       excessif au sens de l’article L. 1612-14 du CGCT.
+
+       VI)         SUR LES PRÉVISIONS BUDGÉTAIRES 2026
+
+(34)   Le BS 2026 du SMPBA reprend les résultats 2025. Comme relevé précédemment, le calendrier
+       budgétaire interne au SMPBA prévoit le vote d’un budget prévisionnel avant la clôture de
+       l’exercice N-1, ne permettant pas la reprise des résultats N-1 et des RAR. Dans ces conditions, le
+       BP 2026 n’avait intégré ni les résultats 2025 ni les RAR 2025, nuisant à son exhaustivité.
+
+
+
+
+                                                                     5
+(35)   La section d’exploitation consolidée du budget 2026 du SMPBA au stade du dernier état budgétaire
+       voté à la date de la présente saisine (BP+BS+DM1), s’établit à 3 741 359,71 € et la section
+       d’investissement cumulée (BP+BS+DM1) s’établit à 4 351 812,89 €.
+(36)   La section d’exploitation du budget 2026 du SMPBA n’appelle pas d’observation de la part de la
+       chambre.
+(37)   L’examen par la chambre de la section d’investissement la conduit à formuler les observations
+       suivantes :
+         -    les propositions nouvelles en recettes reprennent les recettes 2025 reportées alors qu’elles
+              auraient dû être inscrites en RAR 2025 pour un montant de 791 600 € ;
+         -    en dépenses, le chapitre 16 relatif aux emprunts a été actualisé au BS 2026 en intégrant un
+              montant de 305 122 € correspondant à l’annuité en capital de l’emprunt, due au titre de 2025,
+              emprunt correspondant au financement des actifs transférés par le département de la Gironde
+              au syndicat mixte ;
+         -    la dépense de l’opération Codimer de 20 148,18 € – compte 2313 – omise dans la reprise des
+              RAR 2025 est intégrée dans les prévisions 2026.
+(38) Après prise en compte de ces éléments et des reports 2025 précités, le budget consolidé 2026
+       (BP+BS+DM1) du SMPBA au stade du dernier budget voté est présenté à l’équilibre en recettes et
+       dépenses.
+
+       VII)    SUR LES MESURES DE REDRESSEMENT
+
+(39)   L’article L. 1612-14 prévoit que la chambre régionale « propose à la collectivité territoriale les
+       mesures nécessaires au rétablissement de l’équilibre budgétaire, dans le délai d’un mois à compter
+       de cette saisine. ».
+(40)   En l’absence de déficit excessif au CFU 2025, le budget 2026 après adoption du BS puis de la DM1
+       du SMBPA est présenté en équilibre réel et n’appelle pas de mesures de redressement.
+
+
+
+                                                PAR CES MOTIFS :
+
+
+Article 1 : DÉCLARE recevable la saisine de la préfète de la région Nouvelle-Aquitaine, préfète de la
+Gironde, au titre de l’article L. 1612-4 du CGCT à la date du 30 septembre 2026 ;
+
+Article 2 : CONSTATE qu’après correction des erreurs d’écriture affectant les RAR en dépenses et en
+recettes d’investissement, le CFU du SMBPA est en excédent de 154 091,67 € au titre de l’exercice 2025
+et que le budget consolidé 2026 est présenté en équilibre réel ;
+
+Article 3 : DIT qu’en conséquence, il n’y a pas lieu de proposer de mesures de redressement ;
+
+Article 4 : DIT que le présent avis sera notifié à la préfète de la région Nouvelle-Aquitaine, préfète de la
+Gironde et au président du SMBPA, qu’une copie en sera adressée au comptable public du syndicat
+mixte et au directeur régional des finances publiques ;
+
+
+
+
+                                                          6
+Article 5 : RAPPELLE qu’en application de l’article L. 1612-19 du CGCT, « les assemblées délibérantes
+sont tenues informées dès leur plus prochaine réunion des avis formulés par la chambre régionale des
+comptes et des arrêtés pris par le représentant de l’État » et que « sans attendre la réunion de l’assemblée
+délibérante, les avis formulés par la chambre régionale des comptes […] font l’objet d’une publicité
+immédiate », dans les conditions précisées par l’article R. 1612-18 du CGCT.
+
+Fait et délibéré à la chambre régionale des comptes Nouvelle-Aquitaine, le vingt-et-un octobre deux mille
+vingt-six.
+
+Présents : Catherine Accary-Bézard, conseillère présidente, présidente de séance ; MM. Benoit Boutin,
+conseiller président et François Mesure, premier conseiller, rapporteur.
+
+
+
+
+                                       La présidente de la première section
+
+
+
+
+                                             Catherine Accary-Bézard
+
+
+
+
+                                                         7
+

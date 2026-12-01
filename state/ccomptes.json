@@ -451,5 +451,47 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ROD2_ActionUE.pdf",
   "file": "2026-11-30_ccomptes_l-action-de-l-union-europeenne-en-nouvelle-caledonie-nouvelle-caledonie.txt",
   "chars": 377651
+ },
+ "/fr/publications/syndicat-mixte-des-ports-du-bassin-darcachon-gironde": {
+  "title": "Syndicat mixte des Ports du Bassin d’Arcachon (Gironde)",
+  "first_seen": "2026-12-01",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/NAA2026-0129.pdf",
+  "file": "2026-12-01_ccomptes_syndicat-mixte-des-ports-du-bassin-d-arcachon-gironde.txt",
+  "chars": 21030
+ },
+ "/fr/publications/societe-publique-locale-eaux-de-castres-burlats-tarn": {
+  "title": "Société publique locale Eaux de Castres-Burlats (Tarn)",
+  "first_seen": "2026-12-01",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/OCR2026-51.pdf",
+  "file": "2026-12-01_ccomptes_societe-publique-locale-eaux-de-castres-burlats-tarn.txt",
+  "chars": 199328
+ },
+ "/fr/publications/le-conservatoire-national-superieur-dart-dramatique": {
+  "title": "Le Conservatoire national supérieur d’art dramatique",
+  "first_seen": "2026-12-01",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/20261130-S2026-1173-Conservatoire-national-superieur-d-art-dramatique.pdf",
+  "file": "2026-12-01_ccomptes_le-conservatoire-national-superieur-d-art-dramatique.txt",
+  "chars": 448570
+ },
+ "/fr/publications/commune-de-lile-saint-denis-seine-saint-denis": {
+  "title": "Commune de L'Île-Saint-Denis (Seine-Saint-Denis)",
+  "first_seen": "2026-12-01",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/IDR2026-39.pdf",
+  "file": "2026-12-01_ccomptes_commune-de-l-ile-saint-denis-seine-saint-denis.txt",
+  "chars": 223032
+ },
+ "/fr/publications/office-du-tourisme-du-boulonnais-pas-de-calais": {
+  "title": "Office du tourisme du Boulonnais (Pas-de-Calais)",
+  "first_seen": "2026-12-01",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/HFR2026-054.pdf",
+  "file": "2026-12-01_ccomptes_office-du-tourisme-du-boulonnais-pas-de-calais.txt",
+  "chars": 150080
+ },
+ "/fr/publications/commune-de-mtsamboro-mayotte-2": {
+  "title": "Commune de M'Tsamboro (Mayotte)",
+  "first_seen": "2026-12-01",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/REA2026023.pdf",
+  "file": "2026-12-01_ccomptes_commune-de-m-tsamboro-mayotte.txt",
+  "chars": 61238
  }
 }
