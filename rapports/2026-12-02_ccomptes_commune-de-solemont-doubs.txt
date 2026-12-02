@@ -1,0 +1,2415 @@
+TITRE: Commune de Solemont (Doubs)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-solemont-doubs
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-36.pdf
+
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              COMMUNE DE SOLEMONT
+
+                                                    (Département du Doubs)
+                                                                            Exercices 2019 et suivants
+
+
+
+
+                28-30, rue Pasteur - CS 71199 - 21011 DIJON Cedex – Téléphone : 03 80 67 41 50
+  bourgognefranchecomte@crtc.ccomptes.fr - Site Internet : http://www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+    Rapport 2026-041 en date du 07 Octobre 2026
+                  COMMUNE DE SOLEMONT
+
+
+
+
+2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      TABLE DES MATIÈRES
+
+TABLE DES MATIÈRES .............................................................................................. 3
+SYNTHÈSE ..................................................................................................................... 5
+INTRODUCTION ........................................................................................................... 7
+     1 UN PARC EOLIEN QUI SE RENOUVELLE POUR ACCROITRE SA
+       PRODUCTION D’ENERGIES RENOUVELABLES ............................................ 8
+        1.1 Un parc éolien ancien qui s’étend sur deux territoires ....................................... 8
+        1.2 Un projet de renouvellement des éoliennes qui s’inscrit dans une
+            stratégie régionale de hausse de la production des énergies renouvelables ....... 9
+        1.3 Des procédures administratives longues et complexes nécessitant un
+            accompagnement technique des collectivités territoriales ............................... 12
+            1.3.1 Des documents d’urbanisme qui permettent l’installation
+                  d’éoliennes .............................................................................................. 12
+            1.3.2 Une étude d’impact sur l’environnement et une concertation
+                  préalable de la population ....................................................................... 13
+            1.3.3 Un accompagnement par le syndicat d’énergie utile pour favoriser
+                  une meilleure concertation avec le porteur de projet .............................. 15
+     2 UNE SITUATION FINANCIERE SATISFAISANTE, CONFORTEE PAR
+       LES RETOMBEES FISCALES DU PARC EOLIEN ........................................... 17
+        2.1 Des comptes à fiabiliser pour les rendre plus sincères ..................................... 18
+        2.2 Des produits de gestion qui augmentent plus rapidement que les charges ...... 19
+        2.3 Une capacité d’autofinancement confortable ................................................... 21
+        2.4 Des dépenses d’investissement limitées, financées exclusivement sur
+            fonds propres .................................................................................................... 22
+        2.5 Un endettement très limité, des emprunts à solder ........................................... 24
+     3 DEUX TIERS DES RESSOURCES DE LA COMMUNE PROVIENNENT
+       DE LA PRODUCTION ET DE LA DISTRIBUTION D’ELECTRICITE ........... 26
+        3.1 Des produits d’exploitation provenant principalement du parc éolien............. 27
+            3.1.1 La mise en service du parc éolien, à l’époque de la taxe
+                  professionnelle, constitue un élément déterminant de la situation
+                  financière actuelle de la commune de Solemont ..................................... 30
+            3.1.2 De nouvelles ressources fiscales espérées avec le projet de
+                  renouvellement du parc éolien du Lomont Est........................................ 32
+        3.2 La commune bénéficie d’autres ressources importantes liées à la
+            distribution d’électricité sur son territoire ........................................................ 33
+ANNEXES ...................................................................................................................... 35
+
+
+
+
+                                                                   3
+                                                                      Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                    COMMUNE DE SOLEMONT
+
+
+
+Annexe n° 1. Fiabilité des comptes du budget principal de la commune de
+   Solemont........................................................................................................... 36
+Annexe n° 2. Situation financière de la commune de Solemont ........................... 38
+Annexe n° 3. Ressources fiscales perçues par les collectivités territoriales
+   auprès de la société de projet qui exploite les deux éoliennes implantées
+   à Solemont ........................................................................................................ 44
+Annexe n° 4. Impacts des réformes de 2021 sur les produits des impôts
+   directs locaux de la commune de Solemont ..................................................... 46
+Annexe n° 5. Impacts de la mise en service du parc éolien, à l’époque de la
+   taxe professionnelle, sur la situation financière actuelle de la commune
+   de Solemont ...................................................................................................... 47
+Annexe n° 6. Extrait du diagnostic territorial du parc éolien du Plan Climat
+   Air Énergie Territorial (PCAET) 2024-2023 de PMA..................................... 51
+
+
+
+
+                                                           4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                            SYNTHÈSE
+        Solemont, commune de 133 habitants, située dans le département du Doubs, est membre
+de l’établissement public de coopération intercommunale Pays Montbéliard Agglomération
+(PMA). Elle se trouve au pied de la chaîne du Lomont qui accueille cinq éoliennes sur son
+versant Est, dont deux sur le territoire de Solemont.
+
+
+        Le renouvellement du parc éolien du « Lomont EST », piloté par EDF Power Solutions,
+s’inscrit dans les objectifs régionaux et locaux de transition énergétique. L’objectif affiché est
+celui d’atteindre les 50 GWh d’énergie éolienne produite sur le territoire de PMA d’ici 2050.
+
+
+       Ce renouvellement vise à remplacer d’ici fin 2029 les cinq éoliennes installées en 2007
+par sept nouvelles unités de nouvelle génération. Deux éoliennes supplémentaires seront mises
+en service sur le territoire des communes de Neuchâtel-Urtière et Rémondans-Vaivre, cette
+dernière ne disposant pas actuellement d'installations éoliennes. Cette opération prévoit une
+augmentation significative de la puissance installée, passant de 10 MW à 36 MW. Les
+nouvelles éoliennes, dont le diamètre rotor sera compris entre 180 et 200 mètres contre
+125 mètres actuellement, permettront une production annuelle estimée à 73 GWh, deux fois
+supérieure à la production actuelle, couvrant ainsi l’équivalent des besoins énergétiques
+d'environ 30 000 personnes.
+
+
+       Une étude d’impact environnemental a été publiée en mai 2024 et une concertation
+préalable avec le public a été organisée, révélant des préoccupations locales concernant le bruit,
+l’impact paysager et les retombées économiques du projet. Les négociations sont en cours avec
+l’exploitant pour définir les mesures d’accompagnement financier, destinées à améliorer la vie
+quotidienne des habitants et favoriser l’adhésion locale au projet. Le Syndicat d’énergie du
+département du Doubs (SYDED) a été sollicité dès 2022 pour apporter un appui technique et
+méthodologique aux quatre communes concernées par le projet. La commune de Solemont a
+été accompagnée par le SYDED sur divers aspects du projet, avec un appui signalé du syndicat
+dans le cadre des échanges menés avec le porteur de projet pour définir les mesures
+d’accompagnement de nature à faciliter la réalisation du projet.
+
+
+        La commune présente une situation financière satisfaisante, caractérisée par le poids
+prépondérant des revenus liés à la production et la distribution d’énergie (2/3 des produits de
+gestion de la commune). Les produits tirés de la présence de deux éoliennes sur le territoire
+constituent la première source de financement (42 % des produits de gestion), représentant en
+moyenne 120 742 € de recettes annuelles sur la période 2019-2025. Depuis la suppression de
+la taxe professionnelle, ces recettes prennent essentiellement la forme de compensations
+fiscales. L’écrêtement de l’une d’elles1 depuis 2025 pourra être compensé par les nouvelles
+recettes attendues du parc éolien renouvelé2.
+
+        1
+          DCRTP : dotation de compensation relative à la suppression de la taxe professionnelle.
+        2
+          Cette estimation correspond au reversement de 20 % du montant de l’impôt forfaitaire sur les entreprises
+de réseaux de deux éoliennes d’une puissance unitaire de 4,5 MW chacune, prévu en 2029.
+
+
+
+
+                                                        5
+                                                      Rapport 2026-041 en date du 07 Octobre 2026
+                                                                    COMMUNE DE SOLEMONT
+
+
+
+
+        Les retombées fiscales espérées par la commune avec le renouvellement pourraient
+représenter une recette annuelle supplémentaire de plus de 15 500 €, correspondant au bénéfice
+du versement de 20 % du montant de l’impôt forfaitaire sur les entreprises de réseaux acquitté
+par l’exploitant du parc éolien. Ces nouvelles recettes pourraient abonder le fonds de roulement
+déjà élevé de la collectivité, laquelle a peu investi sur la période de contrôle. Au regard des
+ressources dont elle dispose, la chambre encourage la commune de Solemont à formaliser un
+plan d’investissement après recensement et sélection de ses projets prioritaires.
+
+
+
+
+                                               6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 INTRODUCTION
+
+       Solemont est une commune française située dans le département du Doubs. Elle est la
+deuxième plus petite commune (en nombre d’habitants) de la communauté d’agglomération du
+Pays de Montbéliard. Elle se trouve au pied de la chaîne du Lomont limitée au sud par la vallée
+de la Barbèche.
+       La commune a perdu 14 habitants entre 2011 et 2022 et comprend ainsi 133 habitants.
+Son plus haut niveau a été atteint en 1990 avec 207 habitants.
+        Les parcs éoliens du Lomont Est et Ouest ainsi que le parc éolien du Pays de
+Montbéliard correspondent aux quinze premières éoliennes implantées sur la chaîne
+montagneuse du Lomont. Ils font partie des premiers parcs installés en France. Ils ont été mis
+en service fin 2007. Le parc éolien du Lomont Est comprend actuellement cinq éoliennes. EDF
+Power Solutions, propriétaire du parc, étudie le renouvellement des machines, dont la durée de
+vie est d’environ 20 ans, ainsi que l’implantation de deux éoliennes supplémentaires.
+       Solemont est avec Neuchâtel-Urtière et Feule l’une des trois communes dont le territoire
+accueille une éolienne du parc de « Lomont Est ».
+        Le présent contrôle s’inscrit dans le cadre d’une enquête thématique des juridictions
+financières portant sur le soutien public aux énergies renouvelables électriques photovoltaïques
+et éoliennes terrestres. Le présent rapport examine ainsi les installations éoliennes présentes sur
+la commune, le projet de renouvellement du parc du Lomont, et leur impact sur la situation
+financière de Solemont.
+
+
+               Procédure
+
+       Le contrôle des comptes et de la gestion de la commune de Solemont est inscrit au
+programme 2026 de la chambre régionale des comptes Bourgogne-Franche-Comté, pour les
+exercices 2019 et suivants.
+        Le contrôle s’inscrit dans le cadre des travaux nationaux menés par la formation inter-
+juridiction relative aux soutiens à la production d’électricité photovoltaïque et éolienne
+terrestre. Il a été ouvert par lettre d’ouverture du 24 avril 2026 auprès de l’ordonnateur en
+fonction, M. Stéphane CAYET. L’instruction menée, en lien avec les services de la commune,
+a été utilement complétée par une série d’entretiens menés avec les services de l’État, avec
+l’exploitant des éoliennes installées sur le territoire communal et avec des acteurs impliqués
+dans le projet de renouvellement du parc éolien du Lomont Est.
+       L’entretien de fin de contrôle s’est tenu avec le maire en fonction, le 04 juin 2026 en
+visioconférence. Un entretien de fin de contrôle a également été réalisé avec l’ancien
+ordonnateur, M. Michel BOGAERT, le 04 juin 2026.
+       La chambre a délibéré et arrêté ses observations définitives le 31 août 2026.
+
+
+
+
+                                                7
+                                                         Rapport 2026-041 en date du 07 Octobre 2026
+                                                                       COMMUNE DE SOLEMONT
+
+
+
+1 UN PARC EOLIEN QUI SE RENOUVELLE POUR
+  ACCROITRE SA PRODUCTION D’ENERGIES
+  RENOUVELABLES
+
+
+1.1 Un parc éolien ancien qui s’étend sur deux territoires
+
+        Actuellement, 29 éoliennes sont implantées sur la chaîne montagneuse du Lomont et
+réparties sur le territoire de deux établissements publics à coopération intercommunale (EPCI),
+à savoir la communauté de communes du Pays de Sancey-Belleherbe à l’ouest, et Pays de
+Montbéliard Agglomération (PMA) à l’est. Elles forment, administrativement, cinq parcs
+éoliens distincts exploités par quatre sociétés différentes : les parcs éoliens du Lomont
+Est (cinq éoliennes), du Lomont Ouest (cinq éoliennes), du Pays de Montbéliard
+(cinq éoliennes), des Monts du Lomont (onze éoliennes) et du Mont de Villey (trois éoliennes)3.
+        Les parcs éoliens du Lomont Est et Ouest, ainsi que celui du Pays de Montbéliard ont
+été les premiers à être implantés à la fin de l’année 2007 au sein de l’ex région Franche-Comté.
+Ils forment actuellement un ensemble de dix éoliennes sur la partie ouest de la chaîne du
+Lomont et un autre ensemble de cinq éoliennes sur sa partie est. Elles sont exploitées par deux
+sociétés différentes.
+        L’implantation d’éoliennes sur la chaîne du Lomont a été étendue vers l’ouest, hors
+PMA, sur la commune de Crosey-le-Grand, avec la mise en service en 2015 de cinq éoliennes
+d’une puissance totale de 13,9 MW. Six nouvelles éoliennes ont ensuite été mises en service en
+2019 sur les communes de Rahon et Vellerot-les-Bellevoir d’une puissance totale de 19,2 MW
+(voir annexe n°6). Ces onze éoliennes forment le parc éolien des Monts du Lomont.
+       Enfin, en 2021, la société Opale a mis en service trois nouvelles éoliennes entre la partie
+est du parc éolien du Lomont et sa partie ouest. Ces trois éoliennes forment le parc éolien du
+Mont de Villey, portant à 29 le nombre d’éoliennes en service sur la chaîne du Lomont.
+      S’agissant plus particulièrement des dix éoliennes qui composent les parcs éoliens du
+Lomont Est et Ouest, elles sont implantées sur le territoire de deux EPCI, à savoir la
+communauté de communes du Pays de Sancey-Belleherbe pour le Lomont Ouest, et Pays de
+Montbéliard Agglomération (PMA) pour le Lomont Est. Elles sont toutes exploitées par EDF
+Power Solutions.
+         Le parc éolien du Lomont Ouest est constitué de cinq éoliennes implantées sur le
+territoire de la commune de Valonne.4
+        Le parc éolien du Lomont Est, quant à lui, est actuellement composé de cinq éoliennes :
+deux éoliennes implantées sur le territoire de Solemont, une sur le territoire de Feule, et deux
+sur la commune de Neuchâtel Urtière.5
+
+
+
+       3
+         Source : DREAL Bourgogne-France-Comté : Point de situation sur l’éolien en Bourgogne-Franche-
+Comté actualisé au 19 février 2026.
+       4
+         Source : arrêté préfectoral du Doubs n°25-2023-04-26-00009 du 26 avril 2023.
+       5
+         Source : arrêté préfectoral du Doubs n°25-2023-04-26-00010 du 26 avril 2023.
+
+
+
+
+                                                  8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Au total, les cinq éoliennes de « Lomont Est » représentent 10 MW de puissance
+installée. En 2022, la production totale du parc s’est élevée à 17,1 GWhs. En ajoutant les
+cinq éoliennes de « Lomont Ouest », la production totale du parc s’est élevée en 2022 à
+32 GWhs, soit l’équivalent de la consommation de 14 600 habitants sur l’année. La moitié de
+cette énergie a donc été produite sur le territoire de PMA.
+
+
+
+1.2 Un projet de renouvellement des éoliennes qui s’inscrit dans une
+    stratégie régionale de hausse de la production des énergies
+    renouvelables
+
+       La durée de vie des éoliennes mises en service en 2007 est évaluée à 20 ans par la société
+exploitante. Ainsi, dès 2018, la faisabilité d’un renouvellement du parc a été étudiée.
+       Les parcs éoliens du Lomont Ouest et du Pays de Montbéliard connaissent ainsi une
+première phase de renouvellement, engagée dès 2018.
+
+
+         Carte n° 1 : Vue partielle des parcs éoliens de la chaîne montagneuse du Lomont
+
+
+
+
+ Source : EDF Power Solutions
+
+
+         En décembre 2020, le projet de renouvellement du parc éolien du Lomont Est a été
+présenté à l’ensemble des conseils municipaux des trois communes concernées. Elles ont
+délibéré favorablement sur le principe de renouvellement, dont l’objet est le remplacement des
+cinq éoliennes par sept nouvelles éoliennes de nouvelle génération. Une nouvelle éolienne
+serait installée sur le territoire de la commune de Neuchâtel-Urtière et une autre sur le territoire
+de la commune de Rémondans-Vaivre, qui ne dispose pas actuellement d’éoliennes sur son
+territoire. La puissance installée sera de 36 MW au lieu des 10 MW.
+
+
+
+
+                                                 9
+                                                          Rapport 2026-041 en date du 07 Octobre 2026
+                                                                        COMMUNE DE SOLEMONT
+
+
+
+
+       S’agissant de la temporalité prévisionnelle de ce projet 6 :
+        . Une enquête publique relative à la demande d’autorisation environnementale au titre
+des installations classées pour la protection de l’environnement (ICPE) devrait intervenir dans
+le courant du quatrième trimestre 2026.
+      . L’obtention de l’autorisation précitée pourrait intervenir dans le courant du mois de
+décembre 2026 et être purgée de tout recours dans le courant du premier semestre 2027.
+        . L’obtention d’une autorisation de raccordements électriques des sept éoliennes du parc
+éolien du Lomont Est pourrait intervenir au cours du premier semestre 2027.
+       . Une candidature à l’appel d’offres pourrait être adressée à la commission de régulation
+de l’énergie (CRE) en juin 2027 si l’autorisation environnementale est purgée de tout recours.
+       . Le chantier pourrait démarrer en septembre 2028 avec une livraison des nouvelles
+éoliennes en juin 2029.
+       . Une mise en service des nouvelles éoliennes pourrait intervenir fin 2029.
+        Ainsi, en 2022, l’éolien a permis de produire 17,1 GWh correspondant aux
+cinq éoliennes situées sur les communes de Feule, Solemont et Neuchâtel-Urtière (Lomont Est),
+ce qui représente 5 % de la production d’énergie renouvelable de PMA. Les nouvelles éoliennes
+installées feront 180 à 200 m de bout de pale (4,5/6 MW) au lieu de 125 m de bout de pale
+(2 MW) actuellement. Ces sept éoliennes seront capables de produire 73 GWhs / an, ce qui
+correspond au besoin énergétique de 30 000 personnes7.
+        Le renouvellement des éoliennes de Lomont Est s’inscrit dans une stratégie plus globale
+de la région Bourgogne-Franche-Comté. Les ambitions régionales en matière d’éolien figurent
+dans le S3RenR8 et sont formalisées par une trajectoire dite « REPOS » (région à énergie
+positive) définie dans le SRADDET9 de la région Bourgogne-Franche-Comté. Celui-ci a été
+approuvé par arrêté préfectoral le 16 septembre 2020. Ce document de planification fixe les
+
+
+
+
+       6 Source : EDF Power Solutions.
+       7
+         Plan Climat Air Energie Territorial de PMA 2024-2030, diagnostic territorial.
+       8
+         Schéma Régional de Raccordement au Réseau des Energies Renouvelables.
+       9
+         Schéma Régional d’Aménagement, de Développement Durable et d’Egalité des Territoires.
+
+
+
+
+                                                  10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+orientations stratégiques pour les 30 ans à venir afin d’accompagner les transitions écologiques
+et énergétiques : tendre vers une région à énergie positive et bas carbone à l’horizon 2050. Le
+SRADDET prévoit un développement important de toutes les énergies renouvelables.
+        Dans le but de valoriser toutes les ressources locales pour multiplier et diversifier les
+unités de production d’énergies renouvelables, le SRADDET fixe des objectifs de production
+pour différentes énergies renouvelables, pour l’électricité éolienne terrestre en particulier :
+
+
+   Tableau n° 1 : Objectifs de production annuelle et de puissance installée en région BFC pour la
+                                      filière éolienne terrestre
+
+             Eolien              2021                 2026               2030                2050
+  Puissance     installée
+                                   1 090                2 000              2 800               4 480
+  (MW)
+  Production annuelle
+  d’électricité visée              1 920                3 700              5 300               9 400
+  (GWh)
+
+ Source : SRADDET BFC10
+
+
+        A travers son plan climat Air Energie Territoriale (PCAET), PMA fixe des objectifs
+concernant la réduction des émissions de gaz à effet de serre, la préservation de la qualité de
+l’air ou encore l’adaptation du territoire aux effets du changement climatique.
+        Au niveau du territoire de PMA, ce renouvellement des éoliennes du Parc du Lomont,
+combiné à la mise en production en 2023 de six éoliennes de 3 MW chacune au sein du parc
+éolien des Trois Cantons, devrait permettre au territoire intercommunal de remplir ses objectifs
+
+
+
+
+        10
+           Les chiffres indiqués dans le tableau ci-dessus pourraient être revus à la baisse dans
+le cadre de la régionalisation des objectifs de la PPE3 (Troisième Programmation Pluriannuelle
+de l’Energie).
+
+
+
+
+                                                 11
+                                                       Rapport 2026-041 en date du 07 Octobre 2026
+                                                                     COMMUNE DE SOLEMONT
+
+
+
+en termes d’énergie renouvelable éolienne, de 75 GWhs en 2050, et même de les dépasser en
+produisant 91 GWhs.
+
+
+ Graphique n° 1 : Trajectoire à 2050 de la production d’énergie éolienne sur le territoire de PMA
+
+
+
+
+  Source : OPTEER, Atmo Bourgogne-Franche-Comté, novembre 2023,
+
+
+        Concernant l’équilibre économique de ce projet, la chambre observe que le nouveau
+schéma régional de raccordement au réseau des énergies renouvelables (S3EnR) de Bourgogne-
+Franche-Comté, actuellement en cours de révision, pourrait intervenir au premier semestre
+2027. Ce schéma fixe notamment le montant de la « quote-part » payée par le producteur
+d’énergie renouvelable lors du raccordement au réseau. Or, ce montant devrait
+significativement augmenter. L’équilibre de l’opération en sera impacté.
+
+
+
+1.3 Des procédures administratives longues et complexes nécessitant un
+    accompagnement technique des collectivités territoriales
+
+
+1.3.1 Des documents d’urbanisme qui permettent l’installation d’éoliennes
+
+        La commune de Solemont ne dispose pas de plan local d’urbanisme (PLU) mais d’une
+carte communale dont la délibération a été prise en 2005. Ce document est opposable aux
+projets d’utilisation des sols et aux demandes d’autorisations d’urbanisme (article L 422-1 du
+code de l’urbanisme). La zone verte sur la carte ci-dessous représente les secteurs sur lesquels
+les constructions ne sont pas admises, à l’exception :
+   -   De l’adaptation, du changement de destination, de la réfection ou de l’extension des
+       constructions existantes ;
+
+
+
+
+                                               12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   -   Des constructions et installations nécessaires à des équipements collectifs, à
+       l’exploitation forestière et à la mise en valeur des ressources naturelles.
+
+
+                                Carte n° 2 : Carte communale de Solemont
+
+
+
+
+  Source : Commune de Solemont
+
+
+       La construction d’éoliennes remplit ce dernier critère.
+        De plus, les projets d’urbanisme doivent être cohérents avec les orientations du schéma
+de cohérence territoriale (SCOT) du Pays de Montbéliard, en particulier avec les orientations
+du Projet d’Aménagement et de Développement Durable (PADD). Les trois axes de ce dernier
+s’inscrivent dans une volonté de développer davantage l’accès aux énergies renouvelables.
+        Les documents d’urbanisme locaux (carte communale et SCOT) vont ainsi dans le sens
+du développement des énergies renouvelables sur le territoire. La loi du 10 mars 2023 relative
+à l’accélération de la production d’énergies renouvelables, dite loi APER, confirme cet objectif
+au niveau national.
+
+
+1.3.2 Une étude d’impact sur l’environnement et une concertation préalable de la
+      population
+
+        Les éoliennes terrestres sont des installations classées pour la protection de
+l’environnement (ICPE) depuis 201111. De fait, leur installation ne constitue pas un projet
+d’urbanisme classique mais dépend également du droit de l’environnement avec un contrôle
+préfectoral renforcé.
+
+
+
+       11
+            Les éoliennes sont classées sous la rubrique n°2980 de la nomenclature ICPE.
+
+
+
+
+                                                      13
+                                                            Rapport 2026-041 en date du 07 Octobre 2026
+                                                                          COMMUNE DE SOLEMONT
+
+
+
+      Conformément à l’article L 122-1 du code de l’environnement, le projet de
+renouvellement du parc éolien du Lomont Est est soumis à une évaluation environnementale.
+Dans ce cadre, le maître d’ouvrage a publié, en mai 2024, une étude d’impact.
+        Celle-ci permet de décrire et d’apprécier de manière appropriée les incidences notables
+directes et indirectes d’un projet sur différents facteurs (population et santé humaine,
+biodiversité, terres, sol, eau, air, consommation énergétique, climat, biens matériels, patrimoine
+culturel et paysage).
+       S’agissant de l’impact paysager du projet pour les habitants de Solemont, cette étude
+indique qu’il devrait être limité. Une seule éolienne devrait être visible depuis l’entrée sud-
+ouest de la commune (voir photo ci-dessous) ainsi que quelques bouts de pales. Depuis la place
+de l’église/mairie, les éoliennes devraient être intégralement masquées par le mont en avant
+plan.
+
+   Photo n° 1 : Projection du renouvellement des éoliennes depuis l’entrée sud-ouest de Solemont
+
+
+
+
+   Source : étude d’impact sur l’environnement, EDF Power Solutions, mai 2024
+
+
+        Depuis son lancement, le projet de renouvellement du parc éolien du Lomont Est fait
+l’objet d’une démarche d’information et de dialogue à l’initiative d’EDF Power Solutions
+France qui est le maître d’ouvrage du projet.
+        Conformément à l’article L.121-15-1 du code de l’environnement, une concertation
+préalable doit être organisée avec le public. Elle doit permettre de débattre de l’opportunité, des
+objectifs et des caractéristiques principales du projet ainsi que de leurs impacts significatifs sur
+l’environnement et l’aménagement du territoire. Cette concertation permet, le cas échéant, de
+débattre de solutions alternatives, y compris, pour un projet, son absence de mise en œuvre.
+Elle porte aussi sur les modalités d'information et de participation du public après la
+concertation préalable.
+     Un comité de suivi du projet a notamment été créé. Il est composé des maires des
+communes concernées, des agents de l’office national des forêts (ONF), d’un représentant de
+PMA et d’EDF Power Solutions.
+
+
+
+
+                                                   14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Parallèlement, des rencontres avec d’autres acteurs institutionnels ont eu lieu : la
+Direction régionale de l’environnement, de l’aménagement et du logement Bourgogne-
+Franche-Comté (DREAL BFC), la Préfecture du Doubs, la Direction Départementale des
+Territoires du Doubs (DDT 25) et l’Agence Régionale de Santé (ARS).
+      Des rencontres avec les habitants ont également été organisées, soit par le biais de
+permanences organisées à la mairie12, soit directement par du « porte à porte »13.
+        Enfin, l’information quant au suivi du projet s’est faite au moyen d’un site internet dédié
+ainsi que par deux lettres d’informations.
+        Les principales questions et attentes ont concerné :
+    -   Le bruit généré par les éoliennes actuelles et celles à venir ;
+    -   L’impact paysager des éoliennes actuelles et celles à venir ;
+    -   L’opportunité de l’énergie éolienne (rentabilité / production / localisation) ;
+    -   L’impact sur la forêt et la biodiversité (impact sur le sol, recyclage des éoliennes etc.).
+        De plus, conformément à l’article L.123-1 du code de l’environnement, une enquête
+publique sera organisée sur les communes d’implantation du projet du 14 septembre 2026 au
+15 octobre 202614. Contrairement à la consultation publique, le pilotage est effectué par la
+Préfecture du territoire concerné. Elle a pour objectif d’informer les personnes concernées
+(habitants, associations, acteurs économiques) et de recueillir les observations et avis sur un
+registre spécifiquement mis à disposition en mairie. Celle-ci doit être organisée en fin
+d’année 2026 concernant le projet de renouvellement « Lomont Est ».
+
+
+1.3.3 Un accompagnement par le syndicat d’énergie utile pour favoriser une
+      meilleure concertation avec le porteur de projet
+
+        Les collectivités n’ont pas toujours la compétence nécessaire pour apprécier la portée
+des projets menés par des opérateurs économiques d’envergure. C’est pourquoi Solemont a pris
+l’attache du syndicat d’énergie du département du Doubs (SYDED) dès 2022 afin d’obtenir un
+appui technique et méthodologique pour les quatre communes concernées dans l’analyse du
+projet de renouvellement du parc éolien. Le SYDED est intervenu au moyen d’un dispositif
+régional « Les Générateurs » issu d’un programme national d’accompagnement des
+collectivités territoriales, lancé par l’ADEME en 2022. Des réunions15 ont eu lieu entre les
+équipes du SYDED et les élus des communes afin de leur apporter les informations et
+l’expertise nécessaires à la maitrise du sujet.
+       Sur le volet financier, le SYDED accompagne les communes dans le cadre de la
+concertation menée avec le porteur de projet afin de définir les mesures d’accompagnement de
+nature à faciliter la réalisation du projet.
+        Pour rappel, lorsqu’un projet est susceptible d’avoir des incidences sur l’environnement,
+le porteur de projet doit proposer des mesures pour les éviter, puis les réduire si ces impacts ne
+
+        12
+           Permanence organisée le 30 août 2023 à Solemont, qui a réuni une dizaine d’habitants.
+        13
+           21 % des ménages répartis sur les quatre communes ont ainsi pu être rencontrés (source EDF énergies
+renouvelables).
+        14
+           Source : Avis d’enquête publique de la préfecture du Doubs.
+        15
+           13 réunions ont eu lieu entre juin 2023 et novembre 2025.
+
+
+
+
+                                                     15
+                                                                  Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                COMMUNE DE SOLEMONT
+
+
+
+peuvent être supprimés. Si des incidences notables sur l’environnement n’ont pu être évitées ou
+réduites, le porteur de projet doit proposer des mesures de compensation des dommages
+résiduels notables. Les mesures d’accompagnement viennent en renfort des mesures
+compensatoires. Elles peuvent être définies pour améliorer l’efficience ou donner des garanties
+supplémentaires de succès environnemental aux mesures d’évitement, de réduction ou de
+compensation. Les mesures d’accompagnement ne sont pas directement liées au dommage
+significatif causé à l’environnement par le projet, elles sont plus globales et transversales.16
+        La loi APER17 a instauré un principe de meilleur partage de la valeur et des bénéfices
+liés à la production d’énergie renouvelable. Levier d’adhésion de la population au projet, la
+répartition de la valeur issue du projet de renouvellement des éoliennes constitue aussi un des
+sujets d’interrogation des habitants de la commune de Solemont. Il convient toutefois de
+préciser que le décret d’application fixant les modalités de mise en œuvre de la contribution au
+partage territorial de la valeur n’a pas encore été adopté à ce jour.
+        Par ailleurs, les communes et leurs groupements peuvent prendre des participations dans
+les sociétés ayant pour objet la production d’énergies renouvelables sur leur territoire18. Cette
+prise de participation permet à la fois à la collectivité de participer activement à la gouvernance
+et d’obtenir ainsi l’ensemble des informations relatives au projet, et également d’espérer des
+retombées économiques à terme par le versement de dividendes. La société de projet du Lomont
+existe depuis sa mise en service19. Bien qu’une collectivité puisse l’intégrer à n’importe quel
+moment, le coût d’entrée est d’autant plus élevé que la société réalise des bénéfices. L’entrée
+des quatre communes au capital de la société de projet n’a pas abouti.
+
+
+
+
+         16
+             Source : Livret 4 de la DREAL Occitanie relatif aux attentes de l’instruction des dérogations aux
+interdictions visant les espèces protégées.
+          17
+             Article 93 de la loi du 10 mars 2023 relative à l’accélération de la production d’énergies renouvelables
+qui institue l’article L.314-41 du code de l’énergie.
+          18
+             Article L.2253-1 du code général des collectivités territoriales (CGCT) et L.294-1 du code de l’énergie.
+          19
+             CEPE du Lomont SNC centrale éolienne de production d’énergie du Lomont.
+
+
+
+
+                                                        16
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       2 UNE SITUATION FINANCIERE SATISFAISANTE,
+         CONFORTEE PAR LES RETOMBEES FISCALES DU PARC
+         EOLIEN
+
+              Sur la période 2019-2026, la commune de Solemont a administré, en plus de son budget
+       principal, trois budgets annexes :
+               . Un budget annexe à caractère administratif de lotissement que la commune envisage
+       de clôturer en 2026.
+               . Deux budgets annexes à caractère industriel et commercial relatifs à l’eau et à
+       l’assainissement, clos au 31 décembre 2019, suite au transfert de la compétence à la
+       communauté d’agglomération du pays de Montbéliard.
+               Au cours de la période 2019-2025, le budget principal a alloué 37 269 € de subventions
+       d’équilibre pour combler les déficits des budgets annexes lotissement, eau et assainissement
+       (voir tableau ci-dessous).
+
+
+                                  Tableau n° 2 : Versements de subventions d’équilibre aux budgets annexes
+                                                             entre 2019 et 2025
+
+         En €              2019         2020        2021        2022        2023        2024           2025       Total
+
+ Subventions d’équilibre
+versées au budget annexe     1 124        9 253       9 253            0           0           0              0    19 630
+     de lotissement
+
+ Subvention d’équilibre
+versée au budget annexe      6 687                                                                                  6 687
+          eau
+
+ Subvention d’équilibre
+versée au budget annexe                                                                                            10 952
+                            10 952
+     assainissement
+
+
+         Total              18 763        9 253       9 253            0           0           0              0    37 269
+
+
+Source : CRC d’après ANAFI des juridictions financières – budget principal de la commune de Solemont
+
+
+              Depuis le 1er janvier 2020, la commune de Solemont ne dispose plus que de son budget
+       principal et de son budget annexe lotissement.
+              Les dépenses réalisées sur le budget annexe lotissement sur la période 2019-2025
+       concernent uniquement le remboursement des annuités en capital d’un emprunt (36 075 €) et le
+       paiement des intérêts afférents (28 695 €). La commune envisage de délibérer au mois de juin
+       2026 sur la clôture de ce budget annexe et de transférer l’encours de dette sur le budget
+       principal.
+              Sur la période 2020-2025, les dépenses de fonctionnement de la commune de Solemont
+       se concentrent exclusivement sur le budget principal.
+
+
+
+                                                           17
+                                                      Rapport 2026-041 en date du 07 Octobre 2026
+                                                                    COMMUNE DE SOLEMONT
+
+
+
+
+        L’analyse de la situation financière développée dans ce chapitre se focalise donc sur le
+budget principal, à l’exception de l’analyse du financement des investissements et de
+l’endettement, qui consolide les données du budget principal et celles du budget annexe
+lotissement.
+
+
+
+2.1 Des comptes à fiabiliser pour les rendre plus sincères
+
+        L’analyse de l’évolution annuelle des produits du budget de la commune de Solemont
+doit être menée avec prudence en raison d’erreurs d’imputation comptable qui affectent la
+sincérité des comptes (voir l’annexe n°1). Cela concerne principalement les recettes liées au
+remboursement de frais d’intercommunalité par la commune de Feule, les subventions
+d’investissement versées par le fonds de dotation d’équipement des territoires ruraux (DETR),
+ainsi que les revenus nets versés par le syndicat intercommunal de gestion forestière de
+Pont de Roide.
+        La chambre invite la commune de Solemont, en lien avec le comptable public, à veiller
+à la sincérité de ses comptes en imputant ses opérations comptables conformément à la M57.
+        La chambre a ainsi procédé au retraitement des éléments cités ci-dessus afin de procéder
+à l’analyse financière de la commune.
+
+
+
+
+                                              18
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   2.2 Des produits de gestion qui augmentent plus rapidement que les
+       charges
+
+           En 2025, l’excédent brut de fonctionnement consolidé du budget principal et des
+   opérations budgétaires du budget annexe de lotissement, c’est-à-dire le résultat entre les
+   produits de gestion et les charges de gestion, a progressé de 42,3 % par rapport à
+   l’exercice 2019 (+ 34 425 €).
+
+
+          Graphique n° 2 : Evolution de l’excédent brut de fonctionnement consolidé20(2019-2025)
+
+
+
+
+Source : ANAFI des juridictions financières
+
+
+           Les produits de gestion du budget consolidé s’élèvent à environ 2 M€ sur la période
+   2019-2025, ce qui équivaut à une moyenne annuelle de 287 211 €21. Ils ont progressé de 11,3 %
+   sur la période grâce à l’augmentation de ses ressources fiscales propres (+ 30 101 €) sur la
+   période (voir le tableau 10 de l’annexe n°2).
+
+
+
+
+            20
+               Budget principal et opérations budgétaires du budget lotissement. Sont exclus les budgets annexes eau
+   et assainissement clôturés en 2019 ainsi que les opérations non budgétaires du budget annexe lotissement.
+            21
+               Source : comptes de gestion avec retraitement de 52 298 € de subventions d’investissement du fonds
+   DETR imputées à tort en subventions de fonctionnement car elles financent des immobilisations non
+   amortissables.
+
+
+
+
+                                                         19
+                                                                     Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                   COMMUNE DE SOLEMONT
+
+
+
+        Les produits de gestion du budget principal22 de la commune de Solemont se situent
+nettement au-dessus de la moyenne de la strate23 sur toute la période 2019-2024. Au
+31 décembre 202524, ils représentaient 2 255 € par habitant contre 1 109 € par habitant pour la
+moyenne de la strate nationale, 1 028 € pour la strate régionale et 976 € pour la strate
+départementale. Ces produits proviennent pour les deux tiers de la production et de la
+distribution d’énergie (voir la partie 3.1 du présent rapport). Les produits des impôts directs
+locaux ne représentent que 16 % en moyenne des produits de gestion de la commune (voir
+encadré ci-dessous).
+
+     Des produits des impôts directs locaux qui représentent une part limitée des recettes
+                                         communales
+        Sur la période 2019-2025, les produits de gestion de la commune de Solemont sont composés
+ à 16 % d’impôts directs locaux dont le taux est fixé par délibération du conseil municipal. Ils
+ constituent la troisième source de recettes de la commune après celles liées à l’exploitation des
+ éoliennes (42 %) et à la distribution de l’énergie (27 %).
+       Sur la période 2019-2025, le produit des impôts directs locaux a représenté, en moyenne,
+ 44 647 € / an et a progressé de 20,8 % (+ 8 529 €).
+        La collectivité a maintenu les taux de ses impôts directs locaux sur toute la période. Seul le
+ taux départemental de taxe foncière sur les propriétés bâties du Doubs s’est ajouté au taux communal
+ en 2021, à la suite de la réforme de la taxe d’habitation (voir annexe 4 sur l’impact des réformes
+ fiscales de 2021).
+         Taux des impôts directs locaux de la commune de Solemont comparés à la moyenne de
+                                 la strate25 (année 2020 et 2024)26
+
+                                               Solemont   Moyenne de la                       Moyenne de la
+                    Taux votés en %                                         Solemont 2024
+                                                 2020      strate 2020                         strate 2024
+
+               Taxe d’habitation sur les
+               résidences secondaires et        13,15 %           10,96 %           13,15 %           10,96 %
+               logements vacants
+
+               Taxe foncière       sur   les
+               propriétés bâties                21,30 %           11,99 %           39,38 %           33,85 %
+
+               Taxe foncière sur         les
+               propriétés non bâties            25,44 %           32,96 %           25,44 %           32,96 %
+
+
+       En 2024, les produits des impôts directs locaux perçus par Solemont se situent au même niveau
+ que ceux de la strate (352 € par habitant pour la commune de Solemont contre 356 € pour la strate)27.
+
+
+
+        22
+           Les produits de gestion du budget principal sont identiques à ceux consolidés avec le budget annexe de
+lotissement.
+        23
+           La strate correspond aux communes de moins de 250 habitants appartenant à un établissement de
+coopération intercommunale (EPCI) à fiscalité professionnelle unique (FPU).
+        24
+           Dernières données disponibles transmises par la DDFIP du Doubs.
+        25
+            La strate correspond aux communes de moins de 250 habitants appartenant à un groupement
+intercommunal à fiscalité professionnelle unique.
+        26
+           Sources : CRC d’après DGFIP – comptes individuels de la commune de Solemont 2020 et 2024.
+        27
+           Source : DGFIP – compte individuel de la commune de Solemont 2024.
+
+
+
+
+                                                           20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Concernant les charges de gestion consolidées, celles-ci s’élèvent à 1,3 M€ pour la
+période 2019-2025, ce qui équivaut à une moyenne annuelle de 185 788 € (voir le tableau 11
+de l’annexe n°2).
+       Elles ont diminué de 2 % par rapport à 2019 (- 3 796 €), tandis que les produits de
+gestion ont progressé de 11,3 % (+ 30 629 €). La clôture des budgets annexes « eau potable »
+et « assainissement » en 2020 a entraîné la suppression des versements de subventions
+d’équilibre du budget principal vers ces budgets annexes (17 639 € versés en 2019). Cette baisse
+de charges, à la suite du transfert des compétences relatives à l’eau et à l’assainissement vers
+PMA, a compensé la progression contenue des dépenses de personnel sur la période (+15 202 €
+entre 2019 et 2025).
+        Les charges de personnel constituent en moyenne 49,2 % des charges de gestion
+consolidées (soit 91 354 € par an, en moyenne, sur la période 2019-2025). Elles progressent, en
+moyenne de 2,8 % par an sur la période. Les effectifs n’ont quasiment pas évolué entre
+janvier 2019 et août 2025 avec 1,89 ETP titulaires de la fonction publique territoriale (trois
+agents physiques) et une accompagnatrice scolaire contractuelle (0,45 ETP jusqu’en août
+2025). A compter de septembre 2025, la commune n’emploie plus que ses trois agents titulaires
+(1,89 ETP). L’évolution de la masse salariale s’explique notamment par les mesures
+réglementaires (hausse du point d’indice, prime exceptionnelle de pouvoir d’achat), la baisse
+des effectifs à compter du 1er septembre 2025, l’avancement de carrière (avancement d’échelon,
+promotion de grade, changement de groupe IFSE), le paiement d’heures complémentaires ainsi
+que par le recours à des intérimaires du centre de gestion départemental pour remplacer les
+agents absents.
+        Les charges à caractère général sur la période 2019-2025 sont en moyenne de 60 467 €
+et représentent 33 % du total des charges de gestion. Elles sont restées quasiment stables à
+l’exception d’une hausse ponctuelle en 2022 en raison de dépenses d’entretien de la voirie pour
+un montant de 20 448 €, ce qui explique la contraction de l’excédent brut de fonctionnement
+cette année-ci.
+       Elles sont principalement constituées des frais d’entretien et réparations (36 %), des
+dépenses de fluides (eau et électricité pour 20 %). Viennent ensuite les frais d’assurance et
+bancaires (6 %), la publicité, les publications et relations publiques (5 %), les achats de
+fournitures de petit équipement (5 %) et le crédit-bail du photocopieur (5 %). Concernant les
+dépenses d’électricité, les charges ont augmenté de 23,7 % entre 2020 et 2021 et de 15,2 %
+entre 2021 et 2022 avant de se stabiliser, voire de légèrement diminuer en 2025 (-4,8 % par
+rapport à 2024) (Voir le tableau 11 de l’annexe n°2).
+
+
+
+2.3 Une capacité d’autofinancement confortable
+
+        L’épargne brute, ou capacité d’autofinancement brute (CAF brute), est la différence
+entre les recettes et les charges de fonctionnement. Elle permet d’identifier la part de ressources
+restant disponible pour investir, après remboursement de l’annuité en capital de la dette
+
+
+
+
+                                                21
+                                                                  Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                COMMUNE DE SOLEMONT
+
+
+
+(CAF nette). La CAF brute consolidée28 est en moyenne de 96 514 € sur la période (voir le
+tableau 12 de l’annexe n°2). Elle connait une contraction en 2022 en raison, notamment de
+dépenses d’entretien de la voirie pour un montant de 20 448 €, mais elle se stabilise à un niveau
+élevé de 37 % des produits de gestion.
+       Malgré une annuité en capital de la dette en augmentation sur la période (+ 1 531 €)29,
+la capacité d’autofinancement nette consolidée, c’est-à-dire la CAF brute diminuée du
+remboursement de l’annuité en capital, constitue la première ressource d’investissement
+(90 308 € en moyenne annuelle sur la période), soit 74 % du financement propre de la
+commune. Elle suit la même tendance que la CAF brute (voir le tableau 13 de l’annexe n°2).
+
+
+          Graphique n° 3 : Evolution de la capacité d’autofinancement (CAF) sur la période
+
+
+
+
+         Source : ANAFI des juridictions financières
+
+
+
+
+2.4 Des dépenses d’investissement limitées, financées exclusivement sur
+    fonds propres
+
+       Sur la période, la commune de Solemont a investi 272 968 €, soit en moyenne
+38 995 € par an, exclusivement sur le budget principal (voir le tableau 14 de l’annexe n°2).
+
+
+
+         28
+            CAF brute consolidée entre le budget principal et les opérations budgétaires du budget annexe
+lotissement de la commune de Solemont.
+         29
+            L’annuité est constituée à 83 % de l’annuité du budget lotissement. En effet, les deux emprunts souscrits
+par la commune sont à échéances constantes, ayant pour conséquence une hausse progressive du remboursement
+du capital compensée par une diminution progressive du remboursement des intérêts.
+
+
+
+
+                                                        22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Ces dépenses sont concentrées sur 2019 (141 709 €) et 2023 (102 163 €). Elles
+concernent respectivement des travaux de voirie ainsi que la réfection de la toiture de l’église
+du village. Cette dernière a été financée à 81 % par des subventions d’investissement, soit un
+total de 82 531 € versé par le fonds DETR, le département du Doubs, l’EPCI et la commune de
+Feule (voir les tableaux 13 et 14 de l’annexe n°2).
+       Au global, les dépenses d’équipement sur la période ont été financées à hauteur de 83 %
+par des ressources d’investissement, hors emprunt (108 728 € de subventions d’investissement
+versées par les collectivités territoriales et l’EPCI, 61 787 € de FCTVA ainsi que 56 298 € de
+fonds DETR versés par l’Etat) et 17 % par de l’autofinancement.
+
+
+Graphique n° 4 : Montant des dépenses d’investissement et de leur financement (hors emprunt) sur
+            la période (budget principal consolidé avec le budget annexe lotissement)
+
+
+
+
+ Source : ANAFI des juridictions financières
+
+
+        Avec des dépenses d’investissement limitées et un niveau de cofinancement des projets
+municipaux élevé, le fonds de roulement de la commune progresse de 536 002 € entre 2019 et
+2025. Il se monte à plus de 1,2 M€ au 31 décembre 2025. La trésorerie suit la même tendance
+et représente plus de 2 323 jours de charges courantes30 du budget principal consolidées avec
+celles du budget annexe de lotissement.
+       Cette progression du fonds de roulement communal au cours de la période doit être
+analysée à l’aune des projets d’investissement prévus mais non réalisés. En effet, dans le cadre
+du contrat de relance et de transition écologique du Pays de Montbéliard, signé entre l’État et
+la communauté d’agglomération pour la période 2022-2026, une dizaine d’opérations
+concernent la commune de Solemont :
+       . la réfection de la toiture et la restauration du chauffage de l’église,
+       . la rénovation de trois bâtiments communaux,
+
+
+
+       30
+            Les charges de gestion courantes.
+
+
+
+
+                                                23
+                                                        Rapport 2026-041 en date du 07 Octobre 2026
+                                                                      COMMUNE DE SOLEMONT
+
+
+
+       . l’agrandissement de la mairie,
+       . la construction de nouveaux vestiaires pour le stade de foot,
+       . la construction d’une nouvelle bibliothèque,
+       . l’amélioration de l’éclairage public,
+       . l’enfouissement des câbles aériens,
+       . des travaux de sécurisation des rues et de la vitesse dans le village,
+       . le changement de matériel informatique et des travaux de mise en réseau.
+      Sur les dix projets d’investissement prévus pour la période 2022-2026, la commune de
+Solemont n’a réalisé que celui relatif à la réfection de la toiture de l’église.
+        Si cette situation financière témoigne d’une gestion prudente des deniers publics, elle
+ne doit pas conduire à une dégradation de la vétusté du patrimoine communal ni à réduire l’offre
+de services à sa population. Le maire a indiqué que plusieurs projets étaient envisagés, reprenant
+ceux listés ci-dessus, tels que la rénovation du logement communal, le remplacement de
+l’éclairage public par un éclairage LED, la réhabilitation du cimetière ou encore divers travaux
+de voirie.
+       La chambre encourage la municipalité à formaliser les projets prioritaires à mener au
+cours du mandat et à établir un plan de financement pluriannuel correspondant.
+
+
+
+2.5 Un endettement très limité, des emprunts à solder
+
+        L’encours de dette au 31 décembre 2025 de la commune est de 93 387 €. Il est constitué
+à 87 % par l’encours de dette du budget lotissement. Entre 2019 et 2025, la commune n’a pas
+souscrit d’emprunts et s’est désendettée à hauteur de 37 973 €. La hausse en 2020 présentée sur
+le tableau ci-dessous s’explique par des écritures comptables constatant la reprise de la dette du
+
+
+
+
+                                                 24
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   budget assainissement à hauteur de 72 462,35 € en 202031, avant son transfert à la communauté
+   d’agglomération qui est devenue compétente en la matière.
+
+
+             Tableau n° 3 : Encours de dette consolidée de la commune de Solemont (2019-2025)
+
+                       2019         2020          2021           2022        2023         2024           2025
+   Encours de       131 360 €     198 127 €    119 729 €       113 545 €   107 100 €    100 385 €        93 387
+     dette
+
+     dont BP         18 794 €     90 310 €      16 853 €       15 806 €    14 705 €      13 547 €        12 328
+
+
+   dont budget      112 567 €     107 816 €    102 876 €       97 739 €    92 395 €      86 838 €        81 059
+   lotissement
+   Annuité en
+   capital de la      5 466€       5 696€        5 935€         6 184€      6 444€        6 715€         6 998
+      dette
+Source : CRC d’après ANAFI des juridictions financières
+
+
+           En 2025, par habitant, la dette représente 667 €, ce qui place Solemont entre le 7ème et
+   le 8ème décile des communes de sa strate32. Cependant, sa capacité de désendettement,
+   c’est-à-dire le nombre d’années de CAF brute nécessaires pour rembourser l’intégralité de son
+   encours de dette, est inférieure à une année.
+           La commune de Solemont est titulaire de deux contrats d’emprunts non risqués avec le
+   crédit agricole Franche-Comté. Le premier a été conclu le 30 décembre 2003 pour un montant
+   de 28 901€ sur une période de 30 années. Le taux d’intérêt est fixé à 5 %. Le second, conclu en
+   fin d’année 2006 concerne le budget lotissement pour un montant de 160 000 € sur une période
+   de 30 années. Le taux d’intérêt est fixé à 4%.
+           Au regard des capacités financières de la commune et notamment du montant de sa
+   trésorerie33, la chambre s’est interrogée sur la capacité de la commune à rembourser de manière
+   anticipée ses emprunts.
+          Au 1er janvier 2027, il restera 11 065 € de capital restant dû (CRD) concernant l’emprunt
+   du budget principal et 66 798 € de CRD concernant l’emprunt relatif au budget lotissement. Les
+   deux contrats prévoient les mêmes conditions de remboursement anticipé. Le montant de
+   l’indemnité de remboursement anticipé (IRA) pour solder l’emprunt est égal à la somme de
+   deux indemnités :
+           Une indemnité de gestion égale à deux mois d’intérêts calculés au taux d’intérêt sur le
+   capital remboursé par anticipation,
+
+
+
+
+            31
+               Les budgets eau et assainissement ont été clôturés au 31/12/2020.
+            32
+               La strate de la commune Solemont est constituée des communes de moins de 250 habitants.
+            33
+               La trésorerie nette atteint 1 197 199 € sur le budget principal au 31 décembre 2025.
+
+
+
+
+                                                          25
+                                                                    Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                  COMMUNE DE SOLEMONT
+
+
+
+         Une indemnité financière égale à 10 % du capital remboursé par anticipation.
+
+
+          Tableau n° 4 : Evaluation de l’indemnité de remboursement anticipé des emprunts
+
+
+
+                                       Emprunt BP              Emprunt BA lotissement                 Total
+
+
+ CRD au 1er janvier 2027                  11 065 €                    66 798 €                      77 863 €
+
+ Total intérêts restant au                2 716 €                     17 480 €                      20 196 €
+ 1er janvier 2027
+ Indemnité      de      gestion             92 €                        445 €                         538 €
+ prévisionnelle
+ Indemnité           financière           1 107 €                      6 680 €                       7 786 €
+ prévisionnelle
+ Total IRA                                1 199 €                      7 125 €                       8 324 €
+
+ Économies         potentielles           1 517 €                     10 355 €                      11 872 €
+ estimées34
+Source : Chambre régionale des comptes Bourgogne-Franche-Comté
+
+
+      La chambre encourage donc la commune à se rapprocher de la banque pour étudier les
+économies potentielles que pourrait représenter le remboursement anticipé de ses emprunts.
+
+
+
+
+3 DEUX TIERS DES RESSOURCES DE LA COMMUNE
+  PROVIENNENT DE LA PRODUCTION ET DE LA
+  DISTRIBUTION D’ELECTRICITE
+
+        Les ressources fiscales et institutionnelles liées à la production et à la distribution
+d’électricité constituent les deux tiers des produits de la commune. La présence de deux
+éoliennes sur le territoire de Solemont génère 42 % des produits de gestion. L’implantation de
+quatorze pylônes, distincte de celle des éoliennes, contribue, elle, pour 27 % au total des
+produits communaux.
+
+
+
+
+          34
+             Un calcul plus précis supposerait d’une part d’actualiser les flux correspond aux intérêts restant à courir
+et, d’autre part, de prendre en compte le coût d’opportunité que représente pour la commune l’érosion monétaire
+de sa trésorerie. Cette estimation est toutefois suffisante pour démontrer l’intérêt pour la commune d’un
+remboursement anticipé de ses emprunts.
+
+
+
+
+                                                          26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.1 Des produits d’exploitation provenant principalement du parc éolien
+
+         Sur la période 2019-2025, la commune de Solemont a perçu, en moyenne, 120 742 € de
+recettes annuelles liées à l’exploitation des deux éoliennes du parc de Lomont Est implantées
+sur son territoire. Seuls 6 465 € de ces produits proviennent désormais directement de la société
+de projet qui exploite les éoliennes via la taxe foncière sur les propriétés bâties. Ces recettes
+liées à la fiscalité économique et foncière des deux éoliennes représentent 42 % des produits de
+gestion retraités et constituent la première source de financement de la commune. Ils sont
+globalement stables sur la période (+ 5 % entre 2019 et 2025) et composés :
+        . à 78 % de produits de compensation suite à la suppression de la taxe professionnelle
+versée par l’exploitant du parc éolien à la commune35. Ils sont ainsi composés du fonds national
+de garantie individuelle des ressources (FNGIR) et de la dotation de compensation de la réforme
+de la taxe professionnelle (DCRTP) ;
+        . à 13 % de produits de compensation reversés par PMA. Ils viennent compenser le
+transfert des recettes fiscales à PMA, en 2017, de la contribution économique territoriale qui
+était perçue auparavant par la commune de Solemont auprès de l’exploitant du parc éolien ;
+       . à 5 % de la taxe foncière sur les propriétés bâties perçue auprès de la société de projet
+qui exploite le parc éolien du Lomont. Il s’agit des seules recettes pour lesquelles la commune
+de Solemont dispose d’un pouvoir de taux.
+
+
+
+
+       35
+            Projet de loi de finances pour 2010.
+
+
+
+
+                                                   27
+                                                                           Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                         COMMUNE DE SOLEMONT
+
+
+
+                     . et à 4 % d’allocations compensatrices suite à la diminution de 50 % de la valeur
+             locative des locaux à usage industriel pour la taxe foncière sur les propriétés bâties à compter
+             de l’exercice 2021.
+
+
+               Graphique n° 5 : Produits perçus par la commune de Solemont liés à la fiscalité professionnelle et
+                         foncière du parc éolien du Lomont Est (en euros) sur la période 2019-2025
+
+
+
+
+Source : CRC d’après ANAFI des juridictions financières et Direction départementale des finances publiques du Doubs pour la
+taxe foncière sur les propriétés bâties
+
+
+                      Alors qu’en 2009, les recettes tirées du parc éolien de Solemont provenaient
+             intégralement de la taxe professionnelle et de la taxe foncière sur les propriétés bâties acquittées
+             par la société exploitante, elles sont aujourd’hui majoritairement perçues sous forme de
+             compensation fiscale. Sur la période 2019-2025, l’exploitant a versé, en moyenne annuelle,
+             48 963 € d’impôts locaux fonciers et économiques pour les deux éoliennes situées sur le
+             territoire de Solemont (64 % versés à PMA, 23 % au département du Doubs et 13 % à la
+
+
+
+
+                                                                  28
+           RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+           commune de Solemont) sur les 120 742 € de recettes annuelles moyennes tirées du parc éolien
+           de Solemont (voir tableau ci-dessous) :
+
+
+               Graphique n° 6 : Evolution des produits perçus par la commune de Solemont liés à la fiscalité
+                professionnelle et foncière du parc éolien du Lomont Est (en euros) et les impôts fonciers et
+                       économiques payés aux collectivités par l’exploitant sur la période 2019-2025
+
+
+
+
+Source : CRC d’après ANAFI des juridictions financières et Direction départementale des finances publiques du Doubs pour
+la taxe foncière sur les propriétés bâties
+
+
+                    Sur la période, la commune de Solemont a donc perçu 2,5 fois plus de recettes liées à la
+           fiscalité professionnelle et foncière des deux éoliennes implantées sur son territoire par rapport
+           aux impôts locaux payés effectivement par l’exploitant auprès des collectivités. La succession
+           des réformes fiscales intervenues sur une période de treize années a donc produit un effet
+           d’empilement des produits de compensation. En 2009, l’intégralité des recettes fiscales
+           économiques et foncières communales liées aux éoliennes était perçue auprès de la société de
+           projet exploitante. En 2025, elle n’en représente plus que 6 %, soit environ un dixième de la
+           dotation FNGIR « figée » à 62 198 € par an prélevée auprès des collectivités territoriales
+           contributrices de ce fonds.
+
+
+
+
+                                                                29
+                                                               Rapport 2026-041 en date du 07 Octobre 2026
+                                                                             COMMUNE DE SOLEMONT
+
+
+
+3.1.1 La mise en service du parc éolien, à l’époque de la taxe professionnelle,
+      constitue un élément déterminant de la situation financière actuelle de la
+      commune de Solemont
+
+        Le parc éolien du Lomont Est a été mis en service en 2007 alors que la commune de
+Solemont se trouvait dans une situation financière dégradée et ne percevait pas de taxe
+professionnelle (moins de 500 € par an en 2007). En effet, sa capacité d’autofinancement nette
+ainsi que son fonds de roulement net global ont été négatifs sur tous les exercices 2001 à 2007.
+Au 31 décembre 2007, le fonds de roulement net global était d’environ – 227 000 € et son
+encours de dette se situait nettement au-dessus de la moyenne de la strate (985 € par habitant
+pour la commune contre 659 € pour la strate).
+        Trois années plus tard, en 2010, grâce notamment aux recettes de la taxe professionnelle
+liées à l’exploitation du parc éolien perçues en 2009 et 201036 (87 000 € par an environ), la
+commune a pu reconstituer son fonds de roulement (environ 108 000 € au 31 décembre 2010)
+et afficher une capacité d’autofinancement nette largement positive (environ 123 000 €).
+
+
+  Graphique n° 7 : Evolution de la capacité d’autofinancement nette et du fonds de roulement net
+         global de la commune de Solemont sur la période 2000-2010 (en milliers d’euros)
+
+
+
+
+Source : DGFIP – comptes individuels de la commune de Solemont
+
+
+
+
+        36
+         En 2010, dans l’attente de la mise en œuvre effective de la réforme de la taxe professionnelle, la
+commune a perçu une compensation relais versée par l’Etat équivalente à la taxe professionnelle perçue en 2009.
+
+
+
+
+                                                      30
+         RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                 L’annexe n°5 du présent rapport décrit plus en détail l’évolution des ressources liées à
+         la fiscalité professionnelle résultant des deux éoliennes de Solemont de 2009 à 2026 et leur
+         impact sur les finances de la commune.
+                  S’agissant plus spécifiquement de la taxe professionnelle, le tableau ci-dessous met en
+         évidence les effets favorables de la mise en service de ces deux éoliennes avant la suppression
+         de cet impôt intervenue en 2010. La commune a perçu 107 834 € de produits de gestion liés à
+         la fiscalité professionnelle des éoliennes en 2025, ainsi que 13 918 € de produits liés à la
+         fiscalité foncière des propriétés bâties à usage industriel.
+
+
+            Tableau n° 5 : Comparatifs des recettes communales liées aux deux éoliennes de Solemont si leur
+                                 date de mise en service était intervenue plus tard
+
+                                                                              Scénario d’un parc        Scénario d’un parc éolien mis
+                                                   Situation réelle de       éolien mis en service        en service après 2021 et la
+                                                 Solemont : Parc éolien    entre 2010 et le transfert    modification de l’imposition
+                    En €                         mis en service avant la         de la fiscalité        forfaitaire des entreprises de
+                                                 suppression de la taxe         professionnelle          réseau (IFER) ainsi que la
+                                                 professionnelle en 2010   communale à l’EPCI en          réforme fiscale des impôts
+                                                                                      2017                    fonciers sur le bâti
+
+ Recettes perçues par Solemont en 2025 liées
+ à l’exploitation des deux éoliennes actuelles
+ si l’on avait modifié leur date de mise en                      121 752                     29 19937                         13 76738
+ service
+
+Source : CRC BFC d’après ANAFI des juridictions financières et l’évolution de la législation des impôts locaux de nature
+économiques sur la période 2009-2025
+
+
+                 Comme démontré ci-dessus, la mise en service du parc éolien du Lomont Est sous l’ère
+         de la taxe professionnelle a largement bénéficié à la commune de Solemont. Même si cette
+         analyse doit être nuancée par la suppression progressive de la dotation globale de
+         fonctionnement (DGF) de la commune, du fait de ses nouvelles ressources provenant de
+         l’exploitation du parc éolien39, il n’en demeure pas moins que le bilan financier de la mise en
+         service du parc éolien se révèle très positif.
+
+
+
+
+                   37
+                      Ce montant correspond au montant de la part de fiscalité économique 2025 reversée par l’EPCI à la
+         commune de Solemont (15 281 €), à la taxe foncière sur les propriétés bâties des deux éoliennes (6 959 €) et à
+         l’allocation compensatrice de la réforme de la fiscalité foncière sur les locaux à usage industriel de 2021 (6 959 €).
+                   38
+                      Ce montant correspond à la taxe foncière sur les propriétés bâties des deux éoliennes (6 959 €) et à
+         20 % de l’IFER payé par la société de projet exploitante des deux éoliennes de la commune en 2025 (6 808 €).
+                   39
+                      La commune a ainsi vu l’attribution de sa DGF se réduire avant de disparaitre (elle était de 41 510 € en
+         2009 contre 0 € en 2022), du fait d’un potentiel fiscal dépassant de plus de 85% la moyenne nationale.
+
+
+
+
+                                                                    31
+                                                             Rapport 2026-041 en date du 07 Octobre 2026
+                                                                           COMMUNE DE SOLEMONT
+
+
+
+3.1.2 De nouvelles ressources fiscales espérées avec le projet de renouvellement du
+      parc éolien du Lomont Est
+
+        Le budget communal a subi une légère érosion de recettes générée par le parc éolien,
+avec une diminution de la DCRTP constatée sur les deux derniers exercices (- 6 833 € entre
+2024 et 2026). Cette évolution est à mettre en perspective avec les potentielles nouvelles
+recettes fiscales professionnelles qui pourraient intervenir dans le cadre du projet de
+renouvellement du parc éolien du Lomont Est.
+       En effet, selon EDF Power Solutions, les deux éoliennes actuelles (qui disposent d’une
+puissance unitaire de 2 MW chacune) devraient être démantelées pour être remplacées par deux
+éoliennes plus puissantes (d’une puissance unitaire de 4,5 MW minimum chacune). Leur mise
+en service est prévue pour la fin de l’année 202940.
+         Cette installation de deux nouvelles éoliennes plus puissantes pourrait permettre à la
+commune de bénéficier de nouvelles ressources fiscales. En effet, la loi de finances pour 2019
+est venue modifier la répartition de l’imposition forfaitaire sur les entreprises de réseaux (IFER)
+des éoliennes installées après le 1er janvier 2019 sur des communes membres d’un EPCI à
+fiscalité professionnelle unique (FPU).
+       Actuellement, l’IFER perçu sur les deux éoliennes (implantées sur le territoire de
+Solemont avant le 1er janvier 2019) est reversé à 70 % à PMA (23 828 €41 en 2025) et à 30 %
+au département du Doubs (10 212 €).
+       L’IFER des deux nouvelles éoliennes serait réparti, quant à lui, à 20 % pour la commune
+de Solemont, 50 % pour l’EPCI et 30 % pour le département.
+       L’exploitant a fourni à la chambre une estimation de recettes d’IFER basée sur deux
+éoliennes d’une puissance unitaire de 4,5 MW sur laquelle a été appliqué le tarif forfaitaire
+annuel fixé au 1er janvier 2026. Les recettes liées à l’IFER des deux nouvelles éoliennes seraient
+de 77 580 €42. PMA en percevrait 50 %, soit 38 790 € contre 23 828 € perçus en 2025 sur les
+deux éoliennes actuelles. Le département du Doubs en percevrait 30 % (soit 23 274 € contre
+10 212 € perçus en 2025).
+        La commune de Solemont bénéficierait, a minima, de 20 % de cet IFER, soit de l’ordre
+de 15 000 €. Cette nouvelle ressource fiscale communale pourrait donc permettre d’amortir les
+effets de nouvelles diminutions de la DCRTP susceptibles d’intervenir dans les années à venir.
+       Si son EPCI de rattachement, PMA, souhaitait aller au-delà et reverser à ses communes
+membres le surplus de fiscalité émanant de ces installations, il pourrait décider, avec l’accord
+des communes intéressées, de procéder à une révision libre des attributions de compensation43.
+
+
+
+
+        40
+           Source : EDF Power Solutions.
+        41
+           Source : données fiscales transmises par la DDFIP du Doubs.
+        42
+           Cette estimation correspond à l’IFER de deux éoliennes d’une puissance unitaire de 4,5 MW chacune
+avec application du tarif annuel forfaitaire fixé au 1er janvier 2026 de 8,62 € par kilowatt.
+        43
+           1°bis du V de l’article 1609 nonies C du code général des impôts (CGI).
+
+
+
+
+                                                    32
+               RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               3.2 La commune bénéficie d’autres ressources importantes liées à la
+                   distribution d’électricité sur son territoire
+
+                      Sur la période 2019-2025, l’impôt forfaitaire sur les pylônes électriques44 constitue 27 %
+               des produits de gestion de la commune de Solemont, soit une moyenne annuelle de 77 300 €.
+                      Il s’agit donc de la deuxième source de recettes de la commune après les recettes liées
+               au parc éolien du Lomont.
+                       Cet impôt est sans lien avec la présence d’éoliennes sur le territoire. Les lignes
+               électriques à haute tension qui traversent le territoire communal sont antérieures à la création
+               du parc éolien du Lomont. Cette ressource fiscale découle d’un forfait, déterminé annuellement
+               par l’État dans la loi de finances, et appliqué à chacun des 14 pylônes implantés sur le territoire
+               de la commune et supportant des lignes électriques supérieures à 350 kV.
+                      Les recettes de cet impôt ont augmenté de 22 554 € entre 2019 et 2025, en raison de la
+               hausse annuelle du forfait mentionné, soit une progression de 33,2 % sur la période 2019-2026.
+                       En 2026, les recettes liées à l’impôt forfaitaire sur les pylônes ont encore progressé de
+               2 436 €, portant à 92 480 € le montant perçu par la commune (voir tableau ci-dessous). Pour la
+               première fois, ce produit fiscal dépasse ceux liés à la suppression de la taxe professionnelle,
+               institués en 2011 (DCRTP et FNGIR), qui s’élèvent à 87 717 € en 2026.
+
+
+                      Tableau n° 6 : Évolution de l’impôt forfaitaire sur les pylônes électriques de la commune de
+                                                         Solemont 2019 - 2026
+
+                                                                                                                               Variation
+               En €                  2019      2020        2021       2022        2023       2024        2025       2026
+                                                                                                                               2019-2026
+
+  Montant forfaitaire d’un pylône
+  supportant      des       lignes
+  électriques    d’une    tension     4 850      5 080      5 196       5 331      5 592       6 140      6 461       6 635           + 1 785
+  supérieure à 350 kV45
+
+  Nombre de pylônes supportant
+  des lignes électriques d’une
+  tension supérieurs à 350 kV           14          14         14           14        14          14         14          14                0
+  implantés à Solemont
+
+  Impôt forfaitaire      des 14
+  pylônes   hautes        tension    67 900     71 120     72 744      74 634     78 288      85 960     90 454      92 890       + 24 990
+  (>350 kV)
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal
+
+
+
+
+                         44
+                           Impôt institué par l’article 1519 A du CGI.
+                         45
+                           Sources : Bulletins officiels des Finances Publiques - Fixation des montants de l’imposition forfaitaire
+               sur les pylônes 2019 à 2026.
+
+
+
+
+                                                                       33
+                                                    Rapport 2026-041 en date du 07 Octobre 2026
+                                                                  COMMUNE DE SOLEMONT
+
+
+
+        En 2025, cette ressource, constitue 30 % des produits de gestion de la commune contre
+25 % en 2019. La revalorisation annuelle du forfait des pylônes permet donc à cet impôt de
+constituer une part importante des produits de gestion de la commune.
+        Au total, les ressources liées à la production d’énergie (deux éoliennes) et à la
+distribution de l’énergie (14 pylônes supportant des lignes électriques à haute tension)
+représentent donc 69 % des produits de gestion de la commune de Solemont sur la période
+2019-2025, soit une moyenne annuelle de 198 042 € par an.
+
+
+
+
+                                             34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                     ANNEXES
+
+Annexe n° 1. Fiabilité des comptes du budget principal de la commune de
+            Solemont..................................................................................................... 36
+Annexe n° 2. Situation financière de la commune de Solemont .................................... 38
+Annexe n° 3. Ressources fiscales perçues par les collectivités territoriales auprès
+            de la société de projet qui exploite les deux éoliennes implantées à
+            Solemont..................................................................................................... 44
+Annexe n° 4. Impacts des réformes de 2021 sur les produits des impôts directs
+            locaux de la commune de Solemont ........................................................... 46
+Annexe n° 5. Impacts de la mise en service du parc éolien, à l’époque de la taxe
+            professionnelle, sur la situation financière actuelle de la commune de
+            Solemont..................................................................................................... 47
+Annexe n° 6. Extrait du diagnostic territorial du parc éolien du Plan Climat Air
+            Énergie Territorial (PCAET) 2024-2023 de PMA ..................................... 51
+
+
+
+
+                                                                35
+                                                      Rapport 2026-041 en date du 07 Octobre 2026
+                                                                    COMMUNE DE SOLEMONT
+
+
+
+    Annexe n° 1. Fiabilité des comptes du budget principal de la commune de
+                                    Solemont
+
+
+
+
+              Des erreurs d’imputation comptable constatées sur les produits du
+              budget principal
+
+       Des erreurs d’imputation comptable ont modifié la répartition des produits de gestion et
+des subventions d’investissement (voir tableau ci-dessous), à savoir :
+       . 56 298 € de subventions d’investissement versées par le fonds de dotation
+d’équipement rural (DETR) pour financer des immobilisations non amortissables. Ces
+subventions sont à imputer sur le compte 13461 relatif aux dotations DETR affectées à des
+immobilisations non amortissables et non au compte 748371 relatif à des subventions de
+fonctionnement. Ces erreurs d’imputation impactent la sincérité de la capacité
+d’autofinancement ainsi que le montant réel des subventions d’investissement reçues sur les
+exercices 2019, 2022, 2023 et 2024.
+        . 31 663 € de remboursements de frais de mutualisation par la commune de Feule à
+ventiler, pour l’année 2019, entre le compte 6218 pour les mises à disposition de personnel
+facturé et le compte 70875 pour les remboursements de frais, au lieu du compte 74741, car il
+ne s’agit pas de subventions de fonctionnement versées par la commune de Feule mais de
+remboursements de personnel et de frais mutualisés. Pour les exercices 2020 à 2025, les
+remboursements de frais de mutualisation (hors personnel mis à disposition) sont à imputer sur
+le compte 70875 et non sur le compte 74741. En effet, ces produits sont des ressources
+d’exploitation et non des subventions de fonctionnement perçues par la commune de Feule.
+        . 5 900 € de reversement de revenus nets liés à la coupe de bois par le syndicat
+intercommunal forestier en 2024 et à imputer sur le compte 7022 relatif aux recettes de coupe
+de bois et non sur le compte 74758 ; il ne s’agit pas d’une subvention de fonctionnement perçue
+mais d’une ressource d’exploitation liée à la coupe de bois.
+
+
+
+
+                                              36
+           RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                   . 5 112 € de produits versés par le Fonds départemental des droits de mutation à titre
+           onéreux (DMTO) des communes de moins de 5 000 habitants à imputer sur le compte 73223
+           pour l’exercice 2019 au lieu du compte 7381. Il s’agit d’un produit de fiscalité reversé et non
+           d’une ressource fiscale propre. Cette erreur d’imputation a été corrigée par la commune dès
+           l’exercice 2020.
+
+
+                      Tableau n° 7 : Erreurs d’imputation comptable observées sur le budget principal
+
+             En €                2019       2020       2021        2022        2023        2024      2025       Total
+
+ Subventions d’investissement
+ du Fonds DETR à imputer sur      27 271           0          0       1 138     11 400      16 489          0    56 298
+       le compte 13461
+
+  Remboursements de frais de
+ mutualisation par la commune
+   de Feule à ventiler sur le
+    compte 748371 pour les        15 495      5 056        929        2 762       5 160      1 315      947      31 663
+ remboursements de frais et le
+     compte 6218 pour les
+  personnels mis à disposition
+
+  Les revenus nets de coupe de
+   bois versés par le syndicat
+   intercommunal de gestion             0          0          0           0           0      5 900          0     5 900
+   forestière à imputer sur le
+          compte 7022
+
+    Fonds départemental des
+    droits de mutation à titre
+   onéreux des communes de         5 112                                                                          5 112
+   moins de 5 000 habitants à
+  imputer sur le compte 73223
+
+             Total                47 878      5 056        929        3 900     16 560      23 704      947      98 973
+
+Source : CRC BFC après examen des comptes de gestion du budget principal de la commune de Solemont
+
+
+
+
+                                                              37
+                                                                                 Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                               COMMUNE DE SOLEMONT
+
+
+
+                                Annexe n° 2. Situation financière de la commune de Solemont
+
+
+                                   Tableaux relatifs à l’évolution des produits de gestion, des charges
+                                   de gestion et de la capacité d’autofinancement brute du budget
+                                   principal consolidé avec le budget annexe de lotissement
+
+               Tableau n° 8 : Évolution des produits de gestion du budget principal consolidé le budget annexe de
+                                           lotissement de la commune de Solemont 46
+
+                                                                                                                                 % Produits de
+                                                                                                                  Variation
+            En €                   2019         2020         2021      2022      2023        2024       2025                        gestion
+                                                                                                                  2019-2025
+                                                                                                                                  consolidés
+
+Ressources           fiscales
+propres                           109 952      113 395      115 247   119 248   125 286    137 137     140 053     + 30 101              43 %
+
+Dont taxe forfaitaire sur les
+pylônes électrique                  67 900      71 120       72 744    74 634     78 288     85 960      90 454      + 22 554             27 %
+
+
+Dont impôts directs locaux          41 070      41 266       41 531    43 384     46 495     49 187      49 599       + 8 529             16 %
+
+Dont taxe foncière sur les
+propriétés bâties liée aux           6 344       6 422        5 946     6 152      6 589      6 846       6 959        + 615               2%
+éoliennes
+
+Fiscalité reversée                87 634       88 090       90 096    91 711    91 815      90 033     87 060        - 574               31 %
+
+Dont fiscalité reversée liée
+au parc éolien
+(2/3 attribution de                 77 479      77 479       77 479    77 479     77 479     77 479      77 479        77 479             27 %
+compensation + FNGIR)
+
+Ressources
+                                  49 073       46 984       46 385    45 132    43 958      56 993     50 978       + 1 905              17 %
+institutionnelles
+
+Dont ressources
+institutionnelles liées au          32 550      32 458       32 458    32 458     32 458     32 352      30 355        - 2 195            11 %
+parc éolien (DCRTP)
+
+Dont allocations
+compensatrices de la taxe
+professionnelle sur les                    0            0     5 946     6 152      6 589      6 846       6 959     + 6 959                2%
+propriétés bâties liées aux
+éoliennes
+
+Ressources d’exploitation         24 664       22 173       25 134    25 820    38 355      24 209     23 861        - 804                9%
+
+Dont mise à disposition de
+personnel facturé à la                     0     9 439       16 307    13 553     13 970     10 794      17 895      + 17 895              4%
+commune de Feule
+
+
+
+
+                        46
+                             Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+
+
+
+
+                                                                         38
+             RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                                                                                                          % Produits de
+                                                                                                                            Variation
+           En €                    2019        2020         2021         2022         2023         2024         2025                         gestion
+                                                                                                                            2019-2025
+                                                                                                                                           consolidés
+
+Dont remboursement de
+frais et mise à disposition
+de personnel par la
+                                  15 495      5 056         929          2 762        5 160        1 315        947          - 14 548               2%
+commune de Feule imputés
+à tort dans les ressources
+institutionnelles
+
+Total des produits de
+                                  271 322    270 641       276 862      281 912      299 414      308 372      301 951      + 30 629            100,0 %
+gestion consolidé
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du budget annexe
+lotissement de la commune de Solemont
+
+
+                Tableau n° 9 : Évolution des charges de gestion du budget principal consolidé avec le budget annexe
+                                           de lotissement de la commune de Solemont 47
+
+                                                                                                                            Variation     % Produits de
+           En €                    2019        2020         2021         2022         2023         2024         2025
+                                                                                                                            2019-2025        gestion
+
+Charges     à      caractère
+général                           60 370      57 547       58 807       78 051       57 082       53 658       57 754        - 2 615              33 %
+
+
+Dont électricité                     9 336      9 298       11 502       13 249       13 176       13 450       12 806         + 3 470            6,4 %
+
+Dont eau                              269         187          587          275          434            356        375           + 106            0,2 %
+
+Dont fournitures de petit
+équipement                           3 597      1 940        4 706        2 131          657        1 253        4 833         + 1 236            1,5 %
+
+Dont      entretien          et
+réparations                         19 301     23 821       18 954       40 313       21 715       15 412       12 354          - 6 947          11,7 %
+
+Dont assurances et frais
+bancaires                            3 303      3 307        3 416        3 547        3 279        3 939        4 344         + 1 041            1,9 %
+
+Dont     crédit-bail         du
+photocopieur                         3 312      2 804        2 635        2 635        2 635        3 294        1 976          - 1 336           1,5 %
+
+Dont            publicité,
+publications et relations            6 975      1 322        1 864        3 129        3 677        1 655        2 312          - 4 663           1,6 %
+publiques
+
+Charges de personnel              83 974      85 080       87 022       89 410       92 324       102 490      99 176       + 15 202              49 %
+
+Subventions de
+                                  20 429      2 690         2 690        2 990        2 600         0           1 200        - 19 229              3%
+fonctionnement versées
+
+Dont subventions
+                                    17 639             0            0            0            0            0            0      - 17 639           1,4 %
+d’équilibre versées aux
+
+
+
+                        47
+                             Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+
+
+
+
+                                                                           39
+                                                                                                      Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                                                    COMMUNE DE SOLEMONT
+
+
+
+                                                                                                                                                   Variation          % Produits de
+             En €                     2019            2020            2021            2022            2023            2024             2025
+                                                                                                                                                   2019-2025             gestion
+  budgets annexes eau et
+  assainissement
+
+
+  Autres charges de gestion          25 130       28 630          23 549             34 780          32 015           33 091       27 977              + 2 847                16 %
+
+
+  Dont indemnités des élus             14 741         20 354          21 529           22 118         20 096           18 142          23 480            + 8 739                9%
+
+  Total des charges             de
+                                     189 903      173 947         172 069            205 232         184 021      189 239         186 107              - 3 796              100,0 %
+  gestion consolidées
+
+ Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du budget annexe
+ lotissement de la commune de Solemont
+
+
+               Tableau n° 10 : Évolution de la capacité d’autofinancement brute du budget principal consolidé avec
+                                 le budget annexe de lotissement de la commune de Solemont 48
+
+                                                                                                                                                                            Ecart
+                                                                                                                                                            Moyenne
+               En €                       2019           2020                2021             2022             2023            2024             2025                        2019-
+                                                                                                                                                            annuelle
+                                                                                                                                                                            2025
+
+
+  Produits de gestion (A)               271 322         270 641          276 862          281 912            299 414         308 372          301 951        287 211         30 629
+
+
+  Charges de gestion (B)                189 903         173 947          172 069          205 232            184 021         189 239          186 107        185 788          -3 796
+
+  Excédent brut de
+                                         81 419          96 694          104 794             76 680          115 393         119 133          115 844        101 422        + 34 425
+  fonctionnement (A - B)
+
+  Charges d’intérêt de la dette
+                                          5 671          5 442               5 203           4 953            4 692            4 420            4 138            4 931       - 1 533
+  consolidée (C)
+
+  Dont charges d’intérêt de la
+  dette du budget principal                     986            939              890              838              782             724              664               832       - 321
+
+  Dont charges d‘intérêts de la
+  dette du budget annexe de                   4 685           4 503            4 313            4 115           3 910            3 696            3 474            4 099     + 1212
+  lotissement
+
+  Capacité d’autofinancement
+                                         75 748          91 252          99 591              71 726          110 701         114 714          111 864            96 514     + 36 116
+  (CAF) brute (A – B + C)
+
+  CAF brute en % des produits de
+  gestion                                 27,9 %             33,7 %          36,0 %            25,4 %          37,0 %           37,2 %          37,0 %            33,6 %
+
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du budget annexe
+lotissement de la commune de Solemont
+
+
+
+
+                           48
+                                Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+
+
+
+
+                                                                                        40
+              RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                    Tableaux relatifs au financement des investissement du budget
+                                    principal consolidé avec le budget annexe de lotissement
+
+                   Tableau n° 11 : Evolution du financement propre disponible pour investir du budget principal
+                           consolidé avec le budget annexe de lotissement de la commune de Solemont 49
+
+                                                                                                                                       % financement
+                                                                                                                           Cumul
+            En €                    2019        2020         2021        2022          2023      2024         2025                         propre
+                                                                                                                          2019-2025
+                                                                                                                                        disponible
+
+
+CAF brute (A)                      75 748      91 252       99 591       71 726       110 701   114 714      111 864       675 596
+
+Charges d’annuité en
+capital de la dette                 5 467      5 696         5 935       6 184         6 444     6 715        6 998        43 440
+consolidée (B)
+
+Dont charges d’annuité en
+capital de la dette du                 899         946          995        1 047        1 101     1 158        1 219           7 365
+budget principal
+
+Dont charges d’annuité en
+capital de la dette du                4 567      4 750        4 940        5 138        5 343     5 557        5 779          36 075
+budget annexe lotissement
+
+
+CAF nette (A-B)                    70 281      85 556       93 656       65 542       104 257   107 998      104 866       632 157             74 %
+
+
+Recettes d’investissement
+                                   78 662      20 595       23 246       2 259        58 050    16 979       27 022        226 814             26 %
+hors emprunt (C)
+
+Dont Fonds de
+compensation de la TVA               17 305        595       23 246        1 121        2 271       490       16 759          61 787            7%
+(FCTVA)
+
+Dont subventions
+d’investissement versées
+par le fonds de dotation             27 271             0            0     1 138       11 400    16 489               0       56 298           6,5 %
+d’équipement des
+territoires ruraux (DETR)
+
+Dont autres subventions
+d’investissement reçues
+par Solemont par d’autres            34 086     20 000               0            0    44 379            0    10 263       108 728            12,5 %
+collectivités territoriales et
+EPCI
+
+Financement      propre
+disponible pour investir           148 943    106 152       116 902      67 801       162 307   124 977      131 888       858 970            100 %
+(A-B+C)
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du budget annexe
+lotissement de la commune de Solemont
+
+
+
+
+                         49
+                              Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+
+
+
+
+                                                                            41
+                                                                                         Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                                       COMMUNE DE SOLEMONT
+
+
+
+              Tableau n° 12 : Evolution des dépenses d’équipement et de la reconstitution du fonds de roulement
+             net global par rapport au financement propre disponible pour investir du budget principal consolidé
+                              avec le budget annexe de lotissement de la commune de Solemont 50
+
+                                                                                                                                                     % du
+                                                                                                                               Cumul             financement
+           En €                  2019         2020          2021         2022            2023         2024         2025
+                                                                                                                              2019-2025             propre
+                                                                                                                                                  disponible
+
+Financement        propre
+disponible (A)                  148 943      106 152      116 902       67 801          162 307      124 977     131 888       858 970                 100 %
+
+Dépenses    d’équipement
+                                141 709       6 833        13 846       2 986           102 163           0       5 341        272 968                  32 %
+(B)
+
+Capacité de financement
+                                 7 234       99 318       103 056       64 816          60 143       124 977     126 457       586 002                  68 %
+propre (A - B )
+
+Reprise sur excédents
+capitalisés issus du budget
+d’assainissement clôturé en
+2019 et transféré vers le            0         0                0       50 000                0           0            0        50 000                    6%
+budget annexe
+assainissement de l’EPCI
+(C)
+
+Nouveaux emprunts
+                                     0         0                0            0                0           0            0            0                     0%
+contractés (D)
+
+Reconstitution du fonds
+de roulement net global              7 234    99 318       103 056          14 816       60 143      124 977      126 457           536 002              62 %
+(A - B – C – D)
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du budget annexe
+lotissement de la commune de Solemont
+
+
+
+                                 Tableaux relatifs à l’évolution de la capacité de désendettement, du
+                                 fonds de roulement net global et de la trésorerie nette du budget du
+                                 budget principal consolidé avec le budget annexe de lotissement
+
+                  Tableau n° 13 : Evolution de l’encours de dette et de la capacité de désendettement du budget
+                    principal consolidé avec le budget annexe de lotissement de la commune de Solemont 51
+
+                              En €                     2019          2020            2021          2022         2023         2024             2025
+
+
+              Encours de dette consolidée au
+              31 décembre de l’année N                131 360       198 127        119 729        113 545      107 100      100 385       93 387
+
+
+              CAF brute consolidée                     75 748       91 252           99 591       71 726       110 701      114 714      111 864
+
+
+
+
+                      50
+                           Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+                      51
+                           Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+
+
+
+
+                                                                              42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                En €                  2019        2020          2021      2022       2023        2024        2025
+
+
+ Capacité de désendettement en
+ années                                1,7        2,2            1,2       1,6         1          0,9         0,8
+ (encours dette / CAF brute)
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du
+budget annexe lotissement de la commune de Solemont
+
+
+ Tableau n° 14 : Evolution du fonds de roulement net globale du budget principal consolidé avec le
+                   budget annexe de lotissement de la commune de Solemont 52
+
+                En €                  2019        2020          2021      2022       2023        2024        2025
+
+
+ Charges courantes (charges de
+ gestion + charges financières)     195 574     179 389        177 271   210 185    188 713     193 659    190 245
+
+ Fonds de roulement net global
+ consolidée au 31 décembre de       471 965     781 266        884 322   899 138    959 281    1 084 259   1 210 716
+ l’année N
+
+ En nombre de jours de charges
+ courantes                            881        1 590          1 821     1 561      1 855       2 044      2 323
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du
+budget annexe lotissement de la commune de Solemont
+
+
+Tableau n° 15 : Evolution de la trésorerie nette du budget principal consolidé avec le budget annexe
+                           de lotissement de la commune de Solemont 53
+
+                En €                  2019        2020          2021      2022       2023        2024        2025
+
+
+ Charges courantes (charges de
+ gestion + charges financières)     195 574     179 389        177 271   210 185    188 713     193 659    190 245
+
+ Trésorerie nette consolidée au
+ 31 décembre de l’année N           667 599     772 960        876 579   890 105    953 701    1 082 293   1 197 199
+
+ En nombre de jours de charges
+ courantes                           1 243       1 622          1 859     1 583      1 892       2 088      2 348
+
+Source : CRC d’après ANAFI des juridictions financières et les comptes de gestion du budget principal et du
+budget annexe lotissement de la commune de Solemont
+
+
+
+
+        52
+             Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+        53
+             Données retraitées en fonction des erreurs d’imputation comptable décrites dans l’annexe 1.
+
+
+
+
+                                                          43
+                                                                                 Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                               COMMUNE DE SOLEMONT
+
+
+
+              Annexe n° 3. Ressources fiscales perçues par les collectivités territoriales auprès
+               de la société de projet qui exploite les deux éoliennes implantées à Solemont
+
+
+             Tableau n° 16 : Évolution des produits perçues par les collectivités territoriales auprès de la société
+                               de projet qui exploit les deux éoliennes implantées à Solemont
+
+                                                                                                                                         % de la
+                                                                                                                             Variation
+                                                                                                                                         fiscalité
+             En €                  2019      2020      2021              2022         2023         2024         2025          2019-
+                                                                                                                                          locale
+                                                                                                                               2025
+                                                                                                                                          totale
+
+Taxe foncière sur les propriétés
+bâties (TFPB)                      11 985    12 133    6 076             6 286        6 733        6 996        7 648         - 4 337     17 %
+
+
+perçue par Solemont                  6 344     6 422     5 946             6 152        6 589        6 846        6 959         + 433        13 %
+
+perçue par Pays de Montbéliard
+Agglomération (PMA)                    256       259         130             134            144          150          689       + 615         1%
+
+perçue par le Département du
+Doubs                                5 385     5 451            0                 0            0            0            0      - 5385        3%
+
+Cotisation     foncière     des
+                                   12 222    10 751    5 384             5 570        5 966        6 198        6 632         - 5 590     15 %
+entreprises (CFE)
+
+
+perçue par PMA                      12 222    10 751     5 384             5 570        5 966        6 198        6 632         - 5590       15 %
+
+Imposition forfaitaire     des
+                                   30 280    30 600    30 800            31 280       32 640       33 440       34 040        + 3 760     65 %
+entreprises de réseaux (IFER)
+
+
+perçue par PMA                      21 196    21 420    21 560            21 896       22 848       23 408       23 828        + 2 632       11 %
+
+perçue par le Département du
+                                     9 084     9 180     9 240             9 384        9 792       10 032       10 212       + 1 128         2%
+Doubs
+
+Cotisation sur la valeur ajoutée
+                                   2 226     1 786     2 858             2 210          0            0            0           - 2 226      3%
+des entreprises (CVAE)
+
+
+perçue par PMA                       2 226     1 786     2 858             2 210               0            0            0     - 2 226        3%
+
+
+Total des produits fiscaux
+perçus par les collectivités       56 713    55 269    45 118            45 346       45 339       46 634       48 320        - 8393     100,0 %
+territoriales
+
+
+Dont commune de Solemont             6 344     6 422     5 946             6 152        6 589        6 846        6 959         + 615        13 %
+
+
+Dont PMA                            35 900    34 216    29 932            29 810       28 958       29 756       31 149        - 4 751       64 %
+
+
+Dont Département du Doubs           14 469    14 631     9 240             9 384        9 792       10 032       10 212        - 4 257       23 %
+
+
+Source : Données fiscales transmises par la DDFIP du Doubs
+
+
+
+
+                                                                    44
+             RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Tableau n° 17 : Taxe sur le foncier bâti perçue par les collectivités territoriales auprès de la société
+                de projet qui exploite les deux éoliennes implantées à Solemont consolidée avec les allocations
+                      compensatrices versées par l’Etat suite aux réformes fiscales intervenues en 2021
+
+                                                                                                                                    Variation
+              En €                  2019         2020         2021              2022         2023         2024         2025
+                                                                                                                                    2019-2025
+
+Taxe foncière sur les propriétés
+bâties (TFPB)                        11 985       12 132        6 076             6 286        6 733        6 996        7 648       - 4 337
+
+
+perçue par Solemont                   6 344        6 422        5 946             6 152        6 589        6 846        6 959            + 433
+
+perçue par Pays de Montbéliard
+Agglomération (PMA)                     256          259          130               134          144          150          689            + 615
+
+perçue par le Département du
+Doubs                                 5 385        5 451               0                 0            0            0            0        - 5385
+
+Allocations    compensatrices
+versées par l’Etat suite à la
+réduction de 50 % de la valeur
+locative des locaux à usage                  0            0     6 076             6 286        6 733        6 996        7 111       + 7 648
+industriel impactant la taxe
+foncière sur les propriétés
+bâties (TFPB)
+
+
+perçues par Solemont                         0            0     5 946             6 152        6 589        6 846        6 959          + 6 959
+
+perçues par Pays de Montbéliard
+Agglomération (PMA)                          0            0       130               134          144          150          152            + 152
+
+Total de la taxe foncière sur les
+propriétés bâties consolidée
+avec        les      allocations    11 985       12 133       12 152            12 572       13 466       13 992       14 759        + 2 774
+compensatrices afférentes
+
+
+Dont commune de Solemont              6 344        6 422       11 892            12 304       13 178       13 692       13 918          + 7 574
+
+
+Dont PMA                                256          259          260               268          288          300          841            + 585
+
+
+Dont Département du Doubs             5 385        5 451               0                 0            0            0            0        - 5 385
+
+Source : Données fiscales transmises par la DDFIP du Doubs
+
+
+
+
+                                                                           45
+                                                                              Rapport 2026-041 en date du 07 Octobre 2026
+                                                                                            COMMUNE DE SOLEMONT
+
+
+
+                Annexe n° 4. Impacts des réformes de 2021 sur les produits des impôts directs
+                                    locaux de la commune de Solemont
+
+
+                     Sur la période, les impôts directs locaux de la commune de Solemont ont été impactés
+             par deux réformes fiscales mises en œuvre en 2021. Il s’agit d’une part de la suppression de la
+             taxe d’habitation sur les résidences principales, compensée par l’intégralité de la part
+             départementale de la taxe foncière sur les propriétés bâties, et, d’autre part, de la réduction de
+             moitié des bases des locaux industriels assujettis à la taxe foncière sur les propriétés bâties54,
+             compensée par une allocation compensatrice versée par l’Etat. Sur la commune de Solemont,
+             cette deuxième réforme concerne uniquement les deux éoliennes et leur poste de livraison.
+                    Depuis la mise en œuvre des réformes précitées, la taxe foncière sur les propriétés bâties
+             représente une part prépondérante des impôts locaux directs de la commune (voir graphique
+             ci-dessous).
+
+
+               Graphique n° 8 : Impacts des réformes fiscales de 2021 sur la répartition des produits des impôts
+               directs locaux ainsi que sur les allocations compensatrices afférentes sur la commune de Solemont
+
+
+
+
+Source : DGCL – Répartition des dotations et données fiscales de la DDFIP du Doubs
+
+
+
+
+                      54
+                         En 2021, la baisse de 50 % du montant des bases des locaux à usage industriel (exclusivement liée aux
+             éoliennes) a été compensée à l’euro près par le versement d’une allocation compensatrice. Cette réforme fiscale a
+             ainsi conduit au transfert de 13 % des produits des impôts directs locaux vers les ressources institutionnelles sous
+             forme d’allocations compensatrices.
+
+
+
+
+                                                                     46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Annexe n° 5. Impacts de la mise en service du parc éolien, à l’époque de la taxe
+  professionnelle, sur la situation financière actuelle de la commune de Solemont
+
+
+                 La mise en service du parc éolien, à l’époque de la taxe
+                 professionnelle, constitue un élément déterminant de la situation
+                 financière actuelle de la commune de Solemont
+
+        Le parc éolien du Lomont Est a été mis en service en 2007 alors que la commune de
+Solemont se trouvait dans une situation financière dégradée et ne percevait pas de taxe
+professionnelle (moins de 500 € par an en 2007). En effet, sa capacité d’autofinancement nette
+ainsi que son fonds de roulement net global ont été négatifs sur tous les exercices 2001 à 2007.
+Au 31 décembre 2007, le fonds de roulement net global était d’environ – 227 000 € et son
+encours de dette se situait nettement au-dessus de la moyenne de la strate (985 € par habitant
+pour la commune contre 659 € pour la strate).
+        Trois années plus tard, en 2010, grâce notamment aux recettes de la taxe professionnelle
+liées à l’exploitation du parc éolien perçues en 2009 et 201055 (87 000 € par an environ), la
+commune de Solemont a pu reconstituer son fonds de roulement (environ 108 000 € au
+31 décembre 2010) et afficher une capacité d’autofinancement nette largement positive
+(environ 123 000 €).
+
+
+
+
+        55
+           En 2010, dans l’attente de la mise en œuvre effective de la réforme de la taxe professionnelle, la
+commune de Solemont a perçu une compensation relais versée par l’Etat équivalente à la taxe professionnelle
+perçue en 2009.
+
+
+
+
+                                                     47
+                                                           Rapport 2026-041 en date du 07 Octobre 2026
+                                                                         COMMUNE DE SOLEMONT
+
+
+
+  Graphique n° 9 : Evolution de la capacité d’autofinancement nette et du fonds de roulement net
+         global de la commune de Solemont sur la période 2000-2010 (en milliers d’euros)
+
+
+
+
+Source : DGFIP – comptes individuels de la commune de Solemont
+
+
+        De 2011 à 2016, la commune de Solemont a perçu, auprès de l’exploitant du parc éolien,
+la contribution économique territoriale (CET), qui a remplacé la taxe professionnelle. Celle-ci
+est composée de la cotisation foncière des entreprises (CFE), de la cotisation sur la valeur
+ajoutée des entreprises (CVAE) et de l’impôt forfaitaire sur les entreprises de réseaux
+(IFER). Elle s’est élevée, en moyenne, entre 16 000 € et 17 000 € par an au cours de cette
+période.
+         A compter de l’exercice 2017, la commune de Solemont a intégré l’espace
+intercommunal du Pays de Montbéliard agglomération (PMA), établissement public de
+coopération intercommunale (EPCI) à fiscalité professionnelle unique (FPU). Cette intégration
+a entraîné le transfert intégral des ressources fiscales liées à la contribution économique
+territoriale (CET) communale payée par l’exploitant du parc éolien du Lomont. En contrepartie,
+depuis 2017, la commune de Solemont perçoit 15 281 € par an de produits pour compenser ce
+transfert à l’EPCI. Cela représente deux tiers du montant de l’attribution de compensation que
+PMA verse chaque année à Solemont. Le montant de cette attribution de compensation n’a pas
+été révisé depuis 2017 (voir détail ci-dessous).
+
+
+
+
+                                                  48
+           RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                    Tableau n° 18 : Attribution de compensation fiscale versée à la commune de Solemont
+
+                                                               Taxe
+                                            Imposition                                                     Attribution de
+                             Cotisation                   additionnelle
+            Cotisation                      forfaitaire                       Part             Total       compensation
+                            sur la valeur                    à la taxe                                                       Attribution de
+           foncière des                       sur les                      département    Attribution de   des charges de
+  En €                       ajoutée des                   foncière sur                                                      compensation
+            entreprises                     entreprises                        taxe       compensation      gestion des
+                             entreprises                  les propriétés                                                          nette
+              (CFE)                          de réseau                     d’habitation       fiscale         déchets
+                              (CVAE)                        non bâties
+                                              (IFER)                                                        transférées
+                                                            (TAFNB)
+
+             Composantes de la contribution économique territoriale                       Composée à                         Composée à
+                                    (CET)                                                 2 / 3 de CET                       2 / 3 de CET
+
+
+Solemont         7 986             2 079          6 408               40          8 195           24 708            -1 787           22 921
+
+Source : Commission locale d’évaluation de charges transférées de Pays de Montbéliard Agglomération du 26 septembre 2017
+
+
+                  De 2011 à 2024, pour compenser la perte de ressources liée à la suppression de la taxe
+           professionnelle, la commune a été compensée à hauteur de 94 500 € par an en moyenne au
+           moyen de deux mécanismes de compensation « figés » sur cette période :
+                   D’une part autour de 62 000 € par an de fiscalité reversée au titre du fonds national de
+           garantie individuelle des ressources (FNGIR). Il s’agit d’un mécanisme de péréquation visant
+           à prélever les collectivités surcompensées par la suppression de la taxe professionnelle et à
+           redistribuer ces prélèvements vers les collectivités sous compensées par cette réforme.
+                   Et d’autre part, environ 32 500 € de dotation de compensation de la réforme de la taxe
+           professionnelle (DCRTP) versée par l’Etat. Cette dotation constitue le second mécanisme de
+           neutralisation des effets induits par la suppression de la taxe professionnelle.
+                  Après avoir été figée pendant onze années (2014-2024) autour de 32 500 €, la chambre
+           observe une diminution de 6,6 % de la DCRTP en 2025 (30 355 €), puis un écrêtement plus
+           marqué (-16 %) de cette dotation en 2026 (25 519 €56).
+                  Sur la période 2019-2024, la commune de Solemont a donc perçu chaque année environ
+           110 000 € de produits de compensation liés à l’ancienne taxe professionnelle perçue auprès de
+           l’opérateur des deux éoliennes du parc de Lomont Est jusqu’en 2009. Ils ne seront plus que de
+           103 000 € en 2026 du fait d’un écrêtement de la DCRTP (2000 € en 2025 puis 5 000 € en 2026).
+           Compte tenu de ce phénomène de décroissance de la DCRTP constaté sur les deux derniers
+           exercices, la chambre invite la commune de Solemont à porter une attention particulière à
+           l’évolution de cette dotation dans les années à venir et à adapter, autant que de besoin ses
+           prévisions budgétaires.
+
+
+
+
+                    56
+                          Source : préfecture du Doubs.
+
+
+
+
+                                                                      49
+                                                                Rapport 2026-041 en date du 07 Octobre 2026
+                                                                              COMMUNE DE SOLEMONT
+
+
+
+      Graphique n° 10 : Evolution de la taxe professionnelle puis des ressources fiscales économiques et
+       dotations de compensation de la réforme de la taxe professionnelle perçues par la commune de
+                          Solemont sur la période 2005-2026 (en milliers d’euros)
+
+
+
+
+Source : DGFIP – Comptes individuels de la commune de Solemont 2005-2024 et ANAFI des juridictions financières
+pour la DCRTP et le FNGIR 2011-2024
+
+
+
+
+                                                        50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Annexe n° 6. Extrait du diagnostic territorial du parc éolien du Plan Climat Air
+              Énergie Territorial (PCAET) 2024-2023 de PMA
+
+
+
+
+                                      51
+                                                           Rapport 2026-041 en date du 07 Octobre 2026
+                                                                         COMMUNE DE SOLEMONT
+
+
+
+
+Source : Plan Climat Air Énergie Territorial 2024-2030 de Pays de Montbéliard Agglomération – Diagnostic
+Territorial (extraits pages 102 et 103)
+
+
+
+
+                                                  52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          Chambre régionale des comptes de Bourgogne-Franche-Comté
+
+               28-30 rue Pasteur – CS 71199 – 21011 DIJON Cedex
+
+                    bourgognefranchecomte@crtc.ccomptes.fr
+
+
+               http://www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+
+
+
+
+                                       53
+

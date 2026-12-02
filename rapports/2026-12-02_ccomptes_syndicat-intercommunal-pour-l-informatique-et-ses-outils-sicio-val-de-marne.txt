@@ -1,0 +1,3227 @@
+TITRE: Syndicat intercommunal pour l'informatique et ses outils (SICIO) (Val-de-Marne)
+PAGE: https://www.ccomptes.fr/fr/publications/syndicat-intercommunal-pour-linformatique-et-ses-outils-sicio-val-de-marne
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/IDR2026-37.pdf
+
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+                           ET SA RÉPONSE
+
+
+
+             SYNDICAT INTERCOMMUNAL
+                 POUR L'INFORMATIQUE
+                   ET SES OUTILS (SICIO)
+                                                                                 (Val-de-Marne)
+
+                                                                            Exercices 2019 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                            a été délibéré par la chambre le 15 juillet 2026.
+
+
+
+                            6 cours des Roches – Noisiel – BP 187 – 77315 Marne-la-Vallée Cedex 2
+Standard : 01.64.80.88.88 – Courriel : iledefrance@crtc.ccomptes.fr – Site : https://www.ccomptes.fr/fr/crc-ile-de-france
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 3
+RECOMMANDATIONS ................................................................................................ 5
+PROCÉDURE.................................................................................................................. 6
+     INTRODUCTION ....................................................................................................... 7
+     1 UNE GOUVERNANCE RÉNOVÉE....................................................................... 8
+        1.1 Des statuts susceptibles d’évolution future ........................................................ 8
+        1.2 Une gouvernance rénovée en 2020 .................................................................... 8
+        1.3 La gouvernance de la transition écologique ..................................................... 10
+            1.3.1 Une absence de gouvernance dédiée mais des actions concrètes............ 10
+            1.3.2 « L’annexe verte » aux comptes du syndicat .......................................... 11
+     2 UNE OFFRE DE SERVICES INFORMATIQUES À ÉLARGIR ET À
+       MIEUX PILOTER ................................................................................................. 12
+        2.1 Une offre de service mutualisée à élargir ......................................................... 12
+        2.2 Une satisfaction des adhérents contrastée ........................................................ 14
+            2.2.1 Une gouvernance et des formations moins convaincantes auprès
+                  des adhérents que l’offre de services informatiques ............................... 14
+            2.2.2 Une assistance technique à mieux piloter et à renforcer ......................... 16
+     3 UNE GESTION DES RESSOURCES HUMAINES EXTERNALISÉE ET
+       DES EFFECTIFS RESTRUCTURÉS ................................................................... 20
+        3.1 Une gestion externalisée des ressources humaines du syndicat ....................... 20
+        3.2 Le pilotage des ressources humaines................................................................ 22
+            3.2.1 Des effectifs restructurés à partir de 2021 ............................................... 22
+            3.2.2 Une masse salariale maîtrisée à compter de 2021 ................................... 25
+        3.3 Un régime indemnitaire récemment rénové ..................................................... 27
+        3.4 Une hausse des agents contractuels .................................................................. 28
+     4 UNE FIABILITÉ DES COMPTES ET UN PILOTAGE BUDGÉTAIRE À
+       RENFORCER ........................................................................................................ 30
+        4.1 La qualité de l’information budgétaire et comptable ....................................... 30
+            4.1.1 Des documents budgétaires et comptables à rendre accessibles en
+                  ligne sur le site internet du syndicat ........................................................ 30
+            4.1.2 Des rapports d’orientations budgétaires à compléter .............................. 31
+        4.2 Un délai global de paiement non respecté depuis 2021 ................................... 32
+        4.3 Des divergences marquées entre état de l’actif du comptable public et
+            inventaire de l’ordonnateur .............................................................................. 34
+        4.4 Des prévisions budgétaires à améliorer ............................................................ 35
+        4.5 Un budget annexe dont l’usage doit être stabilisé ............................................ 37
+
+
+
+
+                                                                   1
+          SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+     5 DES MODALITÉS DE FINANCEMENT REVISITÉES ET
+       UNE TRAJECTOIRE BUDGÉTAIRE À SURVEILLER .................................... 38
+        5.1 Des modalités de financement légèrement réformées en 2023 ........................ 39
+        5.2 Les produits, les charges et l’épargne .............................................................. 40
+        5.3 Des investissements exclusivement financés par l’épargne ............................. 42
+        5.4 Un fonds de roulement et une trésorerie abondants ......................................... 44
+        5.5 Un pilotage financier prospectif à développer ................................................. 45
+ANNEXES ...................................................................................................................... 47
+
+
+
+
+                                                                   2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     SYNTHÈSE
+
+              Une gouvernance rénovée depuis 2020
+
+        Le syndicat intercommunal pour l'informatique et ses outils (SICIO) fournit à
+ses adhérents (communes de Bonneuil-sur-Marne, Choisy-le-Roi, Orly, Valenton et
+Villeneuve-le-Roi) une infrastructure informatique sécurisée, un portefeuille applicatif
+couvrant l’essentiel des services publics communaux, un service d’éditique ainsi que des
+prestations d’accompagnement et de formation. En outre, il acquiert et déploie le matériel
+réseau des adhérents au sein de leurs locaux.
+       Il a rénové sa gouvernance depuis 2020 en modifiant son bureau syndical et en créant
+de nouvelles réunions de coordination avec les communes adhérentes.
+        Compte tenu de sa taille réduite, le syndicat ne dispose pas d’une gouvernance dédiée à
+la transition écologique mais déploie cependant des actions concrètes dans ce domaine.
+
+
+              Une offre de services informatiques mutualisés à élargir et à
+              consolider
+
+        L’offre de service mutualisée du syndicat permet à ses adhérents d’accéder à une
+infrastructure informatique et un réseau très haut débit sécurisés, un portefeuille applicatif
+couvrant l’essentiel des services publics communaux ainsi qu’à des prestations
+d’accompagnement et de formation. Toutefois, elle gagnerait à intégrer des prestations
+techniques et coûteuses comme celles de délégué à la protection des données ou de responsable
+de la sécurité des systèmes d’information (RSSI), que le syndicat assure déjà pour son propre
+compte.
+       Le syndicat pourrait par ailleurs assurer un suivi de toutes les formations effectuées,
+incluant les accompagnements réalisés auprès des adhérents, et, en matière d’assistance
+informatique, revoir ses modalités d’intervention pour en réduire les délais.
+
+
+              Une masse salariale maîtrisée depuis 2021 et dont la gestion est
+              externalisée
+
+       Le syndicat, dont la gestion des ressources humaines est externalisée auprès
+des communes de Choisy-le-Roi puis de Villeneuve-le-Roi à compter de 2021, a régularisé par
+deux fois les modalités de cet appui à la faveur de contrôles de la chambre portant sur
+ces deux communes.
+       L’appui fourni par la commune de Villeneuve-le-Roi a permis de remédier aux carences
+de gestion constatées avec la commune de Choisy-le-Roi sans nécessiter de nouveaux
+recrutements.
+       Malgré une hausse continue des effectifs, la restructuration opérée à compter du second
+semestre 2020 a permis une maîtrise de la masse salariale.
+
+
+
+
+                                              3
+       SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+       En raison de besoins techniques spécifiques en matière de ressources humaines, le
+syndicat a par ailleurs vu la part de ses agents contractuels dépasser celle des agents titulaires à
+compter de 2022 pour atteindre 52 % des effectifs fin 2025.
+
+
+               Des chantiers à mettre en œuvre en matière de fiabilité des comptes
+
+       Le syndicat doit compléter sur son site internet les documents budgétaires et comptables
+prévus par la loi et présenter à son organe délibérant des rapports d’orientations budgétaires
+(ROB) conformes à la règlementation applicable.
+       Il doit également respecter le délai de paiement prévu par le code de la commande
+publique et verser, en cas de dépassement, les intérêts moratoires et l’indemnité forfaitaire
+prévus par la loi.
+       Conformément à l’instruction budgétaire et comptable M57, il doit fiabiliser son
+inventaire comptable en lien avec l’état de l’actif du comptable public.
+        Enfin, le syndicat, qui présente des taux d’exécution budgétaire insuffisants en dépense,
+en section de fonctionnement comme en section d’investissement, doit revoir les modalités de
+construction de ses budgets pour prévoir des dépenses au plus près de ses besoins réels et éviter
+un sur-prélèvement de ses adhérents.
+
+
+
+
+                                                 4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                         RECOMMANDATIONS
+           La chambre adresse les recommandations reprises dans la présente section.
+
+
+           Recommandations de régularité :
+                                      : Publier sur le site internet du syndicat les documents
+budgétaires et comptables prévus par la loi, conformément à l’article L. 1612-35 du code
+général des collectivités territoriales. ....................................................................................... 31
+
+                                           : Soumettre à l’organe délibérant du syndicat des rapports
+d’orientations budgétaires conformes aux articles L. 2312-1 et D. 2312-3 du code général des
+collectivités territoriales. .......................................................................................................... 31
+
+                                 : Respecter le délai de paiement prévu par les articles L. 2192-
+10 et R. 2192-10 du code de la commande publique et verser, en cas de dépassement, les intérêts
+moratoires et l’indemnité forfaitaire prévus par la loi.............................................................. 34
+
+                              : Fiabiliser l’inventaire comptable en lien avec l’état de l’actif
+du comptable public, conformément à l’instruction budgétaire et comptable M57................. 35
+
+
+           Recommandations de performance :
+Recommandation performance n°1 : Mutualiser la politique de sécurité des systèmes
+d’information et de protection des données personnelles du syndicat avec ses adhérents. ..... 13
+
+Recommandation performance n°2 : Assurer le suivi des prestations effectuées en matière
+de formation. ............................................................................................................................ 16
+
+Recommandation performance n°3 : Identifier les causes de dépassement des délais
+d’intervention informatique et revoir les modalités d’assistance technique afin de réduire ces
+délais......................................................................................................................................... 19
+
+Recommandation performance n°4 : Revoir les modalités de construction des budgets pour
+prévoir des dépenses au plus près des besoins réels................................................................. 37
+
+
+
+
+                                                                       5
+       SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+                                    PROCÉDURE
+
+        Le contrôle des comptes et de la gestion du syndicat intercommunal pour l'informatique
+et ses outils (SICIO), à compter de l’exercice 2019, a été ouvert le 10 juillet 2025 par courrier
+du président de la chambre régionale des comptes d’Île-de-France adressé à
+Mme Elise Gonzales, présidente du syndicat et ordonnatrice en fonction depuis le
+23 juillet 2020, et M. Patrick Hervy, ancien ordonnateur. Un entretien d’ouverture de contrôle
+a été organisé le 20 août 2025 avec les deux ordonnateurs en fonction sur la période.
+       En application de l’article L. 243-1 du code des juridictions financières, l’entretien de
+fin de contrôle s’est déroulé avec Mme Gonzales le 15 décembre 2025 et avec M. Hervy le
+16 décembre 2025.
+       Lors de sa séance du 15 janvier 2026, la chambre régionale des comptes a arrêté les
+observations provisoires qui ont été notifiées à l’ordonnateur en fonction et à l’ancien
+ordonnateur le 29 avril 2026 ainsi qu’à la même date, sous forme d’extraits, à des tiers mis en
+cause. Une communication administrative a été adressée à Mme Florence Bougnaud-Vedel,
+comptable, le 29 avril 2026.
+       L’ordonnateur en fonction a transmis sa réponse le 4 juin 2026.
+       Après avoir examiné les réponses reçues, la chambre régionale des comptes a arrêté
+les observations définitives présentées ci-après, lors de sa séance du 15 juillet 2026.
+
+
+
+
+                                               6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                             INTRODUCTION
+
+        Créé en 1973 par les communes de Bonneuil-sur-Marne, Choisy-le-Roi, Orly, Valenton,
+Villeneuve-le-Roi et Limeil-Brévannes1, le syndicat intercommunal pour l'informatique et ses
+outils (ci-après désigné comme « SICIO » ou « le syndicat ») est, aux termes de ses statuts, un
+syndicat intercommunal comprenant fin 2025 cinq adhérents2 et sept membres conventionnés3.
+        Régi par les articles L. 5212-1 et suivants du code général des collectivités territoriales
+(CGCT), et toujours selon ses statuts, le SICIO fournit en qualité de syndicat informatique des
+prestations numériques mutualisées à ses adhérents en contrepartie d’une cotisation annuelle.
+Il peut également fournir des prestations informatiques à la carte à des membres conventionnés,
+soit des collectivités non adhérentes sollicitant des prestations spécifiques dans le cadre d’une
+convention.
+        Si son activité concernait à l’origine l’acquisition, l’hébergement et la gestion des outils
+professionnels numériques de ses membres, il a vu son offre évoluer face à des besoins
+informatiques et en cybersécurité croissants des collectivités territoriales4. Ainsi, il fournit
+en 2025 à ses adhérents un portefeuille applicatif couvrant l’essentiel des services publics
+communaux, des prestations d’accompagnement, incluant de la gestion de projet, du support et
+de la formation, ainsi qu’un réseau et une infrastructure numériques sécurisés.
+        La chambre a examiné la gouvernance et les statuts du syndicat (cf. partie 1), son offre
+de services (cf. partie 2), ses ressources humaines (cf. partie 3), la fiabilité de ses comptes
+(cf. partie 4) ainsi que sa situation financière (cf. partie 5).
+
+
+
+
+1
+  Délibération du 7 mai 1973. La commune de Limeil-Brévannes a quitté le syndicat par une délibération du
+23 juin 2015.
+2
+  Il s’agit des communes de Bonneuil-sur-Marne, Choisy-le-Roi, Orly, Valenton et Villeneuve-le-Roi.
+La commune d’Orly, qui avait quitté le syndicat en 2002, l’a réintégré en 2015.
+3
+  Il s’agit de la commune d’Ablon-sur-Seine, de la cité des métiers du Val-de-Marne (située à Choisy-le-Roi), du
+syndicat mixte d’aménagement et de gestion du parc des loisirs et des sports du Grand Godet (situé à Villeneuve-
+le-Roi), de la régie personnalisée pour la valorisation et l’exploitation des déchets de la région de Rungis (RIVED
+située à Orly), de la société d'aménagement de la ville de Bonneuil-sur-Marne (SEMABO), du syndicat
+intercommunal pour la restauration des villes (SIREV situé à Valenton) et du syndicat mixte pour la production et
+la distribution de chaleur de Villeneuve-Saint-Georges et Valenton (SMPDC).
+4
+  Si l’agence nationale de la sécurité des systèmes d'information (ANSSI) recommande traditionnellement
+aux collectivités territoriales de consacrer au moins 10 % de leur budget à l’informatique, ce taux est estimé, selon
+une étude de juillet 2021 de la fédération nationale des collectivités concédantes et régies (FNCCR), à 8,2 % pour
+les communes, 6,5 % pour les EPCI, 4,1 % pour les départements, 10,5 % pour les syndicats et 11,5 % pour
+les syndicats informatiques.
+
+
+
+
+                                                         7
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+1 UNE GOUVERNANCE RÉNOVÉE
+
+
+1.1 Des statuts susceptibles d’évolution future
+
+        Selon ses statuts, l’objet du syndicat concerne « l’acquisition ou la location et
+l’aménagement des locaux nécessaires à l’installation du centre informatique » ainsi que
+« l’exploitation, pour les communes adhérentes, y compris sur les postes informatiques situés
+dans les services de celles-ci, de ce centre pour le traitement sur ordinateur d’applications
+acquises ou développées ». Par ailleurs, ces statuts prévoient que, « sous réserve de
+l’intervention de conventions particulières, des travaux pourront également être effectués à
+la demande d’établissements, de sociétés d’économie mixte, organismes ou œuvres d’intérêt
+communal dont le comité du syndicat se garde le droit d’apprécier le bien-fondé ».
+        Le syndicat a adhéré en octobre 2025 à l’association Déclic, fédération des opérateurs
+publics de services numériques (OPSN), afin de bénéficier d’échanges techniques avec
+ses pairs, de retours d’expériences ainsi que d’une veille juridique et technique spécialisée.
+        Ayant commandé une étude en ce sens à un prestataire, laquelle a été livrée en
+avril 2024, le syndicat réfléchit à une évolution future de ses statuts, ces derniers (hors
+modifications tenant à sa composition) datant de sa création en 1973. Au-delà
+d’une actualisation, il recherche notamment une formule plus souple qui facilite l’adhésion de
+nouveaux adhérents et permette, le cas échéant, un financement « à la carte »5.
+
+
+1.2 Une gouvernance rénovée en 2020
+
+       Conformément à la règlementation applicable6, la gouvernance du syndicat repose sur
+un comité syndical, chaque adhérent y disposant de deux délégués, comme prévu par la loi7, et
+d’un bureau, composé du président du comité syndical, de trois vice-présidents et un secrétaire8
+jusqu’en octobre 2020 puis de quatre vice-présidents depuis9, tous élus au sein du comité
+syndical.
+        Dans un contexte de changement de présidence, le syndicat a expliqué avoir voulu
+rénover sa gouvernance à compter d’octobre 2020 dans le but de mettre fin à des difficultés de
+quorum rencontrées durant les mandats précédents. Il a notamment remplacé une fonction de
+secrétaire, sans voix délibérative ni indemnités, par une fonction de quatrième vice-président
+pour permettre une représentation plus équitable des cinq communes adhérentes. Selon le
+syndicat, ce nouveau format a permis d’améliorer l’implication des élus et la technicité des
+échanges, avec notamment le choix de délégués concernés par les questions numériques au sein
+de leur commune.
+
+
+5
+  Selon les éléments communiqués, le SICIO songe à se transformer en syndicat intercommunal à la carte
+en distinguant des compétences obligatoires et des compétences optionnelles. Voir article L. 5212-16 du CGCT.
+6
+  Articles L. 5211-7, L. 5211-8, L. 5212-6 et L. 5212-7 du CGCT.
+7
+  Article L. 5211-10 du CGCT.
+8
+  Délibération du 30 avril 2014.
+9
+  Délibérations du 1er octobre 2020.
+
+
+
+
+                                                     8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Cette nouvelle organisation a conduit à un doublement des charges liées aux indemnités
+des élus, celles-ci passant, selon les comptes de gestion du syndicat, de 21 994 € en 2020 à
+44 853 € en 2021 et 47 439 € en 2025.
+        Dans ce contexte, alors que les membres du bureau ne disposaient d’aucune délégation
+de compétence, la nouvelle présidence a mis en place des délégations de fonction sans
+délégation de signature10, à l’exception du premier vice-président, qui dispose d’une délégation
+de signature étendue en cas d’absence de la présidente11. Cette délégation de signature, qui porte
+sur la gestion courante (factures et quittances, attestations de formation délivrées par le SICIO,
+ordres de mission et remboursements de frais, commande publique), est ainsi élargie en cas
+d’absence ou d’empêchement de la présidente aux mandats de paiement, actes et courriers
+relevant de la compétence habituelle de celle-ci. Nonobstant ces spécialisations fonctionnelles,
+le bureau se comporte toutefois en pratique comme une instance collégiale discutant de tous les
+sujets intéressant le syndicat en vue de la préparation des comités syndicaux.
+        Le comité syndical avait donné « délégation de ses attributions au président du SICIO
+à l’exception de celles énumérées à l’article L. 5211-10 du code général des collectivités
+territoriales »12. À cet égard, la chambre l’ayant invité à préciser davantage cette délégation de
+compétence, le syndicat s’est conformé à la règlementation applicable à l’occasion du comité
+syndical de juin 2026.
+       Si la nouvelle présidence a adopté, conformément à la règlementation applicable13,
+un nouveau règlement intérieur dans les six mois suivant le renouvellement de l’organe
+délibérant du syndicat14, le précédent règlement intérieur datait de 200815 et n’avait fait l’objet
+d’aucune délibération en 2014. Ce nouveau règlement intérieur, qui n’appelle pas
+d’observation, a été actualisé en novembre 2023 pour une application au 1er janvier 2024 afin
+de préciser les modalités de déroulement des comités syndicaux en visioconférence16.
+La fréquence des comités syndicaux est conforme à la règlementation applicable17.
+        À l’occasion du changement de présidence en 2020, le syndicat a revu ses modalités
+d’interaction avec ses adhérents. Alors que des réunions bilatérales se tenaient précédemment
+avec les directeurs généraux des services des communes adhérentes, la nouvelle présidence
+a souhaité un nouveau format bilatéral associant la présidence du syndicat, les élus et
+les directeurs responsables de l’informatique des communes, avec un objectif de réunion
+au moins une fois par an. Plus techniques que dans leur ancien format, ces réunions permettent,
+selon le syndicat, d’effectuer un bilan annuel et d’évoquer les décisions structurantes à venir.
+
+
+
+
+10
+   Arrêtés du 2 février 2020. Ces délégations de fonction portent sur les périmètres suivants : « valorisation du
+SICIO et de ses partenaires » (1er vice-président), « innovation et modernisation de l’action publique »
+(2ème vice-président), « transformation numérique » (3ème vice-président) et « sécurisation du système
+d’information » (4ème vice-président).
+11
+   Arrêté du 18 février 2021.
+12
+   Délibérations des 30 avril 2014 et 23 juillet 2020.
+13
+   Articles L. 2121-8, L. 5211-1 et L. 5212-1 du CGCT.
+14
+   Délibération du 17 décembre 2020. Si le syndicat n’a pas produit ladite délibération, il a fourni l’ordre du jour
+ainsi que le compte-rendu du comité syndical afférent.
+15
+   Délibération du 12 juin 2008.
+16
+   Délibération du 23 novembre 2023. Ces modalités sont précisées dans un nouvel article 20.
+17
+   Article L. 5211-11 du CGCT.
+
+
+
+
+                                                         9
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+         En outre, des réunions annuelles sont organisées depuis 2023 avec les référents
+applicatifs thématiques des adhérents (finances, ressources humaines, enfance…).
+Déjà existantes dans le cadre du déploiement de nouveaux projets, ces réunions, qui portent sur
+l’utilisation concrète des outils et leur paramétrage, ont vocation être systématisées avec un
+objectif de couverture de l’ensemble des thématiques applicatives à horizon 2026. Enfin,
+des réunions associant les directeurs des systèmes d’information des communes adhérentes et
+une rencontre annuelle rassemblant les directions générales des communes adhérentes et
+du syndicat ainsi que son bureau sont également prévues depuis 2021.
+
+
+
+1.3 La gouvernance de la transition écologique
+
+
+1.3.1 Une absence de gouvernance dédiée mais des actions concrètes
+
+      Si le syndicat ne dispose pas d’une gouvernance dédiée à la transition écologique, il met
+cependant en œuvre des actions concrètes en la matière.
+       Un pôle dédié à l’innovation, directement rattaché à la direction générale, a été créé en
+juin 2021 pour identifier et développer des solutions innovantes, notamment en matière de
+numérique éco-responsable18. Néanmoins, compte tenu des priorités de la nouvelle direction
+arrivée en 2022, notamment en matière de cybersécurité et de mise en place d’une cellule
+support, ce pôle n’a pas perduré.
+        Le syndicat veille toutefois à maîtriser son empreinte carbone à travers des actions
+spécifiques telles que le développement du télétravail et de la visioconférence depuis 2021,
+la mise en place du forfait « mobilité durable » en 202319, le « verdissement » de son parc
+automobile20 ou encore le passage en « voix sur IP » en 2021 en matière de téléphonie21.
+En outre, certaines solutions numériques proposées aux adhérents et membres conventionnés
+sont durables, à l’instar de la dématérialisation progressive des factures et bulletins de paie
+depuis 2023, des instances depuis 2024 ou des courriers depuis 2025. Le syndicat met un
+système d’information géographique (SIG) à disposition de ses adhérents, qui peut faciliter la
+mise en œuvre de projets en faveur de la transition écologique, et s’est rapproché d’un partenaire
+fin 2025 afin de réduire ses déchets numériques et promouvoir l’usage de matériels
+informatiques reconditionnés. Enfin, le syndicat travaille avec des data centers
+écoresponsables.
+        Dans le cadre du nouveau mandat 2026-2032, le syndicat a par ailleurs indiqué qu’il
+envisage de confier une délégation de fonction sur le thème de la transition écologique à l’un
+de ses vice-présidents.
+
+
+
+
+18
+   Le nouvel organigramme afférent a été présenté au comité technique du 3 juin 2021.
+19
+   Délibération du 15 juin 2023.
+20
+   Composé de cinq véhicules thermiques en 2019, ce parc a été réduit à trois véhicules en 2024 dont
+deux hybrides.
+21
+   La « voix sur IP » utilise l’internet pour les télécommunications au lieu de passer par le réseau téléphonique
+classique.
+
+
+
+
+                                                      10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Au regard des éléments qui précèdent, la chambre invite le syndicat à évaluer
+périodiquement son empreinte carbone afin d’objectiver l’impact des actions conduites
+en matière de développement durable.
+
+
+1.3.2 « L’annexe verte » aux comptes du syndicat
+
+        Le syndicat a procédé pour la première fois, conformément à la règlementation
+applicable22, à l’élaboration de « l’annexe verte » au compte administratif 2024. Pour identifier
+les investissements réalisés ayant un impact significatif sur l’environnement, il s’est fondé sur
+un guide pratique fourni par l’éditeur de son logiciel financier.
+       Sur 45 280,44 euros de dépenses d’investissement relative à des constructions,
+le syndicat a ainsi identifié dans cette annexe le remplacement de matériels de climatisation
+devenus obsolètes pour un montant total de 25 280,44 euros comme participant à l’adaptation
+au changement climatique.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La gouvernance du syndicat a été rénovée depuis 2020 via une refonte du bureau
+syndical ainsi que la création de nouvelles réunions de coordination avec les communes
+adhérentes.
+        Si, compte tenu de sa taille, le syndicat ne dispose pas d’une gouvernance dédiée à la
+transition écologique, il met cependant en œuvre des actions concrètes en la matière.
+Conformément à la règlementation applicable, il a par ailleurs élaboré pour la première fois
+« l’annexe verte » à l’occasion de la production de son compte administratif 2024.
+
+
+
+
+22
+     Article 191 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024.
+
+
+
+
+                                                       11
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+2 UNE OFFRE DE SERVICES INFORMATIQUES À ÉLARGIR
+  ET À MIEUX PILOTER
+
+
+2.1 Une offre de service mutualisée à élargir
+
+              Les différentes modalités d’exploitation d’une « solution métier »
+        Dans le paysage informatique contemporain, les solutions proposées par les éditeurs peuvent
+être fournies en mode « sur site » (ou « on premise » en anglais) et en mode « logiciel en tant que
+service » (ou « software as a service » - « SaaS » en anglais).
+         Dans le premier cas, la solution informatique est installée et hébergée localement sur les serveurs
+de l'entité tandis que, dans le second, elle est hébergée chez un fournisseur de service, l’entité payant
+alors une sorte de loyer pour l’exploiter. Aussi, si les « logiciels en tant que service » offrent une certaine
+flexibilité d’exploitation à leurs usagers, avec la possibilité de migrer plus rapidement d’une solution
+vers une autre, ils se révèlent traditionnellement plus chers à terme que l’approche « sur site » via un
+hébergement en propre et l’achat de licences.
+        L’intérêt d’un syndicat informatique pour ses adhérents étant fonction de sa capacité à
+mutualiser des prestations techniques onéreuses ou complexes, permettant ainsi une répartition optimale
+de leur coût, une gestion « sur site » des solutions métier paraît ainsi préférable.
+        Le syndicat propose en 2025 à ses adhérents un portefeuille applicatif comprenant
+28 solutions métiers couvrant l’essentiel des services publics communaux, un service d’éditique
+(factures, bulletins de paie et documents électoraux) ainsi que des prestations
+d’accompagnement (conseil, assistance à maîtrise d’ouvrage) et de formation.
+        Il propose par ailleurs à ses adhérents une infrastructure d’hébergement sécurisée ainsi
+qu’un réseau qu’il administre intégralement. Les communes et les sites d’hébergement du
+syndicat sont reliés par une boucle en fibre optique noire permettant la fourniture d’un accès
+internet mutualisé à très haut débit23. En outre, il acquiert et déploie le matériel réseau des
+adhérents au sein de leurs locaux.
+        Si les investissements initiaux sont comparativement plus importants que dans le cadre
+d’un hébergement externalisé auprès d’un prestataire, le syndicat estime à environ 25 % les
+gains de fonctionnement réalisés sur longue période via une gestion mutualisée de ses réseau et
+infrastructure numériques par rapport à la formule précitée. Il considère également que cette
+stratégie permet des gains de temps similaires en matière d’administration et de maintenance
+de ces matériels.
+       Le parc applicatif du syndicat est globalement géré en mode « sur site », ce qui favorise
+la mutualisation des ressources informatiques et permet des économies d’échelle pour les
+adhérents. En effet, sur 28 solutions métiers, seulement 6 sont gérées en mode « logiciel en tant
+que service », soit 21 % du parc applicatif.
+
+
+
+
+23
+  La bande passante permise par le réseau en fibre optique noire du syndicat s’élève à 1 gigabit par seconde,
+soit environ 10 fois plus que dans le cadre d’un accès internet domestique traditionnel.
+
+
+
+
+                                                     12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Les formations sont dispensées par les agents du syndicat. Lorsque les sujets sont
+particulièrement techniques, des prestataires, émanant le plus souvent des éditeurs concernés,
+sont mobilisés le cas échéant. Le syndicat, qui dispose à cet effet de deux salles d’une capacité
+de dix personnes chacune, distingue les formations « ouvertes », où tous les agents
+des communes adhérentes peuvent s’inscrire, des formations « fermées » ou « dédiées »,
+lesquelles sont réservées à une commune adhérente.
+       Le syndicat a modifié son offre de formation à compter de 2021 pour tenter de mieux
+répondre aux besoins des adhérents. Alors qu’il programmait historiquement des formations
+lorsque des besoins lui étaient remontés par les adhérents, il propose depuis 2023
+des formations de prise en main des logiciels métiers sur une demie journée ainsi que
+des prestations d’accompagnement.
+        Ces nouvelles formations permettent une prise en charge plus précoce des agents des
+communes adhérentes, là où ceux-ci étaient traditionnellement formés aux outils métiers par
+leurs collègues et sollicitaient plus tardivement des formations plus avancées. Ces formations
+favorisent une bonne appropriation des outils dès la prise de poste et évitent le développement
+de mauvais usages.
+        Conçues sur mesure pour le traitement de situations professionnelles réelles,
+les prestations d’accompagnement visent une prise en main contextualisée des différents
+logiciels, notamment à l’occasion de certaines étapes de gestion (préparation budgétaire par
+exemple). À cette occasion, les formateurs du syndicat se rendent généralement sur place auprès
+des agents des communes adhérentes concernées.
+       Enfin, l’offre de service du syndicat permet la mutualisation d’une infrastructure
+informatique sécurisée. Cependant, des prestations techniques et coûteuses comme celles de
+délégué à la protection des données ou de responsable de la sécurité des systèmes d’information
+(RSSI), déjà assurées par le syndicat pour son propre compte, ne sont pas mutualisées avec
+les adhérents. À cet égard, la commune de Villeneuve-le-Roi paye par exemple, en sus de
+sa contribution au syndicat, le même prestataire que ce dernier en matière de protection
+des données personnelles.
+       Au regard des ressources informatiques internes limitées des communes adhérentes24,
+et compte tenu du coût des prestations considérées, la mutualisation de ces pans d’activité
+apparaît de nature à générer des gains de productivité autant que des économies d’échelle.
+Le syndicat a indiqué, dans sa réponse aux observations provisoires de la chambre, qu’il
+envisageait de proposer aux communes adhérentes une mutualisation de la fonction de délégué
+à la protection des données et, dans le cadre de la préparation du budget 2027, les services
+mutualisés d’un responsable de la sécurité des systèmes d’informations (RSSI).
+       Aussi, dans l’attente d’une mise en œuvre concrète de ces chantiers, la chambre
+maintient la recommandation de performance qui suit.
+
+
+Recommandation performance n°1 : Mutualiser la politique de sécurité des systèmes
+d’information et de protection des données personnelles du syndicat avec ses adhérents.
+
+
+
+24
+  Selon un questionnaire de satisfaction rempli par les communes adhérentes (cf. partie 2.2), celles-ci disposent
+en interne de 5,8 agents dédiés à l’informatique en moyenne et 5,2 agents hors alternants.
+
+
+
+
+                                                      13
+         SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+2.2 Une satisfaction des adhérents contrastée
+
+
+2.2.1 Une gouvernance et des formations moins convaincantes auprès des adhérents
+      que l’offre de services informatiques
+
+                                                Précisions méthodologiques
+         Pour connaître la satisfaction des adhérents et membres conventionnés du syndicat, la chambre
+leur a adressé une enquête de satisfaction en septembre 2025. Déclarative, celle-ci a porté sur
+une quinzaine de questions relatives aux coûts informatiques de ces collectivités et, notée sur une échelle
+de 1 à 10, 10 correspondant au niveau le plus élevé, à leur satisfaction concernant l’offre de service et
+le fonctionnement du syndicat. Tous les adhérents et membres conventionnés du syndicat ont répondu
+à cette enquête.
+       L’enquête réalisée par la chambre auprès de l’ensemble des adhérents et membres
+conventionnés du syndicat révèle un niveau de satisfaction modéré pour l’ensemble
+des adhérents, avec une satisfaction moyenne de 6,7/10, et plutôt élevé pour les membres
+conventionnés, avec une satisfaction moyenne de 8,1/10.
+
+
+                                  Tableau n° 1 : Niveau de satisfaction (noté sur 10)
+
+                                                                                                      Moyenne des
+                                                                                        Moyenne des
+ Questions                                                                                            membres
+                                                                                        adhérents
+                                                                                                      conventionnés
+ a. Les solutions informatiques proposées (logiciels, progiciels) ?                     6,8           7,8
+ b. Les formations dispensées ?                                                         6,2           8,0
+ c. L’accompagnement technique (assistance technique notamment) proposé ?               7,4           8,6
+ d. Le matériel informatique mis à disposition ?                                        8,6           8,3
+ e. Les autres prestations proposées par le syndicat le cas échéant ?                   7,0           8,0
+ Moyenne de satisfaction informatique                                                   7,2           8,1
+ f. Les orientations stratégiques du syndicat (offre de service, modèle économique) ?   6,0           7,8
+ g. Les modalités de gouvernance du syndicat ?                                          6,2           7,7
+ h. Le niveau d’information fourni par le syndicat concernant son fonctionnement ?      6,4           8,0
+ i. Le niveau d’information fourni par le syndicat concernant son offre de service ?    6,2           8,0
+ j. Le coût pour votre collectivité des prestations mises en œuvre par le syndicat ?    6,0           8,4
+ Moyenne de satisfaction sur le niveau d'information, la gouvernance et la
+                                                                                        6,2           8,0
+ stratégie
+ Satisfaction globale                                                                   6,7           8,1
+
+Source : questionnaire de satisfaction adressé par la chambre aux adhérents et membres conventionnés en
+septembre 2025
+
+
+
+
+                                                                  14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Dans le détail, à l’exception des formations (6,2/10), les prestations informatiques
+paraissent plus satisfaisantes pour les adhérents (7,2/10) que le niveau d’information,
+la gouvernance et la stratégie (6,2/10), la question du coût et des orientations stratégiques du
+syndicat ressortant en net retrait (6,0/10). Pour les membres conventionnés, les tarifs sont au
+contraire perçus comme très satisfaisants (8,4/10), à l’instar de l’ensemble des prestations
+informatiques fournies (8,1/10).
+        Au regard de ces résultats, le syndicat a indiqué que sa stratégie informatique a pu
+générer des mécontentements car les communes adhérentes ne recourent pas à toutes
+les solutions applicatives proposées alors qu’elles en supportent le coût (cf. partie 5). À titre
+d’exemple, le logiciel relatif aux services techniques n’est pas utilisé par la commune de
+Choisy-le-Roi. Ce non-recours par certaines communes adhérentes à l’intégralité des solutions
+applicatives mutualisées proposées par le syndicat ne concerne que des solutions secondaires,
+les applications principales, soit celles relatives aux finances, aux ressources humaines et
+à l’enfance, étant intégralement utilisées par les adhérents. Pour autant, le fait que certains
+adhérents n’utilisent pas une partie des applications mutualisées tout en contribuant à
+les financer peut constituer une source de difficultés.
+        De la même manière, le syndicat indique que ses formations ont pu être critiquées en
+raison d’une offre parfois insuffisante au regard des besoins exprimés, de délais de mise en
+œuvre jugés parfois trop longs par les adhérents, notamment en cas de recours à un éditeur,
+ainsi que d’une méconnaissance des différentes formules proposées. À cet égard, la prise en
+main du logiciel de gestion des ressources humaines, laquelle a nécessité un appui important de
+l’éditeur25, a par exemple pu générer de l’insatisfaction lors de son déploiement en 2020-2021.
+        En réponse à ces critiques, le syndicat indique s’être engagé dans une logique
+d’internalisation des compétences pour recourir de moins en moins à des prestataires externes.
+Il indique par ailleurs avoir élargi son offre de formation (cf. partie 2.1) et revu leurs modalités
+de pilotage.
+        À ce titre, un catalogue a été élaboré en 2024 et enrichi depuis. Un outil de suivi, mis en
+place début 2025, permet désormais de retracer les demandes de formation. Si, fin 2025,
+ce logiciel n’est utilisé que par le pôle administratif du syndicat, ce dernier souhaite le rendre
+également accessible aux référents « formation » des services de gestion des ressources
+humaines des communes adhérentes à partir de septembre 2026, afin de permettre à celles-ci
+de valider voire saisir directement les demandes de formation de leurs agents dans l’outil.
+En effet, lorsqu’il est saisi d’une demande de formation par un agent des communes adhérentes,
+le syndicat informe ces dernières par courriel mais ne demande pas de validation formelle de
+la part de celles-ci.
+         Le syndicat a développé parallèlement une procédure de gestion des formations en 2024
+car, historiquement, les agents des communes adhérentes avaient pris l’habitude de contacter
+directement des techniciens du syndicat, ce qui empêchait la centralisation des demandes.
+Les demandes de formation s’effectuent ainsi depuis 2025 via un formulaire et une adresse
+générique dédiés. Les accompagnements effectués ne sont toutefois pas retracés dans l’outil de
+suivi, le syndicat ayant indiqué réfléchir à moyen terme à la mise en place d’un suivi plus global.
+
+
+
+
+25
+  Selon le syndicat, les délais d’attente auprès des éditeurs pour organiser des formations peuvent parfois atteindre
+six mois.
+
+
+
+
+                                                        15
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Si des chantiers ont été mis en œuvre par le syndicat pour améliorer le pilotage de son
+offre de formation, celui-ci doit encore être consolidé. Alors qu’une fiabilisation du processus
+de validation des demandes de formation, en lien avec les communes adhérentes, interviendrait
+en 2026, un suivi plus global des prestations dispensées, incluant notamment
+les accompagnements réalisés, doit encore être mis en œuvre. En effet, ces derniers ne font pas
+l’objet d’un suivi systématique.
+       Aussi, la chambre invite le syndicat à communiquer davantage auprès des adhérents sur
+son offre de services. En outre, le syndicat ayant indiqué qu’il engagera les différents travaux
+précédemment mentionnés au second semestre 2026, notamment à la faveur de l’arrivée en
+mai 2026 d’une nouvelle responsable du pôle applicatif en charge de ces sujets, la chambre
+maintient la recommandation de performance qui suit.
+
+
+Recommandation performance n°2 : Assurer le suivi des prestations effectuées en
+matière de formation.
+
+
+2.2.2 Une assistance technique à mieux piloter et à renforcer
+
+        Le syndicat a revu ses modalités d’assistance informatique depuis 2019. Alors que
+les techniciens du syndicat étaient initialement contactés directement par téléphone ou par
+courriel par les agents des communes adhérentes ou membres conventionnés, ce qui générait
+des difficultés de traçabilité de l’activité, il a déployé en juin 2020 un outil de suivi avec
+une adresse générique de saisine générant automatiquement des « tickets » informatiques.
+D’abord réservé aux agents du syndicat, cet outil a été rendu accessible fin 2020 aux communes
+adhérentes, permettant une saisine directe et traçable des techniciens informatiques du syndicat.
+       Le syndicat a par ailleurs créé une cellule de support dédiée en juin 2022, laquelle
+compte trois agents depuis septembre 2022, soit 12 % du total des effectifs fin 2025.
+Cette cellule est notamment chargée de caractériser les tickets ouverts puis de les flécher vers
+les techniciens compétents voire même de les résoudre directement en cas d’intervention
+basique, dite de « premier niveau »26.
+        Parce que les tickets générés n’étaient pas caractérisés à l’époque, nécessitant à chaque
+saisine un travail d’analyse et de fléchage supplémentaire par les agents du syndicat, celui-ci
+a évolué progressivement vers un nouvel outil à compter de 2021. Ce dernier a permis
+une qualification obligatoire des demandes d’assistance par le demandeur à travers
+un formulaire et, par suite, un suivi plus fin de l’assistance technique fournie.
+
+
+
+
+26
+   Lorsque les techniciens, qui constituent le « deuxième niveau » d’intervention, ne sont pas en mesure de traiter
+la demande, une « escalade » est possible vers les éditeurs, soit une intervention de « troisième niveau ».
+
+
+
+
+                                                       16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Par la suite, le syndicat a généralisé progressivement cet outil auprès de ses adhérents
+pour le suivi de leur demandes informatiques internes. Si les communes de Choisy-le-Roi, Orly
+et Valenton ont intégré le dispositif entre 2022 et 2024, la commune de Villeneuve-le-Roi ne
+l’a rejoint qu’en 2025. La commune de Bonneuil-sur-Marne a quant à elle fait le choix de
+conserver en parallèle son propre outil de gestion des tickets pour adresser des demandes à
+son service informatique27.
+        En raison des données transmises par le syndicat, qui se limitent à des totaux annuels,
+la chambre n’a pas été en mesure d’identifier une saisonnalité particulière des demandes
+d’assistance (clôture d’exercice ou préparation budgétaire par exemple). Par ailleurs, dans
+un contexte de déploiement et d’acculturation à l’outil de suivi, la montée en charge constatée
+entre 2020 et 2022 doit être considérée avec prudence.
+       Selon les données transmises, l’activité d’assistance n’a cessé de monter en charge,
+d’abord rapidement entre 2020 et 2022, avec environ un triplement des tickets ouverts dans un
+contexte de déploiement de l’outil de suivi (+ 80 % de croissance annuelle moyenne), puis plus
+modérément entre 2022 et 2024 (+ 4 % de croissance annuelle moyenne), avant de croître à
+nouveau plus fortement entre 2024 et 2025 (+ 16 % de croissance).
+
+
+     Graphique n° 1 : Tickets informatiques ouverts par les communes adhérentes à destination du
+                       syndicat (tickets ouverts par mois en moyenne annuelle)28
+
+
+
+                                                                  253
+
+
+                                               212      218        44
+                                     191                                          Villeneuve-le-Roi
+                                               34        35
+                                     26                            54             Valenton
+                                                         36
+                                               42                                 Orly
+                                     38
+                           104                                                    Choisy-le-Roi
+                                               44        60        69
+                                     40                                           Bonneuil-sur-Marne
+                            15
+                            21                                                    TOTAL
+                  52                           50
+                            22       55                  56        47
+                   9
+                  19        31
+                   4                 33        42                  38
+                  10                                     30
+                  10        17
+                 2020      2021     2022      2023      2024     2025
+
+Lecture : en 2020, 52 tickets ont été ouverts par mois en moyenne à destination du syndicat, dont 9 par la commune
+de Villeneuve-le-Roi, 19 par celle de Valenton, 4 par celle d’Orly, 10 par celle de Choisy-le-Roi et 10 par celle de
+Bonneuil-sur-Marne.
+Source : syndicat
+
+
+
+
+27
+   La commune de Bonneuil-sur-Marne utilise un outil pour effectuer des demandes d’assistance au syndicat et
+un autre outil pour ses demandes informatiques internes.
+28
+   Les données retracées ici ne tiennent pas compte des tickets ouverts par les communes adhérentes ou le syndicat
+pour leur compte propre.
+
+
+
+
+                                                        17
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Les demandes d’assistance technique portent essentiellement sur les logiciels de gestion
+des ressources humaines (25 % des tickets traités sur la période 2020-2025), de l’enfance (22 %
+des tickets traités sur la période 2020-2025) et de gestion financière (19 % des tickets traités
+sur la période 2020-2025), lesquels totalisent 65 % des tickets traités sur la période 2020-2025.
+        Le syndicat a par ailleurs appliqué progressivement les normes « ITIL »29 depuis 2020,
+qui constituent une référence en matière d’assistance informatique, en distinguant, parmi
+les tickets informatiques ouverts, les « incidents » des « demandes » informatiques30, et en
+évaluant leur criticité. Il applique toutefois une version simplifiée de ce référentiel dans le but
+de favoriser son appropriation par ses agents, les critères d’impact et de priorité étant
+notamment traités de manière plus schématique que dans les recommandations du référentiel31.
+        À cet égard, le syndicat a notamment fait le choix de ne pas suspendre les délais de prise
+en charge et de traitement en cas de demande de précision ou « d’escalade » vers un éditeur,
+contrairement aux recommandations précitées.
+        Dans ce contexte, la chambre invite le syndicat à affiner les modalités de suivi de ses
+tickets informatiques en termes d’impact et de criticité, et à permettre une décomposition des
+temps de résolution entre délais incombant à ses équipes (premier et deuxième niveaux
+d’intervention) et délais induits par d’éventuelles escalades vers un éditeur (troisième niveau
+d’intervention) ou demandes de précisions auprès de l’auteur du ticket.
+         Depuis 2025, le syndicat mesure par ailleurs d’éventuels dépassement de délais
+maximums qu’il s’impose dans la prise en charge ou la résolution de tickets informatiques qui
+lui sont adressés, ces délais maximums s’étendant de 4 heures à 48 heures pour les cas de figure
+traités32.
+
+     Tableau n° 2 : Délais maximums de prise en charge et de résolution par catégorie de tickets
+
+                                                             Délai de prise en       Délai de résolution
+        Catégorie de "ticket"
+                                                             charge maximal               maximal
+        Demande de priorité et impact « moyen »           48 heures                  Une semaine
+        Incident de priorité et impact « moyen »          24 heures                  48 heures
+        Incident de priorité et impact « haut »           4 heures                   24 heures
+
+Source : syndicat
+
+
+
+
+29
+   La bibliothèque pour l’infrastructure des technologies de l’information (ou « information technology
+infrastructure library » (ITIL) en anglais) consiste en un guide de bonnes pratiques dans le domaine de la gestion
+et la fourniture de services informatiques.
+30
+   Les normes « ITIL » définissent un « incident » comme une interruption non prévue d'un service informatique
+ou une réduction de la qualité de service tandis qu’une « demande » émane d’un utilisateur en vue de la fourniture
+d’un service.
+31
+   Le syndicat applique trois niveaux de priorité (moyenne, haute et majeure) et deux niveaux d’impact (moyen et
+haut) contre cinq niveaux recommandés respectivement par les normes « ITIL ».
+32
+   Pour des raisons de simplification, les délais de traitement paramétrés dans l’outil ne concernent que certaines
+catégories de tickets.
+
+
+
+
+                                                       18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Selon les données relatives à l’année 2025 transmises, le syndicat dépasse les délais
+maximums des prises en charge, à hauteur de 8 % du nombre des demandes qui lui sont
+adressées et à hauteur de 12 % s’agissant de leurs résolutions. En ce qui concerne les incidents
+qui lui sont rapportés, 10 % de leurs prises en charge et 19 % de leurs résolutions se situent hors
+délai. Dans le détail, le pôle réseau se caractérise par des dépassements beaucoup plus marqués
+des délais de prise en charge et de résolution, avec respectivement 8 % et 20 % de dépassement
+pour les demandes et respectivement 6 % et 27 % de dépassement pour les incidents.
+Le syndicat n’a pas précisé les causes de ces dépassements.
+
+      Tableau n° 3 : Dépassements des délais de traitement des tickets ventilés par pôles en 2025
+                                                   Applications   Système   Réseau      Total
+      Demandes                                        2 480         378      250        3 108
+      Dont délai de prise en charge dépassé en %       9%           7%       8%          8%
+      Dont délai de résolution dépassé en %           11%          10%       20%         12%
+      Incidents                                        364          161      66          591
+      Dont délai de prise en charge dépassé en %      11%           8%       6%          10%
+      Dont délai de résolution dépassé en %           19%          16%       27%         19%
+
+Source : syndicat
+
+        Le syndicat a indiqué mettre en œuvre, au plus tard d’ici fin 2026, un plan d’action
+permettant d’améliorer ses modalités d’assistance technique. Ce plan reposerait sur un
+diagnostic des causes de dépassement des délais de prise en charge et d’intervention, une
+amélioration des processus d’escalade vers les éditeurs ainsi que sur une nouvelle matrice de
+priorisation.
+       Au regard des éléments qui précèdent, et dans l’attente de la mise en œuvre effective
+d’une telle réforme, la chambre maintient la recommandation de performance qui suit.
+
+
+Recommandation performance n°3 : Identifier les causes de dépassement des délais
+d’intervention informatique et revoir les modalités d’assistance technique afin de réduire
+ces délais.
+
+
+
+
+                                                        19
+       SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        L’offre de service mutualisée du syndicat permet globalement à ses adhérents d’accéder
+à une infrastructure informatique et un réseau très haut débit sécurisés, un portefeuille
+applicatif couvrant l’essentiel des services publics communaux ainsi qu’à des prestations
+d’accompagnement et de formation. Si le parc applicatif est géré en mode « sur site » à 79 %,
+ce qui favorise les économies d’échelle, le syndicat gagnerait cependant à mutualiser au profit
+de ses adhérents des prestations techniques et coûteuses comme celles de délégué à
+la protection des données ou de responsable de la sécurité des systèmes d’information (RSSI),
+qu’il assure déjà pour son propre compte.
+        Le syndicat a mis en œuvre des chantiers pour améliorer le pilotage de son offre de
+formation et a indiqué à cet égard qu’une rénovation de son processus de demande de
+formation est prévue au second semestre 2026. Il doit néanmoins assurer un suivi global de
+toutes les prestations effectuées en la matière, incluant notamment les accompagnements
+réalisés auprès des adhérents.
+        Malgré le déploiement d’un outil dédié à l’assistance informatique à partir de 2020,
+le syndicat gagnerait à affiner davantage les modalités de suivi de ses interventions au profit
+de ses adhérents et doit par ailleurs revoir les modalités de cette assistance technique afin de
+réduire ses délais d’intervention.
+
+
+
+
+3 UNE GESTION DES RESSOURCES HUMAINES
+  EXTERNALISÉE ET DES EFFECTIFS RESTRUCTURÉS
+
+
+3.1 Une gestion externalisée des ressources humaines du syndicat
+
+       Le syndicat a fait le choix d’externaliser la gestion de ses ressources humaines, d’abord
+en s’appuyant sur la commune de Choisy-le-Roi33 puis, à compter du 1er janvier 2021, sur celle
+de Villeneuve-le-Roi. Cet appui porte sur la gestion de la paie, du recrutement et de la carrière
+des agents ainsi que, le cas échéant, sur du conseil juridique.
+
+
+
+
+33
+  Si ni le syndicat ni la commune de Choisy-le-Roi n’ont pu indiquer précisément de quand date cette
+externalisation, la chambre comprend qu’elle est au moins antérieure à 2014.
+
+
+
+
+                                                20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        L’appui fourni par la commune de Choisy-le-Roi ne reposait sur aucune convention de
+mise à disposition, ce qui avait été relevé par la chambre à l’occasion d’un contrôle de
+la commune34. Le syndicat comme la commune de Choisy-le-Roi n’ont fourni que peu
+d’éléments d’explication concernant les motifs, la durée et les modalités de ce soutien
+technique. Ils n’ont produit que des éléments financiers relatifs à la rémunération de la directrice
+générale adjointe des ressources humaines et de l’innovation de l’époque de la commune de
+Choisy-le-Roi comme secrétaire administrative du syndicat35. Les éléments transmis sont
+insuffisants, le syndicat ayant évoqué, en sus de la directrice générale adjointe précitée,
+la contribution régulière de quatre à cinq agents de la direction des ressources humaines de
+la commune36.
+        Le syndicat a par ailleurs précisé que cette externalisation de la gestion de ses ressources
+humaines avec la commune de Choisy-le-Roi ne donnait pas entière satisfaction, des actes
+basiques de gestion de carrière (passages d’échelons notamment) n’ayant pas été effectués ou
+avec retard. À cet égard, l’ancien président du syndicat a évoqué des difficultés relationnelles
+persistantes entre le directeur général du syndicat de l’époque et la directrice générale adjointe
+précitée.
+        Par la suite, le syndicat a conclu une première convention de mise à disposition avec
+la commune de Villeneuve-le-Roi en décembre 202037. Celle-ci prévoyant une rémunération
+directe des agents concernés38, elle a été régularisée à la faveur d’un contrôle de la chambre
+portant sur la commune39. Aussi, une nouvelle convention, approuvée en décembre 202340
+prévoit une rémunération de la commune, et non plus des agents partiellement mis à disposition,
+au 1er janvier 2024.
+        Cette convention, qui prévoit le versement par le syndicat de 900 euros par mois à la
+commune, concerne le service des ressources humaines de la commune de Villeneuve-le-Roi
+et porte sur les missions suivantes : « établissement et processus des paies, conseils et réponses
+à des questions d’ordre juridique en lien avec les ressources humaines, gestion administrative
+du recrutement et des carrières avec accompagnement social (retraite), saisie et gestion des
+congés maladie (réception et saisie des arrêts maladie, calcul des droits, saisine des instances
+le cas échéant) » et, enfin, « établissement des dossiers de retraite ». Le forfait mensuel à
+acquitter par le syndicat a été déterminé par la commune de Villeneuve-le-Roi sur la base du
+coût des agents concernés au prorata du temps estimé pour accomplir ces différentes tâches.
+
+
+
+
+34
+   Chambre régionale des comptes d’Île-de-France, Commune de Choisy-le-Roi (94) - Exercices 2014 et suivants,
+2021. Voir notamment partie 4.5.
+35
+   Il s’agissait de 578,26 € nets par mois versés jusqu’en décembre 2020.
+36
+   Tandis qu’aucun élément de rémunération relatif à ces agents n’a été communiqué à la chambre, il paraît peu
+probable que la directrice générale adjointe précitée ait géré seule les ressources humaines du syndicat. Dès lors,
+il paraît étrange qu’aucun autre élément de paie n’ait été transmis en dehors de ceux afférents à cette directrice.
+37
+   Délibération du 17 décembre 2020.
+38
+   La convention prévoyait initialement le versement d’une indemnité globale de 10 800 euros nets répartie entre
+les agents de la commune de Villeneuve-le-Roi mis partiellement à disposition.
+39
+   Chambre régionale des comptes d’Île-de-France, Commune de Villeneuve-le-Roi (94) - Exercices 2017 et
+suivants, 2024. Voir partie 4.4.7.
+40
+   Délibération DEL2023/002 du 21 décembre 2023.
+
+
+
+
+                                                       21
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+       En pratique, les agents de la commune de Villeneuve-le-Roi partiellement mis à
+disposition saisissent les données nécessaires dans le logiciel de gestion des ressources
+humaines du syndicat via un accès spécifique. La commune conserve par ailleurs les dossiers
+en format papier des agents du syndicat sans que cela ne soit explicitement prévu par
+la convention actuellement en vigueur.
+        Cette convention de mise à disposition permet au syndicat de remédier aux difficultés
+de gestion initialement rencontrées en matière de ressources humaines tout en évitant
+le recrutement d’agents supplémentaires. La chambre invite toutefois le syndicat à préciser dans
+la prochaine convention que la commune de Villeneuve-le-Roi assure la conservation
+des dossiers en format papier de ses agents. Celui-ci s’est engagé à modifier en conséquence
+cette convention à l’occasion de son renouvellement, soit pour le 1er janvier 2027.
+
+
+
+3.2 Le pilotage des ressources humaines
+
+3.2.1 Des effectifs restructurés à partir de 2021
+
+        Selon les données du syndicat, ses effectifs, mesurés en effectifs physiques, ont
+progressé de 19 % entre 2019 et 2025, avec une relative stabilité du nombre d’agents titulaires
+sur la période (12 agents en 2025) et une hausse du nombre d’agents contractuels (+ 4 agents).
+
+                     Tableau n° 4 : Évolution des effectifs physiques du syndicat
+
+                                 2019      2020        2021     2022      2023      2024   2025
+ Flux entrants                     3         3          4         5         3        3      2
+ Dont titulaires                   1         1          2         1         1        1      2
+ Dont contractuels                 2         2          2         4         2        2      0
+ Flux sortants                     1         1          4         5         3        2      1
+ Dont titulaires                   1         1          1         3         2        0      1
+ Dont contractuels                 0         0          3         2         1        2      0
+ Effectifs au 31 décembre         21         23         23       23        23        24     25
+ Dont titulaires                  12         12         13       11        10        11     12
+ Dont contractuels                 9         11         10       12        13        13     13
+
+Source : syndicat
+
+
+        Certaines données de la période 2019-2020 sont toutefois manquantes car, lors de
+la migration informatique vers le nouveau logiciel de gestion des ressources humaines du
+syndicat, des informations relatives à la masse salariale ont été perdues, seul l’historique des
+bulletins de paie ayant été conservé. L’agrégation de données relatives aux ressources humaines
+datant d’avant 2021 nécessite une consolidation manuelle par bulletin de paie.
+
+
+
+
+                                                  22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Le syndicat a connu un taux de rotation41 de son personnel de 12 % en moyenne entre
+2019 et 2025, soit un niveau supérieur à celui enregistré au sein de la fonction publique
+territoriale dans son ensemble (10,1 % en 2023)42. Les effectifs du syndicat ont ensuite connu
+une relative stabilisation après 2022, avec une baisse continue du taux de rotation. Après avoir
+culminé à 22 % sur la période, ce taux recule ainsi jusqu’à 6 % en 2025.
+
+
+                               Graphique n° 2 : Taux de rotation du syndicat
+
+                                                       22%
+
+                                           17%
+
+                                                                    13%
+                                                                                10%
+                  10%          9%
+                                                                                             6%
+
+
+
+
+                  2019        2020         2021        2022        2023         2024        2025
+
+Source : syndicat, calculs CRC
+
+
+        Cet écart s’explique notamment par une prévalence plus marquée des agents
+contractuels (50 % des effectifs en moyenne), dont le taux de rotation, traditionnellement plus
+important43, est plus élevé sur la période, s’élevant à 15 % contre 11 % pour les agents titulaires.
+Il s’explique également par des départs ponctuels liés au changement de présidence ainsi qu’à
+la réorganisation structurelle qui s’en est suivie (voir infra).
+        L’analyse des fiches de paie du syndicat indique que les effectifs rémunérés ont d’abord
+connu une hausse entre 2019 et 2020, passant de 24,1 équivalents temps plein travaillés44
+(ETPT) en 2019 à 26,2 en 2020, avant de refluer progressivement à 21,9 ETPT en 2022. Ils ont
+cru légèrement depuis, atteignant 23,5 ETPT en 2024 et ont très légèrement reculé en 2025,
+à 23,4 ETPT. Ces effectifs se caractérisent par ailleurs depuis 2020 par une hausse des agents
+de catégorie B (+ 2,8 ETPT entre 2020 et 2025) et une baisse de ceux relevant de la catégorie A
+(- 6,0 EPTP entre 2020 et 2025).
+
+
+
+
+41
+   Calculé comme la moyenne des départs et arrivées rapportée à l’effectif présent en début de période, le taux de
+rotation du personnel représente la part de renouvellement de l’effectif d’une entité sur une période donnée.
+42
+   Rapport annuel sur l’état de la fonction publique 2025 publié par la direction générale de l’administration et de
+la fonction publique (DGAFP), octobre 2025.
+43
+   Selon le rapport précité, le taux de rotation moyen des agents contractuels est de 27,6 % en 2023 au sein de
+la fonction publique territoriale contre 3,5 % pour les agents titulaires.
+44
+   L’équivalent temps plein travaillé (ETPT) mesure les effectifs physiques en les corrigeant du temps (congés et
+absences) et de la quotité (temps partiel éventuel) de travail effectués.
+
+
+
+
+                                                        23
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+             Graphique n° 3 : Évolution des effectifs du syndicat par catégorie (en ETPT)
+
+
+                              26,2
+                  24,1                     24,3                                  23,5
+                               2,4                              22,9                    23,4
+                                                      21,9
+                   2,4                     2,2
+                                                                2,9              2,4    2,8
+                               6,5                    1,5
+                                           5,7
+                   8,6
+                                                      7,7       7,3              9,3    9,3
+
+
+
+                              17,3         16,4
+                  13,1                                12,6      12,8             11,8   11,3
+
+
+
+                  2019        2020         2021       2022      2023         2024       2025
+
+                                       A          B         C   Effectif total
+
+
+Source : fiches de paie du syndicat
+
+
+        Le syndicat explique ces variations par un travail de restructuration opéré à partir du
+second semestre 2020. Ayant constaté des effectifs surabondants au sein du pôle « applicatifs »,
+en raison notamment de la constitution de binômes d’agents sur chaque application proposée,
+y compris des applications de faible complexité45, et, parallèlement, un pôle « système » en
+difficulté par manque de moyens (voir organigramme du syndicat en annexe 2), la nouvelle
+présidence a souhaité rompre avec cette approche silotée en introduisant plus de polyvalence
+au sein des équipes.
+       À cet effet, une approche graduelle a été mise en œuvre à partir de 2021 avec différents
+niveaux de prise en charge : un premier niveau opéré par des techniciens (agents de
+catégorie B), un deuxième niveau opéré par des responsables d’application (agents de
+catégorie A) et un troisième niveau opéré par des chefs de projet (agents de catégorie A
+experts). De la même manière, le pôle « système » a été réorganisé autour de quatre techniciens
+(agents de catégorie B) et deux ingénieurs administrateurs de système (agents de catégorie A
+experts).
+        L’ancien président du syndicat a expliqué avoir mis en place, jusqu’à la fin de
+son mandat en juillet 2020, une gestion du pôle « applicatifs » par binômes afin de garantir
+une continuité de service en cas d’absence d’un des agents du binôme. Il explique par ailleurs
+l’écart d’effectifs entre pôle « applicatifs » et pôle « réseau » par des besoins plus marqués
+au niveau de ce premier pôle.
+
+
+
+
+45
+  À titre d’exemple, il existait avant 2020 un doublonnage d’agents sur le système d’information géographique
+proposé par le syndicat, alors même que cette application présente de faibles enjeux de formation et de
+maintenance.
+
+
+
+
+                                                      24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       À ces effectifs internes doivent être ajoutés, les agents de la commune de Choisy-le-Roi
+jusqu’en 2020, dont le nombre n’a pu être précisé par le syndicat46, puis quatre agents de
+la commune de Villeneuve-le-Roi à compter du 1er janvier 2021, intervenant en matière de
+gestion des ressources humaines pour une partie de leur temps de travail (cf. partie 3.1)47.
+        Dans le cadre du dialogue de gestion effectué avec la direction des ressources humaines
+de la commune de Villeneuve-le-Roi, le syndicat met régulièrement à jour ses délibérations
+« emplois » et effectue des revues d’effectifs, notamment sur la base des entretiens
+professionnels, pour identifier d’éventuelles mobilités ou départ en retraite48. Trois à
+quatre réunions annuelles sont ainsi organisées entre le directeur général du syndicat et
+la directrice des ressources humaines de la commune de Villeneuve-le-Roi.
+        Afin de mettre en œuvre à moyen terme une démarche de gestion prévisionnelle des
+emplois, des effectifs et des compétences (GPEEC), le syndicat a indiqué déployer à
+horizon 2026 un outil de pilotage de la masse salariale proposé par le centre interdépartemental
+de gestion (CIG) de la petite couronne dans le cadre d’une convention49. Permettant à ce stade
+des restitutions dynamiques via des filtres interactifs à partir des données du logiciel de gestion
+des ressources humaines, cet outil devrait ainsi être amélioré courant 2026 pour permettre
+des projections d’effectifs et de masse salariale.
+       Le syndicat a précisé que cet outil est déjà déployé en interne ainsi que dans trois des
+cinq communes adhérentes, et est en cours de déploiement au sein des deux autres communes
+adhérentes, pour une mise en production en 2026.
+        Aussi, la chambre invite le syndicat à poursuivre ses efforts de déploiement de l’outil
+précité, afin de pouvoir s’engager à terme dans une véritable démarche de prévision financière
+de sa masse salariale et de GPEEC.
+
+
+3.2.2 Une masse salariale maîtrisée à compter de 2021
+
+        Selon les comptes de gestion du syndicat, la masse salariale globale a d’abord connu
+une forte hausse, progressant de + 11 % entre 2019 et 2020, avant de reculer de - 14 % entre
+2020 et 2022, pour repartir légèrement à la hausse depuis (+ 7 % en 2025 par rapport à 2022).
+Elle progresse de 0,4 % par an en moyenne entre 2019 et 2025, la hausse du nombre total
+d’agents, qui passent de 21 effectifs physiques à 25 entre 2019 et 2025, ayant été globalement
+compensée par une baisse des agents de catégorie A (de 13,1 ETPT en 2019 à 11,3 en 2025)
+sur la période.
+
+
+
+
+46
+   Selon le syndicat, il s’agirait de 4 ou 5 agents ainsi que de la directrice générale adjointe chargés des ressources
+humaines de la commune de Choisy-le-Roi.
+47
+   Le coût pour le syndicat de la mise à disposition d’agents de la commune de Villeneuve-le-Roi, établi par
+la commune au prorata de la quotité de travail concernée, est de 900 € par mois.
+48
+   Deux dispositifs de départ en retraite progressive ont ainsi été mis en place par le syndicat en 2025.
+49
+   Délibération DEL2025/023 du 3 décembre 2025.
+
+
+
+
+                                                         25
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+                               Tableau n° 5 : Évolution de la masse salariale
+
+                                                                                                                              % Var.
+                                                                                                                             annuelle
+      En €           2019        2020          2021             2022          2023            2024            2025
+                                                                                                                             moyenne
+                                                                                                                            2019-2025
+ Charges de
+                   1 521 648   1 696 057     1 561 257     1 463 648        1 526 246       1 559 117       1 560 292              0,4
+ personnel
+ Dont personnel
+ titulaire           535 244     558 014      513 971       497 386          447 675         446 631         495 792              - 1,3
+ (compte 6411)
+ Dont personnel
+ non titulaire       508 674     620 343      609 127       487 613          609 456         634 371         588 701               2,5
+ (compte 6413)
+
+Source : comptes de gestion du syndicat
+
+
+       Cette évolution s’explique d’abord par une hausse des effectifs physiques, avec
+deux agents supplémentaires en 2020, puis par la réorganisation globale des effectifs opérée à
+compter de 2021 (cf. partie 3.2.1).
+        En lien avec la direction des ressources humaines des communes de Choisy-le-Roi, pour
+la période 2019-2020, et Villeneuve-le-Roi, pour la période depuis 2021, le syndicat estime à
+0,16 M€ l’impact du « glissement-vieillesse-technicité50 » (GVT) entre 2019 et 2024, et à
+- 0,1 M€ celui de « l’effet noria51 » sur la même période52.
+
+
+                         Tableau n° 6 : Estimation du GVT et de « l’effet noria »
+
+                                     2019          2020            2021              2022            2023            2024
+     GVT (en %)                      0,13          0,47            0,39              0,30            0,39            1,03
+     Impact du GVT (en €)            7 930        30 942          21 512         16 484          22 901           60 228
+     « Effet noria » (en €)           NC              NC               NC        - 40 620        13 089          - 7 464
+
+NC : non communiqué par le syndicat
+Source : données du syndicat
+
+
+        Toutefois, le syndicat indique que, compte tenu de la technicité des emplois qu’il devra
+pourvoir à l’avenir, le remplacement à moyen terme de cinq agents ayant plus de 55 ans
+s’effectuera probablement à salaire constant en dépit d’un rajeunissement des équipes, étant
+donné la relative rareté des compétences informatiques recherchées et les difficultés de
+recrutement sur ce segment précis.
+
+
+50
+   Le GVT est calculé sur la base des agents présents deux années de suite (augmentation de la masse indiciaire
+globale par ETPT présent deux années de suite, ou sur toute la période de contrôle). Il reflète ainsi la hausse de
+la masse salariale induite par l’avancement de carrière des agents.
+51
+   « L’effet noria » se calcule sur la base des agents nouvellement recrutés par exercice, en comparant
+la rémunération brute avec celle des agents qui étaient sur le poste précédemment. Cet effet, traditionnellement
+négatif, reflète l’impact sur la masse salariale des arrivées et départs d’agents.
+52
+   Concernant « l’effet noria », aucune estimation n’a été transmise pour la période 2019-2021.
+
+
+
+
+                                                           26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le syndicat a par ailleurs estimé l’impact de certaines mesures nationales sur sa masse
+salariale. Les différentes hausses du point d’indice sont ainsi estimées à environ 0,03 M€
+d’impact en 2024 et le rehaussement de la prise en charge partielle par l’employeur public des
+transports en commun53 à environ 9 000 € sur la même année. En raison du profil de ses
+effectifs, avec notamment 51 % d’agents de catégorie A, l’impact de la garantie individuelle du
+pouvoir d'achat (GIPA) demeure résiduel, avec 22 723,76 € versés en 2023 selon le syndicat.
+
+
+
+3.3 Un régime indemnitaire récemment rénové
+
+         Le syndicat prévoit depuis 1974 une prime annuelle indexée sur l’inflation et versée
+automatiquement à ses agents54. Cette prime constitue un avantage collectivement acquis au
+sens de l’article 111 de la loi du 26 janvier 1984 portant statut de la fonction publique
+territoriale, et institué avant l’entrée en vigueur de cette loi55.
+        Le syndicat a mis en place le régime indemnitaire tenant compte des fonctions, des
+sujétions, de l'expertise et de l'engagement professionnel (Rifseep) aux cadres d’emplois
+éligibles à mesure de la publication de ses décrets d’application, soit en mars 2020 pour la filière
+administrative et la filière technique, avec effet sur les salaires de juillet 2020, puis en
+octobre 2020 pour les ingénieurs territoriaux, avec effet sur les salaires de novembre 202056.
+Avant l’instauration du Rifseep, le régime indemnitaire du syndicat reposait sur un ensemble
+de huit primes57. L’instauration de ce nouveau régime fait suite à un premier travail de cotation
+des postes par groupes de fonction effectué en 2020, un travail actualisé en 2024 pour tenir
+compte de l’évolution des différents postes et missions.
+         Si le complément indemnitaire annuel (CIA) est prévu depuis 2020, la nouvelle
+direction ne l’a appliqué que depuis la campagne d’entretien professionnel 2025, portant sur
+l’année 2024 pour un versement effectif en novembre 2025, en raison de critères jugés trop peu
+précis et objectifs. Ce complément a ainsi été revu à la faveur de la mise en place de l’abattement
+de l’indemnité de fonctions, de sujétions et d'expertise (IFSE) pour les jours d’absence
+excédents 20 jours par année civile58. Modifié une nouvelle fois en novembre 2024, le CIA
+repose désormais sur les critères suivants : l’atteinte des objectifs fixés, la manière de servir,
+la réalisation de formations au cours de l’année et le tutorat d’apprentis ou le remplacement
+d’un collègue absent sur une période prolongée59.
+
+
+
+
+53
+   Décret n° 2023-812 du 21 août 2023. La prise en charge par les employeurs publics est passée de 50 % à 75 %
+au 1er septembre 2023.
+54
+   Versée en deux fois aux mois de juin et de novembre, cette prime s’élève au total à 1 398 euros en 2025.
+55
+   Articles L. 714-4 et L. 714-11 du code général de la fonction publique (CGFP).
+56
+   Délibération du 5 mars 2020 et délibération du 1er octobre 2020.
+57
+   Il s’agissait de la prime de fonction des personnels affectés au traitement de l’information, la prime de fonction
+et de résultats (PFR), la prime de service et de rendement, l’indemnité d’exercice des missions des préfectures
+(IEMP), l’indemnité forfaitaire pour travaux supplémentaires, l’indemnité spécifique de service, l’indemnité
+d’administration et de technicité ainsi que l’indemnité de responsabilité des régisseurs d’avance et de recettes.
+58
+   Délibération n° 8 du 16 mars 2023.
+59
+   Délibération DEL2024/020 du 20 novembre 2024.
+
+
+
+
+                                                        27
+         SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Le coût du régime indemnitaire a suivi la même évolution que la masse salariale
+(cf. partie 3.2.2), enregistrant d’abord une forte hausse entre 2019 et 2020 (+ 23 %), puis
+reculant de - 15 % entre 2020 et 2022, avant de repartir à la hausse depuis (+ 10 % en 2025 par
+rapport à 2022).
+
+
+                         Tableau n° 7 : Coût du régime indemnitaire60 du syndicat (en €)
+
+ En €           2019              2020              2021              2022         2023           2024            2025
+ Régime
+                302 693,55        372 266,50        340 942,57        316 497,98   329 405,13     339 862,26      347 893,33
+ indemnitaire
+ Dont IFSE      -                 -                 311 167,55        289 440,43   299 636,74     307 906,55      310 235,38
+ Dont CIA       -                 -                 -                 -            -              -               4 850,00
+
+Source : syndicat
+
+
+       Enfin, comme le permet la règlementation applicable61, le syndicat a fait le choix de ne
+pas verser l’allocation forfaitaire de télétravail.
+
+
+
+3.4 Une hausse des agents contractuels
+
+       Représentant 43 % des effectifs du syndicat en 2019, les agents contractuels deviennent
+majoritaires au sein de la structure à partir de 2022 (52 %), leur nombre augmentant de
+quatre agents entre 2019 et 2025.
+
+
+          Graphique n° 4 : Évolution du nombre d’agents contractuels (en effectifs physiques)
+
+
+                                                                 24          25
+                            23        23       23        23
+                    21
+
+                            11        10                         13          13        Agents contractuels
+                    9                          12        13
+                                                                                       Agents titulaires
+
+                                      13                                               Effectifs au 31 décembre
+                    12      12                 11        10      11          12
+
+
+                2019       2020       2021   2022       2023     2024     2025
+
+Source : syndicat
+
+
+
+
+60
+   Le régime indemnitaire retracé ici comprend l’IFSE ou, avant son instauration, les primes qu’elle est venue
+remplacer, le CIA ainsi que la prime annuelle versée par le syndicat.
+61
+   Décret n° 2021-1123 du 26 août 2021, arrêté du 26 août 2021 pris pour l'application du décret n° 2021-1123 du
+26 août 2021 et arrêté du 23 novembre 2022 modifiant l'arrêté du 26 août 2021 pris pour l'application du décret
+n° 2021-1123 du 26 août 2021.
+
+
+
+
+                                                                  28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le syndicat a recruté des agents contractuels exclusivement sur la base du troisième
+alinéa de l’article L. 332-8 du code général de la fonction publique (CGFP), soit « lorsque les
+besoins des services ou la nature des fonctions le justifient et si aucun fonctionnaire n’a pu être
+recruté », à raison de deux agents en 2021, quatre en 2022, deux en 2023 et deux en 2024.
+À cet égard, le syndicat a indiqué que, compte tenu de la technicité particulière de ses missions
+autant que de la rareté des compétences techniques recherchées, il est régulièrement contraint
+de recourir à des agents contractuels pour faire face à ses besoins de recrutement.
+Dans ce contexte, il a également indiqué rencontrer des difficultés marquées pour recruter
+des ingénieurs, la concurrence avec le secteur privé lui étant particulièrement défavorable62.
+        Le salaire brut moyen des agents contractuels du syndicat a d’abord été relativement
+stable, croissant de + 1 % entre 2019 et 2020, puis a reculé de - 17 % entre 2020 et 2022, pour
+rebondir par la suite de + 14 % entre 2022 et 2024 avant de reculer de - 4 % en 2025 par rapport
+à cette dernière année. Aussi, s’il était de 21 % supérieur au salaire moyen des agents titulaires
+en 2019, il s’établissait à un niveau de - 7 % vis-à-vis de celui-ci en 2022 pour le dépasser de
+4 % en 2025.
+
+
+            Graphique n° 5 : Évolution du salaire brut moyen des titulaires et non-titulaires
+
+
+
+          3 954 €
+                               3 992 €
+
+                                                                              3 652 €
+                                                 3 756 €                                            3 788 €
+
+                                                                                                    3 632 €          3 644 €
+                                                                  3 583 €          3 624 €
+                                                 3 512 €                                                             3 513 €
+                               3 452 €
+                                                                  3 322 €
+              3 256 €
+
+
+
+       2019             2020              2021             2022             2023             2024             2025
+
+                                         Agents contractuels            Agents titulaires
+
+
+Source : fiches de paie du syndicat
+
+       Cette évolution traduit le départ d’agents contractuels dans un contexte de changement
+de présidence en 202063 puis le recrutement de nouveaux agents contractuels sur des postes
+d’expertise à partir de 202264.
+
+
+
+
+62
+   Selon le syndicat, les écarts salariaux constatés avec le secteur privé peuvent régulièrement dépasser
+les 1 000 € nets par mois pour les profils ingénieurs.
+63
+   À titre d’exemple, la directrice générale de l’époque, un chef de projet et un ingénieur « système » ont quitté le
+syndicat en 2021.
+64
+   Deux chefs de projet ont par exemple été recrutés en 2022.
+
+
+
+
+                                                                  29
+           SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+       La commune de Villeneuve-le-Roi, chargée de la gestion des ressources humaines du
+syndicat via une convention de mise à disposition, précise que la gestion des agents contractuels
+repose, en dehors des spécificités règlementaires propres à ce type d’agents, sur des procédures
+communes à l’ensemble des agents du syndicat. Elle a également indiqué effectuer un suivi
+des contrats au moyen d’un dispositif d’alertes présent dans le logiciel de gestion des ressources
+humaines, afin notamment de respecter les délais de prévenance (renouvellement ou non
+des contrats).
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Le syndicat, dont la gestion des ressources humaines est externalisée auprès de
+la commune de Choisy-le-Roi puis de Villeneuve-le-Roi à compter de 2021, a régularisé par
+deux fois les modalités de cet appui à la faveur de contrôles de la chambre portant sur
+ces deux communes.
+       L’appui fourni par la commune de Villeneuve-le-Roi a permis de remédier aux carences
+de gestion constatées avec la commune de Choisy-le-Roi sans nécessiter de nouveaux
+recrutements par le syndicat.
+       Malgré une hausse continue des effectifs, qui passent de 21 agents en 2019 à
+25 en 2025, la restructuration opérée à compter du second semestre 2020 a permis une maîtrise
+de la masse salariale.
+       Compte tenu de besoins particulièrement techniques en matière de ressources
+humaines, le syndicat a vu la part de ses agents contractuels augmenter jusqu’à dépasser celle
+des agents titulaires à compter de 2022, pour atteindre 52 % des effectifs fin 2025.
+
+
+
+
+4 UNE FIABILITÉ DES COMPTES ET UN PILOTAGE
+  BUDGÉTAIRE À RENFORCER
+
+4.1 La qualité de l’information budgétaire et comptable
+
+4.1.1 Des documents budgétaires et comptables à rendre accessibles en ligne sur
+      le site internet du syndicat
+
+        Conformément à la règlementation applicable65, le syndicat est tenu de mettre en ligne
+sur son site internet ses documents budgétaires et comptables. Or, seuls les rapports
+d’orientations budgétaires et, pour les années 2020 à 2025, les comptes administratifs et
+comptes de gestion sont présents à la rubrique « documents budgétaires et comptables » du site
+internet.
+
+
+
+65
+     Articles L. 1612-35, L. 2313-1 et L. 5211-3 du CGCT.
+
+
+
+
+                                                       30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Aussi, le syndicat s’étant engagé à publier l’intégralité de ses documents budgétaires et
+comptables, la chambre maintient la recommandation de régularité qui suit.
+
+
+                                   : Publier sur le site internet du syndicat les documents
+budgétaires et comptables prévus par la loi, conformément à l’article L. 1612-35 du code
+général des collectivités territoriales.
+
+        Enfin, si cela ne constitue pas une obligation, le syndicat, qui n’avait publié aucun
+rapport d’activité depuis 2022, a complété utilement la rubrique afférente de son site internet à
+la faveur du contrôle de la chambre.
+
+4.1.2 Des rapports d’orientations budgétaires à compléter
+
+        Les rapports d’orientations budgétaires (ROB) de la période 2023-2025 comportent des
+données rétrospectives erronées. Ainsi, les données relatives à la masse salariale (chapitre 012)
+ou aux autres charges (chapitre 011) des exercices échus ne correspondent pas aux données des
+comptes de gestion du syndicat. En outre, alors qu’il s’agit d’une obligation légale66, aucune
+indication chiffrée n’est fournie sur le niveau d’épargne rétrospectif ou prévisionnel, le syndicat
+se bornant chaque année à qualifier celle-ci de « suffisamment importante pour assumer
+l’ensemble des projets envisagés ».
+        Le syndicat a indiqué privilégier jusqu’alors la mention des données prévisionnelles
+initialement budgétées pour chaque exercice concernant les exercices échus, faussant ainsi
+l’exactitude des informations présentées, et s’engage dorénavant à revoir le format de ses ROB.
+        Conformément à la règlementation applicable67, les rapports d’orientations budgétaires
+jouent un rôle fondamental dans l’information de l’organe délibérant et doivent comporter
+toutes les mentions substantielles prévues la loi, à peine de nullité du budget voté68. En outre,
+en matière budgétaire, le principe de sincérité se caractérise pour l’avenir par « l'absence
+d'intention de fausser les grandes lignes de l'équilibre déterminé » et, au passé, par
+« l'exactitude des comptes »69.
+        En conséquence, la chambre formule la recommandation de régularité qui suit.
+
+
+                                 : Soumettre à l’organe délibérant du syndicat des rapports
+d’orientations budgétaires conformes aux articles L. 2312-1 et D. 2312-3 du code général
+des collectivités territoriales.
+
+
+
+
+66
+   Article D. 2312-3 du CGCT.
+67
+   Article L. 2312-1 du CGCT.
+68
+   Tribunal administratif de Versailles, 10 juin 2025, n° 2304091.
+69
+   Décision n° 2001-448 DC du 25 juillet 2001.
+
+
+
+
+                                                       31
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+4.2 Un délai global de paiement non respecté depuis 2021
+
+                         Les délais de paiement et les intérêts moratoires
+                Au titre de la loi du 28 janvier 2013 portant diverses dispositions d’adaptation de
+       la législation au droit de l’Union européenne en matière économique et financière70 et du
+       décret n° 2013-269 du 29 mars 2013 relatif à la lutte contre les retards de paiement dans
+       les contrats de la commande publique, les collectivités locales doivent respecter le délai
+       global de paiement de 30 jours, partagé entre un délai octroyé à l’ordonnateur (20 jours) et
+       au comptable (10 jours). Ce délai court entre la date de réception de la facture et
+       son paiement. Il est aujourd’hui fixé aux articles L. 2192-10 à L. 2192-13 et R. 2192-10
+       du code de la commande publique (CCP).
+                En cas de dépassement du délai, des intérêts moratoires sont dus au fournisseur, en
+       sus de l’indemnité forfaitaire pour frais de recouvrement de 40 €. Les intérêts moratoires et
+       l’indemnité forfaitaire doivent être payés dans un délai de 45 jours suivant la mise en
+       paiement du principal. Les intérêts sont de droit, sans possibilité d’y renoncer (articles
+       L. 2192-13 et L. 2192-14 du code précité).
+       Selon les données transmises par le service de gestion comptable (SGC), le syndicat
+dépasse le délai global de paiement de 30 jours prévu par la loi depuis 2021, avec un délai
+global moyen s’établissant à 32,05 jours entre 2019 et 2025. Par comparaison, le délai de
+paiement des collectivités comparables s’établit à 21,1 jours en moyenne en 202471. Hormis en
+2023 où le comptable public a légèrement dépassé son délai maximal, les dépassements sont
+toujours imputables au syndicat, qui affiche un délai moyen de paiement de 24,13 jours entre
+2019 et 2025.
+
+
+
+
+70
+   Loi n° 2013-100 du 28 janvier 2013 portant diverses dispositions d'adaptation de la législation au droit de
+l'Union européenne en matière économique et financière.
+71
+   Source : rapport 2024 de l’observatoire des délais de paiement (catégorie « groupements à fiscalité propre »),
+juillet 2025.
+
+
+
+
+                                                      32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                               Graphique n° 6 : Évolution du délai global de paiement
+
+                60
+
+
+                50
+
+                                                   11,45                       Délai de paiement du comptable
+                40                                                             public
+                                                                               Délai de mandatement de
+
+     En jours
+                30                                         7,89                l’ordonnateur
+                                   9,34    9,28                    5,58
+                                                                               Plafond de mandatement de
+                            6,09                                               l'ordonnateur (20 jours)
+                20
+                     5,79                          36,97                       Plafond de mandatement global
+                                                                               (30 jours)
+                                                           25,81   25,15
+                                   23,06   22,64
+                10          18,8
+                     16,5
+
+
+                0
+                     2019   2020   2021    2022    2023    2024    2025
+
+Source : données du SGC
+
+
+        Le syndicat explique ces dépassements par des difficultés de fonctionnement au sein du
+pôle administratif. Alors que, pour faire face à une vacance de poste du responsable de ce pôle,
+une cheffe de projet « finances » du pôle « applicatifs » a assuré une forme d’intérim entre 2020
+et 2021, quatre agents se sont succédés sur ce poste depuis avec parfois des vacances de
+plusieurs mois. À cet égard, un recrutement infructueux, effectué en 2023, a conduit à une alerte
+de la présidence par le SGC, les mandats de paiement étant incomplets et ne pouvant être traités.
+        En réaction, le syndicat a sollicité depuis 2022 l’appui de la commune de
+Villeneuve-le-Roi. Dans le cadre de contrats à durée déterminée, une responsable financière de
+la commune a ainsi été mobilisée pour aider le syndicat dans le mandatement de
+ses paiements72.
+        Le syndicat, qui a nommé une nouvelle responsable administrative et financière en
+septembre 2024, a également procédé à partir de janvier 2025 à une déconcentration de la
+validation du service fait au niveau des responsables d’application ou chefs de projet du pôle
+« applicatifs », lequel concentre le plus de factures.
+        Le comptable public a indiqué en réponse aux observations provisoires de la chambre
+qu’il se tenait prêt à accompagner le syndicat dans sa démarche d’amélioration de son délai
+global de paiement.
+       Le syndicat n’a acquitté aucun intérêt moratoire depuis 2019 alors que, selon
+les documents transmis par le SGC, ils s’élèveraient à 78 000 € sur la période 2019-2025, dont
+42 320 € d’intérêts moratoires et 35 680 € d’indemnité forfaitaire.
+
+
+72
+  Cet appui a porté sur 162,5 heures pour un montant brut de 3 348 € en 2022, 256,5 heures pour un montant brut
+de 5 362 € en 2023, 74 heures pour un montant brut de 1 757 € en 2024 et 30 heures pour un montant brut de 671 €
+en 2025, soit un total de 523 heures pour un montant brut de 11 138 € sur la période.
+
+
+
+
+                                                           33
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+       Le syndicat a indiqué n’avoir jamais été sollicité en ce sens par les entreprises
+partenaires.
+        Aussi, la chambre rappelle que le versement des intérêts moratoires et de l’indemnité
+forfaitaire sont dus en cas de dépassement des délais de paiement. Elle constate par ailleurs que,
+malgré les efforts de réorganisation précités, le délai global de paiement du syndicat demeure à
+un niveau excessif en 2025 (25,15 jours pour le délai imputable à l’ordonnateur) et maintient
+la recommandation de régularité qui suit.
+
+
+                                : Respecter le délai de paiement prévu par les articles
+L. 2192-10 et R. 2192-10 du code de la commande publique et verser, en cas de
+dépassement, les intérêts moratoires et l’indemnité forfaitaire prévus par la loi.
+
+
+4.3 Des divergences marquées entre état de l’actif du comptable public et
+    inventaire de l’ordonnateur
+
+       En matière de suivi de l’actif comptable, l’inventaire de l’ordonnateur n’est pas
+concordant avec l’état de l’actif du comptable public. Au 31 décembre 2025, les écarts constatés
+s’élèvent ainsi à 1,5 M€ en valeur brute et 1,2 M€ en valeur nette, soit respectivement - 16 %
+et 37 % d’écart avec l’état de l’actif du comptable public.
+
+
+   Tableau n° 8 : Écarts entre l’état de l’actif du comptable public et l’inventaire de l’ordonnateur
+                                         (au 31 décembre 2025)
+
+
+                                                                                           Écarts (en %)
+    Inventaire de l'ordonnateur (a)      État de l'actif du comptable public (b)
+                                                                                            [(a - b) / b]
+
+
+                                                                                                      En valeur
+ En € valeur brute   En € valeur nette   En € valeur brute     En € valeur nette   En valeur brute
+                                                                                                        nette
+  7 706 068,95 €      4 545 790,56 €       9 163 140,92         3 315 050,02           -16%             37%
+
+Source : CRC d’après les données du syndicat et du comptable public
+
+
+        Le syndicat a indiqué avoir engagé un premier travail de correction de ces écarts en
+2022 mais n’avoir pas réussi à le mener à bien en raison des difficultés rencontrées par le pôle
+administratif (cf. partie 4.2). Il indique également avoir mis en place des procédures à partir de
+2024, sans toutefois fournir ces dernières à la chambre, pour assurer un traitement conforme de
+ses actifs et prévoit une analyse approfondie des discordances comptables pour 2026. Au regard
+du caractère fastidieux d’une correction ligne à ligne, il envisage notamment la possibilité d’une
+reprise directe des états du SGC en lien avec ce dernier ainsi qu’avec l’éditeur de son logiciel
+de gestion financière.
+       Compte tenu des éléments qui précèdent, la chambre formule la recommandation de
+régularité qui suit.
+
+
+
+
+                                                          34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 : Fiabiliser l’inventaire comptable en lien avec l’état de
+l’actif du comptable public, conformément à l’instruction budgétaire et comptable M57.
+
+        La chambre a notamment relevé un solde débiteur au compte 2313 « constructions »
+inchangé depuis 202173. À la faveur du contrôle de la chambre, le syndicat a procédé à
+l’apurement de ce compte et pris contact avec le SGC pour vérifier le bon traitement des
+certificats correspondants. En réponse aux observations provisoires de la chambre, le SGC s’est
+déclaré prêt à accompagner le syndicat dans la fiabilisation de son inventaire comptable.
+        Le syndicat a modifié ses modalités d’amortissement à plusieurs reprises74, celles-ci
+n’appelant pas d’observation. Le passage à la nomenclature budgétaire et comptable M5775, au
+1er janvier 2024, n’a pas entraîné de nouvelle délibération en matière d’amortissement, la
+précédente étant déjà conforme à ce nouveau cadre comptable. L’amortissement comptable, qui
+a fait l’objet d’un contrôle global de cohérence, n’appelle pas d’observation au regard
+des vérifications opérées.
+
+
+4.4 Des prévisions budgétaires à améliorer
+
+        Le syndicat présente des crédits budgétaires surévalués en dépenses. Ainsi, s’ils
+n’appellent pas d’observation en recettes, les taux d’exécution budgétaires en dépenses
+s’établissent en moyenne, toutes étapes budgétaires incluses, à 72 % en section de
+fonctionnement et 51 % en section d’investissement entre 2019 et 202576.
+
+             Tableau n° 9 : Taux d’exécution budgétaire en section de fonctionnement (en €)
+
+                               Dépenses                                            Recettes
+
+     Année                                     Taux de                                               Taux de
+                 Prévu          Réalisé       réalisation        Prévu             Réalisé          réalisation
+                                                (en %)                                                (en %)
+     2019       4 302 098         2 746 428       64               3 169 395         3 210 290          101
+     2020       4 431 953         2 557 015       58               3 220 310         3 437 020          107
+     2021       3 781 702         2 671 037       71               3 209 000         3 190 928          99
+     2022       3 511 678         2 734 706       78               3 209 000         3 331 696          104
+     2023       3 534 384         2 845 445       81               3 215 577         3 409 230          106
+     2024       3 603 028         2 884 427       80               3 336 414         3 112 836          93
+     2025       4 530 165         3 398 214       75               4 530 165         4 713 720          104
+ Moyenne sur la période (2019-2025)               72        Moyenne sur la période (2019-2025)          102
+
+Source : comptes administratifs et, pour 2025, compte financier unique du syndicat
+
+
+
+
+73
+   Il s’agit d’un solde débiteur de 11 505 €.
+74
+   Délibérations du 2 février 2006, du 7 novembre 2019, du 31 mars 2021 et du 30 mars 2022.
+75
+   Délibération DEL2023/06 du 21 décembre 2023.
+76
+   Ces taux d’exécution tiennent ainsi compte des éventuels budgets supplémentaires et délibérations modificatives
+votés au cours de l’exercice.
+
+
+
+
+                                                       35
+             SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Si ce taux s’est amélioré tendanciellement en section de fonctionnement jusqu’en 2024,
+l’exercice 2025 se caractérisant par une baisse du taux d’exécution (75 %), il se dégrade en
+section d’investissement depuis 2019, tombant jusqu’à 23 % en 2025.
+
+
+                Tableau n° 10 : Taux d’exécution budgétaire en section d’investissement (en €)
+
+                                   Dépenses                                                 Recettes
+
+     Année                                                Taux de                                              Taux de
+                                           RAR au
+                 Prévu       Réalisé                     réalisatio        Prévu             Réalisé          réalisation
+                                            31/12
+                                                         n (en %)                                               (en %)
+     2019          795 796    424 780         188 818         77              385 000             258 553          67
+     2020        1 091 940    635 075         129 544         70              510 000             145 408          29
+     2021        1 405 644    492 912         278 250         55              179 544             129 544          72
+     2022        1 651 038    628 753         118 275         45              216 618              37 618          17
+     2023        1 635 565    479 765         183 929         41              243 340             212 816          87
+     2024        1 746 833    820 805          28 833         49               64 000              45 452          71
+     2025        1 138 547    189 661          66 627         23            1 138 547             705 237          62
+ Moyenne sur la période (2019-2025)                           51      Moyenne sur la période (2019-2025)           58
+
+Source : comptes administratifs et, pour 2025, compte financier unique du syndicat
+
+
+        Le syndicat a expliqué avoir rencontré des difficultés en matière d’exécution des
+dépenses de fonctionnement en 2020-2021 en raison du changement de présidence et de la crise
+sanitaire. Concernant la section d’investissement, il indique recenser largement les souhaits
+d’investissement des communes adhérentes, y compris lorsque cette programmation risque
+d’être décalée dans le temps. En outre, il invoque, s’agissant de projets complexes, des retards
+liés à un manque de disponibilité des communes adhérentes77 ou de certains prestataires ainsi
+que des vacances de poste ponctuelles en interne. Enfin, afin de réduire cette sous-exécution,
+il a abaissé la contribution des communes adhérentes à 24 euros par habitant en 202678.
+       Des prévisions budgétaires surestimées contreviennent à l’obligation d’équilibre des
+budgets locaux au regard de leur sincérité d’une part79 et reviennent in fine à prélever
+excessivement les ressources des adhérents d’autre part, les recettes du syndicat provenant
+quasi exclusivement de la cotisation de ces derniers (cf. partie 5.1).
+             Aussi, la chambre formule la recommandation de performance qui suit.
+
+
+
+
+77
+   Le syndicat a par exemple expliqué que le nouveau logiciel de gestion des services techniques, budgété en 2023,
+est déployé sur 2025-2026 en raison d’une rotation de certains personnels des communes adhérentes ou de
+problèmes techniques liés à la reprise de leurs données.
+78
+   Délibération DEL2026/003 du 3 février 2026.
+79
+   Aux termes de l’article L. 1612-4 du CGCT, « le budget de la collectivité territoriale est en équilibre réel lorsque
+la section de fonctionnement et la section d'investissement sont respectivement votées en équilibre, les recettes et
+les dépenses ayant été évaluées de façon sincère ».
+
+
+
+
+                                                         36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Recommandation performance n°4 : Revoir les modalités de construction des budgets
+pour prévoir des dépenses au plus près des besoins réels.
+
+        À cet égard, le syndicat s’est engagé depuis 2023 dans le déploiement d’une
+comptabilité analytique. Ayant sollicité auprès d’un prestataire en 2024 une analyse détaillée
+de ses différents coûts, il projette à terme la mise en œuvre d’un référentiel spécifique dans son
+logiciel de gestion financière. Cette approche lui permettrait notamment de ventiler ses coûts
+par « opération », permettant d’identifier le pôle métier concerné (logiciels, services système
+ou services réseau), par « service », permettant d’identifier le domaine concerné (finances,
+ressources humaines, enfance, état civil etc.) et, enfin, par « antenne », permettant le cas échéant
+d’identifier la collectivité destinataire concernée. Les dépenses de fonctionnement structurelles
+du syndicat seraient quant à elles identifiées comme « mutualisées ».
+       Le syndicat ne dispose pas à ce stade d’un outil analytique financier lui permettant de
+construire des budgets précis, ces derniers provenant d’une reconduction d’une année sur l’autre
+de bases historiques. La chambre l’invite donc à poursuivre ses efforts de déploiement d’une
+comptabilité analytique.
+
+
+
+4.5 Un budget annexe dont l’usage doit être stabilisé
+
+        Pour retracer les recettes provenant des membres conventionnés, dont les activités sont
+assujetties à la taxe sur la valeur ajoutée80, le syndicat recourt à un budget annexe qui enregistre
+en moyenne 0,1 M€ de recettes par an.
+
+
+                                 Tableau n° 11 : Recettes du budget annexe (en euros)
+
+ Chapitre                 Intitulé            2019      2020       2021       2022       2023       2024       2025
+                Produits des services, du
+ 70                                           100 566   101 231    92 630     96 761      88 525    70 333     138 769
+                domaine et ventes diverses
+ Total des produits                           100 566   101 231    92 630     96 761      88 525    70 333     138 769
+ 011            Charges à caractère général    30 379    29 763           0          0   138 373           0    97 824
+                Charges de personnel, frais
+ 012                                           35 831    62 940           0          0    97 636           0    91 973
+                assimilés
+ -              Autres charges                  3 670          0          0          0          0          0          0
+ Total des charges                             69 880    92 703           0          0   236 009           0   189 797
+
+Source : comptes administratifs du budget annexe et, pour 2025, compte financier unique du syndicat
+
+
+        Ne figurent dans le budget annexe des charges qu’en 2019, 2020, 2023 et 2025.
+Puisque le syndicat a fait le choix de recourir à un budget annexe pour isoler ses activités
+assujetties à la TVA, il doit en conséquence respecter une certaine permanence dans
+ses méthodes de comptabilisation et évaluer chaque année le montant de charges afférent.
+
+
+80
+     Articles 256 et suivants du code général des impôts.
+
+
+
+
+                                                            37
+           SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Le syndicat n’a pas non plus reversé chaque année l’excédent de son budget annexe
+au budget principal, ce reversement n’ayant pas été effectué en 2021, 2022, 2023 et 2024.
+Aussi, la chambre l’invite à y procéder régulièrement.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Le syndicat doit compléter sur son site internet les documents budgétaires et comptables
+prévus par la loi et présenter à son organe délibérant des rapports d’orientations budgétaires
+(ROB) conformes à la règlementation applicable.
+       Il doit par ailleurs respecter le délai de paiement prévu par le code de la commande
+publique et verser, en cas de dépassement, les intérêts moratoires et l’indemnité forfaitaire
+prévus par la loi.
+       Conformément à l’instruction budgétaire et comptable M57, il doit fiabiliser son
+inventaire comptable en lien avec l’état de l’actif du comptable public.
+       Parce qu’il présente des taux d’exécution budgétaire insuffisants en dépense, en section
+de fonctionnement comme en section d’investissement, il doit revoir son processus de
+construction budgétaire afin de prévoir des crédits au plus près de ses besoins réels et éviter
+ainsi un sur-prélèvement de ses adhérents.
+       Enfin, il doit stabiliser l’usage de son budget annexe afin de garantir une permanence
+de ses méthodes comptables.
+
+
+
+
+5 DES MODALITÉS DE FINANCEMENT REVISITÉES ET
+  UNE TRAJECTOIRE BUDGÉTAIRE À SURVEILLER
+
+                                    Précisions méthodologiques
+        Les pourcentages d’évolution présentés dans cette partie sont en euros courants. Ils découlent
+des chiffres figurant dans les comptes de gestion du syndicat. Pour rappel, les valeurs en euros courants
+ne sont pas corrigées de l’inflation (+ 1,1 % en 2019, + 0,5 % en 2020, + 1,6 % en 2021, + 5,9 %
+en 2022, + 4,9 % en 2023, + 2,0 % en 2024 et + 0,8 % en 202581). À l’inverse, les valeurs en euros
+constants sont corrigées de la variation des prix par rapport à une date de référence.
+        L’analyse financière porte exclusivement sur le budget principal. Les produits et charges du
+budget annexe, lequel sert à isoler les prestations fournies aux membres conventionnés, sont retracées
+dans la partie 4.5. Ces prestations sont résiduelles, correspondant à un montant moyen de 0,1 M€ par an
+entre 2019 et 2025.
+
+
+
+
+81
+     Source : Insee.
+
+
+
+
+                                                   38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+5.1 Des modalités de financement légèrement réformées en 2023
+
+        Le syndicat délibère son budget au sein du comité syndical, le besoin de financement
+en résultant étant ensuite réparti entre ses membres au prorata de la population de chaque
+commune. Pour les membres conventionnés, la tarification s’établit au cas par cas selon
+les prestations sélectionnées.
+        Alors que, de 2019 à 2022, la répartition du financement reposait sur un ratio rapportant
+la population de la commune adhérente à la population de l’ensemble des adhérents, le syndicat
+a décidé en 2023 de définir une cotisation fixe, établie depuis lors à 25 euros par habitant, avec
+un objectif de maintien tout au long de la mandature82. Pour 2026, le syndicat a abaissé
+cette cotisation à 24 euros par habitant83.
+        Rapportée au nombre d’habitants, la cotisation demandée aux adhérents du syndicat est
+relativement élevée par rapport à ses comparables franciliens. Ainsi, les syndicats informatiques
+franciliens présentent des coûts par habitant plus faibles, l’écart allant jusqu’à - 68 % avec
+le syndicat mixte du secteur central du Val-de-Marne (INFOCOM 94) en 2024.
+
+
+     Tableau n° 12 : Cotisations aux syndicats informatiques franciliens en coût par habitant en 2024
+                                                   (en €)
+
+     Syndicat informatique                                                             Coût/habitant (en €)
+     Syndicat mixte du secteur central du Val-de Marne (INFOCOM 94)                            7,96
+     Syndicat intercommunal pour l’informatique municipale (SIIM94)                          13,73*
+     Syndicat intercommunal d'informatique Bobigny (SIIB)                                     20,45
+     SICIO                                                                                    25,00
+
+* Données 2022 pour le SIIM94. Les contributions de l’établissement public territorial Grand-Orly Seine Bièvre
+(GOSB), du syndicat d'action foncière du Val-de-Marne (SAF 94) et du syndicat intercommunal de la coopération
+dans le domaine de la restauration (SIDORESTO) ont par ailleurs été neutralisées afin de permettre
+la comparabilité des données.
+Source : documents budgétaires des syndicats. Calculs CRC.
+
+
+        Le syndicat explique ces écarts de coûts par une offre mutualisée plus intégrée que
+les établissements comparables franciliens (cf. partie 2.1). Ainsi, outre un portefeuille
+applicatif couvrant l’essentiel des services publics communaux, il indique prendre en charge
+sans surcoût tous les services d’accompagnement associés, avec notamment de la gestion de
+projet, des accompagnements adaptés, du support et de la formation, et administrer en propre
+une infrastructure et un réseau très haut débit sécurisés. Selon le syndicat, la seule gestion
+mutualisée des infrastructures système et réseau éviterait ainsi la création d’un à deux postes
+supplémentaires au sein des communes membres.
+
+
+
+
+82
+   L’ancien mode de répartition pouvait générer de légers écarts de montant par habitant, celui-ci pouvant varier
+de 25,08 € à 25,39 € par habitant selon les communes et les années considérées.
+83
+   Délibération DEL2026/003 du 3 février 2026.
+
+
+
+
+                                                            39
+          SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Sans pouvoir objectiver précisément leur coût respectif, la chambre constate en effet
+que des différences non négligeables existent vis-à-vis des comparables du syndicat, tant dans
+l’offre de services que dans la tarification84.
+        Conformément à ses statuts85, les recettes du syndicat86, qui correspondent
+essentiellement au financement des adhérents, proviennent en moyenne à 83 % de recettes
+fiscalisées (retracées au chapitre 73 « impôts et taxes ») et à 15 % de recettes versées par
+dotation (retracées au chapitre 74 « dotations et participations »). Ces recettes font l’objet,
+chaque année, d’une délibération du comité syndical.
+        En effet, à l’exception de la commune de Valenton, toutes les communes adhérentes ont
+fait le choix d’une contribution par fiscalisation. Les dépenses des adhérents dont
+les contributions sont fiscalisées apparaissent alors comme une fiscalité additionnelle pour
+les contribuables et ne figurent plus aux côtés des autres charges de services informatiques.
+
+
+5.2 Les produits, les charges et l’épargne
+
+        S’élevant en moyenne à 3,3 M€ sur la période 2019-2025, les produits de gestion sont
+restés relativement stables jusqu’en 2022, avant de croître en 2023 (3,4 M€) pour reculer
+nettement en 2024 (3,1 M€, soit - 10 % par rapport à 2023) avant de repartir à la hausse en 2025
+(3,4 M€, soit + 12 % par rapport à 2024).
+
+
+                                   Tableau n° 13 : Les produits de gestion
+
+                                                                                                               %Var.
+ En €                       2019        2020        2021        2022        2023        2024        2025      annuelle
+                                                                                                              moyenne
+ Ressources fiscales
+ propres (nettes des      2 734 579   2 759 719   2 784 090   2 665 942   2 674 752   2 679 765   2 674 974     - 0,4
+ restitutions)
+  + Ressources
+ d'exploitation (dont
+                             98 450    149 151      33 235      94 745      25 996      37 966     214 884      13,9
+ produits exceptionnels
+ réels*)
+  + Ressources
+ institutionnelles
+                            379 185    373 340     373 603     563 635     704 116     362 050     554 114      6,5
+ (dotations et
+ participations)
+ = Produits de gestion    3 212 214   3 282 210   3 190 928   3 324 322   3 404 865   3 079 781   3 443 972     1,2
+
+Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+
+
+84
+   Ce montant de cotisation peut refléter l’offre de base de certains syndicats, lesquels facturent en sus des
+prestations incluses sans coût supplémentaire dans l’offre mutualisée du SICIO.
+85
+   L’article 5 prévoit que « la contribution des communes associées aux dépenses du syndicat est déterminée d’une
+part au prorata de la population et de la valeur du centime additionnel, d’autre part en fonction des services
+effectivement rendus. Le Comité fixera les modalités de cette répartition ».
+86
+   Le détail de ces recettes est retracé en annexe 3.
+
+
+
+
+                                                       40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Les ressources institutionnelles, qui ont connu des variations importantes,
+correspondent aux recettes du chapitre 74 « dotations et participations » tandis que
+les ressources fiscales propres correspondent aux recettes du chapitre 73 « impôts et taxes »,
+les ressources d'exploitation correspondant pour leur part aux recettes des autres chapitres
+(cf. partie 5.1).
+       De leur côté, les charges de gestion ont crû progressivement jusqu’en 2021 (de 2,8 M€
+en 2019 à 2,9 M€ en 2021) avant de reculer en 2022 (2,8 M€) pour repartir à la hausse (3 M€
+en 2024) puis refluer en 2025 (2,8 M€). Avec une croissance annuelle moyenne nulle entre
+2019 et 2025, elles s’avèrent moins dynamiques que les produits de gestion, lesquels
+enregistrent une croissance moyenne annuelle de 1,2 % sur la période.
+
+
+                                         Tableau n° 14 : Les charges de gestion
+
+                                                                                                                   % Var.
+ En €                          2019          2020        2021        2022        2023        2024        2025      annuelle
+                                                                                                                   moyenne
+ Charges à caractère
+                             1 251 065     1 094 087   1 245 534   1 257 200   1 330 080    963 207     730 931      - 8,6
+ général
+ + Charges de personnel      1 521 648     1 691 455   1 561 257   1 456 273   1 521 881   1 536 762   1 560 292     0,4
+  + Autres charges de
+ gestion (dont charges         13 249        22 445      44 854      45 779      47 541     467 975     498 769      83,1
+ exceptionnelles réelles*)
+ = Charges de gestion        2 785 961     2 807 987   2 851 646   2 759 252   2 899 501   2 967 943   2 789 992      0
+
+Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+        Si elles se composent majoritairement de dépenses de personnel (54 % en moyenne),
+la stabilisation de celles-ci à 1,5 M€ permet un recul de leur poids relatif depuis 2020, passant
+de 60 % des charges de gestion cette année-là à 56 % en 2025 (cf. partie 3.2.2).
+        Selon le rapport d’orientations budgétaires pour 2024 du syndicat, l’écart observable en
+2024 entre charges à caractère général et autres charges de gestion s’explique par la bascule
+vers ce second agrégat des dépenses d’infrastructure « en nuage » (compte 65811) et
+redevances versées pour concessions, brevets, licences, marques, procédés ainsi que les droits
+et valeurs similaires (compte 65818).
+        Différence entre les produits et les charges de gestion, l’excédent brut de
+fonctionnement, qui s’élevait en moyenne à 0,5 M€ entre 2019 et 2023, recule de - 78 % entre
+2023 et 2024 (0,1 M€) avant de remonter à 0,7 M€ en 2025. Dans un contexte d’investissement
+exclusivement autofinancé, il représente en moyenne 13 % des produits de gestion sur
+la période.
+
+
+
+
+                                                             41
+                SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+                                                      Tableau n° 15 : L’épargne
+
+                                                                                                                              % Var. annuelle
+En €                                 2019        2020         2021          2022         2023         2024         2025
+                                                                                                                              moyenne/Cumul
+
+Produits de gestion (A)            3 212 214   3 282 210    3 190 928     3 324 322    3 404 865    3 079 781    3 443 972          1,2
+Charges de gestion (B)             2 785 961   2 807 987    2 851 646     2 759 252    2 899 501    2 967 943    2 789 992          0,0
+Excédent brut de
+                                    426 253     474 223      339 282       565 069      505 363      111 837      653 980            3 076 008
+fonctionnement (A - B)
+En % des produits de gestion         13,3        14,4         10,6          17,0         14,8         3,6%         19,0              -
+ +/- Titres et mandats annulés
+                                    - 13 943          208            0             0            0            0            0               - 100
+sur exercices antérieurs
+= CAF brute                         412 310     474 431      339 282       565 069      505 363      111 837      653 980            3 062 274
+En % des produits de gestion         12,8        14,5         10,6          17,0         14,8         3,6          19,0              -
+- Annuité en capital de la dette      0           0            0             0            0            0            0                -
+= CAF nette ou disponible           412 310     474 431      339 282       565 069      505 363      111 837      653 980            3 062 274
+
+       Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+               La capacité d’autofinancement (CAF) brute, qui correspond à l’excédent brut de
+       fonctionnement ajusté des résultats financiers et exceptionnels, connaît une évolution similaire,
+       s’établissant en moyenne à 0,4 M€ entre 2019 et 2025.
+               Mesurant la capacité du syndicat à financer ses dépenses d’investissement grâce à
+       ses ressources propres, la CAF nette, qui correspond à la CAF brute diminuée des
+       remboursements de dette, est identique à la CAF brute en l’absence d’emprunt.
+
+
+
+       5.3 Des investissements exclusivement financés par l’épargne
+
+              Les dépenses d’équipement inscrites au compte administratif et, pour 2025, au compte
+       financier unique s’élèvent à 3,7 M€ entre 2019 et 2025, soit 0,5 M€ par an en moyenne.
+       L’exercice 2024 se distingue en raison de l’acquisition en droit irrévocable d’usage (DIU)87 de
+       la seconde partie de la boucle en fibre noire reliant les communes adhérentes au syndicat,
+       la première partie ayant été acquise selon le même procédé en 2020. D’un montant de 0,6 M€,
+       cet investissement permet l’économie en fonctionnement de 88 000 € de loyer par an selon
+       le rapport d’orientations budgétaires 2024.
+
+
+
+
+       87
+          Le droit irrévocable d’usage permet la concession à un opérateur sur temps long d’un droit de jouissance sur
+       une infrastructure en échange d’un loyer ou d’une redevance, l'entreprise responsable de la construction de
+       l'infrastructure en demeurant le propriétaire.
+
+
+
+
+                                                                     42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      Tableau n° 16 : Dépenses d’équipement
+
+  En €                            2019            2020            2021            2022       2023         2024        2025        Cumul
+   Dépenses d'équipement (y
+                                 424 780         635 075      492 912        622 230        479 765      820 805    189 661     3 665 228
+  compris travaux en régie)
+
+Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+        Exclusivement autofinancé, l’investissement repose essentiellement sur l’épargne
+(84 % en moyenne entre 2019 et 2025) et, dans une moindre mesure, les recettes
+d’investissement hors emprunt (19 % en moyenne entre 2019 et 2025, à raison de 15 % de fonds
+de compensation de la TVA et 4 % de produits de cession), le syndicat mobilisant le cas échéant
+ses réserves pour combler son besoin de financement sans recourir à l’emprunt.
+
+
+                              Tableau n° 17 : Le financement de l’investissement
+
+ En €                     2019           2020              2021           2022           2023          2024        2025        Cumul
+ CAF nette ou
+                         412 310      474 431              339 282       565 069         505 363       111 837     653 980     3 062 274
+ disponible (C)
+ Fonds de
+ compensation de la       58 553      145 408                     0               0      212 816        45 452      70 131      532 360
+ TVA (FCTVA)
+ + Produits de cession           0    150 000                     0               0              0      10 700             0    160 700
+ = Recettes d'inv.
+                          58 553      295 408                     0               0      212 816        56 152      70 131      634 507
+ hors emprunt (D)
+ = Financement
+ propre disponible       470 863      769 839              339 282       565 069         718 179       167 989     724 111     3 755 333
+ (C + D)
+ Financement propre
+ dispo / Dépenses
+                         110,8           121,2             68,8            90,8          149,7         20,5        381,8          -
+ d'équipement (y c.
+ tvx en régie) en %
+  - Dépenses
+ d'équipement (y
+                         424 780      635 075              492 912       622 230         479 765       820 805     189 661     3 665 228
+ compris travaux en
+ régie)
+ = Besoin (-) ou
+ capacité (+) de          46 084      134 763            - 153 630       - 57 161        238 415      - 652 816    534 450        90 105
+ financement propre
+  - Reprise sur
+                                 0               0                0         6 523                0            0            0      6 523
+ excédents capitalisés
+ = Besoin (-) ou
+ capacité (+) de          46 084      134 763            - 153 630       - 63 684        238 415      - 652 816    534 450       83 582
+ financement
+ Mobilisation (-) ou
+ reconstitution (+) du
+                          46 084      134 763            - 153 630       - 63 684        238 415      - 652 816    534 450        83 582
+ fonds de roulement
+ net global
+
+Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+
+
+                                                                      43
+                SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+       5.4 Un fonds de roulement et une trésorerie abondants
+
+               Relativement stable à 1,8 M€ entre 2019 et 2023, le fonds de roulement net global
+       (FRNG)88 recule fortement en 2024, passant de 2 M€ en 2023 à 1,3 M€ en 2024, soit un repli
+       de - 33 %, avant de remonter en 2025 à 1,8 M€. Cette baisse s’explique essentiellement par une
+       mobilisation de 0,7 M€ en 2024 afin de financer 80 % des dépenses d’équipement de
+       cet exercice (cf. partie 5.3).
+
+
+                                        Tableau n° 18 : Évolution du fonds de roulement
+
+                                                                                                                                    % Var.
+                                                                                                                                   annuelle
+En €                             2019          2020         2021          2022          2023          2024          2025
+                                                                                                                                   moyenne /
+                                                                                                                                    Cumul
+Mobilisation (-) ou
+reconstitution (+) du fonds       46 084        134 763    - 153 630      - 63 684      238 415     - 652 816        534 450        83 582
+de roulement net global
+Fonds de roulement net
+                                1 787 060     1 921 823    1 768 193    1 711 032     1 949 447     1 296 631      1 831 081             0,4
+global
+En nombre de jours de
+                                   234,1          249,8       226,3         226,3         245,4         159,5            239,6             -
+charges courantes
+
+       Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+               Relativement stable autour de 2,1 M€ entre 2019 et 2021, la trésorerie au 31 décembre
+       décroît en 2022 (1,8 M€) avant de remonter en 2023 (1,9 M€) puis reculer en 2024 (1,7 M€).
+       Elle remonte à 2 M€ en 2025, soit une hausse de 17 % par rapport à 2024. S’établissant en
+       moyenne à 253,2 jours de charges courantes entre 2019 et 2025, elle se situe à un niveau élevé89.
+
+
+                                             Tableau n° 19 : Évolution de la trésorerie
+
+                                                                                                                                 % Var.
+        En €                       2019          2020       2021          2022         2023        2024           2025           annuelle
+                                                                                                                                 moyenne
+        Trésorerie nette         2 074 841     2 200 274   2 145 378    1 779 942    1 901 863    1 680 370     1 973 390          - 0,8
+        En nombre de jours de
+                                     271,8        286,0       274,6        235,5        239,4        206,7         258,2             -
+        charges courantes
+
+       Source : comptes de gestion et, pour 2025, compte financier unique du syndicat
+
+
+
+
+       88
+          Le FRNG constitue une part de ressources stables pouvant être affectée au financement des actifs circulants pour
+       compenser le décalage entre l’encaissement des recettes et le paiement des dépenses.
+       89
+          Selon les juridictions financières, la trésorerie doit idéalement se situer entre 60 et 90 jours de charges courantes.
+
+
+
+
+                                                                   44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+5.5 Un pilotage financier prospectif à développer
+        Le syndicat délibère sur un plan pluriannuel d’investissement (PPI) depuis 2020,
+le premier, qui portait sur la période 2020-2025, étant régulièrement actualisé. Il élabore, en sus
+de son PPI, un outil de compilation préparatoire aux arbitrages budgétaires portant sur
+les sections de fonctionnement et d’investissement et recensant l’ensemble des demandes et
+besoins des communes adhérentes.
+        Selon la dernière version transmise de cet outil, qui porte jusqu’en 2027,
+une mobilisation importante du fonds de roulement net global serait nécessaire pour faire face
+au niveau d’investissement souhaité dans un contexte d’épargne négative. En effet, avec
+une CAF nette négative cumulée de - 0,7 M€ sur la période 2025-2027, le syndicat prévoit
+2,3 M€ de dépenses d’investissement, les recettes d’investissement hors emprunt cumulées
+ne s’élevant qu’à 0,3 M€.
+       Ces dépenses d’investissement concerneraient essentiellement des changements,
+évolutions ou acquisitions de solutions applicatives (0,9 M€)90 ainsi que l’achat de matériel
+réseau (0,4 M€) et de sauvegarde (0,3 M€).
+
+      Tableau n° 20 : Trajectoire budgétaire dessinée par l’outil de compilation 2025-2027 du syndicat
+
+                                                                                                  Budget primitif    Budget primitif   Budget primitif
+ (En €)
+                                                                                                      2025               2026              2027
+                                          Charges à caractère général (chapitre 011)                    1 254 628          1 000 000         1 100 000
+         Section de
+                                          Charges de personnel (chapitre 012)                           1 681 348          1 714 975         1 749 274
+      fonctionnement
+                                          Autres charges de gestion courant (chapitre 65)                 575 298           586 804            598 541
+         Dépenses                         Total dépenses de fonctionnement                              3 511 275          3 301 779         3 447 815
+                                          Atténuation de charges (chapitre 013)                             5 266              5 266             5 266
+
+                   fonctionnement
+                                          Produits des services (chapitre 70)                                   0                  0                 0
+
+     Section de
+                                          Impôts et taxes (chapitre 73)                                 2 672 250          2 672 250         2 672 250
+
+                      Recettes            Subvention d'exploitation (chapitre 74)                         616 941           464 357            464 357
+                                          Total recettes de fonctionnement                              3 294 457          3 141 873         3 141 873
+ CAF Brute                                                                                               - 216 818         - 159 906          - 305 942
+ CAF Nette                                                                                               - 216 818         - 159 906          - 305 942
+
+
+
+           Section          Section
+                                          Immobilisations incorporelles (compte 20 - frais
+                                                                                                          527 984           183 300            432 500
+                                          étude, logiciels)
+                                          Immobilisations corporelles (compte 21)                         610 563           384 900            168 600
+
+
+
+      d'investissement d'investissement
+                                          Total dépenses d'investissement                               1 138 547           568 200            601 100
+
+                                          Dotations, FCTVA, Taxe aménagement (compte
+                                                                                                           70 131           100 000            100 000
+                                          10)
+
+
+          Recettes         Dépenses
+                                          Total recettes d'investissement                                  70 131           100 000            100 000
+
+
+ Résultat cumulé                                                                                         - 191 203         - 819 310        - 1 626 351
+
+Source : syndicat
+
+
+90
+  Le syndicat souhaite par exemple changer les logiciels de gestion des services techniques, du courrier,
+des cimetières et acquérir des solutions d’intelligence artificielle.
+
+
+
+
+                                                                                             45
+       SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+        Dans ce contexte, le fonds de roulement net global, qui s’établit à 1,3 M€ en 2024,
+basculerait en négatif dès 2027, atteignant -1,3 M€ à cet horizon. La chambre invite ainsi
+le syndicat à la prudence quant à sa trajectoire financière, cet outil de compilation le plaçant
+en situation de déséquilibre financier dès 2027.
+        En réponse aux observations provisoires de la chambre, le syndicat a précisé que
+cet outil, à visée exhaustive, faisait ensuite l’objet d’arbitrages chaque année en amont de
+l’élaboration du budget et ne traduisait pas une trajectoire financière pluriannuelle.
+       La chambre constate ainsi que le syndicat ne dispose pas d’une prospective financière
+globale retraçant ses recettes et dépenses prévisionnelles de fonctionnement et d’investissement
+alors qu’un tel outil pourrait se révéler décisif pour élaborer des budgets sincères et éviter
+un prélèvement inadapté des ressources des adhérents (cf. partie 4.4).
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Le syndicat, qui finance traditionnellement ses investissements par l’épargne, a modifié
+légèrement ses modalités de financement en 2023, fonctionnant désormais sur la base d’un coût
+fixe par habitant.
+
+
+
+
+                                              46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                      ANNEXES
+
+Annexe n° 1. Statuts et gouvernance ............................................................................... 48
+Annexe n° 2. Les ressources humaines ..................................Erreur ! Signet non défini.
+Annexe n° 3. La situation financière ............................................................................... 50
+Annexe n° 4. Glossaire .................................................................................................... 51
+
+
+
+
+                                                                 47
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+                               Annexe n° 1. Statuts et gouvernance
+
+                    Tableau n° 21 : Membres conventionnés du syndicat depuis 2019
+
+ Période                         Partenaire
+ Depuis 2022                     Commune d’Ablon-sur-Seine
+ Depuis 2024                     Centre communal d'action sociale d’Ablon-sur-Seine
+ Depuis 2019                     Cité des métiers du Val-de-Marne
+ En 2020                         Association FACE94 (en lien avec la cité des métiers)
+                                 Établissement public territorial Grand Paris Sud Est Avenir (GPSEA) dans
+ En 2024 et 2025
+                                 le cadre de la dissolution du SIRM
+                                 Établissement public territorial Grand-Orly Seine Bièvre (GOSB) dans
+ De 2017 à 2020
+                                 le cadre d’une assistance ponctuelle portant sur le SIG
+ Pendant toute la période de     Syndicat mixte d’aménagement et de gestion du parc des loisirs et des sports
+ contrôle                        du Grand Godet
+ Pendant toute la période de     Régie personnalisée pour la valorisation et l’exploitation des déchets de
+ contrôle                        la région de Rungis (RIVED, ex-SIEVD)
+ Depuis 2022                     Société d'aménagement de la ville de Bonneuil-sur-Marne (SEMABO)
+                                 Syndicat mixte pour la production et la distribution de chaleur à Bonneuil-
+ Jusqu’en 2023
+                                 sur-Marne (SETBO, dissous au 1er janvier 2024)
+                                 Syndicat intercommunal d'aménagement, de réseaux et du cycle de l'eau
+ En 2021 et 2022
+                                 (SIARCE) dans le cadre d’une assistance ponctuelle
+ Pendant toute la période de
+                                 Syndicat intercommunal pour la restauration des villes (SIREV)
+ contrôle
+                                 Syndicat intercommunal à vocation unique pour la restauration municipale
+ Jusqu’en 2024
+                                 (SIRM, dissous fin 2024)
+                                 Syndicat mixte pour la production et la distribution de chaleur de
+ Depuis 2025
+                                 Villeneuve-Saint-Georges et Valenton (SMPDC)
+
+Source : syndicat
+
+
+
+
+                                                     48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                    Annexe n° 2. Les ressources humaines
+
+                    Organigramme du syndicat au 1er janvier 2025
+
+
+
+
+Source : syndicat
+
+
+
+
+                                        49
+        SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+
+
+
+
+                                   Annexe n° 3. La situation financière
+
+                          Tableau n° 22 : Recettes du budget principal par chapitre
+
+ Chapitre            Intitulé            2019         2020            2021         2022         2023         2024         2025
+              Produits des services,
+ 70           du domaine et ventes       80 283       98 477                 0            0            0            0    189 797
+              diverses
+ 73           Impôts et taxes          2 734 579    2 759 719     2 784 090      2 665 942    2 674 752    2 679 765    2 674 974
+              Dotations et
+ 74                                     379 185      373 340          373 603     563 635      704 116      362 050      554 114
+              participations
+              Autres produits de
+ 75                                      16 242              2               2            2            2     37 966       25 087
+              gestion courante
+              Atténuations de
+ 013                                            -            -               -            -            -            -     28 773
+              charges
+ TOTAL                                 3 210 289    3 231 538     3 157 695      3 229 579    3 378 870    3 079 781    3 472 745
+
+Source : comptes administratifs et, pour 2025, compte financier unique du syndicat
+
+
+        Les variations de recettes au chapitre 70 « produits des services, du domaine et ventes
+diverses », lequel retrace le reversement des recettes du budget annexe au budget principal,
+s’expliquent par une absence de reversement de ces recettes en 2021 (116 113,61 €) et 2022
+(119 895,64 €) puis un rattrapage effectué en 2023 au chapitre 74 « dotations et
+participations ». Un autre rattrapage est par la suite intervenu en 2025 pour le reversement des
+recettes 2023 et 2024 du budget annexe (189 797,08 €), cette fois-ci à nouveau au chapitre 70.
+        Les variations constatées au chapitre 74 « dotations et participations » correspondent
+quant à elles au versement de subventions publiques en 202291, au rattrapage de reversement
+des recettes du budget annexe précité effectué en 2023 ainsi qu’à l’intégration de corrections
+fiscales sur la taxe foncière sur les propriétés bâties (TFPB), à raison de 96 032 € en 2022 et
+2023, puis une nouvelle correction opérée en 2025, correspondant à deux nouveaux versements
+de 96 032 € pour 2024 et 2025.
+       Les recettes du compte 75 « autres produits de gestion courante » correspondent enfin à
+des régularisations fiscales liées au prélèvement à la source (2 € par an) ainsi qu’à des avoirs
+de fournisseurs en 2019, 2024 et 2025.
+
+
+
+
+91
+  Il s’agissait de subventions concernant les packs « initial » (40 000 €) et « relais » (50 000 €) d’accompagnement
+en cybersécurité de l’agence nationale de la sécurité des systèmes d'information (ANSSI) dans le cadre de France
+Relance et d’un chèque numérique de la région Île-de-France (4 000 €) dans le cadre du déploiement d’une carte
+interactive pour identifier les commerces locaux à partir du système d’information géographique (SIG)
+du syndicat.
+
+
+
+
+                                                                 50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                              Annexe n° 4. Glossaire
+
+Sigle                                           Développement
+ANSSI        Agence nationale de la sécurité des systèmes d'information
+CAF          Capacité d’autofinancement
+CGCT         Code général des collectivités territoriales
+CGFP         Code général de la fonction publique
+CIA          Complément indemnitaire annuel
+CRC          Chambre régionale des comptes
+ETPT         Équivalent temps plein travaillé
+FRNG         Fonds de roulement net global
+GVT          Glissement-vieillesse-technicité
+IFSE         Indemnité de fonctions, de sujétions et d'expertise
+             "Information technology infrastructure library" en anglais ou « bibliothèque pour
+ITIL
+             l’infrastructure des technologies de l’information »
+PPI          Plan pluriannuel d’investissement
+             Régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et
+Rifseep
+             de l’engagement professionnel
+RSSI         Responsable de la sécurité des systèmes d’information
+SGC          Service de gestion comptable
+SICIO        Syndicat intercommunal pour l'informatique et ses outils
+TVA          Taxe sur la valeur ajoutée
+
+
+
+
+                                          51
+                       RÉPONSE DE
+  MADAME ELISE GONZALES HAYRAPETYAN,
+        PRÉSIDENTE DU SYNDICAT
+  INTERCOMMUNAL POUR L’INFORMATIQUE
+          ET SES OUTILS (SICIO)
+                               (*)
+
+
+
+
+(*) Cette réponse jointe au rapport engage la seule responsabilité
+de son auteur, conformément aux dispositions de l'article L.243-5
+du Code des juridictions financières.
+                                                                                          Le 15/09/2026
+                                                                                          G/0579
+                                         SYNDICAT INTERCOMMUNAL
+                                     POUR L’INFORMATIQUE ET SES OUTILS
+
+
+
+
+Elise GONZALES HAYRAPETYAN                               Monsieur Thierry Vught
+Présidente du SICIO                                      Président de la chambre régionale des
+24/26 avenue Le Foll                                     comptes d’Île-de-France
+94290 Villeneuve-le-Roi                                  6, cours des Roches
+                                                         Noisiel
+                                                                                   Réponse au rapport thématique rég
+                                                         B.P. 187
+                                                                                   nationales
+                                                         77315 Marne-la-Vallée Cedex 2
+
+                                                         Villeneuve-le-Roi, le 14 septembre 2026
+                                                                                     Monsieur le Président,
+
+                                                                                     Nous avons lu avec attention le rap
+N/Ref : CR26018/JCG                                                                  souhaitons apporter une réponse g
+                                                                                     particulières.
+Affaire suivie par : Jean-Christophe Godfin
+jean-christophe.godfin@sicio.fr                                                      Nous nous félicitons du constat qu
+                                                                                     développement culturel de nos ter
+Procédure suivie par :                                                               avons su traverser la crise sanitaire
+                                                                                     Nous soulignons le fait que la Cham
+Emmanuelle Ferrandez, greffière                                                      conﬁés.
+Courriel : emmanuelle.ferrandez@crtc.ccomptes.fr
+REF. : Contrôle n° 2025-000825 – Rapport n° 2026-0096 R                      Nous avons pris en compte les di
+                                                                             utilement d’évoluer dans nos gestio
+Objet : Rapport d’observations définitives relatives au contrôle des comptes et de la gestion du
+                                                                             Nous trouvons contestable la notio
+syndicat intercommunal pour l’informatique et ses outils (SICIO)
+                                                                             notre budget global par le nombre d
+Monsieur le Président,                                                       tournée, accompagnement d’artist
+
+                                                                            Nous partageons enﬁn l’analyse su
+La Chambre a bien voulu se pencher sur la gestion du SICIO. Nous avons pris acte du rapport
+                                                                            possibilités de remplir nos mission
+d’observations définitives n°2026-0096 R du 6 août 2026, de vos recommandations et nous vous en
+                                                                            d’augmentation de subvention, not
+remercions.
+                                                                            disparates. Il n’y a pas eu d’augmen
+                                                                            scènes
+En réponse à ces observations définitives, nous vous adressons la note intitulée    nationales,
+                                                                                 « Contrôle   des les augmentatio
+                                                                            ou à des projets culturels spéciﬁqu
+comptes et de la gestion du SICIO », jointe à ce courrier.
+                                                                                 Nous sommes inquiets face aux no
+Je vous prie d’agréer, Monsieur le Président, l’expression de ma haute considération.
+                                                                                 pensons que vos préconisations, b
+                                                                                 les baisses de subvention.
+
+                                                                                Parmi les préconisations formulées
+                                                         Elise GONZALES HAYRAPETYAN
+                                                                                propres, en particulier par le dévelo
+                                                         Présidente du SICIO    rappeler que les demandes de méc
+                                                                                Île-de-France. Si le nombre d’entre
+                                                                                montants des dons sont globaleme
+                                                                                priorité pour ces entreprises. Conc
+                                                                                démarche volontariste est impulsé
+                                                                                les programmations au sein du rés
+
+Syndicat Informatique au service de : BONNEUIL-SUR-MARNE, CHOISY-LE-ROI, ORLY, VALENTON, VILLENEUVE-LE-ROI,
+      ABLON-SUR-SEINE, CITE DES METIERS DU VAL-DE-MARNE, RIVED, SEMABO, SIREV, GD GODET, SM DE
+                      PRODUCTION DE CHALEUR DE VILLENEUVE-SAINT-GEORGES VALENTON.
+                    24/26 avenue Le Foll - 94290 VILLENEUVE-LE-ROI - TELEPHONE : 01 49 61 35 70
+                                            E-MAIL : administratif.sicio@sicio.fr
+                                    CRC 2025
+
+
+Contrôle des comptes et de la gestion du SICIO
+
+
+             Rapport d’observations définitives
+Rapport d’observations définitives                                                             Page 2 sur 8
+
+
+
+
+Introduction
+
+La Chambre régionale des comptes (CRC) Ile-de-France a contrôlé les comptes et le fonctionnement du
+Syndicat intercommunal pour l’informatique et ses outils (SICIO) de 2019 à 2025.
+La Chambre a examiné la gouvernance et les statuts du syndicat, son offre de service, ses ressources
+humaines, la fiabilité de ses comptes ainsi que sa situation financière.
+
+Le syndicat accueille avec intérêt le rapport définitif de la CRC, qui s’inscrit dans la démarche
+d’amélioration continue du management et de la gestion financière du syndicat engagée depuis 2020.
+
+Ce process de contrôle des comptes du syndicat et les échanges constructifs qui ont été menés durant la
+procédure ont permis d’auditer les choix de gestion en fonction des gouvernances successives.
+
+Les conclusions de la Chambre confirment la pertinence de l’existence du syndicat et des compétences
+telles que transférées par les communes membres (1), le fonctionnement collégial et la transparence
+initiée par la nouvelle gouvernance depuis 2020 (2) mais aussi la majeure partie des choix de gestion du
+syndicat (3) au regard des recommandations formulées dans le rapport définitif de la CRC dont le Syndicat
+prend acte et qui sont déjà pour partie mises en œuvre.
+
+
+
+1 - Un syndicat intercommunal informatique aux compétences affirmées et confirmées
+
+Au cours de son contrôle, la Chambre a questionné la forme syndicale du SICIO et les compétences
+exercées par ce dernier en matière de numérique, pour in fine conclure à la validité du modèle choisi.
+
+
+
+      a/ Un modèle et un périmètre de mutualisation confirmés par la Chambre
+
+      Le syndicat intercommunal pour l'informatique et ses outils est créé en 1973 par les communes de
+      Bonneuil-sur-Marne, Choisy-le-Roi, Orly, Valenton, Villeneuve-le-Roi et Limeil-Brévannes. Fin 2025, il
+      comprend cinq adhérents et sept membres conventionnés.
+
+      Dans son rapport, la Chambre confirme le modèle et le périmètre de mutualisation du SICIO en ces
+      termes : « Régi par les articles L. 5212-1 et suivants du code général des collectivités territoriales
+      (CGCT), et toujours selon ses statuts, le SICIO fournit en qualité de syndicat informatique des
+      prestations numériques mutualisées à ses adhérents en contrepartie d’une cotisation annuelle. Il peut
+      également fournir des prestations informatiques à la carte à des membres conventionnés, soit des
+      collectivités non adhérentes sollicitant des prestations spécifiques dans le cadre d’une convention. »
+
+
+
+      b/ Des compétences numériques complètes et variées au profit de ses adhérents et partenaires
+
+      A l’origine, l’activité du SICIO concernait l’acquisition, l’hébergement et la gestion des outils
+      professionnels numériques de ses membres. La Chambre note que celle-ci a évolué pour fournir une
+      offre complète afin de répondre et couvrir les besoins informatiques et en cybersécurité croissants
+
+
+
+                                                 www.sicio.fr
+Rapport d’observations définitives                                                               Page 3 sur 8
+
+      des collectivités territoriales. Le syndicat propose ainsi à ses adhérents : « un portefeuille applicatif
+      comprenant 28 solutions métiers couvrant l’essentiel des services publics communaux, un service
+      d’éditique (factures, bulletins de paie et documents électoraux) ainsi que des prestations
+      d’accompagnement (conseil, assistance à maîtrise d’ouvrage) et de formation.
+
+      Il propose par ailleurs à ses adhérents une infrastructure d’hébergement sécurisée ainsi qu’un réseau
+      qu’il administre intégralement. Les communes et les sites d’hébergement du syndicat sont reliés par
+      une boucle en fibre optique noire permettant la fourniture d’un accès internet mutualisé à très haut
+      débit. En outre, il acquiert et déploie le matériel réseau des adhérents au sein de leurs locaux. »
+
+      Aussi, la Chambre souligne que le syndicat mène des « actions concrètes » en matière de transition
+      écologique, notamment en veillant : « à maîtriser son empreinte carbone à travers des actions
+      spécifiques telles que le développement du télétravail et de la visioconférence depuis 2021, la mise en
+      place du forfait « mobilité durable » en 2023, le « verdissement » de son parc automobile ou encore le
+      passage en « voix sur IP » en 2021 en matière de téléphonie. En outre, certaines solutions numériques
+      proposées aux adhérents et membres conventionnés sont durables, à l’instar de la dématérialisation
+      progressive des factures et bulletins de paie depuis 2023, des instances depuis 2024 ou des courriers
+      depuis 2025. Le syndicat met un système d’information géographique (SIG) à disposition de ses
+      adhérents, qui peut faciliter la mise en œuvre de projets en faveur de la transition écologique, et s’est
+      rapproché d’un partenaire fin 2025 afin de réduire ses déchets numériques et promouvoir l’usage de
+      matériels informatiques reconditionnés. Enfin, le syndicat travaille avec des data centers
+      écoresponsables. »
+
+
+
+      c/ Un renforcement de l’offre numérique en cours conforté par la Chambre
+
+      Le syndicat mène une politique d’adaptation continue de son offre aux besoins de ses adhérents. A
+      cet égard, la Chambre souligne que : « Le syndicat a modifié son offre de formation à compter de
+      2021 pour tenter de mieux répondre aux besoins des adhérents. Alors qu’il programmait
+      historiquement des formations lorsque des besoins lui étaient remontés par les adhérents, il propose
+      depuis 2023 des formations de prise en main des logiciels métiers sur une demie journée ainsi que des
+      prestations d’accompagnement » construites sur-mesure. Le syndicat offre ainsi une expertise
+      numérique pointue rendue à travers un service de proximité, qui fait la spécificité du SICIO. Il entend
+      poursuivre cette démarche vers une mutualisation plus intégrée, dans l’intérêt des communes
+      membres.
+
+      Dans cet esprit, la Chambre relève également qu’une étude a été menée de 2021 à 2024 sur
+      l’évolution future des statuts du syndicat dans la perspective d’une plus grande adaptabilité aux
+      besoins des communes adhérentes.
+
+      En outre, le SICIO « a adhéré en octobre 2025 à l’association Déclic, fédération des opérateurs publics
+      de services numériques (OPSN), afin de bénéficier d’échanges techniques avec ses pairs, de retours
+      d’expériences ainsi que d’une veille juridique et technique spécialisée. »
+
+
+
+
+                                                  www.sicio.fr
+Rapport d’observations définitives                                                             Page 4 sur 8
+
+      Sur la période concernée, ces démarches ont permis au syndicat d’augmenter l’offre de services
+      rendue à ses adhérents, de poursuivre et achever la modernisation de ses infrastructures, tout en
+      menant un plan de rationalisation et d’optimisation du portefeuille applicatif.
+
+      La Chambre encourage le SICIO à poursuivre la politique de mutualisation menée et incite ses
+      communes membres à tendre toujours davantage vers la mutualisation de « prestations techniques
+      et coûteuses comme celles de délégué à la protection des données ou de responsable de la sécurité
+      des systèmes d’information (RSSI), déjà assurées par le syndicat pour son propre compte ».
+
+      Le projet d’un délégué commun à la protection des données avait été proposé par le syndicat aux
+      communes adhérentes qui ont toutes optées pour une solution différente. Ce dernier sera à nouveau
+      suggéré en 2027, tout comme le projet d’un responsable de la sécurité des systèmes d’information
+      (RSSI), conformément à la recommandation émise.
+
+
+
+2 - Une gouvernance au service de ses membres
+
+Au cours de son contrôle, la Chambre s’est attachée à auditer le fonctionnement du syndicat dans ses
+rapports avec ses adhérents. Elle a noté une rupture qui s’est opérée avec le changement de Présidence
+survenue en 2020, et qui s’est traduite à la fois par une gouvernance transparente et collégiale (a), le
+déploiement d’une démarche de qualité afin de répondre au mieux aux besoins des adhérents (b) et par
+les réflexions menées en vue de la fourniture de services « à la carte » (c).
+
+
+
+        a/ Une gouvernance transparente et collégiale
+
+      La Chambre note que le SICIO « a rénové sa gouvernance depuis 2020 en modifiant son bureau
+      syndical et en créant de nouvelles réunions de coordination avec les communes adhérentes ».
+
+      Cette gouvernance rénovée s’est concrétisée à travers le remplacement d’« une fonction de
+      secrétaire, sans voix délibérative ni indemnités, par une fonction de quatrième vice-président pour
+      permettre une représentation plus équitable des cinq communes adhérentes. ». Il en ressort que « ce
+      nouveau format a permis d’améliorer l’implication des élus et la technicité des échanges avec
+      notamment le choix de délégués concernés par les questions numériques au sein de leur commune. »
+
+      Elle s’est également accompagnée de la révision de « ses modalités d’interaction avec ses adhérents.
+      Alors que des réunions bilatérales se tenaient précédemment avec les directeurs généraux des
+      services des communes adhérentes, la nouvelle présidence a souhaité un nouveau format bilatéral
+      associant la présidence du syndicat, les élus et les directeurs responsables de l’informatique des
+      communes, avec un objectif de réunion au moins une fois par an. Plus techniques que dans leur
+      ancien format, ces réunions permettent, selon le syndicat, d’effectuer un bilan annuel et d’évoquer les
+      décisions structurantes à venir.
+
+      En outre, des réunions annuelles sont organisées depuis 2023 avec les référents applicatifs
+      thématiques des adhérents (finances, ressources humaines, enfance…). Déjà existantes dans le cadre
+      du déploiement de nouveaux projets, ces réunions, qui portent sur l’utilisation concrète des outils et
+
+
+
+
+                                                 www.sicio.fr
+Rapport d’observations définitives                                                               Page 5 sur 8
+
+      leur paramétrage, ont vocation être systématisées avec un objectif de couverture de l’ensemble des
+      thématiques applicatives à horizon 2026. Enfin, des réunions associant les directeurs des systèmes
+      d’information des communes adhérentes et une rencontre annuelle rassemblant les directions
+      générales des communes adhérentes et du syndicat ainsi que son bureau sont également prévues
+      depuis 2021. »
+
+      Par cette gouvernance, le syndicat veille à assurer le maillage le plus fin possible à tous les niveaux
+      d’action afin de construire une programmation permettant de répondre de manière complète aux
+      besoins des adhérents.
+
+
+
+      b/ Des missions et des outils répondant aux besoins de ses adhérents
+
+      La Chambre relève que le syndicat a pour volonté de couvrir, via son portefeuille applicatif,
+      « l’essentiel des services publics communaux », « les applications principales, soit celles relatives aux
+      finances, aux ressources humaines et à l’enfance, étant intégralement utilisées par les adhérents. »
+
+      Dans le droit fil de la nouvelle gouvernance plus à l’écoute des besoins de ses membres, le syndicat
+      « élabore, en sus de son PPI, un outil de compilation préparatoire aux arbitrages budgétaires portant
+      sur les sections de fonctionnement et d’investissement et recensant l’ensemble des demandes et
+      besoins des communes adhérentes. »
+
+      La Chambre salue « le déploiement d’un outil dédié à l’assistance informatique à partir de 2020 »
+      couplé à une cellule support dédiée en juin 2022 et à l’application progressive des « normes « ITIL »
+      depuis 2020, qui constituent une référence en matière d’assistance informatique ». Elle encourage le
+      syndicat à poursuivre les actions enclenchées dans la perspective de réduire davantage ses délais
+      d’intervention.
+
+      Par ailleurs, le syndicat prend « en charge sans surcoût tous les services d’accompagnement associés,
+      avec notamment de la gestion de projet, des accompagnements adaptés, du support et de la
+      formation, et administrer en propre une infrastructure et un réseau très haut débit sécurisés. »
+
+      Le financement du syndicat a aussi évolué pour répondre aux contraintes financières des collectivités
+      membres. Ainsi, « alors que, de 2019 à 2022, la répartition du financement reposait sur un ratio
+      rapportant la population de la commune adhérente à la population de l’ensemble des adhérents, le
+      syndicat a décidé en 2023 de définir une cotisation fixe, établie depuis lors à 25 euros par habitant,
+      avec un objectif de maintien tout au long de la mandature. Pour 2026, le syndicat a abaissé cette
+      cotisation à 24 euros par habitant. »
+
+      La Chambre a comparé le portail de services du SICIO avec d’autres syndicats intercommunaux. Ces
+      derniers peuvent afficher un ticket d’entrée certes moins élevé mais ils n’offrent en réalité pas une
+      palette de services aussi diverse et fournie que le SICIO, les prestations complémentaires à l’offre de
+      base étant facturées en plus. La Chambre constate en effet que « des différences non négligeables
+      existent vis-à-vis des comparables du syndicat, tant dans l’offre de services que dans la tarification. »
+
+
+
+
+                                                  www.sicio.fr
+Rapport d’observations définitives                                                              Page 6 sur 8
+
+      c/ Une mutualisation réelle qui s’adapte en permanence
+
+      Le rapport de la Chambre établit que « l’offre de service du syndicat permet la mutualisation d’une
+      infrastructure informatique sécurisée. »
+
+      Ainsi, « la seule gestion mutualisée des infrastructures système et réseau » évite « la création d’un à
+      deux postes supplémentaires au sein des communes membres. »
+
+      Par ailleurs, « si les investissements initiaux sont comparativement plus importants que dans le cadre
+      d’un hébergement externalisé auprès d’un prestataire », il est estimé « à environ 25 % les gains de
+      fonctionnement réalisés sur longue période via une gestion mutualisée de ses réseau et infrastructure
+      numériques par rapport à la formule précitée ». Cette stratégie « permet des gains de temps
+      similaires en matière d’administration et de maintenance de ces matériels ».
+
+      L’analyse du modèle du SICIO conduit la Chambre à relever que : « Le parc applicatif est géré en
+      mode « sur site » à 79 %, ce qui favorise les économies d’échelle », et permet de surcroît une plus
+      grande souveraineté numérique aux collectivités adhérentes.
+
+      Cette recherche permanente d’une mutualisation efficace conduit le syndicat à engager des
+      réflexions sur « une formule plus souple qui facilite l’adhésion de nouveaux adhérents et permette, le
+      cas échéant, un financement « à la carte ». »
+
+
+
+3 - Une gestion optimisée et sécurisée
+
+Dans un écosystème numérique soumis à des évolutions permanentes, le SICIO offre à ses adhérents des
+garanties de stabilité et de prévisibilité financières tout en optimisant son fonctionnement pour plus de
+réactivité.
+
+
+
+      a/ Une gestion RH externalisée
+
+      Le syndicat a fait le choix d’externaliser la gestion de ses ressources humaines, d’abord en s’appuyant
+      sur la commune de Choisy-le-Roi puis, à compter du 1er janvier 2021, sur celle de Villeneuve-le-Roi.
+      Cet appui porte sur la gestion de la paie, du recrutement et de la carrière des agents ainsi que, le cas
+      échéant, sur du conseil juridique.
+
+      Cette externalisation de la gestion RH du syndicat s’établit par le biais d’une convention de mise à
+      disposition, « évitant le recrutement d’agents supplémentaires. »
+
+      Le travail mené par la nouvelle présidence avec la direction des ressources humaines de Villeneuve-
+      le-Roi a conduit la Chambre à reconnaître que « la restructuration opérée à compter du second
+      semestre 2020 a permis une maîtrise de la masse salariale ».
+
+
+
+
+                                                  www.sicio.fr
+Rapport d’observations définitives                                                                  Page 7 sur 8
+
+      b/ Un management modernisé
+
+      « Compte tenu de la technicité particulière de ses missions autant que de la rareté des compétences
+      techniques recherchées », le syndicat développe une politique RH attractive et souple.
+
+      D’une part, le régime indemnitaire est constitué depuis sa création d’une « prime annuelle indexée
+      sur l’inflation et versée automatiquement à ses agents. Cette prime constitue un avantage
+      collectivement acquis au sens de l’article 111 de la loi du 26 janvier 1984 portant statut de la fonction
+      publique territoriale, et institué avant l’entrée en vigueur de cette loi. »
+
+      D’autre part, ce « régime indemnitaire récemment rénové » s’est traduit par la mise en place du
+      « régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement
+      professionnel (Rifseep) aux cadres d’emplois éligibles à mesure de la publication de ses décrets
+      d’application. »
+
+      Véritable outil de management, la part variable et incitative du Rifseep (CIA) repose sur des critères
+      d’efficacité relevés par la Chambre : « l’atteinte des objectifs fixés, la manière de servir, la réalisation
+      de formations au cours de l’année et le tutorat d’apprentis ou le remplacement d’un collègue absent
+      sur une période prolongée. »
+
+      Par ailleurs, « compte tenu de besoins particulièrement techniques en matière de ressources
+      humaines, le syndicat a vu la part de ses agents contractuels augmenter jusqu’à dépasser celle des
+      agents titulaires à compter de 2022, pour atteindre 52 % des effectifs fin 2025 ».
+
+      Le recours aux agents contractuels permet ainsi au syndicat d’être réactif sur un marché du travail
+      particulièrement exigeant s’agissant du domaine informatique.
+
+
+
+      c/ Une gestion budgétaire pluriannuelle et une absence de dette
+
+      La Chambre constate une maîtrise des dépenses de fonctionnement du syndicat : « Si elles se
+      composent majoritairement de dépenses de personnel (54 % en moyenne), la stabilisation de celles-ci
+      à 1,5 M€ permet un recul de leur poids relatif depuis 2020, passant de 60 % des charges de gestion
+      cette année-là à 56 % en 2025. »
+
+      Cette maîtrise des dépenses de fonctionnement permet au syndicat de disposer « d’un fonds de
+      roulement et d’une trésorerie abondants » conduisant à « des investissements exclusivement financés
+      par l’épargne » et ainsi à « l’absence d’emprunt ».
+
+      « Exclusivement autofinancé, l’investissement repose essentiellement sur l’épargne (84 % en moyenne
+      entre 2019 et 2025) et, dans une moindre mesure, les recettes d’investissement hors emprunt (19 %
+      en moyenne entre 2019 et 2025, à raison de 15 % de fonds de compensation de la TVA et 4 % de
+      produits de cession), le syndicat mobilisant le cas échéant ses réserves pour combler son besoin de
+      financement sans recourir à l’emprunt. »
+
+      Cet autofinancement permet d’éviter de faire peser sur les villes les risques et les frais financiers liés
+      à l’endettement.
+
+
+
+
+                                                   www.sicio.fr
+Rapport d’observations définitives                                                              Page 8 sur 8
+
+      Cette gestion prudente a ainsi permis de faire diminuer la cotisation des villes adhérentes.
+
+      Celles-ci sont par ailleurs pleinement associées à la construction et à la prévision budgétaires
+      notamment en matière d’investissement : « le syndicat délibère sur un plan pluriannuel
+      d’investissement (PPI) depuis 2020, le premier, qui portait sur la période 2020-2025, étant
+      régulièrement actualisé. »
+
+
+
+
+                                                 www.sicio.fr
+SYNDICAT INTERCOMMUNAL POUR L'INFORMATIQUE ET SES OUTILS (SICIO)
+Document non public réservé aux destinataires désignés par la chambre
+
+
+
+
+        Chambre régionale des comptes Île-de-France
+              6 cours des Roches – Noisiel – BP 187
+              77315 MARNE-LA-VALLÉE Cedex 2
+                     Standard : 01.64.80.88.88
+              Courriel : iledefrance@crtc.ccomptes.fr
+       Site : https://www.ccomptes.fr/fr/crc-ile-de-france
+
+
+
+                             53
+

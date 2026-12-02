@@ -1,0 +1,1609 @@
+TITRE: Note thématique - Les moyens de la politique de défense
+PAGE: https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Moyens-politique-de-Defense.pdf
+
+ENTITÉS ET POLITIQUES PUBLIQUES
+
+
+
+
+        LES MOYENS
+    DE LA POLITIQUE
+        DE DÉFENSE
+ UNE CRISE DE CROISSANCE
+
+
+
+
+    LES ENJEUX STRUCTURELS
+            POUR LA FRANCE
+                  DÉCEMBRE 2026
+                                                         COUR DES COMPTES 3
+
+
+
+
+                                        SOMMAIRE
+
+
+ 5   AVERTISSEMENT
+
+ 7   SYNTHÈSE
+
+11   INTRODUCTION
+
+13	1 - UNE DÉPENSE DE DÉFENSE EN FORTE HAUSSE,
+       DONT LA COHÉRENCE AVEC LES AMBITIONS
+       DE CAPACITÉS MILITAIRES DOIT ÊTRE RETROUVÉE
+
+13		       A - Un effort budgétaire croissant depuis 2015,
+               après plusieurs décennies de « dividendes
+               de la paix »
+
+16		       B - Une dépense de défense qui montre des signes
+               de surchauffe
+
+18		       C - Une nécessaire remise en cohérence de l’effort
+               budgétaire
+
+19	2 - UNE AMBITION DE CROISSANCE DES RESSOURCES
+       HUMAINES, UN MODÈLE CIBLE À CLARIFIER
+
+20		A - Un objectif de remise à niveau des ressources
+         humaines qui demeure incertain
+
+22		       B - Un modèle de ressources humaines cible
+               à définir pour répondre aux défis des nouvelles
+               formes de conflictualité
+
+24   3 - UNE ORGANISATION ET UN FONCTIONNEMENT
+        À ADAPTER AUX NOUVEAUX DÉFIS DE L’APPAREIL
+        DE DÉFENSE
+
+24		A - Le ministère doit accélérer sa montée en puissance
+         dans les nouveaux domaines de conflictualité
+
+27		       B - Une préparation à un conflit de haute intensité
+               qui nécessite un renforcement des soutiens
+SOMMAIRE
+
+
+30		     C - Une organisation complexe, qui nuit à l’efficience
+             du ministère, une démarche de simplification
+             et de modernisation à poursuivre
+
+33		     D - La dimension européenne de la politique
+             de défense française doit être pleinement
+             investie
+
+35   CONCLUSION
+
+36   RÉFÉRENCES AUX TRAVAUX DE LA COUR DES COMPTES
+                                                                     COUR DES COMPTES 5
+
+
+
+
+                                    AVERTISSEMENT
+
+La présente note de synthèse sectorielle fait partie d’une série de
+travaux réalisés par la Cour des comptes conformément à sa mission
+constitutionnelle d’information des citoyens et aux dispositions du 5° de
+l’article R. 143-11 du code des juridictions financières.
+La vocation de ces notes est de présenter de façon concise la synthèse des
+principales observations dressées par la juridiction financière à l’occasion
+de travaux antérieurement publiés, de les actualiser si nécessaire et de les
+mettre en perspective à l’échelle d’un secteur ou d’un domaine de l’action
+publique, dont le poids financier est significatif. Cette contribution à une
+appréciation documentée et précise des enjeux de politique publique ne
+prétend pas à l’exhaustivité mais la Cour a veillé à couvrir des domaines
+variés et structurants en s’appuyant sur des travaux approfondis et récents.
+Comme par le passé, la Cour vise ainsi à nourrir le débat public en ouvrant
+différentes voies de réformes possibles. Ces notes traitent de segments
+de l’action publique essentiels pour rétablir l’équilibre et la soutenabilité
+des finances publiques tout en veillant au respect des grands équilibres
+nationaux et aux politiques qui les soutiennent (compétitivité, équité
+sociale, formation, transition écologique, défense nationale, etc.).
+La présente note porte sur les moyens de la politique de défense
+(notamment en termes budgétaires, de ressources humaines, et
+d’organisation et de fonctionnement du ministère des armées), dans
+une logique d’évaluation et d’amélioration nécessaire de la qualité de la
+dépense.
+Pour produire cette note, outre un travail de synthèse des documents listés
+en référence, les rapporteurs ont organisé des entretiens avec plusieurs
+hauts responsables de l’administration (délégué général pour l’armement,
+secrétaire général pour l’administration, adjoint au major général des
+armées, directeur général adjoint des relations internationales et de la
+stratégie, directeur des ressources humaines du ministère de la défense,
+chef du contrôle général des armées et secrétaire général de la défense et
+de la sécurité nationale) afin de partager les enjeux abordés dans la note,
+en actualisant, le cas échéant, certains des constats déjà opérés. Cette note
+s’appuie également sur les nombreux échanges menés avec la direction du
+budget dans le cadre de travaux antérieurs.
+6 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+            La présente note a été délibérée par la quatrième chambre lors de la
+            séance du 24 septembre 2026, présidée par M. Cazé, président de chambre,
+            et composée de MM. Frentz, conseiller maître, Salvetti, conseiller maître en
+            service extraordinaire, ainsi que de MM. Ledroit, conseiller maître, et Morel,
+            conseiller référendaire en service extraordinaire, rapporteurs et, en tant
+            que contre-rapporteur, de M. Serre, conseiller maître. Elle a été examinée
+            et approuvée, le 12 octobre 2026, par le comité du rapport public et des
+            programmes de la Cour des comptes, composé de Mme de Montchalin,
+            Première présidente, Mme Camby, M. Lejeune, Mme Thibault, MM. Hayez,
+            Cazé, Glimet et Mme Casas, présidentes et présidents de chambre de la
+            Cour, MM. Albertini, Vught, Roux, Mmes Daussin-Charpantier, Renet et
+            Daam, présidentes et présidents de chambre régionale des comptes, et
+            Mme Hamayon, Procureure générale, entendue en ses avis.
+            Les publications de la Cour des comptes sont accessibles en ligne sur le
+            site internet de la Cour et des chambres régionales et territoriales des
+            comptes : www.ccomptes.fr.
+                                                                         COUR DES COMPTES 7
+
+
+
+
+                                                       SYNTHÈSE
+Les nouvelles menaces qui pèsent sur la sécurité nationale appellent un renforcement
+de notre appareil de défense. L’effort significatif consenti par la Nation depuis 2015
+dans le cadre des lois de programmation militaire successives s’est encore accéléré,
+portant ainsi le niveau de dépenses de défense, selon la méthode OTAN, à plus de
+2 % du PIB depuis 2024 (respectant ainsi l’engagement pris par la France au sommet
+de Newport en 2014). Entre 2025 et 2030, les dépenses annuelles de défense
+passeraient de 52,8 à 75,7 Md€ courants (hors pensions). Cette dynamique est
+appelée à se poursuivre, les pays membres de l’Organisation du traité de l’Atlantique
+nord (OTAN) ayant pris en 2025 l’engagement de porter cet effort de dépense à
+l’équivalent de 3,5 % du PIB à horizon 2035.
+Pour autant, ce redressement se heurte à plusieurs limites. L’absence de marges de
+manœuvre budgétaires effectives au regard des rigidités relevées chaque année par
+la Cour constitue sans aucun doute le risque le plus notable. En outre, la stratégie
+de ressources humaines souffre de l’absence d’une réelle vision capacitaire. Enfin,
+l’investissement dans les nouveaux champs de conflictualité (spatial, numérique,
+etc.), nécessaire pour préparer la guerre de demain, apparaît encore insuffisant.
+Le Gouvernement doit donc mettre en cohérence le calibrage budgétaire, les
+objectifs de modèle d’armées (équipements, ressources humaines et soutiens) et
+l’analyse des menaces nouvelles. Dans un contexte de crise des finances publiques,
+il est indispensable que la priorité donnée aux dépenses de défense s’accompagne
+d’un gain d’efficience (simplification et numérisation) dans les processus du
+ministère. La défense et la sécurité nationale du pays ne peuvent enfin relever du
+seul ministère des armées et des anciens combattants mais doivent également se
+mettre en œuvre avec l’ensemble des acteurs publics français, et s’inscrire dans une
+logique d’alliances et de coopérations au niveau européen.
+8 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+        Chiffres clés :
+
+              • La loi de programmation militaire, actualisée en 2026, prévoit un total de
+                436 Md€ consacrés à la défense entre 2024 et 2030 (hors pensions), soit
+                62 Md€ par an en moyenne sur une trajectoire en forte croissance1.
+              • Pour la seule année 2025, les dépenses de défense se sont élevées à
+                52,8 Md€ hors pensions2, ce qui correspond à 10 % du budget
+                général de l’État, et à 62,4 Md€, avec les pensions, soit l’équivalent de
+                2,08 points de PIB.
+              • En 2030, ce montant devrait atteindre 75,7 Md€ courants (soit
+                environ 2,5 points de PIB, en progression conformément à l’objectif
+                de 3,5 points de PIB à horizon 2035 que se sont fixé les pays
+                membres de l’OTAN).
+
+              • Le ministère des armées représente un effectif de 265 475 ETP en
+                20253, pour une masse salariale annuelle de 14,2 Md€.
+
+              • La programmation militaire fixe une cible à 275 000 militaires
+                d’active et civils en 2030, complétés à cette échéance par une réserve
+                opérationnelle de 80 000 femmes et hommes, et 10 000 appelés du
+                service national4.
+
+
+
+
+        1. Loi du 16 août 2026 actualisant la loi de programmation militaire (LPM) pour les années 2024 à 2030.
+        2. Rapport annuel de performance (RAP) de la mission Défense 2025. Crédits de paiement
+        exécutés de la mission Défense en 2025, hors CAS Pensions, attributions de produits et fonds de
+        concours inclus.
+        3. RAP 2025.
+        4. Loi du 16 août 2026 actualisant la loi de programmation militaire (LPM) pour les années 2024 à 2030.
+                                                                COUR DES COMPTES 9
+
+
+
+
+LES MOYENS DE LA POLITIQUE DE DÉFENSE
+                            UNE CRISE DE CROISSANCE
+
+Calibrer un effort budgétaire
+et des prévisions de capacités
+militaires cohérents entre eux,
+et restaurer une gestion                   Définir un modèle de ressources
+budgétaire prudente                        humaines cible répondant aux défis
+                                           des nouvelles formes de conflictualité
+                            €
+                       €€
+                                           Accélérer la montée capacitaire
+                                           dans les nouveaux domaines
+                                           de conflictualité, mieux intégrer
+                                           les innovations dans les
+                                           équipements des armées
+
+
+      Adapter le fonctionnement
+      du ministère pour assurer
+      de manière plus efficiente
+      la défense et la sécurité
+      du territoire
+                                              Investir pleinement
+                                              la dimension européenne
+                                              de la politique de défense
+                                              française
+10 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+                  Schéma n° 1 : moyens humains et capacitaires des armées à fin 2025
+
+
+
+                                                                                                    Soutien interarmées
+                                                                                               et autres (DGA, SCA, SSA, etc.)
+                                                                                                    63 515 effectis civils
+                                                               264 720                                   et militaires
+                                                    Personnels civil et militaire (ETPT)
+
+
+
+
+                      119 526                                       37 555                                44 124
+                   Armée de Terre                              Marine nationale                         Air et Espace
+
+
+
+
+                                                           4
+       6 603       275          361        + 4 000    sous-marins      1            21        184       67        74         100
+                                                       nucléaires    porte-       frégates    avions   avions hélicoptères avions
+       blindés hélicoptères éléments       drones       lanceurs                                         de
+        dont                d’artillerie                             avions         dont        de                           de
+                                                        d’engins                                     transport
+                               dont                                                 15       combat     dont              formation
+         225                                               5
+                                                      sous-marins              frégates        dont      24
+        chars                   75
+       Leclerc               CAESAR                    nucléaires             de premier       112 A 400 M
+                                                       d’attaque                 rang        rafales    Atlas
+
+
+
+      Source : Cour des comptes à partir de données du ministère des armées (Les chiffres clés de la défense
+      2026) ; effectifs en ETPT
+      NB : 4 sous-marins nucléaires d’attaque en service, un cinquième livré et en vérification des caractéristiques
+      militaires.
+                                                                          COUR DES COMPTES 11
+
+
+
+
+                                           INTRODUCTION
+La période actuelle est marquée par de profonds bouleversements géopolitiques,
+une accélération inédite des progrès technologiques et l’extension des domaines de
+conflictualité. Dans ce contexte, l’objectif du ministère des armées et des anciens
+combattants d’assurer la supériorité opérationnelle de nos forces en cas de conflit
+doit reposer sur une aptitude renforcée à s’adapter aux évolutions en cours.
+Les guerres en Ukraine et au Proche-Orient sont révélatrices des nouvelles
+menaces qui pèsent sur le pays. Recensées à l’occasion de la Revue nationale
+stratégique (RNS) publiée en 2025, ces menaces sont avancées à l’appui de l’effort
+budgétaire important consacré à la défense ces dernières années, encore accru
+récemment à l’occasion de l’actualisation de la loi pour la programmation militaire
+2024-2030 intervenue à l’été 2026.
+Cette trajectoire budgétaire constitue un effort très significatif de la Nation, faisant
+d’ici 2030 du financement des armées la première mission budgétaire parmi les
+dépenses pilotables de l’État.
+Pour autant, la montée en puissance effective de l’appareil de défense, et donc la
+qualité de la dépense de défense, est aujourd’hui confrontée à des limites et à des
+risques identifiés par la Cour à l’occasion de récents travaux.
+La Cour rappelle dans la présente note les fragilités susceptibles d’entraver
+l’atteinte des objectifs de défense et de sécurité nationale du territoire, tant sur le
+plan budgétaire (chapitre 1) que sur celui des ressources humaines (chapitre 2) ou
+de l’organisation et du fonctionnement du ministère (chapitre 3). Dans chacun de
+ces trois domaines, elle souligne les leviers d’amélioration pouvant être mobilisés
+pour inscrire dans la durée le redressement engagé de l’appareil de défense, afin de
+répondre aux nouveaux défis.
+Ce document constitue une synthèse de travaux récents de la Cour, qui sont
+recensés en fin de document. Il n’a donc pas vocation à couvrir la totalité des enjeux
+majeurs du ministère des armées et des anciens combattants, soit qu’ils n’aient
+pas fait l’objet de contrôles récents de la Cour, soit que les observations définitives
+issues de contrôles les concernant n’aient pas été publiées au titre de la protection
+du secret de la défense nationale.
+Ainsi, bien que certaines composantes majeures de la défense nationale soient
+inscrites comme des priorités dans la LPM 2024 2030 actualisée en août 2026, la
+présente note n’y consacre pas de développements spécifiques. C’est notamment
+le cas de la dissuasion nucléaire, des drones, du numérique au sein des armées ou
+encore des munitions. A fortiori, ce travail n’a pas non plus pour objet de formuler
+des observations ou des recommandations d’évolution des ambitions stratégiques
+nationales, qui conditionnent cependant étroitement les montants et les types de
+crédits alloués, annuels comme pluriannuels.
+                                                                                                      COUR DES COMPTES 13
+
+
+
+
+1 - UNE DÉPENSE DE DÉFENSE EN FORTE HAUSSE,
+DONT LA COHÉRENCE AVEC LES AMBITIONS DE CAPACITÉS
+MILITAIRES DOIT ÊTRE RETROUVÉE
+Depuis 2015, le ministère des armées bénéficie                     A - Un effort budgétaire croissant
+d’un budget en forte hausse. Cette dynamique                       depuis 2015, après plusieurs décennies
+e st à m et t re e n re g a rd d e s ré d u c t i o n s            de « dividendes de la paix »
+budgétaires qui l’ont précédée, et s’inscrit                       Les dépenses militaires de la France couvrent
+dans un contexte mondial d’augmentation                            à la fois les dépenses d’équipement en
+des dépenses de défense. Malgré ces moyens                         armements et matériels et d’infrastructures,
+croissants, le ministère doit rester prudent                       la préparation opérationnelle des trois armées
+                                                                   (entraînement, soutiens, etc.) et l’emploi
+dans sa gestion budgétaire et maîtriser sa
+                                                                   des forces, ainsi que les dépenses de masse
+trajectoire de report de charges. Il doit pour                     salariale et les dépenses de recherche et de
+cela remettre en cohérence sa trajectoire                          renseignement. Depuis 2006, ces dépenses
+budgétaire et ses ambitions capacitaires, à                        sont rassemblées dans la mission Défense du
+l’occasion d’un nouvel exercice de réflexion                       budget de l’État. Avec 52,8 Md€ de crédits
+stratégique.                                                       consommés en 2025 (auxquels viennent
+                                                                   s’ajouter 9,3 Md€ de pensions principalement
+                                                                   militaires, soit un total de 62,1 Md€ pensions
+                                                                   incluses), la mission Défense représente 10 %
+                                                                   du budget général de l’État.
+
+           Graphique n° 1 : répartition des crédits 2025 de la mission Défense (en Md€)
+
+      P146 - Équipement des forces             P178 - Préparation des forces       P212 - Soutien à la politique de défense
+
+
+
+
+                                                  Préparation       Préparation
+                                                   des forces        des forces
+          Engagement                                navales          aériennes
+                                Dissuasion
+           et combat                                  4,2               3,8               Dépenses de personnel
+              7,1                  5,7                                                     (hors CAS Pensions)
+                                                                                                   14,2
+
+                                                   Logistique       Préparation
+                                                   et soutien        des forces
+                                                  interarmées        terrestres
+                                  Protection
+                                  sauvegarde          3,3               2,7
+       Comman-       Projection                                                           Autre         Politique immobilière
+        dement        mobilité       1,3                                                  0,9                  0,9
+                                                 Plannification       Surcoûts
+          2,4           2,0          Autre
+                                                  et conduite
+                                                 des opérations
+                                                                        OPEX        Prospective de défense, Renseignement
+                                                                     et MISSINT     relations internationales
+                                     0,7              1,3               0,3                 1,6                  0,5
+                                                                                   P144 - Environnement et prospective
+                                                                                   de la politique de défense
+
+
+    Source : Cour des comptes, à partir des rapports annuels de performance de la mission Défense 2025 ; crédits de paiement
+14 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+Le budget de la défense se caractérise par sa                    Depuis les attentats de 2015 ayant frappé
+part importante de dépenses d’investissement,                    le territoire national, le budget consacré à
+notamment pour les grands programmes                             la défense nationale est en hausse : il a ainsi
+d’armements ou les infrastructures de défense :                  augmenté de 59 % en euros courants entre
+en 2025, elles ont représenté près de 17 Md€,                    2015 et 2025 (32 % en euros constants, c’est-
+soit les trois quarts de la totalité des dépenses                à-dire en tenant compte de l’inflation de 21 %
+d’investissement de l’État.                                      sur la période). Cette dynamique, qui s’est
+Afin de sécuriser le financement de ces grands                   accélérée depuis l’invasion de l’Ukraine en 2022
+p ro g ra m m e s d ’a r m e m e nt p lu r i a n n u e l s       et la dégradation du contexte géopolitique, est
+et de dégager une vision à moyen terme de                        amenée à se poursuivre dans les années à venir.
+l’évolution du format des armées, des lois de                    La loi de programmation militaire actualisée
+programmation militaire fixent une trajectoire                   prévoit ainsi que le budget de la défense
+budgétaire prévisionnelle sur plusieurs années,                  atteigne 75,7 Md€ hors pensions en 2030. Si
+ainsi que les objectifs capacitaires associés. La                cette trajectoire définie par la LPM en vigueur
+loi de programmation militaire actuelle couvre                   à la date de la présente note est respectée, le
+les années 2024 à 2030 et prévoit, à la suite de                 budget annuel consacré à la défense aura donc
+son actualisation en 20265, un total de 436 Md€                  été multiplié par 2,3 entre 2015 et 2030, en
+de ressources budgétaires pour la défense sur                    euros courants.
+les sept années de la période (hors pensions).
+
+Graphique n° 2 : trajectoire du budget de la mission Défense de 2015 à 2030 (en Md€ courants)
+
+      80
+                                                                                                                   75,7
+                                                                                                            72,6
+                                                                                                     69,5          8,2
+      70
+                                                                                              63,3          8,7
+                                                                                                     9,1
+      60                                                                               57,1   6,5
+                                                                                       3,5
+      50
+
+      40
+                                                                                                                   67,4
+      30                                                                                             60,4 63,9
+                                                                                         56,9
+                                                                               52,8 53,7
+                                                        49,2
+      20                                 40,9 43,1 45,9
+                                    38,3
+           33,2 33,3 34,1 35,0 36,6
+      10
+
+       0
+           2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030
+                                 Budget (Mds €)                     Budget voté en 2026 (Mds €)
+                                 À partir de 2027, crédits annoncés dans la loi de programmation
+
+
+     Source : Cour des comptes. Crédits de paiement de la mission Défense exécutés (2015 à 2025), ressources ouvertes en
+     LFI (2026), et programmées par la loi de programmation militaire actualisée (2027 à 2030), hors pensions
+
+
+5. Loi du 16 août 2026 actualisant la loi de programmation militaire (LPM) pour les années 2024 à 2030.
+                                                                                              COUR DES COMPTES 15
+
+
+
+
+À l’échelle nationale, dans un contexte de                    étant principalement axé sur des interventions
+contraintes croissantes sur les finances publiques            expéditionnaires loin de la métropole), la
+qui conduisent à des réductions budgétaires pour              dissuasion nucléaire en restant le cœur.
+la grande majorité des autres politiques publiques,
+                                                              L’augmentation du budget de la défense des
+le budget des armées constitue une exception.
+                                                              dernières années est aussi à mettre en regard
+L’augmentation significative des dépenses de
+                                                              des réductions budgétaires antérieures engagées
+défense traduit l’ambition nationale portée en la
+                                                              entre 1990 et 2015. Après la fin de la guerre
+matière par le Gouvernement et le Parlement, afin
+                                                              froide, les dépenses militaires françaises ont
+de répondre à un accroissement des menaces et
+                                                              en effet progressivement décru en euros
+à la dégradation de l’environnement sécuritaire
+                                                              constants, conséquence de l’éloignement des
+mondial. La Revue nationale stratégique de 2025
+                                                              menaces directes sur le territoire national. Ces
+pointe ainsi un « risque particulièrement élevé
+                                                              « dividendes de la paix » se sont accompagnés
+d’une guerre majeure de haute intensité en dehors
+                                                              de transformations profondes de notre
+du territoire national en Europe, qui impliquerait
+                                                              modèle d’armée, en lien avec l’évolution de ses
+la France et ses alliés en particulier européens, à
+                                                              missions : baisse significative des effectifs (et
+l’horizon 2030, et verrait notre territoire visé en
+                                                              professionnalisation de l’armée française en
+même temps par des actions hybrides massives ».
+                                                              1996), réorganisations internes privilégiant les
+Ces ressources budgétaires croissantes sont                   synergies interarmées (réforme des soutiens) et
+destinées à financer la transformation des                    réduction des dépenses d’équipement. L’inversion
+armées, mieux équipées et mieux préparées                     de tendance opérée depuis 2015 intervient ainsi
+pour faire face tant à un engagement de haute                 après vingt années de moindre investissement
+intensité qu’à un affrontement hybride (le modèle             dans la défense post-guerre froide.
+qui prévalait depuis la fin de la guerre froide
+
+Graphique n° 3 : dépenses militaires en part du produit intérieur brut (PIB) en France de 1988 à 2024
+
+    3,00 %
+
+
+    2,80 %
+
+
+    2,60 %
+
+
+    2,40 %
+
+
+    2,20 %
+
+
+    2,00 %
+
+
+    1,80 %
+          1988       1992       1996       2000       2004       2008       2012       2016       2020    2024
+
+
+   Source : Cour des comptes, à partir de données du Stockholm International Peace Research Institute
+16 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+À l’échelle mondiale, une dynamique similaire                 Atalanta et Irini au large de l’Afrique) et otanien
+de remontée en puissance des moyens de la                     (opérations Aigle et Lynx de renforcement du flanc
+défense s’observe dans la plupart des pays, dans              est de l’OTAN), est devenue le troisième pays en
+un contexte de tensions géopolitiques croissantes.            dépenses militaires après l’Allemagne (101 Md€
+Au niveau européen, la France, qui dispose                    en 2025) et le Royaume-Uni (79 Md€ en 2025). La
+numériquement de la deuxième armée la plus                    croissance des dépenses de défense française
+importante (202 000 militaires d’active) derrière             sur les dix dernières années est ainsi plus faible
+la Pologne, et apporte une contribution parfois               que celle de l’Allemagne, du Royaume-Uni, ou
+prépondérante aux opérations militaires sous                  même de l’Espagne ou de l’Italie (voir graphique
+pavillon européen (comme les opérations Aspides,              ci-dessous)6.
+
+          Graphique n° 4 :comparaison des dépenses de défense de six pays européens
+                                      (en Md€ courants)
+
+       120
+
+
+       100
+
+
+         80
+
+
+         60
+
+
+         40
+
+
+         20
+
+
+          0
+              2015     2016     2017     2018      2019     2020       2021   2022      2023    2024    2025
+                 Pologne        France          Allemagne          Italie     Espagne          Royaume-Uni
+
+
+
+       Source : Cour des comptes, à partir de données du Stockholm International Peace Research Institute
+       (dépenses de pensions inclues)
+
+
+B - Une dépense de défense                                    Comme le souligne la Cour depuis plusieurs
+qui montre des signes de surchauffe                           années dans ses notes d’exécution budgétaire,
+Même si cette remontée en puissance des                       le ministère des armées bénéficie bien chaque
+moyens de la défense est cohérente avec                       année depuis 2017 des crédits prévus dans les
+les ambitions nationales, la gestion de                       lois de programmation militaire « à l’euro près »,
+ces moyens accrus montre des signes de                        contrairement aux lois de programmation
+surchauffe et de manque de prudence par                       antérieures, rarement respectées.
+rapport à d’éventuels aléas.
+
+
+6. La France se distingue néanmoins de ses voisins européens par sa capacité à engager rapidement ses forces armées
+en réponse aux crises (l’exemple emblématique étant la crise du Proche-Orient) et par ses dépenses d’équipement
+bénéficiant majoritairement à la base industrielle et technologique de défense souveraine.
+                                                                                                COUR DES COMPTES 17
+
+
+
+
+Cependant, les surcoûts liés aux missions                      Plutôt que de renoncer à certains de ces objectifs
+intérieures (opération SENTINELLE, sécurisation                capacitaires, le Gouvernement a préféré ces
+des Jeux olympiques et paralympiques, etc.),                   dernières années recourir à l’augmentation
+aux opérations extérieures et aux missions                     du report de charges 8 comme moyen de
+opérationnelles des armées (notamment la                       financement supplétif : le ministère des armées
+contribution aux opérations de l’OTAN à l’est                  engage ainsi des dépenses au-delà des crédits
+de l’Europe), ainsi que les coûts liés à l’aide                disponibles, en reportant leur paiement effectif
+                                                               sur l’exercice comptable suivant. Ce mécanisme
+à l’Ukraine (recomplétement des matériels
+                                                               se reproduisant de façon croissante depuis 2022,
+cédés, coûts des formations, etc.) sont jusqu’ici
+                                                               le report de charges de la mission Défense a
+souvent sous- estimés dans les budgets
+                                                               atteint fin 2025 le montant considérable de
+annuels. Les surcoûts excédant la provision
+                                                               8,1 Md€. Une telle dynamique du report de
+correspondante, partiellement couverts en loi de               charges, que la Cour critique depuis plusieurs
+finances de fin de gestion par un mécanisme de                 années9, soulève des questions sur la capacité
+solidarité interministériel, viennent donc réduire             du ministère à en maîtriser le retour à un niveau
+la part du budget effectivement consacrée à                    acceptable et fait donc peser un risque sur la
+la modernisation et au renouvellement des                      soutenabilité du budget du ministère des armées.
+matériels. En conséquence, les ressources                      En outre, ces reports de charges génèrent des
+financières conformes à la loi de programmation                intérêts moratoires dus par le ministère au titre
+militaire s’avèrent in fine insuffisantes pour                 de ses retards de paiement (64,2 M€ payés en
+atteindre les cibles annuelles fixées en matière               2025) et pèsent sur la trésorerie des fournisseurs
+d’équipement et de format des armées7.                         du ministère (en particulier pour les PME et ETI).
+
+          Graphique n° 5 : évolution du report de charges de la mission Défense (en M€)
+
+
+
+
+            Source : Cour des comptes, notes d’exécution budgétaire
+
+
+7. À la suite d’une recommandation de la Cour, la loi d’actualisation de la programmation militaire du 16 août 2026
+a élargi le périmètre de la provision des opérations extérieures et missions intérieures aux surcoûts liés aux missions
+opérationnelles de réassurance sur le flanc Est de l’Europe. Le montant de la provision a été réhaussé à cette occasion.
+Cependant, compte-tenu des surcoûts constatés en 2025, le risque d’une sous-estimation de cette provision perdure.
+8. Le « report de charges » représente les paiements dus au titre de l’année en cours mais qui ne seront réalisés qu’en
+début d’année suivante (il est composé comptablement des dettes fournisseurs et des charges à payer).
+9. Cour des comptes, notes d’exécution budgétaire de la mission Défense, pour les années 2023, 2024 et 2025.
+18 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+La loi d’actualisation de la programmation          budget de la défense, et les choix politiques
+militaire 2024-2030, votée mi-2026, est ainsi       possibles face à une éventuelle crise des
+venue corriger une forme de « bascule avant » du    finances publiques ou à un changement de
+ministère des armées en matière budgétaire, en      stratégie en matière de défense.
+allouant 36 Md€ supplémentaires à la défense
+                                                    Dans un contexte de finances publiques
+sur la période. Cette loi prévoit en outre dans
+                                                    contraintes, un tel effort budgétaire peut
+son rapport annexé une réduction progressive
+                                                    entraîner un effet d’éviction du financement
+du taux de report de charges, pour ramener
+                                                    des autres politiques publiques, qui relève de la
+celui-ci à 13 % des crédits de la mission           décision politique. Il doit donc s’accompagner
+défense (hors masse salariale) en 2030 (contre      d’une exigence de transparence, de cohérence
+22 % en 2025), ce qui va dans le sens d’une         et d’efficience dans la dépense de défense.
+recommandation antérieure de la Cour. Il
+convient que le ministère des armées suive cette
+                                                    C - Une nécessaire remise
+trajectoire de manière volontariste.
+                                                    en cohérence de l’effort budgétaire
+Plus largement, les dépenses de défense sont        et de l’ambition capacitaire
+très « rigides ». En effet, les engagements
+                                                    La recherche d’un « modèle d’armée complet »
+pluriannuels pris par le ministère (par exemple,
+                                                    constitue, depuis la seconde Guerre mondiale,
+pour les grands programmes d’armement)
+                                                    un principe central de la stratégie militaire
+engendrent des paiements sur plusieurs
+                                                    française. Articulé autour de la dissuasion
+années successives, qui s’ajoutent au report
+                                                    nucléaire (qui représente environ 12 % du
+de charges pour constituer les « restes
+                                                    budget total de la défense), ce modèle vise à
+à payer ». Ainsi, plus de 70 % des crédits
+                                                    garantir l’autonomie stratégique de la France
+ouverts pour la défense début 2026 (hors
+                                                    et sa capacité à intervenir sur l’ensemble
+masse salariale) seront consacrés à des
+                                                    du spectre des opérations. Ce choix procure
+paiements issus d’engagements pris les années
+                                                    une capacité d’action souveraine unique en
+antérieures. Cette situation entraîne une forte
+                                                    Europe, mais il conduit également à disperser
+rigidité du budget de la défense : une large
+                                                    les ressources entre un grand nombre de
+part des crédits disponibles étant dévolue à
+                                                    fonctions et de milieux, au risque d’aboutir
+des dépenses obligatoires, le ministère des         à une armée « échantillonnaire », disposant
+armées ne dispose que de peu de marges de           d e c a p ac i té s n o m b re u s e s m a i s p a r fo i s
+manœuvre pour s’adapter en cours d’année            insuffisamment massifiées. Les dernières lois
+à des aléas ou des dépenses imprévues, ou           de programmation militaire ont principalement
+encore pour réorienter des masses budgétaires       visé à compenser les effets de plusieurs
+vers de nouveaux domaines prioritaires.             décennies de réductions budgétaires, mais
+Enfin, le montant total d’engagements déjà pris     sans opérer pour autant de véritables remises
+et dont le paiement sera dû dans les années à       en question du modèle d’armée. La décision,
+venir est considérable : il s’élevait à 117,4 Md€   prise fin 2025, du lancement du chantier du
+à fin 2025, soit 2,7 années de ressources de        nouveau porte-avions, est une illustration,
+la mission Défense. Cette situation contraint       parmi d’autres, du maintien traditionnel du
+fortement la trajectoire à moyen terme du           « modèle d’armée complet ».
+                                                                                              COUR DES COMPTES 19
+
+
+
+
+Depuis 2015, la remontée en puissance des                     Malgré l’actualisation de la loi de programmation
+armées s’est faite par étapes successives, en                 militaire 2024-2030, qui prévoit 36 Md€
+superposant de nouvelles priorités stratégiques               supplémentaires sur la période mais réhausse
+sans réellement en abandonner d’anciennes.                    aussi certains objectifs capacitaires, des
+La loi de programmation militaire 2024-                       incertitudes demeurent quant à la possibilité de
+203010 consacre ainsi des « efforts budgétaires               financer l’ensemble des capacités annoncées.
+prioritaires », à hauteur de 16 Md€ pour les
+                                                              Il est donc nécessaire de clarifier et mettre
+munitions, de 13 Md€ pour la souveraineté
+                                                              en cohérence l’analyse des menaces, le
+outre-mer, de 10 Md€ sur la période pour
+                                                              modèle d’armée et sa déclinaison en contrats
+l’innovation, de 6 Md€ pour l’espace, de
+                                                              opérationnels11, et les trajectoires capacitaires
+5 Md€ pour les drones et robots, de 5 Md€
+p o u r l a d é fe n s e s u r f a c e - a i r, d e 5 M d €   et budgétaires qui s’en déduisent. En d’autres
+pour le renseignement, de 4 Md€ pour                          termes, les objectifs fixés doivent s’inscrire
+la cybersécurité, ou encore de 2 Md€ pour                     dans le cadre des ressources garanties.
+les forces spéciales. Ces nouveaux axes                       Une telle démarche pourrait par exemple
+d’effort viennent se superposer à l’ambition                  prendre la forme d’un nouvel exercice de
+capacitaire préexistante, dans une logique                    type Livre blanc, dans l’objectif de dégager
+de sédimentation plutôt que de réallocation                   une vision stratégique globale et partagée.
+stratégique des moyens, limitant la capacité                  Des choix politiques devront être assumés
+du ministère à accélérer dans les domaines                    entre trajectoire budgétaire et ambitions
+technologiques émergents.                                     opérationnelles. Même à modèle constant, des
+Ces non-choix politiques ont contribué à alimenter            choix et des renoncements raisonnés pourront
+la situation de surchauffe budgétaire évoquée                 s’avérer justifiés, à défaut de réhausser une
+précédemment, à l’écart entre les trajectoires                nouvelle fois la trajectoire de crédits.
+des annuités budgétaires et des échéances
+capacitaires, et aux impasses et retards dans les
+capacités nécessaires qui en découlent.
+
+
+II - UNE AMBITION DE CROISSANCE DES RESSOURCES HUMAINES,
+UN MODÈLE CIBLE À CLARIFIER
+
+La loi de programmation militaire 2024-2030                   de concurrence accrue sur le recrutement
+a fixé un objectif de croissance des effectifs                des compétences recherchées, le ministère
+du ministère des armées et des anciens                        est confronté à des fragilités porteuses de
+combattants, portant ainsi le nombre de                       risques pour atteindre cette cible. Par ailleurs,
+personnels militaires et civils de 265 475 ETP                la revue nationale stratégique de 2025 a
+en 2025 à 275 000 en 2030. Dans un contexte                   consacré la per tinence d’un modèle de
+démographique défavorable, mais également                     ressources humaines adossé au réarmement
+
+
+10. Dans sa version initiale de 2023.
+11. Les « contrats opérationnels » désignent les objectifs d’engagement et les niveaux de capacité opérationnelle que
+les armées doivent être en mesure de fournir.
+20 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+moral de la Nation et reposant davantage sur la                  Le ministère, faisant alors de la maîtrise des
+mobilisation des citoyens (105 000 réservistes et                schémas d’emplois et de la masse salariale une
+50 000 « service national volontaire » en 2035).                 priorité12, a évolué dans son organisation, à partir
+Une telle architecture des ressources humaines,                  de 2014. D’une part, il a structuré un partage
+au caractère plus hybride, pose la question                      des responsabilités au sein d’une construction
+de sa soutenabilité et de sa cohérence avec la                   constituée de trois entités : les gestionnaires13,
+montée en puissance capacitaire des armées.                      les employeurs14 et, sous l’autorité du secrétaire
+                                                                 général pour l’administration, la direction
+A - Un objectif de remise à niveau                               ministérielle des ressources humaines 15
+des ressources humaines                                          (DRH-MD). D’autre part, il a regroupé l’ensemble
+qui demeure incertain                                            des crédits de personnel de la mission Défense
+                                                                 au sein du programme 212 - Soutien de la
+L’effort budgétaire consenti par la Nation au                    politique de défense.
+profit de la défense et de la sécurité nationale
+du pays doit trouver sa traduction dans la                       Pensée en période de décroissance des
+montée en puissance des équipements des                          effectifs, cette organisation est peu adaptée
+armées, mais également dans la définition                        à l’inversion de la tendance prévue dans la
+                                                                 programmation militaire en cours, notamment
+des effectifs correspondants à cette nouvelle
+                                                                 en raison de contraintes de gestion parfois trop
+trajectoire. Pour répondre à ces attentes, la
+                                                                 importantes et d’un déficit de déconcentration
+LPM 2024-2030 a fixé un objectif de croissance
+                                                                 et de subsidiarité, qui entravent la fluidité
+du personnel militaire et civil du ministère, avec
+                                                                 des recrutements. Un retard par rapport aux
+une cible fixée à 275 000 à la fin de la période
+                                                                 cibles était d’ailleurs constaté pour les années
+(210 000 militaires et 65 000 civils).
+                                                                 2022 et 2023. Même si l’année 2024 a permis
+Alors que cette hausse s’inscrit dans la continuité              de retrouver une trajectoire plus conforme
+de l’inflexion opérée à partir de 2015 après                     au schéma d’emplois défini, les mécanismes
+les attentats terroristes, elle subit encore les                 budgétaires actuels (notamment la mise à
+conséquences des années de diminution des                        l’arrêt du dispositif d’avance-retard 16 en
+effectifs du ministère. En effet, entre 2005 et                  2023), n’ont pas permis un rattrapage de ce
+2015, 54 000 postes ont été supprimés au sein du                 déficit. Ainsi, le ministère comptait seulement
+ministère dans le cadre de la révision générale des              264 800 équivalents temps plein fin 2024, avec
+politiques publiques (RGPP), dont la moitié dans                 un objectif de 275 000 personnes à horizon
+les services de soutien interarmées.                             2030 (LPM 2024-2030).
+
+
+12. En réponse à des dépassements récurrents de crédits du titre 2, d’un montant cumulé de près d’1,4 Md€ entre
+2010 et 2014.
+13. Les gestionnaires sont les directeurs des ressources humaines de 13 entités, armées ou services, dont la mission
+est de recruter, former et administrer le personnel afin de pourvoir les besoins quantitatifs et qualitatifs des différents
+employeurs du ministère.
+14. Les 40 employeurs sont les responsables de programme (chef d’état-major des armées, délégué général pour
+l’armement et secrétaire général pour l’administration), mais aussi ceux qui leur sont rattachés (comme, par exemple,
+le directeur central du service de santé des armées), et enfin d’autres qui ne leur sont pas subordonnés. Ils expriment
+leurs besoins auprès des gestionnaires.
+15. Le directeur des ressources humaines du ministère (DRH – MD) élabore, conduit et met en œuvre la politique RH
+ministérielle.
+16. Ce mode de gestion, qui a été pratiqué jusqu’en 2023 au sein du ministère, offrait davantage de souplesse
+(appréciation du respect de la trajectoire de recrutement sur plusieurs années) pour faciliter le rattrapage du retard des
+schémas d’emplois non réalisés les années antérieures. Ce mécanisme devrait de nouveau être mobilisé en gestion 2026.
+                                                                                         COUR DES COMPTES 21
+
+
+
+
+Le graphique ci-dessous permet d’apprécier l’écart de réalisation des effectifs en LPM 2019-2025,
+puis le nouveau retard constaté en 2022 et en 2023 au regard des cibles affichées.
+
+             Graphique n°6 : évolution des effectifs du ministère des armées (en ETP)
+
+
+
+
+    Source : Cour des comptes, à partir de données ministère des armées
+
+
+De surcroît, cette démarche de croissance                    Dans le rappor t annexé au projet de loi
+des ressources humaines s’effectue dans un                   actualisant la LPM 2024-2030, le ministère
+environnement national globalement plus                      reconnaît que « pour atteindre cette cible
+défavorable pour l’atteinte des objectifs                    d’effectifs, il faudra gagner la bataille des
+ministériels : la déprise démographique du                   compétences et de la fidélisation ». Après
+pays réduit progressivement l’assiette des                   plusieurs années de difficultés persistantes
+recrutements de jeunes adultes, certaines                    de recrutement et de fidélisation, le ministère
+attentes nouvelles de la population accroissant              a donc engagé une démarche d’amélioration
+cette contrainte (moindre tolérance aux                      de son attractivité et de fidélisation de son
+sujétions de la vie militaire, plus faible                   personnel (revalorisations au titre de la
+appétence des jeunes pour les métiers                        « nouvelle politique de rémunération des
+techniques ou scientifiques qui accroissent la               militaires », plans Famille et Fidélisation 360,
+tension sur certaines compétences critiques).                etc.). La Cour constate que le schéma d’emplois
+La trajectoire d’effectifs, déjà en décrochage               a bien été réalisé ces deux dernières années,
+par rapport aux objectifs de la LPM, est donc                le nombre de départs définitifs du personnel
+exposée à des risques externes identifiés par                militaire apparaissant en diminution en 2024,
+l’ensemble des acteurs de la gouvernance des                 sans qu’il soit établi à ce stade que la situation
+ressources humaines du ministère.                            est imputable à l’action du ministère.
+22 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+Par ailleurs, la nécessité de recrutements massifs            Une transformation de la fonction est engagée
+(plus de 20 000 par an) devra s’accompagner                   grâce à la mise en place du projet OPERHA,
+d’une stratégie ministérielle pour recruter des               chantier majeur de modernisation des systèmes
+compétences parfois critiques et rares, compte                d’information RH à horizon 2032. La réalisation
+tenu de l’évolution accélérée des métiers,                    de ce SIRH ministériel, qui vise notamment à
+en partie liée aux ruptures technologiques à                  revenir à un nombre d’une quarantaine de SI
+l’œuvre : des recrutements de profils prioritaires            seulement, est une priorité définie par le ministère,
+(compétences cyber, data, IA) doivent ainsi être              porteuse d’opportunités de convergence et de
+anticipés, ce besoin accru de qualification et                rationalisation. Pour autant, au regard des échecs
+de compétences technologiques confrontant                     rencontrés par l’État dans des grands chantiers
+le ministère à la partie la plus compétitive du               de SIRH (SIRHEN et Louvois), elle doit faire l’objet
+marché de l’emploi. Une telle évolution appelle               d’une vigilance toute particulière, avec une
+également une réflexion plus stratégique sur                  équipe de projet suffisamment dimensionnée
+l’équilibre entre civils et militaires au sein du             en nombre et en compétences et une trajectoire
+ministère, les différences de sujétion, voire de              budgétaire impérativement sécurisée dans la
+milieu s’estompant, dans un contexte de conflit               programmation militaire. Traumatisme encore
+hybride où les compétences les plus critiques                 présent compte tenu des préjudices financiers
+sont surtout présentes dans le monde civil.                   subis par des dizaines de milliers de militaires
+Enfin, le processus de gestion prévisionnelle des             au moment du paiement de leur solde, la crise
+ressources humaines, lourd et chronophage,                    du système d’information Louvois17 illustre les
+apparaît encore insuffisamment orienté vers les               risques majeurs, y compris pesant sur les finances
+compétences et doit être rénové.                              publiques, auxquels l’absence d’un pilotage
+Un dernier élément de fragilité freine le ministère           adapté du projet expose le ministère.
+dans l’atteinte de ses objectifs : le déficit d’outils
+                                                              B - Un modèle de ressources humaines
+adaptés au service d’une fonction ressources
+humaines (RH) confrontée à des enjeux
+                                                              cible à définir pour répondre aux défis
+majeurs, tant dans la gestion et l’administration
+                                                              des nouvelles formes de conflictualité
+quotidiennes des 265 000 civils et militaires, que            Le respect de la cible d’emplois définie par la LPM
+pour anticiper les compétences nécessaires à la               constitue une priorité. Pour autant, des réflexions
+réalisation des contrats opérationnels des armées.            plus systémiques sont également menées pour
+La mise en œuvre de la stratégie ministérielle                définir un modèle de ressources humaines cible,
+doit ainsi pouvoir reposer sur des systèmes                   tant pour son format que pour sa typologie,
+d’information RH (SIRH) de qualité déchargeant                adapté aux enjeux retracés dans la RNS 2025
+en outre les 16 000 agents concernés de la                    et, notamment, à l’hypothèse d’une crise ou
+fonction d’activités d’exécution répétitives et               d’un engagement majeur. « Sans rompre avec
+chronophages. Or, la multiplicité de ces SIRH (le             le modèle d’armée au format humain renforcé »
+ministère en dénombre aujourd’hui 346), atomisés              défini dans la LPM 2024-2030, il s’agit par ailleurs
+au sein des armées, des directions et des services            de « renforcer le pacte noué entre notre Nation et
+et dont certains sont obsolètes, est préjudiciable à          notre armée », objectif affiché dans le rapport
+la bonne réalisation de ces missions.                         annexé au projet de loi actualisant la LPM.
+
+
+17. Le logiciel à vocation interarmées de la solde (LOUVOIS), lancé en 1996, a été marqué par de graves défaillances
+provoquant des erreurs importantes sur la solde de dizaines de milliers de militaires.
+                                                                                                COUR DES COMPTES 23
+
+
+
+
+Dans un contexte d’accélération des nouvelles                  En doublant la réserve opérationnelle – la cible
+formes de conflictualité, la RNS 202518 pose                   de la LPM actualisée est à 80 000 en 2030 et
+des orientations sur le volet RH, déclinées en                 105 000 en 2035 – et en faisant progressivement
+une nouvelle architecture plus « hybride » et                  monter en puissance le ser vice national
+reposant davantage sur la mobilisation des                     (3 000 recrutés en 2026, 10 000 en 2030 pour un
+citoyens, ce qui appelle un « réarmement moral                 objectif final fixé à 50 000 en 2035), le ministère
+de la Nation ». L’augmentation de la réserve et                a vocation à pouvoir mobiliser une ressource
+la mise en place du service national volontaire                humaine de plus en plus importante et qui
+(SNV) s’inscrivent ainsi dans un contexte                      se situerait bien au-delà des effectifs de ces
+qui appelle une plus grande résilience de la                   dernières décennies.
+population, mais aussi dans celui de la déprise
+                                                               Ainsi, plusieurs projections ont été réalisées par
+démographique, qui va réduire les viviers de
+                                                               la Cour aux horizons 2030, 2035 et 2040, au
+recrutement traditionnels des armées.
+                                                               regard des hypothèses retenues par la LPM et
+La traduction de ces orientations bouleverse                   des disponibilités constituées par les militaires
+le modèle RH actuel, constitué en cible de                     partants et les personnes ayant accompli un
+210 000 militaires et de 65 000 agents civils,                 SNV, rappelables pendant cinq années.
+auxquels s’ajoutent près de 45 000 réservistes.
+
+   Graphique n° 7 : évolution des effectifs d’active et de la réserve mobilisable des armées –
+             Scénarios de développement du service national volontaire (SNV)
+
+
+
+
+             Source : Cour des comptes, à partir de données ministère des armées
+             Hypothèses : 10 000 SNV en 2030 (cible de la LPM 2024-2030), 50 000 SNV en 2035 (objectif
+             annoncé par le président de la République).
+
+
+
+18. Orientation stratégique n° 2 / partie 2.2 Assurer le réarmement moral de la Nation en faisant des citoyens des
+acteurs de la cohésion et de la résilience en cas de crise majeure.
+24 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+Alors que le modèle RH ainsi projeté représente                 de recrutements (à ce stade, seule la
+plus de 700 000 personnes en 2040 en                            configuration à 10 000 volontaires du service
+combinant les effectifs d’active et ceux de                     national est chiffrée en LPM 2024-2030 à
+l’ensemble des réserves mobilisables, ce format                 hauteur de 2,3 Md€).
+ne constitue qu’un maximum théorique où                     Enfin, le ministère ne disposant pas à ce stade
+100 % des rappelables sont mobilisés (et avec               d’une vision capacitaire 19 de ses ressources
+des canaux de recrutements étanches entre                   humaines, la cohérence globale de ce modèle
+eux). Deux questions majeures sont d’ores et                avec la montée en puissance des équipements
+déjà posées par ces projections :                           et du nouveau contrat opérationnel de chacune
+ - la définition précise de la finalité opéra-              des armées n’est pas suffisamment traitée
+                                                            à ce stade. Après un travail dans le cadre de
+   tionnelle (quelle hypothèse d’engagement
+                                                            l’exercice ORION 2026 sur la bascule de la
+   majeur ?, quel cadre d’intervention, de
+                                                            fonction RH dans un contexte de conflit de
+   coopération et d’alliance ?, quel type de
+                                                            haute intensité, le ministère doit s’emparer de
+   conflit ?), qui dimensionne le niveau à
+                                                            ce sujet de première importance dans les délais
+   atteindre ;
+                                                            les plus brefs. Une telle vision fait en effet
+ - les moyens budgétaires programmés                        défaut pour s’assurer du bon niveau d’effectifs
+   pour assurer cette montée en charge,                     et de compétences nécessaires à l’atteinte des
+   notamment s’agissant des infrastructures                 objectifs de performance militaire inscrits dans
+   et des soutiens associés à cette volumétrie              la LPM.
+
+
+3 - UNE ORGANISATION ET UN FONCTIONNEMENT À ADAPTER
+AUX NOUVEAUX DÉFIS DE L’APPAREIL DE DÉFENSE
+
+La préparation à un conflit de haute intensité              A - Le ministère doit accélérer sa montée
+à échéance de trois à cinq ans, scénario central            en puissance dans les nouveaux
+de la Revue nationale stratégique 2025, et de               domaines de conflictualité
+façon plus générale les menaces de la « guerre              La Revue nationale stratégique souligne
+de demain » nécessitent que le ministère des                l’extension des champs de la conflictualité.
+armées accélère le développement de ses                     Au-delà des traditionnelles contestations de
+capacités opérationnelles dans les nouveaux                 territoires sur terre, dans les airs et les mers,
+champs de conflictualité, qu’il renforce                    la compétition voire l’affrontement entre
+ses chaînes de soutien, qu’il simplifie son                 puissances se joue également dorénavant dans
+organisation, mais aussi qu’il inscrive davantage           de nouveaux domaines : au fond des océans
+sa réflexion et sa programmation militaire dans             (traversés par les câbles sous-marins qui
+une perspective de coopération internationale.              transmettent la majorité des communications
+
+
+
+
+19. Autrement dit le processus de suivi ne permet pas de s’assurer en détail de la cohérence des effectifs et des
+compétences avec la construction capacitaire des armées. Le besoin en ressources humaines exprimé par les armées
+dans la programmation militaire est notamment, à ce stade, sans lien direct avec la montée en puissance simultanée
+des équipements.
+                                                                                                COUR DES COMPTES 25
+
+
+
+
+ Internet), dans l’espace (où les satellites de                Ces nouveaux champs de conflictualité
+communication ou d’observation font l’objet                    nécessitent des investissements capacitaires
+de manœuvre hostiles) ou encore dans le                        pour nos armées (certains faisant ainsi l’objet
+champ informationnel et de la cybersécurité                    d’un « effort budgétaire prioritaire », cf. section
+(où les actions de désinformation et de                        1.C.), mais aussi une impulsion politique forte
+d é s o r g a n i s at i o n s o n t d e p l u s e n p l u s   et durable pour adapter l’organisation du
+                                                               ministère et de ses partenaires à ces évolutions
+fréquentes). En outre, la prévalence des drones
+                                                               structurelles. À défaut, le développement de
+dans le conflit russo-ukrainien révolutionne la
+                                                               nouvelles capacités opérationnelles dans ces
+doctrine dans tous les milieux de combat.
+                                                               champs de conflictualité reste limité. C’est le
+                                                               cas par exemple de l’espace (cf. encadré).
+
+
+
+                  Des capacités opérationnelles encore insuffisantes
+          dans les nouveaux champs de conflictualité : l’exemple de l’espace
+   Face aux menaces sur les capacités spatiales nationales et à la militarisation croissante de
+   l’espace, la France s’est dotée en 2019 d’une stratégie spatiale de défense. Un commandement
+   militaire spécifique a été constitué pour la mettre en œuvre, le commandement de l’espace
+   (CDE), chargé de la conduite des opérations spatiales militaires.
+
+   Le contrôle de la Cour sur ce commandement interarmées, réalisé en 2025 20, a montré
+   que malgré des moyens humains et financiers substantiels – le CDE compte aujourd’hui
+   396 agents et la loi de programmation militaire 2024-2030 prévoit un budget total de
+   6,4 Md€ pour le spatial de défense –, le CDE ne dispose pas encore de l’ensemble des capacités
+   nécessaires à l’exercice effectif de ses missions.
+
+   D’une part, le CDE n’a pas repris le contrôle opérationnel des satellites militaires existants
+   (qui sont encore principalement opérés par le Centre national d’études spatiales - CNES) et
+   d’autre part, il n’a pas reçu les nouveaux satellites consacrés à l’action dans l’espace, en raison
+   de difficultés techniques. En outre, six ans après sa création, le CDE ne dispose toujours pas
+   d’un système d’information de commandement et de contrôle, pourtant indispensable pour
+   apprécier la situation spatiale et diriger des opérations dans l’espace.
+
+
+C’est aussi le cas des drones aériens, en dépit                drones de plus grande taille, plus spécifiques
+d’un effort prioritaire budgétaire. À ce stade,                et constituant des capacités militaires plus
+la Cour dresse un bilan mitigé des actions                     déterminantes, force est de constater que la
+entreprises dans le domaine. La principale                     situation demeure, pour l’essentiel, la même
+avancée porte sur l’essor significatif des drones              que celle d’il y a six ans, critiquée par la Cour en
+les plus petits, issus du marché civil. Pour les               2020 dans son rapport public annuel21.
+
+
+20. Cour des comptes, Le commandement de l’espace, référé, février 2026.
+21. Cour des comptes, Les drones militaires aériens : une rupture stratégique mal conduite, insertion au rapport annuel,
+février 2020.
+26 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+Au-delà du développement de nouvelles                         aux forces des équipements reposant sur des
+capacités opérationnelles, préparer la guerre                 technologies à cycle court, et une démarche
+de demain suppose également que le ministère                  fast track est en cours d’expérimentation pour
+capte les innovations technologiques, de plus                 accélérer le calendrier d’acquisition et de mise
+en plus souvent issues du monde civil, pour                   en service des équipements. Le ministère des
+les intégrer dans les équipements militaires.                 armées indique que ces nombreuses initiatives
+Pour ce faire, le ministère doit adapter son                  auraient donné de premiers résultats (comme
+organisation pour intégrer plus efficacement                  la dotation en équipement pour une « brigade
+le s i n n ovat i o n s d a n s s e s p ro ce s s u s d e     de combat 2025 »). Celles-ci peinent cependant
+conception et d’acquisition des équipements                   encore à produire des effets concrets à grande
+des forces.                                                   échelle. Leur mise en œuvre doit être accélérée.
+
+En par ticulier, la direc tion générale de                    En parallèle, le chantier de préparation à
+l’armement (DGA), chargée de l’équipement                     « l’économie de guerre » a conduit la DGA à
+d e s fo rce s , d o i t g ag n e r e n ag i l i té. S o n    créer en son sein en 2024 une direction de
+organisation et ses procédures ont été                        l’industrie de défense, chargée d’orienter
+conçues pour piloter sur plusieurs années de                  et de soutenir la BITD dans une logique de
+grands programmes d’armement réalisés par                     souveraineté. Début 2026, la ministre des
+les principaux industriels de défense. Elles                  armées a appelé à une DGA « de combat » pour
+doivent désormais évoluer pour s’adapter à                    poursuivre ces efforts.
+des innovations technologiques qui évoluent
+                                                              Par ailleurs, l’Agence de l’innovation de défense
+très vite, en raison du retour d’opérations
+                                                              (AID), rattachée à la DGA, a été créée en 2018
+militaires exigeantes, ou bien qui proviennent
+                                                              pour coordonner l’ensemble des acteurs de
+plus souvent du secteur civil, notamment de
+                                                              l’innovation du ministère des armées et mieux
+petites entreprises et de start-up.
+                                                              détecter et capter les innovations civiles
+À cette fin, la DGA a engagé plusieurs réformes               présentant un intérêt pour la défense. Le récent
+ces dernières années. Le plan Impulsion DGA,                  contrôle par la Cour de cette structure 22 a
+lancé en 2022, a conduit à une réorganisation                 montré que cette agence s’est rapidement
+interne visant à améliorer sa réactivité dans                 développée et qu’elle contribue activement à
+l’acquisition de systèmes d’armes. Plus                       un décloisonnement entre les forces armées, la
+récemment, la « révolution des affaires                       DGA et les entreprises innovantes. Cependant,
+capacitaires », lancée conjointement avec l’état-             les résultats des projets qu’elle finance sont
+major des armées en 2025, vise à faciliter l’achat            insuffisamment évalués, et très peu de ces
+en grand nombre d’équipements disponibles                     innovations sont intégrées à grande échelle
+sur le marché, comme les drones. Des « centres                dans les systèmes d’armes, en raison de freins
+experts référents » ont également été créés au                liés à l’organisation de la conduite des grands
+premier semestre 2026 pour fournir rapidement                 programmes.
+
+
+
+
+22. Cour des comptes, L’Agence de l’innovation de défense, observations définitives, octobre 2026.
+                                                                                 COUR DES COMPTES 27
+
+
+
+
+Enfin, le ministère participe au financement          soutiens permettant de durer. Contrairement
+et à l’orientation de la recherche amont (sur         à des interventions expéditionnaires, et dans
+des technologies à un niveau de maturité bas)         l’hypothèse de la localisation d’un front des
+sur des thématiques d’intérêt pour la défense.        opérations relativement éloigné du territoire
+Il exerce notamment la tutelle d’organismes           national, un conflit de haute intensité implique
+de recherche de haut niveau (Office national          une forte mise sous tension dans la durée de
+d’études et de recherches aérospatiales -             la chaîne des soutiens : pièces détachées et
+ONERA , CNES, Commissariat à l’énergie                moyens d’entretien et réparation, moyens de
+atomique et aux énergies alternatives - CEA,          transports pour l’acheminement d’un volume
+Institut franco-allemand de recherche de Saint-       important d’hommes et de matériel, stocks
+Louis), finance des thèses et des travaux de          de munitions qui doivent être suffisants et
+recherche partenariale (à travers l’AID) ou           réapprovisionnés à un rythme élevé, service
+encore pilote les volets « espace », « grands         du commissariat aux armées devant assurer
+fonds marins » et « quantique » du plan               la disponibilité des vivres et des ef fets
+d’investissement France 2030.                         d’habillement et de protection ou service de
+                                                      santé des armées devant potentiellement
+Cette contribution au financement de la
+                                                      prendre en charge un nombre élevé de blessés.
+recherche dans les domaines d’intérêt pour
+la défense est stratégique, alors même que            Or, les travaux récents de la Cour ont souligné
+les cycles d’innovation s’accélèrent et que           que ces organismes de soutien interarmées
+plusieurs ruptures technologiques sont en             présentent des fragilités qui limitent leur
+cours (intelligence artificielle, quantique, etc.).   résilience en cas d’engagement majeur. C’est
+Poursuivre et renforcer l’investissement dans         le cas du service de santé des armées (SSA), qui
+la recherche et l’innovation, en ciblant en           doit augmenter ses capacités pour se préparer
+priorité les domaines technologiques critiques        à un engagement majeur, ou encore de la
+et d’avenir pour la défense, est indispensable        chaîne de maintien en condition opérationnelle
+pour anticiper les besoins futurs de nos armées       des matériels aéronautiques, dont les taux de
+et assurer leur supériorité opérationnelle.           disponibilité sont encore insuffisants.
+
+B - Une préparation à un conflit
+de haute intensité qui nécessite
+un renforcement des soutiens
+Pour se préparer à un conflit de haute intensité,
+le ministère des armées doit également investir
+dans des capacités « de l’arrière » et dans des
+28 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+                Le service de santé des armées : une capacité à consolider
+   Le service de santé des armées (SSA), composé de près de 15 000 militaires et civils et
+   disposant d’un budget annuel d’1,6 Md€, assure une mission essentielle au profit des
+   forces : offrir aux blessés la meilleure chance de survie, de récupération et de réinsertion
+   professionnelle et sociale.
+   Après une décennie marquée par d’importantes réductions de moyens (par exemple, le
+   nombre de lits dans les hôpitaux militaires est passé de 2 682 en 2009 à 1 480 en 2020), le
+   SSA doit faire face depuis 2022 à des besoins croissants, dans un contexte de préparation à un
+   engagement majeur.
+   Un contrôle de la Cour réalisé en 2023 23 a relevé la qualité et l’engagement des agents du SSA,
+   ainsi que la capacité du service à proposer une offre de soins complète à travers ses différentes
+   composantes (médecine des forces, médecine hospitalière, ravitaillement médical, etc.).
+   Cependant, la Cour a également souligné que les capacités du SSA étaient encore insuffisantes
+   pour faire face au volume important de blessés que pourrait engendrer un engagement
+   majeur (plus d’un millier de blessés par jour). Les efforts du ministère pour renforcer
+   les capacités de projection du service doivent être accentués : l’acquisition des moyens
+   nécessaires à la projection d’un hôpital militaire de campagne de 300 lits n’est prévue qu’à
+   partir de 2027, ce qui est tardif, et le SSA doit augmenter sa capacité à projeter des équipes
+   chirurgicales. En outre, les capacités d’évacuation sanitaire reposent sur des matériels qui
+   présentent des faiblesses (les blindés sanitaires de l’avant sont vieillissants, et le taux de
+   disponibilité des hélicoptères de manœuvre est faible) : leur renouvellement est engagé,
+   mais sa mise en œuvre prendra encore plusieurs années et nécessitera un effort particulier
+   d’appropriation des nouveaux matériels. Enfin, pour assurer l’hospitalisation en métropole des
+   blessés rapatriés, le SSA doit poursuivre ses efforts dans la voie de la complémentarité de sa
+   composante hospitalière, qui seule serait rapidement saturée, avec le système de santé civil.
+
+
+
+
+23. Cour des comptes, Le Service de santé des armées, une capacité à consolider, observations définitives, octobre 2023.
+                                                                                             COUR DES COMPTES 29
+
+
+
+
+     Le maintien en condition opérationnelle des matériels aéronautiques :
+  des résultats encore insuffisants malgré des moyens budgétaires importants
+   Le maintien en condition opérationnelle (MCO) des matériels aéronautiques recouvre l’ensemble
+   des actions de maintenance qui assurent la disponibilité des aéronefs des armées afin que
+   celles-ci puissent remplir leurs missions. On distingue les activités de maintenance opérationnelle
+   (assurées par des mécaniciens des trois armées – environ 15 000 effectifs au total) et les activités
+   de maintenance industrielle, plus lourdes (assurées soit par les ateliers du service industriel de
+   l’aéronautique, qui compte environ 5 000 agents, soit par les industriels privés).
+   Depuis 2018, l’ensemble de ces activités est piloté par la direction de la maintenance
+   aéronautique, qui a mis en place une nouvelle stratégie de contractualisation (consistant à
+   regrouper les contrats de maintenance, à augmenter leur durée et à responsabiliser davantage
+   les acteurs industriels sur leur performance).
+   La Cour a observé, à l’occasion de son contrôle sur le MCO24 aéronautique , une amélioration
+   de la performance de cette activité, qui se traduit par une meilleure disponibilité de plusieurs
+   flottes stratégiques d’aéronefs depuis 2018. Ces progrès, qui ont été réalisés au prix d’un
+   accroissement significatif des moyens budgétaires (le budget d’entretien programmé des
+   matériels aéronautiques a augmenté de 38 % entre 2018 et 2022 pour atteindre 3,6 Md€),
+   restent néanmoins insuffisants au regard des besoins opérationnels : les volumes d’heures de
+   vol et les taux de disponibilité des appareils demeurent ainsi en deçà des objectifs fixés par les
+   armées. En 2022, dernière année de publication de ces indicateurs, le taux de disponibilité des
+   aéronefs par rapport aux exigences des contrats opérationnels s’établissait ainsi à 66 % pour
+   les avions de chasse de l’armée de l’air (avions Rafale et Mirage 2000 notamment), à 54 %
+   pour les avions de transport tactique (A400M, Casa 235, C 130H), ou encore à 46 % pour les
+   hélicoptères de la marine nationale (NH90 marine).
+   Pour accélérer la dynamique d’amélioration de la disponibilité des aéronefs, le service
+   industriel de l’aéronautique doit améliorer sensiblement sa productivité en revoyant en
+   profondeur l’organisation de sa production et l’ingénierie de ses processus. Par ailleurs, le
+   projet de système d’information BRASIDAS, levier clé de la modernisation de l’ensemble de la
+   chaîne de MCO aéronautique, qui connaît des difficultés, doit être redressé.
+
+
+Les nécessaires arbitrages budgétaires et                    fonctionnement de l’ensemble des forces, en
+capacitaires qui devront être pris pour assurer la           particulier dans l’hypothèse d’un conflit de
+cohérence des trajectoires de la LPM ne devront              haute intensité : amélioration de l’entraînement,
+pas seulement concerner les grands programmes                meilleure disponibilité des matériels de combat,
+d’armement les plus emblématiques, dont la                   reconstitution des stocks de munitions, mais aussi
+pertinence doit être régulièrement réévaluée                 renforcement des services de soutien (service de
+à l’aune des évolutions technologiques et                    santé des armées, infrastructures, logistique et
+doctrinales. Ils doivent également intégrer                  approvisionnements).
+la totalité des besoins essentiels au bon
+
+
+
+24. Cour des comptes, Le maintien en condition opérationnelle des matériels aéronautiques, référé, septembre 2024.
+30 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+C - Une organisation complexe,                                 fonctionnement de ce modèle d’organisation
+qui nuit à l’efficience du ministère,                          matricielle des soutiens, comme le déficit de
+une démarche de simplification                                 déconcentration et de subsidiarité entre les
+et de modernisation à poursuivre                               différents niveaux national et local, demeurent
+                                                               des freins à l’efficacité ministérielle.
+Le ministère a su faire face à des transfor-
+mations majeures ces dernières décennies                       De même, le modèle actuel de la fonction
+en maintenant sa capacité à répondre aux                       RH du ministère des armées, évoqué dans la
+contrats opérationnels : mutualisation et                      précédente partie, apparaît singulier et porteur
+« interarmisation » des soutiens dans un                       d’une complexité importante. Les activités
+contexte de recherche d’économies, moderni-                    de gestion, d’administration et de formation
+sation de son fonctionnement, adaptation de                    des personnels du ministère s’appuient sur
+son modèle RH et enfin réorganisation bud-                     près de 17 000 agents, dont 1 600 officiers
+gétaire. Le pilotage renforcé de ces grands                    supérieurs particulièrement mobilisés au sein
+chantiers, comme les choix d’organisation                      des nombreux comités29 organisés au niveau
+guidés par la légitime maîtrise financière et                  central par la DRH – MD, mais également par
+budgétaire des programmes et de la masse                       chacun des trois DRH d’armée et par la DRH
+salariale, ont le plus souvent été porteurs                    de la DGA, porteurs de leur propre comitologie
+d’une complexité aujourd’hui préjudiciable à                   RH interne. Source de tensions importantes, la
+l’efficience de l’action ministérielle.                        remise en cause du modèle n’est toutefois pas
+                                                               à l’ordre du jour. En revanche, une amélioration
+La mutualisation des fonctions de soutiens
+                                                               de l’efficacité et de la fluidité des dialogues
+communs25 et spécialisés26 au sein de 55 bases
+                                                               entre gestionnaires et employeurs apparaît
+de défense 27, constituait l’une des réformes
+                                                               nécessaire, comme la modernisation de la
+e m b lé m at i q u e s d e l a L P M 2 0 0 9 - 2 0 1 4 .
+                                                               fonction aujourd’hui coûteuse en activités
+Conjuguée à la réforme des directions et services
+                                                               de faible valeur ajoutée (32 % de tâches
+interarmées du soutien, elle devait apporter
+                                                               d’exécution) et en transactions associées à la
+la principale contribution à la suppression de
+                                                               comitologie foisonnante.
+54 000 postes sur la période 2008-2015. Si cette
+profonde transformation a permis la réalisation                Enfin, cette complexité affecte également
+d’importantes économies et la modernisation                    l’organisation budgétaire du ministère.
+des processus de fonctionnement des soutiens                   Plusieurs domaines stratégiques présentent
+(via la numérisation et l’externalisation de                   en effet une gouvernance budgétaire dispersée
+certains services 28) et a préservé la masse                   au sein des armées, directions et services
+opérationnelle, la complexité inhérente au                     (infrastructure, numérique) voire d’opérateurs
+
+
+25. Restauration, hébergement, habillement, casernement, transport, gestion des ressources humaines, achats de
+fonctionnement courant.
+26. Infrastructures, système d’information et de communication et santé.
+27. Une base de défense est un périmètre géographique dans lequel les soutiens sont mutualisés au profit des entités
+du ministère qui s’y trouvent (régiments, bases aériennes, bases navales, écoles, etc.).
+28. Externalisation partielle de la maintenance des infrastructures, de la restauration, modernisation et numérisation
+de la fonction habillement des militaires, digitalisation de services de soutiens communs.
+29. Au niveau ministériel : le comité exécutif, le comité de cohérence et de coordination des ressources humaines, le
+collège des DRH, le collège des employeurs, les comités de ressources humaines de familles professionnelles.
+                                                                                                 COUR DES COMPTES 31
+
+
+
+
+spécifiques (innovation, espace). En outre,                     le peu de marges de manœuvre laissées au local
+l’organisation budgétaire de la mission                         en raison de l’empilement des prescriptions
+Défense au niveau local fonctionne en « tuyaux                  inscrites dans les nombreuses directives
+d’orgue ». Les gestionnaires doivent ainsi                      budgétaires, sont autant de freins à l’efficacité
+composer avec une multitude d’enveloppes                        de l’action du ministère et à la qualité du service
+budgétaires de faible volume et non fongibles                   rendu32. À titre d’illustration, la difficulté du
+entre elles, ce qui complexifie et rigidifie la                 ministère pour améliorer l’efficacité énergétique
+gestion des crédits budgétaires. Les multiples                  des bâtiments, a été relevée par la Cour33 dans
+plans ministériels ciblés (pour permettre en                    son rapport public annuel 2024. Là encore, la
+urgence des opérations de maintenance de                        dispersion des responsabilités et l’intervention
+faible coût), qui ont pu se superposer à ces                    de multiples acteurs dans ce dossier, comme
+canaux budgétaires classiques traduisent de                     l’insuffisante expertise de pilotage de l’énergie
+facto une difficulté à utiliser l’organisation                  au niveau local, sont identifiées comme des
+budgétaire existante comme vecteur efficace                     freins à l’amélioration de la performance.
+des orientations centrales jusqu’au terrain.
+                                                                Cette situation préjudiciable est accentuée
+Le domaine des infrastructures cristallise30
+                                                                par l’insuffisance de la par t des crédits
+particulièrement l’ensemble des difficultés                     d’infrastructures dans la LPM. Alors que
+d’organisation relevées par la Cour dans ses                    les ressources consacrées aux constructions
+récents travaux31. Le partage des responsabilités               nouvelles relevant des grands programmes
+entre de multiples acteurs (armées, directions et               d’armement apparaissent adaptées, celles
+services en qualité de bénéficiaires, direction des             consacrées à la maintenance des infrastructures
+territoires, de l’immobilier et de l’environnement              existantes ne correspondent pas au besoin. En
+chargée de la politique immobilière et service                  2024, la Cour34 relevait cet écart croissant35, qui
+d’infrastructure de la défense comme opérateur,                 aboutissait à une dégradation progressive du
+commandants de bases de défense et d’unités                     parc immobilier (bâtiments d’hébergement
+militaires mettant en œuvre au niveau local),                   scolaire fermés pour insalubrité ou insécurité
+tant pour la construction que pour l’entretien                  dans les lycées militaires d’Autun et du Prytanée
+ou la maintenance des ouvrages, la dispersion                   de la Flèche, de l’académie militaire de Saint-
+des crédits entre les différents programmes et                  Cyr-Coëtquidan, ou de l’École navale de Brest),
+
+
+
+
+30. Immeubles, bâtis ou non, appartenant au domaine privé ou public de l’État et utilisés par les formations militaires et
+autres organismes du ministère de la défense ou pris à bail ou occupés à un autre titre par ces formations et organismes.
+31. Cour des comptes, Les conditions d’hébergement dans les bases de défense (exercices 2011-2021), observations
+définitives, octobre 2023 ; Le service du commissariat des armées, observations définitives, novembre 2023 ; Le bilan de
+la création des bases de défense, observations définitives, juin 2024 ; L’organisation budgétaire de la mission Défense,
+observations définitives, mai 2025.
+32. La mesure régulière du taux de satisfaction des acteurs ministériels sur les infrastructures révélait en 2022 un
+niveau de qualité de service perçue très en deçà des attentes et de près de 20 points inférieurs à la qualité de service
+rendue moyenne des autres soutiens.
+33. Cour des comptes, « Le ministère des armées face aux défis du changement climatique », Rapport public annuel,
+mars 2024.
+34. Cour des comptes, Le bilan de la création des bases de défense, observations définitives, juin 2024.
+35. La Cour identifiait fin 2022 dans le domaine des infrastructures une « dette grise » de plus de 4 Md€.
+32 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+y compris pour des ouvrages en lien direct avec                  par différentes mesures : mise en place
+l’activité opérationnelle. La performance des                    d’enveloppes de subsidiarité au bénéfice des
+infrastructures étant déterminante pour les                      unités opérationnelles, possibilités accrues
+conditions de vie du personnel et la réalisation                 de fongibilité entre certaines enveloppes,
+des missions des armées, la soutenabilité du                     accélération du déploiement des car tes
+financement des constructions nouvelles et                       achats ou encore expérimentations de
+de la maintenance du patrimoine immobilier                       procédures allégées pour certains achats. Une
+existant doit être une préoccupation de premier                  généralisation et une amplification de ces
+rang dans la programmation budgétaire à                          pratiques doivent être programmées dans
+venir. Les infrastructures ne peuvent encore                     les meilleurs délais.
+constituer une variable d’a justement à                          L’accélération des démarches engagée pour
+l’occasion des arbitrages budgétaires futurs.                    simplifier les processus et la comitologie du
+Ainsi que la Cour l’a relevé dans ses récents                    ministère doit donc être effective dès à présent,
+contrôles 36 , l’organisation singulière du                      et passer par la mise à disposition d’outils de
+ministère, tant pour les soutiens (organisation                  gestion et d’administration enfin adaptés aux
+matricielle) que pour le volet RH (modèle                        besoins du ministère, et par le développement
+at y p i q u e g e s t i o n n a i r e e m p l o y e u r ) o u   de la robotisation et la dématérialisation de
+budgétaire (cadre dérogatoire de la LOLF                         processus simplifiés.
+et centralisation excessive), nourrit une                        En s’appuyant sur les nouvelles technologies et
+bureaucratisation de l’activité. Ainsi, la Cour a                l’IA en particulier, la démarche de robotisation
+pu souligner de manière récurrente l’existence                   et la dématérialisation engagée dans certains
+d’une comitologie souvent foisonnante et                         champs doivent également être accélérée
+consommatrice de ressources humaines,                            et amplifiée. Dans le contexte dégradé des
+comme la mise en place de rapports de suivi                      finances publiques et compte tenu de la priorité
+trop nombreux dans certains champs de                            budgétaire accordée à la défense, le ministère
+l’action ministérielle (mesure de la qualité du                  ne peut en effet s’exonérer de gains d’efficience
+service rendu par les soutiens, pilotage des                     reposant sur une démarche de simplification
+bases de défense par le niveau central). Cette                   de son fonctionnement, ainsi que sur une
+situation constitue une source de démotivation                   meilleure exploitation du levier numérique.
+et de perte de sens chez les agents du ministère,
+                                                                 De la même manière, la trajectoire budgétaire
+notamment chez les officiers37, détournés des
+                                                                 de l’ensemble des chantiers des systèmes
+missions opérationnelles et mobilisés sur des
+                                                                 d’information de gestion, indispensables
+tâches non prioritaires.
+                                                                 à la modernisation du fonctionnement du
+Face à ces difficultés, le ministère a engagé                    ministère, doit être sécurisée. En effet, alors
+depuis 2023 une démarche de simplification                       que le volet numérique désormais piloté par
+et de subsidiarité de cer tains processus                        le commissariat au numérique de défense,
+de gestion38, qui s’est traduite concrètement                    nouvellement créé, constitue une priorité
+
+
+36. Cour des comptes, Le service du commissariat des armées, observations définitives, novembre 2023 et
+L’organisation budgétaire de la mission Défense, observations définitives, mai 2025.
+37. 17ème rapport du haut comité d’évaluation de la condition militaire de juillet 2023 sur les officiers.
+38. D’autres chantiers ont été évoqués par le secrétaire général pour l’administration dans sa réponse à la Cour :
+rationalisation de la fonction immobilière, création de la délégation au monde combattant et à la culture.
+                                                                                              COUR DES COMPTES 33
+
+
+
+
+ministérielle affichée dans la loi actualisant la             commandement du combat futur au sein de
+LPM 2024-2030, cette priorité doit également                  l’armée de terre ou de l’Agence ministérielle pour
+concerner le développement de SI de gestion,                  l’intelligence artificielle de défense (AMIAD).
+adaptés aux besoins des armées, directions
+et services. À titre d’illustration, le service               D - La dimension européenne
+du commissariat des armées a longtemps                        de la politique de défense française
+fourni 40 millions de repas par an ou les effets              doit être pleinement investie
+vestimentaires de 200 000 militaires sans
+aucun système d’information adapté au suivi                   Le scénario d’un engagement majeur, tel que
+des stocks ou à leur comptabilité analytique.                 décrit dans la Revue nationale stratégique, ne peut
+Or, il apparaît que la priorité donnée aux                    s’envisager que dans le cadre d’une coopération
+capacités opérationnelles ou aux grands                       militaire avec plusieurs pays alliés, permettant
+programmes d’armement ont le plus souvent                     d’atteindre une taille critique opérationnelle et
+abouti à faire de certains projets de systèmes                industrielle. Au-delà des enjeux de transformation
+d’information de gestion, pourtant nécessaires                interne évoqués ci-dessus (accélération dans
+à la bonne marche du ministère, des variables                 la prise en compte des nouveaux domaines
+d’ajustement budgétaire. Il doit être mis fin à               de conflictualité, renforcement des soutiens,
+une telle situation dans le contexte de hausse                simplification du fonctionnement), le ministère
+des crédits alloués à la mission.                             des armées doit donc davantage inscrire son
+                                                              action et sa programmation dans cette
+Enfin, même si le ministère doit poursuivre
+                                                              perspective de coopération internationale.
+la démarche engagée de subsidiarité, il doit
+dans le même temps, au niveau central, veiller                L’OTAN constitue le principal cadre opérationnel
+à conserver une cohérence d’ensemble des                      pour les coopérations militaires. Cependant, le
+initiatives menées par les différentes entités                risque d’un moindre engagement des États-
+et à limiter la multiplication de structures                  Unis au sein de l’alliance transatlantique, alors
+susceptibles de fragiliser le pilotage d’ensemble             qu’ils en constituent l’acteur central, pose la
+de la politique de défense. Ainsi, la Cour a                  question d’une autonomie militaire accrue
+souligné dans des contrôles récents 39 que                    au niveau européen. En outre, l’invasion de
+certains organismes, initialement créés avec                  l’Ukraine par la Russie en février 2022 a conduit
+une impulsion politique for te, peinent à                     à un changement de paradigme de la part
+pleinement mettre en œuvre leur mission                       des États-membres de l’Union européenne :
+faute d’une articulation efficace avec les autres             réunis en sommet à Versailles en mars 2022,
+acteurs ministériels. C’est par exemple le cas du             ils sont convenus de mobiliser les moyens de
+commandement de l’espace qui, six ans après                   l’Union pour renforcer l’industrie de défense
+sa création, éprouve encore des difficultés à se              européenne et accroître ses investissements
+positionner par rapport au CNES. Ou encore                    de défense. Enfin, en 2026, le chef de l’État a
+de l’agence de l’innovation de défense, qui                   annoncé l’extension de la défense nucléaire
+voit son rôle de coordination ministérielle mis               nationale en termes de « dissuasion avancée »,
+à mal face à la multiplication des initiatives et             en partenariat avec l’Allemagne, le Royaume-Uni
+des structures diverses, comme la création du                 et sept autres pays européens40.
+
+
+
+39. Cour des comptes, Le commandement de l’espace, référé, février 2026 et L’Agence de l’innovation de la défense,
+observations définitives, octobre 2026.
+40. Belgique, Danemark, Grèce, Norvège, Pays-Bas, Pologne et Suède.
+34 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+La France, qui a déjà joué un rôle moteur dans                  même si la France a contribué de manière
+plusieurs initiatives communautaires, doit                      décisive à la création de ces instruments, leur
+continuer à investir pleinement dans la                         appropriation au niveau national reste encore
+construction de partenariats européens pour la                  limitée : le ministère des armées considère
+défense, notamment dans le cadre de l’OTAN                      que ces instruments sont complexes, source
+ou de l’UE.                                                     de forte consommation RH et porteurs de
+                                                                risques sur la protection de la confidentialité des
+D’abord, sur le plan de la complémentarité des
+                                                                données transmises. En outre, la prévisibilité des
+capacités militaires. La RNS 2025 évoque la
+                                                                ressources provenant de mécanismes européens
+notion de « dépendances mutuelles consenties,                   (en termes de montant et de temporalité de
+piliers d’une plus grande efficacité et d’une réelle            versement) est moindre. Ces mécanismes de
+autonomie stratégique européenne », sans encore                 financement constituent toutefois un enjeu
+définir les moyens d’atteindre cet objectif et les              budgétaire croissant. L’ensemble des dispositifs
+modifications du modèle actuel d’armée qu’il                    européens (prêts aux États-membres, facilité
+implique. Comme l’a souligné la Cour dans ses                   européenne pour la paix, dispositifs de soutien
+observations définitives relatives à la fonction                aux capacités de production de munitions et
+anticipation stratégique et prospective au                      aux acquisitions conjointes d’armement, etc.)
+ministère des armées41, la politique européenne                 aura représenté environ 29 Md€ entre 2021 et
+de défense nécessite une réflexion plus                         2027. Le prochain cadre financier pluriannuel
+approfondie au sein du ministère.                               2028-2034 devrait voir une multiplication par
+                                                                cinq de ce montant, avec 131 Md€ de crédits
+Ensuite, sur le plan des coopérations industrielles,
+                                                                communautaires consacrés aux investissements
+les difficultés et échecs récents de plusieurs
+                                                                en matière de défense, de sécurité et d’espace.
+projets majeurs (comme le projet de drone
+                                                                Ces dispositifs aujourd’hui absents de la LPM
+de reconnaissance Eurodrone développé
+                                                                doivent donc être intégrés dans la stratégie
+en coopération avec l’Allemagne, l’Italie et
+                                                                industrielle et capacitaire du ministère des
+l’Espagne, ou le projet d’avion de combat SCAF
+                                                                armées et des anciens combattants (la mise
+en coopération avec l’Allemagne et l’Espagne)
+                                                                en place d’un « plateau Europe » par la DGA
+doivent conduire à repenser les modalités de
+                                                                pour coordonner son action vis-à-vis de ces
+développement de ce type de projet et la relation               instruments va dans ce sens). En outre, les
+entre industriels concurrents par ailleurs. De telles           dépenses et recettes prévisionnelles liées à la
+coopérations restent malgré tout indispensables                 participation de la France aux programmes de
+pour développer la base industrielle de défense                 défense de l’Union Européenne doivent être
+européenne, et accroitre notre autonomie                        intégrées dans la programmation militaire et les
+stratégique en réduisant notre dépendance aux                   lois de finances annuelles.
+technologies et composants extra-européens,
+                                                                Ces évolutions seront aussi réussies par la
+américains en premier lieu.
+                                                                meilleure prise en compte des parcours de
+Enfin, sur le plan des instruments commu-                       carrière internationaux des militaires ou civils
+nautaires de financement de la défense. Les                     du ministère, aujourd’hui défaillante comme l’a
+travaux récents de la Cour montrent que,                        observé la Cour42.
+
+
+41. Cour des comptes, La fonction anticipation stratégique et prospective au ministère des armées, observations
+définitives, juin 2026.
+42. Cour des comptes, La participation de la France à l’OTAN : une contribution croissante, observations définitives,
+octobre 2023.
+                                                                       COUR DES COMPTES 35
+
+
+
+
+CONCLUSION
+
+
+ L’effort budgétaire important consenti par la Nation au bénéfice de l’outil de
+ défense s’inscrit dans un contexte de bouleversements importants du monde
+ et de menaces nouvelles pour le territoire national, rappelées dans la Revue
+ nationale stratégique de 2025. Celle-ci a aussi confirmé que le ministère des
+ armées et des anciens combattants ne saurait répondre seul aux nouvelles
+ formes de conflictualités.
+ Le caractère plus protéiforme des conflits et la multiplicité de leurs champs
+ appellent à repenser la défense et la sécurité nationale avec une dimension
+ interministérielle renforcée et une mobilisation de la Nation à même de
+ redéfinir le modèle traditionnel des ressources humaines des armées. Ainsi, la
+ préparation aux menaces nouvelles identifiées dans la RNS 2025 emporte, sous
+ l’égide du Secrétariat général de la défense et de la sécurité nationale (SGDSN),
+ une responsabilisation accrue de l’ensemble des acteurs (administrations,
+ collectivités territoriales et acteurs du monde économique, etc.) et de chaque
+ citoyen sur l’ensemble du territoire, depuis l’enseignement de défense et la
+ Journée Défense et Citoyenneté qui touchent chaque nouvelle classe d’âge.
+ En relation avec les ministères concernés, la recherche doit aussi constituer
+ une priorité, y compris budgétaire, pour éviter le décrochage technologique, qui
+ menace aujourd’hui notre appareil de défense, face à de possibles adversaires
+ militaires ou simplement économiques.
+ Les échéances électorales à venir en 2027 seront l’occasion de travaux sur
+ notre défense et notre sécurité nationale, qui pourraient déboucher sur une
+ actualisation de la stratégie de la France par les autorités nationales. La
+ question de l’effort budgétaire et des arbitrages politiques associés devra se
+ poser dans un contexte de finances publiques dégradées.
+ De telles réflexions, ainsi que les grands choix qui en découlent et leur
+ impact financier notable devront impérativement s’inscrire dans le cadre
+ de transparence démocratique le plus large possible. La Cour, assistant le
+ Parlement et le Gouvernement en toute indépendance, répondra avec tous
+ ses moyens à la mission d’informer le citoyen sur le bon emploi des crédits de
+ défense, pour un débat public de qualité fondé sur les faits.
+36 LES MOYENS DE LA POLITIQUE DE DÉFENSE
+
+
+
+
+                     RÉFÉRENCES AUX TRAVAUX
+                      DE LA COUR DES COMPTES
+               La Cour a mené de nombreux travaux ces dernières années, sur lesquels
+        s’appuient la présente note de synthèse, en particulier les publications suivantes :
+
+         l L’Agence de l’innovation de défense, observations définitives, octobre 2026
+         l La fonction anticipation stratégique et prospective au ministère des armées,
+
+           observations définitives, juin 2026
+         l Le commandement de l’espace, référé, février 2026
+
+         l Les lycées de la défense, observations définitives, février 2026
+
+         l Les opérations de la marine nationale au large de l’Afrique, observations
+
+           définitives, janvier 2026
+         l L’organisation budgétaire de la mission Défense, observations définitives, mai
+
+           2025
+         l La Journée Défense et Citoyenneté, des objectifs à redéfinir, insertion au rapport
+
+           annuel, mars 2025
+         l L’Économat des armées, rapport entreprise publique, septembre 2024
+
+         l Le maintien en condition opérationnelle des matériels aéronautiques, référé,
+
+           septembre 2024
+         l Le bilan de la création des bases de défense, observations définitives, juin 2024
+
+         l L’École navale, observations définitives, avril 2024
+
+         l Le ministère des armées face aux défis du changement climatique, chapitre du
+
+           rapport public annuel, mars 2024
+         l Le service du commissariat des armées, observations définitives, novembre 2023
+
+         l Les conditions d’hébergement dans les bases de défense (exercices 2011-2021),
+
+           observations définitives, octobre 2023
+         l Le service de santé des armées, une capacité à consolider, observations
+
+           définitives, octobre 2023
+         l La participation de la France à l’OTAN : une contribution croissante, observations
+
+           définitives, octobre 2023
+         l Notes d’exécution budgétaire de la mission Défense, pour les années 2023, 2024
+
+           et 2025
+         l La loi de programmation militaire 2019-2025 et les capacités des armées, mai
+
+           2022
+         l « Les drones militaires aériens : une rupture stratégique mal conduite », rapport
+
+           public annuel, février 2020
+
+
+
+          Les publications de la Cour des comptes sont consultables sur le site Internet :
+                                        www. ccomptes.fr
+            La présente note
+    est disponible sur le site internet
+de la Cour des comptes : www.ccomptes.fr
+
+
+
+
+          LES ENJEUX STRUCTURELS
+                  POUR LA FRANCE
+                                    DÉCEMBRE 2026
+

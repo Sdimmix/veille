@@ -1,0 +1,2323 @@
+TITRE: Note thématique - L’exécution des sanctions pénales
+PAGE: https://www.ccomptes.fr/fr/publications/note-thematique-lexecution-des-sanctions-penales
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf
+
+           ENTITÉS ET POLITIQUES PUBLIQUES
+
+
+
+
+             L’EXÉCUTION
+   DES SANCTIONS PÉNALES
+       LA SURPOPULATION CARCÉRALE,
+UN OBSTACLE À L’EFFICACITÉ DES PEINES
+
+
+
+
+               LES ENJEUX STRUCTURELS
+                       POUR LA FRANCE
+                             DÉCEMBRE 2026
+                                                                COUR DES COMPTES 3
+
+
+
+
+                                           SOMMAIRE
+
+
+ 5   AVERTISSEMENT
+
+ 7   SYNTHÈSE
+
+11   INTRODUCTION
+
+14   1 - UNE SURPOPULATION QUI S’AGGRAVE
+          ET EMBOLISE LE PARC PÉNITENTIAIRE
+
+14		      A - Une progression rapide et continue
+
+15		      B - Une surpopulation dont les causes,
+               mieux cernées, se cumulent
+
+21   2 - UN ÉTAT DE SURCHAUFFE PERMANENT
+          QUI DÉVOIE LE FONCTIONNEMENT
+          DU SYSTÈME PÉNITENTIAIRE
+
+21		      A - Des conditions de vie des détenus et de travail
+              des personnels qui ne sont plus acceptables
+
+23		      B - Des outils de gestion des détentions
+               dont le fonctionnement est compromis
+
+26		      C - Une surpopulation qui limite l’efficacité
+               de la peine d’incarcération
+
+31   3 - DES LEVIERS IDENTIFIÉS À ACTIONNER
+         SANS DÉLAIS
+
+31		      A - Face à l’urgence, mettre en place
+              un mécanisme législatif de régulation
+              de la population carcérale
+
+35		      B - Accélérer la construction d’un nombre
+               soutenable d’établissements
+
+38		      C - Renforcer le contenu des mesures alternatives
+              à l’incarcération et pas seulement leur nombre
+
+43		      D - Fixer des objectifs, piloter par les résultats
+               et l’évaluation
+SOMMAIRE
+
+
+45   CONCLUSION
+
+47   RÉFÉRENCES AUX TRAVAUX DE LA COUR DES COMPTES
+
+49   ANNEXE
+                                                                     COUR DES COMPTES 5
+
+
+
+
+                                    AVERTISSEMENT
+
+La présente note de synthèse sectorielle fait partie d’une série de
+travaux réalisés par la Cour des comptes conformément à sa mission
+constitutionnelle d’information des citoyens et aux dispositions du 5° de
+l’article R. 143-11 du code des juridictions financières.
+La vocation de ces notes est de présenter de façon concise la synthèse des
+principales observations dressées par la juridiction financière à l’occasion
+de travaux antérieurement publiés, de les actualiser si nécessaire et de les
+mettre en perspective à l’échelle d’un secteur ou d’un domaine de l’action
+publique, dont le poids financier est significatif. Cette contribution à une
+appréciation documentée et précise des enjeux de politique publique ne
+prétend pas à l’exhaustivité mais la Cour a veillé à couvrir des domaines
+variés et structurants en s’appuyant sur des travaux approfondis et récents.
+Comme par le passé, la Cour vise ainsi à nourrir le débat public en ouvrant
+différentes voies de réformes possibles. Ces notes traitent de segments
+de l’action publique essentiels pour rétablir l’équilibre et la soutenabilité
+des finances publiques tout en veillant au respect des grands équilibres
+nationaux et aux politiques qui les soutiennent (compétitivité, équité
+sociale, formation, transition écologique, défense nationale, etc.).
+La présente note a été délibérée le 1er octobre 2026 par la quatrième
+chambre présidée par M. Cazé, président de chambre, et composée de
+M. Boudy, président de section, Mme Périn, Boutereau-Tichet, MM. Antoine
+et Homé, conseillères et conseillers maîtres, M. Pottier, conseiller maître
+en service extraordinaire, de Mme Casas, présidente de section, et
+Mme Iron, conseillère référendaire en service extraordinaire, en tant que
+rapporteures, et, en tant que contre-rapporteure, Mme Mattei, conseillère
+maître. Elle a été examinée et approuvée, le 12 octobre 2026, par le comité
+du rapport public et des programmes de la Cour des comptes, composé
+de Mme de Montchalin, Première présidente, M. Serre, rapporteur général,
+Mme Camby, M. Lejeune, Mme Thibault, MM. Hayez, Cazé, Glimet et
+Mme Casas, présidentes et présidents de chambre de la Cour, MM. Albertini,
+Vught, Roux, Mmes Daussin-Charpantier, Renet et Daam, présidentes
+et présidents de chambre régionale des comptes, et Mme Hamayon,
+Procureure générale, entendue en ses avis.
+Les publications de la Cour des comptes sont accessibles en ligne sur le site
+internet de la Cour et des chambres régionales et territoriales des comptes.
+                                                                                       COUR DES COMPTES 7
+
+
+
+
+                                                                 SYNTHÈSE
+Au 1er septembre 2026, 90 020 personnes majeures étaient incarcérées dans les
+établissements pénitentiaires pour 63 348 places opérationnelles, soit une densité
+carcérale de 142,1 %, niveau sans précédent et qui ne cesse de s’aggraver. Le principe
+de l’encellulement individuel, posé par la loi dès 1875 et maintes fois réaffirmé, a
+fait l’objet de six moratoires successifs. En septembre 2026, une entrée sur deux en
+détention conduisait à l’installation d’un matelas au sol. Au nombre de 8 347, ceux-ci
+représentaient l’équivalent de dix établissements de la taille de l’établissement
+pénitentiaire de la Santé à Paris.
+La politique d’exécution des peines mobilise des moyens importants que la Cour a
+évalués à environ 5,5 Md€ par an. Ce coût comprend non seulement des dépenses
+de fonctionnement mais aussi des dépenses d’investissement, qui représentent un
+engagement pluriannuel lourd pour les finances publiques : pour le seul plan de
+construction de 15 000 places de prison, s’étalant initialement de 2018 à 2027 et qui
+a pris du retard, le coût pluriannuel prévisionnel total a été porté à 5,7 Md€.
+La Cour a en conséquence engagé une série de travaux sur cette politique, qui ont
+donné lieu à la publication de trois rapports successifs1. Les enjeux d’efficience
+et d’efficacité de l’action publique qu’ils ont mis en évidence l’ont conduite à leur
+consacrer une note de synthèse afin d’identifier les leviers à actionner et les choix à
+effectuer pour y faire face.
+
+Une situation qui dévoie le fonctionnement du système pénitentiaire
+Face à une surpopulation chronique au sein des maisons d’arrêt, le système carcéral,
+en état de surchauffe permanent, a atteint ses limites d’adaptation. Les conditions
+de prise en charge des détenus comme celles de travail du personnel se dégradent.
+Régulièrement dénoncées, elles engendrent un risque accru d’accidents et de violences.
+Les outils permettant au système carcéral de fonctionner sont dévoyés. L’orientation
+comme l’accueil des détenus, gage de sécurité et d’individualisation de la peine,
+ne sont plus assurés dans de bonnes conditions. La différenciation des régimes de
+détention, nécessaire pour permettre une prise en charge sécurisée de certains
+détenus, ne peut se concrétiser qu’en dégradant encore celle des autres.
+Enfin, la surpopulation pèse sur l’efficacité de l’emprisonnement, peine centrale
+du système répressif. La contribution de l’emprisonnement à la réinsertion
+
+
+
+1. Cour des comptes, Une surpopulation carcérale persistante, une politique d’exécution des peines
+en question, octobre 2023 ; Évaluation de deux peines alternatives à l’incarcération, le travail
+d’intérêt général et la détention à domicile sous surveillance électronique, mars 2025 ; audit flash
+relatif à la mise en œuvre du plan de construction de 15 000 places de prison, décembre 2025.
+8 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+        des condamnés est compromise par la réduction conséquente des activités en
+        détention et par des conditions de vie qui accroissent le caractère désocialisant de
+        l’incarcération. Même en tant que sanction, la prison voit son efficacité réduite par
+        l’utilisation désormais systématique des aménagements et réductions de peines
+        comme outil de gestion des flux.
+
+        Des leviers déjà identifiés qui doivent être actionnés
+        Pour faire face à une urgence dénoncée par de nombreux professionnels, les leviers
+        sont connus et doivent être actionnés.
+        La mise en place d’un mécanisme législatif de régulation est désormais envisagée.
+        Elle permettrait à la fois de réduire les risques au sein des établissements et de
+        rétablir leurs conditions normales de fonctionnement. Elle permettrait aussi de
+        mettre un terme à l’utilisation des réductions et des aménagements de peines
+        aujourd’hui utilisés comme substitut de fait à un mécanisme institutionnel reposant
+        sur des critères objectivés et homogènes.
+        L’accélération de la construction des nouveaux établissements d’ores et déjà
+        engagée est impérative. Elle nécessite une hiérarchisation des projets et la définition
+        d’une trajectoire soutenable de financement trop longtemps différée. Elle doit aussi
+        s’accompagner d’un portage politique plus affirmé au niveau interministériel qu’au
+        niveau local, et reposer sur des mécanismes permettant de déroger aux règles du
+        droit l’urbanisme et de la commande publique.
+        Enfin, la mobilisation des mesures alternatives à l’incarcération s’impose. Moins
+        coûteuses et d’une efficacité au moins équivalente à la prison, elles doivent gagner
+        en crédibilité en tant que sanction à travers un contrôle mieux établi de leurs
+        conditions de mise en œuvre. Elles doivent aussi devenir un outil plus efficace d’aide
+        à la réinsertion, ce qui suppose que l’accès effectif des condamnés aux dispositifs de
+        droit commun progresse. La réorientation des financements au sein de la mission
+        Justice est nécessaire à cette fin. L’enjeu est d’enrayer la dégradation continue du
+        fonctionnement d’un système pénitentiaire et judiciaire, qui a atteint ses limites.
+        Ceci traduit l’injonction paradoxale à laquelle est confrontée la politique pénale.
+        Une pression sociale réclame une sévérité accrue, qui se traduit notamment par
+        une augmentation de la durée moyenne de détention. Dans le même temps, la
+        saturation des prisons oblige le ministère de la justice à faire sortir un flux régulier
+        de condamnés en vue de libérer des places via des décisions de justice de sortie de
+        détention systématisées. Cet équilibre n’est pas satisfaisant puisqu’il contribue à la
+        fois à une moindre efficacité de la peine de prison et à une progression continue de
+        l’activité des différents services et donc de la dépense publique.
+                                                                       COUR DES COMPTES 9
+
+
+
+
+Chiffres clés2 :
+
+     • 5,5 Md€ en 2025 : évaluation du coût annuel de l’exécution des peines.
+     • 90 020 détenus pour 63 348 places soit une densité de 142,1 %
+        au 1er septembre 2026.
+     • Entre avril 2025 et avril 2026, le nombre de places opérationnelles a crû
+        de 1,6 % (+ 995 unités), quand la population incarcérée elle-même
+        croissait de 6,3 %.
+
+     • 5 411 places du plan 15 000 livrées sur 15 471 prévues (35 %).
+     • 5,7 Md€ : coût pluriannuel révisé du plan 15 000 (+ 46 %).
+     • 130 €/ jour de coût d’une journée de détention contre 2 788 €
+        pour le coût global reconstitué d’une mesure de détention à domicile
+        sous surveillance électronique (DDSE). Une DDSE, dont la durée moyenne
+        est de 180 jours, coûte autant que 21 jours de détention.
+
+     • 25 % de la population détenue purge une peine, d’une durée inférieure
+        ou égale à un an.
+
+     • Un taux de récidive des sortants de prison de 62 % dans les cinq ans
+        soit près de deux sur trois.
+
+
+
+
+2. Cour des comptes et données du ministère de la justice.
+10 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+         LEVIER N° 1
+         Ajuster le dispositif de régulation
+         prévu dans le projet du ministère
+         de la justice pour prendre en compte
+         les taux d’occupation des établissements      LEVIER N° 4
+         et ouvrir la possibilité d’aménagements       Adapter un dispositif dérogatoire
+         pour l’ensemble des condamnés en fin          permettant l’accélération de la construction
+         de peine ; maintenir le principe d’une        des projets d’établissements pénitentiaires.
+         délégation de compétence aux SPIP
+         sous le contrôle des parquets.
+
+                                                       LEVIER N° 5
+                                                       Renforcer le contrôle des services
+                                                       pénitentiaires d’insertion et de probation
+                                                       sur l’exécution des mesures alternatives
+         LEVIER N° 2                                   à l’incarcération et les aménagements
+         Renforcer la gouvernance interministérielle   de peines en y intégrant des visites au lieu
+         du Plan 15 000 et le portage de chaque        de résidence des probationnaires.
+         opération notamment à son lancement.
+
+
+         LEVIER N° 3
+         Hiérarchiser les opérations immobilières
+         prioritaires et redéfinir en conséquence      LEVIER N° 6
+         une trajectoire de financement réaliste       Aménager un accès effectif des personnes
+         au regard des investissements du ministère    sous main de justice aux dispositifs
+         de la justice en réduisant le nombre          d’insertion de droit commun en matière
+         des projets à lancer.                         notamment de logement et de santé via
+                                                       des financements spécifiques ; à défaut,
+                                                       mettre en place des filières spécialisées
+                                                       via des conventionnements pluriannuels
+                                                       ciblés avec des partenaires associatifs.
+                                                                                 COUR DES COMPTES 11
+
+
+
+
+                                               INTRODUCTION
+Au 1er septembre 2026, 90 020 personnes majeures étaient incarcérées dans les
+établissements pénitentiaires pour 63 348 places opérationnelles, soit une densité
+carcérale3 de 142,1 %, niveau sans précédent et qui ne cesse de s’aggraver. Le
+principe de l’encellulement individuel, posé par la loi dès 1875 et maintes fois
+réaffirmé, a fait l’objet de six mtoratoires successifs.
+
+
+
+    Le profil des personnes détenues
+    Au 1er janvier 2026, 96,6% des détenus étaient des hommes. 76,3 % étaient
+    de nationalité française. L’âge moyen était de 35 ans.
+
+
+    Les différentes catégories d’établissements pénitentiaires
+    La catégorisation, établie par le code de procédure pénale et le récent
+    code pénitentiaire, prévoit une différenciation des établissements ou des
+    quartiers en fonction du statut des détenus, de leur dangerosité et de la
+    durée de leur peine :
+    - 73 maisons d’arrêt (MA), auxquelles s’ajoutent 50 quartiers de maisons
+       d’arrêt (QMA), accueillent les personnes prévenues et les personnes
+       condamnées dont la peine ou le reliquat de peine n’excède pas deux ans,
+       ainsi que celles en attente d’orientation ;
+    - 26 centres de détention (CD), auxquels s’ajoutent 42 quartiers de centre
+       de détention (QCD) accueillent des condamnés à des plus longues peines
+       après leur orientation. Il s’agit d’établissements pour peine dont le régime
+       d’incarcération est orienté vers la réinsertion ;
+    - 5 maisons centrales (MC) disposent d’une architecture et d’équipements
+       garantissant un niveau plus élevé de sécurité pour accueillir des condamnés
+       dont la dangerosité le justifie ;
+    - 9 centres de semi-liberté (CSL) ou quartiers de semi-liberté (QSL) abritent
+       des condamnés autorisés à quitter la détention aux heures prescrites par
+       un juge ;
+    - 9 centres pour peines aménagées (CPA) et structures d’accompagnement
+       à la sortie (SAS) sont destinés à recevoir les personnes condamnées dont le
+       reliquat de peine est inférieur à un an ;
+
+
+3. Elle correspond au rapport entre le nombre de personnes détenues et le nombre de places
+opérationnelles disponibles.
+12 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+           - l a loi n° 2025-532 du 13 juin 2025 a autorisé la création de quartiers
+              sécurisés en vue de lutter contre la criminalité organisée (QLCO) pour
+              accueillir des prévenus comme des condamnés.
+           Les centres pénitentiaires regroupent des quartiers de nature différente.
+
+           Les dispositifs légaux visant à éviter ou limiter l’incarcération
+           L’aménagement de la peine est une modalité d’exécution d’une peine
+           d’emprisonnement ferme, pour les peines inférieures à un an. Il peut être
+           décidé dès la condamnation par le tribunal, après la condamnation par le
+           juge de l’application des peines ou après exécution d’une partie de la peine
+           en détention. Il peut prendre différentes formes : la détention à domicile
+           sous surveillance électronique, la semi-liberté, le placement à l’extérieur, la
+           liberté conditionnelle.
+           Les peines alternatives à l’incarcération sont prononcées par le juge à titre
+           principal pour remplacer la peine d’emprisonnement. Les plus courantes
+           sont le sursis, la détention à domicile sous surveillance électronique, le
+           travail d’intérêt général, les jours-amende et le stage.
+
+
+
+       Cette situation soulève des questions essentielles sur la place de la prison dans le
+       système répressif. La réponse à ces questions ne relève pas de la Cour des comptes
+       à qui il n’appartient de se prononcer ni sur les orientations de la politique pénale ni
+       sur les décisions individuelles prises par les magistrats dans leur office juridictionnel.
+       Il lui revient en revanche d’examiner l’efficacité de la mise en œuvre de la politique
+       d’exécution des peines et l’impact de la surpopulation carcérale au regard des
+       trois fonctions que la loi assigne à la peine : sanctionner l’auteur de l’infraction,
+       favoriser sa réinsertion et prévenir la récidive (article 130-1 du code pénal). Or la
+       surpopulation carcérale pèse sur ces deux dernières fonctions alors même que 62 %
+       des sortants récidivent dans les cinq ans.
+       L’enjeu est d’autant plus significatif que le coût global de l’exécution des peines,
+       mal cerné, a été évalué par la Cour à environ 5,5 Md€ par an (cf. annexe 2). Ce coût
+       comprend des dépenses d’investissement nécessaires pour accroître les capacités
+       carcérales, qui représentent un engagement pluriannuel lourd pour les finances
+       publiques. Pour le seul plan 15 000 places de prison s’étalant initialement de 2018 à
+       2027, le coût prévisionnel total a été porté à 5,7 Md€. Le coût lié à la surpopulation
+       n’est pour sa part pas évalué.
+                                                                                        COUR DES COMPTES 13
+
+
+
+
+L’importance de ce coût dans un contexte budgétaire durablement contraint et le
+caractère chronique de ce phénomène ont conduit la Cour des comptes à engager
+une série de travaux sur lesquels s’appuie la présente note : un rapport thématique
+consacré à la surpopulation carcérale et la politique d’exécution des peines (octobre
+2023), une évaluation de deux peines alternatives à l’incarcération, le travail d’intérêt
+général et la détention à domicile sous surveillance électronique (mars 2025) et
+un audit flash sur la mise en œuvre du plan de construction de 15 000 places de
+prison (décembre 2025). Les données qui y figurent ont été actualisées auprès des
+administrations compétentes. Ces travaux, comme la présente note, ne traitent pas
+de l’ensemble des difficultés du système judiciaire. Ils ne prennent pas en compte la
+situation des mineurs4.
+À la suite de ces travaux, la Cour dresse le constat d’une surpopulation qui ne cesse
+de s’aggraver (1) au point de menacer l’équilibre d’un système carcéral dont le
+fonctionnement est dévoyé (2). Les leviers, identifiés de longue date, doivent être
+actionnés pour faire face à cette situation et renforcer l’efficacité de l’exécution des
+peines (3).
+
+
+
+
+4. Cour des comptes, rapport public annuel 2025, « les jeunes et la justice pénale ».
+14 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+1 - UNE SURPOPULATION QUI S’AGGRAVE ET EMBOLISE
+LE PARC PÉNITENTIAIRE
+
+La surpopulation carcérale, c’est-à-dire la                               en 2024 à 86 détenus en 2025). Ceci traduit
+situation dans laquelle le nombre de personnes                            notamment l’impact de mécanismes de
+détenues à un moment donné excède celui des                               sortie anticipée de détenus pour décharger
+places disponibles, est un phénomène chronique                            un système carcéral suroccupé. Par exemple,
+en France (A). Ses causes, désormais mieux                                en Angleterre et au Pays de Galles, en 2024,
+cernées, sont cumulatives (B).                                            5 000 prisonniers ont été libérés. Ce mécanisme
+                                                                          d’urgence a permis la libération anticipée
+A - Une progression rapide et continue                                    de détenus ayant effectué plus de 40 % de
+Les comparaisons internationales sont                                     leur peine, y compris ceux purgeant une
+délicates en matière d’exécution des peines                               incarcération de plus de cinq ans.
+en raison des différences qui existent entre
+                                                                          Les situations restent contrastées selon les
+les systèmes judiciaires et répressifs. Les
+                                                                          pays. En 2025, 16 pays sont en situation de
+travaux menés au sein du Conseil de l’Europe
+                                                                          surpopulation carcérale : la France et la Turquie
+permettent toutefois de les esquisser. Même si
+                                                                          ont le taux le plus élevé (plus de 130 %) et les
+la France n’est pas le seul pays à connaître une
+                                                                          situations sont également critiques en Italie
+surpopulation carcérale, la situation y est d’une
+                                                                          (121 %) et en Belgique (114 %), alors que
+gravité particulière et chronique.
+                                                                          l’Espagne et l’Allemagne ont des taux inférieurs
+1. Une situation qui touche tout                                          à la moyenne européenne (respectivement à
+particulièrement la France                                                77 et 80 %).
+En 2025, dans les pays membres du Conseil                                 La France se distingue aussi par la hausse
+de l’Europe la population carcérale moyenne                               cumulée des incarcérations et des mesures
+par rapport au nombre de places disponibles                               alternatives dont la place dans la réponse
+est en baisse (de 94,9 détenus pour 100 places                            pénale a considérablement augmenté.
+              Graphique 1 : personnes écrouées et personnes suivies en milieu ouvert
+
+  200 000
+  180 000
+  160 000
+  140 000
+  120 000
+  100 000
+   80 000
+   60 000
+   40 000
+   20 000
+        0
+         00   01   02   03   04   05   06   07   08   09   10   11   12   13   14   15   16   17   18   19   20   21   22   23   24   25
+        20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20   20
+
+                                       Personnes écrouées            Personnes suivies en milieu ouvert
+
+
+ Source : ministère de la justice – statistique des établissements et personnes écrouées
+                                                                                                 COUR DES COMPTES 15
+
+
+
+
+2. Une situation française qui ne cesse                         situation concerne des établissements de
+de se dégrader                                                  tailles diverses, sur l’ensemble du territoire.
+                                                                Le taux d’occupation dépassait ainsi 245 % à
+E n Fra n ce, l a p o p u l at i o n i n c a rcé ré e 5 a
+                                                                la maison d’arrêt du Puy-en-Velay, 245 % au
+augmenté de 45,6 % entre 2011 et 2026.
+                                                                centre pénitentiaire de Toulouse Seysses et
+Depuis juin 2020, elle progresse en moyenne de
+                                                                201 % à celui de Paris la Santé.
+près de 450 détenus supplémentaires chaque
+mois, soit pratiquement l’équivalent d’un                       L’aggravation de la situation se traduit par
+nouvel établissement.                                           l’usage désormais continu des matelas en
+                                                                détention. Alors qu’on en dénombrait 1 528 en
+Entre 1990 et aujourd’hui, la population
+                                                                2017, on en comptait 6 422 en 2025 et 7 956
+incarcérée a toujours été supérieure au nombre
+                                                                au 1er août 2026. Au premier trimestre 2026,
+de places disponibles à deux exceptions
+                                                                une entrée sur deux en détention conduisait à
+près : début 2001 et lors de la crise sanitaire
+                                                                l’installation d’un nouveau matelas au sol.
+de 2020. Au 1 er août 2026, 26 365 détenus 6
+étaient en surnombre dans les établissements                    Le nombre de matelas représente près de
+pénitentiaires soit plus du quart (29 %) de                     9 % des détenus incarcérés au 1er août 2026.
+la population incarcérée. Pour les accueillir                   Pour se passer de ces matelas, c’est plus de
+en respectant le principe de l’encellulement                    10 établissements pénitentiaires de 600 places
+individuel, il faudrait construire plus de                      qu’il conviendrait de construire, soit presque
+                                                                l’équivalent de 10 fois les centres pénitentiaires
+41 établissements de la taille des centres
+                                                                de Osny, Toulouse Seysses, Lille Loos ou Paris
+pénitentiaires de Osny, Toulouse Seysses, Lille
+                                                                la Santé. Ceci laisserait entier le phénomène
+Loos ou Paris la Santé.
+                                                                de « doublement des cellules », qui consiste
+La densité carcérale 7 moyenne (142,1 %                         à installer un lit supplémentaire dans un
+au 1 er septembre 2026) masque des écarts                       espace conçu pour accueillir un seul détenu.
+significatifs. La situation est particulièrement                Ce phénomène est systématique en maison
+dégradée en outre-mer où le taux dépasse                        d’arrêt, en dépit de l’affirmation du principe
+150 % et dans les maisons d’arrêt et les                        d’encellulement individuel.
+quar tiers maison d’arrêt (MA / QMA) où
+sont détenues les personnes prévenues,                          B - Une surpopulation dont les
+condamnées à de cour tes peines ou en                           causes, mieux cernées, se cumulent
+attente d’affectation. Depuis 2023, leur taux
+                                                                Comme la Cour l’a déjà relevé, les lacunes des
+d’occupation moyen dépasse 150 %. Il atteint
+                                                                systèmes d’information s’ajoutent aux difficultés
+presque 176 % au 1er septembre 2026.
+                                                                méthodologiques ce qui rend difficile l’évaluation
+Plus de 30 établissements ou quartiers ont                      des politiques de justice. La structuration de
+une densité supérieure ou égale à 200 % et                      la fonction « statistiques et évaluation » au
+près de 80 établissements ou quartiers ont                      sein du ministère de la justice a permis
+une densité supérieure ou égale à 150 %. Cette                  d’importants progrès, qui doivent se poursuivre
+
+
+5. La population incarcérée correspond à celle des détenus écroués hébergés, hors détention sous surveillance électronique.
+6. Source : direction générale de l’administration pénitentiaire (DGAP), statistique établissements personnes écrouées.
+7. Nombre de détenus écroués rapporté au nombre de places disponibles.
+16 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+pour mieux comprendre et anticiper l’impact                        Désormais, le flux annuel d’entrées est revenu
+des nombreuses modifications du régime                             à ce niveau (près de 79 000). Depuis 2019, les
+d’exécution des peines. Les études récentes8                       entrées en détention ont généralement été
+confirment que la surpopulation résulte                            plus nombreuses que les sorties.
+aujourd’hui plus d’une augmentation des durées
+                                                                   Pendant la crise sanitaire de 2020, la baisse
+d’incarcération que de celle des flux d’entrées.
+                                                                   de la délinquance et de l’activité des forces
+1. Une aggravation qui traduit                                     de sécurité intérieure comme des tribunaux a
+l’augmentation des durées d’incarcération                          limité les entrées en détention. Conjuguée à
+Sur longue période, le nombre d’entrées                            des mécanismes exceptionnels de « sorties »
+e n d éte nt i o n évo lu e « g lo b ale m e nt et                 pour éviter les contaminations (cf. infra), ceci a
+sensiblement à la baisse » 9 en dépit de                           conduit à une chute de près de 10 000 détenus
+variations conjoncturelles marquées, autour                        en cinq semaines. C’est historiquement la seule
+d’une valeur moyenne de 75 000 entrées                             période où le taux d’occupation a été ramené à
+depuis 1970, contre 80 000 auparavant.                             moins de 100 %10.
+
+  Graphique 2 : évolution du nombre d’entrées et de sorties de détention entre 2019 et 2025
+
+  85 000
+
+  80 000
+
+  75 000
+
+  70 000
+
+  65 000
+
+  60 000
+
+  55 000
+
+  50 000
+            06   07    08    09     10   11   12    13   14    15    16      17   18   19   20    21   22   23   24   25
+          20   20    20    20    20   20      20   20   20   20    20    20   20     20    20   20   20   20   20    20
+           Placement en détention        Libérations (avec ou sans ecrous)        Nombre de personnes ecrouées détenues
+
+
+  Source : ministère de la justice - statistique-data.gouv
+
+L’augmentation de la durée moyenne de déten­                       est passée de 7,8 à 10,8 mois. Ceci traduit
+tion est le principal facteur d’accroissement                      l’allongement des peines prononcées par les
+de la population carcérale, réduisant, toutes                      juridictions.
+choses égales par ailleurs, le rythme des                          Pour les délits, qui représentent, en 2024,
+sorties. Depuis 2006, la durée moyenne passée                      94 % des infractions principales sanctionnées
+sous écrou des libérés au cours de l’année                         par une condamnation définitive enregistrée
+
+
+8. Cahiers d’études pénitentiaires et criminologiques, août 2024.
+9. Cahiers d’études pénitentiaires précité.
+10. Cahiers d’études pénitentiaires précité et Cour des comptes, rapport public thématique, 2023.
+                                                                                                     COUR DES COMPTES 17
+
+
+
+
+au casier judiciaire national (CJN), les peines                   justice a montré que si la croissance de la
+fermes passent de 8 à 11 mois entre 2017                          population détenue n’avait été liée qu’à celle
+et 2024. Cette augmentation poursuit une                          de la croissance de la population, le nombre de
+tendance qui s’amplifie depuis 2015.                              détenus aurait atteint 45 300 en 2021 soit un
+                                                                  tiers de moins que celui effectivement observé.
+Po u r le s c r i m e s , l a c ré at i o n d e s co u r s
+criminelles départementales qui visait à                          L a co m p a ra i s o n ave c l’évo lu t i o n d e l a
+accélérer le traitement judiciaire des affaires11,                délinquance est plus délicate, celle-ci étant plus
+a contribué à une augmentation du nombre                          difficile à objectiver. Depuis 2007, l’enquête
+des condamnations (2 600 en 2024 soit une                         Cadre de vie et sécurité, dite de « victimation »,
+augmentation de 42 % depuis 2017). En                             permet cependant de mesurer l’évolution des
+leur sein, la part des peines les plus lourdes                    faits de délinquance dont les ménages et leurs
+progresse de sorte que le volume d’années                         membres ont pu être victimes dans les mois
+d’emprisonnement prononcées a augmenté de                         précédant l’enquête. Elle témoigne d’une relative
+57 % entre 2017 et 2024.                                          stabilité sur la période 2005-2018, pour laquelle
+                                                                  les données sont disponibles et comparables.
+Dans leur majorité, les personnes condamnées
+sont condamnées pour une des catégories                           Sur une longue période, l’analyse chronologique
+d’infractions principales suivantes : homicide                    illustre que l’augmentation du nombre des
+volontaire, viol, agression sexuelle, violence,                   personnes incarcérées depuis les années 1980,
+vol, infractions à la santé publique et celles                    toutes catégories confondues, se rattache à
+liées à la circulation et au transport. Selon les                 des évolutions normatives (création des peines
+dernières données publiées par le ministère de                    planchers, par exemple) ou à des évènements
+la justice12, 15 % des détenus sont condamnés                     tragiques (faits divers médiatisés ou attentats de
+pour homicide volontaire (4 900 soit + 0,4 % par                  2015). Elle traduit également une augmentation
+rapport à la fin du trimestre précédent) et pour                  de la sévérité du système répressif qui se
+viol ou agression sexuelle (7 300 soit + 0,9 %).                  manifeste par une plus grande systématicité et
+                                                                  fermeté de la réponse pénale. Ainsi, le taux de
+2. Des causes multiples                                           réponse pénale13 est passé de 68 % à 86,4 %
+À long terme, l’augmentation de la population                     entre 2000 et 2024. Resté stable entre 2014 et
+incarcérée ne s’explique pas par celle de la                      2022 (89 %), il a connu une légère baisse à partir
+population française. Alors que le nombre                         de 2023 traduisant à la fois la suppression des
+de personnes écrouées a plus que doublé                           rappels à la loi et l’augmentation des classements
+pendant les 40 dernières années, passant de                       sans suite14. Cette fermeté se traduit aussi par
+37 000 en 1980 à 83 000 en 2020, sur la même                      l’allongement des peines prononcées. Le quantum
+période la population française a augmenté                        moyen des peines prononcées a progressé de 7 %
+de 18 %. L’étude précitée du ministère de la                      depuis 2023 pour s’établir à 10,6 mois en 2026.
+
+
+
+11. Création des cours criminelles départementales à partir de 2019.
+12. Infos Rapides Justice, SSER service de la statistique, des études et de la recherche, n° 26, avril 2025.
+13. Pour le procureur de la République, la réponse pénale consiste, lorsqu’une affaire est poursuivable, à mettre en
+œuvre une alternative aux poursuites ou à poursuivre le mis en cause. Le taux de réponse pénale rapporte le nombre
+de procédures alternatives réussies et de poursuites à l’ensemble des affaires poursuivables.
+14. Infostat justice n° 199, « Dix ans de traitement des affaires pénales par la justice », avril 2025.
+18 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+Graphique 3 : peines prononcées et durées totale et moyenne de ces peines (de janvier à mars)
+
+
+          45 000                                                                                                  12
+                                                                                                               11,1
+          40 000                                                                        10,6            10,6
+                                                                        10      10,2            10,3               10
+          35 000                                                9,7
+                                                9       9,2
+                                8,4     8,5
+          30 000        8                                                                                          8
+
+          25 000
+                                                                                                                   6
+          20 000
+
+          15 000                                                                                                   4
+
+          10 000
+                                                                                                                   2
+           5 000
+
+                0                                                                                                  0
+                    2015    2016   2017    2018     2019   2020    2021      2022   2023   2024    2025    2026
+                               Peines d'emprisonnement ferme    Années d'emprisonnement ferme
+                               Quantum ferme moyen prononcé (mois)
+
+
+         Source : ministère de la justice – DACG – OPEF-EXEC – Bureau d’évaluation pénale
+
+Plusieurs facteurs ont contribué à ce durcisse-                   de plus de 60 % des condamnations et de
+ment de la réponse pénale.                                        70 % des années d’emprisonnement ferme
+                                                                  prononcées. Les détenus pour violences
+La criminalisation et la correctionnalisation se
+                                                                  conjugales représentaient 17,7 % de la
+sont accrues15 comme l’illustre l’exemple des
+                                                                  population carcérale au 1 er janvier 2025,
+délits routiers. Seulement passibles d’amendes,
+                                                                  contre environ 8 % en 2017. Cette proportion
+les conduites sans permis ou sans assurance
+                                                                  dépasse 25 % dans 30 des 169 établissements
+sont punies de prison depuis la loi du 9 mars
+                                                                  de l’hexagone et 30 % dans six maisons d’arrêt.
+2004. En 2018, les condamnations prononcées
+                                                                  Sur la période la plus récente, la répression plus
+à titre principal pour des infractions routières
+                                                                  marquée du crime organisé et du narcotrafic y a
+représentaient 42 % de l’ensemble des                             aussi contribué.
+condamnations prononcées par les tribunaux
+                                                                  Paradoxalement, la loi du 23 mars 2019 de
+correctionnels et juridictions pour mineurs
+                                                                  programmation 2018-2022 et de réforme
+alors que, 15 ans auparavant, ces faits ne
+                                                                  pour la justice (LPJ), dont l’objectif était que
+relevaient pas de la sphère correctionnelle16 .
+                                                                  l’incarcération cesse de constituer la peine
+Pour sa part, l’exemple des violences intra-                      de référence, explique aussi cette évolution.
+familiales témoigne de l’impact d’un besoin                       Elle a réduit les possibilités de prononcer des
+de justice ou d’une demande sociale qui ne                        courtes peines d’incarcération, de sorte que
+s’exprimait pas jusque-là. Au plan national, le                   les magistrats ont pu être incités à prononcer
+contentieux des violences commises par conjoint                   des peines plus lourdes face à des mis en
+a généré entre 2018 et 2023 un accroissement                      cause présentant des taux de récidive ou de
+
+
+15. Le nombre de faits passibles de poursuites est passé de 10 100 à 13 350 entre 1994 et 2014.
+16. Infostat Justice °180, « Les auteurs d’infractions à la sécurité routière devant la justice », février 2021.
+                                                                                                    COUR DES COMPTES 19
+
+
+
+
+réitération fortes17. Or une étude récente du                    par 238 personnes en plus en détention. Pour
+ministère de la justice illustre qu’une seule                    huit jours additionnels, le nombre de détenus
+journée supplémentaire de condamnation par                       supplémentaires aurait été de 1 905 et pour un
+peine prononcée en 2023 se serait traduite                       mois de 7 144.
+
+
+
+    La réforme opérée par la loi de programmation et de réforme pour la justice
+    Afin que l’incarcération cesse de constituer la peine de référence et pour modifier la pratique
+    des juges, deux changements ont été décidés.
+    En premier lieu, le législateur a choisi de promouvoir la détention à domicile sous surveillance
+    électronique (DDSE)18 et le travail d’intérêt général (TIG)19, placés directement à la suite de
+    l’incarcération à la deuxième et troisième places dans l’échelle des peines.
+    En second lieu, le législateur a fait remonter les enjeux de l’application des peines dès le stade
+    de l’audience correctionnelle. Depuis la LPJ, la loi contraint ou incite le juge correctionnel à
+    prononcer un aménagement ab initio des peines d’emprisonnement n’excédant pas un an :
+    - les peines d’emprisonnement dont la partie ferme est inférieure ou égale à un mois sont
+       proscrites ;
+    - les peines d’emprisonnement dont la partie ferme est inférieure ou égale à six mois doivent
+       être aménagées en semi-liberté, placement à l’extérieur ou DDSE, « sauf impossibilité
+       résultant de la personnalité ou de la situation du condamné » (C. pén., art. 132-19 et 132-25) ;
+    - les peines d’emprisonnement dont la partie ferme est supérieure à six mois mais inférieure
+       ou égale à un an doivent être aménagées, en tout ou partie, sous l’une de ces trois formes,
+       « si la personnalité et la situation du condamné le permettent » (C. pén., art. 132-25).
+
+
+
+Le graphique ci-dessous illustre l’impact de la                  quanta ne permettant pas un aménagement
+LPJ sur les quanta de peine ferme prononcés.                     systématique de la peine prennent une place
+Entre 2018 et 2019, leur médiane augmente                        de plus en plus importante. À partir de 2019,
+d’un mois et passe de 5 à 6 mois. L’impact est                   l’augmentation de la part des peines de 6 mois
+encore plus net pour les moyennes : entre                        à un an s’accélère fortement, passant de 27 %
+2017 et 2024, les quanta moyens fermes                           des quanta fermes prononcés en 2017 à 29 %
+prononcés ont augmenté de trois mois. Les                        en 2019, puis 42 % en 2024. Ainsi, dès 2021,
+
+
+17. La récidive légale désigne la commission d’une nouvelle infraction après une condamnation définitive pour des
+faits de même nature ou assimilés, dans un délai fixé par la loi (article 132-10 du code pénal). La réitération vise la
+commission d’une nouvelle infraction qui ne remplit pas les conditions de la récidive légale, soit en raison de la nature
+différente des faits, soit du dépassement du délai (article 132-16-7).
+18. Créée en 1997, la DDSE se traduit par la pose d’un dispositif technique visant à contraindre les possibilités de
+déplacement de la personne condamnée. Un boîtier récepteur, placé dans le logement, reçoit les signaux envoyés par
+un émetteur attaché à la cheville de la personne qui ne peut sortir que sur des plages horaires prédéfinies.
+19. Il s’agit d’un travail réalisé à titre gracieux dans une structure d’accueil Depuis sa création en 1982, la durée
+maximale du TIG a été allongée et ses modalités de prononcé ont été à la fois élargies et assouplies.
+20 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+plus d’une peine d’emprisonnement ferme                           an à moins de deux ans connaît, elle aussi,
+prononcée sur trois est comprise entre six                        une hausse depuis 2019, passant de 13 % des
+mois et moins d’un an. La part des peines d’un                    quanta fermes prononcés à 19 % en 202420.
+
+
+       Graphique 4 : évolution des quanta de peine d’emprisonnement entre 2017 et 2024
+
+
+      12
+
+
+      10
+
+
+       8
+
+
+       6
+
+
+       4
+
+
+       2
+
+
+       0
+           04   05   06   07   08   09   10   11    12   20
+                                                         20
+                                                         20
+                                                         20
+                                                         20
+                                                         20
+                                                            13
+                                                            14
+                                                            15
+                                                            16
+                                                            17
+                                                            18
+       20   20    20   20   20    20   20    20   20   2020
+                                                         20
+                                                         20
+                                                         20
+                                                         20
+                                                            19
+                                                            20
+                                                            21
+                                                            22
+                                                            23
+                                                            24
+                          Moyenne du quantum d'emprisonnement ferme en mois
+                          Médiane du quantum d'emprisonnement ferme en mois
+
+
+     Source : ministère de la justice, SSER, fichier statistique du casier judiciaire national des personnes physiques
+     Lecture : en 2024, en moyenne, le quantum d’emprisonnement ferme prononcé est de 11 mois et la médiane de 6.
+     Champ : condamnations pour délits à une peine d’emprisonnement ferme prononcées à l’encontre des majeurs.
+
+Opérée par la loi pour la confiance dans                          de réduction de peine avaient été octroyés
+l’institution judiciaire, la réforme des modalités                en 2019 tandis que leur nombre a été de
+d’attribution des crédits de réduction de peines                  9 155 940 en 2025.
+pour limiter leur caractère automatique a,
+                                                                  E n f i n , l’a u g m e n t at i o n d u n o m b r e d e s
+elle-aussi, contribué à l’aggravation de la
+                                                                  personnes incarcérées traduit également un
+surpopulation 21. L’étude d’impact de la loi
+                                                                  recours toujours très important à la détention
+prévoyait que 10 000 détenus supplémentaires
+                                                                  provisoire. Le nombre de prévenus est passé
+en résulteraient. Le ministère n’a pas procédé
+                                                                  de 21 297 à 26 329 entre janvier 2022 et
+au suivi de cette prévision 22 . Ses données
+                                                                  2026. Ils représentent un tiers des personnes
+montrent toutefois que 11 295 011 jours
+                                                                  incarcérées.
+
+
+
+
+20. Infostat Justice, « Évolution des peines entre 2017 et 2024 », n° 207, mars 2026.
+21.La loi pour la confiance dans l’institution judiciaire du 22 décembre 2021, a limité le caractère automatique des
+réductions de peine en les faisant intégralement dépendre du « mérite » des détenus. Le nouveau régime revient sur
+l’octroi de remise de peine dès l’écrou et accroît le quantum de peine pouvant être accordé d’un coup.
+22. À ce jour, selon la DACG, 70 % des détenus écroués relèvent du nouveau régime.
+                                                                                           COUR DES COMPTES 21
+
+
+
+
+2 - UN ÉTAT DE SURCHAUFFE PERMANENT QUI DÉVOIE
+LE FONCTIONNEMENT DU SYSTÈME PÉNITENTIAIRE
+
+L’augmentation du nombre de détenus et la                  Dans son dernier rapport de visite, en janvier
+surpopulation carcérale se traduisent par un               202623, le Comité pour la prévention de la torture
+état de surchauffe permanent du système                    et des peines ou traitements inhumains ou
+carcéral dont le fonctionnement est dévoyé. Les            dégradants (CPT) du Conseil de l’Europe a indiqué
+conséquences, lourdes, concernent les conditions           que « la surpopulation […] peut transformer une
+de vie des détenus et de travail des personnels            prison en un entrepôt humain, compromettant
+(A), les outils de gestion de la détention (B) et          gravement la dignité. ». Dans son rapport annuel
+l’efficacité de la peine elle-même (C).                    2024, le contrôleur général des lieux de privation
+                                                           de liberté (CGLPL) soulignait : « Partout, l’espace
+A - Des conditions de vie des détenus                      disponible par personne, une fois déduite la place
+et de travail des personnels                               occupée par le mobilier, est souvent inférieur à
+qui ne sont plus acceptables                               3 m². Dans un quartier pour femmes, dans des
+                                                           dortoirs de six places, on a même compté un
+L’aggravation continue de la surpopulation
+                                                           espace de 0,94 m² par personne ».
+carcérale pèse au quotidien sur les détenus et
+sur l’ensemble des personnels qui interviennent            Ces conditions de vie sont d’autant plus difficiles
+en prison.                                                 que les canicules qui se répètent les aggravent.
+                                                           Aucune étude n’a été menée en la manière mais
+1. Des impacts lourds sur les conditions                   le suivi opéré par le ministère de la justice montre
+de vie en détention                                        que le nombre de décès constatés en juillet 2026
+                                                           (21 décès) a été nettement plus important qu’en
+L’occupation continue des établissements par
+                                                           juillet 2024 (9 décès) et juillet 2025 (11 décès).
+un nombre significativement supérieur de
+détenus à celui prévu pour leur fonctionnement             La surpopulation constitue également un facteur
+a des impacts lourds sur le quotidien des                  d’aggravation du niveau de violence en détention.
+personnes incarcérées, qui exposent la France à            Les données produites par la direction générale
+des condamnations régulières au plan national              de l’administration pénitentiaire montrent une
+comme européen. Selon l’Obser vatoire                      progression significative du nombre d’incidents
+international des prisons (OIP), près de                   entre détenus, recensés et suivis d’une
+50 établissements pénitentiaires différents ont            commission de discipline. Ces incidents ont
+fait l’objet d’une condamnation par le Conseil             augmenté plus rapidement que la population
+de l’Europe ou la justice administrative en lien           carcérale. Le ratio de violences pour 1 000 détenus
+avec des conditions de vie indignes.                       passe ainsi de 157,2 en 2021 à 196 en 2025.
+
+
+
+
+23. CEP : https://www.coe.int/fr/web/cpt/-/anti-torture-committee-once-again-deplores-prison-overcrowding-and-
+worsening-detention-conditions.
+22 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+                Tableau 1 : violences physiques et verbales entre personnes détenues
+
+                                                                                                             Évolution
+                                        2021          2022           2023          2024          2025
+                                                                                                               21/25
+Violences physiques                        9 890        11 544        13 441        14 125        15 204          53,73 %
+Violences verbales                           846           982         1 110          1 228         1 255         48,35 %
+Total                                     10 736        12 526        14 551        15 353        16 459          53,31 %
+Population carcérale                      68 301        71 819        74 237        78 397        84 177          23,24 %
+Ratio pour 1000 détenus***                157,19        174,41        196,01        195,84        195,53          24,39 %
+Source/note : ministère de la justice- DGAP, incidents recensés et suivis d’une commission de discipline
+***Ratio : calculé à partir de population hébergée au 1er août.
+
+Un travail de recherche publié en mars 2024                     dossiers relatifs à l’administration pénitentiaire,
+sous l’égide de l’Institut Robert Badinter a                    la part des allégations de violence est élevée
+étudié la « délinquance carcérale »24 à partir                  (65 %, soit davantage que pour la police – 57 %
+d’entretiens avec des professionnels travaillant                - et la gendarmerie – 48 %).
+en détention. Dans leur majorité ils soulignent
+                                                                Enfin, d’autres travaux de recherche illustrent
+l’impact de la surpopulation, corroborée par
+                                                                l’impact de la surpopulation sur le risque de
+une étude de la corrélation entre baisse de
+                                                                récidive. En moyenne, deux détenus incarcérés
+la population incarcérée lors de la pandémie,
+                                                                sur la même période pour des infractions
+fréquence des incidents en détention et
+                                                                similaires ont tendance à s’entraîner l’un l’autre
+nombre de faits jugés en commission
+                                                                dans des comportements de récidive pour des
+disciplinaire 25. Cette étude conclut qu’une
+                                                                faits comparables. Ces interactions criminogènes
+baisse de 10 % du nombre de détenus est
+                                                                sont d’autant plus fortes que les détenus ont
+associée en moyenne à une baisse de 10 % de
+                                                                le même âge, partagent une longue période
+la fréquence des incidents par détenu.
+                                                                d’incarcération en commun et sont condamnés
+La violence en détention se traduit également                   pour des faits comme le trafic de stupéfiants ou
+par des rapports plus difficiles entre détenus et               les atteintes aux biens, où la collaboration en
+personnels de surveillance. À titre d’illustration,             réseaux est particulièrement forte27.
+dans les dossiers de déontologie dont est
+saisi le Défenseur des droits26, la part des faits
+                                                                2. Des impacts lourds pour le personnel
+reprochés à l’administration pénitentiaire est                  La surpopulation carcérale se traduit par
+désormais supérieure à celle de la gendarmerie                  des conditions d’exercice particulièrement
+(19 % et 16 % du total en 2025). Dans les                       dégradées pour l’ensemble des professionnels
+
+
+24. Délinquance qui se déploie au sein des établissements pénitentiaires et qui est susceptible de conduire
+au prononcé de peines nouvelles qui allongent le temps d’incarcération. Rapport p 20, p.96. https://ierdj.fra1.
+digitaloceanspaces.com/media_library/2024/04/19.22_delinquance_carcerale_rapport.pdf,
+25. https://observatoire-disparites-justice-penale.fr/les-conditions-de-detention/la-surpopulation-carcerale/
+26. Cour des comptes, Le Défenseur des Droits, juillet 2026, p.23.
+27. Observatoire des disparités de la justice pénale précité, et « Building Criminal Networks in Prison, Evidence from
+French cellmates », Arnaud Philippe, February 23, 2024 ; https://www.tse-fr.eu/sites/default/files/TSE/documents/
+sem2024/paper_a_philippe.pdf.
+                                                                                             COUR DES COMPTES 23
+
+
+
+
+qui interviennent en détention. Les violences                ayant conduit à une commission de discipline,
+physiques et verbales recensées à leur encontre,             ont progressé de 25 % entre 2021 et 2025.
+
+
+                 Tableau 2 : violences physiques et verbales à l’encontre du personnel
+
+
+                                                                                                          Évolution
+                                 2021         2022           2023           2024           2025
+                                                                                                           21/25
+Violences physiques                  6 094       7 373          7 400           7 721          7 907        29,75 %
+Violences verbales                 14 558       15 796         16 131         17 566         17 933         23,18 %
+Total                              20 652       23 169         23 531         25 287         25 840         25,12 %
+Source : ministère de la justice - DGAP
+
+Cette situation contribue au manque d’attrac­                les cellules « doublées » pour faire face à la
+tivité de la fonction de surveillance en dépit               surpopulation conduisent à accroître les actes
+des efforts de revalorisation engagés par                    indispensables au quotidien (mouvement des
+le ministère de la justice28. En mars 2026, le               détenus, gestes de sécurité…).
+taux de couverture des postes n’était que
+                                                             En avril 2026, un mouvement social à l’initiative
+de 89,8 % et il manquait 3 297 équivalents
+                                                             d’age nt s qui n’ét a ie nt pa s e n se r v i ce 2 9
+temps plein (ETP). Considérant que le nombre
+                                                             a dénoncé la dégradation continue des
+de postes nécessaires pour faire fonctionner
+                                                             conditions d’exercice des métiers pénitentiaires.
+un établissement de 400 places est estimé
+                                                             Selon le ministère de la justice, environ 22 %
+à 259 agents, c’est l’équivalent de l’équipe
+                                                             des établissements ont été touchés.
+nécessaire pour 12 établissements qui fait
+aujourd’hui défaut. La situation est d’autant
+                                                             B - Des outils de gestion des
+plus délicate que le taux de couverture de
+                                                             détentions dont le fonctionnement
+poste est calculé à partir des effectifs de
+                                                             est compromis
+référence définis en fonction du nombre
+de places opérationnelles et non pas de la                   La prise en charge d’un détenu dans un
+population de détenus hébergés.                              établissement et une cellule adaptés à son
+Il en résulte, dans certains établissements, des             profil constitue un enjeu fondamental en
+conditions d’exercice des missions dégradées.                termes de sécurité comme d’individualisation
+Selon les organisations représentatives du                   des peines. Les procédures d’orientation ou
+personnel sollicitées par la Cour, certains                  d’accueil (1) et la différenciation des régimes de
+quartiers sont laissés à la surveillance d’un                détention (2) qui le concrétisent sont fragilisées
+seul agent, parfois peu expérimenté, alors que               par le contexte de surpopulation.
+
+
+
+
+28. Cf. notes d’exécution budgétaires (NEB) 2023 à 2025 de la missions Justice, notamment le passage en catégorie B
+des surveillants.
+29. Le statut spécial des personnels de la DGAP ne leur permet pas de participer à un mouvement social.
+24 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+1. Une fragilisation de l’orientation                         marins où les quartiers d’isolement, qui ne
+et de l’accueil des détenus                                   devraient répondre qu’à des impératifs de
+a) Une orientation contrainte par la                          sécurité31 sont mobilisés pour accueillir des
+nécessité de décharger les maisons d’arrêt                    détenus en continu. Au plan national, au
+                                                              1er août 2026, le taux d’occupation des centres
+Dans leur majorité, les détenus exécutent leur
+                                                              de détention et des quartiers « centre de
+peine dans la maison d’arrêt rattachée à leur
+                                                              détention » atteignait 99,8 %.
+tribunal de condamnation, ou d’instruction
+pour les prévenus. Pour ceux qui changent                     La poursuite de l’aggravation de la surpopulation
+d’établissement la procédure d’orientation, qui               a également contraint l’administration
+devrait permettre de choisir le plus adapté à                 pénitentiaire à « optimiser » l’occupation des
+leurs spécificités, est contrainte par la nécessité           maisons centrales où les contraintes de sécurité
+de décharger certaines maisons d’arrêt. Elle                  sont les plus fortes. Pour ces établissements,
+évolue ainsi vers une forme de « soupape »                    c’est un examen au cas par cas qui permet de
+indispensable pour gérer les flux.                            calculer le taux au-delà duquel la sécurité est
+                                                              menacée. Au plan national, ce taux optimal
+Ce constat s’incarne dans la procédure dite
+                                                              consolidé s’établirait à 91 % selon la DGAP. Sous
+« des droits de tirage »30, mise en place en vue
+                                                              l’effet de la saturation du parc pénitentiaire, le
+de pallier les différences de capacités entre
+                                                              taux d’occupation effectivement constaté est
+les régions pénitentiaires. Elle a été réformée
+                                                              pourtant passé de 73,7 % en juin 2020, à 97 %
+en octobre 2021 avec pour objectif affiché
+                                                              au 1er août 2026. Il témoigne de la disparition
+d’augmenter les places réservées aux régions
+                                                              des marges d’ajustement.
+les plus exposées à la surpopulation. La DGAP
+opère aussi des « désencombrements », en                      b) Une procédure d’accueil mise à mal
+y incluant des prévenus, avec l’accord de
+                                                              La procédure d’accueil en établissement
+l’autorité judiciaire. La sollicitation croissante
+                                                              s’effectue au sein de quartiers dits « arrivants »,
+des établissements pour peine pour soulager
+                                                              créés au début des années 2000 et
+les maisons d’arrêt atteste d’une situation
+                                                              spécialement aménagés et isolés du reste de
+qui s’aggrave et qui touche aux limites d’un
+                                                              la détention. La commission pluridisciplinaire
+système saturé.
+                                                              qui se tient à l’issue du passage au quartier
+                                                              « arrivants » permet de décider de l’affectation
+Autrefois épargnés par la surpopulation,
+                                                              en cellule.
+parce que la loi y garantit le principe d’un
+encellulement individuel mais également                       Face à un flux entrant de détenus important,
+pour des contraintes de sécurité, les                         certains établissements, comme à Toulouse,
+établissements pour peine voient leur taux                    n’ont d’autre choix que de réduire les durées
+d’occupation « optimisé » au point que certains               de séjour, ce qui limite les temps d’observation
+dépassent désormais un taux de 100 %. C’est                   et d’adaptation. À Marseille, les cellules du
+notamment le cas dans les territoires ultra-                  quartier « arrivants » sont « triplées » et la
+
+
+30. Elle permet de « réserver » aux régions pénitentiaires confrontées à une insuffisance de structures de détention
+un certain nombre de places dans les établissements des régions mieux équipées.
+31. L’isolement relève de la compétence du chef d’établissement, du directeur régional des services pénitentiaires
+ou du ministre selon sa durée. Le quartier disciplinaire permet un isolement sous le contrôle du juge.
+                                                                                              COUR DES COMPTES 25
+
+
+
+
+durée de séjour y est souvent supérieure à                    commun susceptibles de radicalisation au sein
+u n m o i s e n ra i s o n d e l’e n co m b re m e nt         des quartiers d’évaluation et de prise en charge
+des « quartiers maison d’arrêt hommes »,                      de la radicalisation (QER et QPR) à partir de
+ce qui détourne le quartier « arrivants » de                  2015, unités pour détenus violents (UDV) à
+sa vocation. Au plan national, les données                    compter de 2019.
+sont difficiles à interpréter car la qualité des
+                                                              Ces dispositifs mobilisent des moyens et des
+informations collectées via le logiciel Genesis
+                                                              personnels adaptés aux publics qu’ils prennent
+n’est pas assurée. Sous cette réser ve, il
+                                                              en charge mais qui sont souvent prélevés
+s’établissait à 116 % au 1 er décembre 2025
+                                                              sur les ressources des établissements qui les
+mais à 135 % en maisons d’arrêt.
+                                                              abritent. Leur création dégrade donc encore la
+Ces conditions de prise en charge des détenus à               situation des détentions de droit commun, avec
+leur arrivée fragilisent la capacité à les évaluer.           des écarts qui, dans un même établissement,
+Elles leur sont préjudiciables puisque le séjour              sont parfois très significatifs. Le ministère de
+au quartier « arrivants » détermine, au-delà de               la justice ne les mesure pas mais l’enquête de
+l’affectation en cellule, la possibilité d’accéder            la Cour a établi qu’ils pouvaient aller de 1 à 10
+à des activités, des formations ou un travail                 en termes de mobilisation des personnels32.
+et se répercute ainsi sur les perspectives de                 La volonté de mieux répondre aux besoins de
+réinsertion et d’aménagement de peine. Elles                  prise en charge d’une fraction de la population
+sont aussi source de risque pour la sécurité des              pénale dégrade donc à due proportion les
+détentions, en cas d’erreur « d’appariement » de              conditions d’accueil du reste des détenus.
+détenus dans un quartier ou dans une cellule.
+                                                              De la même manière, la création, récente,
+Elles fragilisent enfin la politique de prévention
+                                                              des quartiers de lutte contre la criminalité
+du suicide qui avait conduit à leur création.
+                                                              organisée (QLCO) implantés au sein des
+                                                              maisons centrales existantes a conduit à
+2. Une fragilisation de la différenciation
+                                                              transférer dans d’autres structures certains
+des régimes de détention
+                                                              détenus qui y étaient incarcérés. Ceci a
+a) Une création de quartiers sécurisés                        contribué à l’aggravation déjà évoquée de leur
+qui ne peut se faire qu’au détriment                          taux d’occupation. De même, la préparation
+du reste de la population incarcérée                          de la mise en service du QLCO du CP d’Aix
+Au fur et à mesure de l’apparition de nouveaux                Luynes s’accompagnera du déplacement
+besoins, souvent en lien avec l’actualité,                    du centre national d’évaluation 33 au sein du
+l’administration pénitentiaire a mis en place de              quartier maison d’arrêt. Il aggravera son taux
+nouveaux dispositifs pour prendre en charge                   d’occupation qui s’établissait à 167,5% au
+des publics sensibles, auteurs d’infractions à                1er mai 2026. Il conduira de surcroît à accueillir
+caractère sexuel (AICS) en 2008, détenus pour                 dans la maison d’arrêt des détenus dont la
+terrorisme islamique (TIS) et ceux de droit                   dangerosité, établie, justifie leur évaluation.
+
+
+
+32. Dans le cas de la région pénitentiaire du Nord, à la date d’enquête de la Cour en 2023, ratio d’agent par détenu
+de 0,7 ETP au QPR de Lille Annoeullin contre 0,06 dans le quartier maison d’arrêt ou de 1,4 au QER contre 0,5 au sein
+de la maison centrale.
+33. Les centres nationaux d’évaluation (CNE) assurent l’évaluation de la dangerosité des détenus les plus dangereux,
+notamment ceux inscrits au fichier des détenus particulièrement signalés, en vue de leur orientation.
+26 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+             Impact de mise en service des QLCO sur le parc pénitentiaire
+   - 202 places de maison centrale (MC) ont été fermées sur les CP Alençon Condé sur Sarthe et
+      Vendin le Vieil pour permettre la mise en service des QLCO en 2025 ;
+   - 28 places supplémentaires de MC ont été fermées sur le QMC de Réau au premier trimestre 2026 ;
+   - 64 places sont neutralisées sur le quartier MC du CP Valence.
+
+
+b) La construction d’un parcours de peine             gestion des détentions, qu’elle conduit à apaiser,
+qui ne peut plus se concrétiser                       puisque chaque manquement peut conduire à
+Dans les établissements pour peines, la               l’exclusion d’un régime « ouvert ». C’est aussi un
+nécessité de gérer les détenus dans la durée a,       outil permettant de donner un sens à la peine,
+de longue date, conduit à identifier des quartiers    inscrivant la vie en détention dans un objectif
+de détention aux régimes différenciés. Dans les       de progression et d’autonomisation.
+quartiers « ouverts » la personne détenue est         Cette double logique inspire le fonctionnement
+libre de circuler en journée. Ces possibilités sont   des modules Respect que la DGAP se fixe pour
+restreintes à quelques heures dans le régime          objectif de développer y compris dans les
+« normal » alors qu’un régime « fermé » conduit       maisons d’arrêt. La démarche est jugée positive
+la personne détenue à vivre enfermée dans             tant par l’Inspection générale de la justice que
+sa cellule. Cette différenciation est un outil de     par le CGLPL.
+
+
+
+                                       Les modules Respect
+   Inspirés d’une expérience espagnole, ces modules offrent des conditions de détention
+   en cellule individuelle. Les activités proposées sont plus nombreuses, organisées soit par
+   des intervenants extérieurs, soit par les surveillants recrutés sur la base du volontariat.
+   Ils participent activement à l’observation des détenus pour évaluer les risques, les
+   comportements quotidiens ainsi que la capacité de chacun à respecter les règles et à évoluer.
+   Les détenus sont invités à s’investir dans la vie collective en développant des activités entre
+   eux et doivent respecter le règlement du module. Tout manquement entraîne le retour
+   en détention ordinaire, sanction d’autant plus lourde que les listes de candidatures pour
+   une affectation en module Respect peuvent être longues et que l’écart des conditions de
+   détention est important.
+
+
+
+C - Une surpopulation qui limite                      favoriser sa réinsertion (article 130-1 du code
+l’efficacité de la peine d’incarcération              pénal). Mais son efficacité sur ces deux plans
+                                                      est fragilisée par la surpopulation.
+Comme toute peine, l’incarcération doit à
+la fois sanctionner l’auteur de l’infraction et
+                                                                                                 COUR DES COMPTES 27
+
+
+
+
+1. Un impact lourd sur l’action en vue                         croissance de l’offre de travail en détention et
+de la réinsertion                                              celle de la population incarcérée, qui entraine à
+Le code pénitentiaire prévoit explicitement                    la fois une diminution de la durée effective de
+(article L 411-1) que toute personne détenue                   travail et un allongement des délais d’attente
+est soumise à l’obligation d’exercer au moins                  avant un accès à l’emploi.
+une des activités qui lui sont proposées par le                Le suivi opéré par le ministère de la justice
+chef d’établissement. À cette fin, le ministère                confirme la baisse régulière des activités34 dont
+de la justice développe des actions avec de                    la durée moyenne par jour et par détenu a été
+nombreux partenaires, notamment en matière                     divisée par plus de deux depuis 2019 : elles
+d’accès aux droits, de santé, de formation et                  sont passées de 4h39 par détenu et par jour en
+de travail. Le budget qu’il mobilise augmente                  2019 à 2h12 en 2024.
+régulièrement : il est passé de 25,7 M€ en
+                                                               Cette dégradation est d’autant plus préoccu-
+2019 à 35 M€ en 2024 et 36,2 M€ en 2025.
+                                                               pante que, calculée comme une moyenne pour
+L’augmentation en 2025 traduit notamment la
+                                                               l’ensemble des établissements, elle masque
+volonté de promouvoir la pratique sportive et
+                                                               sans doute une tendance plus prononcée dans
+les ateliers collectifs.
+                                                               les maisons d’arrêt où les espaces sont plus
+Mais les efforts déployés ne permettent                        contraints. L’organisation des « mouvements »
+pas d’obtenir des résultats suffisants dans                    de détenus depuis leur cellule, rendue plus
+un contexte où la population incarcérée est                    difficile par la surpopulation, y réduit l’accès
+toujours plus nombreuse. D’après les données                   aux unités sanitaires, aux parloirs comme aux
+recueillies par la Cour, moins d’un tiers des                  entretiens avec les conseillers pénitentiaires
+personnes détenues travaillent au cours de                     d’insertion et de probation (CPIP) en vue
+leur incarcération (29 %) et 15 % seulement                    notamment de mettre en place un parcours de
+bénéficient d’une formation. Ces proportions                   préparation à la sortie.
+tendent à se réduire : en 2001, 36 % des
+détenus travaillaient et 25 % bénéficiaient                    2. Un impact lourd sur l’efficacité
+d’une formation professionnelle. Une étude                     de la sanction
+publiée en 2021 par Emmaüs France et le
+                                                               a) Une charge qui rend difficile le maintien
+Secours Catholique montre que de très
+                                                               d’interdictions essentielles
+nombreux détenus passent la quasi-totalité
+de leur temps en cellule. Une personne sur                     Indicateur essentiel de la performance des
+cinq indique n’avoir eu ni emploi, ni formation                prisons, les évasions restent limitées et leur
+professionnelle, ni enseignement scolaire                      nombre évolue peu. En 2025, 25 évasions
+en détention. Ces évolutions traduisent                        et 46 tentations d’évasions sous garde
+notamment le décalage persistant entre la                      pénitentiaire ont été recensées35.
+
+
+34. Ces données concernent toutes les activités prévues à l’article R411-3 du code pénitentiaire : travail, formation
+professionnelle, enseignement, activités culturelles, sportives, socio-éducatives. Elles ne prennent en revanche pas
+en compte le temps consacré au culte ou aux promenades.
+35. Les évasions se distinguent des « non réintégrations hors garde pénitentiaire » constatées dans le cadre d’une
+permission de sortir ou d’une semi-liberté. Plus qu’une évasion, ces dernières constituent une forme d’échec du « pari »
+que constituent ces procédures de préparation à la sortie, dont la conséquence, après l’arrestation du détenu, sera une
+aggravation de sa peine.
+28 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+L a surpopulation fragilise en revanche                        en 2024 (75 021 incarcérés) a atteint 3 en 2025
+la capacité de l’administration pénitentiaire                  (80 669 détenus) En leur sein, les téléphones
+à faire respecter certaines interdictions. En                  ou objets connectés constituent l’essentiel,
+augmentant la charge des surveillants dont                     respectivement 25 et 15 % suivis des stupéfiants
+les effectifs ne sont pas ajustés, elle limite leur            (12 %).
+capacité d’observation et donc d’identification
+                                                               Ce co ntex te d e s u r p o p u l at i o n ag g rave
+de comportements « à risque ». Elle conduit
+                                                               aussi le risque d’exposition des personnels
+aussi à ce que certaines concessions en viennent
+                                                               pénitentiaires à la corruption dite de « basse
+à être tolérées en vue d’assurer le calme des
+                                                               intensité » qui a conduit la DGAP à déployer
+détentions, se traduisant, par exemple, par
+                                                               depuis 2021 un dispositif dit de « formation-
+l’affectation en cellules de détenus présentant
+                                                               action ». Elle a aussi formalisé l’engagement de
+les mêmes caractéristiques, ce qui peut aggraver
+                                                               ses agents à respecter les règles de conduite
+les risques de récidive (cf. supra). Elle rend
+                                                               par une prestation de serment36.
+certaines procédures plus difficiles à mettre en
+œuvre, comme les fouilles de cellules. Enfin, la               b) Une charge qui fragilise encore les greffes
+saturation des établissements réduit la marge                  pénitentiaires
+de manœuvre pour les changements de cellule                    Placés sous l’autorité du chef d’établissement,
+voire l’utilisation de quartiers disciplinaires ou             les greffes pénitentiaires sont, parallèlement
+d’isolement dimensionnés en fonction de la                     aux parquets, les garants de la légalité de
+capacité opérationnelle des établissements.                    l’incarcération. Leur activité est directement
+Régulièrement dénoncés dans les médias, la                     impactée par la hausse de la population carcérale
+circulation de téléphones portables en détention,              qui accroît les actes à enregistrer et le suivi à
+la consommation de cannabis ou le maintien des                 opérer. Leurs difficultés à faire face sont d’autant
+liens qu’entretiennent certains détenus avec les               plus grandes qu’ils connaissent un turn-over
+réseaux criminels auxquels ils appartiennent sont              important, un taux de couverture des postes
+les révélateurs de la difficulté de l’administration           dégradé (75 % au plan national mais 66 % dans
+pénitentiaire à exercer sa mission. Elle s’adapte              les régions pénitentiaires de Lyon et Marseille) et
+en déployant des moyens importants (23 M€                      que leurs personnels n’ont pas toujours un profil
+d’autorisations d’engagement), mobilisés                       adapté à leurs missions37, alors que la complexité
+notamment pour la protection physique des                      du droit de l’exécution des peines s’aggrave.
+établissements et la lutte anti-drones. Ils ont                E n 2 0 2 6 , 1 0 4 4 ag e nt s g è re nt p lu s d e
+permis de neutraliser 1 355 attaques entre 2023                108 000 dossiers soit plus de 100 dossiers par
+et 2025 mais la croissance des objets découverts               agent. Dans un contexte de surpopulation qui se
+en détention atteste de la charge à laquelle la                diffuse et augmente, certains incidents peinent
+DGAP doit faire face. Ils sont passés de 181 339               à être évités, les plus graves sous forme de
+à 234 001 en une année soit une progression de                 libération anticipée non justifiée (17 en 2025) ou
+29 %. Leur nombre qui était de 2,4 par détenu                  de détentions arbitraires (126 en 2025).
+
+
+
+36. Cour des comptes, décembre 2025. Rapport public thématique Évaluation de la politique de lutte contre la
+corruption.
+37. Il s’est longtemps agi de personnels de surveillance mis à l’écart des détentions pour bénéficier de postes moins
+exposés et qui ne disposent pas de compétences juridiques suffisantes.
+                                                                                              COUR DES COMPTES 29
+
+
+
+
+c) Une charge qui dénature les procédures                     Ses décisions doivent être motivées et prises après
+d’aménagement de peine                                        avis du parquet, doté d’une section spécialisée, le
+Inspiré des règles européennes de probation,                  service d’exécution des peines (SEP).
+le droit du condamné à bénéficier d’un retour                 Dans un contexte d’augmentation continue
+progressif à la liberté a été introduit par la                de la population incarcérée, la nécessité de
+loi n° 2014-896 du 15 août 2014 relative                      soulager les détentions et les maisons d’arrêt
+à l’individualisation des peines et renforçant                a conduit à systématiser les aménagements de
+l’efficacité des sanctions pénales. Il s’inscrit              peines. Parmi les sorties de détention pour délit,
+en cohérence avec les études, anciennes,                      48 % ont ainsi fait l’objet d’un aménagement,
+illustrant que les « sorties sèches » de détention            proportion qui s’élevait à 34 % en 202238. Cette
+s’accompagnent d’un taux de récidive plus                     évolution résulte notamment de la montée
+élevé que lorsqu’elles sont accompagnées.                     en puissance des libérations sous contrainte
+Sur ce fondement, une politique résolue de                    (LSC) procédure permettant d’anticiper les
+développement des aménagements de peine a                     sorties de détention39. Créée en 2014, elle a été
+été mise en œuvre, sous l’autorité d’un magistrat             systématisée sans être, au préalable, évaluée.
+spécialisé, le juge d’application des peines (JAP).
+
+
+
+                      La systématisation de la libération sous contrainte
+    Créée par la loi du 15 août 2014, la LSC rend obligatoire l’examen de la situation de certains
+    condamnés à des échéances déterminées40. Elle est conçue « comme une étape normale
+    et nécessaire de l’exécution d’une peine [et] l’absence de projet de sortie ou d’effort de
+    réinsertion n’est pas un obstacle à son octroi » là où ces efforts et projets sont décisifs pour
+    obtenir un aménagement de peine dans le cadre d’une procédure classique.
+    Le caractère systématique de la procédure s’est renforcé depuis 2014. Alors qu’un
+    consentement formalisé du condamné était initialement prévu, la loi de programmation pour
+    la justice de 2019 a institué un examen automatique de leur situation, sauf refus explicite de
+    leur part. Elle a aussi exigé que le JAP motive son ordonnance de refus41 en démontrant une
+    impossibilité, tant aux regards des principes édictés par le code de procédure pénale que du
+    risque avéré de récidive ou d’atteinte à la sécurité des victimes. Enfin, la loi du 22 décembre
+    2021, entrée en vigueur au 1er janvier 2023, a ajouté une nouvelle échéance, à trois mois de la
+    fin d’une peine d’une durée totale ou inférieure à deux ans. De plus, la LSC devient désormais
+    de plein droit : le condamné ne peut refuser la mesure et le magistrat a l’obligation de la
+    prononcer sauf impossibilité résultant d’une absence d’hébergement.
+
+
+
+38. Infos Rapides justice, n° 36, mars 2026
+39. La personne condamnée à une peine de prison inférieure à cinq ans peut exécuter la fin de sa peine dans le cadre
+d’une semi-liberté, d’un placement à l’extérieur, d’une DDSE ou d’une libération conditionnelle.
+40. Pour les condamnés à des peines d’un quantum maximal de cinq ans à deux-tiers de l’exécution de leur peine puis
+trois mois avant la fin de celle-ci.
+41. Les motifs suivants ont été évoqués : absence d’hébergement, condamné résidant hors du ressort, absence de prise
+en charge sanitaire ou en addictologie, risque de récidive, d’évasion ou pour la sûreté de la victime.
+30 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+Les enquêtes de la Cour des comptes ont                         aux parquets d’opérer le suivi des situations
+montré que ces procédures s’inscrivent                          pénales dans de bonnes conditions. Les
+désormais dans un encombrement procédural                       garanties données aux condamnés en termes
+lié à la massification des flux. À l’approche                   de qualité de la justice rendue sont réduites
+de la fin de peine ou pour les courtes peines,                  ainsi que la capacité du système à individualiser
+pour chaque condamné, ce sont au minimum                        effectivement les peines pour contribuer à
+trois échéances procédurales qui se succèdent                   la lutte contre la récidive et à la réinsertion.
+devant la commission d’application des peines                   Enfin, les professionnels sont confrontés non
+(CAP), dans des délais parfois rapprochés42.                    seulement à une surcharge quantitative de
+La situation est d’autant plus difficile que                    travail mais aussi à une perte de sens de leurs
+ces procédures peuvent se chevaucher, se                        missions, sources d’usure professionnelle.
+concurrencer, voire se neutraliser.
+                                                                Même en termes de gestion de la surpopula­
+Localement, ceci se traduit par une accumula­                   tion, l’ef f icacité de ces procédures est
+tion de séances, notamment des CAP, organisées                  sujette à caution. Le régime juridique des
+généralement une semaine sur deux dans les                      aménagements de peines prévoit en effet
+maisons d’arrêt. Lors de ces séances, la pression               une réincarcération des condamnés s’ils ne
+quantitative est telle que le temps d’examen                    respectent pas les conditions fixées par le
+des dossiers se limite à quelques minutes43.                    juge pour une durée pouvant être plus longue
+Les solutions élaborées pour faire face à                       que celle qui avait été aménagée. Or, d’après
+cet alourdissement sont diverses : création                     un sondage effectué par la Cour auprès de
+de CAP supplémentaires, élargissement de                        magistrats du siège ou du parquet en 2022
+leur amplitude horaire, systématisation des                     (914 répondants), plus de 70 % d’entre eux
+visioconférences. Selon les indications fournies                constataient une augmentation de la fréquence
+par la DACG, un pas supplémentaire a été                        moyenne des incidents depuis l’entrée en
+franchi en juin 2026 avec la dématérialisation                  vigueur de la LSC de plein droit.
+des procédures, les CAP se réduisant dans ces
+                                                                Ainsi, sous la pression d’une surpopulation
+conditions à un simple échange de mails.
+                                                                devenue intenable, les procédures d’aménage-
+Ces accommodements et la réduction à due                        ment de peine, en particulier la LSC, deviennent
+concurrence du temps consacré à chaque                          de fait un outil d’accélération des sorties de
+décision ne permettent pas aux magistrats de                    détention en vue de libérer des places dans
+remplir leur office, aux conseillers pénitentiaires             les maisons d’arrêt. Ce dévoiement illustre les
+d’insertion et de probation (CPIP) de formuler                  contradictions d’un système d’exécution des
+des propositions, aux greffes pénitentiaires et                 peines dépourvu d’outil de régulation.
+
+
+
+42. L’examen relatif à la remise de peine, celui relatif à la LSC aux deux tiers de la peine, et celui relatif à la LSC
+trois mois. Peuvent s’y ajouter une CAP « permission de sortir » (à partir du tiers de la peine), un débat contradictoire
+si le condamné a formé une demande d’aménagement de peine, ou encore une CAP relative à l’examen d’un retrait
+de remise de peine en cas d’incident disciplinaire.
+43. En France, le régime de l’aménagement des peines fonctionne selon un système à deux niveaux. Certaines mesures
+font l’objet de jugements motivés rendus après débat contradictoire (DC) en présence de la personne condamnée.
+D’autres font l’objet d’ordonnances motivées prises après avis de CAP sans que la personne condamnée soit entendue.
+Organisées dans les établissements pénitentiaires, les séances de DC et de CAP alternent. Au moins 30 minutes
+peuvent être accordées à chaque dossier en DC.
+                                                                                                  COUR DES COMPTES 31
+
+
+
+
+3 - DES LEVIERS IDENTIFIÉS À ACTIONNER SANS DÉLAIS
+
+Progressant sans discontinuer, la surpopu­                      A - Face à l’urgence, mettre en place
+lation carcérale compromet l’ensemble du                        un mécanisme législatif de régulation
+fonctionnement d’un système carcéral saturé.                    de la population carcérale
+Cette situation est porteuse de risques sur
+                                                                En 2020, face à la crise sanitaire et au
+lesquels ont alerté de nombreux professionnels.
+                                                                risque de propagation d’une contamination,
+Les leviers pour agir sont connus et doivent
+                                                                une mesure d’urgence avait été décidée
+être actionnés. La gravité de la situation justifie
+                                                                pour réduire la population carcérale. Elle a
+qu’une mesure d’urgence permette à des
+                                                                concerné des personnes condamnées à des
+actions plus structurantes de produire leurs
+                                                                peines légères ou présentant les meilleures
+effets en déchargeant, dans cette attente, des
+                                                                chances de réinsertion. Son efficacité a
+établissements qui débordent.
+                                                                été avérée : elle a permis de gérer la crise
+                                                                sanitaire sans diffusion de l’épidémie aux
+                                                                personnels ou aux détenus44 et de réduire
+                                                                de 17 % la population incarcérée, la densité
+                                                                carcérale diminuant sous le seuil de 100 %.
+
+
+
+                    Des mécanismes exceptionnels liés à la crise sanitaire
+    L’ordonnance du 25 mars 2020 a mis en place des procédures simplifiées impliquant une
+    étroite collaboration entre autorité judiciaire et administration pénitentiaire. Les réductions
+    de peine, les autorisations de sorties sous escorte et les permissions de sortir ont ainsi pu
+    être ordonnées sans consultation de la CAP lorsque le parquet émettait un avis favorable,
+    tandis que les mécanismes de fractionnement de peine et de suspension de peine pour
+    raison médicale ont été simplifiés.
+    Deux nouvelles mesures ont été créées : l’octroi de réductions de peines liées aux
+    circonstances exceptionnelles par le JAP et l’assignation à domicile par le procureur, avec
+    suivi du SPIP, des personnes les moins lourdement condamnées et dont le reliquat de peine
+    était inférieur ou égal à deux mois.
+    Entre le 25 mars et le 1er novembre 2020, 6 100 assignations à domicile et 19 631 mesures
+    de réduction de peine supplémentaire exceptionnelle ont été prononcées.
+
+
+
+Ces mécanismes n’ont pas été maintenus                          de la justice a engag é une démarche de
+au-delà de la période de crise. Mais face à                     régulation carcérale « souple ». Reposant
+l’aggravation de la situation, le ministère                     sur une meilleure communication entre
+
+
+44. Cour des comptes, « L’administration pénitentiaire et la protection judiciaire de la jeunesse », in Rapport public
+annuel 2022, février 2022.
+32 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+l’ensemble des acteurs de la chaîne pénale                    notamment celles affectées dans des
+au niveau local, elle repose sur l’idée - ou                  cellules surencombrées où des matelas
+le pari - que la circulation de l’information                 sont installés au sol, pourront être prises
+conduira les magistrats à adapter leurs                       en compte dans l’appréciation des preuves
+réquisitions et leurs jugements à la                          suffisantes de bonne conduite » en vue de
+situation pénitentiaire locale, même si le                    l’attribution des crédits de réduction de peine
+code de procédure pénale ne le prévoit pas.                   et des aménagements de peines.
+Certains ressorts se sont particulièrement                    Cette situation et son aggravation ont
+engagés, comme à Grenoble ou Marseille,                       conduit de nombreuses autorités publiques
+en vue de créer une dynamique nouvelle                        à souligner la nécessité de mettre en place
+d’aménagements de peine. Des résultats,                       un dispositif législatif de régulation. Aux
+tangibles ont été obtenus à travers une                       propositions des parlementaires, du CGLPL,
+progression significative des aménagements ab                 et aux conclusions des états généraux de
+initio45. Mais ces mécanismes, utiles puisqu’ils              la justice (EGJ), présidés par J.M. Sauvé,
+permettent de contenir la progression                         ancien Vice-Président du Conseil d’État,
+des incarcérations, n’ont pas eu un impact                    se sont ajoutées celles de la mission
+durable sur les taux d’occupation. Plusieurs                  d’urgence confiée début 2025 par le garde
+facteurs y ont contribué, notamment les                       des sceaux à de hautes autorités judiciaires
+transferts venant d’autres ressorts et                        et pénitentiaires. Elle recommandait
+l’absence de disposition explicite permettant                 explicitement une « disposition législative
+aux magistrats de fonder leurs décisions sur                  d’urgence pour endiguer la situation hors de
+la suroccupation des établissements.                          contrôle de la population carcérale » et un
+                                                              « dispositif pérenne de maîtrise des effectifs » 47.
+L’aggravation de la situation a pourtant
+conduit tant la DACG que la DGAP à inciter                    Face à la saturation actuelle du parc
+les magistrats et services pénitentiaires                     pénitentiaire, un dispositif législatif, national
+à poursuivre leur mobilisation et cette                       et homogène de régulation permettrait à
+régulation « souple » 46 . Une circulaire                     la fois de réduire les risques au sein des
+de la DACG du 27 mai 2026 invite à une                        établissements et de rétablir les conditions
+« mobilisation immédiate, coordonnée et                       normales de leur fonctionnement. Il
+soutenue de l’ensemble des acteurs judiciaires ».             permettrait aussi d’éviter de systématiser
+E l l e p r é v o i t q u e , s a u f « c i rco n st a n ce   des procédures juridictionnelles dont la
+particulière tenant à la personnalité ou au                   massification constitue un substitut de fait
+comportement du condamné, les conditions                      à un mécanisme institutionnel reposant
+d’hébergement des personnes détenues,                         sur des critères objectivés et homogènes.
+
+
+45. À Grenoble, le taux d’aménagement de peine ab initio atteignait 26,6 %, contre 19,6 % au niveau national en 2021
+et la part des personnes sortant de détention avec un aménagement de peine était de 56 %, contre 33,8 % au niveau
+national. À Marseille, le nombre d’aménagements de peine ab initio a été multiplié par 35 entre 2019 et 2021, passant
+de 1,3 % à 43 %, soit plus du double de la moyenne nationale.
+46. Par courriel du 9 avril 2026, adressé aux magistrats, la DACG invitait à « conjuguer nos efforts sur cette
+problématique commune ». De manière encore plus explicite, une note du DGAP à ses services du 16 avril demandait
+l’instauration immédiate d’« un comité de suivi » hebdomadaire.
+47. Recommandations n° 25 et 26, mission relative à l’exécution des peines, mars 2025.
+                                                                                    COUR DES COMPTES 33
+
+
+
+
+Il permettrait enfin d’éviter de demander            loi pour une Sanction Utile, Rapide et Efficace
+aux magistrats de fonder leurs décisions sur         (S.U.R.E). Pour limiter la surpopulation des
+la présence de matelas au sol alors qu’aux           maisons d’arrêt et interdire les matelas au
+termes des dispositions légales applicables          sol, il prévoit de fixer, par arrêté, un nombre
+elles ne devraient reposer que sur la bonne          maximal de lits et s’articule ensuite autour
+conduite des condamnés.                              de trois mécanismes. Une proposition de loi
+Un avant-projet a été préparé en ce sens             a été déposée en avril 2026 par le député
+par le ministère de la justice en vue d’être         F. Boudié, d’inspiration comparable, sans
+intégré dans un deuxième volet du projet de          retenir la deuxième étape (PPL n° 2672).
+
+
+
+            Les trois étapes de régulation envisagées dans l’avant-projet
+                                  de la loi S.U.R.E - 2
+   Le projet préliminaire, non encore soumis au conseil des ministres, qui a reçu l’aval du Conseil
+   d’État, prévoit un dispositif en trois temps.
+   Le premier concerne les entrées en détention : lorsqu’un seuil fixé par la loi est atteint, le
+   directeur interrégional des services pénitentiaires (DISP) en informe les autorités judiciaires,
+   lesquelles doivent, sauf décision contraire motivée, ordonner les nouveaux placements en
+   détention au sein d’un nouvel établissement du ressort de la cour d’appel n’ayant pas atteint
+   sa capacité maximale de couchage. Le DISP est tenu, quant à lui, d’affecter et transférer dans
+   les plus brefs délais des personnes condamnées vers d’autres établissements de son ressort.
+   Le deuxième temps du dispositif, concerne les sorties en détention : lorsqu’un nouveau seuil
+   d’occupation maximum est atteint dans l’ensemble des maisons d’arrêt et quartiers maisons
+   d’arrêt du ressort de la cour d’appel, le projet prévoit que les directeurs des SPIP doivent,
+   dans un délai de cinq jours, placer automatiquement les personnes condamnées détenues en
+   fin de peine (reliquat de trois mois) sous le régime de la DDSE ou de la semi-liberté.
+   Enfin, le troisième temps du dispositif prévoit que, lorsqu’en dépit de la mise en œuvre des
+   mesures précédentes, le seuil d’occupation maximum d’occupation reste atteint dans toutes
+   les maisons d’arrêt et tous les quartiers maisons d’arrêt des établissements du ressort
+   de la cour d’appel, le JAP est tenu d’accorder des réductions de peine supplémentaires
+   exceptionnelles (de deux mois maximum) aux condamnés en fin de peine (reliquat de
+   quatre mois), sous réserve de bonne conduite.
+
+
+
+Le projet préparé par le ministère de la             fonction de la situation des établissements.
+justice appelle plusieurs remarques.                 Il imposera donc le maintien d’ajustements
+En premier lieu, il s’inspire des dispositifs        en cas de situations contrastées entre les
+existants, dont il maintient la logique mais         établissements d’un même ressort.
+privilégie une analyse de la situation au sein       En deuxième lieu, contrairement aux
+du ressort de la Cour d’appel plutôt qu’en           p ro p o s i t i o n s q u i ava i e nt été fa i te s ,
+34 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+notamment par les EGJ ou le CGLPL, il                      souvent le cas des condamnés pour courte
+envisage un dispositif fondé sur le nombre                 peine détenus en maison d’arrêt. Cette prise
+de lits plutôt que le taux d’occupation. Son               en compte des établissements pour peine,
+objectif est ainsi centré sur l’élimination des            opérante en Angleterre et au Pays-de-
+matelas au sol, présentant selon lui une                   Galles, éviterait que la régulation ne porte
+meilleure acceptabilité sociale. Retenant                  que sur les courtes peines et conduirait à
+un e d o n n é e qu’i l e sti me plus facile               l’exécution effective de certaines d’entre
+à collecter, il s’écarte ainsi d’un agrégat                elles, ce qui est également un des objectifs
+clairement établi en fonction duquel sont                  annoncés du garde des sceaux. Le ministère
+définis les moyens des établissements. Il                  rejette une telle possibilité car il considère
+prend le risque de laisser entière la question             trop indirect le lien de causalité entre la
+d e s d o u b le m e nt s vo i re t r i p le m e nt s      suroccupation des maisons d’arrêt et les
+de cellules qui compromettent le                           procédures d’aménagement de peines
+fonctionnement de structures durablement                   en établissement pour peine. La gestion
+occupées au-delà de leurs capacités. Il peut               actuelle des désencombrements et des
+dans ces conditions accroître les disparités               orientations atteste pour tant d’une
+de prises en charge en fonction de la                      gestion globale du parc pénitentiaire face à
+configuration physique des structures et                   l’ampleur de la suroccupation.
+de la possibilité, ou non, de faire cohabiter
+plusieurs détenus dans la même cellule.                    Enfin, le projet de loi permettrait aux
+                                                           direc teurs de SPIP, sous le contrôle
+En troisième lieu, il prévoit une régulation               des parquets, de décider des sorties de
+centrée sur les maisons d’arrêt (ou les                    détention. Comme la Cour l’a déjà souligné,
+QMA) en prévoyant de cibler les mesures                    un tel dispositif serait pertinent : il placerait
+à prendre sur ceux des détenus qui, en leur                le parquet en situation de garantir la
+sein, n’ont plus qu’un reliquat de peines
+                                                           cohérence de la politique pénale qu’il met
+inférieur à un seuil à identifier. Ce choix
+                                                           en œuvre au plan local en exerçant son
+conduit à ne pas intégrer les établissements
+                                                           pouvoir de décision tant sur les « entrées »,
+pour peine dans le mécanisme de
+                                                           via sa politique de poursuites, que sur les
+régulation alors qu’ils jouent un rôle clef
+                                                           « sorties » à travers le mécanisme envisagé.
+dans la « gestion de flux » de la population
+incarcérée. À travers les procédures                       L’aggravation continue de la surpopulation
+d’orientation, toute place libérée en leur                 et le dévoiement du fonctionnement du
+sein permet en effet d’alléger l’occupation                système pénitentiaire qui en résulte, justifient
+des MA. De plus, la prise en compte des                    qu’un dispositif de régulation soit mis en
+détenus des centres de détention en fin                    place selon des modalités garantissant son
+de peine permettrait d’intégrer dans le                    efficacité. L’enjeu est également budgétaire
+dispositif de régulation des condamnés qui                 comme l’illustre l’exemple des établissements
+ont bénéficié d’une véritable préparation                  à gestion déléguée. Pour ces établissements,
+à la sortie. Cela contribuerait à réduire                  les dispositions contractuelles prévoient
+le risque de récidive lié à des sorties de                 une facturation additionnelle en cas de
+p r i s o n « s è c h e s » , c ’e st- à- d i re s a n s   suroccupation. Faute de solution permettant
+accompagnement ou suivi, ce qui est                        de limiter le nombre de détenus qui y sont
+                                                                                                 COUR DES COMPTES 35
+
+
+
+
+incarcérés, l’État a supporté une charge                       Face à la progression du nombre des détenus,
+budgétaire additionnelle passée de 11,4 M€                     la densité carcérale a continué d’augmenter.
+en 2022 à 41 M€ en 2025 et 103,6 M€ en 2026                    Dans le même temps, le rythme de création
+(projection sur 12 mois).                                      de places n’a pas respecté les prévisions. En
+                                                               septembre 2025, 5 411 places supplémentaires
+                                                               ont été livrées 48 , correspondant à 35 %
+  Levier n° 1. Ajuster le dispositif de régulation             seulement du volume fixé au lancement du
+  prévu dans le projet du ministère de la                      plan. Trois opérations devraient être livrées en
+  justice pour prendre en compte les taux                      2026 pour un total de 830 nettes49. Six autres
+  d’occupation des établissements et ouvrir la                 chantiers ont été lancés devant permettre
+  possibilité d’aménagements pour l’ensemble                   d’atteindre 2 585 places nettes additionnelles50.
+  des condamnés en fin de peine ; maintenir
+                                                               Le coût prévisionnel a augmenté de 46 % par
+  le principe d’une délégation de compétence
+                                                               rapport aux estimations initiales : il est passé
+  aux SPIP sous le contrôle des parquets.
+                                                               de 3,9 Md€, en 2019, à 5,7 Md€ en juin 2025.
+                                                               Sur ce total, en juin 2026, 5,2 Md€ avaient été
+                                                               engagés, pour des livraisons jusqu’en 2030.
+B - Accélérer la construction d’un
+nombre soutenable d’établissements                             Plusieurs facteurs ont contribué à ces dérives
+                                                               calendaires et f inancières. L’opposition
+D e p u i s p lu s d e v i n g t a n s , face à l’ét at
+                                                               parfois très forte des populations et des élus
+très dégradé du parc pénitentiaire et à
+                                                               locaux, la complexité à acquérir les emprises
+la surpopulation carcérale, les plans de
+                                                               foncières et la lourdeur des règles applicables
+construction d’établissements se succèdent.
+                                                               aux constructions pénitentiaires ont conduit
+Depuis 1990, cinq programmes immobiliers
+                                                               à réviser les implantations initialement
+pénitentiaires, ont été lancés, le dernier étant
+                                                               prévues. Ces facteurs associés à la durée
+le plan de création de 15 000 places de prison,
+                                                               des contentieux et aux aléas inhérents aux
+intitulé Plan 15 000. Annoncé en 2017, il avait
+                                                               opérations immobilières ont imposé un
+pour objectif de répondre à la surpopulation et
+                                                               ajustement permanent du plan, qui a contribué
+d’engager une diversification des structures de
+                                                               aux retards observés ainsi qu’à la dérive des
+prise en charge, en privilégiant celles orientées
+                                                               coûts, favorisée par l’inflation.
+vers la réinsertion. Lancé en 2018, il visait à
+porter en 2027 la capacité nette d’accueil des                 Ces difficultés ont été aggravées par un
+prisons à 75 000 places. Il avait également                    défaut de pilotage : en dépit de la priorité
+pour ambition d’atteindre l’objectif de 80 %                   qui lui était accordée par la Présidence de la
+d’encellulement individuel. Ces objectifs n’ont                République, le Plan 15 000 n’a pas bénéficié
+pas été tenus.                                                 dès l’origine d’une gouvernance adaptée et
+
+
+
+
+48. Correspondant à 7 384 places « brutes », l’écart correspondant à des places supprimées en raison notamment
+de la fermeture de structures vétustes.
+49. Soit 1 182 places brutes : CP Bordeaux Gradignan, InSERRE Arras, CP Entraigues-Comtat-Venaissin, soit 830 places
+nettes, après déduction de celles qui seront fermées en lien avec l’ouverture de ces établissements (structures vétustes).
+50. Soit 2 766 places brutes : Basse-Terre, Baie-Mahault, Tremblay-en-France, Saint-Laurent-du-Maroni, Perpignan-
+Rivesaltes, Vannes.
+36 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+d’un suivi interministériel renforcé. Des progrès              l’accroissement des capacités aujourd’hui
+ont été accomplis depuis 2025 à travers une                    envisagée nécessiterait un financement de près
+implication plus forte du secrétariat général                  de 6 Md€ dont 3,8 Md€ ont d’ores et déjà été
+du ministère de la justice et le comité d’audit                engagés. Dans le contexte actuel des finances
+créé au sein de l’Agence pour l’immobilier                     publiques, la lourdeur de ces financements
+de la justice (APIJ). Mais les incertitudes                    impose une clarification des opérations
+qui perdurent sur la hiérarchisation des                       prioritaires et la définition d’un calendrier
+opérations et sur l’effort budgétaire à consentir              réaliste pour leur mise en œuvre.
+témoignent d’insuffisances qui perdurent. La                   Un premier pas a été fait grâce à l’adoption
+finalisation d’une trajectoire de financement                  du schéma pluriannuel de stratégie
+réaliste recommandée par la Cour en décembre                   immobilière (SPSI) du ministère de la justice52.
+2025 n’était pas acquise en septembre 2026                     Il doit s’accompagner d’arbitrages financiers
+alors qu’elle est pendante depuis 2024.                        et d’une clarification de l’articulation des plans
+Dans ce contexte, et face à la surpopulation qui               d’urgence d’aménagement des QLCO et de
+progresse, le ministère de la justice a engagé                 construction des SL avec la poursuite du Plan
+un plan d’urgence. Annoncé en janvier 2025, il                 15 000 qui font toujours défaut.
+vise à créer des places en structures de semi-                 La longueur des processus de construction
+liberté (SL) et de courtes peines (CP) d’ici la fin            et la charge budgétaire invitent à maximiser
+2027, sous la forme de modules préfabriqués                    la réponse pragmatique que constitue le
+implantés dans des enceintes pénitentiaires                    plan de construction de structures de SL et
+existantes. Les travaux concernant les trois                   de CP. Il permet de répondre à l’urgence en
+premières implantations devaient débuter en                    facilitant des constructions sur des terrains
+juin-juillet 2026 pour 226 places, un coût de                  appartenant déjà à l’État pour des détenus
+45 M€ et être livrés en 202751. Une deuxième                   ne justifiant pas des mesures de sécurité les
+phase est prévue pour une enveloppe de                         plus strictes. Il permet la construction de
+147 M€, portant le budget prévisionnel du plan                 structures plus simples et moins coûteuses
+à 192 M€. Le nombre de places additionnelles                   à plus brève échéance. Selon les estimations
+à créer serait ainsi de près de 3 000. S’est ajouté            produites à la Cour, le coût d’une place nette en
+à ces deux programme le lancement d’un plan                    centre pénitentiaire s’établit à 450 000 €, là où
+de financement des prisons de haute sécurité                   l’objectif du plan d’urgence est de descendre à
+pour la criminalité organisée (QLCO). Celles déjà              200 000 € pour la SL et 350 000 € pour les CP.
+mises en service ont nécessité l’engagement de
+                                                               Po u r ce u x d e s ét a b l i s s e m e nt s d u P l a n
+18,6 M€ de crédits. Celles à venir nécessiteront
+                                                               15 000 dont la construction est nécessaire
+une enveloppe estimée à 21,5 M€.
+                                                               et engagée, notamment pour répondre aux
+Au total, et sans prendre en compte la nécessité               impératifs de prise en charge sécurisée des
+d’entretenir le parc pénitentiaire existant dont               détenus dangereux, la lourdeur des projets
+la suroccupation accélère le vieillissement,                   et leur extrême complexité justifient qu’ils
+
+
+
+51. A Lavau, Maubeuge et Fleury-Mérogis.
+52. Cour des comptes, La gestion de l’immobilier des services judiciaires, février 2026 https://www.ccomptes.fr/fr/
+publications/la-gestion-de-limmobilier-des-services-judiciaires
+                                                                                              COUR DES COMPTES 37
+
+
+
+
+soient pilotés et portés au plus haut niveau                  de ce qui a été fait pour les sites olympiques
+de l’État. L’urgence et la difficulté avérée par              ou de ce qui est envisagé pour ceux de
+le passé de mener à leur terme des projets                    réindustrialisation, un nombre réduit de projets
+prioritaires justifient aussi que des mesures                 pénitentiaires devraient pouvoir bénéficier d’un
+exceptionnelles soient prises pour garantir la                cadre dérogatoire de construction.
+progression effective des chantiers. À l’image
+
+
+
+                Les dérogations mises en œuvre pour les Jeux olympiques
+                               et paralympiques de 2024
+    La livraison des ouvrages en temps contraint a été rendue possible par diverses dispositions53 :
+    - la suppression d’un niveau de recours contentieux, en donnant compétence à la cour
+       administrative d’appel de Paris pour statuer en premier et dernier ressort sur l’ensemble
+       des recours (à l’exception de ceux relevant du Conseil d’État) formés contre les actes
+       afférents aux opérations d’urbanisme et d’aménagement, aux infrastructures et à la voirie
+       ainsi qu’aux opérations foncières et immobilières « dès lors qu’ils sont, même pour partie
+       seulement, nécessaires à la préparation, à l’organisation ou au déroulement » des Jeux ;
+    - l a simplification de la procédure de participation du public aux décisions ayant une
+       incidence sur l’environnement concernant les projets « nécessaires à la préparation, à
+       l’organisation ou au déroulement » des Jeux, en soumettant ceux-ci à la procédure de
+       participation du public par voie électronique (PPVE) et en permettant une PPVE unique
+       dans le cas de projet, plan ou programme soumis à l’organisation de plusieurs procédures
+       de participation du public.
+
+
+
+Le ministère réfléchit à plusieurs pistes
+permettant d’accélérer la construction des                      Levier n° 2. Renforcer la gouvernance
+établissements pénitentiaires54. La traduction                  interministérielle du Plan 15 000 et le
+ra p i d e d e ce s réf lex i o n s d a n s u n tex te          portage de chaque opération notamment à
+dérogatoire au droit commun est aujourd’hui                     son lancement.
+indispensable et urgente.
+
+
+
+
+53. Loi n° 2018-202 du 26 mars 2018 relative à l’organisation des Jeux olympiques et paralympiques de 2024,
+voir Cour des comptes, La société de livraison des ouvrages olympiques (Solideo), juin 2025.
+54. Le recours à la procédure intégrée pour la mise en compatibilité des documents d’urbanisme (Article L. 300-6-1
+du code de l’urbanisme) ; le recours à la procédure d’expropriation d’extrême urgence prévue aux articles L. 522-1
+à L. 522-4 du code de l’expropriation pour cause d’utilité publique ; la prise en compte des cellules d’établissements
+pénitentiaires comme des logements locatifs sociaux au sens de l’article 55 de la loi relative à la solidarité et au
+renouvellement urbain du 13 décembre 2000 ; la modification de la procédure d’autorisation d’occupation temporaire,
+applicable en cas d’expropriation d’extrême urgence et de prise de possession anticipée.
+38 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+                                                                1. La nécessaire mobilisation des
+  Levier n° 3. Hiérarchiser les opérations                      mesures alternatives à l’incarcération
+  immobilières prioritaires et redéfinir en                     Sur le fondement notamment de la conférence
+  conséquence une trajectoire de finance-                       de consensus sur la prévention de la récidive
+  ment réaliste au regard des investissements                   organisée en 2013, l’objectif de développement
+  du ministère de la justice en réduisant le                    des peines alternatives à l’incarcération a été
+  nombre des projets à lancer.                                  consacré par la loi du 15 août 2014 relative
+                                                                à l’individualisation des peines. Les lois du
+  Levier n° 4. Adapter un dispositif déro-
+                                                                23 mars 2019 de programmation 2018-2022 et
+  gatoire permettant l’accélération de la
+                                                                de réforme pour la justice (LPJ) du 8 avril 2021
+  construction des projets de construction
+                                                                améliorant l’efficacité de la justice de proximité
+  d’établissements pénitentiaires.
+                                                                et de la réponse pénale et du 22 décembre 2021
+                                                                pour la confiance dans l’institution judiciaire se
+                                                                sont inscrites dans une dynamique visant à les
+C - Renforcer le contenu des mesures
+                                                                faciliter, voire à les systématiser.
+alternatives à l’incarcération
+et pas seulement leur nombre                                    Cette dynamique se traduit par l’augmentation
+                                                                des peines de prison fermes aménagées avant
+Objectif affiché de politique pénale depuis
+                                                                incarcération. En 2024, elles ont représenté
+plus de vingt ans, la mobilisation des peines
+                                                                près de 41 % des peines d’emprisonnement
+alternatives à l’incarcération constitue une
+                                                                ferme mises en exécution, un taux légèrement
+réponse nécessaire et efficiente à la saturation
+                                                                i nfé r i e u r à ce lu i co n st até e n 2 0 2 3 . L a
+du parc pénitentiaire. Mais pour qu’elles jouent
+                                                                proportion des aménagements de peine
+ce rôle et puissent contribuer à réduire la
+                                                                prononcés par le tribunal correctionnel
+surpopulation carcérale, il est indispensable de
+                                                                directement lors de l’audience a atteint 59 %
+renforcer leur efficacité et leur crédibilité.
+                                                                en 2024 contre 23 % en 2020. Ils se traduisent
+                                                                à 80 % par le prononcé d’une DDSE.
+
+Graphique 5 : part des peines aménagées ou converties selon l’année de mise à exécution (en %)
+
+
+          50,0 %
+          48,0 %
+          46,0 %
+          44,0 %
+                                                                                 41,4 %
+          42,0 %                                              40,6 %                               40,7 %
+                                           39,7 %
+          40,0 %
+                        37,4 %
+          38,0 %
+          36,0 %
+          34,0 %
+          32,0 %
+          30,0 %
+                         2020               2021               2022               2023              2024
+
+        Source : ministère de la justice, SSER, fichier statistique Cassiopée – Info rapide n° 29 du-septembre 2025
+        Champ : les peines d’emprisonnement ferme prononcées par le tribunal correctionnel mises à
+        exécution, France.
+                                                                                              COUR DES COMPTES 39
+
+
+
+
+La mobilisation de ces peines en substitution                     Elle n’a pu être réitérée dans le cadre du
+d e l’ i n c a r c é r a t i o n e s t u n e d é m a r c h e      présent rapport mais les écarts qu’elle met
+efficiente puisque ces dispositifs sont moins                     en évidence sont peu susceptibles d’avoir
+coûteux que l’incarcération et que leur                           évolué (cf. évaluation précitée sur deux
+efficacité est au moins équivalente en termes                     peines alternatives à l’incarcération). Cette
+de prévention de la récidive.                                     démarche a permis d’identifier le coût global
+                                                                  d’une DDSE à 2 788 € en 2022. À cette date, le
+a) Un choix financièrement pertinent
+                                                                  coût reconstitué d’une journée de détention
+Les données dont dispose le ministère de la                       s’établissait à 142 € environ, intégrant une
+justice limitent les comparaisons possibles entre                 part des dépenses immobilières 55 . Toutes
+le coût des mesures alternatives à l’incarcération                choses égales par ailleurs, le coût d’une DDSE
+et celui de la détention. Les insuffisances de                    représentait donc un peu moins de 21 jours de
+sa comptabilité analytique ne permettent                          détention alors que la durée moyenne de DDSE
+pas d’obtenir des données en coût complet,                        est de l’ordre de six mois.
+et notamment de prendre en considération
+                                                                  Afin de cerner l’impact budgétaire du choix
+certaines dépenses immobilières inhérentes au
+                                                                  que réalisent les magistrats entre les peines
+fonctionnement des établissements, pourtant
+                                                                  possibles, le tableau ci-dessous identifie le
+significatives (loyers relatifs aux établissements
+                                                                  différentiel de coût entre une détention de
+à gestion déléguée notamment). En outre, des
+                                                                  trois mois et une DDSE. La Cour a choisi de
+difficultés méthodologiques sont difficiles à
+                                                                  retenir une durée de trois mois d’incarcération
+lever. Ainsi, le coût de la détention, calculé en
+                                                                  puisqu’une part importante des DDSE est
+coût journalier, est directement impacté par la
+                                                                  aujourd’hui prononcée dans le cadre d’une
+surpopulation qui le réduit en répartissant plus
+                                                                  libération sous contrainte (LSC) à trois mois
+largement les coûts fixes.
+                                                                  de la fin de la peine. Bien que simplificateur
+En dépit de ces limites, la Cour a procédé à                      dans ses hypothèses, cet exercice fournit une
+une recomposition des coûts constatés en                          illustration concrète de l’impact d’un recours
+2022 afin de comparer notamment ceux de                           plus systématique à l’incarcération en termes
+la détention à domicile sous surveillance                         budgétaires. Pour 1 000 condamnés, il se traduit
+électronique (DDSE) avec ceux de la détention.                    par un coût additionnel de près de 10 M€.
+
+                                          Tableau 3 : coût de la détention
+
+                   Données 2022                                Détention          DDSE              Différentiel
+Coût par JDD €                                                             142
+Coût pour détention 90 jours                                         12 780
+Coût pour 1 000 condamnés 90 jours                               12 780 000
+Coût de 1000 DDSE                                                                    2 788 000
+Pour 1 000 condamnés                                                                                      9 992 000
+Source : Cour des comptes
+
+
+55. Cette prise en compte d’un prorata des dépenses immobilières explique que ce coût s’écarte des données publiées
+par la DGAP. Cf Évaluation de deux peines alternatives à l’incarcération, rapport d’évaluation de politique publique,
+mars 2025, précitée.
+40 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+b) Un choix pertinent en termes d’efficacité                2 - Des peines qui doivent être rendues
+relative                                                    plus efficaces
+L a p e r t i n e n ce d u re co u r s a u x m e s u re s   En dépit du moindre coût des peines
+alternatives par rapport à l’incarcération                  alternatives à l’incarcération, de performances
+découle également de leur performance                       en termes de récidives comparables et
+comparée en termes d’efficacité de la réponse               d’un cadre légal qui entend les favoriser, les
+pénale. Celle-ci se mesure notamment par                    magistrats continuent de prononcer des
+l’analyse de la récidive et de la réitération. En           courtes peines d’incarcération – d’une durée
+dépit de leur importance pour appréhender                   plus longue depuis la LPJ (f. supra). Le suivi
+l’efficacité de la peine, les travaux sur la                opéré par la DGAP montre qu’en 2025, 23 %
+récidive comparée de la prison et des mesures               des détenus écroués libérés dans l’année ont
+alternatives restent limités. Le ministère                  effectué moins de trois mois sous écrou, 28 %
+cherche à les développer et a produit des                   d’entre eux ayant passé de trois à six mois sous
+études novatrices en la matière : ces efforts               écrou. À partir de 2019, l’augmentation de la
+doivent être poursuivis. Pour sa part, la Cour              part des peines de six mois à un an s’accélère
+a conduit une analyse à partir des données                  fortement, passant de 27 % des quanta fermes
+du casier judiciaire en isolant les « biais de              prononcés en 2017 à 42 % en 2024.
+sélection » pour le TIG et la DDSE.
+                                                            Ce constat résulte du choix des magistrats,
+Ces travaux illustrent que la récidive des                  dans leur office, de recourir à des peines
+condamnés après un TIG est très proche de                   d’incarcération en fonction du profil du mis
+celle constatée pour ceux qui ont été incarcérés,           en cause et des circonstances de l’espèce.
+y compris lorsque leurs caractéristiques                    L’évaluation des DDSE et des TIG conduite par
+socio-économiques sont prises en compte                     la Cour a montré que, pour des mis en cause
+et corrigées économétriquement, soit près                   présentant des difficultés sanitaires ou sociales
+de 60 % après cinq ans. Les résultats sont                  souvent aigues et des profils récidivant, ce choix
+nettement plus favorables pour la DDSE. Pour                traduit notamment le manque de crédibilité
+elle, les taux de récidive après trois ans mesurés          et d’efficacité des smesures alternatives à
+par la Cour sont inférieurs de neuf à 19 points             l’incarcération en tant que sanction et en tant
+de pourcentage par rappor t aux sor ties                    qu’outil d’aide à la réinsertion. Une action résolue
+« sèches » de détention. Corrigeant le biais de             est nécessaire sur ces deux plans pour que ces
+sélection lié au profil spécifique des condamnés            mesures puissent monter en puissance et se
+placés en DDSE, l’analyse économétrique                     substituer plus efficacement à l’incarcération.
+suggère une meilleure efficacité par rapport à
+                                                            a) Renforcer la crédibilité des mesures
+la détention sans aménagement.
+                                                            alternatives comme sanction
+En tant que tels, ces résultats confirment la
+                                                            L’u t i l i s at i o n d e s p e i n e s a lte r n at i v e s à
+pertinence d’un recours accru à la DDSE -et au
+                                                            l’incarcération comme sanctions effectives
+TIG -plutôt qu’à l’incarcération. Pour une charge
+                                                            suppose à la fois que les magistrats les
+budgétaire moindre, leur performance sont
+                                                            prononcent et que leurs conditions de mise en
+équivalentes voire meilleures que la détention
+                                                            œuvre garantissent leur bonne exécution. Or à
+pour prévenir la récidive.
+                                                            ces deux niveaux, la Cour des comptes a relevé
+                                                            des insuffisances en évaluant TIG et DDSE.
+                                                                                               COUR DES COMPTES 41
+
+
+
+
+En premier lieu, la montée en puissance de ces                 parties prenantes et notamment les magistrats
+mesures suppose que les services pénitentiaires                qui les prononcent. Des efforts ont été entrepris
+d’insertion et de probation (SPIP) soient                      par le ministère de la justice pour réduire les
+en capacité de donner en temps utiles aux                      délais de mise en œuvre des mesures56. D’ores
+magistrats des informations pertinentes à la fois              et déjà la mobilisation des services a permis de
+sur la situation des mis en cause, sur leur risque             réduire d’un mois les délais d’affectation sur un
+de récidive et sur les dispositifs permettant                  poste de TIG de 7,9 à 6,9 mois entre 2023 et
+de les prendre en charge. Leur présence est                    2025. Ces efforts doivent être poursuivis.
+nécessaire en juridiction, au moment où les                    La situation reste moins favorable s’agissant
+magistrats prennent leur décision, à l’audience                de la capacité du système judiciaire et
+ou dans le cadre des procédures rapides, de                    pénitentiaire à exercer un contrôle effectif
+plus en plus fréquentes. La Cour comme les                     sur l’exécution des mesures. Les contrôles
+états généraux de l’insertion et de la probation               des conseillers pénitentiaires d’insertion et
+avaient recommandé une expérimentation en                      de probation avec les condamnés restent
+ce sens.                                                       souvent formels, se fondant principalement
+Une démarche a été lancée fin juin 2026                        sur le contrôle des justificatifs. La sanction d’un
+au sein de cinq sites. Mais elle ne vise qu’à                  manquement, lorsqu’il est détecté, ou d’une
+confier aux SPIP la réalisation de l’intégralité               absence à une convocation, est la rédaction
+des enquêtes sociales rapides destinées à                      d’un rapport au JAP. De leur côté, confrontés à
+informer les magistrats, dont une partie relevait              un flux de dossiers et de rapports importants,
+des associations. Elle prévoit également la                    les magistrats convoquent les condamnés
+convocation du condamné au sein du SPIP                        pour leur rappeler leurs obligations selon des
+le premier jour ouvrable après l’audience.                     critères de hiérarchisation des priorités qui
+Pour des raisons qui tiennent sans doute à                     leurs sont propres.
+la hiérarchisation des priorités des autres                    L’ensemble du dispositif de suivi et de contrôle,
+missions des SPIP, elle ne prévoit pas leur                    tel qu’il est mis en œuvre, se caractérise donc par
+présence à l’audience, pourtant indispensable                  une difficile gradation de la réponse apportée
+pour permettre un véritable dialogue avec les                  par le système judiciaire au comportement du
+magistrats qui décident dans des délais très                   probationnaire. Elle fragilise l’effectivité de la
+brefs. Il importe donc d’élargir l’expérimentation             sanction dans ce qu’elle a de plus coercitif par
+en la prévoyant explicitement et en procédant,                 défaut d’incarnation de la « main de justice »
+in itinere, au suivi de son impact afin d’identifier           pendant sa mise en œuvre. C’est d’autant plus
+des freins éventuels et de les lever.                          regrettable que les rares études menées en la
+En second lieu, le caractère sanctionnant des                  matière démontrent l’importance de l’intensité
+mesures alternatives dépend étroitement des                    d’un suivi, proportionné au risque, pour prévenir
+conditions de leur mise en œuvre et de leur                    la récidive.
+contrôle. Ces deux dimensions déterminent la                   À l’image d’autres pays européens (Norvège,
+crédibilité des mesures pour l’ensemble des                    Suède, Pays-Bas), la France doit se doter d’un
+
+
+56. Une circulaire du 30 juin 2026, prévoit qu’en milieu ouvert le premier rendez-vous d’évaluation intervienne
+impérativement dans le mois qui suit l’affectation de la mesure.
+42 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+dispositif de suivi plus étroit des probationnaires           Or face à ce public dont les besoins sont
+incluant des visites auprès des personnes                     importants, l’accompagnement réalisé par
+sous main de justice, pas seulement en cas                    les SPIP n’est pas suffisant. Il se met en place
+d’incidents. La Cour l’avait recommandé mais                  souvent avec des délais et avec une fréquence
+la mesure n’a pas été mise en œuvre : elle est                des rendez-vous qui ne permet pas un suivi
+pourtant nécessaire pour crédibiliser la sanction             rapproché. Des actions sont menées pour le
+et permettre le prononcé, par les magistrats, de              renforcer, notamment via des ateliers d’aide
+mesures moins coûteuses et d’une efficacité                   à l’insertion, à l’image d’autres pays comme
+relative comparable à l’incarcération.                        l’Espagne, la Finlande ou le Royaume-Uni.
+                                                              Cette démarche doit se poursuivre. Elle doit
+Une fraction des emplois prévus dans le
+                                                              s’accompagner d’une réorientation des profils
+cadre du déploiement du Plan 15 000 pour
+                                                              de recrutement des SPIP en direction des
+faire fonctionner des établissements dont
+                                                              travailleurs sociaux pour accompagner les
+la construction ne pourra pas être financée
+                                                              condamnés dans des démarches d’autant plus
+doit être réorientée à cette fin. À défaut, une
+                                                              exigeantes que leur profil est marqué par un
+réallocation des emplois au sein de la mission
+                                                              ensemble de difficultés sociales ou médicales.
+justice est impérative pour permettre une
+montée en puissance des contrôles nécessaires                 Face à ces difficultés, les SPIP peinent à mobiliser
+à la crédibilisation de mesures dont le                       les dispositifs nécessaires pour mettre en place
+développement est un objectif affiché de la                   des aides à la réinsertion ou à la prise en charge
+politique pénale depuis 2014. Les tensions qui                des condamnés. Ceci traduit un choix fait par
+perdurent pour le recrutement des surveillants                la France d’organiser l’accès des personnes
+pourraient justifier un recours à un dispositif               condamnées à ces dispositifs dans des conditions
+comparable à celui des magistrats honoraires                  de droit commun, contrairement à d’autres pays
+qui exercent en juridictions.                                 européens. Or l’enquête de la Cour a révélé qu’un
+                                                              cumul de facteurs rend leur prise en charge
+b) Renforcer l’utilité des mesures
+                                                              difficile en matière de logement, d’emploi comme
+alternatives en termes d’insertion
+                                                              de santé. Ils traduisent à la fois la saturation des
+Conformément aux objectifs fixés à toute                      dispositifs de droit commun, confrontés à de
+peine, les mesures alternatives à l’incarcération             nombreuses autres demandes, et les difficultés
+devraient permettre d’initier un parcours de                  particulières que rencontrent les sortants de
+réinsertion. L’enjeu est d’autant plus important              prison comme les condamnés à une mesure de
+que la population incarcérée, notamment                       milieu ouvert. Elles tiennent notamment au délai
+dans les maisons d’arrêt, souffre davantage de                qui peut s’écouler entre le contact pris par le SPIP
+troubles psychologiques et d’addictions57 et                  avec la structure d’insertion en vue d’accueillir
+est marquée par une forte précarité sociale et                un condamné et le prononcé d’une mesure par
+sanitaire58.                                                  le juge pour autoriser cet accueil. Inhérent au
+
+
+57. Selon l’étude Santé mentale, publiée en 2022, les deux tiers des hommes et les trois quarts des femmes sortant de
+détention présentent au moins un trouble psychiatrique, souvent lié à une addiction.
+58. En 2020, 34 % des détenus seulement déclaraient avoir un logement personnel tandis que 29 % indiquaient être
+hébergés chez un tiers ou dans une structure collective et que 7 % déclaraient ne pas avoir de logement. Selon l’étude
+d’impact du projet de loi relatif à la confiance en l’institution judiciaire de 2021, plus de la moitié des détenus se
+déclarent sans emploi avant leur incarcération.
+                                                                                         COUR DES COMPTES 43
+
+
+
+
+processus judiciaire, ce délai peut conduire à ce            les établissements à gestion déléguée, devrait
+qu’une place disponible ait été mobilisée pour un            permettre de réallouer à cette fin les crédits qui
+autre public.                                                financent aujourd’hui le surcoût des paiements
+                                                             dus au délégataire en cas de dépassement du
+Cette situation n’est pas satisfaisante puisque
+                                                             taux d’occupation contractuellement défini,
+l’absence d’accès à un logement ou à des
+                                                             dont le montant a atteint, selon les données du
+dispositifs de prise en charge médicale ou
+                                                             ministère de la justice, près de 104 M€.
+sociale est un facteur favorisant la réitération et
+la récidive. Elle est d’autant plus problématique
+pour les sortants de prison que, lorsqu’une prise
+                                                               Levier n° 5. Renforcer le contrôle des ser-
+en charge a été initiée lors de l’incarcération,
+                                                               vices pénitentiaires d’insertion et de proba-
+en addictologie ou psychiatrie par exemple,
+                                                               tion sur l’exécution des mesures alternatives
+elle peut cesser à la sortie de la détention. Des
+                                                               à l’incarcération et les aménagements de
+initiatives existent dans certains sites pour
+                                                               peines en y intégrant des visites au lieu de
+assurer une prise en charge des sortants de
+                                                               résidence des probationnaires.
+prison notamment en matière de logement, ou
+en matière d’accès à des soins psychiatriques via              Levier n° 6. Aménager un accès effectif des
+le dispositif des équipes mobiles transitionnelles             personnes sous main de justice aux disposi-
+(EMOT). Mais elles restent ponctuelles, leurs                  tifs d’insertion de droit commun en matière
+financements étant souvent précaires.                          notamment de logement et de santé via
+Pour changer d’échelle et à l’image des                        des financements spécifiques ; à défaut,
+ex p é r i m e nt at i o n s m e n é e s a u b é n éf i ce     mettre en place des filières spécialisées via
+d’autres publics, il est indispensable de mettre               des conventionnements pluriannuels ciblés
+en place une analyse structurée, assise sur                    avec des partenaires associatifs.
+une enveloppe budgétaire identifiée au plan
+national. Elle doit permettre de financer
+un accès effectif des personnes bénéficiant                  D - Fixer des objectifs, piloter
+d’options alternatives ou sortant de prison                  par les résultats et l’évaluation
+aux dispositifs de droit commun via des                      En complément des leviers qui doivent être
+places réservées en matière de logement ou                   actionnés à cour t et moyens termes, le
+de coordination des parcours de soins (ex                    ministère de la justice doit poursuivre l’action
+permanences d’accès aux soins, équipes mobiles               qu’il a entreprise pour évaluer les dispositifs
+de psychiatrie). À défaut, des filières spécialisées         et les politiques qu’il met en œuvre. Dans un
+via des conventionnements pluriannuels ciblés                contexte toujours caractérisé par l’urgence,
+avec des partenaires associatifs doivent être                les mesures se succèdent sans qu’un recul
+créées en vue de permettre un « sas » d’accès                suffisant ne permette d’identifier celles qui
+aux dispositifs de droit commun.                             sont efficaces. Les exemples sont nombreux :
+Dans un contexte budgétaire contraint, le                    LSC généralisée et systématisée sans avoir
+financement de cette priorité est impératif                  été évaluée, suppression des crédits de
+pour rendre plus efficace la peine et agir sur               réduction de peine dont l’impact a été sous-
+les facteurs de réitération. La mise en place                estimé, réforme dite du « bloc des peines »
+d’un mécanisme de régulation, y compris dans                 pour laquelle les anticipations du ministère
+44 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+étaient de voir baisser la population incarcérée   du secrétariat général a d’ores et déjà permis
+de 8 000 détenus ce qui ne s’est, à l’évidence,    des avancées qui doivent se poursuivre. La
+pas concrétisé, prises en charges innovantes       sensibilité des décisions prises et les risques
+en détention qui se succèdent en fonction des      liées à la nature des missions ainsi que la
+exigences de l’actualité mais qui restent mal      lourdeur des financements le requièrent. Cet
+évaluées dans la durée et dans leur impact sur     effort contribuera aussi à ce que l’objectivation
+le système carcéral.                               des résultats et des difficultés permettent un
+                                                   dialogue apaisé entre les acteurs.
+L’objectivation des constats est une nécessité.
+Comme l’a montré l’évaluation de la Cour           L’état de surchauffe permanent du système
+des comptes sur les TIG et la DDSE, certains       pénitentiaire et, avec lui, du système répressif,
+présupposés ne sont pas confirmés par              contribuent en effet à une opposition voire une
+l’analyse. Le ministère doit donc poursuivre ses   rupture de confiance entre des professionnels
+efforts, réels, pour mieux documenter, suivre      qui doivent travailler en bonne intelligence. Les
+et évaluer ses dispositifs et ne garder que        états généraux de la justice puis de la probation
+ceux qui remplissent les objectifs assignés. La    invitaient à un renforcement du dialogue entre
+démarche initiée notamment pour les unités         juridictions et services pénitentiaires. Celui-ci
+pour détenus violents va dans ce sens. Le          se diffuse au plan local. L’objectivation des
+travail effectué par chacune des directions du     analyses et la mesure des résultats doivent en
+ministère avec l’appui et la mise en cohérence     être le support partagé.
+                                                                        COUR DES COMPTES 45
+
+
+
+
+                                                    CONCLUSION
+
+
+La politique pénale est confrontée à une injonction paradoxale. La pression
+sociale réclame une sévérité accrue, ce qui se traduit notamment par une
+augmentation de la durée moyenne de détention. Mais, dans le même temps,
+la saturation des prisons oblige le ministère de la justice à procéder le plus
+possible à des aménagements et à des réductions de peines pour faire sortir
+un flux régulier de condamnés et libérer des places. Cet équilibre n’est pas
+satisfaisant puisqu’il contribue à la fois à une moindre efficacité de la peine de
+prison et à une progression continue de l’activité des différents services et donc
+de la dépense publique.
+La surpopulation carcérale provoque en effet aujourd’hui une saturation
+dangereuse du parc pénitentiaire. La situation est d’autant plus difficile que
+cette surchauffe se répercute sur l’ensemble de la chaîne d’exécution des peines
+et sur le système judiciaire, en contribuant à l’accumulation des procédures.
+Pour faire face et rétablir un fonc­t ionnement maîtrisé et efficace des
+établissements, plusieurs leviers sont identifiés. Ils doivent être actionnés alors
+que l’administration pénitentiaire a épuisé ses marges de manœuvre.
+Une action résolue, pluriannuelle et objectivée est indispensable et urgente
+pour lutter contre une situation qui provoque tensions, insécurité, inefficacité
+et surcoûts. Les contraintes liées à la situation des finances publiques comme
+la difficulté de concrétiser un Plan 15 000 places de prison peu réaliste à
+court terme justifient une réallocation des moyens vers les alternatives à
+l’incarcération, qui constituent des mesures plus rapides, moins coûteuses et
+dont l’efficacité relative est équivalente. Une démarche de programmation
+de ces réallocations permettrait d’accompagner la transformation d’un
+système dont la saturation empêche aujourd’hui le fonctionnement efficace et
+l’adaptation aux exigences nouvelles de la prise en charge des condamnés
+                                                                             COUR DES COMPTES 47
+
+
+
+
+               RÉFÉRENCES AUX TRAVAUX
+                DE LA COUR DES COMPTES
+La Cour a mené de nombreux travaux ces dernières années sur lesquels elle s’est
+appuyée, en particulier les publications suivantes :
+ l   Notes d’exécution budgétaires relatives à la mission Justice (publication
+     annuelle)
+ l    Le Plan 15 000 places de prison : une ambition forte, une concrétisation
+     laborieuse, audit flash, décembre 2025
+ l   Évaluation de deux peines alternatives à l’incarcération, rapport d’évaluation de
+     politique publique, mars 2025
+ l   Une surpopulation carcérale persistante, une politique d’exécution des peines en
+     question, rapport public thématique, octobre 2023
+Autres travaux de la Cour :
+ l   La gestion de l’immobilier des services judiciaires, observations définitives, février
+     2026
+ l   « Les jeunes et la justice pénale », rapport public annuel, mars 2025
+ l   Les centres éducatifs fermés et les établissements pénitentiaires pour mineurs,
+     observations définitives, octobre 2023
+ l   « L’administration pénitentiaire et la protection judiciaire de la jeunesse »,
+     rapport public annuel, février 2022
+
+
+
+
+  Les publications de la Cour des comptes sont consultables sur le site Internet :
+                                www. ccomptes.fr
+48 L’EXÉCUTION DES SANCTIONS PÉNALES
+
+
+
+
+             ANNEXE : coût global de l’exécution des peines d’incarcération
+
+Les dépenses relatives à l’exécution des peines                 peines (service de l’application des peines-SAP-
+ne sont pas individualisées en tant que telles                  au siège et de l’exécution des peines -SEP- au
+dans le budget de l’État. Elles ne peuvent être                 parquet) rapportée :
+évaluées qu’à travers une analyse simplificatrice.              - aux effectifs des magistrats intervenant dans
+La première simplification conduit à limiter                       le champ pénal pour calculer la part de la
+l’analyse au périmètre de la mission Justice, sans                 dépense comptabilisée au sein de l’action
+prendre en considération le concours apporté                       2- Conduite de l’action pénale correspondant à
+par les autres services de l’État (forces de l’ordre,              l’exécution des peines ;
+services de l’Éducation nationale), les structures              - aux effectifs des magistrats judiciaires pour
+sanitaires ou les partenaires institutionnels ou                   calculer la part de la dépense correspondant à
+associatifs.                                                       l’exécution des peines au sein des actions 6 et 7
+La seconde simplification concerne la mission                      qui comptabilisent les dépenses de formation
+Justice pour laquelle une extraction des                           et de soutien.
+dépenses correspondant à l’exécution des peines                 Ce c h o i x t rad u i t l’ i m p o s s i b i l i té q u’a l a
+est nécessaire. Ces dépenses sont réparties                     chancellerie d’identifier dans l’ensemble du
+entre deux programmes 107- Administration                       personnel judiciaire (37 657 ETP en 2025)
+pénitentiaire et 166 – Justice judiciaire.                      ceux qui concourent à l’exécution des peines.
+Pour le programme 107, l’intégralité de la                      L’identification n’est possible que pour les
+dépense exécutée peut être prise en compte,                     magistrats spécialisés des SEP et des SAP
+ce qui n’est pas le cas pour le programme 166,                  (494 ETP en 2024) au sein des ETP de magistrats
+qui retrace le fonctionnement de l’ensemble                     dans leur ensemble (10 391 en 2025) ou affectés
+de la justice civile comme pénale. En son                       à l’action 2 (3 325 en 2025).
+sein, les actions 1- Traitement et jugement                     La Cour a extrait de la comptabilité budgétaire
+d e s co nte nt i e u x c i v i l s , 3 - C a s s at i o n et   de l’État (Chorus) le montant des dépenses
+5- Enregistrement des décisions judiciaires n’ont               exécutées des programmes 166 et 107. Les
+pas été prises en considération. Seules ont été                 ETP de magistrats affectés à l’action 2 ou sur
+intégrées les dépenses imputées sur les actions                 l’ensemble du programme 166 ont été extraits
+2 - Conduite de l’action pénale et celles relatives             des RAP et ceux des ETP de magistrats affectés
+au soutien et à la formation (actions 6 et 7).                  en SEP ou SAP ont été communiqués par la DSJ.
+Pour isoler la part de l’exécution des peines                   Cette analyse très approximative ne rend pas
+dans la dépense cumulée des actions 2, 6 et                     compte de l’activité des juridictions au-delà des
+7 du programme 166, faute d’autres outils, la                   SAP et des SEP, mais le ministère de la justice n’a
+Cour a choisi d’utiliser la part des effectifs de               pas été en mesure de produire une évaluation
+magistrats spécialisés dans l’exécution des                     plus complète ou précise.
+                                                                                                    COUR DES COMPTES 49
+
+
+
+
+                               2019          2020          2021          2022          2023          2024          2025
+
+  Total : Crédits de
+                           3 303 178 156 3 454 949 862 3 732 507 724 4 466 802 721 4 748 300 611 4 944 773 629 5 183 421 790
+   Paiement P107
+
+Crédits de paiement
+P166 Action 2 Action 1 269 748 276 1 269 748 276 1 374 968 369 1 383 812 411 1 502 638 017 1 526 926 050 1 529 674 310
+     pénale (1)
+
+  Crédits de paiement
+ P166 Action 6 Soutien
+   (fonctionnement-        958 604 339   1 114 760 856 1 280 689 641 1 555 710 426 1 462 801 552 1 631 116 716 1 179 075 564
+investissement) - action
+    7 (formation) (2)
+
+ETP magistrats total
+                              9 499         9 552         9 574          9 767         9 699         9 988        10 391
+     P166 (3)
+
+ETP magistrats Action
+                              3 039         2 961         3 255          3 223         3 136         3 243         3 325
+     2 P166 (4)
+
+   ETP magistrats
+ spécialisés - Service
+                               326           332           335           340           346           352           352
+application des peines
+       (SAP) (5)
+
+  ETP magistrats
+spécialisés - Services
+                               133           139           133           139           139           142           142
+exécution des peines
+      (SEP) (6)
+
+  ETP magistrats
+spécialisés exécution
+                               459           471           468           479           485           494            494
+ des peines (SAP et
+   SEP) (7=5+6)
+
+  % ETP magistrats
+  spécialisés- SAP +
+                               15 %          16 %          14 %          15 %          15 %          15 %          15 %
+ SEP/ETP magistrats
+   action 2 (8=7/4)
+
+  % ETP magistrats
+spécialisés- SAP+SEP/
+                               5%            5%            5%            5%            5%             5%            5%
+ETP magistrats P166
+        (9=8/3)
+
+   Évaluation de la
+ dépenses exécution
+  des peines au sein       191 778 367   201 976 170   197 691 305   205 661 230    232 361 964   232 597 493   227 243 364
+ du programme 166 -
+  Action 2 (10=8*3)
+
+   Évaluation de la
+ dépenses exécution
+  des peines au sein
+                            46 320 601    54 967 793    62 603 170    76 296 232    73 147 619    80 673 975    56 054 598
+   du programme
+ 166 - Actions 6 et 7
+      (11=9*2)
+
+Évaluation du coût de
+                               2019          2020          2021          2022          2023          2024          2025
+l'exécution des peines
+
+        P 107              3 303 178 156 3 454 949 862 3 732 507 724 4 466 802 721 4 748 300 611 4 944 773 629 5 183 421 790
+
+P 166 - actions 2,6 et 7   238 098 969   256 943 963   260 294 475    281 957 462   305 509 582   313 271 468   283 297 962
+
+Coût programmes 166
+                    3 541 277 125 3 711 893 825 3 992 802 199 4 748 760 183 5 053 810 193 5 258 045 097 5 466 719 752
+        et 107
+            La présente note
+    est disponible sur le site internet
+de la Cour des comptes : www.ccomptes.fr
+
+
+
+
+          LES ENJEUX STRUCTURELS
+                  POUR LA FRANCE
+                                    DÉCEMBRE 2026
+

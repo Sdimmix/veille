@@ -1,0 +1,718 @@
+TITRE: Groupement de coopération sanitaire (GCS) Logistique de l’Orne
+PAGE: https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/20261201-S2026-1311-arret-Groupement-de-cooperation-sanitaire-CGS-logistique-de-l-Orne.pdf
+
+        CHAMBRE DU CONTENTIEUX                          GROUPEMENT DE COOPÉRATION
+                    -------                             SANITAIRE (GCS) LOGISTIQUE DE
+            Deuxième section                                        L’ORNE
+                    -------
+           Arrêt n° S-2026-1311                                      Affaire n° 139
+
+    Audience publique du 3 novembre 2026
+
+        Prononcé du 1er décembre 2026
+
+
+
+                                      République française,
+                                    Au nom du peuple français,
+
+                                             La Cour,
+
+
+Vu la Déclaration des droits de l’homme et du citoyen du 26 août 1789 ;
+
+Vu la Convention européenne de sauvegarde des droits de l’homme et des libertés
+fondamentales du 4 novembre 1950 et ses protocoles additionnels, dite Convention
+européenne des droits de l’homme ;
+
+Vu le code des juridictions financières ;
+
+Vu le code de la santé publique ;
+
+Vu la loi n° 2026-103 du 19 février 2026 de finances pour 2026 ;
+
+Vu l’ordonnance n° 2022-408 du 23 mars 2022 relative au régime de responsabilité financière
+des gestionnaires publics ;
+
+Vu le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable
+publique ;
+
+Vu le décret n° 2017-631 du 25 avril 2017 relatif à la constitution et au fonctionnement des
+groupements de coopération sanitaire ;
+
+Vu l’arrêté du 12 décembre 2022 relatif à la délégation par la Cour des comptes aux chambres
+régionales et territoriales des comptes du contrôle des comptes et de la gestion de certaines
+catégories d'organismes publics ;
+
+Vu la communication du 17 octobre 2024, enregistrée le 24 octobre 2024 au parquet général
+près la Cour des comptes, par laquelle le procureur financier près la chambre régionale des
+comptes Normandie a transmis au ministère public le déféré décidé par la chambre dans sa
+séance du 13 mai 2024 et portant sur des faits susceptibles de constituer des infractions
+prévues par le code des juridictions financières ;
+
+Vu le réquisitoire introductif du 27 novembre 2024, par lequel la procureure générale près la
+Cour des comptes a saisi la juridiction de cette affaire ;
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                      2 / 12
+
+
+
+Vu la lettre du 22 janvier 2025 par laquelle le président de la chambre du contentieux a désigné
+M. Francis SAUDUBRAY, conseiller maître, en qualité de magistrat chargé de l’instruction
+avec le concours de Mme Séverine BROUSSON, vérificatrice ;
+
+Vu l’ordonnance de mise en cause de Mme X, notifiée à l’intéressée
+avec le réquisitoire visé ci-dessus, le 17 juin 2025, et au ministère public le même jour ;
+
+Vu l’ordonnance de règlement du 30 décembre 2025, notifiée au ministère public le même
+jour, et à Mme X le 5 janvier 2026 ;
+
+Vu la communication du dossier de la procédure au ministère public près la Cour des comptes
+qui en a accusé réception le 30 décembre 2025 ;
+
+Vu la décision de la procureure générale près la Cour des comptes du 16 mars 2026 renvoyant
+Mme X devant la Cour des comptes, notifiée à l’intéressée le 6 août 2026 ;
+
+Vu la convocation de la personne renvoyée à l’audience publique du 3 novembre 2026, notifiée
+à l’intéressée le 12 août 2026 ;
+
+Vu les autres pièces du dossier ;
+
+Entendu lors de l’audience publique du 3 novembre 2026, M. Fabrice LANDAIS, procureur
+financier près la chambre régionale des comptes Normandie, et Mme Marie-Odile ALLARD,
+avocate générale, en la présentation de la décision de renvoi et des réquisitions ;
+
+Entendu Mme X, ayant été informée dès l’ouverture de l’audience de son droit de
+garder le silence et invitée à présenter ses explications et observations, la défense ayant eu
+la parole en dernier ;
+Entendu en délibéré M. Louis-Damien FRUCHAUD, premier conseiller, réviseur, en ses
+observations ;
+
+1. Le groupement de coopération sanitaire (GCS) Logistique de l’Orne a été créé, sous la
+dénomination « GCS du CHIC Alençon-Mamers et du CPO » par sa convention constitutive
+du 8 mars 2010, approuvée et publiée par arrêté du directeur général de l’agence régionale
+de santé Basse-Normandie du 10 mai 2010. Mme X, administratrice du GCS
+depuis le 17 décembre 2020, a été renvoyée devant la Cour des comptes en raison des
+conditions dans lesquelles l’assemblée générale du GCS aurait approuvé, de 2020 à 2023,
+les comptes financiers du GCS, et des conditions dans lesquelles un emprunt a été souscrit,
+le 4 juin 2021. Ces faits seraient respectivement susceptibles de constituer les infractions
+financières de non-production des comptes et d’engagement de dépenses sans en avoir le
+pouvoir, prévues et réprimées par les 1° et 3° de l’article L. 131-13 du code des juridictions
+financières (CJF).
+
+Sur la compétence
+
+2. Aux termes de l’article L. 131-1 du CJF : « Est justiciable de la Cour des comptes au titre
+des infractions mentionnées à la section 2 [du chapitre Ier du titre III du même code] : […] / 3°
+Tout représentant, administrateur ou agent des autres organismes qui sont soumis soit au
+contrôle de la Cour des comptes, soit au contrôle d’une chambre régionale des comptes ou
+d’une chambre territoriale des comptes ». Les dispositions du c) du I de l'article L. 312-1 du
+même code, applicables jusqu’au 31 décembre 2022 à la Cour de discipline budgétaire et
+financière, étaient identiques.
+
+3. Aux termes de l’article L. 211-5 du CJF : « La chambre régionale des comptes contrôle les
+organismes sur lesquels la compétence lui est déléguée par arrêté du Premier président de la
+Cour des comptes, en application des articles L. 111-15 et L. 111-17 ». En vertu du 7° de
+l’article 1er de l’arrêté du 12 décembre 2022 visé ci-dessus, le Premier président de la Cour
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                      3 / 12
+
+
+
+des comptes a délégué aux chambres régionales des comptes la compétence pour contrôler
+les groupements de coopération sanitaire dont le siège est situé dans leur ressort territorial.
+
+4. Le GCS Logistique de l’Orne est donc soumis au contrôle de la chambre régionale des
+comptes Normandie.
+
+5. En vertu du 13° de l’article 14 et de l’article 1.5.1 de sa convention constitutive, et
+conformément au quatrième alinéa de l’article L. 6133-4 du code de la santé publique (CSP),
+l’assemblée générale des membres du GCS Logistique de l’Orne a élu en son sein, le
+17 décembre 2020, Mme X en qualité d’administratrice. Cette dernière est dès
+lors justiciable de la Cour des comptes, en sa qualité de représentante et administratrice d’un
+organisme soumis au contrôle d’une chambre régionale des comptes.
+
+Sur la prescription
+
+6. Aux termes de l’article L. 142-1-3 du CJF : « La Cour des comptes ne peut être saisie par
+le ministère public après l’expiration d’un délai de cinq années révolues à compter du jour où
+a été commis le fait susceptible de constituer une infraction au sens de la section 2 du chapitre
+Ier du titre III du présent livre. / […] / L’enregistrement du déféré au ministère public, le
+réquisitoire introductif ou supplétif, l’ordonnance d’ouverture d’instruction, l’ordonnance de
+règlement et la décision de renvoi interrompent la prescription ».
+
+7. Le déféré de la chambre régionale des comptes Normandie a été enregistré au parquet
+général près la Cour des comptes le 24 octobre 2024. Il en résulte que peuvent être
+valablement poursuivis et sanctionnés, dans la présente affaire, les faits commis depuis le
+24 octobre 2019.
+
+Sur le droit applicable à l’ensemble des faits
+
+Sur l’application de la loi dans le temps
+
+8. En application de l’article 8 de la Déclaration des droits de l’homme et du citoyen et de
+l’article 7 de la Convention européenne des droits de l’homme, et conformément au principe
+de rétroactivité in mitius, les dispositions nouvelles plus douces s’appliquent aux infractions
+commises avant leur entrée en vigueur, dès lors qu’elles n’ont pas encore été définitivement
+jugées.
+
+Sur l’infraction définie au 1° de l’article L. 131-13 du CJF
+
+9. Jusqu’au 31 décembre 2022, le premier alinéa de l’article L. 313-4 du CJF disposait que
+« Toute personne visée à l'article L. 312-1 qui, en dehors des cas prévus aux articles
+précédents, aura enfreint les règles relatives à l'exécution des recettes et des dépenses de
+l'État ou des collectivités, établissements et organismes mentionnés à ce même article ou à la
+gestion des biens leur appartenant ou qui, chargée de la tutelle desdites collectivités, desdits
+établissements ou organismes, aura donné son approbation aux décisions incriminées sera
+passible de l'amende prévue à l'article L. 313-1 ». L’article L. 131-13 du même code dispose
+désormais que « Tout justiciable au sens de l’article L. 131-1 est passible de l’amende prévue
+au deuxième alinéa de l'article L. 131-16 lorsqu’il : / Ne produit pas les comptes dans les
+conditions fixées par décret en Conseil d’État. [...] ».
+
+10. L’article R. 131-2 du CJF, dans sa rédaction applicable avant et après le 1er janvier 2023,
+dispose que « Les comptes des comptables publics ainsi que les pièces requises sont produits
+annuellement dans les conditions fixées par le décret n° 2012-1246 du 7 novembre 2012 relatif
+à la gestion budgétaire et comptable publique.
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                       4 / 12
+
+
+
+11. Si le CJF comprend, depuis le 1er janvier 2023, une infraction spécifique pour défaut de
+production des comptes, avant cette date, les faits liés à la non-production ou au retard dans
+la production de comptes étaient appréhendés par la Cour de discipline budgétaire et
+financière comme une violation des règles d'exécution des recettes ou des dépenses et de
+gestion des biens, infraction alors sanctionnée par l’article L. 313-4 de ce code.
+
+12. Il en résulte que les faits, antérieurs comme postérieurs au 1er janvier 2023, relatifs au non-
+respect des obligations en matière de production des comptes, peuvent être sanctionnés sur
+le fondement du 1° de l’article L. 131-13 du CJF.
+
+Sur l’infraction définie au 3° de l’article L. 131-13 du CJF
+
+13. Jusqu’au 31 décembre 2022, l’article L. 313-3 du CJF disposait que « Toute personne
+visée à l’article L. 312-1 qui aura engagé des dépenses sans en avoir le pouvoir ou sans avoir
+reçu délégation de signature à cet effet sera passible de l’amende prévue à l’article L. 313-1 ».
+L’article L. 131-13 du CJF dispose désormais que « Tout justiciable au sens de l’article L. 131-
+1 est passible de l’amende prévue au deuxième alinéa de l'article L. 131-16 lorsqu’il : [...] / 3°
+Engage une dépense, sans en avoir le pouvoir ou sans avoir reçu délégation à cet effet ». Les
+éléments constitutifs de l’infraction n’ont donc pas changé.
+
+Sur le droit applicable au GCS Logistique de l’Orne
+
+14. En vertu de sa convention constitutive, et notamment de ses articles 1, 3 et 5, le GCS
+Logistique de l’Orne est un groupement de coopération sanitaire de moyens qui ne comprend
+que des personnes morales de droit public. Le 1 du I de l’article L. 6133-3 du CSP dispose
+qu’un tel groupement est une personne morale de droit public. Le premier alinéa de l’article
+L. 6133-5 du même code ajoute que « Lorsque le groupement de coopération sanitaire de
+moyens est une personne morale de droit public, le groupement est soumis aux règles de la
+comptabilité publique et il est doté d'un agent comptable désigné dans des conditions fixées
+par décret en Conseil d'État ».
+
+15. Aux termes du quatrième alinéa de l’article L. 6133-4 du CSP : « L'assemblée générale
+des membres du groupement de coopération sanitaire de moyens est habilitée à prendre toute
+décision dans les conditions prévues par la convention. Elle élit, en son sein, un administrateur
+chargé de la mise en œuvre de ses décisions, ainsi que le suppléant de ce dernier.
+L'administrateur représente le groupement dans tous les actes de la vie civile et en justice.
+Dans les rapports avec les tiers, il engage le groupement pour tout acte entrant dans l'objet
+de ce dernier ».
+
+16. L’article R. 6133-29 du CSP dispose que « Le groupement est administré par un
+administrateur élu en son sein par l'assemblée générale parmi les personnes physiques ou les
+représentants des personnes morales, membres du groupement. / […] / L'administrateur
+prépare et exécute les délibérations de l'assemblée générale. […]. / […] / Il représente le
+groupement dans tous les actes de la vie civile et peut ester en justice. / Il assure l'exécution
+du budget prévisionnel ou du budget selon la nature juridique du groupement adoptée par
+l'assemblée générale. Il a la qualité d'ordonnateur des recettes et des dépenses lorsque le
+groupement est soumis aux règles de la comptabilité publique ». Ces dispositions sont
+reprises à l’article 15 de la convention constitutive du GCS.
+
+Sur la production des comptes financiers 2020 à 2023
+
+Sur le droit applicable à la production du compte financier du GCS
+
+17. Le I de l’article R. 6133-26 du CSP dispose, dans ses versions successives applicables
+aux faits de l’espèce, que « […] L'assemblée générale du groupement de coopération sanitaire
+délibère notamment sur : / […] / 5° L'approbation des comptes de chaque exercice et
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                       5 / 12
+
+
+
+l'affectation des résultats. […] ». Cette disposition est reprise au 5° de l’article 14 de la
+convention constitutive du GCS.
+
+18. Le deuxième alinéa de l’article R. 6133-25 du même code dispose que « […] Elle
+[l’assemblée générale du GCS] se réunit sur convocation de l'administrateur du groupement »,
+ce que rappelle également le dixième alinéa de l’article 13 de la convention constitutive. Le
+onzième alinéa du même article précise que la convocation fixe l’ordre du jour de la réunion,
+ce que rappelle le neuvième alinéa de l’article 3 du règlement intérieur du GCS du
+13 novembre 2012, indissociable de la convention constitutive.
+
+19. Aux termes du troisième alinéa de l’article R. 6133-25 du CSP « Elle [l’assemblée générale
+du GCS] ne délibère valablement que si les membres présents ou représentés représentent
+au moins la moitié des droits des membres du groupement. La convention constitutive fixe les
+délais dans lesquels l'assemblée générale est convoquée et réunie ». Cette disposition est
+reprise à l’alinéa 22 de l’article 14 de la convention constitutive, laquelle précise dans l’alinéa
+suivant qu’« à défaut, l’assemblée est à nouveau convoquée au plus tard dans les vingt jours
+et peut valablement délibérer quel que soit le nombre des membres présents ou représentés,
+pour les seuls points inscrits à l’ordre du jour et ne nécessitant pas la majorité qualifiée ». Le
+douzième alinéa de l’article 3 du règlement intérieur stipule en outre qu’« […] en l’absence de
+quorum, l’assemblée générale est à nouveau convoquée par l’administrateur dans un délai de
+quinze jours, avec le même ordre du jour. En cas d’urgence, ce délai est ramené à quarante-
+huit heures. L’assemblée générale délibère alors sans condition de quorum […] ».
+
+20. Le premier alinéa du II de l’article R. 6133-26 du CSP dispose que « Les délibérations
+mentionnées au 1°, au 12°, au 22° et au 23° du I doivent être adoptées à l'unanimité des
+membres présents ou représentés. Dans les autres matières, sauf mention contraire de la
+convention constitutive, les délibérations sont adoptées si elles recueillent la majorité des voix
+des membres présents ou représentés ».
+
+21. Le dernier alinéa de l’article 12.2 de la convention constitutive du GCS stipule que « Le
+compte financier doit être approuvé au plus tard le 15 mars de l’année suivant l’exercice auquel
+il se rapporte », comme les dispositions du huitième alinéa de l’article 3 du règlement intérieur
+qui fixe la même date. Ces deux documents ont été rédigés sous l’empire des dispositions de
+l’article R. 6133-5 du CSP, antérieures au décret du 25 avril 2017 visé ci-dessus, qui a modifié
+la date d’approbation du compte, initialement fixée au 30 mars. Le troisième alinéa du I de cet
+article dispose depuis lors que « Le compte financier des groupements de coopération
+sanitaire comportant au moins un établissement public de santé parmi ses membres doit être
+approuvé au plus tard le 30 juin de l'année suivant l'exercice auquel il se rapporte. […] ».
+
+22. Il résulte de ces dispositions et stipulations, qu’en tout état de cause, l’assemblée générale
+du GCS Logistique de l’Orne est seule compétente pour approuver, avant le 30 juin, le compte
+financier de l’exercice de l’année précédente, lors d’une séance convoquée par son
+administrateur, et qui doit réunir au moins la moitié des droits des membres du GCS au regard
+de la répartition du capital et des droits sociaux du GCS fixée aux articles 6 et 10 de sa
+convention constitutive, ou, à défaut, sans quorum après une nouvelle convocation. Le compte
+financier est adopté à la majorité simple des membres présents ou représentés, au regard de
+cette même répartition.
+
+23. Jusqu’au 31 décembre 2023, le premier alinéa de l’article R. 6133-4 du CSP disposait
+qu’« Un groupement de coopération sanitaire érigé en établissement public de santé en
+application de l'article L. 6133-7 est soumis au titre Ier du décret n° 2012-1246 du 7 novembre
+2012 relatif à la gestion budgétaire et comptable publique. Sous réserve des dispositions
+particulières de la présente section, tout autre groupement de coopération sanitaire ayant la
+qualité de personne morale de droit public est soumis aux dispositions des titres Ier et III de ce
+même décret à l'exception, par dérogation aux dispositions des articles 1er et 3 de ce décret et
+sauf si sa convention constitutive en dispose autrement, des 1° et 2° de l'article 175 et des
+articles 178 à 185, 204 à 208 et 215 à 228. […] ».
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                          6 / 12
+
+
+
+24. En vertu de ces renvois, et notamment du 6° de l’article 1er et de l’article 54 du décret du
+7 novembre 2012, le GCS Logistique de l’Orne était donc soumis, à compter du
+1er janvier 2016 ou, en cas de difficultés de mise en œuvre, à compter du 31 décembre 2020
+au plus tard, d’une part, pour leur comptabilité générale, au Recueil des normes comptables
+pour les établissements publics et, d’autre part, pour leur comptabilité budgétaire, au Recueil
+des règles budgétaires des organismes.
+
+25. Jusqu’aux comptes de l’exercice 2023 inclus, l’article R. 6133-4 du CSP prévoyait par
+renvoi au titre III du décret du 7 novembre 2012, la production annuelle d’un compte financier,
+régi par les articles 211 à 213 de ce décret, qui constituaient donc, avec les dispositions des
+Recueils mentionnés ci-dessus et les stipulations de la convention constitutive du GCS, les
+« conditions » de production des comptes auxquelles renvoient les articles L. 131-13 et
+R. 131-2 du CJF.
+
+26. À compter du 1er janvier 2024, et sauf choix de l’assemblée délibérante d’un GCS de droit
+public de l’appliquer par anticipation pour l’exercice 2023, le premier alinéa de l’article
+R. 6133-4 du CSP dispose que « Lorsque le groupement de coopération sanitaire est une
+personne morale de droit public, il est soumis au titre Ier du décret n° 2012-1246 du
+7 novembre 2012 relatif à la gestion budgétaire et comptable publique. La nomenclature
+budgétaire et comptable mentionnée à l'article R. 6145-3 lui est applicable ». Cette
+nomenclature est celle relative aux établissements publics de santé (M21) qui rappelle que le
+compte financier doit être approuvé avant le 30 juin.
+
+27. Le troisième alinéa de l’article 56 du décret du 7 novembre 2012 dispose enfin que la
+comptabilité générale « est tenue par exercice s'étendant sur une année civile ».
+
+Sur les faits
+
+28. Le compte financier 2020, signé le 15 mars 2021 par l’agent comptable du GCS et par son
+administratrice, comprend un extrait du registre des délibérations de l’assemblée générale du
+GCS relatif à une « séance du 17 décembre 2020 », portant le numéro d’ordre 3/2020 et ayant
+pour objet la « validation du compte financier 2020 ». Cet extrait, qui dispose que « après en
+avoir délibéré, l’assemblée générale émet un avis favorable à l’unanimité et / adopte et
+approuve les comptes de l’exercice 2020 », comporte une mention finale indiquant « pour
+extrait conforme », suivie de la signature de Mme X, administratrice du GCS.
+
+29. Le compte financier 2021 comprend un extrait du registre des délibérations de l’assemblée
+générale du GCS relatif à une « séance du 30 juin 2022 », portant le numéro d’ordre 1/2022
+et ayant pour objet la « validation du compte financier 2021 ». Cet extrait, qui dispose que
+« après en avoir délibéré, l’assemblée générale émet un avis favorable à la majorité » et qu’elle
+« adopte et approuve les comptes de l’exercice 2021 », comporte une mention finale indiquant
+« pour extrait conforme », suivie de la mention de Mme X, sans signature.
+
+30. Le compte financier 2022, signé le 5 mai 2023 par l’agent comptable, comprend un extrait
+du registre des délibérations de l’assemblée générale du GCS relatif à une « séance » non
+datée, portant le numéro d’ordre 1/2023 et ayant pour objet la « validation du compte financier
+2022 ». Cet extrait, qui dispose que « après en avoir délibéré, Madame X émet un
+avis favorable » et « adopte et approuve les comptes de l’exercice 2022 », comporte une
+mention finale indiquant « pour extrait conforme », suivie de la signature de
+Mme X.
+
+31. Enfin, le compte financier 2023, signé le 15 mars 2024 par l’agent comptable du GCS et
+par son administratrice, comprend un extrait du registre des délibérations de l’assemblée
+générale du GCS relatif à une « séance du 14 juin 2024 par procuration », portant le numéro
+d’ordre 1/2024 et ayant pour objet la « validation du compte financier 2023 ». Cet extrait, qui
+dispose que « après en avoir délibéré, l’assemblée générale émet un avis favorable à la
+majorité et / adopte et approuve les comptes de l’exercice 2023 et le compte financier 2023 »,
+
+                13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                       7 / 12
+
+
+
+comporte une mention finale indiquant « pour extrait conforme », suivie de la signature de
+Mme X.
+
+Sur la qualification juridique
+
+Sur les comptes financiers 2020 à 2022
+
+32. Il résulte de l’instruction que l’assemblée générale du GCS n’a pas approuvé, lors de la
+séance du 17 décembre 2020, le compte financier de l’exercice 2020, qui ne figurait pas à
+l’ordre du jour. Ce compte n’a pas non plus été approuvé lors de la seule séance tenue en
+2021, le 15 décembre, cette approbation ne figurant pas à son ordre du jour. En outre, le
+compte financier 2020 ne pouvait être approuvé en décembre 2020, l’exercice n’étant pas
+encore clos en méconnaissance des dispositions de l’article 56 du décret du 7 novembre 2012
+cité ci-dessus qui exige que la comptabilité soit tenue sur une année civile complète.
+
+33. La seule séance de l’assemblée générale du GCS tenue en 2022 l’a été le 22 décembre,
+sur un ordre du jour qui ne comportait pas l’approbation du compte financier 2021. L’instruction
+a aussi établi qu’une nouvelle version de la délibération du 30 juin 2022, communiquée en
+2024, présente des différences substantielles avec celle initialement produite, ne permettant
+de garantir la fiabilité ni de celle de 2022 ni de celle de 2024.
+
+34. Il résulte encore de l’instruction qu’aucune séance de l’assemblée générale du GCS n’a
+approuvé, en 2023, le compte financier 2022, et qu’une nouvelle version de la délibération
+produite à son appui, datée du 14 avril 2023 et communiquée en 2024, présente aussi des
+différences substantielles avec celle initialement produite. Or, l’instruction ne permet pas
+d’établir qu’une séance de l’assemblée générale ait été tenue le 14 avril, laquelle est en outre
+antérieure à la signature du compte financier par l’agent comptable, le 5 mai 2023. Ces
+conditions ne permettent donc pas de garantir la fiabilité tant de la délibération initiale, non
+datée, que de celle datée du 14 avril.
+
+35. En tout état de cause, Mme X a reconnu au cours de l’instruction, que les
+comptes financiers des exercices 2020 à 2022 n’avaient, en réalité, fait l’objet d’aucune
+délibération de l’assemblée générale du GCS.
+
+Sur le compte financier 2023
+
+36. Mme X a adressé le 28 mai 2024 aux membres du GCS une convocation à
+une assemblée générale prévue le 14 juin, sur un ordre du jour prévoyant notamment la
+validation du compte financier 2023. Le quorum n’ayant pas été atteint à la date de la séance,
+comme le relève le procès-verbal du 14 juin, un formulaire de vote par correspondance a été
+adressé aux membres, leur demandant de se prononcer par écrit, avant le 20 juin, sur chacun
+des points inscrits à l’ordre du jour. Les membres ont transmis leur réponse écrite à
+l’administratrice jusqu’au 8 juillet 2024.
+
+37. Cette procédure n’a pas respecté les stipulations de l’article 14 de la convention
+constitutive et de l’article 3 du règlement intérieur du GCS rappelées ci-dessus, et relatives à
+la nouvelle convocation en cas d’absence de quorum lors d’une séance de l’assemblée
+générale. Aucune délibération ne pouvait en outre avoir été prise le 14 juin, date de la réunion
+initialement convoquée, le quorum n’ayant pas été atteint, et une procédure par
+correspondance ayant été organisée pour pallier cette absence. Enfin, même si la procédure
+de vote par correspondance avait été régulière, ce qu’elle n’a pas été, notamment eu égard à
+l’absence d’échanges d’écrits entre les membres de l’assemblée générale qui aurait permis
+de s’assurer du caractère collégial de la délibération en résultant, le compte financier 2023
+n’aurait en tout état de cause pas été adopté avant le 30 juin 2024, date limite fixée par la
+règlementation applicable aux GCS.
+
+
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                      8 / 12
+
+
+
+38. La procédure suivie étant irrégulière, l’assemblée générale du GCS n’a donc pas adopté
+le compte financier 2023.
+
+Sur les infractions
+
+39. L’assemblée générale n’ayant pas adopté ou ayant adopté irrégulièrement les comptes
+financiers 2020, 2021, 2022 et 2023, en contrariété avec les dispositions rappelées ci-dessus,
+ces comptes ne peuvent être regardés comme ayant été produits. En conséquence, l’infraction
+définie au 1° de l’article L. 131-13 du CJF a été constituée pour chacun de ces exercices dans
+les conditions décrites ci-dessus.
+
+Sur l’imputation de la responsabilité
+
+40. Mme X, administratrice élue du GCS, était chargée par les textes applicables
+de préparer et d’exécuter les délibérations de l'assemblée générale, qu’il lui revenait de
+convoquer. Aux termes de l’avant-dernier alinéa de l’article 13 de la convention constitutive du
+GCS, c’est encore l’administratrice qui, en tant que présidente de l’assemblée générale,
+« assure notamment le bon déroulement de la séance, la tenue de l’émargement de la feuille
+de présence, veille à la désignation du secrétaire par l’assemblée générale, à la vérification
+du quorum et à la rédaction du procès-verbal qui est porté sur un registre coté et paraphé […]
+tenu au siège du groupement ».
+
+41. Mme X a donc manqué aux obligations de réunir l’assemblée générale et de lui présenter
+pour approbation les comptes selon les formes et procédures prescrites par les textes cités
+plus haut. Elle a ainsi engagé sa responsabilité à quatre reprises dans la commission de
+l’infraction définie par le 1° de l’article L. 131-13 du CJF.
+
+Sur la souscription d’un emprunt en 2021
+
+Sur le droit applicable à la souscription d’un emprunt par le GCS
+
+42. Sur le fondement du quatrième alinéa de l’article L. 6133-4 du CSP, cité ci-dessus, et du
+17° du I de l’article R. 6133-1 du CSP, le I de l’article R. 6133-26 du même code dispose
+notamment que l’assemblée générale du GCS est compétente « pour régler les affaires
+intéressant le groupement » et « délibère notamment sur : […] 24° Les conditions dans
+lesquelles elle délègue certaines de ses compétences au comité restreint ou à l'administrateur
+[…] ».
+
+43. L’article R. 6133-27 du CSP précise que « Si la convention constitutive le prévoit,
+l'assemblée générale peut élire en son sein un comité restreint à qui elle délègue, pour une
+durée déterminée renouvelable, certaines de ses compétences parmi celles mentionnées aux
+2°, 8°, 9°, 10°, 15°, 16°, 17°, 19°, 20° et 21°. / Dans les matières autres que celles mentionnées
+au présent article, l'assemblée générale peut donner délégation à l'administrateur ou au comité
+restreint ».
+
+44. Selon le premier alinéa de l’article 14 de la convention constitutive du GCS, « L’assemblée
+générale délibère sur les questions relevant de sa compétence selon les termes de et dans
+les conditions de la présente convention […] ». Selon le vingtième alinéa du même article
+« dans les autres matières, l’assemblée générale peut donner délégation à l’administrateur ».
+L’article 1.5.2. de la convention prévoit en outre, notamment, que l’administrateur du GCS
+« peut en outre recevoir délégation de l’assemblée générale conformément à l’article 14 des
+présentes ».
+
+45. Le deuxième alinéa de l’article 4 du règlement intérieur du GCS stipule par ailleurs que
+« au jour de son élection, l’assemblée générale précise les éventuelles délégations qu’elle
+confie à l’administrateur ». Selon le douzième alinéa du même article de ce règlement,
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                          9 / 12
+
+
+
+l’administrateur « conclut les contrats et conventions dans le respect des compétences de
+l’assemblée générale ».
+
+46. L’article 1.5.2. de la convention constitutive attribue enfin à l’administrateur la charge de la
+« gestion courante du groupement ».
+
+47. Il ressort de ces dispositions et stipulations, ainsi que de celles citées plus haut, que
+l’administratrice du GCS Logistique de l’Orne, ordonnatrice de ses dépenses et représentante
+dans tous ses actes de la vie civile, ne peut conclure un contrat de prêt qu’après délibération
+expresse de l’assemblée générale en ce sens ou dans le cadre d’une délégation de
+compétence expresse de celle-ci.
+
+Sur les faits
+
+48. Par contrat du 4 juin 2021, signé de Mme X, son administratrice, le GCS Logistique de
+l’Orne a souscrit un emprunt à taux fixe de 500 000 €, amorti sur cinq ans, pour financer, selon
+l’objet prévu au contrat, des travaux d’extension. Il en a résulté pour le GCS, entre 2021 et
+2026, une charge financière d’intérêts et de frais bancaires de plus de 22 100 €.
+
+49. Le contrat, qui stipule que l’emprunteur est « représenté par son représentant légal ou par
+toute personne dûment habilitée à cet effet », comprend une annexe intitulée « modèle de
+délibération d’emprunt », qui comporte trois paragraphes dactylographiés, rédigés ainsi : « Le
+(la)…………. (désignation de l’organe délibérant), légalement convoqué(e), s’est assemblé(e)
+au lieu ordinaire de ses séances » ; « le quorum étant atteint, le (la)……. (désignation de
+l’organe délibérant), peut délibérer » et « le (la)……… (désignation de l’organe délibérant)
+après avoir pris connaissance de l’offre de financement et des conditions générales (…), et
+après en avoir délibéré ». Les espaces libres de ce modèle, prévus pour renseigner le nom de
+l’organe délibérant de la personne morale souscriptrice de l’emprunt, ont été renseignés
+manuscritement par Mme X en indiquant « administratrice ». Ce modèle annexé
+au contrat comprend en outre, également renseignée à la main par Mme X, la
+mention d’une réunion de l’organe délibérant du GCS le 21 mai 2021, à 14 heures. Il porte
+enfin la mention finale « pour copie certifiée conforme à l’original », suivie de la signature de
+Mme X, administratrice du GCS.
+
+50. À l’appui de ce contrat, Mme X a produit, lors du contrôle de la chambre
+régionale des comptes Normandie, un extrait du registre des délibérations de l’assemblée
+générale relatif à une « séance du 21 mai 2021 », portant le numéro d’ordre 4/2020 et ayant
+pour objet la « validation par l’administratrice d’un emprunt de 500 000 € ». Cet extrait, qui
+dispose que « après en avoir délibéré, l’administratrice émet un avis favorable à l’unanimité et
+/ adopte et vote la validation du prêt de 500 000 € », comporte une mention finale indiquant
+« pour extrait conforme », suivie de la signature de Mme X.
+
+Sur la qualification juridique et l’imputation de la responsabilité
+
+51. Il résulte de l’instruction qu’aucune séance de l’assemblée générale du GCS ne s’est tenue
+en mai 2021 et que l’approbation d’un emprunt ne figurait ni à l’ordre du jour de la seule séance
+tenue en 2021, après la souscription de l’emprunt, ni dans l’état prévisionnel des recettes et
+des dépenses du GCS de l’année 2021, approuvé fin 2020. Mme X n’a par
+ailleurs reçu, depuis son élection, aucune délégation de compétence de la part de l’assemblée
+générale. Mme X a confirmé lors de l’instruction ces deux constats.
+
+52. En outre, un emprunt de 500 000 €, souscrit pour une durée de cinq ans, ne constituait
+pas, pour un GCS bénéficiant d’environ quatre millions d’euros de recettes d’exploitation
+annuelle, un acte de gestion courante, mais un acte de disposition relevant donc de la
+compétence de principe de l’assemblée générale, et non de l’administratrice.
+
+
+                13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                      10 / 12
+
+
+
+53. Mme X, qui a ainsi engagé une dépense du GCS Logistique de l’Orne sans
+en avoir le pouvoir, et sans avoir reçu délégation à cet effet, est en conséquence responsable
+de l’infraction prévue au 3° de l’article L. 131-13 du CJF.
+
+Sur les circonstances
+
+Sur les circonstances aggravantes de responsabilité
+
+54. Les faits reprochés à Mme X résultent de carences graves et répétées dans
+le fonctionnement institutionnel du groupement dont elle avait la responsabilité. Les règles
+essentielles de gouvernance et de fonctionnement de l’assemblée générale des membres du
+GCS n’ont pas été respectées. En outre, et sans qu’il soit besoin de se prononcer sur les
+conséquences de ce comportement sur la régularité d’autres actes que ceux visés par la
+décision de renvoi, Mme X s’est, à plusieurs reprises, substituée à l’organe
+délibérant dans l’exercice des compétences qui lui étaient dévolues.
+
+55. Tant pour l’approbation des comptes 2020 à 2023 que pour l’approbation du contrat de
+prêt de 2021, Mme X a établi, jusqu’en 2024, des délibérations fictives, contenant
+des informations qu’elle savait erronées, notamment quant à l’existence même de séances de
+l’assemblée générale, en réalité non tenues, délibérations qu’elle a parfois modifiées par la
+suite. Elle a sciemment indiqué dans le modèle de délibération d’emprunt fourni par la banque
+qu’elle se considérait elle-même comme l’organe délibérant du GCS. Enfin l’emprunt souscrit
+irrégulièrement n’avait pas pour but, contrairement à l’objet mentionné au contrat de prêt par
+ses soins, de financer des travaux d’extension, mais des difficultés de trésorerie dues au
+défaut de recouvrement des factures de prestations de certains établissements. Elle a usé de
+ces faux documents à l’occasion du contrôle des comptes et de la gestion de la chambre
+régionale des comptes Normandie afin de justifier la production régulière des comptes et
+l’engagement des dépenses.
+
+56. Le caractère délibéré et réitéré des conditions de réalisation des infractions, portant sur
+des règles substantielles de fonctionnement du GCS, et le caractère fictif des écritures
+publiques qu’elle a établies, constituent des circonstances particulièrement aggravantes de la
+responsabilité de Mme X.
+
+57. Constitue également une circonstance aggravante le fait qu’elle exerçait depuis plusieurs
+années la fonction de directrice adjointe d’hôpital, en charge notamment de fonctions dans
+lesquelles l’application des règles de compétence d’une personne morale de droit public était
+courante.
+
+Sur les circonstances atténuantes de responsabilité
+
+58. Le manque de moyens ne saurait constituer une circonstance atténuante pour
+Mme X qui disposait d’une secrétaire administrative et comptable entièrement
+dédiée au GCS. De ce fait, le peu de temps dont elle disposait pour exercer en adjonction de
+service ses responsabilités d’administratrice du GCS Logistique de l’Orne ne saurait être
+retenu.
+
+59. Mme X ne peut alléguer non plus, au regard de sa formation juridique, de son
+expérience professionnelle et de son niveau de responsabilité, d’un manque d’information, de
+simples erreurs, d’une pratique devenue habituelle après la crise sanitaire de validation par
+procuration, ou d’un usage de l’approbation implicite des comptes financiers lors de l’examen
+des états prévisionnels des recettes et des dépenses.
+
+60. En revanche, constitue pour Mme X une circonstance atténuante le fait que
+les membres du GCS ont été particulièrement peu diligents à assumer leurs fonctions, à
+permettre la tenue régulière d’une assemblée générale annuelle d’approbation des comptes
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                       11 / 12
+
+
+
+et à s’acquitter dans les temps de leurs obligations financières, ce qui a contribué aux
+difficultés de trésorerie qui ont motivé la souscription de l’emprunt litigieux.
+
+Sur l’amende
+
+61. Mme X s’étant rendue responsable de cinq infractions dont les sanctions sont
+identiques, le montant de l’amende prononcée ne peut excéder, en application du premier
+alinéa de l’article L. 131-19 du CJF, celui de l’amende encourue au titre de l’infraction passible
+de la sanction la plus élevée. Ces infractions ayant toujours été passibles de la même amende,
+le plafond à retenir à ce titre est donc le même pour les cinq infractions.
+
+62. En outre, le principe de rétroactivité des seules dispositions plus douces de la loi
+répressive, rappelé au paragraphe 8, vaut également pour la détermination du plafond de
+l’amende. Celui-ci était prévu, jusqu’au 31 décembre 2022, par l’article L. 313-1 du CJF. Entre
+le 1er janvier 2023 et le 20 février 2026, le plafond était fixé par le deuxième alinéa de l’article
+L. 131-16 du même code, dans sa rédaction résultant de l’ordonnance du 23 mars 2022 visée
+ci-dessus, puis, à compter du 21 février 2026, dans sa rédaction résultant de l’article 172 de
+la loi du 19 février 2026 visée ci-dessus.
+
+63. Pour déterminer le texte applicable, il y a lieu de retenir celui qui prévoit le plafond le moins
+élevé des trois montants résultant des dispositions rappelées au paragraphe précédent, soit,
+en l’espèce, celui fixé par le deuxième alinéa de l’article L. 131-16 du CJF dans sa rédaction
+résultant de l’ordonnance du 23 mars 2022. Celui-ci correspondait à « un mois de
+rémunération annuelle de la personne faisant l'objet de la sanction à la date de l'infraction ».
+
+64. Les infractions ayant été commises entre 2021 et 2024, la rémunération annuelle
+conduisant au plafond le plus favorable a été retenue.
+
+65. Il sera fait une juste appréciation de la gravité des faits, de leur caractère répété pour
+certains, et des circonstances de l’espèce en infligeant à Mme X une amende de
+6 000 €.
+
+Sur la publication de l’arrêt
+
+66. Compte tenu de ce qui précède et des circonstances de l’espèce, il y a lieu de publier le
+présent arrêt au Journal officiel de la République française, en application de l’article
+L. 142-1-11 du CJF.
+
+
+Par ces motifs,
+
+DÉCIDE :
+
+Article 1er. – Mme X est condamnée à une amende de six mille euros (6 000 €).
+
+Article 2. – Le présent arrêt sera publié au Journal officiel de la République française.
+
+
+Fait et jugé par Mme Agnès KARBOUCH, conseillère présidente, présidente de section,
+présidente    de  la    formation ; Mme  Maïa    WIRGIN,      conseillère  maître ;
+Mme Emmanuelle BOREL, conseillère présidente ; Mme Lauriane MERLET, première
+conseillère et MM. Nicolas-Raphaël FOUQUE et Louis-Damien FRUCHAUD, premiers
+conseillers.
+
+
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1311                                                                      12 / 12
+
+
+
+
+En présence de Mme Marine MACÉ, greffière de séance.
+
+
+En conséquence, la République française mande et ordonne à tous commissaires de justice,
+sur ce requis, de mettre ledit arrêt à exécution, aux procureurs généraux et aux procureurs
+de la République près les tribunaux judiciaires d’y tenir la main, à tous commandants
+et officiers de la force publique de prêter main-forte lorsqu’ils en seront légalement requis.
+
+
+En foi de quoi, le présent arrêt a été signé par
+
+
+
+
+ Marine MACÉ                                       Agnès KARBOUCH
+
+
+
+En application des articles R. 142-4-1 à R. 142-4-5 du code des juridictions financières, les
+arrêts prononcés par la Cour des comptes peuvent être frappés d’appel devant la Cour d’appel
+financière dans le délai de deux mois à compter de la notification.
+Pour les personnes domiciliées en Guadeloupe, en Guyane, à la Martinique, à La Réunion, à
+Saint-Barthélemy, à Saint-Martin, à Mayotte, à Saint-Pierre-et-Miquelon, en Polynésie
+française, dans les îles Wallis et Futuna et en Nouvelle-Calédonie, ce délai est augmenté d’un
+mois.
+Pour les personnes domiciliées à l’étranger, le délai d’appel est augmenté de deux mois.
+La révision d’un arrêt peut être demandée après expiration des délais d’appel, et ce dans les
+conditions prévues aux articles R. 142-4-6 et R. 142-4-7 du même code.
+
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+
