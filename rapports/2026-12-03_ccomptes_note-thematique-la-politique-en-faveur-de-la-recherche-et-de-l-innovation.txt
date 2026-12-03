@@ -1,0 +1,2456 @@
+TITRE: Note thématique - La politique en faveur de la recherche et de l’innovation
+PAGE: https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-en-faveur-de-la-recherche-et-de-linnovation
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/20261202-note-thematique-Politique-en-faveur-de-recherche-et-innovation.pdf
+
+        ENTITÉS ET POLITIQUES PUBLIQUES
+
+
+
+
+               LA POLITIQUE
+EN FAVEUR DE LA RECHERCHE
+       ET DE L’INNOVATION :
+       SIMPLIFIER L’ORGANISATION,
+       MOBILISER TOUS LES LEVIERS
+                     D’EFFICACITÉ
+
+
+
+
+            LES ENJEUX STRUCTURELS
+                    POUR LA FRANCE
+                          DÉCEMBRE 2026
+                                                           COUR DES COMPTES 3
+
+
+
+
+                                         SOMMAIRE
+
+
+ 7   AVERTISSEMENT
+
+ 9   SYNTHÈSE
+
+13   INTRODUCTION
+
+15	1 - ANALYSER AVEC LUCIDITÉ LE DÉCROCHAGE
+         DE LA FRANCE EN MATIÈRE DE RECHERCHE
+         ET D’INNOVATION
+
+15		      A - La dégradation des résultats de la France
+               en matière de recherche et d’innovation
+
+17		      B - La faiblesse de la R&D des entreprises
+
+18		      C - La complexité du paysage de la recherche 		
+               publique et l’emploi sous-optimal des ressources
+
+20		      D - Face à une situation pourtant connue
+              et expertisée, des réformes restées en-deçà
+              des enjeux
+
+22	2 - ADOPTER UNE STRATÉGIE NATIONALE
+         AVEC DES PRIORITÉS CIBLÉES ET UN PILOTAGE
+         DE LONG TERME
+
+22		      A - Renforcer le lien entre recherche et innovation,
+               au service de la croissance, de la compétitivité
+               et de la souveraineté
+
+23		      B - Concentrer les soutiens publics sur un nombre
+              restreint de priorités nationales clairement
+              hiérarchisées
+
+25		      C - Favoriser la recherche exploratoire et la prise
+              de risques
+
+26		      D - Affirmer une stratégie nationale en faveur de la
+               recherche et de l’innovation, pilotée dans la durée
+               et au plus haut niveau de l’État
+SOMMAIRE
+
+
+29	3 - UTILISER TOUTE LA PALETTE D’INSTRUMENTS
+         POSSIBLES EN FAVEUR DE LA R&D
+         DES ENTREPRISES
+
+30		      A - Redéfinir un cap stratégique industriel
+               dans la durée pour permettre aux entreprises
+               d’investir dans la R&D
+
+31		      B - Orienter les soutiens à la R&D vers les priorités
+              de la politique publique en faveur de la
+              recherche et de l’innovation et les start-ups
+
+32		      C - Valoriser la recherche duale, étendue,
+               au-delà du secteur de la défense, à l’ensemble
+               des technologies critiques pour la souveraineté
+
+33		      D - Développer des relations contractuelles
+              qui favorisent la recherche et l’innovation
+              des entreprises
+
+33		      E - Amplifier les partenariats entre la recherche
+               publique et les entreprises
+
+35   4 - RENFORCER LA COHÉRENCE ET LA COMPÉTITIVITÉ
+          DU SYSTÈME PUBLIC DE RECHERCHE-INNOVATION
+
+35		      A - Différencier les universités, afin de concentrer
+              les moyens et de renforcer leur visibilité
+              et leur ancrage territorial
+
+38		      B - Rendre plus efficace le pilotage
+               de la programmation, du financement
+               et de l’évaluation
+
+41		      C - Rééquilibrer et diversifier les modalités
+               de financement de la recherche publique
+                                                        COUR DES COMPTES 5
+
+
+
+
+43		     D - Unifier la gestion des personnels de recherche
+             et mieux valoriser leur travail à l’heure de l’IA
+
+46		     E - Alléger les contraintes pour passer
+              à une logique de gestion de projets
+              et d’évaluation systématique des résultats
+
+49   CONCLUSION
+
+51   GLOSSAIRE
+
+53   RÉFÉRENCES AUX TRAVAUX DE LA COUR DES COMPTES
+                                                                       COUR DES COMPTES 7
+
+
+
+
+                                     AVERTISSEMENT
+
+La présente note de synthèse sectorielle fait partie d’une série de
+travaux réalisés par la Cour des comptes conformément à sa mission
+constitutionnelle d’information des citoyens et aux dispositions du 5° de
+l’article R. 143-11 du code des juridictions financières.
+La vocation de ces notes est de présenter de façon didactique et concise les
+principales observations faites par la juridiction financière à l’occasion de
+travaux antérieurs et de les mettre en perspective à l’échelle d’un domaine
+de l’action publique. Cette contribution à une appréciation objective et
+éclairée des enjeux de politique publique dans plusieurs secteurs concernés
+par l’amélioration de l’action publique n’a naturellement pas vocation à
+l’exhaustivité. La Cour a cependant veillé à ce qu’elle couvre des domaines
+variés et structurants tout en s’appuyant sur des travaux approfondis et
+récents.
+Comme elle l’a fait par le passé, la Cour vise avec la publication de ces notes
+à nourrir le débat public qui précédera l’échéance présidentielle tout en
+veillant à laisser ouvertes les différentes voies de réformes envisageables.
+Ces notes, rendues publiques dans le courant de l’automne 2026, traitent de
+segments de l’action publique essentiels notamment pour l’équilibre et la
+soutenabilité de nos finances publiques, la compétitivité de notre économie,
+la cohésion nationale et l’équité sociale ou encore pour la préservation
+de notre avenir collectif (enseignement, recherche, familles, transition
+écologique, défense).
+La présente note a été préparée, puis délibérée le 8 juillet 2026, par la
+troisième chambre, présidée par M. Meddah, président de chambre, et
+composée de M. Mousson, Mme Fontaine, M. Montarnal, conseillère et
+conseillers maîtres, de M. Kruger, conseiller maître et M. Rousselot, conseiller
+maître honoraire, rapporteur à temps partiel, en tant que rapporteurs et,
+en tant que contre-rapporteur, M. Vallernaud, conseiller maître, président
+de section.
+Elle a ensuite été examinée, le 6 octobre, par le comité du rapport public et
+des programmes de la Cour des comptes, composé de Mme de Montchalin,
+Première présidente, M. Hayez, Rapporteur général, Mme Camby, M. Lejeune,
+Mme Thibault, MM. Cazé et Glimet, présidentes et présidents de chambre de
+la Cour, M. Allain, président par intérim de la 2ème chambre, Mme de Mazières,
+présidente par intérim de la 3ème chambre, MM. Albertini, Vught, Roux,
+Mmes Daussin-Charpantier, Renet et Daam, présidentes et présidents de
+chambre régionale des comptes, et Mme Hamayon, Procureure générale,
+entendue en ses avis.
+Les publications de la Cour des comptes sont accessibles en ligne sur le site
+internet de la Cour et des chambres régionales et territoriales des comptes :
+www.ccomptes.fr.
+                                                                            COUR DES COMPTES 9
+
+
+
+
+                                                        SYNTHÈSE
+La France possède les atouts d’une grande nation scientifique : des chercheurs de
+rang mondial, des infrastructures reconnues et des innovations technologiques
+de pointe. Ce patrimoine, bien réel, ne doit pas masquer la gravité d’une situation
+que tous les indicateurs confirment : le recul relatif de la recherche et de
+l’innovation françaises est avéré et engagé dans une dynamique de long terme.
+Face à ce constat, trois scénarios se dessinent : la poursuite du statu quo, qui
+risque d’accentuer ce déclin ; un réinvestissement massif sur fonds publics, peu
+envisageable au vu des contraintes budgétaires actuelles ; ou une transformation
+structurelle de la politique publique afin de retrouver la voie de l’excellence.
+Analyser avec lucidité le décrochage de la France en matière de recherche
+et d’innovation
+La France est passée du 6ème au 13ème rang mondial entre 2010 et 2022 en termes de
+part de publications scientifiques. Le Global Innovation Index la classe également au
+13ème rang en 2024, en recul par rapport à 2021. L’intensité de son effort de recherche
+stagne à 2,18 % du produit intérieur brut (PIB) depuis 1998, loin de l’objectif de 3 %
+fixé par la stratégie de Lisbonne, qu’onze pays de l’Organisation de coopération et de
+développement économiques (OCDE) ont déjà dépassé.
+La situation de notre pays se singularise par deux faiblesses majeures. La première
+tient à l’insuffisance de la recherche-développement (R&D) privée malgré les
+soutiens publics dont elle bénéficie. Avec une dépense des entreprises représentant
+1,44 % du PIB, la France se situe nettement en-deçà de ses principaux concurrents.
+La seconde concerne l’emploi perfectible des ressources publiques. Leur utilisation
+se caractérise en effet par une dispersion des financements, par des lourdeurs
+administratives et par des inefficiences ainsi que par un déséquilibre persistant entre
+les organismes nationaux de recherche (CNRS, INSERM, etc.) et les universités, qui sont
+les deux catégories principales d’opérateurs publics de recherche. À effort budgétaire
+comparable, le système français produit moins qu’il ne le pourrait.
+Adopter une stratégie nationale avec des priorités ciblées et un pilotage
+de long terme
+Il est par conséquent urgent de renforcer le lien entre la recherche et l’innovation, au
+service de la croissance de l’économie, de la compétitivité des entreprises, mais aussi
+de la souveraineté de la France. La définition d’une politique publique de recherche et
+d’innovation, portée au plus haut niveau de l’État, est indispensable. Malgré l’existence
+d’une loi de programmation de la recherche, l’absence d’une stratégie nationale
+inspirant dans la durée l’ensemble des parties prenantes constitue un handicap majeur.
+Une telle stratégie devrait se concentrer sur un nombre limité de priorités assorties
+d’engagements financiers pluriannuels. Elle devrait aussi s’accompagner d’un soutien
+renforcé à la recherche exploratoire et de rupture, dont la part dans les financements
+devrait être portée à 25 % au moins, contre 10 à 15 % actuellement.
+10 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+         Utiliser toute la palette d’instruments possibles en faveur de la R&D
+         des entreprises
+         Il n’existe pas aujourd’hui de politique cohérente en faveur du développement
+         de la R&D des entreprises, alors que celle-ci constitue les deux-tiers de l’effort
+         de recherche national et que son niveau demeure inférieur à celui des pays
+         comparables. Son développement devrait constituer une priorité de la politique
+         publique de recherche et d’innovation, mobilisant l’ensemble des instruments
+         disponibles. La fixation d’un cap stratégique industriel stable et lisible dans la
+         durée est la condition première pour que les entreprises investissent en recherche-
+         développement. Les mécanismes incitatifs existants, au premier rang desquels
+         le crédit d’impôt recherche (CIR), doivent être mieux orientés et leur efficacité
+         renforcée. La valorisation de la recherche duale, étendue, au-delà du secteur de
+         la défense, à l’ensemble des technologies critiques pour la souveraineté, devrait
+         constituer une autre priorité des prochaines années. Des relations contractuelles
+         d’une nature nouvelle entre acteurs publics et privés, favorisant l’innovation et le
+         partage des risques, pourraient accroître le volume et la qualité de la recherche des
+         entreprises ainsi que son impact sur l’économie. Enfin, il est nécessaire d’amplifier
+         les partenariats entre la recherche publique et les entreprises.
+         Renforcer la cohérence et la compétitivité du système public
+         de recherche-innovation
+         Une réflexion globale sur l’organisation et le fonctionnement du système public
+         de recherche-innovation s’impose, avec l’objectif d’en renforcer la cohérence et
+         l’impact au service de la compétitivité et de la souveraineté. Emprunter une telle
+         voie, qui a déjà été esquissée dans de précédents travaux, notamment de la Cour
+         des comptes, supposerait de s’appuyer dans un premier temps sur les personnes
+         et les entités les plus à même de porter avec succès de telles évolutions, avec le
+         soutien des collectivités locales et des entreprises, avant d’envisager, à plus long
+         terme, une extension à d’autres acteurs. Il ne devrait pas s’agir non plus d’organiser
+         un « jardin à la française », où toutes les entités, universités, grandes écoles et
+         organismes de recherche auraient vocation à s’inscrire dans un même schéma
+         d’organisation, au détriment de leur performance. Cinq leviers devraient être
+         activés dans cette perspective.
+         Le premier concerne la différenciation des universités selon leur intensité de
+         recherche et d’innovation, afin de permettre une concentration progressive des
+         financements sur les établissements dotés de la plus forte capacité de recherche et
+         de renforcer les liens avec les tissus économiques territoriaux.
+         Un deuxième levier d’action consiste, dans le prolongement de la réforme qui a
+         vu la mise en place des agences de programmes, à rendre plus cohérent et plus
+         efficace le pilotage de la programmation, du financement et de l’évaluation des
+                                                                          COUR DES COMPTES 11
+
+
+
+
+travaux de recherche, dans un effort de simplification et de plus grande fluidité
+entre la recherche et l’innovation.
+Un troisième levier de transformation porte sur les modalités de financement de
+la recherche publique, en faveur d’un nouvel équilibre entre crédits budgétaires
+et financements compétitifs et en diversifiant les sources de financement, afin
+d’éviter une trop grande dépendance des chercheurs et de leurs organismes de
+rattachement vis-à-vis des appels à projets et de favoriser les initiatives locales.
+Le quatrième levier concerne l’unification de la gestion des agents publics de la
+recherche, qu’ils soient chercheurs ou enseignants-chercheurs. Plusieurs scénarios
+sont envisageables en la matière, selon le degré de responsabilité des universités
+dans le portage et la gestion des chercheurs. La valorisation accrue de leur travail est
+également une priorité, notamment à l’heure de l’intelligence artificielle, qui devient
+une infrastructure fondamentale de production des connaissances scientifiques dans
+certains domaines.
+Un cinquième et dernier levier d’action porte sur l’allègement des contraintes
+(« choc de simplification »), déjà préconisé par la Cour dans ses publications, et le
+renforcement de la logique de gestion de projets et d’évaluation systématique des
+résultats.
+        Chiffres clés :
+
+
+             • Dépense intérieure de recherche et développement (2023, dernière année
+                disponible dans les statistiques) : 62 Md€, dont 66 % (41 Md€)
+                pour la dépense des entreprises (DIRDE) et 34 % (21 Md€) pour la
+                dépense des administrations (DIRDA).
+
+             • Coût du crédit d’impôt recherche (CIR) : 8 Md€ (2025). Cet effort public,
+                sous la forme d’une dépense fiscale, n’est comptabilisé ni dans la DIRDA ni
+                en réduction de la DIRDE.
+
+             • Intensité de recherche, en pourcentage du PIB (2023) : France (2,18 %),
+                moyenne UE (2,14 %), Royaume-Uni (2,67 %), Allemagne (3,13 %).
+
+             • Nombre de chercheurs (ETP, 2023) : 356 000, dont 222 000 (62 %)
+                dans les entreprises et 134 000 (38 %) dans les administrations.
+                Personnels de soutien à la recherche (ETP, 2023) : 157
+                                                                 000, dont
+                89 000 (57 %) dans les entreprises et 68 000 (43 %) dans les
+                administrations.
+
+             • La part de la France dans le total des publications de recherche est passée
+                du 6ème rang en 2010 au 13ème rang en 2022.
+
+
+
+LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+SIMPLIFIER L’ORGANISATION ET MOBILISER TOUS LES LEVIERS D’EFFICACITÉ
+
+                                                                                        ENTREPRISE
+
+
+                  STRATÉGIE                           Utiliser toute la palette
+                                                      d’instruments possibles
+                                                         en faveur de la R&D
+                                                           des entreprises
+
+
+
+            Adopter une stratégie
+     nationale avec des priorités ciblées
+        et un pilotage de long terme
+
+
+
+
+                                                    Renforcer la cohérence et la
+                                                  compétitivité du système public
+                                                     de recherche-innovation
+
+ Source : Cour des comptes
+                                                                           COUR DES COMPTES 13
+
+
+
+
+                                                 INTRODUCTION
+L’effort national de recherche et de développement (R&D) repose à la fois sur le
+secteur public et le secteur privé. En 2023, dernière année disponible dans les
+statistiques, la France a consacré 62 Md€ de dépenses à son effort de recherche,
+représentant 2,18 % de son PIB. La recherche publique représentait 34 % (21 Md€) de
+ce montant, et celle des entreprises 66 % (41 Md€). Le crédit d’impôt recherche (CIR),
+qui représente 8 Md€ en 20251, s’ajoute à l’effort public en faveur de la recherche. La
+France comptait 356 000 chercheurs en 2023, dont 62 % dans les entreprises.
+La France se place historiquement parmi les grandes nations scientifiques. Les
+grands prix attribués à ses chercheurs — prix Nobel, Abel, Turing ou médaille
+Fields — en témoignent. Elle dispose d’infrastructures de recherche à forte visibilité
+internationale dans plusieurs disciplines. Le transfert des connaissances vers
+l’innovation, par les start-ups ou par le partenariat, connaît aussi des succès notables.
+Ce tableau, satisfaisant en première apparence, ne doit pas masquer les fragilités
+de la recherche française dans son ensemble. Celles-ci se matérialisent par la
+stagnation de ses résultats ou, pire encore, par un début de déclin qui, s’il n’est
+pas enrayé, peut devenir irréversible. Les difficultés, identifiées depuis longtemps,
+qui affectent la performance de la recherche et de l’innovation proviennent
+d’un système de contraintes politiques, économiques, sociales, financières,
+budgétaires, matérielles, institutionnelles ou organisationnelles, qui l’environnent
+et la déterminent. Pour l’essentiel, ces conditions relèvent de la responsabilité des
+pouvoirs publics.
+Il est apparu nécessaire à la Cour, en s’appuyant sur ses nombreux travaux récents
+qui portent, à différents titres, sur les enjeux de recherche et d’innovation, de se
+saisir du problème posé et d’ouvrir des perspectives d’avenir qui pourraient nourrir
+un débat désormais indispensable. La Cour appelle ainsi à :
+   • analyser avec lucidité le décrochage de la France en matière de recherche et
+     d’innovation (partie 1) ;
+   • adopter une stratégie nationale avec des priorités ciblées et un pilotage de
+     long terme (partie 2) ;
+   • utiliser toute la palette d’instruments possibles en faveur de la R&D des
+     entreprises (partie 3) ;
+   • renforcer la cohérence et la compétitivité du système public de recherche-
+     innovation (partie 4).
+
+
+
+
+1. Source: rapport annuel de performance 2025.
+                                                                                     COUR DES COMPTES 15
+
+
+
+
+1 - ANALYSER AVEC LUCIDITÉ LE DÉCROCHAGE DE LA FRANCE
+EN MATIÈRE DE RECHERCHE ET D’INNOVATION
+
+Tous les indicateurs disponibles révèlent un        progression de pays comme la Chine et l’Inde.
+recul de la performance française en matière        Cette explication ne doit toutefois pas occulter
+de recherche et d’innovation. Analyser avec         le fait que certains pays progressent, ce qui
+lucidité les causes de ce décrochage est un         n’est pas le cas de la France. Dans toutes les
+préalable indispensable à toute réflexion sur la    études consultées, elle se voit dépassée par
+politique publique en faveur de la recherche et     l’Italie, l’Espagne ou le Canada. Lorsqu’on
+de l’innovation.                                    établit une corrélation avec le nombre de
+                                                    chercheurs, des pays comme le Danemark, les
+A - La dégradation des résultats                    Pays-Bas, la Suisse ou l’Australie obtiennent des
+de la France en matière de recherche                résultats bien meilleurs que la France. D’autres
+et d’innovation                                     pays, comme le Royaume-Uni, conservent leur
+                                                    place dans le haut de tous les classements.
+La France, septième puissance économique
+mondiale, n’est plus à son rang en matière          Dans le domaine de l’innovation, le Global
+de recherche et d’innovation. La stagnation,        Innovation Index place la France à la 13ème place en
+sinon le déclin dans certains domaines sont         2024, en recul par rapport à 2021 (11ème), derrière,
+largement documentés. La base OST-HCERES            notamment, la Suisse, la Suède, la Finlande,
+(Web of Science – Clarivate) constate entre         les Pays-Bas, le Royaume-Uni et le Danemark.
+2019 et 2022 une réduction, en termes absolus,
+                                                    En volume de dépenses, la France, avec 62 Md€
+du nombre de publications françaises de 2,1 %
+                                                    en 2023, se situe loin derrière les principales
+et une diminution, en termes relatifs, de la part
+                                                    p u i s s a n ce s d e re c h e rc h e — Ét at s - U n i s
+mondiale de ces publications, passée de 2,6 % à
+                                                    (823 Md€), Chine (780 Md€), Japon (194 Md€)
+2,2 %. Une récente étude de l’Observatoire des
+                                                    ou Corée du Sud (134 Md€). Afin de faciliter
+sciences et technologies montre que dans le
+                                                    les comparaisons, l’indicateur le plus utilisé est
+classement des pays produisant le plus grand
+                                                    le ratio de la dépense en faveur de la R&D en
+nombre de publications, la France est passée
+                                                    pourcentage du PIB. Cet indicateur d’intensité
+du 6ème rang en 2010 au 13ème rang en 2022.
+                                                    de la R&D ajustée à la taille de l’économie
+Ce phénomène touche également d’autres              montre que la France recule comparativement
+pays et s’explique en partie par la fulgurante      à d’autres pays.
+16 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+                        Graphique n° 1 : évolution sur la période 1998-2023 de l’intensité
+                                     de l’effort de recherche (en % du PIB)
+
+
+           5
+
+          4,5
+
+           4
+
+          3,5
+
+           3
+
+          2,5
+
+           2
+
+          1,5
+
+           1
+
+          0,5
+                1998   1999   2000   2001   2002   2003   2004   2005   2006   2007   2008   2009   2010   2011   2012   2013   2014   2015   2016   2017   2018   2019   2020   2021   2022   2023
+
+                                              Japon                                   Corée                   Chine                            États-Unis
+                                              Royaume-Uni                             France                  Allemagne                        Moyenne UE
+
+
+          Source : Banque mondiale, Indicateurs de développement, 2026
+          Note de lecture : le saut du Royaume-Uni entre 2013 et 2014 est dû à un changement statistique.
+
+
+
+Depuis 2013, ce ratio évolue à la baisse, alors                                                             défavorable, la dépense en R&D par habitant
+qu’il progresse dans des pays comparables. À                                                                place la France en 12ème position européenne, en
+cela s’ajoute l’objectif de la stratégie de Lisbonne                                                        dessous de la moyenne de l’Union européenne
+qui fixe comme seuil optimum un ratio de 3 %.                                                               (UE). Pourtant, la France ne manque pas de
+La France, avec un ratio de 2,18 %, se situe                                                                chercheurs : elle dispose de 12 chercheurs pour
+nettement en-deçà de ce seuil qu’onze pays                                                                  mille emplois, ce qui la positionne au 6ème rang
+de l’OCDE ont dépassé (Israël, Corée du Sud,                                                                mondial. Le nombre de départs en retraite,
+Suède, États-Unis, Japon, Belgique, Autriche,                                                               qui fait l’objet d’études périodiques de la part
+Allemagne, Finlande, Suisse, Danemark) ou                                                                   du ministère, devrait augmenter entre 2022
+dont plusieurs pays se sont rapprochés                                                                      et 2027 de + 28 à + 34 % selon l’organisme
+(notamment le Royaume-Uni). L’effort de la                                                                  national de recherche (ONR) employeur,
+recherche européenne reste en-deçà de celui                                                                 pour les chercheurs, et de + 39 % (+ 78% à
+des principales économies concurrentes, États-                                                              l’horizon 2035) pour les enseignants-chercheurs
+Unis et Chine notamment, en dépit d’ambitieux                                                               affectés dans les universités. Rapportée aux
+programmes de recherche2. Dans ce contexte                                                                  estimations démographiques de la population
+
+
+
+2. Cour des comptes, La mobilisation des fonds européens en matière de recherche : les programmes Horizon 2020 et
+Horizon Europe - Un effort à accentuer, communication à la commission des finances de l’Assemblée nationale, janvier 2025.
+                                                                                       COUR DES COMPTES 17
+
+
+
+
+étudiante, cette hausse des départs devrait                 DIRDE atteint 41 Md€, soit 1,44 % du PIB, en
+toucher en particulier les sciences et les sciences         légère diminution.
+économiques. Il est indispensable que les
+                                                            Le ratio de la dépense publique se situe au
+données prospectives et leurs conséquences
+                                                            niveau de certains pays du haut de classement,
+pour les dix années à venir soient complétées,
+                                                            comme la Norvège, les Pays-Bas, le Japon et
+diffusées et exploitées.
+                                                            les États-Unis. Ce n’est donc pas le facteur
+                                                            discriminant expliquant la place moyenne de
+B - La faiblesse de la R&D                                  la France, et son augmentation de quelques
+des entreprises                                             dixièmes ne changerait pas sa situation globale.
+
+L’effort de recherche (mesuré par le ratio                  Tous les analystes s’accordent sur le fait que
+dépenses/PIB) se répartit entre, d’une part, la             les différences dans l’importance relative des
+dépense intérieure de recherche et dévelop-                 dépenses de R&D entre les pays s’expliquent
+pement des administrations (DIRDA) et,                      le plus souvent par les niveaux de dépenses
+d’autre part, la dépense intérieure de recherche            des entreprises. C’est l’effort de recherche
+et développement des entreprises (DIRDE).                   des entreprises en France qui affiche le retard
+En 2023, la DIRDA est de 21 Md€ soit 0,74 %                 le plus important par rapport à l’objectif de
+du PIB, son plus bas niveau depuis 1980. La                 Lisbonne.
+
+
+                          Graphique n° 2 : dépense intérieure de recherche
+                                  en pourcentage du PIB en 2024
+
+               7%
+               6%
+               5%
+               4%
+               3%
+               2%
+               1%
+               0%
+                           Is
+                        du ël ra
+                              Su
+                    Ét    Ja d
+                          Su n
+                       at ède  po
+                          s-
+                      Be ni
+                          lg s
+                      Au que  U
+                              i
+                      le ntr
+                      Fi ich
+                    Al lan       dee
+                M Da sse m
+                        Su ne
+                            iag
+                  e
+                 oy ne *
+                   en m
+                     ne ark
+                 ré       O
+                        Is E
+                     Pa nd la
+                         ys eCD
+                             -B
+               Co M Fr as
+                    oy an
+                       en ce
+                      N UEne
+                         or  v
+                       Es ège
+                          pa    gn
+                            Ita elie
+
+                                                DIRDA            DIRDE
+
+
+               Source : OCDE, 2026. (*) Suisse : données 2023.
+
+
+
+Les raisons de cette situation sont connues :               domaines qui font moins appel à la R&D,
+trop faible part de l’industrie en France (11 %             présence insuffisante des petites et moyennes
+du PIB, contre 22 % en moyenne au sein de                   entreprises (PME) et des entreprises de taille
+l’OCDE), sectorisation industrielle dans des                intermédiaire (ETI) dans les secteurs qui
+18 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+nécessitent de la R&D, enfin, niveau médiocre                   n’ont pas permis aux entreprises françaises
+du capital-risque et des fonds d’investissement                 de suivre le rythme de croissance de R&D de
+dans la technologie de rupture (Deeptech).                      leurs principaux concurrents mondiaux. Depuis
+La corrélation entre le niveau de dépenses                      vingt ans, le poids des groupes français a baissé
+de R&D des entreprises technologiques                           d’un tiers dans le classement mondial des plus
+et biotechnologiques et les coûts de                            grands investisseurs en R&D. Il est toutefois
+restructuration de ces entreprises a aussi été                  notable que, sur les technologies de rupture,
+mise en évidence : la Suisse, le Danemark, les                  quelques entreprises ont constitué la part
+États-Unis et la Suède figurent parmi les pays                  essentielle du financement privé dans la R&D.
+où le premier paramètre est le plus élevé et
+le second le plus faible ; la France, l’Italie et               C - La complexité du paysage
+l’Espagne se situent à l’autre bout du spectre.                 de la recherche publique et l’emploi
+En dépit des efforts consentis — création des                   sous-optimal des ressources
+instituts Carnot, des instituts de recherche                    Les moyens consacrés à la R&D publique ne
+technologique (IRT), des sociétés d’accélération                maximisent ni la production scientifique ni
+du transfert de technologies (SATT), double-                    l’impac t socio - économique. Cet emploi
+ment du CIR pour les collaborations avec les                    peu efficace des ressources s’explique par
+laboratoires publics, stratégies nationales                     de nombreuses frictions institutionnelles ou
+d’accélération de France 2030, etc. —, la                       organisationnelles. La multiplicité des guichets
+recherche partenariale peine à agir tout au long                — Agence nationale de la recherche (ANR),
+du continuum de la recherche-innovation3. Si                    programmes d’investissements d’avenir (PIA)
+certains organismes comme le Commissariat à                     puis dispositif France 2030, organismes de
+l’énergie atomique et aux énergies alternatives                 recherche, régions, UE, budgets ministériels
+(CEA) sont organisés en ce sens, la recherche                   divers, collectivités territoriales — entraîne
+partenariale éprouve une difficulté générale                    des redondances, une dispersion des crédits
+à franchir toutes les étapes de la maturité                     et un manque de lisibilité stratégique. Le
+technologique.                                                  saupoudrage budgétaire induit une faible
+La difficulté à passer de la recherche fonda-                   différenciation entre les équipes de chercheurs
+mentale à la mise sur le marché de produits                     et se traduit, pour nombre d’entre elles, par
+innovants est exacerbée par la faiblesse du                     l’impossibilité d’atteindre une taille critique4.
+soutien à la croissance des jeunes pousses.                     La complexité des processus d’appels à projets
+Le risque encouru est de provoquer une                          et de reporting se double d’une rigidité des
+délocalisation progressive de la R&D des                        dépenses. Le détournement du temps de travail
+entreprises françaises. Il en est de même du                    consacré à la recherche est partout dénoncé5.
+CIR, auxquels sont consacrés d’importantes                      L’instabilité des financements, trop nombreux
+ressources publiques (8 Md€ par an) mais dont                   pour être significatifs, entraîne une dépendance
+le déplafonnement et l’absence de ciblage                       aux projets de court et moyen terme.
+
+
+
+3. Cour des comptes, Les partenariats entre la recherche publique et les entreprises – Mieux diriger les soutiens publics,
+favoriser l’engagement des chercheurs, rapport public thématique, juillet 2026.
+4. Sur la dispersion des crédits comme source d’inefficience, voir par exemple Cour des comptes, Le financement
+de la recherche publique dans la lutte contre la pandémie de covid19, audit flash, juillet 2021.
+5. Cour des comptes, Le Centre national de la recherche scientifique, observations définitives, mars 2025.
+                                                                                                     COUR DES COMPTES 19
+
+
+
+
+Dans ce contexte, la multiplicité des acteurs                       pour lesquels ses chercheurs ne candidatent
+publics accroît les coûts de coordination,                          pas assez, comparativement par exemple à
+durcit les organisations en silo et empêche                         l’Allemagne ou aux Pays-Bas, alors même que
+une gestion unifiée. La complexité du système                       leur taux de succès est l’un des plus élevés
+français de la recherche publique tend à                            d’Europe (23 % entre 2021 et 2025). Il s’agit
+porter préjudice au travail des chercheurs                          d’un constat déjà ancien et réitéré de la Cour6.
+et des enseignants-chercheurs. À effor t                            La France n’a pas trouvé le bon équilibre
+budgétaire donné, le système produit moins de                       entre organismes de recherche et universités
+résultats qu’il ne pourrait en fournir dans une                     dans l’ensemble des disciplines, y compris
+configuration plus efficiente. Ainsi, le coût lié au                les sciences humaines et sociales. Le schéma
+temps perdu par les chercheurs sur des tâches                       suivant, nécessairement simplifié, illustre
+administratives qui pourraient être évitées,                        la désorientation dans laquelle se trouvent
+complexe à évaluer avec précision, pourrait                         aujourd’hui les chercheurs et enseignants-
+s’élever à plusieurs milliards d’euros.                             chercheurs, notamment lorsqu’ils sont placés
+Ce tour d’horizon serait incomplet sans une                         au sein d’unités mixtes de recherche (UMR). Un
+mention des financements européens pour                             système dans lequel la fixation des priorités,
+lesquels la recherche française ne capte pas                        l’emploi des chercheurs, le financement et
+de ressources à la hauteur de ce que la France                      l’évaluation sont dissociés ne peut être
+apporte à ce budget (11,3 % contre 17,2 %) et                       vertueux.
+
+           Schéma n° 1 : complexité de l’organisation de la recherche publique française
+
+
+       État : PR, PM, MESR, SGPI, autres                                        ANR et autres agences
+                                         ONR 1, 2, 3, etc.       Université                                    UE
+          ministères, Parlement, etc.                                             de financement
+
+                                                              voit ses
+                                                             priorités
+              HCERES                                         en partie
+        (unité de recherche)                                   fixées
+                                                                 par
+                                                                                                     ONR 1, 2, 3, etc.
+          ONR 1, 2, 3, etc.                                  Chercheur
+           (chercheur)                est évalué par    (unité de recherche)   est employé par
+
+                                                                                                        Université
+          Conseil national
+          des universités                                        est
+      (enseignant-chercheur)
+                                                              financé
+                                                                 par
+
+
+                                                                                   Autres: SGPI, fondations, hôpitaux,
+       ONR 1, 2, 3, etc.      Université          ANR                UE             entreprises, agences, ministères,
+                                                                                     collectivités territoriales, etc.
+
+
+      Source : Cour des comptes
+
+
+
+
+6. Cour des comptes, Le financement public de la recherche, un enjeu national, rapport public thématique, juin 2013,
+et Cour des comptes, La mobilisation des fonds européens en matière de recherche : les programmes Horizon 2020
+et Horizon Europe, communication à la commission des finances de l’Assemblée nationale, janvier 2025.
+20 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+Il existe aujourd’hui près de 1 200 UMR. Dans                  de l’innovation de défense 8 ou l’Agence
+le récent rapport qu’elle y a consacré, la Cour                d’innovation en santé.
+a dressé des conclusions particulièrement
+                                                               Réinvestir dans le système public de recherche
+critiques sur cette organisation des labora-toires
+                                                               n’est pas souhaitable tant qu’il reste aussi
+de recherche, propre à la France, qui s’explique
+                                                               complexe et inefficient.
+par des raisons historiques mais présente de
+nombreux inconvénients (trop grande dispersion
+                                                               D - Face à une situation pourtant
+des ressources ; complexité administrative,
+                                                               connue et expertisée, des réformes
+diagnostiquée depuis deux décennies, mais
+                                                               restées en-deçà des enjeux
+jamais résolue ; pilotage scientifique et financier
+insuffisant, qu’il est urgent de renforcer). Elle              Beaucoup a été fait depuis 20 ans en faveur
+a appelé à réduire le nombre des UMR, sans                     de la recherche française. La création de l’ANR
+préjudice de réformes plus structurelles à                     et de ses financements sélectifs en 2005, celle
+moyen terme. À côté des UMR, il existe en outre                de l’Agence d’évaluation de la recherche et de
+environ 1 800 laboratoires universitaires sous                 l’enseignement supérieur en 2007, à laquelle
+tutelle unique7.                                               a succédé le Haut conseil de l’évaluation de
+                                                               la recherche et de l’enseignement supérieur
+Le caractère illisible du système français de
+                                                               (HCERES) en 2013, la loi du 10 août 2007
+recherche et d’innovation est constaté depuis
+                                                               relative aux libertés et responsabilités des
+longtemps par les personnes qui lui sont
+                                                               universités (dite « loi LRU »), le lancement des
+extérieures, notamment par les entreprises
+                                                               PIA et la création des initiatives d’excellence
+et par les observateurs des autres pays, qui
+                                                               (IDEX) et des laboratoires d’excellence (LABEX)
+peinent à en comprendre le fonctionnement.
+                                                               en 2010, les regroupements universitaires
+La cohabitation de puissants ONR avec les
+                                                               issus de la loi du 22 juillet 2013 relative à
+universités est la marque du système français.
+                                                               l’enseignement supérieur et à la recherche et,
+La volonté des pouvoirs publics de voir les
+                                                               plus récemment, la loi du 24 décembre 2020
+universités devenir chefs de file de la recherche
+                                                               de programmation de la recherche (LPR) et le
+dans leurs territoires n’a pas atténué cette
+                                                               plan France 2030 depuis 2022, ou encore la
+dichotomie. Cette complexité va à l’encontre
+                                                               création des agences de programmes en 2024,
+d’une allocation optimale des moyens. À
+                                                               sont autant d’étapes dans l’organisation des
+cette structure, qui favorise les silos, s’ajoute
+                                                               universités, pour l’essentiel, et du financement
+un système centralisé, soit au niveau des
+                                                               de la recherche.
+administrations ministérielles, soit à celui
+d’acteurs distributeurs de fonds, telles que                   Ces réformes, qui ont mobilisé d’importants
+le secrétariat général pour l’investissement                   moyens financiers, ont sans aucun doute freiné
+(SGPI), l’ANR, Bpifrance, l’Agence de la                       la régression de la performance de la France
+transition écologique (ADEME) , etc. auxquels                  en matière de recherche et d’innovation. À
+s’ajoutent les agences de programmes ou                        l’exception de la loi LRU et des dispositifs
+d’autres organismes sectoriels comme l’Agence                  d’IDEX et de LABEX, elles n’ont pourtant pas
+
+
+
+7. Cour des comptes, Les unités mixtes de recherche, observations définitives, octobre 2026.
+8. Cour des comptes, L’agence de l’innovation de défense, observations définitives, octobre 2026.
+                                                                                         COUR DES COMPTES 21
+
+
+
+
+corrigé les caractères profonds de l’écosystème.           encore davantage le système. Les moyens
+En particulier, la réforme des agences de                  consacrés à la recherche continueront de
+programmes est restée au milieu du gué :                   s’éroder dans les faits. Le métier de chercheur
+conçues comme une mission nouvelle des                     sera de moins en moins attractif et la recherche
+ONR, elles avaient pourtant été présentées                 s’étiolera. La France perdra un pilier essentiel
+par le président de la République en 2023                  de sa croissance, de sa compétitivité et de sa
+comme un vecteur de « transformation » de                  souveraineté ;
+ces organismes ; si telle reste leur vocation,
+                                                           • la deuxième option consisterait à dynamiser
+les conséquences devront en être tirées sur
+                                                           la recherche par un réinvestissement public
+la réforme de l’architecture de la recherche
+                                                           massif. Cette voie est difficile dans la situation
+publique et conduire à reconsidérer la
+                                                           actuelle des finances publiques, et ne prendrait
+répartition des rôles entre ONR et universités9.
+                                                           pas en compte le fait que c’est d’abord le niveau
+De nombreux rapports (Académie des sciences,               de la R&D des entreprises qui est, en France,
+associations d’universités, missions d’inspection          insuffisant, ni le constat que l’organisation de la
+ou d’experts à haut niveau) convergent sur ce              recherche publique est devenue sous-optimale ;
+constat et ont appelé à des réformes qui sont
+                                                           • la troisième voie serait celle de la transfor-
+largement restées lettre morte.
+                                                           mation. Elle passe par la définition d’une
+La communauté de la recherche est frappée                  politique publique continue et dans la durée
+par une complexité croissante et par une                   en faveur de la recherche et de l’innovation,
+aversion au changement, qui ne la mettent pas              à moyens publics quasi-constants — ce qui
+en situation d’exceller davantage. Comment                 suppose de respecter les termes des contrats
+dès lors envisager l’avenir ? Les scénarios                d’objectifs, de moyens et de performance
+envisagés se regroupent en trois tendances                 conclus entre l’État et les opérateurs publics
+prospectives :                                             de recherche, plutôt que de recourir à des
+• la première option serait de poursuivre sur              pratiques de régulation budgétaire non
+la ligne actuelle. Les réformes, partielles, se            structurantes. Ce chemin prospectif, fondé sur
+poursuivront au même rythme, complexifiant                 la confiance, fait l’objet de la présente note.
+
+
+                                                Conclusion
+   Malgré une excellence scientifique reconnue, la France connaît un décrochage progressif
+   en matière de recherche et d’innovation. Cette évolution s’inscrit dans un contexte de
+   concurrence accrue, mais elle révèle aussi les faiblesses structurelles propres au système
+   français. Les deux caractéristiques marquantes du paysage français sont, d’une part,
+   l’insuffisance de la R&D des entreprises et, d’autre part, l’organisation sous-optimale de la
+   recherche publique. Les réformes des dernières années, pourtant nombreuses, n’ont pas été
+   à la hauteur des enjeux, en dépit des analyses et recommandations répétées de nombreux
+   rapports. Face à cette situation, seule une transformation systémique, sur plusieurs années,
+   permettrait à la France de renouer avec une trajectoire positive seule à même de renforcer
+   sa compétitivité et de garantir sa souveraineté.
+
+
+9. Cour des comptes, Les agences de programmes, communication à la commission des finances de l’Assemblée
+nationale, novembre 2025.
+22 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+2 - ADOPTER UNE STRATÉGIE NATIONALE AVEC DES PRIORITÉS
+CIBLÉES ET UN PILOTAGE DE LONG TERME
+
+Il est essentiel de placer la recherche et                     dépend de leur ciblage : les aides à la R&D sont
+l’innovation au cœur de l’action publique,                     d’autant plus efficaces qu’elles bénéficient aux
+avec des finalités stratégiques qui soient                     entreprises les plus capables de transformer
+en cohérence avec les autres priorités de                      rapidement l’investissement en innovation. À
+politique publique de premier rang. Une                        l’inverse, des dispositifs trop uniformes risquent
+trajectoire transformée de la recherche et                     de soutenir des entreprises peu innovantes
+de l’innovation françaises ne pourra résulter                  sans effet significatif sur la croissance. Ainsi,
+d’une accumulation de réformes partielles.                     la politique publique en faveur de l’innovation
+Elle suppose une politique publique cohérente,                 ne peut se réduire à un soutien financier, mais
+portée au plus haut niveau et inscrite dans                    doit s’inscrire dans un écosystème cohérent
+la durée.                                                      favorisant la prise de risque, la diffusion des
+                                                               connaissances et la réallocation des ressources
+A - Renforcer le lien entre recherche                          vers les entreprises les plus concernées. Dans
+et innovation, au service de la croissance,                    cette optique, la question centrale est moins
+                                                               celle du niveau de la dépense publique que celle
+de la compétitivité et de la souveraineté
+                                                               de son efficacité et de son articulation avec
+L’excellence de la recherche et de l’innovation                l’ensemble des déterminants de l’innovation.
+est une condition essentielle de la croissance,                En dépit d’atouts scientifiques reconnus, les
+de la compétitivité et de la souveraineté                      retombées économiques de la recherche
+économique de demain. Les travaux acadé-                       française restent inférieures à leur potentiel. La
+miques et les estimations empiriques indiquent                 décrue de la R&D, et même sa seule stagnation,
+qu’une augmentation de l’effort de R&D                         ou la spécialisation dans des secteurs moins
+produit des effets cumulatifs significatifs                    intensifs en technologie, freinent l’innovation
+sur plusieurs décennies. Encore faut-il savoir                 ainsi que la capacité d’absorption technologique.
+transformer la R&D en innovation, comme                        Ce sont les pays chefs de file en R&D qui
+l’a notamment souligné le rapport de Mario                     définissent les standards technologiques et les
+Draghi de septembre 202410. Or le pilotage de                  normes industrielles. L’exclusion progressive
+la recherche en France est encore largement                    de ce ce rc le d’ inf lue nce conduit à u n e
+séparé de celui de l’innovation.                               perte d’impact international : décrochage
+De nombreux économistes s’interrogent                          accentué vis-à-vis des leaders technologiques,
+sur l’efficacité des dépenses en faveur de la                  marginalisation dans cer taines f ilières
+recherche et de l’innovation et sur la pertinence              stratégiques, croissance potentielle affaiblie,
+de leur allocation. Philippe Aghion, prix Nobel                dépendance technologique accrue, érosion de
+d’économie 2025, souligne en particulier 11                    la base industrielle et, pour finir, démotivation
+que l’efficacité des politiques publiques                      durable des acteurs de la recherche.
+
+
+
+10. Mario Draghi, L’avenir de la compétitivité européenne, septembre 2024.
+11. Aghion et al., The Causal Effects of Competition on Innovation, Quarterly Journal of Economics, 2005 ; Aghion et al.,
+Innovation and Top Income Inequality, Review of Economic Studies, 2019.
+                                                                                       COUR DES COMPTES 23
+
+
+
+
+B - Concentrer les soutiens publics                  hiérarchisation, la lisibilité pour les acteurs et la
+sur un nombre restreint de priorités                 logique budgétaire dans la durée.
+nationales clairement hiérarchisées                  Trop nombreuses, ces priorités conduisent à
+                                                     un saupoudrage des crédits, à une dilution
+L’architecture du système français combine           des effets d’entraînement, à des signaux
+les stratégies de la LPR, de France 2030, doté       contradictoires envoyés aux industriels et aux
+de 54 Md€ pour des priorités d’investissement        investisseurs et à une incapacité à installer
+stratégiques sur deux volets, sec toriel             dans le temps des trajectoires technologiques
+(innovation « dirigée » pour 40,5 Md€) et            crédibles. Dans les domaines de souveraineté,
+généraliste (alimentation « structurelle » des       la masse critique compte : talents, plateformes,
+écosystèmes d’innovation pour 13,5 Md€)              infrastructures, achats publics, réglementation,
+avec ses 48 programmes et équipements                n o r m al i s at i o n et c a p i t al p r i vé d o i ve nt
+prioritaires de recherche (PEPR) et ses              converger sur quelques champs bien identifiés,
+stratégies d’accélération, auxquelles s’ajoutent     faute de quoi l’effort public perd en puissance.
+les stratégies des sept agences de programmes,       De nombreux pays ont adopté des stratégies
+des 17 ONR, des agences spécialisées, de l’ANR,      nationales resserrées sur un petit nombre de
+etc. Les priorités ne manquent pas mais leur         priorités, avec une concentration des moyens
+nombre et leur variété rendent difficiles leur       financiers et institutionnels.
+
+
+
+
+              Stratégie pour la recherche et concentration des moyens
+                                  dans d’autres pays
+   Aux États-Unis, la stratégie nationale en faveur de la recherche ramène une grande
+   diversité d’instruments à un petit nombre de priorités fédérales explicites. Le mémorandum
+   budgétaire pour 2027 fixe, en huit pages, cinq priorités, centrées sur les technologies
+   critiques et émergentes, l’énergie et les ressources, la sécurité, la santé-biotechnologie et
+   l’espace. Quelques actions transversales communes sont aussi prévues, dont l’allègement
+   des charges de transfert de technologie et le renforcement des partenariats public-privé.
+   En Allemagne, la stratégie High-Tech 2025 est la continuation des stratégies quinquennales
+   engagées en 2009. Elle retient six priorités associées à des financements pluriannuels : la
+   santé et les soins médicaux, le développement durable, la mobilité durable, intelligente et
+   sécurisée, la vie en zone urbaine et rurale, la sécurité et l’industrie du futur (accompagner les
+   transformations de l’entreprise et du travail).
+   Au Japon, les plans pour la science, la technologie et l’innovation retiennent continument
+   un nombre limité de priorités (cf. notamment 7th Basic Plan for Science, Technology and
+   Innovation). En Corée du Sud, quatre priorités mobilisent la majorité des financements :
+   semi-conducteurs, batteries, intelligence artificielle et biotech.
+24 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+Une politique en faveur de la recherche et de                     fort peut exister sur plusieurs années, avec
+l’innovation cohérente et efficace ne consiste                    une approche couvrant excellence de la R&D,
+pas à afficher une cartographie exhaustive                        essor du secteur économique, développement
+des enjeux du futur mais plutôt à choisir. La                     d’infrastructures clés et enjeux de souveraineté.
+liste des secteurs de recherche dans lesquels                     Cette logique intégrée pourrait être reproduite
+la France investit a peu évolué depuis une                        et amplifiée sur un petit nombre de priorités.
+trentaine d’années, alors que l’essentiel des
+                                                                  La concentration de la politique de recherche-
+moyens publics et privés consacrés par les
+                                                                  innovation autour d’un nombre limité de
+pays les plus performants en recherche-
+                                                                  priorités impliquerait d’assumer une logique
+innovation s’est massivement réorienté vers
+                                                                  de financeur stratégique : l’investissement
+quelques enjeux clés. Les priorités définies
+                                                                  public vers des projets structurants capables
+dans le cadre des PIA puis du plan France
+                                                                  d’atteindre une masse critique soutiendrait
+2030, se sont progressivement diluées 12. Il
+                                                                  des trajectoires technologiques crédibles
+s’agit de substituer à l’actuel empilement une
+                                                                  et produirait des effets d’entraînement sur
+stratégie pluriannuelle de recherche-innovation
+                                                                  l’ensemble de l’écosystème. L’allocation
+définie au plus haut niveau de l’État, limitée
+                                                                  privilégiée des crédits à un nombre limité de
+à un nombre restreint de priorités nationales,
+                                                                  priorités stratégiques pour le pays, définies
+assortie d’engagements financiers durables et
+                                                                  par l’État en lien avec les régions et les filières
+massifs, et déclinée par l’ensemble des acteurs
+                                                                  économiques, devrait aussi être cohérente
+concernés.
+                                                                  avec les orientations européennes, avec un
+La concentration ne limite pas le nombre                          travail plus en amont et une approche
+des acteurs mais tend à les associer. Dans                        plus professionnelle dans la recherche des
+des secteurs comme la santé, l’énergie, le                        financements associés.
+numérique, les transports ou la défense, les
+                                                                  Une telle politique doit s’appuyer sur des
+effets positifs apparaissent quand plusieurs
+                                                                  méthodes sélectives. Les expériences étran-
+maillons sont financés ensemble : recherche
+                                                                  gères montrent que cette logique repose
+fondamentale, plateformes technologiques,
+                                                                  sur des institutions capables de combiner
+démonstrateurs, transfert, industrialisation,
+                                                                  concentration des moyens, prise de risque et
+premiers marchés. Une telle architecture
+                                                                  sélectivité.
+attire aussi davantage le secteur privé. La
+concentration, qui facilite la coordination,                      Ces différents modèles confluent vers un point
+permettrait en outre de renforcer la politique de                 essentiel : l’efficacité de la dépense publique
+souveraineté. Le modèle développé récemment                       ne dépend pas uniquement de son volume,
+sur l’intelligence artificielle (IA)13 ou le quan­                mais de sa capacité à être orientée vers les
+tique 14, par exemple, montre qu’un ciblage                       meilleurs projets et les meilleurs porteurs. Dans
+
+
+
+12. Cour des comptes, Le plan d’investissement France 2030 – Bilan à mi-parcours et enseignements pour l’avenir,
+rapport public thématique, octobre 2026.
+13. Cour des comptes, La stratégie nationale pour l’intelligence artificielle : consolider les succès de la politique
+publique de l’IA, élargir son champ, rapport public thématique, novembre 2025.
+14. Cour des comptes, Le soutien à l’informatique quantique : premier bilan et perspectives, rapport public thématique,
+juillet 2026.
+                                                                                COUR DES COMPTES 25
+
+
+
+
+cette perspective, l’évaluation doit également       développement de la recherche exploratoire et
+prendre en compte la qualité du porteur,             un soutien à la prise de risques. La recherche
+son expérience, sa capacité à conduire des           exploratoire porte sur des sujets peu ou mal
+projets complexes, mais aussi le potentiel de        connus et, en cas de succès, ouvre la voie à des
+renouvellement incarné par de jeunes équipes.        recherches de grande envergure. La plupart des
+Une logique inspirée des financements du             innovations majeures procèdent de recherches
+Conseil européen de la recherche, combinant          ouvertes (curiosity-driven), caractérisées par
+exigence, confiance et sélectivité, permet de        une forte incertitude et des effets différés.
+soutenir à la fois les acteurs établis les plus      Or, le système français reste insuffisamment
+performants et l’émergence de nouvelles              orienté vers la prise de risques. Les principaux
+générations d’innovateurs.                           instruments pour financer ce type de recherche
+                                                     sont les crédits de base (dits « récurrents »)
+Enfin, il est essentiel d’attirer des financements
+                                                     des laboratoires, les appels « blancs » de
+privés sur ces priorités stratégiques et sur
+                                                     l’ANR et les dispositifs dits « à risque » comme
+les enjeux concrets à résoudre, y compris en
+                                                     les PEPR exploratoires. Cette recherche
+mettant en place des mécanismes incitatifs et
+                                                     exploratoire et de rupture n’est pas assez
+en recourant à la commande publique dans la
+                                                     développée. La culture des appels à projets
+durée. L’effet de levier de la dépense publique
+                                                     classiques ne la favorise pas, car elle repose
+en matière de recherche et d’innovation n’est
+                                                     sur une préférence pour les projets dont les
+pas assez élevé.
+                                                     résultats sont anticipables, administrativement
+                                                     sécurisés et évaluables ex ante. D’autres formes
+C - Favoriser la recherche exploratoire
+                                                     d’organisation et de dispositifs de soutien sont
+et la prise de risques
+                                                     nécessaires. Les exemples de financement
+La recherche dirigée qui suit les grandes            de la recherche de rupture à l’étranger sont
+priorités nationales doit être combinée avec le      nombreux.
+
+
+
+
+                Le financement de la recherche de rupture à l’étranger
+   Aux États-Unis, la Defense Advanced Research Projects Agency (DARPA), rattachée au
+   département de la défense, est chargée de la R&D des nouvelles technologies destinées à un
+   usage militaire. Les résultats relèvent le plus souvent de la recherche duale, aux applications
+   autant civiles que militaires. On lui doit de nombreuses avancées, dont la création de
+   l’ancêtre d’internet, les interfaces homme-machine, la robotique, etc. Avec un budget de
+   l’ordre de 4 Md$ par an, elle a pour objectif de faire émerger des recherches à haut risque et
+   « révolutionnaires », organisées autour de programmes temporaires que le secteur privé ne
+   peut financer. Cette agence autonome assume des taux d’échecs élevés. Elle est elle-même
+   organisée de façon innovante, avec des ressources humaines sélectives et à fort taux de
+   rotation. La DARPA a donné lieu à des épigones dans le domaine de la santé (ARPA-H) ou de
+   l’énergie (ARPA-E).
+26 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+    Le Royaume-Uni a créé en 2021 l’Advanced Research and Invention Agency (ARIA), dotée
+    de 1,4 Md€ sur quatre ans. Comme les Advanced Research Projects Agencies américaines,
+    l’agence britannique finance les projets les plus risqués (sous forme de subventions ou de
+    prises de participation) avec une quasi-absence de contraintes administratives.
+    En Allemagne, l’Agence fédérale pour l’innovation de rupture (Bundesagentur für
+    Sprunginnovationen, SPRIND) a été créée en 2019 sur des bases similaires. Un accord de
+    coopération entre Bpifrance et SPRIND a été conclu en octobre 2025.
+    Au niveau de l’Union européenne, le Conseil européen de l’innovation est destiné à soutenir
+    l’innovation de rupture. Il a développé une approche fondée sur l’excellence scientifique,
+    combinant sélection rigoureuse et concentration des ressources sur un nombre limité de
+    projets portés par des chercheurs de premier plan dans le cadre du volet Deeptech / innovation
+    de rupture (10 Md€ sur la période 2021–2027) du programme Horizon Europe. Cependant, il
+    est critiqué pour ses lourdeurs administratives et son autonomie à l’avenir est incertaine.
+
+
+
+Il conviendrait de consacrer une part substan-            organismes de recherche, universités et
+tielle de la programmation pluriannuelle de               entreprises, petites et grandes — embrasserait
+la recherche et de l’innovation à ces appro-              dans une vision globale les chantiers qui
+ches, par exemple de l’ordre de 25 %, en                  s’imposent dans un avenir à cinq ou dix ans.
+promouvant une véritable culture de l’audace              Pourtant de nombreuses stratégies ou feuilles
+scientifique, fondée sur la tolérance à l’échec           de routes ont vu le jour et cohabitent d’un
+et l’acceptation de l’incertitude. Par ailleurs de        département ministériel à l’autre (celles du
+nouveaux formats de financement devraient                 ministère chargé de la recherche ou d’autres
+être expérimentés : enveloppes individuelles              ministères, dont ceux chargés des armées, de
+(investigator-driven), bourses exploratoires              la santé, ou des finances) ou d’un organisme de
+longues, financement de projets ouverts, sans             financement à l’autre comme l’ANR, les ONR
+livrables rigides.                                        ou le SGPI. Ce dernier a contribué à structurer
+                                                          la recherche autour de priorités, devenues
+                                                          trop nombreuses et qui ne constituent pas
+D - Affirmer une stratégie nationale
+                                                          une stratégie nationale. La récente création
+en faveur de la recherche et de
+                                                          des agences de programmes, confiées à six
+l’innovation, pilotée dans la durée
+                                                          ONR, outre qu’elle les place en situation de
+et au plus haut niveau de l’État
+                                                          juge et partie, propose une vue segmentée
+Il n’existe pas aujourd’hui en France de                  et compar timentée de priorités dont la
+stratégie nationale en matière de recherche et            somme ne saurait pas non plus constituer une
+d’innovation qui, s’imposant à l’ensemble des             stratégie nationale, notamment sur les enjeux
+ministères et des parties prenantes — agences,            d’innovation15. Le défaut d’arbitrages décisifs,
+
+
+15. Cour des comptes, Les agences de programmes, communication à la commission des finances de l’Assemblée
+nationale, novembre 2025.
+                                                                                                 COUR DES COMPTES 27
+
+
+
+
+structurants pour l’avenir de la recherche                      la fonction stratégique » en France, le rapport
+et essentiels pour le monde de l’industrie,                     de juin 2023 de la mission dirigée par P. Gillet
+aboutit à la multiplication des priorités,                      a proposé que soit créée une fonction de haut-
+accentue l’émiettement des financements et                      conseiller à la science, positionnée auprès
+pénalise l’investissement privé en R&D. Aucune                  du président de la République ou du Premier
+institution de haut rang ne propose une vision                  ministre et en lien étroit avec le ministère de
+à long terme qui s’imposerait identiquement                     l’enseignement supérieur, de la recherche et
+aux secteurs privés et publics. Les stratégies de               de l’espace (MESRE). L’Académie des sciences
+R&D des entreprises ne savent pas sur quelle                    l’a également suggéré dans une lettre au
+stratégie nationale elles pourraient aligner                    président de la République et le Collège des
+leurs investissements.                                          sociétés savantes académique de France a lui
+                                                                aussi pris une position publique en ce sens. Un
+L’absence de stratégie nationale, dans le cadre                 conseil présidentiel pour la science a été mis
+budgétaire fixé par le Parlement, est d’autant                  en place, mais il est de nature consultative et
+plus manifeste que la fonction de stratège                      ne remplit pas la fonction de production et de
+n’existe pas 16 . Constatant la « vacuité de                    pilotage d’une stratégie nationale.
+
+
+
+
+               Ministre, conseiller scientifique en chef, conseil stratégique :
+                                comparaison internationale
+    Aux États-Unis, le Science Advisor to the President est le point nodal de la politique
+    scientifique du pays. Membre du cabinet présidentiel, il prépare toutes les décisions du
+    président américain dans le domaine de la recherche et de l’innovation. Il publie la feuille
+    de route quadriennale, cosignée par le directeur du budget. Ce document de huit pages
+    fixe toutes les orientations thématiques, qui sont structurantes, et pose le principe de la
+    concentration des crédits fédéraux sur les priorités.
+    D’autres pays ont adopté un système dual. Au Canada, le ministre de l’industrie est le
+    responsable de la politique d’innovation scientifique et industrielle. Toutefois, le Premier
+    ministre dispose à ses côtés d’un Chief Science Advisor of Canada, dont le rôle est de
+    veiller à ce que les analyses scientifiques soient prises en compte dans les décisions
+    du Gouvernement et au bon fonctionnement des mécanismes d’expertise scientifique
+    interministérielle. Il assure le pilotage du réseau des Departmental Science Advisors placés
+    au sein des ministères. Ce système dual est également en place au Danemark et en Finlande,
+    ainsi qu’au Japon (il n’y a pas de conseiller, mais un conseil de la science et de l’innovation
+    présidé par le Premier ministre).
+
+
+
+
+16. Cour des comptes, L’administration centrale de l’enseignement supérieur et de la recherche, référé au Premier
+ministre du 20 novembre 2025, publié le 13 février 2026 en même temps que les observations définitives sur La
+direction générale de l’enseignement supérieur et de l’insertion professionnelle et la direction générale de la recherche
+et de l’innovation.
+28 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+    Le modèle le plus abouti est sans doute celui du Royaume-Uni, qui combine un ministère
+    de la science, de l’innovation et de la technologie, créé en 2023 (par un démembrement du
+    ministère de l’industrie), et un Government Chief Scientific Adviser. Celui-ci anime un réseau
+    de Chief Scientific Advisers au sein des ministères (défense, éducation, transports, culture,
+    environnement, santé ou encore intérieur) et a pour rôle d’éclairer l’exécutif par un conseil
+    scientifique indépendant, de faciliter les arbitrages, de renforcer la qualité de l’expertise
+    mobilisée par l’État et d’assurer une coordination transversale entre ministères sur les sujets
+    scientifiques, technologiques et d’anticipation.
+    L’organisation autour d’un ministre de la recherche et de l’innovation prédomine en Corée du
+    Sud, en Autriche et en Suède. En Allemagne, le système fédéral s’accommode d’un ministre
+    qui a récemment publié une feuille de route de l’innovation s’imposant à l’ensemble des
+    parties prenantes.
+
+
+
+
+Représenter la recherche et l’innovation au              les plus prestigieuses et les plus compétentes,
+sommet de l’État est une nécessité. Comme le             comme les académies des sciences, de médecine
+montrent de nombreux exemples internationaux,            ou des technologies, qui restent largement sous
+c’est à ce niveau que sont rendus les grands             employées dans leur fonction de conseil du
+arbitrages sur les priorités nationales pour             Gouvernement.
+l’avenir, sur les grands principes de financement
+et d’action publique interministérielle. C’est là que    Enfin, agir en direction de l’encadrement
+prend corps la politique de recherche-innovation         supérieur des administrations et des entreprises
+comme instrument de la souveraineté. L’enjeu             devrait également constituer une priorité.
+principal n’est pas l’existence d’un ministre – quasi    Contrairement à la plupart des pays où être
+universelle, sauf aux États-Unis – mais la présence      titulaire d’un doctorat est très valorisant pour
+d’une autorité scientifique au centre du pouvoir         les dirigeants, le nombre de docteurs en France
+exécutif, haut-commissaire ou haut-conseiller            parmi les décideurs publics ou privés est réduit,
+à la science, à compétence interministérielle,           alors que beaucoup reconnaissent que la thèse
+capable d’arbitrer entre priorités scientifiques,        est une excellente école pour se préparer à
+industrielles, budgétaires et géopolitiques. Les         la réalité du monde du travail. En France, il
+comparaisons internationales suggèrent que               existe un organe destiné à combler ce déficit,
+cette autorité soit incarnée dans une personne           l’Institut des hautes études scientifiques et
+plutôt que dans une instance collégiale. Assistée        technologiques, dont les sessions annuelles
+d’une petite équipe, qui pourrait être constituée        sont ouvertes à toutes les catégories de cadres,
+par redéploiement, elle devrait pouvoir disposer         décideurs ou appelés à le devenir. Il conviendrait
+de correspondants « recherche et innovation »            de renforcer son rôle, sans préjudice de la
+dans les ministères les plus concernés, y compris        valorisation de parcours de recherche – et plus
+celui chargé de l’économie. Elle pourrait                généralement de lien avec les laboratoires de
+également solliciter certaines institutions parmi        recherche – dans les formations d’excellence.
+                                                                                                                   COUR DES COMPTES 29
+
+
+
+
+                                                             Conclusion
+    Face aux enjeux majeurs de compétitivité et de souveraineté, la politique de recherche et
+    d’innovation doit être placée au cœur de l’action publique. Elle doit se concentrer sur un
+    nombre limité de priorités, clairement définies et inscrites dans la durée, et assorties de moyens
+    financiers ciblés à long terme, à l’image de stratégies adoptées dans plusieurs pays. Il importe
+    aussi de développer la recherche exploratoire et de rupture, encore insuffisamment financée.
+    Enfin, l’absence d’un pilotage stratégique unifié au sommet de l’État justifierait la création
+    d’une fonction de conseil scientifique de haut niveau, afin d’assurer durablement la cohérence,
+    la visibilité et l’efficacité de la politique publique en matière de recherche et d’innovation.
+
+
+3 - UTILISER TOUTE LA PALETTE D’INSTRUMENTS POSSIBLES
+EN FAVEUR DE LA R&D DES ENTREPRISES
+L a p o l i t i q u e p u b l i q u e d e re c h e rc h e et               publique cohérente et structurée en faveur du
+d’innovation ne saurait se cantonner aux enjeux                            développement de la R&D des entreprises, en
+liés à la seule recherche publique. En volume, la                          dépit du coût élevé pour l’État de dispositifs
+R&D des entreprises constitue les deux tiers de                            comme le CIR. L’évolution du contexte renforce
+l’effort de recherche en France et son impact                              la nécessité d’une telle politique : contrairement
+sur l’innovation est élevé, mais elle reste à un                           aux révolutions techno-logiques précédentes,
+niveau nettement en-dessous d’autres pays.                                 l’essentiel de la recherche portant sur des
+Son développement devrait donc constituer                                  technologies de rupture comme l’IA, y compris
+une des premières priorités de la priorités                                sur des aspects de recherche amont, est financé
+de la politique de recherche et d’innovation.                              par les entreprises elles-mêmes, avec des temps
+Or il n’existe pas aujourd’hui de politique                                courts de passage du laboratoire au marché.
+       Schéma n° 2 : cinq leviers d’une politique publique en faveur de la R&D des entreprises
+
+       A. Redéfinir un cap stratégique industriel       Priorités industrielles et de recherche-innovation alignées
+            dans la durée pour permettre                Continuum de financement jusqu’au développement industriel
+        aux entreprises d’investir dans la R&D          Commande publique sur les priorités nationales
+                                                        Articulation avec l’UE pour bénéficier des effets d’échelle
+
+        B. Orienter les soutiens à la R&D vers les      Renforcement de l’efficacité du crédit d’impôt recherche
+      priorités de la politique publique en faveur de   Articulation entre mécanismes incitatifs et priorités de la politique publique
+      la recherche et de l'innovation et les startups   en faveur de la recherche et de l'innovation
+                                                        Soutien aux startups de la Deeptech
+
+                                                        Doctrine explicite en matière de recherche duale intégrée
+            C. Valoriser la recherche duale             dans la politique publique en faveur de la recherche et de l'innovation
+                                                        Appui au passage entre les usages militaires et civils
+                                                        Logique étendue aux autres technologies critiques pour la souveraineté
+                                                        Innovation et réduction de la prise de risque sans créer de dépendance
+         D. Développer avec les entreprises             Partage de brevets génériques, d’expérience et d’infrastructures
+        des relations contractuelles pro-R&D            Mobilité des chercheurs en entreprise
+                                                        Exploitation compétitive de données ouvertes
+
+
+           E. Amplifier les partenariats entre          Rationalisation des dispositifs de soutien
+       la recherche publique et les entreprises         Echanges entre chercheurs et monde économique
+
+
+
+
+     Source : Cour des comptes
+30 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+A - Redéfinir un cap stratégique                                 cains et européens, et 8 points sur la dernière
+industriel dans la durée pour                                    décennie, notamment du fait de la différence
+permettre aux entreprises d’investir                             de coût de restructuration des entreprises)
+dans la R&D                                                      ou encore à la difficulté à accompagner les
+                                                                 entreprises jusqu’à des phases de croissance
+Pour une entreprise, développer sa R&D est                       internationale ;
+une décision d’investissement qui résulte                       - m obiliser la commande publique sur ces
+d’un ensemble de facteurs, et d’abord de la                        grandes priorités (en veillant à limiter les
+conviction qu’un marché potentiel existe, sur                      arriérés de paiement, devenus chroniques),
+lequel elle peut arriver à se positionner de                       notamment dans les secteurs sensibles, quitte
+façon compétitive. La définition par l’État d’un                   à adapter le droit de la commande publique
+cap industriel clair et crédible dans la durée,                    pour privilégier les offres souveraines18;
+avec le cas échéant des commandes publiques
+                                                                - m ieux s’ar ticuler, enfin, avec l’échelon
+à la clé, est évoquée par les entreprises
+                                                                   européen pour bénéficier des effets d’échelle,
+comme un facteur essentiel d’investissement
+                                                                   de la mise en commun des talents, et de la
+dans la R&D, bien plus déterminant que les
+                                                                   défense des enjeux de compétitivité et de
+mécanismes d’incitation budgétaires ou
+                                                                   souveraineté à l’échelle du continent.
+fiscaux, tels que le CIR17.
+                                                                Sur ce dernier point, la logique de quête de
+Plusieurs enjeux clés se dessinent pour les
+                                                                cofinancements de l’UE, ou de « taux de retour »,
+prochaines années, en particulier :
+                                                                peut avoir pour effet pervers de déstructurer
+- faire en sorte que les priorités de la politique             une stratégie nationale de recherche-innovation
+   de recherche-innovation soient alignées avec                 si elle est pratiquée sans cohérence et dans
+   les priorités industrielles de la France, avec un            une logique de court-terme. Les volets qui
+   cap pluriannuel lisible et stable, permettant                font davantage sens à l’échelle du continent
+   des anticipations d’investissement pour les                  devraient être pilotés ou coordonnés à ce
+   entreprises ;                                                niveau, notamment pour les très grandes
+- renforcer le financement du continuum qui                    infrastructures, le financement de l’innovation ou
+   mène de la recherche à l’innovation puis au                  les secteurs de recherche-innovation où la taille
+   développement industriel, ce qui suppose                     du marché est un facteur critique. Il est pour cela
+   notamment de remédier à l’insuffisance des                   indispensable d’instaurer une interaction le plus
+   fonds disponibles pour les phases de matura-                 en amont possible sur la stratégie européenne de
+   tion et d’industrialisation, à la fragmentation              recherche-innovation, de structurer le partenariat
+   du capital-risque, notamment pour les pro-                   bilatéral franco-allemand sur les questions de
+   jets Deeptech, à son insuffisante profitabilité              recherche-innovation (en privilégiant, sur les
+   (4 points d’écart par an en moyenne depuis                   enjeux amont, des investissements croisés, et sur
+   25 ans entre les fonds de capital-risque améri-              les enjeux aval, la montée en puissance d’acteurs
+
+
+
+17. Cour des comptes, Les aides publiques à l’industrie : une nécessaire adaptation face à la compétition internationale,
+note de synthèse sectorielle, septembre 2026.
+18. Cour des comptes, Le soutien à l’informatique quantique : premier bilan et perspectives, rapport public thématique,
+juillet 2026.
+                                                                                                 COUR DES COMPTES 31
+
+
+
+
+binationaux), et de favoriser la constitution de                groupes. Les secteurs financés indistinctement
+laboratoires de recherche européens, équipes                    n e s o nt p a s to u j o u r s le s p lu s p o r te u r s
+multinationales haut de gamme, réunissant les                   d’innovation et de croissance. Dans la plupart
+meilleurs talents et bénéficiant de financements                des autres pays, quand un dispositif d’incitation
+européens massifs (en commençant par des                        fiscale existe, c’est avec un ciblage beaucoup
+domaines de recherche amont pour limiter les                    plus précis qu’en France. Ainsi, en Allemagne,
+risques de concurrence).                                        où le niveau de la recherche des entreprises
+                                                                est élevé, ces dernières ne bénéficient d’un
+B - Orienter les soutiens à la R&D vers                         dispositif d’incitation fiscale que depuis 2020,
+les priorités de la politique publique                          et dans des conditions beaucoup moins
+en faveur de la recherche et de                                 généreuses que le CIR français. En complément,
+l’innovation et les start-ups                                   les statuts de jeune entreprise innovante (JEI),
+                                                                de croissance (JEC) ou d’innovation à impact
+Le soutien public à la R&D des entreprises                      (JEII) permettent aux PME qui engagent des
+en France est un des plus importants de                         dépenses de R&D de bénéficier de certains
+l’OCDE, sans pour autant qu’il existe de                        avantages fiscaux et sociaux. Le dispositif des
+politique publique cohérente en faveur du                       conventions industrielles de formation par
+développement de la recherche et de                             la recherche (CIFRE) permet par ailleurs aux
+l’innovation dans ce secteur. L’État finance près               entreprises de bénéficier d’une aide financière
+de 20 % des dépenses de R&D des entreprises                     pour recruter de jeunes doctorants.
+à travers des incitations fiscales, contre 6 % en
+moyenne dans l’OCDE (4 % aux États-Unis et                      D’une façon générale, les mécanismes incitatifs
+0 % en Allemagne jusqu’en 2020). De même, la                    destinés à favoriser la R&D gagneraient à être
+France figure parmi les cinq pays de l’OCDE où                  davantage mis au service des priorités de la
+les soutiens publics aux activités d’innovation                 politique publique de recherche et d’innovation,
+des entreprises sont les plus élevés, ce qui                    notamment les secteurs sensibles où des
+tend à confirmer que l’enjeu n’est pas tant                     questions de souveraineté sont en jeu. Faut-il
+la question du volume des moyens publics                        faire une priorité d’un sujet sur lequel la
+mobilisés que celle de leur efficacité.                         France, ou l’Europe, n’ont aucune perspective
+                                                                de valorisation ? Inversement, un secteur
+Le CIR est le principal instrument fiscal
+                                                                économiquement ou industriellement vital pour
+d’incitation au développement des dépenses
+                                                                la France et l’Europe ne devrait-il pas tisser des
+de recherche des entreprises19. Cependant son
+                                                                partenariats forts avec la recherche académique
+impact n’est pas à la hauteur de son coût, qui
+                                                                afin de préparer les innovations de demain et de
+a désormais dépassé 8 Md€ en 2025 contre
+                                                                garder un avantage concurrentiel ?
+6,2 Md€ dix ans auparavant et 1,8 Md€ en 2007.
+Les études économiques tendent à démontrer                      Le rôle croissant que jouent les start-ups et
+que l’efficacité de ce dispositif est plus                      l’IA dans l’innovation doit aussi être pris en
+importante pour les PME que pour les grands                     compte. Bpifrance témoigne qu’elle assiste
+
+
+
+19. Sur le CIR et d’autres dispositifs d’aide, voir Cour des comptes, Les aides aux entreprises en matière d’innovation
+et de recherche : la cohérence des dispositifs fiscaux et budgétaires, communication à la commission des finances de
+l’Assemblée nationale, 2011.
+32 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+à un changement de modèle en matière de                           C - Valoriser la recherche duale,
+transfert de technologie : les étapes classiques                  étendue, au-delà du secteur de la
+de maturation fondées sur une vision linéaire                     défense, à l’ensemble des technologies
+de l’innovation s’appliquent mal à l’intelligence                 critiques pour la souveraineté
+artificielle et aux technologies de rupture, et
+l’enjeu devient moins de structurer des filières                  La valorisation de la recherche dans le domaine
+qui maîtriseraient dans de grands laboratoires                    de la sécurité, dans une logique duale entre
+une chaîne de R&D de bout en bout, que de                         applications civiles et militaires, constitue
+soutenir et d’intégrer les start-ups les plus                     également une piste essentielle. Comme l’ont
+à même d’innover à un rythme accéléré 20 .                        fait d’autres pays particulièrement en pointe
+Le travail accompli dans le cadre du plan                         dans ce domaine, la France devrait se doter
+Deeptech déployé depuis 2019 et, au niveau                        d’une doctrine explicite de recherche duale,
+de l’UE, du Conseil européen de l’innovation                      entendue comme l’ensemble des travaux
+(EIC Accelerator) et du fonds Scale-up Europe,                    scientifiques, technologiques et industriels
+va dans ce sens. D’ici 2030, les start-ups de la                  susceptibles de produire des applications
+Deeptech auront besoin de mobiliser au moins                      civiles et militaires. Cette doctrine ne devrait
+30 Md€ de financements publics et privés pour                     pas se réduire au secteur de la défense,
+leur développement, selon les estimations                         mais reconnaître que plusieurs technologies
+de la direction générale des entreprises                          critiques — intelligence artificielle, informatique
+(DGE). Les dispositifs de soutien à la R&D des                    quantique, spatial, cybersécurité, drones,
+entreprises, y compris les incitations fiscales,                  robotique, biotechnologies, matériaux, énergie
+doivent prendre en compte cette nouvelle                          — relèvent désormais d’un double lignage de
+donne. La baisse du coût de restructuration et                    compétitivité économique et de souveraineté
+d’acquisition des start-ups devrait également                     stratégique. En toute logique, la recherche duale
+constituer une priorité.                                          devrait être pilotée au niveau interministériel.
+
+
+
+                                      La recherche duale à l’étranger
+    Le modèle américain est la référence mondiale en la matière. La DARPA fait de la recherche
+    duale un objectif initial et non un effet secondaire issu du hasard des recherches. Elle organise
+    explicitement le passage du militaire vers le civil (spillovers). Les National Institutes of Health
+    (NIH) ne sont pas en reste et considèrent que la recherche en santé contribue à maintenir la
+    capacité de réaction face aux menaces biologiques ainsi qu’aux risques de détournement.
+    Le Royaume-Uni s’est récemment inspiré de ce modèle avec la création de l’ARIA, qui finance
+    des projets à haut risque, souvent duals, articulant la R&D avec la stratégie nationale de
+    sécurité.
+    Cette prise de conscience est également à l’œuvre à l’échelle européenne. La Commission
+    européenne a ainsi proposé que le 10ème programme cadre de recherche et d’innovation
+    Horizon Europe, prévu pour janvier 2028, finance des activités à double usage civil et militaire.
+
+
+20. Cour des comptes, La stratégie nationale pour l’intelligence artificielle : consolider les succès de la politique publique
+de l’IA, élargir son champ, rapport public thématique, novembre 2025.
+                                                                                                  COUR DES COMPTES 33
+
+
+
+
+D - Développer des relations                                    de la NASA et de la commande publique et
+contractuelles qui favorisent                                   privée. Par leur R&D, ces entreprises ont même
+la recherche et l’innovation                                    dépassé la NASA sur certains aspects.
+des entreprises                                                 Ce type de réussite n’a pas d’équivalent en
+                                                                France. Il est devenu essentiel d’apprendre
+Dans un contexte de raréfaction de la ressource
+                                                                des exemples réussis de stimulation de la
+publique, l’entreprise par sa R&D peut prendre
+                                                                R&D des entreprises, en relai de programmes
+le relai de programmes publics de recherche-
+                                                                publics, afin de développer dans des secteurs
+innovation21.
+                                                                prioritaires des relations contractuelles qui
+L’exemple américain de la NASA est éclairant,                   favorisent l’innovation, le partage des risques
+dans la mesure où l’agence spatiale a su, alors                 et l’exploitation compétitive de données
+que la dotation de l’État fédéral était en nette                ouvertes. L’exemple du programme PROQCIMA
+diminution depuis plusieurs années, développer                  de soutien à l’informatique quantique22, par
+des contrats commerciaux favorisant l’innovation                mise en compétition de cinq start-ups, pourrait
+et réduisant la prise de risque technologique et                inspirer d’autre secteurs.
+financier sans créer de dépendance industrielle
+(achat de services avec une grande liberté dans                 E - Amplifier les partenariats entre
+le choix des modalités d’exécution, paiement au                 la recherche publique et les entreprises
+résultat, financement de phases tests critiques,
+                                                                La coopération entre recherche publique et
+tolérance de l’échec – fast fail ), ouvrir au public
+                                                                entreprises demeure en-deçà de son potentiel.
+un socle de connaissances en partageant ses
+                                                                Plusieurs concurrents de la France, comme les
+brevets génériques, ses données techniques
+                                                                États-Unis, l’Allemagne, la Corée du Sud ou
+et ses retours d’expérience accumulés sur des
+                                                                encore Singapour, adossent leurs performances
+décennies (plutôt que procéder à des transferts
+                                                                économiques à un système de recherche
+directs de technologies-cœur), pour réduire
+                                                                publique largement tourné vers les besoins
+la phase d’apprentissage des entreprises en
+                                                                industriels. Or, dans le cas français, la forte
+laissant opérer le jeu de la concurrence, donner
+                                                                hausse du soutien à la recherche partenariale
+accès à ses infrastructures, et favoriser le
+                                                                au cours des dernières années n’a pas produit
+passage de chercheurs vers l’entreprise, dans le
+                                                                les effets escomptés23.
+respect de règles déontologiques strictes. Cette
+palette d’instruments a permis en quelques                      Il est devenu nécessaire de rationaliser les
+années de générer une industrie commerciale                     nombreux dispositifs de soutien que l’État
+indépendante, et non de simples sous-traitants                  a instaurés au fil du temps sans stratégie
+de l’État, et des entreprises ont développé des                 ni cohérence d’ensemble (Instituts Carnot,
+activités diversifiées sur des marchés devenus                  S AT T, I RT, etc . ) , e n le s a r r i m a nt à d e s
+viables, en tirant parti à la fois de la technologie            priorités nationales moins nombreuses mais
+
+
+21. Voir par exemple Cour des comptes, « L’innovation de défense, un outil d’indépendance stratégique et économique
+à renforcer », in Rapport public annuel, mars 2021.
+22. Cour des comptes, Le soutien à l’informatique quantique : premier bilan et perspectives, rapport public thématique,
+juillet 2026.
+23. Cour des comptes, Les partenariats entre la recherche publique et les entreprises : mieux diriger les soutiens publics,
+favoriser l’engagement des chercheurs, rapport public thématique, juillet 2026.
+34 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+plus affirmées et en les inscrivant dans une                       personnels de recherche relevant du secteur
+organisation administrative plus performante.                      public et de l’entreprise de travailler ensemble
+Les entreprises doivent avoir toute leur                           devront être approfondies. Des premières
+place dans la conception des programmes                            mesures prises par la DGE vont dans ce sens.
+de recherche et les cofinancements doivent
+ê t r e p r i v i l é g i é d e m a n i è r e à e x p l o i te r   Quelques actions simples pourraient
+les complémentarités entre l’intervention                          être engagées pour dépasser les réticences
+publique et l’effort privé. Le soutien aux                         culturelles, réelles ou supposées, qui font
+laboratoires communs entre académie et                             obstacle à un développement plus important
+industrie constitue aussi une voie à privilégier24.                de la recherche partenariale. La Cour invite
+Les services publics chargés des relations                         à créer un cadre favorable à la diffusion des
+avec les entreprises devraient pérenniser le                       connaissances, par exemple par une prise
+fonctionnement collaboratif qui est au cœur                        en compte systématique de la valorisation
+des pôles universitaires d’innovation (PUI)                        économique et sociale dans l’évaluation des
+créés en 2024, afin de simplifier l’organisation                   personnels de recherche et le déroulement
+et de la rendre plus performante. Encore                           de leur carrière, par un renforcement de
+faut-il réexaminer leur rôle au regard de                          l’intéressement financier et par le développement
+celui des pôles de compétitivité et décider                        des prestations d’expertise. La mobilité des
+d’en pérenniser le financement au-delà de                          chercheurs et enseignants-chercheurs au sein
+2028. Enfin, les réformes engagées pour lever                      des entreprises ou des administrations devrait
+les contraintes inutiles qui désincitent les                       faire partie de la normalité de toute carrière.
+
+
+
+                                                         Conclusion
+     Il n’existe pas aujourd’hui de politique publique cohérente en faveur du développement de la
+     R&D des entreprises, en dépit du fait qu’elle constitue les deux tiers de l’effort de recherche en
+     France. Il est nécessaire de donner de la confiance et de la lisibilité dans la durée sur les priorités
+     industrielles retenues, en cohérence avec la stratégie européenne. Les mécanismes incitatifs en
+     faveur de la R&D des entreprises devraient s’aligner sur les priorités de la politique publique
+     en faveur de la recherche et de l’innovation. Dans la palette des instruments disponibles,
+     la recherche duale constitue un levier puissant, encore insuffisamment valorisé. Surtout, la
+     France est loin d’avoir exploré tout le potentiel que représente, dans des secteurs stratégiques,
+     le développement de relations contractuelles nouvelles avec les entreprises favorisant la
+     recherche et l’innovation, le partage des risques et l’exploitation compétitive de données
+     ouvertes. Enfin, il est nécessaire d’amplifier les partenariats entre recherche publique et
+     entreprises, en rationalisant les dispositifs de soutien instaurés au fil du temps et en valorisant
+     davantage les échanges entre chercheurs et monde économique.
+
+
+
+
+24. Sur le manque de coordination des acteurs et l’absence de maturité de l’écosystème public-privé, voir par exemple
+Cour des comptes, La recherche en infectiologie, un enjeu fort insuffisamment piloté, rapport public thématique, février
+2022.
+                                                                                  COUR DES COMPTES 35
+
+
+
+
+4 - RENFORCER LA COHÉRENCE ET LA COMPÉTITIVITÉ DU SYSTÈME
+PUBLIC DE RECHERCHE-INNOVATION
+
+Afin de se saisir des enjeux en cours et à venir,   organisations qui, à l’étranger, ont partout fait
+une réflexion globale sur l’organisation et         leur preuve et se résument au constat suivant :
+le fonctionnement du système public de              l’université gagnerait à être placée au cœur de
+recherche et d’innovation s’impose, avec            l’écosystème de recherche-innovation. Cette
+l’objectif d’en renforcer la cohérence et la        piste, contenue en germe dans la loi du 10 août
+compétitivité. Emprunter une telle voie, qui a      2007 relative aux libertés et responsabilités
+déjà été esquissée dans de précédents travaux,      des universités, a été mise en avant par la Cour
+supposerait, une fois les décisions prises, de      dès 2021 et par le président de la République
+fixer un cap clair et de s’appuyer dans un          en décembre 2023. De fait, les universités
+premier temps sur les personnes et les entités      ont accompli des progrès notables dans leur
+les plus à même de porter avec succès de telles     vocation de recherche et d’innovation.
+évolutions, avec le soutien des collectivités
+                                                    Cependant, les avancées ultérieures ne
+locales et des entreprises, avant d’envisager,
+                                                    pourront intervenir que marginalement tant
+à plus long terme, une extension à d’autres
+                                                    que la politique de recherche-innovation ne
+acteurs. Il ne devrait pas s’agir non plus d’un
+                                                    reconnaîtra pas, à l’instar de ce qui se passe dans
+« jardin à la française », où toutes les entités
+                                                    les pays du haut des classements, la nécessité
+(universités, grandes écoles et organismes de
+                                                    d’une différenciation entre les universités.
+recherche) auraient vocation à s’inscrire dans
+                                                    Celle-ci existe déjà, à l’initiative des universités
+un même schéma d’organisation, mais d’une
+                                                    et établissements eux-mêmes, qui se sont
+transformation reposant sur des stratégies
+                                                    segmentés en regroupements : UDICE, qui
+différenciées pilotées par la performance.
+                                                    réunit 13 d’entre eux, titulaires d’une initiative
+Plusieurs leviers d’ac tion peuvent être
+                                                    d’excellence (IDEX), L’Initiative, dans laquelle
+actionnés dans ce but de façon progressive.
+                                                    figurent six universités ayant obtenu un label
+                                                    I-Site, et l’Alliance des universités de recherche et
+A - Différencier les universités,
+                                                    de formation (AUREF) au nombre de 35. Cette
+afin de concentrer les moyens
+                                                    différenciation de facto distingue les universités
+et de renforcer leur visibilité
+                                                    qui sont intensives en recherche de celles qui ne
+et leur ancrage territorial
+                                                    le sont pas. La répartition des moyens du Centre
+Les changements à l’œuvre doivent s’accompa-        national de la recherche scientifique (CNRS)
+gner d’une réflexion conduisant à l’ouverture       en témoigne : plus de 70 % de ses agents
+d’un nouveau cycle historique pour la recher-       permanents travaillent dans des unités mixtes
+che publique. Les esprits sont préparés à cette     avec 13 universités seulement. Cette réalité
+échéance nécessaire. Faire trop peu ou pas          n’a pas été transcrite dans les textes, ni sous la
+assez est un risque désormais reconnu. Le           forme d’une politique nationale définissant les
+consensus tend à s’inspirer des pratiques et des    missions et les canaux de financement.
+36 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+La Cour réitère l’hypothèse de travail qu’elle                   entre le potentiel de recherche et les capacités
+avait avancée en 202125, à savoir que le paysage                 de financement de l’État. La concentration
+universitaire pourrait être organisé en trois                    des financements — qui représenteraient de
+ensembles : les universités à haute intensité                    l’ordre de deux-tiers à trois-quarts de l’effort
+de recherche, qui pourraient assurer un rôle de                  national en faveur de la recherche publique —
+chef de file, former l’essentiel du potentiel de                 sur un nombre limité de priorités et d’universités
+recherche et d’innovation et bénéficier d’une                    intensives en recherche aurait vocation à devenir
+forte concentration des moyens ; les universités                 la norme. Une telle idée a connu un début de
+régionales de recherche qui, conservant des                      réalisation avec la création des universités IDEX
+écoles doctorales et des laboratoires, auraient                  et I-SITE. Ces universités à haute intensité de
+vocation à rayonner prioritairement sur leur                     recherche ont en effet bénéficié d’un schéma
+territoire et pourraient être spécialisées ; enfin,              d’allocation massive de moyens au cours des
+les universités d’enseignement supérieur ou                      premiers PIA, mais cet effet de concentration
+« collèges universitaires », dont la vocation                    s’est nettement dilué par la suite.
+serait de former les étudiants jusqu’au master.
+                                                                 Comme dans d’autres pays, les collèges
+Pour reconfigurer ce paysage, sans pour autant                   universitaires ne seraient pas des universités
+le figer, plusieurs solutions se présentent :                    de second rang : les enseignants, dont
+définir des critères quantitatifs et qualitatifs                 certains pourraient être des « agrégés de
+objectifs ; confier le travail de différenciation                l’enseignement supérieur » mieux reconnus
+à une instance indépendante, qui confirmerait                    dans leur mission, n’y feraient pas de recherche
+ses choix tous les quatre ans, comme aux                         et se consacreraient pleinement aux étudiants.
+États-Unis ; ou demander aux universités de                      À l’inverse, les enseignants-chercheurs des
+procéder elles-mêmes à cette différenciation,                    universités de recherche dégageraient des
+comme au Royaume-Uni. Une telle organisation                     marges de plus grande amplitude pour se livrer
+serait de nature à faciliter une adéquation                      à leurs travaux de recherche.
+
+    Schéma n° 3 : possible structuration des universités en fonction de leur activité de recherche
+
+
+                                     Laboratoires propres
+             Université                                                                             2/3 à 3/4
+                                     Recherche d’excellence dans plusieurs disciplines
+          à haute intensité                                                                    des financements
+            de recherche             Grands équipements de recherche                         de recherche publique
+                                     Écoles doctorales
+
+                                     Laboratoires propres
+             Université                                                                             1/4 à 1/3
+                                     Recherche d’excellence spécialisée
+             régionale                                                                         des financements
+            de recherche             Ancrage territorial                                     de recherche publique
+                                     Écoles doctorales
+
+
+                                     Formations licence et master
+        Collège universitaire
+                                     Écoles spécialisées
+
+
+
+     Source : Cour des comptes
+
+
+25. Cour des comptes, Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note sur les grands
+enjeux structurels pour la France, octobre 2021.
+                                                                                                  COUR DES COMPTES 37
+
+
+
+
+Chaque université de recherche26 s’engagerait                   Les priorités de la politique de recherche-
+dans une stratégie visant des résultats et                      i n n ovat i o n s e ra i e nt i nté g ré e s d a n s le s
+des prolongements systématiques dans le                         contrats de plan État-région, en s’adaptant à
+secteur économique tout en garantissant                         chaque région en fonction de l’écosystème
+aux laboratoires la possibilité de traduire ces                 local de l’enseignement supérieur et de la
+orientations librement. Cette stratégie locale                  recherche et du tissu industriel. Il conviendrait
+devrait également harmoniser les priorités                      également de clarifier les missions de l’État
+nationales avec les champs disciplinaires. Chefs                au niveau déconcentré, et notamment le
+de file de la recherche-innovation dans leur                    rôle du recteur délégué à la recherche et à
+territoire, les universités à haute intensité de                l’innovation et du délégué régional académique
+recherche pourraient absorber les plateformes                   à la recherche et à l’innovation, à la croisée
+techniques ou les sociétés de transfert, comme                  des différents acteurs territoriaux 28. Enfin,
+c’est le cas au Royaume-Uni, où chaque                          la présence de représentants des régions
+université de recherche abrite un Technology                    au conseil d’administration des universités
+Transfer Office pouvant compter jusqu’à                         de recherche devrait devenir la norme.
+100 personnes.                                                  Cette redéfinition du rôle des collectivités
+                                                                territoriales, et en particulier des régions, ne
+Les universités de recherche devraient
+                                                                doit pas être comprise comme un substitut à
+n o u e r d e s rel ations nouvelles ave c le s
+                                                                un désengagement financier de l’État.
+collectivités de leur territoire, notamment
+les régions. Un partage des rôles devrait                       À l’identique, les relations avec le tissu éco-
+être défini, qui permette une coordination et                   nomique devraient être une priorité majeure
+une complémentarité des actions, pour une                       pour les universités de recherche, non seulement
+réelle valeur ajoutée des interventions et des                  avec les PME et ETI implantées sur leur territoire
+financements. Il pourrait être utile de s’inspirer              mais également les grandes entreprises
+des meilleures pratiques développées dans                       nationales. Les pôles universitaires d’innovation
+certains établissements publics expérimen-                      et les clusters, dont les modèles de réussite
+taux27. Des assises régionales sur la recherche                 ne manquent pas à l’étranger, pourraient
+et l’innovation devraient être organisées,                      devenir des éléments de la marque propre à
+pour structurer la concertation entre l’État,                   chaque université de recherche29. La présence
+les collectivités locales et les universités                    de représentants du monde économique
+de recherche, échanger sur les objectifs et                     dans les instances de gouvernance des
+les résultats de la politique de recherche-                     universités de recherche gagnerait aussi à être
+innovation sur le territoire et privilégier les                 systématisée. Enfin, l’accent devrait être mis sur
+actions structurantes et complémentaires,                       l’entrepreneuriat au cœur des universités avec
+pour éviter la multiplication de micro-guichets.                des programmes d’accompagnement poussés.
+
+
+
+26. Le terme s’applique ici à l’ensemble des établissements d’enseignement supérieur intensifs en recherche.
+27. Cour des comptes, Les regroupements d’établissements d’enseignement supérieur et de recherche : premier bilan
+des établissements publics expérimentaux, observations définitives, avril 2026.
+28. Cour des comptes, Universités et territoires, rapport public thématique, février 2023.
+29. Cour des comptes, Les partenariats entre la recherche publique et les entreprises : mieux diriger les soutiens publics,
+favoriser l’engagement des chercheurs, rapport public thématique, juillet 2026.
+38 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+L’implantation territoriale des universités ne                sont possibles – et pratiquées dans d’autres
+devrait pas faire perdre de vue leur mission en               pays –, avec leurs mérites et leurs limites ; la
+direction de l’Europe et du monde. Le scénario                tentation de créer un paysage homogène peut
+de structuration permettrait de donner                        être séduisante mais rapidement se heurter
+aux universités intensives en recherche une                   à des contraintes de réalité et être source de
+visibilité plus claire de partenaire de référence             rigidités non souhaitables.
+à l’international. Il conviendrait enfin que la
+                                                              La facilité serait de créer un niveau supplé-
+stratégie nationale n’écarte pas du chantier
+                                                              mentaire de coordination, c’est-à-dire renoncer
+de la différenciation le cas des universités
+                                                              à une transformation structurelle et accroître
+spécialisées dans les seules sciences humaines
+                                                              encore la complexité du système : ce n’est pas
+et sociales.
+                                                              la voie que la Cour propose d’emprunter.
+La question se pose de savoir si les universités
+                                                              a) Une première fonction indispensable
+sont prêtes à une telle évolution, qui ne peut
+                                                              e s t c e l l e d e p i l ote r l a m i s e e n œ u v r e
+être distinguée du chantier de la modernisation
+                                                              des priorités de la politique de recherche-
+de leur gouvernance et du renforcement de
+                                                              innovation arrêtées au sommet de l’État et
+leur autonomie. Il sera essentiel, si une telle
+                                                              répartir les grandes enveloppes de crédits
+réforme est engagée, de s’appuyer sur les
+                                                              correspondantes, tant sur le volet de la
+universités intensives en recherche qui y sont
+                                                              recherche dirigée que sur celui de la recherche
+le plus prêtes, dans une logique progressive de
+                                                              exploratoire ou du financement, sensible,
+volontariat et d’expérimentation.
+                                                              des grandes infrastructures de recherche31.
+                                                              Cette mission implique de fortes capacités
+B - Rendre plus efficace le pilotage                          stratégiques, financières et juridiques, et doit
+de la programmation, du financement                           reposer sur un dialogue permanent avec
+et de l’évaluation                                            l’ensemble des parties prenantes, issues du
+                                                              monde tant de la recherche que de l’innovation.
+Un deuxième levier d’action consisterait, dans
+                                                              La structure de pilotage n’a pas vocation à
+le prolongement de la réforme qui a vu la
+                                                              disposer elle-même d’effectifs de chercheurs.
+mise en place des agences de programmes,
+                                                              Elle devrait agir sur un mode interministériel,
+à rendre plus cohérent et plus efficace le
+                                                              en lien étroit avec les agences d’innovation
+paysage des organismes de recherche, dans
+                                                              existantes (défense, santé, etc.), ainsi qu’avec les
+un effort de simplification et de plus grande
+                                                              financeurs de l’innovation dans le secteur privé
+fluidité entre recherche et innovation30. Au-delà
+                                                              (Bpifrance). Sans créer de nouvelle structure,
+de la réorganisation des structures, c’est la
+                                                              plusieurs scénarios sont envisageables :
+question de l’évolution des missions qui est en
+jeu. La tâche est ardue : plusieurs tentatives                • cette fonc tion pourrait relever d’une
+d’évolution ont échoué, ou abouti à des                       administration centrale de l’État, soit le SGPI,
+réformes mineures ; différentes conceptions                   renforcé dans sa fonction de stratège national,
+
+
+
+30. Cour des comptes, Les agences de programmes, communication à la commission des finances de l’Assemblée
+nationale, novembre 2025.
+31. Cour des comptes, Le pilotage et le financement des très grandes infrastructures de recherche, communication à la
+commission des finances du Sénat, mai 2019.
+                                                                                                 COUR DES COMPTES 39
+
+
+
+
+soit la direction générale de la recherche et de               En capitalisant sur la réforme des agences
+l’innovation (DGRI) du MESRE, mais déplacée                    de programmes, ces entités auraient
+à un niveau interministériel 32 , plus proche                  vocation à devenir des agences thématiques
+des enjeux d’innovation (volet aujourd’hui                     d e p ro g ra m m at i o n , d e f i n a n ce m e nt et
+davantage porté par la DGE et Bpifrance) et                    d’évaluation de la recherche-innovation.
+repensée pour être à même d’assurer de façon                   Couvrant l’ensemble des disciplines de
+légitime ces fonctions stratégiques ;                          recherche, elles déclineraient, chacune dans
+                                                               ses disciplines, les grandes priorités de la
+• le CNRS pourrait aussi être le candidat
+                                                               politique de recherche-innovation tout en
+naturel pour assumer une telle fonction
+                                                               s’accordant avec les laboratoires universitaires
+stratégique ; la réforme de cet organisme
+                                                               pour favoriser la recherche exploratoire
+sommital pourrait entraîner une clarification
+                                                               relevant de leur secteur. Dans une logique
+et une simplification de grande ampleur s’il
+                                                               de subsidiarité et de confiance, elles auraient
+intégrait les missions actuelles du SGPI en
+                                                               p o u r m i s s i o n d e d éf i n i r d e s st raté g i e s
+matière de recherche et de l’ANR.
+                                                               pluriannuelles sectorielles cohérentes avec la
+Une telle entité pourrait également se voir                    stratégie nationale d’ensemble, de déployer
+confier le financement de la recherche à risque,               au mieux les appels à projets, en assurant la
+domaine pour lequel la création d’une agence                   prospective spécialisée et en proposant toute
+sur le modèle des ARPA aux États-Unis, de                      mesure visant à améliorer la performance de
+l’ARIA au Royaume-Uni ou de SPRIND en                          la recherche. Elles assureraient leur mission sur
+Allemagne a été annoncée.                                      la base d’une évaluation indépendante, tournée
+b ) U n d e u x i è m e n i ve a u e st ce lu i d e l a        vers la qualité, et apporteraient leur soutien
+déclinaison sectorielle des priorités de la                    aux laboratoires universitaires dans leurs
+politique de recherche-innovation. Pour assurer                relations avec les institutions européennes
+cette fonction, dans un effort de simplification               et dans leur capacité à innover. Ainsi, la
+et d’économie, les organismes de recherche                     question pourrait être posée d’un transfert
+et les instituts du CNRS qui œuvrent dans les                  aux agences de certaines missions d’évaluation
+différentes branches de la recherche et de                     de la recherche et des laboratoires dévolues
+l’innovation — santé et biologie, transports,                  au HCERES 34 . L’instance de pilotage de la
+énergie, agro-alimentaire, sciences humaines                   politique de recherche-innovation veillerait à
+et sociales, environnement, numérique et                       la transdisciplinarité afin d’éviter les défauts
+intelligence artificielle, etc. — gagneraient à                d’une organisation en silo.
+être fusionnés et à voir leur nombre réduit33.
+
+
+
+32. Comme recommandé dans le référé sur L’administration centrale de l’enseignement supérieur et de la recherche
+que la Cour a adressé au Premier ministre en novembre 2025.
+33. La Cour a eu l’occasion de souligner la grande complexité de l’organisation matricielle actuelle du CNRS et la
+charge administrative que cela entraîne pour les chercheurs : Cour des comptes, Le Centre national de la recherche
+scientifique, observations définitives, mars 2025. Plusieurs hypothèses de rattachement d’organismes de recherche
+au CNRS ont déjà été envisagées : Cour des comptes, Rapport public annuel, 2021; Cour des comptes, L’Institut de
+recherche pour le développement : des choix stratégiques indispensables, observations définitives, mars 2021 ; Cour des
+comptes, Les comptes et la gestion de l’INSERM et d’INSERM Transfert, observations définitives, janvier 2023.
+34. Sur les difficultés du HCERES, voir Cour des comptes, Le Haut conseil de l’évaluation de la recherche et de
+l’enseignement supérieur, référé au Premier ministre, mars 2021.
+40 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+La Cour ne méconnaît pas les risques et les              priorités nationales du secteur de la recherche-
+difficultés d’un tel scénario, qui impliquerait          innovation qui relève de leur compétence ;
+de la progressivité, de l’expérimentation et             (ii) l’appui au développement des universités
+de la prudence afin de ne pas bouleverser                intensives en recherche ; (iii) leur chemin
+les trajectoires individuelles. De même,                 de transformation en agences thématiques
+les obstacles juridiques ne pourraient être              d e p ro g ra m m at i o n , d e f i n a n ce m e nt et
+surmontés qu’avec le soutien du législateur.             d’évaluation de recherche-innovation.
+Enfin, pendant la période de transition, les
+                                                         À l’issue d’un tel chantier de simplification, la
+risques d’un impact négatif sur les travaux de
+                                                         structuration du système de R&D gagnerait en
+recherche devraient être identifiés et atténués.
+                                                         lisibilité et offrirait une vision globale et précise
+Pour engager une telle réforme, de premières             du financement de la recherche et une gestion
+étapes pourraient être franchies dans le                 des moyens fluide et transparente. Si un
+cadre de stratégies différenciées pilotées               programme d’investissements d’avenir prenait
+par la performance. L’État, notamment au                 la suite de France 2030, l’instance chargée
+travers des contrats d’objectifs, de moyens              du pilotage de la politique de recherche-
+et de performance ou de lettres de mission,              innovation et les agences sectorielles devraient
+pourrait ainsi demander aux organismes                   en être les opérateurs sur le volet recherche-
+nationaux de recherche une feuille de route              innovation.
+sur trois volets essentiels : (i) le pilotage des
+
+
+          Schéma n° 4 : possible organisation cible de la recherche publique en France
+
+
+                                                                             Définition de la politique publique
+                                            Haut-conseiller                      en faveur de la recherche
+      Niveau politique
+                                  ou haut-commissaire interministériel          et de l'innovation (priorités
+                                                                                   et budget pluriannuel)
+
+                                                                               Pilotage de la mise en œuvre
+     Niveau opérationnel                  Instance de pilotage               de la politique publique en faveur
+      interdisciplinaire           (SGPI, DGRI ou CNRS reconfigurés)         de la recherche et de l'innovation
+                                                                              et répartition des financements
+
+                              Agences thématiques                               Mise en œuvre sectorielle
+     Niveau opérationnel       de programmation,          Organismes             de la politique publique
+          sectoriel              de financement             nationaux           en faveur de la recherche
+                                et d’évaluation          de recherche                et de l'innovation
+                                                        sur les domaines
+                                                          nécessitant
+                                  Laboratoires
+                                                       des infrastructures
+         Chercheurs              des universités                                   Travaux de recherche
+                                                       très spécifiques
+                                  de recherche
+
+
+
+  Source : Cour des comptes
+                                                                                                   COUR DES COMPTES 41
+
+
+
+
+C - Rééquilibrer et diversifier                                  d’augmentation significative des ressources
+les modalités de financement                                     publiques en faveur de la recherche-innovation
+de la recherche publique                                         paraît hors de portée. Les perspectives ouvertes
+                                                                 par la présente note se fondent sur cet impératif
+Un troisième levier de transformation porte sur                  de réalisme, même si des études économiques
+les modalités de financement de la recherche                     ont démontré le retour sur investissement positif
+publique, en trouvant un nouvel équilibre entre                  pour l’État des aides à la recherche-innovation, y
+soutien de base et financements compétitifs et                   compris dans le cadre du plan France 203037.
+en diversifiant les sources de financement.
+                                                                 L’effet de concentration en direction des
+Il peut apparaître légitime de soutenir que la                   universités de recherche tel que décrit plus
+recherche publique serait sous-financée.                         haut pourrait produire, pour ces dernières,
+L’attente de nombreux acteurs de voir le niveau                  une augmentation des ressources, issue d’une
+de financement public atteindre 1 % du PIB                       redirection créant un effet de masse positif. À
+doit cependant être tempérée. Ce seuil, défini                   cet effet volume, s’ajouteraient les ressources
+par la stratégie de Lisbonne, est davantage un                   libérées par les universités d’enseignement
+symbole que l’expression d’un besoin calculé                     supérieur qui ne feraient plus de recherche.
+rationnellement. Il a été rappelé par la LPR pour                Les crédits propres à l’exercice de la recher-
+les années 2021 à 2030 (3 % de R&D dans le                       che, hors masse salariale des agents de
+PIB en 2030, dont 1 % de dépenses publiques).                    l’État, auraient vocation à être répartis par la
+Mais, outre que son volet de réforme n’a pas                     structure de tête, qui disposerait des ressources
+été piloté, la trajectoire budgétaire de cette loi               actuellement dévolues à l’ANR et à la part
+de programmation n’a pas été respectée, avec                     R&D du SGPI. Il serait logique qu’elle puisse
+en outre, dans le cas notamment de l’ANR, un                     également copiloter les crédits du ministère de
+« mur de crédits de paiement » pour couvrir les                  la santé consacrés aux missions d’enseignement,
+autorisations d’engagement déjà consommées35 .                   de recherche, de référence et d’innovation,
+Dans le contexte de la sor tie de la crise                       qui sont fléchés sur la recherche hospitalo-
+sanitaire, en parallèle des réformes clés pour                   universitaire. Conformément à la stratégie
+infléchir le rythme, améliorer la qualité et                     nationale interministérielle, l’instance de
+accroître l’efficience de la dépense publique,                   pilotage de la politique de recherche-innovation
+la Cour avait souligné l’impor tance de                          serait contractuellement associée aux autres
+renforcer le niveau de croissance potentielle,                   ministères financeurs de la recherche (santé,
+en donnant la priorité à l’investissement dans                   énergie, défense, etc.) pour piloter l’orientation
+les compétences, la recherche, l’innovation et                   des ressources. Cette enveloppe financière
+l’industrie36. Aujourd’hui, dans un contexte de                  représenterait, pour la première fois, l’ensemble
+finances publiques dégradé, toute perspective                    du budget opérationnel de la recherche. Elle
+
+
+
+35. Cour des comptes, L’Agence nationale de la recherche (ANR) : une trajectoire budgétaire devenue insoutenable, une
+réponse indispensable de l’État, observations définitives, octobre 2026.
+36. Cour des comptes, Une stratégie de finances publiques pour la sortie de crise : concilier soutien à l’activité et
+soutenabilité, communication au Premier ministre, juin 2021.
+37. Conseil d’analyse économique, Des PIA à France 2030 : évaluation des aides compétitives en faveur de la croissance
+des entreprises, Ph. Aghion et al., septembre 2026.
+42 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+serait dépensée sous forme d’appels à projets ou         devrait augmenter significativement. En
+à manifestations d’intérêt, en complément de la          2025, il représente en moyenne 30 % du
+dotation de base, pour permettre aux universités         financement du projet de recherche, recherche,
+de recherche de financer le fonctionnement               en amélioration depuis 2020 (19 %), mais ne
+de leurs laboratoires et leurs travaux de                couvre pas en termes réels la masse salariale
+recherche exploratoire. Cette dotation de base           d’appui, l’immobilier (notamment la sécurité des
+pourrait représenter 20 à 25 % du total des              installations), l’amortissement d’équipements,
+crédits de recherche de chaque université, sans          ou encore l’ingénierie de projets européens. Les
+compter les crédits liés à la dévolution des             universités continuent souvent à subventionner
+moyens – ressources humaines, fonctionnement,            elles-mêmes les projets lauréats. La cible de
+équipements – actuellement gérés par les                 40 % fixée par la LPR pour 2027 constitue une
+organismes de recherche. Sa reconduction                 limite basse. Au Royaume-Uni, l’équivalent
+serait elle-même conditionnée aux résultats des          du préciput (overhead) dépasse souvent 50 à
+évaluations indépendantes et régulières de la            70 % des coûts directs, parfois davantage sur
+qualité des travaux de recherche.                        certaines disciplines.
+Pour ce qui concerne les appels à projets, la
+                                                         Au-delà de ce socle de financement, d’autres
+cible de taux de sélection fixé par la LPR, soit
+                                                         solutions existent ou pourraient exister pour
+30 %, reste un objectif louable (contre 16 % en
+                                                         augmenter les ressources de la recherche
+2020 et 24 % en 2025), compte tenu du coût de
+                                                         dans les universités. Le soutien public au
+préparation des réponses à ces appels à projets,
+                                                         développement du mécénat en faveur de la
+avec le risque d’une perte élevée de temps
+                                                         R&D constitue une première piste. Le monde
+académique et d’une inflation bureaucratique,
+                                                         philanthropique est développé en France, mais
+au détriment notamment des petites équipes.
+                                                         la part du mécénat explicitement dirigée vers
+En l’état actuel de la décrue des financements,
+                                                         la R&D et la science reste minoritaire. La mise
+il est à craindre un retour à la situation de 2020.
+                                                         en œuvre d’une politique fiscale incitative en
+De même, le « préciput » qui revient aux                 faveur de la philanthropie scientifique pourrait
+universités pour couvrir leurs coûts indirects,          avoir des effets de levier plus significatifs
+sur les appels à projets qu’elles ont remportés,         qu’une dépense fiscale généraliste.
+
+
+                          La philanthropie scientifique à l’étranger
+   Au Royaume-Uni, le Wellcome Trust a décaissé en 2024-25 1,9 Md£, ce qui en fait l’un des
+   plus grands financeurs de la recherche biomédicale au monde. La collecte de fonds pour
+   les universités, animée par les anciens élèves, est dynamique. La philanthropie y représente
+   plus de 2 % des ressources totales de la recherche, masse salariale comprise. Des exemples
+   similaires existent en Suisse (Fondation Novartis) ou au Danemark (Novo Nordisk Foundation).
+   En Allemagne, les fondations patrimoniales telles que la Volkswagen Stiftung, la Robert
+   Bosch Stiftung, la Krupp Stiftung ou la Dieter Schwarz Foundation soutiennent la recherche
+   académique ou partenariale dans un contexte de montée en puissance de la philanthropie
+   scientifique. En Suède, les fondations de la famille Wallenberg ont attribué 300 M€ en bourses
+   et financements pour la seule année 2024.
+                                                                                              COUR DES COMPTES 43
+
+
+
+
+Une réflexion pourrait être également ouverte               pratiqués à l’étranger (capital inaliénable,
+pour encourager la philanthropie scientifique               d i st r i b u t i o n p l afo n n é e d u re n d e m e nt ,
+auprès des fondations universitaires. Ces                   possibilité de fléchage). Un régime fiscal
+dernières pourraient faire l’objet d’une réforme            spécifique devrait être créé pour les dons à de
+statutaire les assimilant aux mécanismes                    telles fondations.
+des fondations universitaires (endowment)
+
+
+
+                  Les fondations universitaires (endowment) à l’étranger
+    Les fondations universitaires jouent un rôle essentiel dans certaines universités de recherche.
+    Le montant des fonds qu’elles versent dépasse les 10 Md€ à Oxford et Cambridge. Il est
+    notablement plus élevé dans les grandes universités américaines, où l’endowment provient
+    des anciens étudiants, des grandes fortunes, des philanthropes et des legs. La distribution
+    annuelle étant inférieure au rendement du capital de la fondation, celui-ci croît dans la
+    durée. La déduction du revenu imposable est nettement moindre aux États-Unis qu’en
+    France, mais cette particularité est largement compensée par des mécanismes comme le
+    don de titres et l’absence de taxation des plus-values et des successions. Le KTH Holdings de
+    l’Institut Royal de Technologie de Suède a, pour sa part, financé des centaines de start-ups.
+
+
+
+D - Unifier la gestion des personnels                       communes applicables aux enseignants-
+de recherche et mieux valoriser                             chercheurs, fort de ses 75 articles, reste
+leur travail à l’heure de l’IA                              théorique et ne trouve jamais à s’appliquer,
+                                                            même à l’échelle d’une carrière. L’enseignant-
+U n q u at r i è m e lev i e r d ’ac t i o n to u c h e à   chercheur doit partager son temps selon des
+l’unification de la gestion des chercheurs et               rythmes différents au gré des disciplines,
+enseignants-chercheurs et à une meilleure                   de son affectation ou de son évolution de
+valorisation de leur travail. Ce chantier clé               carrière. Un grand nombre d’enseignants-
+devrait, à terme, se traduire par une forme                 chercheurs consacrent bien plus que les
+d’unification de gestion, une flexibilisation               192 heures réglementaires à l’enseignement,
+des charges d’enseignement pour redonner                    comme le montre la part croissante des heures
+du temps à la recherche et, à moyens publics                complémentaires. D’autre part, un « troisième
+contraints, un arbitrage entre effectifs et                 métier » s’impose à eux depuis longtemps, celui
+rémunérations piloté par les performances.                  des charges d’organisation que les personnels
+Le schéma selon lequel les enseignants-                     administratifs sont bien en peine d’effectuer.
+chercheurs sont rémunérés pour moitié                       Le temps de la recherche effective s’en trouve
+pour leurs travaux de recherche et pour                     restreint d’autant. Les personnels sous statut
+moitié pour leur charge d’enseignement,                     de chercheurs, quant à eux, assurent aussi des
+laquelle correspond à 192 heures annuelles                  charges d’enseignement, mais sans que cela ne
+d’équivalent travaux dirigés, est une fiction               soit normé : la moitié des chercheurs du CNRS
+administrative et budgétaire. Le décret du                  assurent ainsi en moyenne un enseignement à
+6 juin 1984 fixant les dispositions statutaires             hauteur de 1/6ème du service d’un enseignant
+44 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+chercheur. Cette contribution à la formation                     obstacle à engager sans délai la démarche,
+leur est d’ailleurs indispensable aussi pour                     que la Cour a recommandée39, de refonte du
+repérer des doctorants potentiels pour leurs                     maillage territorial des UMR et de réduction
+laboratoires. Il pourrait être envisagé, à terme,                significative de leur nombre, sur des critères
+de leur confier 64 heures d’enseignement.                        d’excellence et de conformité aux priorités de
+                                                                 la politique de recherche-innovation.
+Un effort d’unification, de dynamisation et
+de simplification est indispensable. Plusieurs                   • Un deuxième scénario, à l’opposé, serait celui
+mesures pourraient être expérimentées pour,                      d’une bascule de l’intégralité des emplois de
+d’une part, estomper puis gommer la différence                   chercheurs vers les universités de recherche.
+de charge entre enseignants-chercheurs et                        Outre qu’il serait brutal , un tel schéma
+chercheurs et, d’autre part, redonner du sens à                  présenterait le défaut de l’uniformité sans
+un métier devenu trop éclaté.                                    tenir compte du fait que certains organismes
+                                                                 c a r a c té r i s é s p a r l e u r s i n f r a s t r u c t u r e s
+(i) Rassembler les agents sous un seul
+                                                                 spécifiques, dans des secteurs non couverts
+employeur. Déjà, dans sa note structurelle de
+                                                                 par les universités, comme le CEA, le Centre
+2021, la Cour avait eu l’occasion de souligner
+                                                                 national d’études spatiales (CNES) ou l’Institut
+l’intérêt d’une telle réforme : « L’université
+                                                                 français de recherche pour l’exploitation de la
+française, pour être un opérateur de recherche
+                                                                 mer (IFREMER), gagneraient à conserver leur
+compétitif, devrait rejoindre les normes
+                                                                 organisation sans rien perdre de leur statut
+appliquées dans les autres pays, ce qui n’est
+                                                                 d’employeur.
+pas possible si la gestion des laboratoires
+installés sur son site lui échappe. Elle pourrait,               • Un troisième scénario, que privilégie la Cour,
+pour cela, disposer de la délégation de gestion                  serait celui d’une réforme par étapes pour faire
+pleine et entière des UMR. Dans cette optique, il                progressivement de l’université de recherche
+serait souhaitable que les corps des chercheurs                  l’employeur de l’ensemble des chercheurs
+rattachés à ces unités soient également intégrés                 qui travaillent en son sein. Dans un premier
+et fusionnent avec ceux des enseignants                          temps, l’unification de la gestion des personnels
+chercheurs, afin que l’université en devienne                    de recherche pourrait être expérimentée sur
+l’unique employeur (et soit de la sorte en                       quelques laboratoires volontaires dans les
+mesure de lui verser des primes) »38.                            universités intensives en recherche les plus
+                                                                 préparées à assumer une telle gestion. Dans ses
+Plusieurs scénarios apparaissent envisageables                   modalités pratiques, cette unification pourrait
+sur cette question du portage des emplois de                     aussi passer par la voie du détachement ou
+chercheurs :                                                     de la mise à disposition. En outre, saisissant
+• Un premier scénario serait celui du statu                      l’occasion de départs massifs de chercheurs à la
+quo, en maintenant la particularité française                    retraite, l’État pourrait planifier une bascule des
+d’un portage par les ONR des emplois de leurs                    recrutements par les universités de recherche
+chercheurs qui travaillent dans les universités.                 et dans des disciplines prioritaires de la stratégie
+Ce scénario ne devrait cependant pas faire                       nationale en recherche-innovation. À moyen
+
+
+38. Cour des comptes, Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note sur les grands
+enjeux structurels pour la France, octobre 2021.
+39. Cour des comptes, Les unités mixtes de recherche, observations définitives, octobre 2026.
+                                                                                                    COUR DES COMPTES 45
+
+
+
+
+terme, sous l’effet de la rationalisation de leur                 Les applications d’IA et les capacités de calcul
+maillage territorial et de l’unification de la gestion            associées sont devenues indispensables
+des laboratoires par les universités concernées,                  dans l’équipement des chercheurs, non
+y compris en matière de propriété intellectuelle,                 plus comme un simple outil auxiliaire des
+les complexités liées à l’organisation en                         travaux de recherche, mais comme une
+UMR disparaîtraient de facto. Enfin, une telle                    infrastructure fondamentale de production
+organisation cible ne ferait pas obstacle au                      des connaissances scientifiques dans certains
+maintien de situations particulières, pour mener                  domaines. Il faut aussi qu’ils en maîtrisent les
+des travaux dont la nature et les infrastructures                 limites et les risques. L’un des défis critiques des
+ont vocation à rester hors du champ universitaire.                prochaines années sera d’accélérer la diffusion
+                                                                  d’usages maîtrisés d’IA pour la science, en
+(ii) Mieux répartir les tâches. Un premier enjeu
+                                                                  favorisant le développement d’outils à la pointe
+serait de flexibiliser les temps d’enseignement
+                                                                  de la technologie, notamment souverains,
+pour permettre aux enseignants-chercheurs
+                                                                  adaptés aux besoins des chercheurs.
+les plus actifs en recherche de consacrer plus
+de temps à cette activité. En particulier, toute                  (iv) Inciter les universités à valoriser le
+équipe ou tout enseignant-chercheur titulaires                    travail des chercheurs, notamment les plus
+d’un financement de l’instance nationale de                       performants, en déconcentrant et flexibilisant
+pilotage de la politique de recherche-innovation                  la gestion du schéma d’emploi et de la masse
+ou du Conseil européen de la recherche                            salariale, en vue de permettre un nouvel
+devrait être significativement déchargé de                        équilibre entre effectifs, rémunérations et
+cours. Pour leur part, les professeurs agrégés                    performances (par exemple faire le choix
+du secondaire affectés dans l’enseignement                        de recourir à moins de chercheurs mieux
+supérieur pourraient, quitte à ce que leur statut                 rémunérés et plus per formants). Cette
+soit adapté, prendre une part plus importante                     performance devrait pouvoir s’apprécier non
+dans le premier cycle universitaire, afin de                      seulement en termes de publications mais aussi
+permettre aux enseignants-chercheurs de se                        de dépôt de brevets, en évitant, dans l’esprit
+consacrer davantage à la recherche et à ses                       du Bayh-Dole Act américain, que l’instance
+prolongements dans le secteur économique.                         de pilotage de la politique de recherche-
+                                                                  innovation et les agences thématiques ne
+(iii) Accélérer le développement d’usages
+                                                                  cherchent à être cotitulaires de tels brevets
+performants de l’intelligence artificielle
+                                                                  (sauf dans certains secteurs spécifiques comme
+pour la recherche40. L’IA bouleverse le travail
+                                                                  le nucléaire ou le spatial).
+de recherche et est déjà devenue un outil
+incontournable dans la plupart des disciplines,                   (v) Valoriser la mobilité en entreprise. Le décret
+non seulement pour accélérer les découvertes                      du 6 juin 1984 prévoit laconiquement que les
+mais aussi pour renforcer les capacités et                        enseignants-chercheurs peuvent être placés en
+améliorer la précision des analyses, comme                        délégation ou détachés dans des entreprises.
+en atteste l’attribution récente de plusieurs                     La possibilité de créer une entreprise issue
+prix Nobel ou récompenses à haut niveau. Les                      de leurs recherches n’est pas envisagée, non
+progrès des derniers mois sont spectaculaires.                    plus que la valorisation de cette expérience,
+
+
+40. Cour des comptes, La stratégie nationale pour l’intelligence artificielle : consolider les succès de la politique publique
+de l’IA, élargir son champ, rapport public thématique, novembre 2025.
+46 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+par détachement ou par création d’entreprise,                    (viii) Développer de façon précoce le goût
+dans le déroulement de carrière (à l’exception                   pour la recherche. Réintroduire à l’école le goût
+du CEA où la mobilité en entreprise se fait                      des sciences et de la découverte devrait être
+plus naturellement avec clause de retour). Il                    considéré comme une priorité de premier rang.
+conviendrait de faire de la mobilité un élément                  La promotion de la recherche devrait aussi être
+de la mission de l’enseignant-chercheur. Encore                  enracinée dans les programmes du premier cycle,
+faudrait-il qu’il y soit formé, incité et accompagné,            à tout le moins dans les universités de recherche.
+comme c’est le cas dans d’autres pays.
+
+(vi) Renforcer l’attractivité du métier. La
+                                                                 E - Alléger les contraintes pour passer
+loi de programmation pour la recherche a
+                                                                 à une logique de gestion de projets
+sensiblement amélioré les débuts salariaux                       et d’évaluation systématique des
+d’un jeune recruté, mais l’augmentation a                        résultats
+souffert de l’inflation et du gel du point. La                   Un cinquième et dernier levier d’action porte
+situation des juniors dans d’autres pays est plus                sur l’allègement des contraintes qui pèsent
+avantageuse : alors qu’un début de carrière                      sur les laboratoires (« choc de simplification »)
+en France offre un salaire moyen mensuel de                      pour passer à une logique de gestion de projets
+2 200 € net, il est de 3 200 € au Royaume-Uni et                 et d’évaluation systématique des résultats.
+aux Pays-Bas, de 3 400 € en Allemagne. De plus,
+                                                                 Les pertes de temps liées aux charges administra-
+la perspective de carrière est financièrement
+                                                                 tives pourraient être significati-vement réduites
+moins avantageuse : au Royaume-Uni ou en
+                                                                 par les mesures de clarification et de dynamisa-
+Allemagne, le salaire d’un senior est à peu
+                                                                 tion du paysage de la recherche-innovation déjà
+près le double de celui d’un junior, alors que
+                                                                 évoquées : clarification du cadre stratégique et du
+la situation en France est plus comprimée. La
+                                                                 rôle des acteurs, fin de la multiplicité des tutelles
+situation s’améliorerait déjà sensiblement si
+                                                                 et des budgets des laboratoires, déconcentra-
+les juniors pouvaient débuter leur carrière en
+                                                                 tion de la gestion des chercheurs et des ensei-
+disposant d’un « emploi environné », c’est-à-
+                                                                 gnants-chercheurs au sein des universités, etc.
+dire de moyens pour lancer leurs premières
+recherches. À cela s’ajoute la difficile période                 Pour libérer pleinement le potentiel des labo-
+dite « post-doc », au cours de laquelle un jeune                 ratoires, il serait en outre nécessaire d’explorer
+chercheur vit souvent dans la précarité et dans                  les voies permettant, dans la confiance, de : (i)
+l’espérance d’une stabilisation de sa situation                  simplifier et unifier les règles de financement par
+qui se situe désormais autour de 35 ans41.                       les agences, en particulier en ne recourant plus
+                                                                 systématiquement à des appels à projets mais
+(vii) Revaloriser le doctorat. La proportion
+                                                                 en privilégiant une logique de financement plus
+d’étudiants diplômés d’un master à l’université
+                                                                 dynamique et structurante autour d’équipes-
+qui poursuivent en doctorat universitaire a
+                                                                 projets (cf. le fonctionnement des centres INRIA
+fortement baissé, passant de 11 % en 2006
+                                                                 en université) ; (ii) renforcer l’évaluation des per-
+à 3 % à la rentrée 2022 (dernière année
+                                                                 formances de la recherche-innovation.
+disponible). La perte d’attractivité et de renom
+du doctorat est un motif d’inquiétude qui                        Sur le premier volet, la quête de financements
+devrait être corrigé au plus vite.                               devrait être simplifiée. Il est inopérant de laisser
+
+
+41. Sur le défi de l’attractivité, voir par exemple Cour des comptes, Le Centre national de la recherche scientifique,
+observations définitives, février 2025.
+                                                                                   COUR DES COMPTES 47
+
+
+
+
+les chercheurs et enseignants-chercheurs                régulière (par exemple tous les cinq ans), avec
+affronter seuls la complexité des dossiers de           une appréciation à la clé qui devrait pouvoir
+financement, source de crispation et de                 conduire à renforcer les moyens des labora-
+frustration. Des cellules de soutien devraient          toires les plus performants mais aussi, le cas
+être à leur disposition. Au niveau national, la         échéant, ne pas maintenir les laboratoires les
+simplification, trop longtemps invoquée comme           moins performants. Cette évaluation pour-
+la première de toutes les priorités, doit se traduire   rait en règle générale revenir aux agences de
+en actes. Les plateformes appelsprojetsrecherche.       programmation, de financement et d’évalua-
+fr ou celle, dans le domaine des sciences               tion, dans leurs domaines de compétence. Les
+humaines et sociales, de fundit.fr, sont des            laboratoires devraient être dans l’obligation
+modèles à développer, en les rendant davantage          de répondre aux recommandations formu-
+exhaustifs et interactifs. Ouvert aux entreprises       lées et d’indiquer les suites qu’ils y donnent,
+autant qu’aux chercheurs, de sorte que des liens        et dont le suivi de la mise en œuvre devrait
+de partenariats puissent être évalués dès la            être publié. Les financements devraient tenir
+consultation, un portail partagé et accessible à        compte des résultats de l’évaluation. Les déci-
+l’international pourrait même être développé.           sions à prendre à l’issue de l’évaluation, y com-
+Sur le second volet, les laboratoires devraient         pris financières, seraient du ressort des univer-
+faire l’objet d’une évaluation indé­p endante           sités de recherche.
+
+
+                                               Conclusion
+    Le système public de recherche doit devenir plus intelligible, plus efficace et mieux adapté aux
+    enjeux contemporains de compétitivité et de souveraineté. Il faudrait pour cela expérimenter
+    de nouveaux modes d’organisation. La Cour identifie cinq chantiers essentiels, qu’il est
+    possible d’engager par étapes.
+    (i) La différenciation entre universités, déjà à l’œuvre, devrait être formalisée, afin de placer
+    celles-ci au cœur de l’écosystème de recherche-innovation, en cohérence avec les modèles
+    internationaux les plus performants, avec une meilleure adéquation entre capacités de
+    recherche et financements publics et un renforcement de leur ancrage territorial et de leurs
+    liens avec le tissu économique.
+    (ii) Parallèlement, dans le prolongement de la réforme qui a vu la mise en place des
+    agences de programmes, la cohérence et l’efficacité du pilotage de la programmation, du
+    financement et de l’évaluation de la recherche gagneraient à être renforcées, dans un effort
+    de simplification et de plus grande fluidité entre recherche et innovation.
+    (iii) Le financement de la recherche devrait, quant à lui, reposer, d’une part, sur une nouvelle
+    combinaison de crédits budgétaires et de financements compétitifs, et, d’autre part, sur le
+    développement de nouvelles sources de financements.
+    (iv) La gestion des chercheurs et des enseignants-chercheurs mériterait d’être unifiée et
+    leur travail mieux valorisé, notamment à l’heure de l’IA, qui devient une infrastructure
+    fondamentale de production des connaissances scientifiques dans certains domaines.
+    (v) Enfin, l’allègement des contraintes qui pèsent sur les laboratoires est indispensable pour
+    passer à une logique de gestion de projets et d’évaluation systématique des résultats.
+                                                                            COUR DES COMPTES 49
+
+
+
+
+CONCLUSION
+
+
+ La France possède les atouts d’une grande nation scientifique : des chercheurs
+ de rang mondial, des infrastructures reconnues, une culture de l’excellence
+ académique attestée par les plus hautes distinctions internationales. Ce
+ patrimoine est réel. Il ne doit pas, pour autant, masquer la gravité d’une
+ situation que tous les indicateurs disponibles confirment : le recul relatif de la
+ recherche et de l’innovation françaises est avéré, documenté par de nombreux
+ rapports et, pour une part, déjà engagé dans une dynamique de long terme
+ dont le renversement exigera du temps, de la volonté et de la cohérence.
+ Cette situation traduit des faiblesses structurelles que les réformes successives
+ n’ont pas su corriger. La R&D des entreprises, pourtant déterminante, reste
+ insuffisante et son développement ne constitue pas une priorité de politique
+ publique ni ne mobilise des leviers efficaces et cohérents. Les ressources de
+ la recherche publique, pourtant considérables, sont dispersées entre trop
+ d’acteurs, trop de guichets et trop de priorités concurrentes. La gouvernance
+ stratégique est absente du sommet de l’État. Le système dual universités-
+ organismes de recherche doit être repensé en profondeur. Ces maux sont
+ connus. Ce qui fait défaut, c’est la décision de les traiter ensemble, dans leur
+ interdépendance, et non par approches successives et partielles.
+ Le scénario de transformation que la Cour soumet au débat repose sur
+ le postulat suivant : à moyens publics quasi constants, une allocation
+ plus concentrée, une gouvernance plus lisible et des institutions mieux
+ responsabilisées permettraient d’obtenir des résultats significativement
+ meilleurs. Cela suppose de placer la politique publique de recherche et
+ d’innovation au plus haut niveau de l’État, de définir un nombre limité de
+ priorités nationales engageant tous les acteurs concernés, de mobiliser toute
+ la palette d’instruments possibles en faveur de la R&D des entreprises et de
+ renforcer la cohérence et la compétitivité du système public de recherche-
+ innovation, autour de cinq leviers d’action : (i) différencier les universités, afin de
+ concentrer les moyens et de renforcer leur visibilité et leur ancrage territorial ;
+ (ii) rendre plus efficace le pilotage de la programmation, du financement et de
+ l’évaluation ; (iii) rééquilibrer et diversifier les modalités de financement de la
+ recherche publique ; (iv) unifier la gestion des chercheurs et mieux valoriser
+ leur travail, et (v) alléger les contraintes pour passer à une logique de gestion de
+ projets et d’évaluation systématique des résultats.
+50 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+           Un tel chemin nécessite une volonté politique, de la progressivité dans la mise
+           en œuvre et une capacité à maintenir le cap dans la durée. Il suppose aussi
+           que la société française, dans son ensemble, reconnaisse dans la science et
+           l’innovation une condition de sa prospérité, de sa souveraineté et de sa place
+           dans le monde.
+           Les comparaisons internationales sont, à cet égard, éloquentes. Les nations
+           qui ont su mobiliser leurs forces vives autour d’une stratégie de recherche et
+           d’innovation claire et durable en ont recueilli les fruits sur plusieurs décennies.
+           La France peut s’en inspirer. Il n’y a aucune raison de différer cet effort,
+           d’autant que les grandes bifurcations technologiques – intelligence artificielle,
+           informatique quantique, biotechnologies, transition énergétique – sont déjà
+           l’œuvre.
+                                                                             COUR DES COMPTES 51
+
+
+
+
+GLOSSAIRE
+
+ – ADEME : Agence de la transition écologique
+ – ANR : Agence nationale de la recherche
+ – ARIA : Advanced Research and Invention Agency (Royaume-Uni)
+ – ARPA-E : Advanced Research Projects Agency – Energy (États-Unis)
+ – ARPA-H : Advanced Research Projects Agency for Health (États-Unis)
+ – AUREF : Alliance des universités de recherche et de formation
+ – CEA : Commissariat à l’énergie atomique et aux énergies alternatives
+ – CHU : Centre hospitalo-universitaire
+ – Cifre : Conventions industrielles de formation par la recherche
+ – CIR : Crédit impôt recherche
+ – CNES : Centre national d’études spatiales
+ – CNRS : Centre national de la recherche scientifique
+ – DARPA : Defense Advanced Research Projects Agency (États-Unis)
+ – ETI : Entreprise de taille intermédiaire
+ – GII : Global Innovation Index
+ – HCERES : Haut conseil de l’évaluation de la recherche et de l’enseignement
+   supérieur
+ – IDEX : Initiative d’excellence
+ – INRIA : Institut national de recherche en sciences et technologies du numérique
+ – INSERM : Institut national de la santé et de la recherche médicale
+ – IA : Intelligence artificielle
+ – IRT : Institut de recherche technologique
+ – I-Site : Initiatives science-innovation-territoires-économie
+ – JEI / JEC / JEII : Jeune entreprise innovante / de croissance / d’innovation à impact
+ – LABEX : Laboratoire d’excellence
+ – LPR : Loi de programmation de la recherche
+ – LRU : Loi relative aux libertés et responsabilités des universités
+ – MESRE : Ministère de l’enseignement supérieur, de la recherche et de l’espace
+ – NIH : National Institutes of Health (États-Unis)
+ – OCDE : Organisation de coopération et de développement économiques
+ – ONR : Organisme national de recherche
+ – OST : Observatoire des sciences et des technologies
+ – PEPR : Programme et équipement prioritaire de recherche
+ – PIA : Programme d’investissements d’avenir
+ – PIB : Produit intérieur brut
+ – PME : Petite et moyenne entreprise
+ – PUI : Pôle universitaire d’innovation
+52 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+                 – R&D : Recherche et développement
+                 – SATT : société d’accélération du transfert de technologies
+                 – SGPI : Secrétariat général pour l’investissement
+                 – SPRIND : Bundesagentur für Sprunginnovationen — Agence fédérale pour
+                   l’innovation de rupture (Allemagne)
+                 – UDICE : Regroupement des universités de recherche intensive françaises
+                 – UE : Union européenne
+                 – UKRI : UK Research and Innovation (Royaume-Uni)
+                 – UMR : Unité mixte de recherche
+                                                                         COUR DES COMPTES 53
+
+
+
+
+               RÉFÉRENCES AUX TRAVAUX
+                DE LA COUR DES COMPTES
+La Cour a mené de nombreux travaux ces dernières années sur lesquels elle s’est
+appuyée, en particulier les publications suivantes :
+ l   Le plan d’investissement France 2030 – Bilan à mi-parcours et enseignements
+     pour l’avenir, rapport public thématique, octobre 2026
+ l   Les unités mixtes de recherche (UMR) , observations définitives, octobre 2026
+ l   L’Agence nationale de la recherche (ANR) : une trajectoire budgétaire devenue
+     insoutenable, une réponse indispensable de l’État, observations définitives,
+     octobre 2026
+ l   L’agence de l’innovation de défense, observations définitives, octobre 2026
+ l   Les aides publiques à l’industrie : une nécessaire adaptation face à la compétition
+     internationale, note structurelle, septembre 2026
+ l   Les partenariats entre la recherche publique et les entreprises, évaluation de
+     politique publique, juillet 2026
+ l   Le soutien à l’informatique quantique : premier bilan et perspectives, rapport
+     public thématique, juillet 2026
+ l   Les regroupements d’établissements d’enseignement supérieur et de recherche :
+     premier bilan des établissements publics expérimentaux, observations définitives,
+     avril 2026
+ l   Les regroupements d’établissements d’enseignement supérieur et de recherche :
+     premier bilan des établissements publics expérimentaux, observations définitives,
+     avril 2026
+ l   L’administration centrale de l’enseignement supérieur et de la recherche, référé,
+     février 2026
+ l   La direction générale de l’enseignement supérieur et de l’insertion professionnelle
+     et la direction générale de la recherche et de l’innovation, observations
+     définitives, février 2026
+ l   La stratégie nationale pour l’intelligence artificielle : consolider les succès de
+     la politique publique de l’IA, élargir son champ, rapport public thématique,
+     novembre 2025
+ l   Les agences de programmes, communication à la commission des finances de
+     l’Assemblée nationale, novembre 2025
+ l   L’Institut national du cancer, observations définitives, octobre 2025
+54 LA POLITIQUE EN FAVEUR DE LA RECHERCHE ET DE L’INNOVATION
+
+
+
+
+         l   Le Centre national de la recherche scientifique (CNRS), observations définitives,
+             mars 2025
+         l   La mobilisation des fonds européens en matière de recherche : les programmes
+             Horizons 2020 et Horizon Europe, communication à la commission des finances
+             de l’Assemblée nationale, janvier 2025
+         l   Le Centre national d’études spatiales (CNES), observations définitives, référé, mai
+             2023
+         l   Le Centre spatial de Toulouse et la conduite des programmes orbitaux du CNES,
+             observations définitives, mai 2023
+         l   La stratégie nationale de recherche en intelligence artificielle, rapport public
+             thématique, avril 2023
+         l   Universités et territoires, rapport public thématique, février 2023
+         l   Les comptes et la gestion de l’Inserm et d’Inserm Transfert, observations
+             définitives, janvier 2023
+         l   La recherche en infectiologie, rapport public thématique, février 2022
+         l   La gestion du Commissariat à l’énergie atomique et aux énergies alternatives
+             (CEA) et ses grands projets (2013-2019), observations définitives, décembre
+             2021
+         l   Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note
+             structurelle, octobre 2021
+         l   Le financement de la recherche publique dans la lutte contre la pandémie de
+             covid19, audit flash, juillet 2021
+         l   Une stratégie de finances publiques pour la sortie de crise, communication au
+             Premier ministre, juin 2021
+         l   Le Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur
+             (Hcéres), référé, juin 2021
+         l    Les aides publiques à l’innovation des entreprises, communication à la
+             commission des finances, de l’économie générale et du contrôle budgétaire de
+             l’Assemblée nationale, avril 2021
+         l   « L’innovation de défense, un outil d’indépendance stratégique et économique à
+             renforcer », rapport public annuel, tome 2, mars 2021
+
+          Les publications de la Cour des comptes sont consultables sur le site Internet :
+                                        www. ccomptes.fr
+            La présente note
+    est disponible sur le site internet
+de la Cour des comptes : www.ccomptes.fr
+
+
+
+
+          LES ENJEUX STRUCTURELS
+                  POUR LA FRANCE
+                                    DÉCEMBRE 2026
+

@@ -1,0 +1,2263 @@
+TITRE: Note thématique - L’enseignement scolaire
+PAGE: https://www.ccomptes.fr/fr/publications/note-thematique-lenseignement-scolaire
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/20261116-note-thematique-investissements-Etat-dans-infrastructures-de-transports_0.pdf
+
+   ENTITÉS ET POLITIQUES PUBLIQUES
+
+
+
+
+ LES INVESTISSEMENTS
+       DE L’ÉTAT DANS
+LES INFRASTRUCTURES
+       DE TRANSPORTS
+         DONNER LA PRIORITÉ
+      AUX RÉSEAUX EXISTANTS
+
+
+
+
+       LES ENJEUX STRUCTURELS
+               POUR LA FRANCE
+                    NOVEMBRE 2026
+                                                          COUR DES COMPTES 3
+
+
+
+
+                                         SOMMAIRE
+
+
+ 5   AVERTISSEMENT
+
+ 7   SYNTHÈSE
+
+10   INTRODUCTION
+
+12   1 - UNE PROGRAMMATION INSUFFISANTE
+          DES INVESTISSEMENTS
+
+12		       A - Un cadre de programmation insuffisamment
+               structuré pour coordonner et arbitrer les
+               investissements
+19		       B - Une hausse des investissements qui n’a pas
+               permis d’enrayer la dégradation des réseaux
+
+23	2 - UN RISQUE AVÉRÉ D’INSOUTENABILITÉ
+        FINANCIÈRE
+
+24		A - Des engagements de financement croissants,
+         sans visibilité suffisante sur le cadencement
+         des paiements
+26		       B - Des besoins supplémentaires en voie
+               d’être précisés
+29		C - Une insoutenabilité financière qui nécessite
+         de hiérarchiser les dépenses
+
+33	3 - LA NÉCESSITÉ DE CONCENTRER LES FINANCEMENTS
+        SUR LES RÉSEAUX EXISTANTS
+
+33		A - Une programmation pluriannuelle
+         des investissements à construire
+         en privilégiant les réseaux existants
+39		       B - Une programmation appuyée sur des outils
+               de diagnostic, de planification et d’évaluation
+SOMMAIRE
+
+
+43   CONCLUSION
+
+44   RÉFÉRENCES AUX TRAVAUX DE LA COUR DES COMPTES
+
+45   ANNEXE : LES GRANDS PROJETS ÉTUDIÉS PAR LE COI
+                                                                     COUR DES COMPTES 5
+
+
+
+
+                                    AVERTISSEMENT
+
+La présente note de synthèse sectorielle fait partie d’une série de
+travaux réalisés par la Cour des comptes conformément à sa mission
+constitutionnelle d’information des citoyens et aux dispositions du 5° de
+l’article R. 143-11 du code des juridictions financières.
+La vocation de ces notes est de présenter de façon concise la synthèse des
+principales observations dressées par la juridiction financière à l’occasion
+de travaux antérieurement publiés, de les actualiser si nécessaire et de les
+mettre en perspective à l’échelle d’un secteur ou d’un domaine de l’action
+publique, dont le poids financier est significatif. Cette contribution à une
+appréciation documentée et précise des enjeux de politique publique ne
+prétend pas à l’exhaustivité mais la Cour a veillé à couvrir des domaines
+variés et structurants en s’appuyant sur des travaux approfondis et récents.
+Comme par le passé, la Cour vise ainsi à nourrir le débat public en ouvrant
+différentes voies de réformes possibles. Ces notes traitent de segments
+de l’action publique essentiels pour rétablir l’équilibre et la soutenabilité
+des finances publiques tout en veillant au respect des grands équilibres
+nationaux et aux politiques qui les soutiennent (compétitivité, équité
+sociale, formation, transition écologique, défense nationale, etc.).
+La présente note a été délibérée le 3 juillet 2026 par la deuxième chambre,
+présidée par Mme Mercereau, présidente de chambre et composée de
+Mme Julienne, conseillère maître, et MM. Guéroult et Blanchot, conseillers
+maîtres, ainsi que, en tant que rapporteures, Mmes Pradeilles, conseillère
+référendaire, et Ionesco, conseillère référendaire en service extraordinaire,
+et, en tant que contre-rapporteur, M. Kesler, conseiller maître.
+Elle a été examinée et approuvée, le 22 septembre 2026, par le comité du
+rapport public et des programmes de la Cour des comptes, composé de
+Mme de Montchalin, Première présidente, M. Hayez, Rapporteur général,
+Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé et M. Glimet, rpésidentes
+et présidents de chambres de la Cour, Mme de Mazière, présidente par intérim
+de la troisième chambre, M. Albertini, M. Vught, M. Roux, Mme Daussin-
+Charpantier et Mme Renet, présidentes et présidents de chambre régionale
+des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
+Les publications de la Cour des comptes sont accessibles en ligne sur le site
+internet de la Cour et des chambres régionales et territoriales des comptes :
+www.ccomptes.fr.
+                                                                              COUR DES COMPTES 7
+
+
+
+
+                                                           SYNTHÈSE
+Les transports occupent une place centrale dans le fonctionnement de
+l’économie, dans l’organisation des territoires et dans la transition écologique.
+Les administrations publiques représentent environ 40 % des investissements
+nationaux dans ce secteur, soit près de 30 Md€ en 2024 : les trois quarts
+relèvent des collectivités territoriales et un quart de l’État et des gestionnaires
+d’infrastructure publics nationaux, tels que SNCF Réseau ou Voies navigables
+de France. La présente note porte sur ces derniers investissements, dont le rôle
+dépasse les seuls montants directs, en raison de leur effet d’entraînement sur
+les autres acteurs publics et privés ainsi que de la responsabilité de l’État dans la
+définition des priorités nationales de mobilité.
+La programmation de ces investissements demeure insuffisamment structurée
+au regard des enjeux auxquels elle doit répondre. Elle repose sur une architecture
+institutionnelle complexe, compte tenu du rôle des collectivités locales et des
+gestionnaires nationaux d’infrastructure. La multiplicité des circuits de financement ne
+facilite pas non plus le pilotage. Le cadre introduit par la loi d’orientation des mobilités
+a constitué un premier effort de programmation, mais n’a pas été prolongé par une
+trajectoire d’investissement clairement définie au-delà de 2023. Les outils d’évaluation
+socio-économique n’éclairent par ailleurs qu’imparfaitement les décisions. Surtout,
+les investissements de l’État, d’un montant de 6,7 Md€ sur 77 Md€ en 2025, se
+partagent encore à parts égales entre les nouveaux projets et la régénération et la
+modernisation des réseaux existants. Malgré une hausse des concours de l’État depuis
+2019, la dégradation de l’état de ces réseaux n’a pas été enrayée.
+L’absence de programmation et de hiérarchisation conduit aujourd’hui à une
+insoutenabilité budgétaire. Les engagements de l’État progressent rapidement,
+sans visibilité suffisante sur leur échéancier de paiement ni sur le coût complet des
+projets financés. Dans le même temps, les besoins en matière de régénération et
+de modernisation des réseaux existants ainsi que les investissements potentiels
+dans les grands projets d’infrastructures sont en forte croissance, alors que les
+ressources prévisibles restent instables et insuffisantes pour couvrir l’ensemble
+des ambitions affichées. Les projections font ainsi apparaître une impasse durable
+de financement, qui pourrait dépasser 20 Md€ sur les dix prochaines années.
+Dans ce contexte, les marges de manœuvre budgétaires apparaissent désormais
+insuffisantes pour poursuivre simultanément l’ensemble des objectifs affichés.
+Comme l’a récemment explicité le Conseil d’orientation des infrastructures (COI),
+« le temps des choix » est devant nous. À ressources constantes, il est indispensable
+d’accorder la priorité à la régénération des réseaux existants et de faire une pause,
+qui ne serait d’ailleurs pas suffisante, dans l’engagement de nouveaux grands
+projets d’infrastructure non encore lancés.
+8 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+            SYNTHÈSE
+        Ces constats appellent la mise en place d’une programmation et d’une hiérarchi-
+        sation réelle des investissements de l’État en matière d’infrastructures, afin de
+        répondre aux besoins urgents de maintien du niveau de service des réseaux existants.
+        Le projet de loi-cadre déposé en février 2026 marque de ce point de vue une étape
+        utile, mais encore inaboutie.
+
+
+
+
+  L E S I N V E S T I S S E M E N T S D E L’ É T A T
+  DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+                                                       2035
+                                           2027 2030
+                                                                                                     !
+
+                                                                                                     !
+
+
+  2025 2027 2030 2035
+
+
+
+
+                                Donner la priorité
+                              aux investissements             Mettre en cohérence
+                              dans la régénération             la programmation      Renforcer les outils
+      Construire
+                               et la modernisation            des investissements      de diagnostic,
+  une programmation
+                              des réseaux existants            avec les exigences     de planification
+     pluriannuelle
+                                et ne pas engager              de la planification     et d’évaluation
+                              de nouveaux grands                   écologique
+                             projets d’infrastructure
+
+ Source : Cour des comptes
+                                                                                           COUR DES COMPTES 9
+
+
+
+
+Chiffres clés :
+
+    • 77 Md€ d’investissements publics et privés dans les transports en
+      2024, dont 47 Md€ issus des entreprises et 23 Md€ portés par
+      les administrations publiques locales, le solde étant constitué par les
+      administrations publiques centrales (État, Agence de financement des
+      infrastructures de transport de France, SNCF Réseau et Voies navigables
+      de France, etc.) ;
+      Source : bilan annuel des transports pour 2024
+
+    • 6,7  Md€ de financements budgétaires de l’État en 2025, dont
+      4,2 Md€ transitant par le budget général, 1,5 Md€ de financements
+      directs de l’Agence de financement des infrastructures de transport de
+      France et 1 Md€ de taxes affectées à la Société des grands projets ;
+      Source : Cour des comptes, sur la base des rapports annuels de performance pour 2025
+
+    • 51 % des financements de l’État ont été consacrés au développement
+      de nouvelles infrastructures entre 2020 et 2025, contre 49                               % à la
+      régénération et à la modernisation des réseaux existants.
+      Source : Cour des comptes sur la base des rapports annuels de performance et des rapports
+      annuels de l’AFITF ;
+
+    • Des besoins supplémentaires pour la régénération et la modernisation des
+      réseaux existants estimés entre 2 et 3 Md€ par an ;
+      Source : conférence Ambition France Transports et le Conseil d’orientation des infrastructures (COI),
+      Grands projets : le temps des choix, avril 2026
+
+    • Un portefeuille de 18 grands projets de nouvelles infrastructures (lancés
+      ou non) représentant 30 Md€ à la charge de l’État, soit au moins 1 Md€
+      supplémentaire par an ;
+      Source : Conseil d’orientation des infrastructures (COI), Grands projets : le temps des choix,
+      avril 2026
+
+    • En l’absence de hiérarchisation des investissements, une impasse de finan-
+      cement qui pourrait atteindre 20 Md€ entre 2026 et 2037.
+      Source : Cour des comptes sur la base du rapport de la conférence Ambition France Transports
+      et Conseil d’orientation des infrastructures (COI), Grands projets : le temps des choix, avril 2026
+  INTRODUCTION
+Les infrastructures et matériels de transport constituent un élément structurant du
+fonctionnement de l’économie et de l’organisation des territoires. Premier secteur
+en matière d’émissions de gaz à effet de serre en France avec un poids de 34 %,
+les transports sont également appelés à jouer un rôle central dans la transition
+écologique.
+La France possède un réseau d’infrastructures particulièrement étendu – le
+premier réseau navigable, le deuxième réseau ferroviaire et le troisième réseau
+routier structurant en Europe. Celui-ci nécessite un niveau d’investissement
+élevé, y compris pour le matériel, atteignant 77 Md€ en 2024, tous financeurs
+confondus. Les administrations publiques représentent environ 40 % de cet effort,
+soit 30 Md€, dont les trois quarts sont portés par les administrations publiques
+locales et un quart par les administrations publiques centrales. Cette répartition
+reflète le partage des compétences en matière de mobilité : les collectivités
+territoriales jouent un rôle majeur dans le financement et l’organisation des
+transports du quotidien, ce qui implique des investissements importants, tandis
+que l’État demeure responsable des grands réseaux nationaux, de la définition des
+orientations stratégiques et de la programmation des infrastructures structurantes.
+La présente note se concentre sur les investissements relevant de l’intervention
+de l’État dans les infrastructures et matériels de transport, au sein desquels
+les infrastructures ont une place prédominante. Ce périmètre se justifie non
+seulement par le rôle de financeur exercé par l’État, mais également par sa
+fonction d’ensemblier dans la définition des priorités nationales de mobilité et
+la coordination des acteurs publics. Les financements de l’État jouent enfin un
+rôle déterminant d’effet de levier sur les autres financeurs publics et privés. La
+note ne traite pas des investissements nécessaires pour améliorer l’accessibilité
+des transports aux personnes en situation de handicap. Elle exclut également les
+investissements dans les plateformes aéroportuaires financés dans le cadre de leur
+contrat par les recettes commerciales et par les redevances.
+Dans un contexte de vieillissement des réseaux, d’exigences accrues liées à la
+transition écologique et de tension budgétaire, la question de la programmation et
+du financement des investissements de l’État dans les infrastructures de transports
+se pose avec une acuité particulière. Elle a notamment fait l’objet de travaux
+récurrents de la Cour ces dernières années. De leur côté, les pouvoirs publics ont
+engagé récemment plusieurs initiatives visant à réexaminer les conditions de
+financement des infrastructures de transport. Le Gouvernement a lancé en mai
+2025 la conférence nationale Ambition France Transports, réunissant élus, acteurs
+du secteur et représentants des usagers afin d’établir un diagnostic partagé sur les
+besoins d’investissement dans les réseaux et les modalités de leur financement à
+long terme. Dans le prolongement de ces travaux, il a déposé au mois de février
+                                                                         COUR DES COMPTES 11
+
+
+
+
+                                         INTRODUCTION
+2026 devant le Parlement un projet de loi-cadre relatif au développement des
+transports, destiné à définir un cadre pluriannuel d’investissement pour les années
+à venir, qui a été voté par le Sénat.
+Cette note examine les conditions dans lesquelles l’État programme et finance
+les investissements dans les infrastructures et matériels de transport. Elle montre
+que la programmation actuelle demeure insuffisante (I) avec un risque avéré
+d’insoutenabilité financière (II) et elle souligne par conséquent la nécessité de
+concentrer les financements sur les réseaux existants (III).
+12 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+1 - UNE PROGRAMMATION INSUFFISANTE DES INVESTISSEMENTS
+
+Dans un contexte de ressources publiques                  L’AFITF est l’opérateur qui décline ces décisions
+durablement contraintes, la question n’est plus           dans leur volet financier, en complément des
+seulement d’accroître les investissements, mais           différents gestionnaires d’infrastructures dans
+de déterminer ceux qui présentent le caractère            leur domaine spécialisé.
+le plus prioritaire. L’enjeu central devient alors la
+                                                          Ce modèle fonctionne cependant imparfai-
+capacité de l’État à identifier les investissements
+                                                          tement.
+les plus urgents et à justifier les priorités retenues.
+Malgré l’introduction, par la loi d’orientation           D’abord, parce que les investissements dans
+des mobilités (LOM), d’une première trajectoire           les infrastructures font largement l’objet
+pluriannuelle d’investissement, le cadre actuel           de cofinancements avec les collectivités
+de programmation des investissements dans                 territoriales, notamment dans le cadre des
+les infrastructures de transports présente                contrats de plan État-région (CPER). Ces
+encore d’importantes limites, tant sur le plan            derniers sont essentiellement construits
+institutionnel que financier. La progression réelle       selon une logique ascendante fondée sur la
+des financements engagée depuis 2020 n’a en               négociation entre les préfets de région et
+outre pas permis de réorienter suffisamment               les exécutifs régionaux autour de dossiers
+l’effor t public vers la régénération et la               locaux, plus que sur la déclinaison de priorités
+modernisation des réseaux existants, dont l’état          nationales. De plus, leur gestion est très
+continue de se dégrader.                                  déconcentrée. Ce mode de fonctionnement
+                                                          limite la capacité de toutes les administrations
+A - Un cadre de programmation                             centrales impliquées à disposer d’une vision
+insuffisamment structuré                                  précise des dépenses contractualisées et à
+pour coordonner et arbitrer                               s’assurer que les priorités de l’ensemble des
+les investissements                                       acteurs sont toujours pleinement articulées.
+                                                          Il pose également des difficultés en matière
+1. Un rôle d’arbitre imparfaitement                       de suivi et de pilotage budgétaire, les crédits
+exercé par l’État                                         inscrits dans le cadre des CPER étant marqués
+                                                          par une sous-exécution récurrente à l’origine
+L a programmation des investissements
+                                                          de plusieurs centaines de millions d’euros de
+repose en théorie sur un schéma simple, avec
+                                                          reports d’une année sur l’autre.
+des instances aux compétences bien définies.
+Le Conseil d’orientation des infrastructures              À cette fragmentation s’ajoutent des engage-
+(COI), une instance consultative créée par la             ments pris par l’État sur de grands projets
+loi d’orientation des mobilités et placée auprès          d’infrastructures, dont les conséquences
+du ministre chargé des transports, propose                financières de long terme pèsent sur les
+au gouvernement des orientations en matière               ressources effectivement disponibles et rendent
+d’infrastructures. Le Gouvernement arrête                 difficile le respect des priorités en faveur de la
+des budgets annuels voire des orientations                régénération des réseaux existants.
+pluriannuelles permettant d’engager au sens
+juridique du terme des projets d’infrastructure.
+                                                                                                 COUR DES COMPTES 13
+
+
+
+
+L’articulation entre les priorités définies au                 (COI), qui réunit dix-neuf membres associant
+niveau national et les projets soutenus                        parlementaires, élus locaux, représentants
+localement reste donc perfectible.                             de l’État et personnalités qualifiées dans
+                                                               les domaines des transpor ts, joue un
+Ensuite, parce que la multiplicité des opérateurs
+                                                               rôle consultatif auprès de l’État dans la
+et des sources de financement rend difficile
+                                                               définition de la programmation, tous modes
+une vision consolidée de l’effor t global
+                                                               confondus, mais le cadre de son intervention
+d’investissement, notamment dans les secteurs
+                                                               demeure peu formalisé. Le COI est en effet
+ferroviaire et fluvial où une part importante
+                                                               saisi à la demande du Gouvernement, qui
+des dépenses est directement portée par SNCF
+                                                               détermine son programme de travail, sans
+Réseau et Voies navigables de France sur leurs
+                                                               que cette consultation revête un caractère
+recettes propres1. Le niveau de financement
+                                                               obligatoire avant les principales décisions
+alloué à la régénération et à la modernisation
+                                                               de programmation ou de financement : le
+du réseau ferroviaire est ainsi déterminé par
+                                                               Gouvernement peut ainsi engager ou confirmer
+le contrat de performance qui résulte d’une
+                                                               des projets en dehors de toute saisine du COI.
+négociation entre l’État et le groupe SNCF.
+                                                               En outre, ses rapports constituent des avis
+À ces différents acteurs s’est ajoutée récem-                  particulièrement documentés et reconnus
+ment la Société des grands projets (SGP) du                    mais ils n’ont pas toujours pour résultat une
+fait de l’élargissement de ses missions : celle-ci             hiérarchisation explicite des différents projets
+est désormais compétente, en application de la                 dans un cadre budgétaire donné2. Enfin, le COI
+loi du 27 décembre 2023 relative aux services                  ne dispose pas de tout le temps et des moyens
+express régionaux métropolitains (SERM), pour                  suffisants pour conduire des contre-expertises
+intervenir sur l’ensemble du territoire. Elle peut             approfondies, apprécier de manière robuste les
+être mobilisée par les collectivités pour élaborer             impacts environnementaux ou proposer des
+des projets, en assurer la maîtrise d’ouvrage                  ressources alternatives de financement3.
+mais aussi contribuer à leur financement alors
+                                                               Une programmation plus exhaustive que celle
+que l’AFITF intervient déjà comme financeur
+                                                               proposée par la dernière loi d’orientation des
+en matière de transports ferroviaire et de
+                                                               mobilités, mais aussi plus précise, est désormais
+transports collectifs urbains.
+                                                               nécessaire.
+La coordination de ces différents acteurs (État
+et collectivités locales principalement) n’est
+pas aisée et l’État peine à définir des priorités
+et à arbitrer entre les différents projets de
+régénération et de développement. Certes,
+le Conseil d’orientation des infrastructures
+
+
+1. Voies Navigables de France et SNCF Réseau autofinancent en effet une partie de leurs investissements sur la base
+de redevances perçues ou de péages
+2. Une analyse documentée de 18 grands projets d’infrastructures a été réalisée dans le cadre de son rapport
+Grands projets, le temps des choix, publié en avril 2026. Elle n’a néanmoins conduit qu’à écarter deux projets et à en
+questionner trois autres, sans hiérarchisation explicite de ceux retenus.
+3. Cf. Cour des comptes, L’Agence de financement des infrastructures de transport de France (AFITF), observations
+définitives, mars 2024.
+14 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+2. Une architecture budgétaire complexe,                      reversé à SNCF Réseau. Enfin, une part résiduelle
+marquée par un recours prédominant                            des crédits transite par des programmes du
+aux recettes affectées                                        budget général6 placés sous l’autorité d’autres
+                                                              responsables que le ministère des transports.
+L’existence de nombreux intervenants en matière
+                                                              L’information présentée dans les annexes
+de financement des infrastructures de transports,
+                                                              budgétaires du programme 203 a toutefois été
+État et grands opérateurs, en sus des collectivités
+                                                              récemment enrichie, ce qui améliore la lisibilité
+locales, rend l’architecture des financements
+                                                              de la répartition des financements. Il reste que
+complexe et leur lisibilité limitée. Ce constat est
+                                                              l’existence de deux canaux de financement,
+récurrent, tant dans les travaux parlementaires4
+                                                              AFITF, d’une part, et programme 203, d’autre
+que dans ceux de la Cour5, et renvoie à l’absence
+                                                              part, ne facilite pas la lecture de l’effort financier
+d’un cadre consolidé permettant d’appréhender
+                                                              global et de sa répartition au travers d’un seul
+de manière globale l’effort financier de l’État en
+                                                              instrument.
+faveur des infrastructures et des mobilités.
+                                                              Ainsi, les financements de l’État7 s’élèvent à
+Une part substantielle des crédits transite
+                                                              environ 6,7 Md€ en 2025 (cf. schéma n° 1),
+sous forme de fonds de concours rattachés au
+                                                              incluant l’AFITF, le budget de l’État et les taxes
+programme 203 Infrastructures et services de
+                                                              affectées à la SGP. L’analyse de leur origine
+transport. L’AFITF, financée majoritairement
+                                                              montre que l’État ne finance sur crédits
+par des taxes affectées et, plus récemment,
+                                                              budgétaires que 0,8 Md€ par an, soit environ
+par des crédits du plan de relance, reverse près
+                                                              15 % du montant total. Le reste est constitué
+de 60 % de ses ressources à ce programme au
+                                                              de recettes, fiscales et non fiscales, affectées à
+titre de la régénération du réseau routier et
+                                                              l’AFITF, mais aussi à la SGP et au budget de l’État,
+des co-financements aux contrats de plan État-
+                                                              pour un montant d’environ 6 Md€ en 2025.
+région (CPER). Parallèlement, les dividendes issus
+de la participation de l’État dans le capital du              L’AFITF 8 ne contribue qu’imparfaitement à
+groupe SNCF sont affectés au financement du                   améliorer la lisibilité de la politique d’investis-
+réseau ferroviaire au travers d’un second fonds               sement, son champ d’intervention n’englobant
+de concours rattaché au programme 203 puis                    que la moitié des financements de l’État dans
+
+
+
+4. Cf. Commission des finances de l’Assemblée nationale, rapport sur le projet de loi de finances 2025 (pages 21 et 22).
+5. Cf. Cour des comptes, notes annuelles d’analyse de l’exécution budgétaire de la mission Écologie, développement et
+mobilité durables.
+6. Les programmes 380 Fonds d’accélération de la transition écologique dans les territoires et 174 Énergie, climat et
+après-mines soutiennent le déploiement d’infrastructures de recharge, les aménagements cyclables ou encore les
+zones à faibles émissions ; le programme 190 relevant de la mission Recherche et la mission Contrôle et exploitation
+aériens concourent au financement de l’innovation et de la sécurité dans le domaine aérien ; le programme 869 porte
+le prêt à la société concessionnaire de la liaison express entre Paris et l’aéroport Charles-de-Gaulle (2,3 Md€ sur une
+durée de 40 ans) ; les dotations d’investissement de l’État aux collectivités transitant par le programme 119 Concours
+financiers aux collectivités territoriales et à leurs groupements financent également pour partie les mobilités.
+7. Le périmètre retenu est celui de la norme de dépenses fixée par la loi de programmation pour 2023 à 2027, auquel
+ont été ajoutés les décaissements du programme 869 Prêts à la société concessionnaire de la liaison express entre Paris
+et l’aéroport Paris - Charles-de-Gaulle.
+8. L’AFITF a initialement été créée pour apporter la part de l’État au financement des projets d’infrastructures
+nationales décidés par le comité interministériel d’aménagement et de développement du territoire (CIADT), qui avait
+planifié, en 2003, les infrastructures de transport majeures à réaliser en France à l’horizon 2025. Son budget devait
+être alimenté par des ressources spécifiques et pérennes, à savoir les dividendes versés par les sociétés d’économie
+mixte à caractère autoroutier, dans un contexte marqué par la fin de l’« adossement », qui permettait jusque-là de
+financer de nouvelles sections grâce aux recettes des concessions existantes.
+                                                                                                  COUR DES COMPTES 15
+
+
+
+
+ce domaine. Il en résulte également une limite                  que les trajectoires d’investissement qu’ils ont pu
+pour les travaux du COI comme pour la loi                       fixer par le passé concernaient principalement le
+d’orientation des mobilités (cf. 1.1.3), dès lors               périmètre d’intervention de l’AFITF.
+
+                     Schéma simplifié des flux de financements de l’État en 2025
+                          en matière d’investissement dans les transports
+
+
+
+
+     Source : Cour des comptes, d’après données de la note d’exécution budgétaire 2025
+     Note : les crédits transitant par le budget de l’État (4,2 Md€ en 2025), issus à 90 % du rattachement de trois
+     fonds de concours au programme 203, sont consacrés au co-financement des contrats de plan État-région
+     tous modes de transport confondus, à la régénération des réseaux ferroviaire et routier national non concédé
+     et au prêt alloué au projet Charles de Gaulle Express. Les financements directs de l’AFITF (1,5 Md€ en 2025)
+     concernent essentiellement les nouvelles infrastructures ferroviaires, les investissements nécessaires aux trains
+     d’équilibre du territoire et la régénération fluviale. Les taxes affectées à la SGP concourent au financement des
+     nouvelles lignes du Grand Paris Express.
+     Note de lecture : les camemberts à droite illustrent, pour chaque mode de transport, la part des financements
+     de l’État qui lui est affectée.
+
+
+
+3. Une programmation pluriannuelle                              puis commission Mobilité 21 en 2013), la loi
+encore lacunaire malgré la loi                                  n° 2019-1428 du 24 décembre 2019 d’orienta-
+d’orientation des mobilités                                     tion des mobilités (LOM) a marqué une étape
+                                                                importante dans la construction d’un cadre de
+Après plusieurs exercices de planification et
+                                                                programmation des investissements de transport.
+de hiérarchisation conduits depuis le début
+des années 2000 (conseil interministériel                       Présentée par le Gouvernement comme un
+d ’a m é n ag e m e nt et d e d éve lo p p e m e nt             moyen de « sortir des promesses non financées
+du territoire de 2003, schéma national                          du passé et définir pour la première fois de
+d’infrastructures de transpor t de 2011,                        manière claire, priorisée et financée la politique
+16 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+d’investissement dans les transports pour                       arrivée à son terme et il n’existe pas d’orientations
+la prochaine décennie »9, elle a introduit une                  au-delà de cette échéance, même avec un
+première trajectoire pluriannuelle de dépenses                  caractère indicatif. Dans ce contexte, le COI a été
+pour l’AFITF à hauteur de 13,7 Md€ courants sur                 chargé par le ministère d’élaborer une nouvelle
+la période 2019-2023 (soit 2,7 Md€ par an), ainsi               programmation sur dix ans (2022-2032). Ses
+que cinq priorités d’investissement (entretien                  travaux, remis début 2023, ont conduit à proposer
+et modernisation des réseaux, désaturation                      trois scénarios d’investissement différenciés
+des grands nœuds ferroviaires, désenclave-                      par leur niveau d’ambition. Le scénario dit de
+ment routier, mobilités les moins polluantes et                 « planification écologique », qui prévoyait un
+report modal).                                                  doublement des crédits de l’AFITF sur la
+                                                                période 2023-2027 (23,7 Md€2021, soit 25,8 Md€
+Toutefois, comme l’a montré la Cour dans son
+                                                                courants), a été retenu comme référence par
+bilan de la LOM10, ce cadre de programmation
+                                                                le Gouvernement. Toutefois, cette trajectoire
+présentait plusieurs limites. En premier lieu,
+                                                                a été rapidement remise en cause du fait de la
+il ne couvrait qu’une fraction de l’effort
+                                                                contrainte pesant sur les finances publiques. Les
+d’investissement public dans les transports :
+                                                                recettes affectées à l’agence ont d’abord été
+en étaient exclus les f inancements des
+                                                                ramenées à 20,1 Md€ dans le cadre de la loi de
+opérateurs et des collectivités locales sur les
+                                                                programmation des finances publiques pour
+grands projets. En deuxième lieu, un peu plus
+                                                                les années 2023 à 2027, avant de faire l’objet de
+de la moitié de l’enveloppe était explicitement
+                                                                nouvelles réductions lors des exercices 2025 et
+fléchée vers les cinq priorités définies, laissant
+                                                                2026. Au total, si les crédits consacrés à l’AFITF
+une part importante des crédits sans affectation
+                                                                ont continué de progresser sur la période 2023-
+précise : la trajectoire était définie à un niveau
+                                                                2025, ils demeurent inférieurs d’environ 1,5 Md€
+très agrégé, sans distinction par mode de
+                                                                en cumul (- 10 %) à la trajectoire préconisée
+transport ou entre nouvelles infrastructures
+                                                                par le COI. Face à l’absence de respect de
+et effort de régénération. En troisième lieu, la
+                                                                cette trajectoire, il apparaît nécessaire de fixer
+loi ne prévoyait pas d’objectifs ni d’indicateurs
+                                                                un nouveau cadre de programmation tenant
+permettant d’en apprécier les effets, par exemple
+                                                                notamment compte de la contrainte pesant sur
+en matière de rajeunissement des réseaux, de
+                                                                les finances publiques.
+qualité de service ou de transition écologique et
+elle n’était pas non plus assortie d’un dispositif
+structuré d’évaluation, ce qui limitait la capacité             4. Une méthode d’évaluation qui ne sert
+à apprécier, dans la durée, les résultats obtenus :             pas toujours d’outil à la décision
+les priorités définies n’ont ainsi fait l’objet d’aucun
+                                                                L’évaluation socio-économique d’un inves-
+suivi spécifique. Enfin, la loi ne contenait pas
+                                                                tissement public vise à apprécier son utilité
+de dispositions relatives au financement des
+                                                                collective au-delà de sa rentabilité financière, en
+différents investissements, non plus qu’au
+                                                                comparant, avant l’enquête publique, l’ensemble
+financement des services de transport.
+                                                                des coûts et des bénéfices attendus, incluant
+La trajectoire d’investissement définie par la                  le service rendu aux usagers et les externalités
+LOM pour la période 2019-2023 est désormais                     environnementales, économiques et territoriales.
+
+
+
+9. Dossier de présentation du projet de loi d’orientation des mobilités.
+10. Cf. Cour des comptes, Bilan de la loi d’orientation des mobilités, rapport public thématique, avril 2026.
+                                                                                                  COUR DES COMPTES 17
+
+
+
+
+Elle repose toutefois sur des hypothèses                         nouvelles infrastructures, en particulier routiers,
+nombreuses et sur la monétarisation d’effets                     et aboutissent, d’autre part, à une forte sensibilité
+parfois difficiles à quantifier, qui conduisent,                 des résultats à l’évolution temporelle de certains
+d’une part, à valoriser davantage les projets de                 sous-jacents.
+
+                    Schéma n° 2 : liste des critères pris en compte dans l’évaluation
+                                     socio-économique des projets
+
+                                                 Bilan socio-économique
+
+
+                Bénéfices                                       Coûts et impacts négatifs
+               • Gains de temps pour les usagers                • Coûts d’investissement
+               • Baisse des émissions de gaz à effet de serre   • Coût d’opportunité des fonds publics
+               • Baisse du bruit                                • Coûts de fonctionnement
+               • Baisse de la pollution atmosphérique
+               • Baisse de l’accidentologie
+
+               Source : livret de diagnostic de la conférence Ambition France Transports
+
+
+En France, ce cadre méthodologique est                           à privilégier les projets améliorant la vitesse
+structuré et harmonisé par le Haut-commis-                       et la capacité, et en particulier les projets
+sariat à la stratégie et au plan, notamment                      ferroviaires et routiers12, plutôt que ceux visant
+depuis l’obligation d’évaluation préalable                       la modernisation, la fiabilité ou la qualité de
+introduite par la loi de programmation des                       service. Elle apparaît ainsi de moins en moins
+finances publiques de 2012. Pour les                             adaptée à un contexte marqué par la maturité
+transports11, il repose largement sur une analyse                des réseaux et par la montée des enjeux de
+coûts-avantages fondée sur la monétarisation                     transition écologique et des mobilités du
+des effets, en particulier les gains de temps,                   quotidien. Les bénéfices liés à la régularité, à la
+la sécurité et certaines externalités.                           résilience des infrastructures, notamment vis-à-
+Ce référentiel présente des limites. Dans sa                     vis du changement climatique, à la biodiversité
+configuration actuelle, il demeure dominé par                    ou à la cohésion territoriale sont encore
+la valorisation du temps de trajet gagné, qui                    imparfaitement intégrés, faute de méthodes
+représente encore 70 % à 80 % des bénéfices                      stabilisées de monétarisation. Par exemple, pour
+monétarisés. Cette approche, historiquement                      les opérations de régénération et des services
+adaptée à une phase de développement et                          express régionaux métropolitains (SERM),
+de structuration des grands réseaux, conduit                     leur valeur socio-économique ressort négative
+
+
+
+11. L’évaluation socio-économique des infrastructures de transports fait l’objet d’une méthodologie définie dans
+une note technique de la direction générale des infrastructures, des transports et de la mobilité (DGITM) de 2014 et
+précisée dans des fiches-outils. Des travaux d’actualisation de la méthodologie sont actuellement menés de manière
+coordonnée par les groupes d’experts animés par la DGITM ou le Haut-commissariat à la stratégie et au plan.
+12. Extrait du rapport 2026 du COI : « Le COI a observé que la méthode actuelle d’évaluation et son référentiel conduit
+à des [valeurs actualisées nettes socio-économiques] des projets routiers significativement supérieures à celles des
+projets de modes massifiés et dédiées aux déplacements du quotidien, du fait de la prépondérance des gains de temps
+favorable aux projets routiers, en particulier de longue distance. La prise en compte des hypothèses de la [Stratégie
+nationale bas carbone] et particulièrement du scénario [avec mesures supplémentaires] » (qui traduit l’impact de
+nouvelles mesures qui seraient mises en œuvre dans le futur pour atteindre les objectifs de la SNBC) dans la situation de
+référence limite l’effet du report modal pour les projets massifiés ».
+18 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+dans les référentiels actuels 13, malgré leur                     Tous ces éléments contribuent à ce que le
+nécessité reconnue pour les transports du                         ratio entre bénéfices socio-économiques et
+quotidien.                                                        investissement public, publié dans les annexes
+En outre, l’évaluation socio-économique                           budgétaires jusqu’en 2024, soit demeuré
+peut ne pas être à jour au moment où la                           systématiquement inférieur à 1 depuis 2019
+décision d’investissement est étudiée. Le                         pour les opérations ferroviaires, fluviales
+décalage souvent important entre la décision                      et portuaires, traduisant un écart croissant entre
+d’engagement d’un projet d’infrastructure de                      le coût des projets et les bénéfices attendus.
+transport et sa mise en service, compte tenu                      Dans ce contexte, le COI a cherché, dans son
+de délais de réalisation pouvant s’étendre sur                    rapport de 2023 intitulé Investir plus et mieux
+plusieurs années, voire plusieurs décennies,                      dans les mobilités pour réussir leur transition,
+peut conduire à ce que les paramètres sur                         ainsi que dans son récent rapport Grands projets,
+lesquels repose son évaluation évoluent                           le temps des choix, à compléter cette approche
+sensiblement au fil du temps14. Le projet de                      par une grille d’analyse multicritère intégrant
+construction du canal Seine-Nord Europe en                        notamment la contribution à la décarbonation,
+est une parfaite illustration : les évaluations                   la cohésion territoriale ou les risques. Certes,
+socio-économiques successives de ce                               la valeur socio-économique ne peut constituer
+projet, réalisées sur une trentaine d’années,                     à elle seule le socle de la décision en matière
+aboutissent à des résultats différents, très                      d’investissements. Toutefois, en dépit de ses
+sensibles aux hypothèses retenues. Il en va                       limites, elle constitue le seul indicateur quantifié
+de même pour la ligne à grande vitesse Sud-                       à la disposition des décideurs pour évaluer
+Europe Atlantique (LGV SEA) 15. Les risques                       comparativement et de manière transverse si un
+portant sur la dérive des coûts sont de manière                   projet crée ou détruit de la valeur globalement
+générale insuffisamment intégrés dans les                         pour la collectivité. Il est dans ce cadre nécessaire
+évaluations réalisées.                                            de finaliser les démarches entreprises par le Haut-
+Enfin, cette méthode d’évaluation n’éclaire pas                   commissariat au plan pour améliorer la métho-
+toujours les décisions, qui continuent, pour                      dologie d’évaluation17 et de mieux intégrer les
+certaines, d’être prises au coup par coup16 .                     incertitudes dans les évaluations ex ante.
+
+
+
+13. Cf. rapports annuels de performance 2024 et 2025 du programme 203.
+14. Parmi les paramètres méthodologiques amenés à évoluer figurent le taux d’actualisation, le coût d’opportunité des
+fonds publics ou encore le prix fictif de rareté des fonds publics.
+15. Le bilan socio-économique ex post de la ligne à grande vitesse Sud-Europe Atlantique, réalisé en 2025 par
+l’inspection générale de l’environnement et du développement durable (IGEDD), montre ainsi que, malgré le respect
+des coûts et des délais, les bénéfices attendus en matière de fréquentation et de report modal ont été moindres que
+prévu, conduisant à une rentabilité positive mais sensiblement inférieure aux prévisions initiales.
+16. En témoigne la relance de projets d’infrastructures ou l’accélération de certains calendriers. À titre d’exemple, le grand
+projet ferroviaire du Sud-Ouest (GPSO), prévu au schéma directeur des infrastructures dès 1992 avec des débats publics
+menés entre 2005 et 2006, a été considéré comme moins prioritaire par la LOM et le rapport du Conseil d’orientation des
+infrastructures de 2018, avant de voir son calendrier s’accélérer en 2021 et sa réalisation confirmée par le Gouvernement
+en mai 2026. Cette décision est intervenue alors que l’évaluation socio-économique du projet n’a pas été actualisée depuis
+2014, malgré une réévaluation sensible de son coût et l’évolution des hypothèses de trafic sur lesquelles elle reposait,
+notamment en raison de la baisse du trafic aérien sur la liaison Paris–Toulouse, principale source de report modal attendu.
+17. La direction générale du Trésor identifie en particulier trois évolutions nécessaires : la détermination d’une valeur
+tutélaire permettant de monétariser l’impact des projets sur la biodiversité, une meilleure valorisation de la fréquence
+et de la fiabilité au sein de la valeur temps et, enfin, l’évolution du coût d’opportunité des fonds publics et du prix fictif
+de rareté des fonds publics pour mieux refléter la contrainte pesant sur le budget de l’État.
+                                                                                                    COUR DES COMPTES 19
+
+
+
+
+B - Une hausse des investissements                              relance, les dépenses de l’AFITF, en hausse
+qui n’a pas permis d’enrayer                                    de 40 % en moyenne entre 2019 et 2025, ont
+la dégradation des réseaux                                      même dépassé les montants initialement
+                                                                programmés (cf. graphique n° 1). Cette hausse
+1. Une croissance des financements                              doit néanmoins être appréciée à la lumière
+qui a concerné autant les nouvelles                             de l’évolution des coûts des travaux publics :
+infrastructures que les réseaux existants                       l’indice des prix TP01 a progressé d’environ
+La trajectoire financière de la LOM a été                       18 % sur la période, réduisant d’autant l’effet
+globalement respectée en volume. En incluant                    réel de cette augmentation.
+les crédits complémentaires issus du plan de
+
+
+                     Graphique n° 1 : dépenses AFITF exécutées entre 2019 et 2026
+                             et comparaison avec la trajectoire de la LOM
+                                 (crédits de paiement, en M€ courants)
+
+                            4 500                                                         4 500
+                            4 000                                                         4 000
+                            3 500                                                         3 500
+                            3 000                                                         3 000
+                            2 500                                                         2 500
+                            2 000                                                         2 000
+
+                            1 500                                                         1 500
+                            1 000                                                         1 000
+                              500                                                         500
+                                 0                                                        0
+                                     2019 2020 2021 2022 2023 2024 2025 PLF
+                                                                        2026
+                                      Dépenses AFITF plan de relance       Objectif LOM
+                                      Dépenses AFITF hors relance
+
+
+                           Source : Cour des comptes (rapport public thématique Bilan de la loi
+                           d’orientation des mobilités, note d’exécution budgétaire 2025 de la
+                           mission Écologie, développement et mobilités durables) et projet
+                           annuel de performance 2026 du programme 203.
+                           Note : la programmation de la LOM ne résume pas l’ensemble des
+                           investissements engagés par l’AFIT France entre 2019 et 2023, l’agence
+                           ayant poursuivi le financement de certains projets déjà lancés et
+                           engagé des financements pour des projets ultérieurs à la LOM.
+
+
+
+
+Par ailleurs, l’exécution apparaît inégale selon                globalement respecté les objectifs fixés, les
+les modes de transport. Si les investissements                  dépenses en faveur des transports collectifs
+consacrés à l’entretien du réseau routier                       hors Île-de-France ainsi que celles relatives au
+national et aux projets ferroviaires, lignes                    fret et au report modal demeurent en retrait.
+à g ra n d e v i te s s e ( L G V ) co m p r i s e s , o nt     Surtout, la régénération du réseau ferroviaire
+20 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+structurant, identifiée comme une priorité                        fixée par la loi LOM18, n’a pas atteint les niveaux
+majeure mais non incluse dans la trajectoire                      attendus (cf. graphique n° 2).
+
+                          Graphique n° 2 : investissements de SNCF Réseau
+                 pour le renouvellement du réseau ferroviaire, financement de l’État
+                  et comparaison avec les trajectoires des contrats de performance
+                                   et de la LOM (en M€ courants)
+
+                          4 000                                                          4 000
+                          3 500                                                          3 500
+                          3 000                                                          3 000
+                          2 500                                                          2 500
+                          2 000                                                          2 000
+                          1 500                                                          1 500
+                          1 000                                                          1 000
+                            500                                                          500
+                               0                                                         0
+                                     19     20     21     22     23      24    25   26
+                                   20     20     20     20     20     20 if 20 if 20
+                                                                          ct     ct
+                                                                        je     je
+                                                                      Ob     Ob
+                                    Concours AFITF réseau ferroviaire existant
+                                    Fonds de concours SNCF plan de relance
+                                    Fonds de concours SNCF hors relance
+                                    Dépenses de renouvellement et performance SNCF Réseau
+                                     Objectif contrats de performance SNCF Réseau
+                                     Objectif LOM
+
+
+                          Source : Cour des comptes (rapport public thématique Bilan de la
+                          loi d’orientation des mobilités, note d’exécution budgétaire 2025 de
+                          la mission Écologie, développement et mobilités durables) ; livret
+                          diagnostic ferroviaire de la conférence Ambition France Transports
+                          et projet annuel de performance 2026 du programme 203.
+
+Malgré l’affichage de priorités centrées                          aux projets de nouvelles infrastructures (qui
+sur la régénération des réseaux, l’État a                         correspondent à des grands projets et à des
+continué de consacrer, dans l’exécution de                        projets de développement plus limités inscrits
+ses investissements, une place importante                         dans les CPER). En moyenne, près de 3,3 Md€19
+
+
+18. En annexe, la LOM prévoyait de la part de SNCF Réseau un effort annuel de 3,6 Md€ consacré au renouvellement
+du réseau ferroviaire, montant non pris en compte dans la trajectoire financière de 13,7 Md€ que la loi fixe pour 2019-
+2023. Cet objectif a été sous-exécuté de manière récurrente, avec un écart de l’ordre de 0,7 Md€ par an entre 2019 et
+2023. Il convient à ce propos de rappeler que le financement des investissements de régénération et de modernisation
+du réseau ferroviaire repose sur un modèle mixte : il est assuré, d’une part, par les ressources propres de SNCF Réseau,
+principalement constituées des péages ferroviaires dont près de 40 % sont financés par l’État sur le programme 203,
+et, d’autre part, par des subventions publiques, notamment à travers l’affectation au réseau des dividendes versés à
+l’État par le groupe SNCF (au travers d’un mécanisme de fonds de concours).
+19. Analyse réalisée sur la base du tableau de synthèse du RAP 2024 du programme 203 répartissant les sous-
+actions du programme par typologie d’investissement. Ce classement comporte une part de simplification, certaines
+opérations cumulant les différents types d’investissement. L’action 41-01 a d’ailleurs fait l’objet d’un retraitement
+opération par opération par la Cour.
+                                                                                                  COUR DES COMPTES 21
+
+
+
+
+par an entre 2020 et 2025 ont été investis dans                 à l a ré g é n é rat i o n et l a m o d e r n i s at i o n .
+ces dernières, soit 51 % des financements de                    Cette progression concerne principalement
+l’État sur cette période (cf. graphique n° 3).                  les réseaux ferroviaires et de transports
+Par ailleurs, les nouvelles infrastructures ont                 collectifs20, et en particulier les grands projets
+bénéficié de la dynamique de croissance des                     d’infrastructures (lignes à grandes vitesse,
+investissements, presqu’autant que les réseaux                  tunnel Lyon-Turin, canal Seine-Nord Europe),
+existants : les financements qui leur sont                      dont les financements ont été multipliés par
+consacrés par l’AFITF et le programme 203 ont                   deux en cinq ans et représentent 1,0 Md€ en
+ainsi progressé de 0,7 Md€ en moyenne depuis                    2025 (cf. graphique n° 4).
+2020, contre 1,1 Md€ pour ceux consacrés
+
+
+                           Graphique n° 3 : dépenses de l’État en matière
+            de nouvelles infrastructures, d’une part, et de régénération-modernisation,
+                        d’autre part (crédits de paiement en M€ courants)
+
+                  4 000
+
+                  3 000
+
+                  2 000
+
+                  1 000
+
+                      0
+                          2020 2021 2022 2023 2024 2025 2020 2021 2022 2023 2024 2025
+                              Nouvelles infrastructures             Régénération - Modernisation
+
+                                         Prêts Charles de Gaulle Express     AFITF
+                                         Taxes affectées à la SGP            P203
+
+
+                  Source : Cour des comptes, d’après rapports annuels de performance du programme
+                  203 et rapports annuels de l’AFITF
+                  Note : les dépenses des CPER ont été ventilées selon leur nature entre régénération-
+                  modernisation et nouvelles infrastructures.
+                  Note de lecture : en 2025, les dépenses consacrées aux nouvelles infrastructures se
+                  sont élevées à 3,6 Md€ – dont 1,2 Md€ du P203, 1,2 Md€ de l’AFITF, 1 Md€ de taxes
+                  affectées à la Société du Grand Paris et 0,2 Md€ de prêts au projet Charles de Gaulle
+                  Express – et celles consacrées à la régénération-modernisation des réseaux existants à
+                  2,9 Md€ – dont 2,6 Md€ du P203 et 0,3 Md€ de l’AFITF.
+
+
+
+
+20. Dans le domaine des transports collectifs, elle reflète l’extension des réseaux en Île-de-France, notamment le
+prolongement du RER E à l’ouest dit projet Éole, dans le cadre des contrats de plan État-région.
+22 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+                 Graphique n° 4 : dépenses consacrées aux nouvelles infrastructures
+           par l’AFITF et le P203 (hors SGP et Charles de Gaulle Express) ; décomposition
+                   par mode de transport (à gauche) et nature de projets (à droite)
+                                (crédits de paiement, en M€ courants)
+
+                 3 000                                                   3 000
+                 2 500                                                   2 500
+                 2 000                                                   2 000
+                 1 500                                                   1 500
+                 1 000                                                   1 000
+                   500                                                     500
+                      0                                                       0
+                            20 21 22 23 24 25                                     20 21 22 23 24 25
+                          20 20 20 20 20 20                                     20 20 20 20 20 20
+
+                  Aérien                   Fluvial               Autres dépenses           Tunnel Lyon-Turin
+                 Transports collectifs     Routier               Canal Seine-Nord-Europe   Lignes à grande vitesse
+                 Portuaire                 Ferroviaire           Projets routiers
+
+
+              Source : rapports annuels de performance du programme 203 et rapports annuels de l’AFITF21
+
+
+Les projets les plus visibles et induisant                           2. Une dégradation des réseaux existants
+des engagements financiers de long terme                             qui s’aggrave
+c o n t i n u e n t a i n s i d ’o c c u p e r u n e p l a c e       Malgré la croissance des investissements, les
+signif icative dans les f inancements de                             données disponibles montrent que celle-ci
+l’État, tandis que les investissements de                            n’a pas permis d’inverser la tendance à la
+régénération et de modernisation, pourtant                           dégradation des infrastructures existantes.
+essentiels au fonctionnement quotidien des                           Elles révèlent au contraire l’ampleur de la
+réseaux, demeurent moins sécurisés dans                              « dette grise » accumulée, évaluée à 63 Md€ 2025
+la durée. Cette orientation illustre l’absence                       par les différents gestionnaires de réseaux22.
+d’arbitrage explicite entre développement                            Le terme de « dette grise », repris au sein du
+d’infrastructures nouvelles et préservation                          rapport de la conférence Ambition France
+du patrimoine existant, et souligne les                              Transports, renvoie au retard accumulé dans
+limites d’une programmation qui, faute de                            l’entretien des infrastructures et à l’effort de
+hiérarchisation claire, tend à juxtaposer des                        rattrapage nécessaire des investissements de
+objectifs multiples plutôt qu’à les ordonner.                        régénération pour retrouver un état des réseaux
+
+
+
+
+21. S’agissant des nouvelles infrastructures (CPER et grands projets), le périmètre inclut : pour les grands projets, les
+dépenses de l’AFITF relatives aux nouvelles lignes à grande vitesse, aux grandes opérations routières et aux projets de
+construction du canal Seine-Nord Europe et du tunnel Lyon-Turin ; pour les « autres dépenses », principalement les
+projets de nouvelles infrastructures financés dans le cadre des CPER. L’articulation du graphique 4 avec le graphique
+précédent est la suivante : sur les 3,6 Md€ de dépenses de nouvelles infrastructures en 2025, 2,4 Md€ environ
+concernaient l’ensemble hors SGP et Charles de Gaulle Express.
+22.Dont 60 Md€ environ pour le ferroviaire (selon SNCF Réseau), 2,4 Md€ pour le réseau routier national non concédé
+(selon la DGITM) et 1,1 Md€ pour le fluvial (selon VNF).
+                                                                                                    COUR DES COMPTES 23
+
+
+
+
+donné dans le passé ou fixé en fonction                           autant inverser la tendance au vieillissement
+d’objectifs de qualité de service. Cette notion                   des appareils de signalisation, des ouvrages
+ne correspond cependant pas toujours à une                        d’art et des caténaires. L’âge moyen des voies
+évaluation technique et financière actualisée                     et des postes de signalisation demeure élevé,
+et p ré cis e et englobe par fois le ret a rd                     autour de 28 ans fin 2024, l’âge des appareils
+d’investissement constaté par rapport à une                       de signalisation présentant par ailleurs une
+trajectoire cible, là où la référence à un état                   forte dispersion alors que la moitié des postes
+technique actualisé doit primer. Il en résulte un                 d’aiguillage ont été mis en service avant
+chiffrage qui n’est pas toujours consensuel et                    1975. Surtout, l’état de l’infrastructure a des
+qui s’appuie dans le cas précis sur des audits                    impacts lourds sur les performances du réseau,
+parfois anciens (2017 pour le routier et 2018                     par ailleurs amplifiés par le changement
+pour le fluvial).                                                 climatique : même si aucun décrochage n’est
+                                                                  encore observé contrairement à la situation
+En l’état des connaissances, le réseau routier
+                                                                  outre-Rhin25, l’irrégularité liée à des défauts
+national non concédé poursuit sa lente
+                                                                  de signalisation croît fortement depuis 2021
+dégradation : en 2022, 50 % des chaussées et
+                                                                  (+ 16 % par an) et, en moyenne 40 %
+34 % des ponts nécessitaient un entretien23,
+                                                                  des retards de train sont imputables à des
+des indicateurs en hausse de respectivement
+                                                                  défaillances de l’infrastructure.
+4 points par rapport à 2018 et 5 points par
+rapport à 2017. L’exemple de l’Île-de-France,                     Le réseau fluvial confié à VNF, marqué par
+o ù l’ét at d e s i nf ra st r u c t u re s ro u t i è re s       plusieurs décennies de sous-investissement,
+est particulièrement dégradé, illustre les                        est, quant à lui, durablement fragilisé.
+conséquences d’un entretien longtemps différé                     Les indicateurs d’état montrent que deux-
+et d’arbitrages insuffisamment rationnels sur                     tiers des ouvrages étaient moyennement
+un réseau fortement sollicité.                                    ou for tement dégradés en 2022, et les
+S’agissant du réseau ferroviaire, les efforts                     interruptions ou limitations de navigation ont
+cumulés ont permis une stabilisation globale                      fortement augmenté depuis 2014 (elles ont été
+de certains indicateurs techniques, notamment                     multipliées respectivement par 2 et par 3,5).
+pour le patrimoine des voies ferrées24, sans pour
+
+
+2 - UN RISQUE AVÉRÉ D’INSOUTENABILITÉ FINANCIÈRE
+Les ambitions affichées en matière d’inves-                       croissante. Alors que les engagements financiers
+tissement dans les transports se heurtent                         de l’État ont fortement augmenté ces dernières
+désormais à une contrainte de soutenabilité                       années et que les besoins de régénération,
+
+
+
+23. Cf. livret diagnostic de la conférence Ambition France Transports. Cf. rapport de la Cour des comptes sur la politique
+routière en Île-de-France, septembre 2025.
+24. Le vieillissement des voies implique un risque direct pour la sécurité des voyageurs (notamment déraillement) qui
+doit être maîtrisé. Un rajeunissement tendanciel des voies ferrées s’est amorcé en 2013-2014 après une période de
+vieillissement depuis les années 1980. L’âge moyen des voies ferrées s’établit à fin 2024 à 28,5 ans contre 29,2 ans à fin
+2023 (SNCF Réseau).
+25. Le réseau ferroviaire allemand a subi un décrochage post crise sanitaire sur les trains long parcours. On estime à 10 ans
+le temps nécessaire pour revenir au niveau d’avant crise.
+24 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+de modernisation et de développement                             A - Des engagements de financement
+des réseaux sont progressivement mieux                           croissants, sans visibilité suffisante
+documentés, les ressources disponibles                           sur le cadencement des paiements
+apparaissent insuffisantes pour financer
+                                                                 Les engagements financiers de l’État en matière
+l’ensemble des opérations envisagées. Cette
+                                                                 d’infrastructures de transport ont fortement
+situation conduit à faire émerger une impasse
+                                                                 augmenté au cours de la dernière décennie.
+de financement durable, qui appelle une
+hiérarchisation plus explicite des dépenses                      Tout d’abord, les engagements budgétaires de
+selon leur degré de priorité.                                    l’AFITF, après un point bas en 2014-2015, ont été
+                                                                 multipliés par trois pour atteindre 4 Md€ par an
+                                                                 en moyenne depuis 2021 (cf. graphique n° 5).
+
+
+                   Graphique n° 5 : crédits AFITF entre 2005 et 2025 par mode
+                        (autorisations d’engagement, en Md€ courants)
+
+                    10
+
+                     8
+
+                     6
+
+                     4
+
+                     2
+
+                     0
+                      05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+                    20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+                           Divers                                          Transport fluvial
+
+                           Transports collectifs et mobilités actives      Transport ferroviaire
+
+                           Transport maritime                              Transport routier
+
+
+                   Source : Cour des comptes, note d’analyse de l’exécution budgétaire 2025
+                   de la mission Écologie, développement et mobilités durables
+
+Le rythme d’augmentation des paiements                           Dans ce contexte, l’absence d’échéancier
+étant moins élevé, cette dynamique se traduit                    pluriannuel consolidé des décaissements
+par une accumulation de restes à payer, qui                      futurs au sein de l’AFITF ou de la direction
+s’élèvent aujourd’hui à 15 Md€. Huit opérations,                 générale des infrastructures, des transports
+correspondant principalement aux grands                          et des mobilités (DGITM) limite la capacité de
+projets d’infrastructures, concentrent à elles                   pilotage budgétaire. Il en résulte une gestion
+seules plus de la moitié de ce montant. Près                     essentiellement annuelle des crédits, sans
+de 20 % concernent encore les deux dernières                     visibilité sur la répartition des décaissements
+lignes à grande vitesse mises en service en                      à moyen terme. Or, la concentration de
+2017 et 2018 – Bretagne-Pays de la Loire et                      paiements sur une année peut conduire à un
+contournement ferroviaire de Nîmes-Montpellier                   pic susceptible d’affecter l’équilibre budgétaire
+– réalisées dans le cadre de partenariats public-                et de contraindre, le cas échéant, le report
+privé, illustrant l’impact de long terme de ces                  d’autres opérations.
+montages sur les finances publiques.
+                                                                                                           COUR DES COMPTES 25
+
+
+
+
+               Graphique n° 6 : échéancier de décaissement des restes à payer AFITF
+                              à fin 2025 (crédits de paiement, en M€)
+
+                        18 000
+                                                                                               15 400
+                        16 000
+                        14 000
+                        12 000
+                        10 000
+                         8 000                                                     6 731
+                         6 000
+                                   2 792           2 663              3 214
+                         4 000
+                         2 000
+                             0
+                                   2026            2027               2028        Au-delà
+                                                                                            Total restes
+                                              Echéancier prévisionnel                         à payer
+
+                                   Autres                                 LGV et opération CIADT
+                                   Appels à projets TCSP                  Canal Seine Nord Europe
+                                   Trains d'équilibre du territoire       Fonds de concours P203
+                                   Tunnel Lyon Turin                      Total
+
+
+                       Source : projection de la Cour des comptes sur la base des données
+                       du projet annuel de performance pour 2026 du programme 203, de la
+                       note d’analyse de l’exécution budgétaire 2025 de la mission Écologie,
+                       développement et mobilités durables et des rapports annuels de l’AFITF.
+
+
+Par ailleurs, ces sommes restant à payer ne                            Marseille en Grand ou encore le plan de
+retracent qu’imparfaitement le niveau réel des                         transformation et d’investissement pour la
+engagements de l’État, dans la mesure où une                           Corse. Ainsi, s’agissant du volet mobilité des
+partie de ceux-ci relève d’engagements qui ne                          CPER 2021-2027, 3,5 Md€, soit 45 % des
+sont pas immédiatement traduits en opérations                          financements sur lesquels l’État s’est engagé,
+budgétaires. Ces dernières n’interviennent qu’au                       restent à programmer en 2026 et 2027.
+fur et à mesure de la signature de conventions
+de financement avec les maîtres d’ouvrage.                             Selon une projection réalisée par la Cour,
+Tel est actuellement le cas du grand projet du                         le n i ve a u a n n u e l d e s d é c a i s s e m e nt s à
+Sud-Ouest, de la ligne nouvelle Provence-Côte                          honorer entre 2028 et 2030 en lien avec des
+d’Azur et de la ligne nouvelle Montpellier-                            engagements déjà pris serait supérieur aux
+Perpignan pour lesquels 1,9 Md€ a été engagé                           recettes de l’AFITF. Cette projection demeure
+à ce stade sur les 6,9 Md€ de financement                              prudente, dans la mesure où elle ne prend
+de l’État formalisés au sein de protocoles                             en compte ni le risque de dérapage des
+d’intention de financement. Il en va de même                           coûts ni celui d’un abaissement du plafond
+des conventions-cadres prévoyant une liste                             de rattachement de l’accise sur les énergies
+indicative d’opérations, comme les contrats                            en lien avec l’attrition prévisionnelle de son
+de plan État-région (CPER), le programme                               rendement26.
+
+
+
+26. D’après le rapport de la direction générale du Trésor intitulé Les enjeux économiques de la transition vers la
+neutralité carbone de janvier 2025, le rendement de cette taxe pourrait en effet reculer de 30 Md€ à 22 Md€ à l’horizon
+2030. Ce constat est repris par le Conseil des prélèvements obligatoires dans son rapport de 2026 sur l’avenir de la
+fiscalité énergétique.
+26 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+             Tableau n° 1 : projection des dépenses issues des engagements financiers
+            déjà pris par l’État et des recettes associées (crédits de paiement en Md€2025)
+
+                                                   2026        2027       2028        2029       2030        2031
+
+ Dépenses                                              3,3         3,7        4,2         4,1         4,5        2,7
+ Restes à payer                                        2,8         2,7        3,2         2,7         2,7        1,3
+ Autorisations d’engagement réservées
+                                                       0,1         0,2        0,4         0,4         0,4        0,2
+ pour les projets routiers (1,8 Md€)
+ Engagements nouveaux des contrats
+ de plan État-régions 2021-27 (3,5 Md€)                0,4         0,7        0,4         0,7         0,7        0,4
+
+ Engagements nouveaux grand projet
+ du Sud-Ouest (3,1 Md€)                                            0,1        0,2         0,2         0,4        0,5
+
+ Engagements nouveaux ligne nouvelle
+ Montpellier-Perpignan (0,9 Md€)                                                          0,1         0,2        0,2
+
+ Engagements nouveaux ligne nouvelle
+ Provence Côte d’Azur (1,0 Md€)                                                                       0,1        0,1
+
+ Recettes                                              4,3         3,8        3,8         3,5         3,5        3,5
+ Recettes affectées à l'AFITF                          3,6         3,5        3,5         3,5         3,5        3,5
+ Plan de relance                                       0,2         0,3        0,3
+ Reports de crédits 2025                               0,4
+ Écart de financement                                 +1,0       +0,1        -0,4        -0,6        -1,0       +0,8
+Source : Cour des comptes
+
+En synthèse, la progression rapide des enga-                  B - Des besoins supplémentaires
+gements, combinée à l’absence de visibilité                   en voie d’être précisés
+sur leur coût définitif et leur calendrier de
+paiement, fait peser un risque croissant de                   L’ensemble des besoins supplémentaires
+tensions budgétaires. Elle souligne la nécessité              d’investissement pour la régénération et la
+de mieux documenter le coût complet des                       modernisation des grands réseaux nationaux
+projets et de renforcer la programmation                      (routier, ferroviaire et fluvial, y compris fret)
+pluriannuelle des décaissements, et ce d’autant               ont été estimés par la conférence Ambition
+plus dans le contexte de nécessaire rattrapage                France Transports à près de 3 Md€2025 par an27
+à mettre en œuvre en matière de régénération                  sur la période 2026-2031 (cf. graphique n° 7). Le
+et de modernisation des réseaux existants.                    Conseil d’orientation des infrastructures (COI)
+
+
+27. S’agissant du réseau routier national non concédé, un effort additionnel d’environ 1 Md€ par an d’ici 2032 serait
+nécessaire selon la DGITM, quand le COI retient une hypothèse plus basse dans son rapport 2026. S’agissant du réseau
+ferroviaire structurant, les besoins supplémentaires atteindraient environ 1,1 Md€ par an sur la période 2026-2031 :
+ce chiffrage inclut les grands chantiers de modernisation que constituent le déploiement de la commande centralisée
+du réseau et du système européen de gestion du trafic, les coûts liés à l’adaptation au changement climatique et aux
+transports militaires mais non les besoins des lignes de desserte fine du territoire, estimés à 200 M€ par an. En ce
+qui concerne le réseau fluvial et le fret ferroviaire, les investissements complémentaires nécessaires pour remettre à
+niveau le réseau sont évalués à respectivement 200 M€ et 300 M€ par an.
+                                                                                               COUR DES COMPTES 27
+
+
+
+
+a validé les estimations avancées concernant                  étaient surestimées. Ce chiffrage devrait être
+les réseaux ferroviaire et fluvial, mais a réévalué           précisé sur la base d’un diagnostic actualisé de
+à 2 Md€2025 par an ces besoins supplémentaires,               l’état des réseaux et d’objectifs de qualité de
+considérant que les hypothèses sous-jacentes                  service.
+pour le réseau routier national non concédé
+
+
+                  Graphique n° 7 : besoins d’investissement annuels en moyenne
+                   pour la régénération et la modernisation des grands réseaux,
+                                       2026-2031 (en M€2025)
+
+               5 000
+                                                     4200
+               4 000
+
+                                              3100
+               3 000
+
+               2 000            1700
+
+               1 000      700
+                                                                         400                  500
+                                                                   200                  200
+                  0
+                       Réseau routier    Réseau ferroviaire     Réseau fluvial    Fret ferroviaire et
+                          national          structurant                           transport combiné
+                  Investissements 2024           Besoins d'investissements (moyenne annuelle 2026-2031)
+
+
+              Source : rapport Ambition France Transports, Financer l’avenir des Mobilités, juillet 2025
+
+
+À défaut d’un effort significatif et stabilisé                supplémentaires, près de 4 000 km de lignes,
+dans la durée, le risque est celui d’une                      avec des répercussions sur environ 15 % des
+dégradation progressive du service rendu,                     trains circulant quotidiennement, pourraient
+accompagnée d’un renchérissement du coût de                   être affectés dans leur qualité de service d’ici
+la régénération. Le coût de l’inaction pourrait               2030, y compris sur certains axes importants.
+ainsi excéder les économies budgétaires à                     Le gestionnaire d’infrastructure évalue par
+court terme, en raison des pertes économiques                 ailleurs le surcoût de maintenance résultant de
+liées à la dégradation du ser vice et des                     l’accroissement du nombre d’actifs dégradés
+dépenses ultérieures de remise à niveau.                      entre 0,2 et 0,3 Md€ par an à l’horizon 2030,
+À titre d’illustration, une étude récente de                  puis environ le double à l’horizon 2040.
+vulnérabilité du réseau routier national                      L’urgence de la régénération des réseaux est
+réalisée pour le compte du ministère chargé                   désormais établie : différer ces investissements
+des transports indique qu’une hausse des                      rev i e n d ra i t à acc ro î t re s i m u lt a n é m e nt
+investissements d’1 Md€ par an à horizon                      les besoins futurs de financement et les
+2032 permettrait d’éviter 2 Md€ par an de                     conséquences économiques de la dégradation
+dépenses liées aux conséquences de l’inaction.                des infrastructures.
+En ce qui concerne le réseau ferroviaire, SNCF
+Réseau estime qu’à défaut d’investissements
+28 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+À ces besoins de régénération et de                   grands projets, soit à 1,1 ou à 2,5 Md€ par an
+modernisation s’a joutent ceux liés aux               sur la période 2026-2037. Deux projets routiers
+grands projets d’infrastructures nouvelles,           ont été écartés, mais les 16 projets retenus
+actuellement au nombre de 18, dont le COI             représentent un coût de 81 Md€ 2025 , dont
+a récemment évalué le coût et l’impact sur            30 Md€ environ pour l’État. Le COI en déduit
+le budget de l’État. Le Conseil estime ainsi          un risque élevé d’éviction des financements
+que leur réalisation porterait les dépenses           pourtant nécessaires à la régénération et à la
+de l’État à un niveau deux fois supérieur à           modernisation des réseaux existants.
+celui observé ces dernières années pour les
+
+
+
+                Les services express régionaux métropolitains (SERM)
+   Consacrés par la loi du 27 décembre 2023, les SERM visent à renforcer les mobilités du
+   quotidien dans les grandes agglomérations. Ils traduisent la volonté du Gouvernement
+   d’étendre la dynamique du Grand Paris Express à l’ensemble du territoire. À ce jour, il existe
+   27 projets, dont 19 pour lesquels les collectivités ont souhaité bénéficier des conseils de la
+   Société des grands projets (SGP).
+   Les SERM recouvrent des ambitions diverses : amélioration de l’offre de service,
+   modernisation des réseaux existants et, dans certains cas, réalisation d’infrastructures
+   nouvelles. Ils intègrent également les cars express, les mobilités actives et les pôles
+   d’échanges. Leur coût a évolué et reste incertain en fonction des solutions techniques
+   retenues : il a ainsi été estimé pour le seul volet ferroviaire entre 15 et 20 Md€ par le COI
+   en 2022 sur un périmètre incluant quinze projets de SERM, puis à 25 Md€ par SNCF Réseau
+   en 2025 sur l’ensemble du périmètre. Au-delà de la clarification des solutions techniques,
+   l’évaluation du besoin de financement exact nécessite encore un important travail de
+   « détourage » pour préciser le besoin de financement supplémentaire, une partie des
+   investissements étant déjà couverte par les CPER, les grands projets et certains programmes
+   de régénération et de modernisation. Les SERM n’ont pas été spécifiquement étudiés par le
+   COI dans son rapport de 2026 sur les grands projets.
+   Deux catégories de projets peuvent être distinguées : les grands SERM (Lille, Lyon, Toulouse),
+   fortement imbriqués avec des projets nationaux et nécessitant des arbitrages spécifiques, et
+   les projets d’un coût plus limité. Un récent rapport de l’IGF et de l’IGEDD recommande, avant
+   toute mobilisation de nouvelles ressources, de privilégier les leviers déjà à la disposition des
+   autorités organisatrices de la mobilité (tarification, versement mobilité, mise en concurrence
+   des services ferroviaires régionaux, recours à l’endettement) et de mieux documenter les
+   gains attendus en matière de report modal, de bilan carbone et d’utilité socio-économique.
+   La réussite du dispositif suppose désormais de déterminer, territoire par territoire, si les
+   infrastructures les plus lourdes sont réellement nécessaires ou si les objectifs peuvent être
+   atteints par une meilleure utilisation des réseaux existants, de préciser les besoins financiers
+   supplémentaires réellement nécessaires et de clarifier leur financement.
+                                                                                                        COUR DES COMPTES 29
+
+
+
+
+Au total, les besoins d’investissement intégrant                    moyenne à 9,6 Md€ par an sur la période 2026-
+la régénération-modernisation des réseaux                           2037 avec un pic attendu en 2031 ou 2032.
+existants, les grands projets lancés ou à l’étude                   Cela représenterait une hausse annuelle de
+ainsi que les programmes récurrents (CPER,                          3 Md€ environ par rapport à l’exécution 2024
+fret ferroviaire, trains d’équilibre du territoire,                 et 2025 (dont + 2 Md€ pour la régénération-
+appel à projet transport collectif urbain et                        modernisation à compter de 2028 et + 1 Md€
+périurbain et mobilités actives) s’élèveraient en                   pour les grands projets de 2028 à 2033)28.
+
+  Tableau n° 2 : projection des dépenses d’investissement d’ici 2037 sur le périmètre du P203,
+                 de l’AFITF et de SNCF Réseau (crédits de paiement, en Md€2025)
+
+                      Exécution                                                Prévision
+
+
+                                                                                                                           Total
+                       2024   2025   2026   2027   2028   2029   2030   2031    2032   2033   2034   2035   2036   2037   2026-37
+
+
+Dépenses totales       6,6    6,3    8,1    8,7    9,7    9,7 10,1 10,5 10,6 10,3             9,8    9,4    9,2    9,1     115,2
+
+Dont régénération -
+                       4,3    4,2    4,9    5,2    6,2    6,2    6,2    6,2     6,2    6,2    6,2    6,2    6,2    6,2      72,3
+modernisation
+
+Dont programmes
+                       1,3    1,0    1,9    1,9    1,9    1,9    1,9    1,9     1,9    1,9    1,9    1,9    1,9    1,9      22,6
+récurrents
+
+Dont grands projets    1,0    1,0    1,3    1,6    1,6    1,6    2,0    2,4     2,5    2,2    1,7    1,3    1,1    1,0      20,3
+
+Source : Cour des comptes d’après le rapport 2026 du COI intitulé Grands projets, le temps des choix
+Note : à des fins de comparabilité avec les conclusions de la conférence Ambition France Transports, le fret ferroviaire a
+été reclassé au sein de la catégorie « régénération – modernisation ». Au total, la chronique prévisionnelle de dépenses fait
+apparaître un pic en 2031-32 qui découle de la montée en puissance simultanée de plusieurs grands projets, et en particulier
+du grand projet du Sud-Ouest qui représenterait à lui seul 0,8 Md€ en 2032.
+
+
+C - Une insoutenabilité financière qui                              impasse financière structurelle, qui fragilise
+nécessite de hiérarchiser les dépenses                              la soutenabilité de la programmation et la
+                                                                    capacité à préserver le réseau existant.
+Ces constats mettent en évidence un décalage
+croissant entre les ambitions stratégiques                          Les mécanismes de financement des
+affichées en matière de mobilité et les moyens                      investissements de l’État dans les transports
+réellement disponibles, compte tenu des                             prennent majoritairement la forme d’une
+contraintes pesant sur les finances publiques                       affectation de ressources, fiscales (notamment
+et aussi des perspectives de recettes propres                       la fraction d’accise sur les énergies perçue
+de l’AFITF. Ce décalage se traduit par une                          en métropole sur les produits énergétiques,
+
+
+
+28. Sur la base des projections du COI, et par rapport à 2025, les dépenses annuelles de régénération-modernisation
+augmenteraient de 2 Md€ à horizon 2028 et celles consacrées aux grands projets de 0,6 Md€ en moyenne sur la
+période 2026-37. S’agissant des programmes récurrents, l’écart de 0,9 Md€ entre l’exécution 2025 et l’estimation 2023
+du scénario Transition écologique du COI s’explique principalement par la sous-exécution chronique des crédits de
+paiements des CPER, auquel vient s’ajouter un niveau bas des décaissements pour le renouvellement de matériel des
+trains d’équilibre du territoire en 2025.
+30 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+autres que les gaz naturels et les charbons,                                                      2022 tient en grande partie au caractère
+ex-TICPE) et non fiscales (dividendes, produits                                                   exceptionnel et non pérenne des crédits issus
+des amendes). S’ils permettent de contenir                                                        du plan de relance. Hors plan de relance,
+la progression de la dépense en la corrélant                                                      les recettes de l’agence n’ont progressé que
+à l’évolution des recettes, leur rendement                                                        d’environ un tiers entre 2019 et 2025, soit
+demeure instable et limite la capacité à                                                          un rythme légèrement supérieur à celui de
+a juster le niveau de f inancement à des                                                          l’inflation des coûts des travaux publics. Si les
+besoins croissants. Ce modèle n’offre ainsi                                                       recettes fiscales ont cru à compter de 2023
+qu’une visibilité limitée pour sécuriser, à moyen                                                 sous l’effet du relèvement du plafond de TICPE
+terme, des projets dont les décaissements                                                         et de la création d’une taxe sur l’exploitation
+s’échelonnent sur dix à quinze ans. Il en                                                         des infrastructures de transport de longue
+résulte une accumulation de charges futures                                                       distance, cette dynamique reste fragile. Le
+difficilement compressibles, assimilable à une
+                                                                                                  modèle de financement repose par ailleurs
+dette implicite.
+                                                                                                  sur une fiscalité sur les carburants appelée à
+L’AFITF a certes vu ses recettes progresser                                                       décroître avec la transition énergétique comme
+depuis 2019, mais cette évolution doit être                                                       le montre la direction générale du Trésor dans
+relativisée. La hausse observée jusqu’en                                                          son étude précitée de janvier 2025.
+
+
+          Graphique n° 8 : décomposition des recettes de l’AFITF budgétées et exécutées
+                                 depuis 2019 (en Md€ courants)
+
+  5
+  4
+  3
+  2
+  1
+  -
+
+      Budget
+                 Exécution
+                             Budget
+                                        Exécution
+                                                    Budget
+                                                               Exécution
+                                                                           Budget
+                                                                                      Exécution
+                                                                                                     Budget
+                                                                                                                Exécution
+                                                                                                                            Budget
+                                                                                                                                       Exécution
+                                                                                                                                                   Budget
+                                                                                                                                                              Exécution
+
+          2019                   2020                   2021                   2022                      2023                   2024                   2025
+                                      Autres financements de l'État (essentiellement plan de relance)
+                                      Fiscalité affectée et amendes radars
+
+
+  Source : Cour des comptes, d’après données des rapports annuels de performance du programme 203
+
+
+De même, le fonds de concours alimenté par                                                        particulièrement faibles en 2021 et 2022, dans
+les dividendes du groupe SNCF connaît des                                                         le contexte de réduction des trafics induite par
+variations en fonction des résultats financiers                                                   la crise sanitaire.
+du groupe. Les versements ont ainsi été
+                                                                                               COUR DES COMPTES 31
+
+
+
+
+                           Graphique n° 9 : décomposition des financements
+                         issus du groupe SNCF (hors plan de relance, en Md€)
+
+                                 1,8
+                                 1,6
+                                 1,4
+                                 1,2
+                                   1
+                                 0,8
+                                 0,6
+                                 0,4
+                                 0,2
+                                   0
+                                       2020 2021 2022 2023 2024 2025
+                              Produits de cession
+                              Dividendes groupe SNCF - accélération régénération
+                              Dividendes groupe SNCF - grands projets
+                              dividendes groupe SNCF - trajectoire du contrat de performance
+
+
+                          Source : Cour des comptes, d’après données DGITM
+
+Le n i ve a u d e cof i n a n ce m e nt e u ro p é e n        Dans ce contexte, plusieurs pistes de financement
+présente lui aussi une forte incertitude. Le                  complémentaire ont été identifiées par l’État.
+COI avait dès 2023 mis en garde contre le                     La principale repose sur l’évolution du modèle
+caractère trop optimiste des hypothèses                       économique autoroutier à l’issue des concessions
+de subventions attendues, en soulignant                       historiques, avec l’affectation d’une partie des
+que leur non-réalisation transférerait une                    recettes supplémentaires de péages, évaluée par
+charge supplémentaire sur l’État et les                       la DGITM à 2,5 Md€ environ par an à compter
+collectivités. Les dernières attributions du                  de 2037 avec une montée en charge à partir
+Mécanisme pour l’interconnexion en Europe                     de 2032. Le maintien des niveaux de péage
+2021-2027 ont confirmé cette vulnérabilité :                  n’est toutefois pas garanti et nécessitera la
+hormis le canal Seine-Nord Europe et le                       transposition préalable de certaines dispositions
+tunnel Lyon-Turin, qui présentent un taux de                  de la directive Eurovignette ainsi que – sans
+cofinancement cumulé d’environ 11 %, les                      doute en complément – une refonte de la fiscalité
+cofinancements européens obtenus sur les                      spécifique aujourd’hui appliquée aux sociétés
+autres grands projets demeurent faibles (au                   autoroutières (taxe d’aménagement du territoire,
+plus 1 % de leur coût). Constatant par ailleurs               redevance domaniale, etc.). La mobilisation du
+que la DGITM ne dispose pas aujourd’hui                       groupe SNCF est aussi prévue dans le cadre de
+d’un outil consolidé de suivi budgétaire                      l’actualisation du contrat de performance en
+intégrant l’ensemble des cofinanceurs, le                     2026 entre l’État et SNCF Réseau, au travers
+COI recommande, dans son rapport d’avril                      des dividendes versés à l’État et affectés à
+2026 sur les grands projets, de mettre en                     un fonds de concours pour SNCF Réseau :
+place un tel dispositif afin de mieux anticiper               leur montant est toutefois prévu à la baisse
+les risques de moindre financement et de                      de 0,3 Md€ par an entre 2026 et 2033 par rapport
+sécuriser le bouclage des projets.                            au niveau de 1,6 Md€ atteint en 2024 et 2025.
+32 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+Ces leviers resteraient néanmoins insuffisants                      subvention annuelle de 1 Md€ en faveur de
+pour répondre aux besoins à court et moyen                          la régénération ferroviaire serait également
+termes. La projection réalisée par la Cour                          de nature à réduire l’impasse financière de
+met ainsi en évidence l’ampleur de l’impasse                        20 Md€ de moitié. Mais cet engagement de
+de financement qui résulterait des besoins                          ressources supplémentaires n’est actuellement
+cumulés de régénération, de modernisation                           pas financé et, s’il l’était, ne serait pas suffisant
+et de développement des réseaux , tels                              pour éviter toute insoutenabilité29.
+qu’explicités plus haut. En l’absence de
+                                                                    En l’état actuel des choses, il y a donc une
+définition de priorités, cette impasse pourrait
+                                                                    impossibilité financière à assurer l’ensemble des
+atteindre 20 Md€ sur les dix prochaines années.
+                                                                    dépenses de régénération et de développement
+L’engagement pris par l’État dans le projet de                      envisagées. Plusieurs leviers seront à activer pour
+contrat de performance 2024-2033 de SNCF                            résoudre cette insoutenabilité.
+Réseau d’accorder, à compter de 2028, une
+
+Tableau n° 3 : projection des besoins d’investissement et des recettes associées jusqu’en 2037
+ sur le périmètre du P203, de l’AFITF et de SNCF Réseau (crédits de paiement, en Md€2025)
+
+                   Exéc.                                                                                                     Total
+                            2026    2027    2028    2029    2030    2031    2032    2033    2034    2035    2036    2037
+                                                                                                                            2026-37
+                   2025
+
+Dépenses              6,3     8,1     8,7     9,7     9,7    10,1    10,5    10,6    10,3     9,8     9,4     9,2     9,1    115,2
+Dont grands
+                      1,0     1,3     1,6     1,6     1,6     2,0     2,4     2,5     2,2     1,7     1,3     1,1     1,0     20,3
+projets
+Recettes              7,1     7,9     7,6     7,3     7,0     7,0     7,0     7,4     7,9     8,3     8,7     9,1     9,5     94,9
+Recettes
+affectées à           3,2     3,6     3,5     3,5     3,5     3,5     3,5     3,5     3,5     3,5     3,5     3,5     3,5     42,1
+l'AFITF
+Crédits État
+(plan de relance      0,3     0,7     0,3     0,3                                                                               1,2
+et reports)
+Dividendes
+                      1,6     1,5     1,4     1,1     1,2     1,4     1,4     1,4     1,4     1,4     1,4     1,4     1,4     16,2
+SNCF
+Autofinance-
+ment SNCF             1,8     1,9     2,2     2,2     2,1     2,0     2,0     2,0     2,0     2,0     2,0     2,0     2,0     24,2
+Réseau
+Cofinance-
+ment routes           0,3     0,2     0,2     0,2     0,2     0,2     0,2     0,2     0,2     0,2     0,2     0,2     0,2       2,4
+collectivités
+Recettes
+concessions                                                                   0,4     0,8     1,3     1,7     2,1     2,5      8,8
+autoroutières
+Écart de
+                    +0,8     -0,2    -1,1    -2,3    -2,6    -3,0    -3,5    -3,2    -2,4    -1,5    -0,7    -0,1   +0,4     -20,3
+financement
+
+Source : Cour des comptes d’après les estimations de dépenses du COI (Grands projets, le temps des choix, avril 2026), le projet
+de contrat de performance 2024-2033 de SNCF Réseau et le rapport annuel de performance 2025 du programme 203.
+Note : le surplus de recettes en 2025 s’est principalement traduit par des reports de crédits sur l’exercice 2026. La projection
+des ressources à moyen terme est conservatrice dans la mesure où elle n’intègre pas le risque de diminution du plafond de
+la fraction d’accise sur les énergies perçue en métropole sur les produits énergétiques.
+
+
+
+29. À l’occasion de la présentation du projet de contrat de performance entre l’État et SNCF Réseau, l’État a annoncé
+en juin 2026 l’augmentation des investissements consacrés à la régénération et à la modernisation du réseau dès
+2028 pour passer à 4,5 Md€ annuels grâce au fonds de concours du groupe SNCF et à un financement supplémentaire
+d’1 Md€ de l’État. Dans le PLF 2027, il est prévu une augmentation de la contribution des sociétés d’autoroutes et des
+grands aéroports, susceptible d’apporter 800 M€ supplémentaires. Mais cette contribution n’est pas explicitement
+fléchée sur la régénération du réseau ferroviaire.
+                                                                                                COUR DES COMPTES 33
+
+
+
+
+3 - LA NÉCESSITÉ DE CONCENTRER LES FINANCEMENTS
+SUR LES RÉSEAUX EXISTANTS
+
+
+A - Une programmation pluriannuelle                            de 3 Md€2025 par an à compter de 2028 – soit
+des investissements à construire en                            une hausse très importante de l’ordre de 70 %
+privilégiant les réseaux existants                             par rapport aux investissements constatés
+                                                               en 2025. Ces montants demeurent toutefois
+1. Une prise de conscience collective                          agrégés, sans établissement préalable des
+en faveur de la régénération des réseaux                       priorités. Ils distinguent ainsi insuffisamment les
+existants                                                      opérations de régénération selon leur urgence,
+                                                               leur impact sur la qualité de service ou leurs
+Un consensus s’est dégagé, notamment
+                                                               gains socio-économiques et ne prennent pas
+dans le cadre de la conférence Ambition
+                                                               non plus en compte les possibles arbitrages
+France Transports, pour accorder la priorité
+                                                               entre ces opérations et des projets de nouvelles
+à la régénération des réseaux existants. Elle
+                                                               infrastructures (CPER et grands projets), dont le
+permet de maintenir le niveau de service en
+                                                               total représente 2,4 Md€ d’investissements en
+exploitant les infrastructures à leur plein
+                                                               2025 (graphique n° 4) et dont la révision pourrait
+potentiel et d’éviter le renchérissement des
+                                                               réduire le solde à financer.
+dépenses futures d’entretien (cf. supra 2.2).
+Ceux consacrés à la modernisation permettent                   Alors que la contrainte budgétaire se renforce,
+d’augmenter la rentabilité des réseaux ,                       la capacité à hiérarchiser ces différents
+par exemple sur le réseau ferroviaire par le                   investissements sur la base de critères objectivés
+déploiement de l’ERTMS (European Rail Traffic                  constitue un enjeu central. La définition d’une
+Management System, système européen de                         vision cible du périmètre des réseaux et de
+gestion de trafic des trains) ou de la commande                la qualité de service attendue, l’exhaustivité
+centralisée du réseau. Selon l’Autorité de                     et l’actualisation régulière des études socio-
+régulation des transports (ART), reprenant                     économiques, ainsi que l’évaluation de la
+le chiffrage de SNCF Réseau, la régénération                   contribution à la transition écologique doivent
+et la modernisation du réseau ferroviaire                      permettre de rendre les choix d’investissement
+permettraient de couvrir près de 60 % de la                    lisibles et comparables et de renforcer l’efficacité
+croissance attendue du trafic à l’horizon 2040,                de la dépense publique.
+contre 27 % pour les nouvelles lignes.
+                                                               Dans sa note thématique de novembre 2021
+Cette régénération et cette modernisation                      sur le réseau ferroviaire français : des évolutions
+nécessitent selon cette conférence, à elles seules             significatives mais des choix nécessaires à venir,
+et tous réseaux confondus, des investissements                 la Cour recommandait d’aborder clairement les
+supplémentaires 30 de 2,7 Md€ par an par                       questions du périmètre du réseau ferré et de la
+rapport à 2024 sur la période 2026-2031 – et                   performance du gestionnaire d’infrastructure.
+
+
+
+
+30. Hors lignes ferroviaires fines de desserte du territoire et réseaux routiers départementaux et locaux.
+34 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+2. Une programmation à mettre                                  vers les mobilités durables et en structurant de
+en cohérence avec les exigences                                nouveaux dispositifs de soutien, en particulier
+de la planification écologique                                 pour le développement de l’usage du vélo,
+                                                               l’électrification du parc automobile et le
+Le secteur des transports représente un tiers
+                                                               déploiement des infrastructures de recharge.
+des émissions nationales de gaz à effet de serre
+                                                               S’agissant du vélo, l’effet de la loi et des
+et constitue, à ce titre, un levier central de la
+                                                               plans successifs 31 est tangible : la pratique
+transition écologique.
+                                                               a progressé 32 à mesure du développement
+La troisième stratégie nationale bas-carbone                   des aménagements c yclables, soutenu
+(SNBC 3) fixe une trajectoire ambitieuse                       par un effort financier important de l’État
+visant la neutralité carbone à l’horizon 2050.                 et des collectivités. Mais les résultats sont
+La décarbonation du secteur repose sur une                     plus contrastés s’agissant de l’électrification
+électrification quasi complète du parc de                      du parc automobile. Malgré des objectifs
+véhicules et sur une transformation durable                    ambitieux33, la part des voitures électriques
+des pratiques de mobilité. Cette transformation                dans les immatriculations neuves en 2025
+repose sur plusieurs leviers principaux : une                  est tout juste égale à 20 %. Dans ce contexte,
+croissance de 25 % du report modal des                         l’obligation de verdissement des flottes
+voyageurs vers les transports collectifs et le                 d’entreprises instaurée par la LOM constitue
+ferroviaire, un doublement de la part du fret                  un dispositif clé. Quant aux aides aux ménages,
+ferroviaire, une augmentation de 50 % du fret                  la Cour relève dans son rappor t relatif
+fluvial. Le troisième plan national d’adaptation               au soutien de l’État à la filière automobile,
+au changement climatique (PNACC 3), publié le                  que les dispositifs de soutien à la demande
+10 mars 2025, vise à mettre en œuvre d’ici 2030,               devraient être mieux ciblés (exclusion des
+les actions nécessaires pour adapter la France au              véhicules hybrides de la comptabilisation du
+réchauffement climatique. Au titre de la mesure                verdissement des flottes, concentration des
+30 Assurer la résilience des transports et des                 aides aux ménages modestes, etc.). Pour les
+mobilités, les gestionnaires d’infrastructures sont            bornes de recharge, si la France a respecté ses
+chargés d’une série d’actions de mise à jour des               objectifs intermédiaires de déploiement, les
+feuilles de route des investissements au regard                besoins restent importants34 pour la recharge
+des vulnérabilités climatiques.                                en itinérance sur les grands axes routiers et
+La LOM a constitué un accélérateur important                   pour la recharge principale à domicile dans
+de la transition écologique dans les transports                les zones denses où l’habitat collectif est
+en réorientant une partie des financements                     majoritaire.
+
+
+31. Plan Vélo et mobilités actives lancé en septembre 2018, Plan Vélo et marche pour 2023-2027. Ce dernier fixe pour
+objectifs 100 000 km de voies cyclables et 9 % de part modale pour le vélo d’ici 2030. Les moyens consacrés par l’État
+au vélo ont ainsi représenté plus d’1 Md€ d’autorisations d’engagement sur la période 2019-2024, principalement à
+travers le fonds mobilités actives destiné aux aménagements cyclables, complété par le fonds vert à partir de 2023 et
+par des aides à l’achat.
+32. Le nombre de passages sur les voies équipées de compteurs a augmenté de 38 % entre 2019 et 2024.
+33. La SNBC 3 a fixé un objectif de 66 % d’immatriculations de voitures électriques dans les ventes de véhicules neufs
+en 2030, permettant d’atteindre la cible établie par la LOM à 2040 pour la fin de la vente des voitures neuves utilisant
+les énergies fossiles.
+34. Un objectif de 400 000 points de recharge ouverts au public d’ici 2030 a été fixé par le Gouvernement, contre 184 141
+points ouverts en novembre 2025.
+                                                                                                   COUR DES COMPTES 35
+
+
+
+
+L a d yn a m iq ue engagée restant encore                        réseaux existants, affectation de ressources
+dépendante des soutiens publics, il est                          issues des mobilités (notamment les péages
+nécessaire compte tenu de la contrainte                          autoroutiers) et renforcement du modèle
+financière d’assurer un meilleur ciblage de                      économique des autorités organisatrices
+ces derniers et de leur donner une meilleure                     de la mobilité. Il traduit également un
+visibilité à moyen terme afin de maximiser                       diagnostic désormais partagé sur l’ampleur
+l’effet d’entraînement vis-à-vis des acteurs                     des besoins d’investissement, notamment
+économiques. Par ailleurs, tout comme la Cour                    face au vieillissement des infrastructures, aux
+l’a souligné dans son récent rapport sur le                      exigences de décarbonation et aux enjeux de
+canal Seine Nord Europe35, le COI insiste, dans                  résilience. Le titre IV du projet de loi-cadre
+son rapport d’avril 2026, sur les conditions                     contient des dispositions relatives au fret
+du report modal qui requiert des mesures                         afin d’accélérer le verdissement du transport
+incitatives, tarifaires, fiscales et réglementaires,             de marchandises, qu’il s’agisse de favoriser
+non totalement définies à ce jour.                               le report modal vers les modes massifiés et
+                                                                 décarbonés ou d’électrifier les poids lourds.
+3. La nécessité d’une programmation
+pluriannuelle précise                                            Toutefois, sa portée demeure limitée. Tout
+                                                                 d’abord, le projet de loi-cadre fixe principalement
+En matière d’infrastructures de transport, le                    des principes généraux et renvoie l’essentiel
+temps long des projets suppose un cadre de                       des choix structurants – définition précise des
+programmation précis, stable et crédible, fondé                  priorités, sélection des projets et modalités de
+sur des priorités explicites et des ressources                   financement – à de futures lois de programmation.
+sécurisées. Comme le rappelle le COI dans son                    L’examen du texte au Sénat a par ailleurs amoindri
+rapport d’avril 2026, la prévisibilité à moyen                   la priorité donnée aux réseaux existants en
+terme et la stabilité du cadre des décisions                     élargissant son périmètre au « développement »
+relatives au déroulement des projets sont                        des réseaux, c’est-à-dire à leur extension. Il a
+des leviers plus que jamais indispensables. Il                   également conduit à inclure dans le champ des
+rejoint en cela une observation faite par la Cour                futures lois de programmation les infrastructures
+dans un rapport consacré au bilan de la loi                      cyclables, les petites lignes ferroviaires de
+d’orientation des mobilités36.                                   desserte fine du territoire et l’ensemble du réseau
+Le projet de loi-cadre déposé par le                             routier, y compris départemental, intercommunal
+Gouvernement en février 2026 s’inscrit dans                      et communal, ce qui conduit certes à un
+cette perspective en reprenant plusieurs                         périmètre plus exhaustif mais ne tranche pas la
+orientations issues de la conférence Ambition                    question de la hiérarchisation de son contenu. En
+France Transports : instauration de lois de                      l’état, le texte ne permet donc pas d’instaurer une
+programmation décennales, priorité donnée                        doctrine d’allocation des moyens suffisamment
+à la régénération et à la modernisation des                      prescriptive.
+
+
+
+
+35. Cour des comptes, La construction du canal Seine Nord Europe et ses conséquences, une valeur socio-économique à
+assurer, un pilotage à renforcer, des surcoûts à maîtriser et à financer, rapport publique thématique, avril 2026.
+36. Cour des comptes, Bilan de la loi d’orientation des mobilités, une offre de mobilité améliorée, un cadre financier à
+renouveler, des coopérations à renforcer, rapport public thématique, avril 2026.
+36 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+La loi-cadre doit être complétée par une                     évolution de la politique tarifaire, mobilisation
+programmation des investissements avec                       de financements privés ou endettement – la
+des priorités claires pour les années à venir.               plupart d’entre eux se heurte désormais à des
+Une telle programmation ne passe pas                         contraintes de soutenabilité économique et
+obligatoirement par l’adoption d’une loi                     sociale.
+sectorielle. Elle suppose surtout un pilotage
+                                                             La hausse de la fiscalité est largement évoquée
+pluriannuel des engagements souscrits, plutôt
+                                                             dans le cadre de la conférence Ambition France
+qu’un suivi centré sur une trajectoire annuelle
+                                                             Transports : création d’une taxe sur les billets
+de crédits de paiement, par nature exposée à
+                                                             de train, hausse du malus poids automobile,
+des aléas d’exécution.
+                                                             extension de l’écocontribution sur les poids
+En complément de cette programmation, il                     lourds, suppression progressive du taux réduit
+est indispensable de disposer de ressources                  de fiscalité applicable aux transporteurs
+pérennes pour le financement des                             routiers de marchandises. En théorie, l’addition
+infrastructures, celles actuelles de l’AFITF                 de ces ressources permettrait de financer les
+étant amenées à diminuer fortement au fur et                 besoins identifiés. En pratique, leur mise en
+à mesure de la décarbonation des transports.                 œuvre conduirait à une hausse substantielle
+La visibilité et la pérennité des ressources                 des prélèvements obligatoires, concentrée sur
+aujourd’hui affectées à l’AFITF sont ainsi                   les mêmes catégories d’acteurs, et se heurterait
+tout autant nécessaires que des orientations                 à une contrainte forte d’acceptabilité.
+pluriannuelles pour sécuriser le financement
+                                                             Il en va de même de la réaffectation de recettes
+des infrastructures.
+                                                             fiscales et non fiscales existantes (accise sur
+4. Une pause pour les grands projets                         les carburants, taxe sur les billets d’avion ou
+d’infrastructures non encore lancés tant                     nouvelles recettes issues des mécanismes
+que le redressement des finances publiques                   européens d’échange de quotas d’émission
+n’est pas assuré                                             carbone), qui ne serait possible qu’au prix d’une
+Les problèmes de soutenabilité financière                    diminution des financements alloués à d’autres
+concernent essentiellement le quinquennat                    politiques publiques.
+à venir (2027-2032) compte tenu : du retard                  S’agissant du levier tarifaire, sa mobilisation est
+pris dans la régénération et de la nécessité de              nécessaire mais surtout pour mieux couvrir le
+procéder à un rattrapage ; de certains grands                coût d’exploitation du service. En matière de
+projets européens lancés qui vont monter en                  transports collectifs urbains, un rapport récent
+puissance. Dans ce contexte, le lancement de                 de la Cour37 met ainsi en évidence l’érosion de la
+nouveaux grands projets, listés par le COI dans              part acquittée par les usagers et la nécessité de
+son rapport de mai 2026, crée une impasse                    mieux les faire contribuer au fonctionnement
+financière.                                                  de ces services. En revanche, il apparaît délicat
+Si plusieurs leviers de financements existent                sans compromettre les objectifs de report
+en effet sur le plan théorique, comme le                     modal de les faire contribuer à la régénération
+rappelle le COI – augmentation de la fiscalité,              des réseaux de façon significative. En cas de
+
+
+
+37. Cour des comptes, La contribution des usagers au financement des transports collectifs urbains, septembre 2025.
+                                                                                                 COUR DES COMPTES 37
+
+
+
+
+construction de nouvelles infrastructures, le                    les transports publics, avec un endettement
+levier tarifaire n’est opérant qu’à condition                    de SNCF Réseau et de la Société des grands
+d’être associé à une source de financement                       projets de, respectivement, 21 Md€ et 31 Md€
+intermédiaire, les recettes tarifaires n’étant                   fin 2024, qui s’ajoute à la reprise par l’État de
+perçues qu’une fois l’infrastructure mise en                     35 Md€ de dette de SNCF Réseau en 2020 et
+service. Le projet Charles de Gaulle Express en                  2022. La situation française est sur ce point
+fournit une illustration, avec un endettement                    différente de l’Allemagne39.
+préalable sur une durée de 40 ans avant
+                                                                 Dans ce contexte, une pause, tant que le
+remboursement par les recettes des usagers.
+                                                                 redressement des finances publiques n’est
+Le recours à des financements privés pour                        pas assuré, dans la réalisation des grands
+certains projets d’investissement est limité                     projets d’infrastructure nouvelle dont les
+compte tenu des contraintes pesant sur                           travaux n’ont pas encore été engagés, apparaît
+les finances publiques : il ne saurait donc                      comme la mesure la plus adaptée pour
+constituer une réponse générale à l’impasse                      préserver la capacité à réussir la régénération
+de financement. D’une part, les partenariats                     et la modernisation attendues, même si elle
+public-privé génèrent un surcoût par rapport à                   ne suffira pas pour résoudre la totalité de
+un financement public direct, pouvant atteindre                  l’impasse financière des prochaines années. En
+jusqu’à 10 % du coût d’investissement 38 :                       effet, il n’y aurait pas d’impasse si les 18 grands
+leur intérêt doit être apprécié au regard de                     projets soumis à l’examen du COI n’étaient
+leur capacité réelle à transférer les risques au                 pas engagés, mais ce scénario reste théorique
+secteur privé. D’autre part, la déconsolidation                  puisque les travaux de deux de ces grands
+de la dette publique demeure soumise à des                       projets (Canal Seine-Nord Europe, liaison
+conditions strictes, appréciées par l’INSEE sous                 Lyon–Turin) ont déjà débuté et font l’objet de
+le contrôle d’Eurostat : elle ne peut constituer                 financements européens en partie versés. Si
+à elle seule un motif de recours à ce type de                    l’on exclut l’arrêt de ces deux projets, l’impasse
+montage, comme le souligne le COI.                               de financement serait limitée à environ 7 Md€.
+Enfin, le recours accru à l’endettement de l’État                Cette réflexion doit être engagée sans délai,
+doit être écarté compte tenu de la contrainte                    plusieurs projets40 étant susceptibles d’entrer
+du niveau actuel de la dette publique. Celle-ci                  prochainement en phase de travaux, ce qui
+a augmenté ces dernières années aussi du                         réduirait les marges de manœuvre pour
+fait de la politique d’investissements dans                      procéder aux arbitrages nécessaires.
+
+
+
+
+38. Cf. IGF, rapport sur l’évaluation des contrats et marchés de partenariat, janvier 2025.
+39. Dans le secteur des transports, l’Allemagne mobilise le dispositif des obligations vertes, c’est-à-dire des emprunts
+d’État affectés au financement de dépenses favorables à l’environnement, afin de financer le renouvellement de ses
+infrastructures. En 2024, elle a ainsi mobilisé 8,9 Md€ au titre de cet instrument, contre 2,3 Md€ par la France.
+40. S’agissant de la ligne nouvelle Provence-Alpes-Côte d’Azur, environ 20 % des marchés de travaux de la phase1 sont
+lancés et plus de 60 % devraient l’être mi-2026 (en lien avec les enjeux de desserte de l’aéroport de Nice à l’occasion
+des jeux olympiques et paralympiques de 2030). S’agissant du GPSO, si les dépenses ont jusqu’à présent concerné
+principalement les aménagements au sud de Bordeaux et au nord de Toulouse dans un objectif de désaturation et en
+lien avec les projets de SERM, le lancement de l’appel d’offre pour la ligne nouvelle Bordeaux – Toulouse (phase 1) est
+envisagé courant 2026.
+38 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+                Tableau n° 4 : projection des écarts de financement selon deux scénarii
+                     excluant les grands projets (crédits de paiement, en Md€2025)
+
+                                                                                                                    Total
+                       2026    2027   2028    2029    2030   2031    2032   2033    2034    2035     2036   2037
+                                                                                                                   2026-37
+
+Écart de
+financement             -0,2   -1,1    -2,3    -2,6   -3,0    -3,5   -3,2    -2,4    -1,5   -0,7     -0,1   +0,4   -20,3
+(tableau n°3)
+Écart de
+financement hors       +1,1    +0,5    -0,7    -1,0   -1,0    -1,1   -0,7    -0,2   +0,2    +0,6     +1,0   +1,4    +0,0
+grands projets
+Écart de
+financement hors
+grands projets
+                       +0,3    -0,4    -1,7    -2,0   -2,0    -1,9   -1,4    -0,7    -0,1   +0,6     +1,0   +1,4     -6,9
+(hors Canal Seine-
+Nord-Europe et du
+tunnel Lyon-Turin)
+
+Source : Cour des comptes d’après les estimations de dépenses du COI dans son rapport d’avril 2026
+
+
+Cette pause dans les nouveaux grands projets                  d’engager des investissements plus lourds. Cette
+ne saurait concerner les projets européens                    pause concernerait en revanche les grands
+lancés qui montent en puissance (Lyon-Turin,                  projets d’infrastructure nouvelle, comme les
+canal Seine-Nord-Europe), non plus que des                    projets coûteux de lignes à grande vitesse, dont la
+projets de développement inscrits dans les CPER               réalisation dans les prochaines années amputerait
+qui touchent aux transports du quotidien ou                   de façon significative les investissements de
+des projets qui concernent les SERM, en partie                régénération dans les réseaux existants41.
+financés dans ce cadre. S’agissant de ces derniers,
+leur ambition repose d’ailleurs autant sur                    Repousser le lancement de nouveaux grands
+une augmentation de l’offre de transport par                  projets d’infrastructure, hors les deux grands
+la fréquence des dessertes, l’intermodalité et                projets européens précités, réduirait ainsi
+la qualité de service, en mobilisant l’ensemble               l’impasse financière à environ 7 Md€ en cumul
+des modes que sur l’extension de capacité                     d’ici 2037 et éviterait le risque lié à l’éviction
+par des infrastructures nouvelles. Au-delà de                 de ressources pour la régénération et à la
+l’identification de ce qui est déjà financé par               modernisation des réseaux existants. Cette
+les CPER (cf. supra, 2.2.), la question se pose               décision ne serait toutefois pas suffisante compte
+ainsi de savoir si certains objectifs de desserte             tenu des projets déjà lancés. La mise en œuvre de
+métropolitaine ne pourraient pas être atteints,               l’engagement par l’État de 1Md€ supplémentaire
+au moins dans un premier temps, grâce à des                   en faveur des réseaux ferroviaires existants
+aménagements ciblés du réseau existant, avant                 permettrait de combler l’impasse résiduelle.
+
+
+
+
+41. Certains projets cumulent aménagements sur les lignes existantes à l’intérieur des métropoles, qui contribuent
+à l’amélioration des transports du quotidien, et réalisation de lignes nouvelles comme dans le grand projet du
+sud-ouest (GPSO) ou la ligne nouvelle Provence Côte d’Azur. Mais il est possible de séparer les deux.
+                                                                                                  COUR DES COMPTES 39
+
+
+
+
+B - Une programmation appuyée                                   finances (IGF) et de l’IGEDD de février 2024
+sur des outils de diagnostic,                                   relatif à la tarification et au financement du
+de planification et d’évaluation                                réseau ferré national souligne l’insuffisante
+                                                                disponibilité de données physico-financières
+La mise en œuvre de la priorité donnée                          détaillées, notamment à l’échelle des lignes. Le
+aux réseaux existants suppose toutefois le                      développement d’une comptabilité analytique
+développement d’outils de diagnostic, de                        plus fine apparaît à cet égard comme un levier
+planification et d’évaluation.                                  essentiel.
+                                                                L a connaissance du patrimoine routier
+1. Un déficit de connaissance de l’état
+                                                                national non concédé demeure en revanche
+des réseaux existants à combler
+                                                                incomplète, conduisant la Cour à recommander
+La nécessaire résorption du déficit d’inves-                    dès 2022 de renforcer les outils de pilotage
+tissement implique l’établissement de priorités                 de la politique routière45 et plus récemment
+sur la base d’analyses des vulnérabilités plus                  de déployer des dispositifs de maintenance
+développées et d’outils de gestion de la donnée                 assistée par ordinateur 46 . La situation est
+plus performants.                                               également lacunaire dans le domaine fluvial.
+                                                                Le recensement du patrimoine n’est pas achevé
+La situation est contrastée selon les modes.
+                                                                et les outils de suivi développé par VNF restent
+Dans le secteur ferroviaire, la connaissance
+                                                                partiels47. Malgré les progrès réalisés, plus de
+du réseau est jugée satisfaisante 42 et s’est
+                                                                60 % des ouvrages ne disposent pas encore
+renforcée depuis l’accident de Brétigny-
+                                                                d’indice d’état fonctionnel et l’actualisation des
+sur-Orge 43. Le bilan annuel de l’Autorité de
+                                                                données demeure insuffisante pour suivre de
+régulation des transports (ART) sur le marché
+                                                                manière fiable l’évolution de l’état des ouvrages
+du transport ferroviaire44 permet un suivi précis
+                                                                et l’efficacité des actions de maintenance.
+de l’état et de l’utilisation de l’infrastructure. Le
+bilan 2024, rendu public en février 2026, met en                Le recours à des audits indépendants et à
+évidence un rajeunissement des voies ferrées,                   intervalles réguliers, prévu par le projet de loi-
+à l’exception des lignes à grande vitesse, et un                cadre, constitue à cet égard une avancée, sans
+sous-investissement relatif à la modernisation,                 pouvoir se substituer à la mise en place d’un
+notamment dans le déploiement du système                        système d’information complet, homogène et
+européen de gestion du trafic. Néanmoins, le                    régulièrement actualisé sur l’état des réseaux.
+rapport conjoint de l’Inspection générale des
+
+
+42. En 2005, les conclusions de l’audit sur l’état du réseau ferré national, plus largement connu en tant que Audit Rivier,
+ont joué un rôle de signal d’alarme.
+43. Déraillement d’un train Intercités survenu le 12 juillet 2013 en gare de Brétigny-sur-Orge.
+44. L’Autorité de régulation des transports doit concourir « au suivi et au bon fonctionnement, dans ses dimensions
+techniques, économiques et financières, du système de transport ferroviaire national, notamment du service public et
+des activités concurrentielles, au bénéfice des usagers et clients des services de transport ferroviaire ».
+(article L. 2131-1 du code des transports). Pour mener à bien cette mission, l’Autorité s’est vu confier un pouvoir de
+collecte régulière d’informations auprès des gestionnaires d’infrastructure.
+45. Cour des comptes, L’entretien des routes nationales et départementales, mars 2022.
+46. Cour des comptes, La gestion du réseau routier de l’État en Île-de-France, juin 2025 ; recommandation à la direction
+régionale des routes d’Île-de-France à mettre en œuvre en 2026 : « se doter des outils informatiques permettant
+l’accès à un inventaire quantitatif et qualitatif du patrimoine et la gestion de sa maintenance ».
+47. Cour des comptes, L’entretien des voies navigables : l’exemple de VNF , février 2025 ; p 39 et suivantes.
+40 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+2. De nouveaux outils de planification                        programmation pluriannuelle des travaux
+à déployer                                                    à l’échelle nationale demeure lacunaire et
+                                                              gagnerait à se fonder sur une appréciation
+Le rapport Grands projets d’infrastructures :                 objective de leur utilité et de l’état des
+prioriser, simplifier, réussir de la mission                  chaussées concernées, en privilégiant celles
+présidée par M. Michel Cadot, rendu public                    qui sont les plus détériorées. Dans le secteur
+en janvier 2026, souligne la nécessité de                     fluvial, la programmation pluriannuelle est
+renforcer les outils de planification48 afin de               encore embryonnaire : le sous-financement
+mieux structurer les choix d’investissement. Il               chronique du réseau a conduit à privilégier des
+préconise notamment l’élaboration de schémas                  interventions au fil de l’eau, au détriment d’une
+décennaux49 de régénération, de modernisation                 planification structurée, faisant peser un risque
+et de développement des réseaux, permettant                   de relégation de la régénération au rang de
+de partager les diagnostics, d’objectiver les                 variable d’ajustement. Des initiatives récentes
+besoins et de fonder les arbitrages budgétaires.              témoignent toutefois de progrès : VNF a défini
+Plusieurs rappor ts récents de la Cour 50                     une trajectoire d’investissement à dix ans dans
+soulignent en effet, tant du côté de l’État que               son contrat d’objectifs et de performance et
+des gestionnaires d’infrastructure, l’absence                 une programmation pluriannuelle a été mise
+de scénarios technico-budgétaires consolidés                  en place en 2024 afin de planifier les opérations
+et d’indicateurs adaptés permettant de                        dans la limite des ressources disponibles.
+hiérarchiser les interventions en fonction de
+                                                              Le pilotage continu des engagements requiert
+l’état réel des réseaux et des risques associés.
+                                                              également le développement d’outils de
+Les situations varient selon les modes. Dans le               suivi offrant une vision agrégée des dépenses
+secteur ferroviaire, SNCF Réseau dispose d’une                exécutées et à venir. La DGITM et l’AFITF
+programmation pluriannuelle des travaux,                      gagneraient ainsi à se doter de scenarii de
+même si l’ART a exprimé des réserves sur                      programmation en fonction des engagements
+l’ampleur de l’effort industriel de régénération              pris et des actions à financer afin de renforcer leur
+au sein de l’entreprise. Elle recommande,                     capacité de pilotage pluriannuel. L’élaboration
+en conséquence, de renforcer le suivi de la                   de trajectoires financières conjointement avec
+performance du gestionnaire d’infrastructure,                 les administrations chargées des finances
+à partir d’objectifs d’efficacité industrielle.               publiques contribuerait à faciliter les arbitrages
+Cette programmation pourrait également                        et à renforcer la cohérence entre programmation
+être davantage segmentée, tant sur le plan                    sectorielle et trajectoire des finances publiques.
+géographique que par catégories de lignes,                    La planification des CPER doit en particulier être
+afin de rendre plus lisible la répartition des                renforcée afin de disposer d’une vision précise
+investissements et de mieux objectiver les                    des dépenses contractualisées et d’améliorer le
+arbitrages entre les différentes composantes                  pilotage de leur exécution.
+d u ré s e a u . D a n s le d o m a i n e ro u t i e r, l a
+
+
+48. La programmation technique (propositions 1 à 6) et financière (propositions 7 et 8).
+49. La proposition n° 4 recommande que SNCF Réseau dresse un schéma décennal du réseau ferré national, et l’État
+un schéma du réseau routier national, (SDR-rail, SDR-route), analogues au SDDR de RTE.
+50. Cf. rapports sur La politique routière en Île-de-France, La gestion du réseau routier de l’État en Île-de-France,
+L’entretien des routes nationales et départementales et L’entretien des voies navigables : l’exemple de VNF.
+                                                                                               COUR DES COMPTES 41
+
+
+
+
+Au- delà de la définition de trajectoires                      Elle constitue à la fois un levier de pilotage
+d’investissement, la réussite de la planification              et une exigence accrue dans un contexte
+suppose une attention par ticulière aux                        d’ouverture à la concurrence ferroviaire,
+conditions concrètes de sa mise en œuvre.                      qui impose une meilleure transparence sur
+E lle i m p l i q u e n ot a m m e nt d e s’a s s u re r       la per formance des infrastructures. Les
+que les capacités industrielles, techniques                    préconisations du rappor t de la mission
+et opérationnelles des gestionnaires                           présidée par M. Cadot 52 de rapprocher le
+d ’ i nf ra st r u c t u re et d e s e nt re p r i s e s d u   COI et l’AFITF et de créer un comité inter-
+secteur sont compatibles avec les volumes                      ministériel visant à superviser l’avancée des
+d’investissement projetés. Enfin, la mise en                   grands projets d’investissement montrent
+œuvre des préconisations du rapport Cadot                      le caractère non satisfaisant de la situation
+concernant les procédures d’autorisation et de                 actuelle. Des échanges plus réguliers entre
+gestion des projets permettrait de sécuriser leur              COI et AFITF pourraient être immédiatement
+mise en œuvre et de gagner en délai et en coût51.              envisagés afin d’améliorer le suivi pluriannuel
+                                                               des projets et la consolidation des trajectoires
+3. Une évaluation continue                                     financières associées. De même, une
+de la politique d’investissement                               association plus étroite de la DGITM, de la
+à mettre en place                                              direction du budget et de la direction générale
+La mise en place d’une politique d’inves-                      du Trésor aux travaux du COI permettrait de
+tissement efficace suppose également le                        mieux intégrer les enjeux de soutenabilité
+développement d’une évaluation continue,                       financière et de programmation aux travaux
+encore insuffisamment structurée aujourd’hui.                  de cette instance.
+
+
+
+
+51. Le rapport évoque ainsi un gain de trois à quatre ans par réduction de la durée des contentieux sur l’autorisation
+environnementale (cf. page 9 du rapport), qui passerait de cinq à six ans actuellement à deux ans. Il s’agit d’un
+maximum car aujourd’hui, en pratique, un maître d’ouvrage n’attend pas cinq à six ans que le contentieux de
+l’autorisation environnementale soit purgé pour engager les travaux. Mais ceci entraîne des risques. La mise en œuvre
+des recommandations du rapport permettrait de réduire l’insécurité juridique.
+52. Proposition n° 9 – Mettre en place un comité interministériel des projets stratégiques ou programmes industriels
+à enjeu national inspiré de la DINN. Proposition n° 10 – Rapprocher les présidences du COI et de l’AFITF, en les
+faisant présider par la même personne. Proposition n° 11 – Étendre les compétences du COI au suivi des projets
+d’infrastructures de transport.
+                                                                         COUR DES COMPTES 43
+
+
+
+
+CONCLUSION
+
+
+ La construction de la programmation des investissements dans les transports
+ suppose désormais de dépasser le constat des déséquilibres pour structurer un
+ cadre opérationnel de décision, fondé sur des priorités explicites et des outils de
+ pilotage renforcés.
+
+ Elle implique, dans un contexte de ressources contraintes, de rendre effective la
+ priorité accordée aux investissements en faveur des réseaux existants. Dans ces
+ conditions, la pause, pour la durée du prochain quinquennat, dans la réalisation
+ des grands projets d’infrastructures nouvelles dont les travaux n’ont pas encore
+ été engagés apparaît comme le levier le plus robuste pour préserver les marges
+ de manœuvre nécessaires à la régénération et à la modernisation des réseaux
+ existants, même s’il ne sera pas suffisant.
+
+ Des leviers opérationnels doivent être activés : approfondissement de la
+ connaissance de l’état des réseaux, modernisation des outils de planification,
+ renforcement de l’évaluation continue. Leur consolidation constitue une
+ condition à toute programmation crédible et à toute capacité à orienter
+ efficacement les investissements dans un cadre budgétaire contraint.
+
+ Dans ce contexte, le projet de loi-cadre constitue une étape importante dans la
+ construction d’une programmation mais ne garantit ni son achèvement, ni sa
+ cohérence, ni la soutenabilité de la trajectoire d’investissement. La fixation par
+ l’État d’une telle programmation avec des priorités claires, des choix effectués
+ et des perspectives financières compatibles avec les ressources disponibles est
+ indispensable.
+44 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORTS
+
+
+
+
+                       RÉFÉRENCES AUX TRAVAUX
+                        DE LA COUR DES COMPTES
+        La Cour s’est appuyée sur plusieurs de ses travaux menés ces dernières années :
+         l   Analyse de l’exécution budgétaire 2025, Mission Écologie, développement et
+             mobilités durables, avril 2026
+         l   Le soutien de l'État à la filière automobile, communication à la commission des
+             finances du Sénat, avril 2026
+         l   La construction du canal Seine Nord Europe et ses conséquences, rapport public
+             thématique, avril 2026
+         l   Bilan de la loi d’orientation des mobilités, rapport public thématique, avril 2026
+         l   La transition écologique, rapport public thématique, septembre 2025
+         l   La contribution des usagers au financement des transports collectifs urbains,
+             rapport d'initiative citoyenne, septembre 2025
+         l   La politique routière en Île-de-France, rapport public thématique, septembre
+             2025
+         l   La gestion du réseau routier de l’État en Île-de-France, observations définitives,
+             juin 2025
+         l   L’entretien des voies navigables : l’exemple de VNF, observations définitives,
+             février 2025
+         l   La Société du Grand Paris, rapport particulier, avril 2024
+         l   L’agence de financement des infrastructures de transport de France, rapport
+             d’observations définitives, mars 2024
+         l   L’entretien des routes nationales et départementales, rapport public thématique,
+             mars 2022
+         l   Le réseau ferroviaire français : des évolutions significatives mais des choix
+             nécessaires à venir, note thématique, novembre 2021
+
+
+
+          Les publications de la Cour des comptes sont consultables sur le site Internet :
+                                        www. ccomptes.fr
+                                                                                                    COUR DES COMPTES 45
+
+
+
+
+                               ANNEXE
+   LES GRANDS PROJETS ÉTUDIÉS PAR LE COI
+
+Au sein de son rapport Grands projets, le temps des choix publié en 2026, le COI a simulé les
+trajectoires de dépenses de 18 projets examinés sur la période 2026-2037. Ce travail permet de
+visualiser l’impact des projets sur les finances publiques s’ils suivent les calendriers constatés.
+Les projets examinés par le COI représentent un coût total de 81 Md€2025. Sur ce montant, 10 % ont
+déjà été dépensés avant 2026, 45 Md€ de dépenses, soit deux tiers du total, le seraient sur la période
+2026-2037, puis 28 Md€ après 2037. Sur la période 2026-2037, les dépenses représenteraient entre
+2 et 6 Md€ par an, avec un pic en 2031-2032.
+
+            Tableau n°5 : liste des grands projets examinés pour la période 2026-2037
+
+                                                                                    Coût total
+
+       Mode                                               Rapport 2023
+                          Grands projets                                                              Rapport 2026
+   de transport                                      « Investir plus et mieux
+                                                                                                    « Grands projets,
+                                                     dans les mobilités pour
+                                                                                                  le temps des choix »
+                                                     réussir leur transition »
+
+                                                                                                     Phase 1
+                                                                                                 (aménagements
+                                                                                          au Nord de Toulouse et au Sud
+                                                                                          de Bordeaux et lignes nouvelles
+                               Grand projet           Phase 1 : 10,4 Md€2020                    Bordeaux-Toulouse
+                     1             du                                                         et Sud-Gironde-Dax) :
+                             Sud-Ouest (GPSO)          Phase 2 : 4 Md€2013
+                                                                                            10,4 Md€2020, réévaluation
+                                                                                                 + 20 % probable
+                                                                                                 Phase 2 (Dax-Espagne) :
+                                                                                                  4 Md€2013, à réévaluer
+
+
+                                                                                            Phases 1 et 2 (désaturation
+                                                                                              des nœuds ferroviaires
+                                                          Phases 1 et 2 :
+                                                                                               de Marseille, Toulon
+                                                           3,6 Md€2020
+    Ferroviaire                                                                                et Nice) : 4,6 Md€2025
+                               Ligne nouvelle             Phases 3 et 4 :
+                                                                                                    Phases 3 et 4
+                     2      Provence-Côte d’Azur           non chiffré
+                                                                                           (création de lignes nouvelles) :
+                                  (LNPCA)          Projet Haute performance                          non chiffré
+                                                   Marseille Vintimille associé :
+                                                                                        Projet Haute performance Marseille
+                                                            non chiffré
+                                                                                                Vintimille associé :
+                                                                                                    0,5 Md€2016
+
+
+                                                                                                       Phase 1
+                                                                                                 (Montpellier-Béziers) :
+                              Ligne nouvelle                                                         2,0 Md€2020
+                                                      Phase 1 : 2,0 Md€2020
+                     3     Montpellier–Perpignan                                            Phase 2 (Béziers-Perpignan):
+                                                       Phase 2 : 4 Md€2020
+                                 (LNMP)                                                            4 à 5,5 Md€2020
+                                                                                          selon fonctionnalités, à stabiliser
+                                                                                              après concertation 2026
+46 LES INVESTISSEMENTS DE L’ÉTAT DANS LES INFRASTRUCTURES DE TRANSPORT
+
+
+
+
+                                                                                            Coût total
+
+      Mode                                                            Rapport 2023
+                                      Grands projets                                                     Rapport 2026
+  de transport                                                   « Investir plus et mieux
+                                                                                                       « Grands projets,
+                                                                 dans les mobilités pour
+                                                                                                     le temps des choix »
+                                                                 réussir leur transition »
+
+                                                                   10,5 à 11,5 Md€2021                      15 Md€2023
+                                                                  Optimisation préalable            Optimisation préalable
+                           Ligne nouvelle Paris-Normandie
+                   4                                                 de l’avant-gare                   de l’avant-gare
+                                      (LNPN)
+                                                                  de Paris Saint-Lazare :           de Paris Saint-Lazare :
+                                                                       0,2 Md€2021                       0,2 Md€2021
+
+                            LGV Rhin-Rhône branche Est
+                   5                  phase 2                        0,7-0,8 Md€2011                        0,7 Md€2017
+                                (Belfort–Mulhouse)
+
+                                                                                                          Modernisation :
+                                 Liaisons nouvelles                                                         2 Md€2024
+                                                                      3,5 à 7 Md€2022
+                   6        Ouest Bretagne–Pays de Loire
+                                                                     selon le scénario                   Lignes nouvelles :
+                                      (LNOBPL)
+                                                                                                            3,2 Md€2024
+
+                                                                        8,3 Md€2012
+                   7                    Tunnel transfrontalier                                             11,1 Md€2012
+                                                                    (cf. rapport 2026)
+
+                                                                                                 Accès ligne Dijon-Ambérieu-
+                                                                        Accès ligne
+                                                                                                           Modane :
+                                                                 Dijon-Ambérieu-Modane :
+                                            Accès français                                                1,3 Md€2021
+   Ferroviaire     8                                                    0,6 Md€2021
+                                              au tunnel                                                   Lignes nouvelles
+                                                                     Lignes nouvelles
+                                                                                                            (2ème phase) :
+                                                                 (2ème phase) : 6,7 Md€2021
+                                                                                                             7,2 Md€2021
+
+                                                                        1,1 Md€2023                       1,1 Md€2023
+                                                                 (y compris raccordement           (y compris raccordement
+                           Projet           Mise à 4 voies        de Saint-Fons 0,2 Md€)            de Saint-Fons 0,7 Md€)
+                   9
+                         Lyon-Turin       Saint-Fons-Grenay        Plan d’investissement             Plan d’investissement
+                                                                    2025-2035 associé :               2025-2035 associé :
+                                                                       0,35-0,5 Md€                         0,5 Md€
+
+
+                                                                       CFAL Nord                         CFAL Nord
+                                                                   phase 1 : 1,1 Md€2021             phase 1 : 1,2 Md€2023
+                                            Contournement          CFAL Nord phase 2 :               CFAL Nord phase 2 :
+                                               ferroviaire            1,0 Md€2021                           1,0 Md€2021
+                   10
+                                          de l’agglomération            CFAL Sud :                          CFAL Sud :
+                                           lyonnaise (CFAL)            1,35 Md€2021                        1,44 Md€2021
+                                                                 Nouveau franchissement            Nouveau franchissement
+                                                                  du Rhône : 0,5 Md€2021            du Rhône : 0,5 Md€2021
+
+                                                                    5,1 Md€ courants
+                   11      Canal Seine-Nord Europe (CSNE)                                                7,3 Md€ courants
+                                                                    (cf rapport 2026)
+
+     Fluvial                                                           0,26 Md€2021                      0,54 Md€ courants
+                          Mise au gabarit européen de l'Oise
+                   12                                            Rehaussement du pont               Rehaussement du pont
+                                     (MAGEO)
+                                                                 de Mours associé : 4 M€           de Mours associé : 67 M€
+                                                                                   COUR DES COMPTES 47
+
+
+
+
+                                                                           Coût total
+
+    Mode                                                Rapport 2023
+                           Grands projets                                               Rapport 2026
+de transport                                       « Investir plus et mieux
+                                                                                      « Grands projets,
+                                                   dans les mobilités pour
+                                                                                    le temps des choix »
+                                                   réussir leur transition »
+
+                            A31bis Nord
+                                                      0,4 à 1,4 Md€2019
+               13       (Thionville - frontière                                          1,1 Md€2023
+                                                       selon variante
+                         luxembourgeoise)
+
+                               A54
+               14                                        0,8 Md€2021                     1,0 Md€2020
+                    (Contournement d'Arles Sud)
+
+                     A154-A120 (RN154-RN12
+               15                                        0,8 Md€2015                     0,8 Md€2015
+                       Nonancourt-Allaines)
+
+                                                                                     0,4 à 0,6 Md€2023,
+               16       Autoroute Fos-Salon              0,5-0,6 Md€               hors contournement
+                                                                               Sud de Fos (+0,1 Md€ environ)
+  Routier
+
+
+                    A28-A13 - Contournement Est                                          0,9 Md€2015
+               17                                        0,9 Md€2015
+                              de Rouen                                             Projet écarté par le COI
+
+
+
+                                                                                       Laon-Avesnes :
+                                                       Laon-Avesnes :                   0,7-0,9 Md€.
+                                RN2                     0,4 à 1 Md€               Partie écartée par le COI
+               18    (Laon - Avesnes-sur-Helpe -    Avesnes-Maubeuge :             Avesnes-Maubeuge :
+                             Maubeuge)                   0,3 Md€                         0,3 Md€,
+                                                                                   hors contournement
+                                                                                   Maubeuge (+0,1 Md€)
+            La présente note
+    est disponible sur le site internet
+de la Cour des comptes : www.ccomptes.fr
+
+
+
+
+          LES ENJEUX STRUCTURELS
+                  POUR LA FRANCE
+                                    NOVEMBRE 2026
+
