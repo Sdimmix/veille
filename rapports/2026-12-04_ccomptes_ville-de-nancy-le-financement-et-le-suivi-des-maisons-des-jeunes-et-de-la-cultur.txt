@@ -1,0 +1,3007 @@
+TITRE: Ville de Nancy - Le financement et le suivi des Maisons des Jeunes et de la Culture (Meurthe-et-Moselle)
+PAGE: https://www.ccomptes.fr/fr/publications/ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-culture
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/GER202652.pdf
+
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                               VILLE DE NANCY
+
+          (Département de Meurthe-et-Moselle)
+Le financement et le suivi des Maisons des Jeunes et de la Culture
+                                                            (MJC)
+                                                               Exercices 2019 et suivants
+
+
+
+
+     3-5 rue de la Citadelle - 57000 METZ - T. +33 3 54 22 30 49 - grandest@crtc.ccomptes.fr
+                                                                                                                             VILLE DE NANCY
+
+
+
+
+                                         TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 4
+RAPPEL DU DROIT ...................................................................................................... 6
+RECOMMANDATIONS ................................................................................................ 7
+PROCÉDURE.................................................................................................................. 8
+INTRODUCTION ........................................................................................................... 9
+     1 UNE STRATÉGIE EN MATIÈRE D’ÉDUCATION POPULAIRE PEU
+       FORMALISÉE ET INSUFFISAMMENT SUIVIE ............................................... 13
+        1.1 Une stratégie qui manque de lisibilité .............................................................. 13
+            1.1.1 Une organisation traduisant l’importance accordée à l’éducation
+                  populaire .................................................................................................. 13
+            1.1.2 Une absence de projet stratégique validé en conseil municipal .............. 14
+            1.1.3 Des objectifs issus des contractualisations sociales et éducatives .......... 16
+                1.1.3.1 La convention territoriale globale (CTG) : des objectifs de développement
+                        social et d’accessibilité aux loisirs et à la culture ................................................... 16
+                1.1.3.2 Le projet éducatif de territoire (PEDT) : une volonté d’améliorer l’offre de
+                        services périscolaires .............................................................................................. 17
+                1.1.3.3 Le contrat de ville ................................................................................................... 17
+        1.2 Une politique qui s’appuie sur un partenariat associatif local.......................... 18
+            1.2.1 Les MJC, partenaires privilégiés de la ville en matière d’éducation
+                  populaire .................................................................................................. 18
+            1.2.2 Un enjeu de coordination renforcée avec les acteurs du territoire .......... 20
+        1.3 Une organisation et un fonctionnement à améliorer ........................................ 20
+            1.3.1 Une information du conseil municipal à développer .............................. 20
+            1.3.2 Une formalisation récente des règles de prévention des conflits
+                  d’intérêts .................................................................................................. 21
+            1.3.3 Une participation aux conseils d’administration et un suivi à
+                  renforcer .................................................................................................. 22
+     2 UN SOUTIEN FINANCIER CONSTANT ET STABLE ; UN
+       PARTENARIAT OPÉRATIONNEL À RENFORCER ........................................ 24
+        2.1 Des aides directes et indirectes traduisant un effort financier de l’ordre
+            de 4 M€ par an .................................................................................................. 24
+            2.1.1 Des subventions de fonctionnement stables, reconduites sans
+                  critères objectifs ...................................................................................... 25
+            2.1.2 Des subventions spécifiques dont l’effet levier est à réinterroger .......... 29
+            2.1.3 Des aides en nature diverses et significatives ......................................... 30
+        2.2 La nécessité d’instaurer un dialogue plus approfondi sur les objectifs et
+            les actions des MJC .......................................................................................... 33
+            2.2.1 Une variété d’activités financées............................................................. 33
+            2.2.2 Des objectifs partagés et des actions à mieux identifier.......................... 34
+
+
+
+                                                                           2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        2.3 Une contribution limitée des MJC aux dispositifs municipaux ....................... 36
+            2.3.1 Une évolution de la tarification des activités inaboutie .......................... 36
+            2.3.2 Une faible participation aux activités périscolaires gratuites .................. 38
+            2.3.3 Les autres dispositifs ............................................................................... 39
+     3 UNE ÉVALUATION DES ACTIONS ET UN CONTRÔLE DES MJC À
+       RENFORCER ........................................................................................................ 40
+        3.1 Des procédures peu contraignantes .................................................................. 41
+            3.1.1 L’instruction des demandes de subvention ............................................. 41
+            3.1.2 Une démarche d’évaluation à outiller ..................................................... 42
+            3.1.3 Un contrôle sommaire de l’usage des subventions ................................. 43
+        3.2 Un contrôle de gestion et une analyse des risques à déployer rapidement ....... 45
+            3.2.1 Une connaissance insuffisante des risques liés aux organismes
+                  subventionnés .......................................................................................... 46
+            3.2.2 La liquidation de la MJC Pichon, une crise révélatrice des risques ........ 48
+            3.2.3 Une analyse de la santé financière des MJC à structurer ; une
+                  nécessaire sécurisation du modèle socio-économique à
+                  accompagner............................................................................................ 50
+ANNEXES ...................................................................................................................... 52
+        Annexe n° 1. Liste des abréviations ....................................................................... 53
+        Annexe n° 2. Informations générales .................................................................... 54
+        Annexe n° 3. Éléments financiers ................................Erreur ! Signet non défini.
+        Annexe n° 4. Procédure d’instruction des demandes de subventions ................... 59
+        Annexe n° 5. Élaboration d’un projet sur le quartier Saint-Pierre – René II -
+           Bonsecours ....................................................................................................... 60
+
+
+
+
+                                                                   3
+                                                                                  VILLE DE NANCY
+
+
+
+
+                                        SYNTHÈSE
+
+       La chambre régionale des comptes (CRC) a réalisé un contrôle sur la gestion de la ville
+de Nancy en matière d’éducation populaire. Un second rapport a été consacré aux maisons des
+jeunes et de la culture (MJC) nancéiennes, à la suite de la mise en liquidation judiciaire de l’une
+d’entre elles et à la demande de la commune.
+               Une politique municipale d’éducation populaire fondée sur un partenariat
+               avec les MJC
+        L’éducation populaire, dont les objectifs de transformation sociale, d’émancipation et
+de participation citoyenne rendent sa définition complexe, s’appuie à Nancy sur un partenariat
+historique avec les MJC. Ces structures associatives de proximité fonctionnent grâce au
+concours de bénévoles et de salariés.
+               Un soutien financier stable mais nécessitant une plus grande rigueur dans les
+               critères d’attribution
+       La ville de Nancy accorde chaque année un soutien financier global et spécifique aux
+MJC, complété par de nombreuses aides en nature, comme la mise à disposition gratuite de
+locaux. La chambre invite la collectivité à définir des critères clairs d’attribution des
+subventions pour renforcer la transparence et l’équité entre les associations bénéficiaires.
+               Un pilotage du partenariat à améliorer
+        Les relations avec les MJC sont organisées par des conventions-cadre pluriannuelles.
+Pour améliorer l’articulation entre les orientations municipales et les projets des associations,
+il convient d’approfondir le dialogue autour d’objectifs et de programmes d’actions mieux
+identifiés et adaptés aux associations. Ce dialogue doit s’appuyer sur des outils de pilotage
+robustes et une évaluation des actions fondée sur des indicateurs et des procédures
+opérationnels.
+               Des risques à anticiper et des contrôles à développer
+        Les MJC font face à des contraintes financières et peuvent rencontrer des difficultés,
+parfois importantes, de gouvernance ou d’organisation, comme l’a illustré la liquidation de la
+MJC Pichon. En tant que principal financeur et membre des instances de ces associations, la
+ville est invitée à renforcer ses contrôles, en particulier auprès des associations les plus fragiles.
+Cette démarche prioritaire de contrôle de gestion doit s’inscrire dans une stratégie globale,
+visant la sécurisation et la pérennité du modèle économique des MJC et de leur rôle dans la vie
+nancéienne.
+
+
+
+
+                                                  4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                         Chiffres clé
+    ➢ Sept MJC dont une en liquidation judiciaire ; une Union locale des MJC ;
+    ➢ Environ 8 000 adhérents des MJC et environ 300 bénévoles ;
+    ➢ Des aides totales de la ville de 4 M€ par an ;
+    ➢ Des subventions de fonctionnement de la ville représentant près de 50 % des ressources des
+      MJC ;
+    ➢ Les MJC : 3ème bénéficiaire le plus important de l’ensemble des subventions de
+      fonctionnement de la ville (toutes politiques publiques confondues) ;
+    ➢ Un modèle économique fragile : six associations sur huit en déficit d’exploitation en 2023
+      et/ou 2024.
+
+
+
+
+                                              5
+                                                                             VILLE DE NANCY
+
+
+
+
+                              RAPPEL DU DROIT
+
+
+        Rappel du droit n° 1 : désigner dès à présent par une délibération les représentants
+de la ville au sein des conseils d’administration des MJC en application de l’article L. 2121-33
+du CGCT.
+
+
+
+
+                                               6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                            RECOMMANDATIONS
+
+
+Recommandation n° 1. : faire adopter par l’assemblée délibérante une stratégie en matière
+d’éducation populaire (d’ici la fin du premier semestre de l’année 2027).
+
+Recommandation n° 2. : définir des critères d’attribution des subventions de fonctionnement
+accordées aux MJC (lors du renouvellement des conventions d’objectifs et de moyens).
+
+Recommandation n° 3. : mettre en place dans les conventions d’objectifs et de moyens des
+objectifs opérationnels et des indicateurs, permettant un suivi et une évaluation des actions (lors
+du renouvellement des conventions d’objectifs et de moyens).
+
+Recommandation n° 4. : contrôler de façon effective l’emploi des subventions via le
+renforcement et l’analyse des pièces justificatives (dès 2026).
+
+Recommandation n° 5. : mettre en place un dispositif de contrôle de gestion identifiant les
+risques liés aux organismes subventionnés et effectuer un contrôle financier des MJC (dès
+2026).
+
+
+
+
+                                                7
+                                                                              VILLE DE NANCY
+
+
+
+
+                                    PROCÉDURE
+
+        En application des articles L. 211-3 et L. 311-4 du code des juridictions financières,
+la chambre régionale des comptes a inscrit à son programme 2025 le contrôle des comptes et
+de la gestion de la ville de Nancy, qui porte spécifiquement sur le financement et le suivi de
+l’activité des maisons des jeunes et de la culture (MJC), pour les exercices 2019 à la période la
+plus récente.
+         Ce contrôle fait suite à une saisine de la chambre régionale des comptes par la ville de
+Nancy, en vue d’un contrôle des MJC et de l’Union locale des MJC nancéiennes. Suite à cette
+sollicitation, deux contrôles distincts ont été réalisés : le présent rapport rend compte du
+contrôle relatif à la ville de Nancy, tandis qu’un second rapport est consacré aux sept MJC et à
+l’Union locale.
+        Des lettres d’ouverture du contrôle ont été adressées par le président de la juridiction
+le 30 juin 2025 à M. Mathieu Klein, ordonnateur en fonctions depuis le 5 juillet 2020, et à
+M. Laurent Hénart, précédent ordonnateur.
+       L’entretien d’ouverture a été réalisé le 16 juillet 2025 avec le maire de Nancy en
+fonctions et le 15 juillet 2025 avec le précédent ordonnateur.
+        Les axes de contrôle ont porté sur la stratégie de la politique publique d’éducation
+populaire, les moyens mobilisés en faveur des MJC, le suivi de l’activité et le contrôle exercé
+par la Ville.
+        L’entretien préalable de fin de contrôle, prévu à l’article L. 243-1 du code des
+juridictions financières, a été réalisé le 10 mars 2026 avec l’ordonnateur en fonctions et le
+13 mars 2026 avec le précédent ordonnateur.
+       Les observations provisoires retenues par la chambre le 2 avril 2026 ont été adressées à
+l’ordonnateur le 28 mai 2026. Des extraits ont également été envoyés le même jour à l’ancien
+ordonnateur et aux tiers mis en cause au titre de l’article R. 243-5 du code des juridictions
+financières.
+        Après examen des réponses reçues, la chambre a arrêté ses observations définitives
+le 20 août 2026.
+
+
+
+
+                                               8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                       INTRODUCTION
+
+      Située dans la région Grand Est et chef-lieu du département de Meurthe-et-Moselle,
+Nancy compte 105 792 habitants1, ce qui en fait la première ville de la métropole du
+Grand Nancy (262 233 habitants) ainsi que du département (744 052 habitants). Le maire de la
+commune est M. Mathieu Klein, depuis 2020.
+       La ville dispose de nombreux équipements culturels, sportifs, de loisirs et de proximité.
+Trois quartiers relèvent de la politique de la ville (QPV) : les Grands Moulins, Haussonville, le
+plateau de Haye.
+       Au titre de sa politique d’éducation populaire, la ville mène des actions et développe un
+partenariat avec les Maisons des Jeunes et de la Culture (MJC) sur tout son territoire.
+                                      La notion d’éducation populaire2
+S’il n’existe pas de définition officielle de l’éducation populaire3, celle-ci peut être appréhendée comme
+une politique visant l'émancipation individuelle et collective ainsi que la promotion de l’éducation en
+dehors des structures scolaires traditionnelles. Elle reconnaît à chaque individu la capacité de s'exprimer
+et de progresser pour devenir un citoyen actif et responsable. Ainsi « la formule éducation populaire
+renvoie à un ensemble aussi vaste que vague de pratiques »4.
+Enracinée dans les valeurs républicaines, l’éducation populaire trouve son origine dans le principe
+d'instruction civique et d'éducation tout au long de la vie posé dès la Révolution française.
+Au XIXème siècle, trois courants majeurs ont contribué à son développement : le courant laïque
+républicain (orienté vers l'instruction) ; le courant chrétien social et le courant ouvrier et révolutionnaire
+(visant l'émancipation sociale).
+Les années 1930, marquées par le Front populaire, constituent une période faste pour ce mouvement,
+qui connait un nouvel élan après la Libération, guidé par des valeurs humanistes fortes. La période
+d'après-guerre marque l'affirmation de l'éducation populaire comme une politique d'État. Les services
+d'éducation populaire sont créés officiellement en 1945, puis intégrés en 1948 au sein de la direction
+générale de la jeunesse et des sports, issue de la fusion avec la direction de l’éducation physique.
+L'objectif est alors de développer la citoyenneté, la culture et les loisirs pour tous, dans un esprit de
+démocratie républicaine.
+Le mouvement des MJC prend son essor durant cette même période. La Fédération française des
+maisons des jeunes et de la culture (FFMJC) est fondée en 1948. Les années 1950 et 1960 marquent le
+développement massif des MJC, qui deviennent des acteurs importants de la diffusion culturelle et de
+l'éducation civique.
+
+
+
+
+1
+  Population Insee (Institut national de la statistique et des études économiques) 2025.
+2
+  Sources : « L’éducation populaire, une exigence du XXIème siècle », avis du Conseil économique, social et
+environnemental du 28 mai 2019.
+3
+  Extrait de l’avis du Conseil économique, social et environnemental : « Il n’existe pas une définition arrêtée de
+l’éducation populaire, mais des définitions. Parce que l’histoire de « l’éduc pop » est intimement liée aux
+différents courants de pensées qui l’ont construite, chaque association, réseau, mouvement, actrice ou acteur qui
+s'en réclame porte une conception particulière plus ou moins explicite de ses missions ».
+4
+  « L’action des maisons des jeunes et de la culture » par Laurent Besse, historien, Institut national de la jeunesse
+et de l'éducation populaire (Injep) (notes et rapports janvier 2025).
+
+
+
+
+                                                         9
+                                                                                            VILLE DE NANCY
+
+
+
+
+L’éducation populaire est une compétence partagée. Selon la loi du 7 août 2015 portant la Nouvelle
+Organisation Territoriale de la République (NOTRé) « les compétences en matière de culture, de sport,
+de tourisme, de promotion des langues régionales et d’éducation populaire sont partagées entre les
+communes, les départements, les régions et les collectivités à statut particulier ». Sur le plan
+institutionnel, l’État reconnaît l’éducation populaire notamment par l’agrément « Jeunesse / éducation
+populaire », accordé aux associations.
+Politique transversale, elle ne se limite pas à un seul secteur spécifique tel que l'éducation formelle ou
+la culture. Elle couvre des domaines variés tels que la jeunesse (l’accompagnement vers l'autonomie,
+l’engagement citoyen), la culture (l’accès aux pratiques artistiques, le développement de l'esprit
+critique), le sport (la promotion de la citoyenneté et de la cohésion sociale à travers les pratiques
+sportives), l’action sociale (la lutte contre les inégalités, l’insertion professionnelle et sociale) ainsi que
+l’environnement (l’éducation au développement durable).
+L’éducation populaire s’adresse à tous les publics, et pas seulement aux jeunes ou aux populations les
+plus défavorisées.
+Une étude5 publiée en juin 2025 met en lumière le poids économique et l’impact sociétal de
+l’éducation populaire en France. Ce secteur emploie 467 000 salariés, regroupe 430 000 associations et
+dispose d’un budget annuel global de 26 Md€.
+        Les MJC : des acteurs de premier plan de l’éducation populaire
+        Les MJC sont des associations d’éducation populaire relevant des dispositions de la loi
+du 1er juillet 1901 relative au contrat d’association. Selon la déclaration nationale de « MJC de
+France6 », tête de réseau national, les MJC sont « bâties sur des valeurs républicaines,
+d’éducation populaire, sur les principes de la laïcité, de solidarité, de tolérance et de
+responsabilité ». Les MJC ont vocation à « garantir un accueil inconditionnel » et « les MJC
+permettent à toutes et tous, sans exception, de s’intégrer, de s’épanouir et de devenir des
+citoyens actifs… ». Elles représentent 1 000 associations locales et leurs actions bénéficient à
+près de quatre millions de personnes7.
+        La politique d'éducation populaire et le mouvement des MJC font face à des enjeux
+importants qui concernent leur modèle économique (baisse des financements publics et
+situation financière fragile) et leur rôle sociétal (concurrence des nouvelles activités de loisirs,
+baisse du bénévolat). Signe de ces difficultés, une MJC sur deux a clôturé ses comptes en déficit
+en 2022 au plan national.
+        Les MJC de Nancy : six MJC et une Union locale
+        La ville de Nancy compte six MJC : la MJC Bazin, la MJC Beauregard,
+la MJC Desforges, la MJC Lillebonne, la MJC Trois Maisons et la MJC Haut-du-Lièvre.
+Elles sont implantées sur le territoire communal de longue date, la première MJC Desforges
+ayant été créée en 1945. Les autres structures ont vu le jour dans les années 1960 à 1990
+(cf. Tableau n° 1 : Annexe n° 2).
+
+
+
+5
+  Étude pilotée par Hexopée, organisation professionnelle représentative dans les domaines de l’animation, du
+sport, du tourisme social et familial et des foyers et services pour jeunes travailleurs (en coordination avec
+EuroGroup Consulting).
+6
+  Suite à la cessation des activités de la Fédération Française des MJC, MJC de France est une association créée le
+30 avril 2022, constituée des seize réseaux régionaux (dont la Fédération des MJC Lorraine à laquelle sont
+adhérentes les MJC de Nancy).
+7
+  Selon l’observatoire national des MJC, issu du rapport annuel d’activité 2024 de MJC de France.
+
+
+
+
+                                                       10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Ces associations reposent sur des administrateurs bénévoles et des équipes salariées.
+Elles accueillent chaque année environ 8 000 adhérents, et proposent de multiples activités et
+animations touchant environ 30 000 personnes. Les interventions couvrent des domaines
+variés : les loisirs et des projets avec la jeunesse, la culture et les pratiques artistiques, les
+activités physiques et sportives ou l’action sociale. En complément de ces activités
+permanentes, différentes formes d’événements sont proposées par les MJC : concerts,
+spectacles, fêtes conviviales, actions de solidarité, etc.
+       Plusieurs MJC enregistrent ces dernières années des déficits d’exploitation.
+La MJC Pichon a été mise en liquidation judiciaire en juin 2025, en raison de graves difficultés
+financières et de gestion. Créée en 1988, cette structure comptait plus de 1 000 adhérents et
+hébergeait plusieurs associations locales (voir infra, partie 3).
+        Les MJC sont regroupées au sein d’une association, l’Union locale des MJC. À la suite
+de la liquidation de la fédération française des MJC (FFMJC) en 20218, l’Union locale exerce
+la fonction d’employeur des directrices et des directeurs des MJC de Nancy. Elle constitue
+également un lieu de réflexion, de mutualisation de moyens et de représentation.
+
+
+          Carte n° 1 : localisation des MJC de Nancy (en rouge) et des centres sociaux (en violet)
+
+
+
+
+Source : ville de Nancy
+
+
+
+
+8
+    En janvier 2021, la Fédération Française des MJC a été liquidée par une décision du tribunal judiciaire de Paris.
+
+
+
+
+                                                          11
+                                                                                             VILLE DE NANCY
+
+
+
+
+         Les caractéristiques socio-démographiques du territoire : une augmentation de la
+         pauvreté, en particulier chez les jeunes
+       La commune de Nancy concentre une population jeune, les 15-29 ans représentant
+36,3 % de la population totale en 2022. Cette démographie s’explique par l’implantation de la
+majorité des composantes de l’université de Lorraine au sein de son agglomération.
+        Le revenu médian disponible, au sens de l’Insee, en 2021 s’établit à 22 360 € contre
+22 720 € pour la métropole du Grand Nancy et 22 960 € pour la région Grand Est. En 2022,
+le taux de chômage des 15-64 ans atteint 15,2 % pour la commune contre 14 % au niveau de la
+métropole et 11,6 % au niveau régional. Le taux de chômage des 15-24 ans est de 21,4 % à
+Nancy.
+         La ville de Nancy a réalisé en février 2023 une analyse des besoins sociaux9 (ABS) du
+territoire, conduite par le centre communal d’action sociale (CCAS). Les résultats de cette étude
+soulignent un taux de pauvreté10 plus important sur le territoire nancéien (21 %) que sur celui
+de la métropole du Grand Nancy (18,6 %), du département de Meurthe-et-Moselle (15 %) ou
+de la France métropolitaine (14,5 %). La moitié des jeunes adultes (moins de 30 ans) sont
+concernés. Le nombre de personnes pauvres est passé de 15 820 en 2012 à 17 380 en 2019.
+       En 2019, sur les 15 761 enfants mineurs vivant à Nancy, 3 620 sont considérés comme
+vulnérables11, soit 24 %, proportion supérieure à celle observée aux niveaux départemental
+(10,5 %) et national (11 %). La situation de pauvreté infantile varie selon la composition des
+familles, les familles monoparentales étant plus exposées. Une surreprésentation des familles
+monoparentales est constatée à Nancy (39 % contre 25 % au niveau national).
+        La ville de Nancy organise son intervention en cinq territoires : centre, sud, nord, est,
+ouest. Cette organisation structure les délégations de fonctions des élus ainsi que l’élaboration
+de certains documents stratégiques. L’ABS met en exergue des situations contrastées selon les
+quartiers de la ville et une vulnérabilité accrue de certaines populations dans les secteurs
+confrontés à des problématiques éducatives et sociales marquées (secteur « Saint-Nicolas » au
+centre, plateau de Haye au nord, secteur « René II / Bonsecours » au sud et secteur Beauregard
+à l’ouest notamment12). Les principales caractéristiques de ces quartiers sont détaillées en
+Annexe n° 2.
+        Les relations de la ville avec les MJC s’inscrivent dans une politique témoignant de
+l’importance accordée à l’éducation populaire, même si la stratégie dédiée gagnerait à être plus
+lisible (1). Cette politique se traduit de façon opérationnelle par un financement régulier
+des MJC et de leurs diverses actions socioculturelles (2). Le troisième axe du contrôle porte sur
+
+
+
+
+9
+  L’ABS est une analyse sociodémographique établie sur des données d’observation sociale (article R. 123-1 du
+code de l’action sociale et des familles). Les données utilisées par la ville sont celles du recensement de 2019, en
+raison du report de l’enquête annuelle de recensement de 2021 à 2022.
+10
+   Le taux de pauvreté est le pourcentage de la population dont le niveau de vie est inférieur au seuil de pauvreté.
+Ce seuil de pauvreté est égal à 60 % du niveau de vie de l’ensemble de la population, soit 1 065 € à Nancy en
+2019.
+11
+    L’indice de vulnérabilité des mineurs se compose de sept indicateurs socio-démographiques : la
+monoparentalité, la grandeur des fratries, le surpeuplement du logement, l’activité et la formation des parents et
+l’ancienneté des logements.
+12
+   Le plateau de Haye (quartier nord), le secteur « les Grands Moulins » (quartier est) et Haussonville (quartier
+sud) relèvent de la politique de la ville.
+
+
+
+
+                                                        12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+les enjeux d’évaluation et de contrôle, pour renforcer la viabilité du partenariat entre la ville et
+les MJC (3).
+
+
+
+
+1 UNE STRATÉGIE EN MATIÈRE D’ÉDUCATION POPULAIRE
+  PEU FORMALISÉE ET INSUFFISAMMENT SUIVIE
+
+       La stratégie de la ville de Nancy associe étroitement l’éducation populaire à la
+thématique de la jeunesse, même si l’éducation populaire a une portée plus large en termes de
+publics et d’activités. Cette politique répond à des objectifs issus de divers documents (1.1).
+Sa mise en œuvre repose notamment sur les MJC, des partenaires majeurs de la ville (1.2).
+Le fonctionnement et l’organisation des instances appellent quelques observations (1.3).
+
+
+
+1.1 Une stratégie qui manque de lisibilité
+
+
+1.1.1 Une organisation traduisant l’importance accordée à l’éducation populaire
+
+        Une délégation politique dédiée à l’éducation populaire
+        Jusqu’en 2026, la politique d’éducation populaire relevait de la onzième adjointe au
+maire en charge « de la vie associative et de l’éducation populaire ». Cette délégation fait
+l’objet d’un arrêté de délégation du maire en date du 10 juillet 202013. Une conseillère déléguée
+à la jeunesse a été désignée auprès de l’adjointe par un arrêté portant délégation de fonctions en
+date du 11 juillet 2023. Dans la pratique, les questions concernant l’éducation populaire et les
+MJC sont suivies par l’adjointe, le rôle de la conseillère déléguée se limitant au pilotage du
+conseil nancéien de la jeunesse. Depuis mars 2026, cette politique est rattachée à la délégation
+du quatrième adjoint portant sur la culture et le patrimoine culturel.
+       Les questions relatives à l’éducation populaire pouvant concerner d’autres délégations
+municipales (sport, politique de la ville par exemple), une coordination est assurée dans le cadre
+des réunions d’adjoints et du maire.
+       Par ailleurs, des adjoints référents en charge de plusieurs politiques publiques,
+dénommés « adjoints de pôle » sont désignés. Un adjoint de pôle est ainsi chargé de la
+coordination des politiques publiques en matière de culture, d’éducation, de sport et
+de jeunesse. Des réunions entre ces élus se tiennent tous les quinze jours afin de développer une
+approche transversale des politiques publiques.
+
+
+
+
+13
+  Sur la période 2024-2020, les MJC étaient rattachées à la délégation sport, jeunesse et vie associative (pas de
+délégation éducation populaire à part entière).
+
+
+
+
+                                                       13
+                                                                                            VILLE DE NANCY
+
+
+
+
+        Cette organisation repose également sur cinq adjoints délégués par quartier (sud, nord,
+ouest, est, centre), ponctuellement associés sur les dossiers relevant des MJC et de l’éducation
+populaire.
+        L’organisation administrative : des relations avec les MJC pilotées par la direction
+        des politiques éducatives et le service politiques jeunesse
+
+        Le projet d’administration, élaboré en 2021, définit l’organisation de la collectivité
+autour de trois directions générales adjointes. La politique d’éducation populaire relève de la
+directrice générale adjointe (DGA) en charge de la « ville éducative, culturelle et solidaire »14
+qui supervise quatre directions : la direction administrative et financière, la direction de la
+culture, la direction des sports et la direction des politiques éducatives (DPE).
+        Ce projet d’administration s’est accompagné de la création d’un service politiques
+jeunesse au sein de la DPE, avec la volonté de mettre en œuvre une approche globale des
+politiques éducatives, intégrant l’éducation formelle et l’éducation non formelle. Le service
+politiques jeunesse est chargé d’organiser les temps d’animation scolaire et périscolaire,
+d’accompagner les associations de jeunesse et d’éducation populaire, et de favoriser
+l’engagement des jeunes nancéiens dans la vie de la cité. Il est composé d’un chef de service et
+de trois agents, dont deux sont notamment chargés de la « gestion administrative et du suivi des
+associations d’éducation populaire ».
+        Le partenariat avec les MJC peut également impliquer d’autres services municipaux,
+principalement la direction du patrimoine et de l’immobilier au titre de l’entretien des bâtiments
+mis à disposition, le centre de ressources de la vie associative (CRVA) au titre des relations
+techniques et administratives avec les associations, la direction de la culture, la direction des
+sports ainsi que le service du contrat de ville.
+
+
+1.1.2 Une absence de projet stratégique validé en conseil municipal
+
+        La ville n’a pas adopté de document stratégique global dédié spécifiquement à la
+politique jeunesse et d’éducation populaire au cours de la période ; il est ainsi nécessaire
+d’examiner différents documents afin d’identifier les objectifs poursuivis.
+        Une « feuille de route relative au développement d’une politique de jeunesse et
+d’éducation populaire » a été transmise à la chambre ; il s’agit d’un document interne, non
+validé par les instances municipales. Ce document succinct mentionne certains objectifs
+politiques comme « la question de l’offre de loisirs en direction des adolescents, le soutien au
+montage de projets, à l’engagement des jeunes », ou « l’enjeu de retravailler le Projet Éducatif
+de Territoire (PEDT) ». Ce document ne comporte ni chiffrage ni calendrier de mise en œuvre
+des actions.
+
+
+
+14
+   L’organigramme des services comprend également un pôle « Ville attractive écologique et citoyenne »
+(développement, urbanisme et habitat, écologie et nature, espace public, sécurité tranquillité propreté), un
+pôle « Ressources » (patrimoine et immobilier, logistique générale), ainsi qu’un secrétariat général. Depuis 2022,
+la ville a engagé une démarche de mutualisation de services avec la métropole du Grand Nancy, principalement
+dans le domaine des fonctions supports (finances, ressources humaines, commande publique, gestion des
+assemblées).
+
+
+
+
+                                                       14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Par ailleurs, la feuille de route du mandat 2020-2026 fixe les six grands objectifs
+politiques du mandat. Concernant la jeunesse, elle ne cite pas d’objectifs mais liste certains
+dispositifs mis en œuvre par la ville. Le projet d’administration s’articule également autour de
+six axes15, sans préciser les enjeux et actions dans le domaine de l’éducation populaire.
+        Les rapports d’activités annuels de la commune présentent les principales orientations
+et réalisations par politique publique. Ils comportent une rubrique dédiée aux champs de
+l’éducation populaire et de la jeunesse. Enfin, les MJC sont liées à la ville de Nancy par des
+conventions pluriannuelles d’objectifs et de moyens, qui déclinent des objectifs régissant le
+partenariat.
+        Au regard de ces différents documents, les principaux objectifs et dispositifs poursuivis
+sont les suivants :
+• Soutenir les associations de jeunesse et d’éducation populaire, notamment les MJC ;
+• Développer l’offre et l’accès aux loisirs des jeunes, via l’organisation de séjours de vacances
+  comme les « colos apprenantes » ou le dispositif « Nancy loisirs » ;
+• Soutenir la participation et l’engagement des jeunes et leur participation citoyenne (accueil
+  de services civiques, conseil nancéien de la jeunesse, Hackaton, dispositif « ma ville mon
+  projet ») et soutenir la coordination d’évènements étudiants ;
+• Renforcer l’animation périscolaire et extrascolaire ;
+• Promouvoir l’insertion sociale des jeunes et leur mobilité européenne et internationale.
+        Afin de disposer d’une vision complète et précise de ses objectifs et dispositifs
+prioritaires, la chambre invite la ville à formaliser son projet stratégique en matière de jeunesse
+et d’éducation populaire, et à veiller à la cohérence entre ce document stratégique et les
+contractualisations existantes.
+        Dans sa réponse à la chambre, l’ordonnateur s’engage à formaliser un tel document d’ici
+la fin de l’année 2027. Il évoque également la préparation des nouvelles conventions d’objectifs
+et de moyens avec les MJC engagée en septembre 2026.
+        Au regard des enjeux, il apparaît nécessaire d’accélérer le calendrier et de définir la
+stratégie, préalable aux discussions sur le renouvellement des conventions, qui en seront une
+déclinaison, dès que possible et au plus tard d’ici la fin du premier semestre 2027. Il est
+également important que cette stratégie soit portée par un représentant de la ville dans les
+conseils d’administration des MJC.
+
+
+
+
+15
+   Axe 1 : améliorer l’accueil des usagers et des partenaires de la ville de Nancy ; axe 2 : placer l’humain au cœur
+de notre fonctionnement ; axe 3 : favoriser le partage de l’information, la transversalité et clarifier les circuits de
+décision ; axe 4 : développer et moderniser nos outils de travail ; axe 5 : intégrer la transition écologique dans toute
+l’action municipale ; axe 6 : inscrire la participation des usagers et des agents dans la conduite des politiques
+publiques. Ces six axes sont déclinés en 35 actions.
+
+
+
+
+                                                          15
+                                                                                          VILLE DE NANCY
+
+
+
+
+ Recommandation n° 1. : faire adopter par l’assemblée délibérante une stratégie en
+ matière d’éducation populaire (d’ici la fin du premier semestre de l’année 2027).
+
+
+1.1.3 Des objectifs issus des contractualisations sociales et éducatives
+
+         Des contractualisations sont établies par la ville avec les partenaires institutionnels dans
+le domaine social et éducatif : la convention territoriale globale (CTG), le projet éducatif
+territorial (PEDT) et le contrat de ville.
+
+
+        1.1.3.1 La convention territoriale globale (CTG) : des objectifs de développement
+                social et d’accessibilité aux loisirs et à la culture
+
+         Une CTG est une convention entre la ville et la caisse d’allocations familiales (CAF)
+visant à développer les services d’un projet social pour les habitants. Les domaines
+d’intervention des CTG sont globaux : petite enfance, enfance, jeunesse, parentalité, accès aux
+droits, inclusion numérique, animation de la vie sociale, logement, handicap, accompagnement
+social.
+        Une CTG a été signée en novembre 2021 pour la période 2021-2025 entre la ville de
+Nancy et la CAF de Meurthe-et-Moselle ; la ville y affirme la volonté d’agir pour l’égalité des
+jeunes dans l’accès aux loisirs et à la culture, et de rendre accessibles les services à tous les
+enfants et les jeunes (crèches, services périscolaires, activités extra scolaires, musées et
+établissements culturels, etc.) notamment par une politique tarifaire adaptée.
+         La CTG 2021-2025 définit six axes de travail16 dont un axe consacré à l’enfance et à la
+jeunesse. Le partenariat avec les MJC relève de l’axe « enfance-jeunesse ». L’accompagnement
+des associations d’éducation populaire et le partenariat avec les MJC font l’objet
+respectivement de deux fiches-actions17, qui portent sur la contribution des MJC dans la mise
+en œuvre des politiques municipales d’une part, et les soutiens financiers et techniques apportés
+par la ville d’autre part.
+         Une nouvelle CTG 2026-2030 a été approuvée en septembre 2025 ; cette convention
+s’articule autour d’objectifs plus opérationnels et de nouvelles modalités d’évaluation et de
+suivi des actions. Elle comporte un axe enfance-jeunesse (axe n° 2) visant « …un renforcement
+d’une politique éducative…en direction de la jeunesse... 18». La fiche-action (n° 3) porte sur les
+relations avec les associations de jeunesse et d’éducation populaire ; son contenu est plus
+qualitatif et comporte de nouveaux objectifs sur « l’accompagnement méthodologique »
+des MJC (aide à la formalisation de projets, appui à la professionnalisation, mises en réseau,
+etc.).
+
+
+
+
+16
+   Axe 1 : pilotage et transversalité, axe 2 : petite enfance, axe 3 : enfance et jeunesse, axe 4 : soutien à la
+parentalité, axe 5 : animation de la vie sociale, axe 6 : accès au droit.
+17
+   Action 9 « Accompagnement et financement des associations de jeunesse et d’éducation populaire » et action
+10 « Partenariat avec les Maisons des Jeunes et de la Culture ».
+18
+   Délibération du conseil municipal du 17 novembre 2025 approuvant la CTG 2026-2030.
+
+
+
+
+                                                      16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         1.1.3.2 Le projet éducatif de territoire (PEDT) : une volonté d’améliorer l’offre de
+                 services périscolaires
+
+       Le PEDT émane de la loi du 8 juillet 2013 d’orientation et de programmation pour la
+refondation de l’école de la République19. Ce contrat cadre organise la collaboration de
+l’ensemble des acteurs de l’éducation (directeurs d’école, conseils d’écoles, parents, enfants,
+acteurs des activités scolaires), et des acteurs de l’animation des activités périscolaires et
+extrascolaires (associations culturelles, sportives et de l’éducation populaire).
+        Dans les PEDT 2022-2025 et 2025-2028, les MJC sont identifiées comme des
+partenaires pouvant contribuer aux objectifs éducatifs et à la lutte contre les inégalités dans
+l’accès à la culture, aux pratiques sportives et aux loisirs. Toutefois, l’Union locale n’est plus
+signataire de la convention 2025-2028.
+        Le nouveau PEDT 2025-2028 est axé sur « l’articulation étroite entre temps scolaire
+et périscolaire ». Son objectif est d’offrir « plus de complémentarité et de continuité dans le
+parcours de l’enfant sur tous les temps d’accueil », en souhaitant une approche différenciée
+selon les écoles et les quartiers ; la volonté d’accompagner les publics les plus fragiles est
+réaffirmée par la mise en place d’une tarification sociale pour les services éducatifs et de loisirs
+des élèves.
+
+
+         1.1.3.3 Le contrat de ville
+
+        La politique de la ville a pour but de réduire les inégalités et d’améliorer les conditions
+de vie des habitants dans les quartiers les plus pauvres, dits « quartiers prioritaires de la
+politique de la ville » (QPV). Elle mobilise des financements de la ville de Nancy, de la
+métropole du Grand Nancy et de l’État. Le contrat de ville de la métropole du Grand Nancy
+couvre la période 2024-2030 et concerne huit quartiers. Il est signé par les communes de la
+métropole dont la ville de Nancy.
+         La ville y réaffirme notamment son approche globale des politiques éducatives et la
+construction de projets « ...dans l’objectif de favoriser la construction d’une citoyenneté
+active ». Les projets qui peuvent être financés, dans le cadre d’un appel à projets annuel,
+relèvent notamment du champ de la jeunesse (soutien scolaire, sorties et chantiers éducatifs,
+loisirs ados, scènes culturelles de proximité, médiation sociale, etc.), des solidarités (parentalité
+par exemple), de la lutte contre les discriminations, de la santé ou des sports.
+        Sur le territoire de Nancy, les quartiers Grands moulins, Haussonville et le plateau de la
+Haye sont des QPV 20. Les MJC Bazin et Haut-du-Lièvre relèvent de QPV. Par ailleurs,
+les autres MJC, sans être implantées en QPV, peuvent déposer des projets s’ils s’adressent à
+des publics relevant de QPV (Beauregard ou Desforges notamment) ou s’ils relèvent d’un des
+axes du contrat de ville.
+
+
+
+19
+   Il prévoit un cadre formalisé qui garantit à chaque enfant, dès le plus jeune âge jusqu’à l’adolescence une continuité
+éducative, à travers un parcours éducatif de qualité, sur tous les temps, scolaires, périscolaires et extrascolaires.
+20
+   Pour être identifié en tant que QPV, un quartier doit répondre à trois critères : être intégré dans une unité urbaine
+de plus de 10 000 habitants ; présenter un minimum de 1 000 habitants ; présenter un revenu annuel moyen
+inférieur au seuil de pauvreté sur l’agglomération (12 882 €).
+
+
+
+
+                                                          17
+                                                                                  VILLE DE NANCY
+
+
+
+
+1.2 Une politique qui s’appuie sur un partenariat associatif local
+
+
+1.2.1 Les MJC, partenaires privilégiés de la ville en matière d’éducation populaire
+
+           Le soutien des MJC, pivot central de la politique jeunesse et d’éducation populaire
+       La ville de Nancy a développé au fil des années un partenariat avec une vingtaine
+d’associations dans le champ de l’éducation populaire, de la jeunesse et plus largement de la
+cohésion et la citoyenneté.
+       Cette volonté constante de s’appuyer sur le secteur associatif se traduit par une forte
+présence des MJC sur le territoire de Nancy, correspondant à une volonté historique de la ville
+de mailler le territoire communal. Chaque quartier dispose ainsi d’au moins une MJC.
+       Le soutien aux MJC représente deux tiers du budget de la délégation jeunesse, lequel
+s’élève à 3,3 M€ en moyenne par an sur la période 2019-202521.
+
+
+         Graphique n° 1 : budget de la délégation jeunesse-éducation populaire (moyenne annuelle
+                                                2019-2025)
+
+
+
+
+                            Source : données Ville de Nancy
+
+
+       Les MJC sont le troisième bénéficiaire de subventions de fonctionnement le plus
+important de la ville, après l’Opéra et le CCAS.
+
+
+
+
+21
+     Hors aides en nature (voir infra, partie 2).
+
+
+
+
+                                                        18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Tableau n° 1 : principaux organismes subventionnés (subventions de fonctionnement en euros)
+
+         Organismes               Statut        2022             2023             2024              2025
+        Opéra national
+                                  Régie         8 851 000        8 851 000        8 886 000         8 886 000
+          Lorraine
+                               Établissement
+            CCAS                               10 724 026        6 004 803        5 665 803         5 965 803
+                                  public
+             MJC                Association     2 515 611        2 263 699        2 393 824         2 282 443
+         L’autre Canal          Association      783 000           806 000          848 040           889 853
+         Théâtre de la
+                                  SARL           710 000           728 000          738 000           769 737
+         manufacture
+        Ballet national         Association      700 000           721 000          736 218           741 264
+        Office hygiène
+                                Association        98 155          106 050          448 395           702 496
+            sociale
+        Jazz pulsations         Association      422 000           420 000          422 000           422 000
+       Comité d’action
+                                Association      377 329           377 329          425 000           425 536
+          sociale
+          Agence de
+        développement           Association      370 000           333 000          333 000           303 000
+            Scalen
+
+     Source : ville de Nancy
+
+
+        Les relations entre la ville et les MJC sont encadrées par des conventions pluriannuelles
+d’objectifs et de moyens22, qui définissent les objectifs et les engagements des partenaires, les
+modalités de mise à disposition des bâtiments par la ville, les conditions de financement de
+l’association et les relations opérationnelles (transmission de documents, réunions annuelles
+d’évaluation, etc.). Sur la période examinée, deux conventions ont été appliquées : celle
+couvrant la période 2018-2022 et celle relative à la période 2023-202523).
+           Un soutien résiduel à d’autres associations
+       D’autres associations sont soutenues par la ville au titre de la politique d’éducation
+populaire, à l’exemple des trois centres sociaux (La Clairière, Jolibois et Beauregard), structures
+de quartier à vocation sociale aidées dans le cadre d’un partenariat avec la CAF. En 2024,
+440 000 € de subventions ont été attribués à ces trois structures qui comptent 2 093 adhérents.
+       La ville apporte également des aides à des associations d’éducation populaire :
+le Buisson ardent, l’espace de vie sociale Saint-Nicolas, l’association de soutien aux activités
+éducatives (ASAE Francas), la Maison de l’engagement et de l’initiative des jeunes en territoire
+principalement. Le montant total de ces soutiens s’élève à environ 300 000 € annuels.
+
+
+
+
+22
+   Lorsque le montant annuel de la subvention dépasse 23 000 €, la collectivité est tenue d’établir une convention
+avec l’association, en application des dispositions de l’article 10 de la loi du 12 avril 2000.
+23
+   En raison des élections municipales de mars 2026, les conventions ont été renouvelées pour un an par des
+avenants de prorogation pour couvrir l’année 2026 et le 1 er trimestre 2027.
+
+
+
+
+                                                       19
+                                                                                                VILLE DE NANCY
+
+
+
+
+1.2.2 Un enjeu de coordination renforcée avec les acteurs du territoire
+
+        La ville n’a pas mis en place d’instances propres pour piloter la mise en œuvre de sa
+politique jeunesse et d’éducation populaire.
+       Des instances sont néanmoins prévues dans le cadre de la CTG et du PEDT : comités
+de pilotage, comités techniques et groupes de travail associant les acteurs locaux et visant à
+animer le travail partenarial (associations, MJC, centres sociaux, écoles, etc.). Or, plusieurs de
+ces comités ne se sont pas réunis, à l’exemple des comités de pilotage opérationnels et des
+comités territoriaux prévus de la CTG, ainsi que des comités de suivi périscolaires et des
+comités transversaux du PEDT.
+        Par ailleurs, le dispositif d’évaluation des actions de la CTG 2022-2025 relatif aux
+associations d’éducation populaire est lacunaire ; peu d’indicateurs prévus ont été suivis24 et
+l’évaluation produite n’identifie pas les actions mises en œuvre par les MJC, au-delà du rappel
+des réflexions engagées en matière de tarification et d’activités périscolaires.
+        De nouvelles instances de coordination sont instaurées par la CTG 2026-2030 et le
+PEDT 2025-2028, avec pour objectif de rendre l’animation plus opérationnelle. Pour la CTG,
+des commissions de travail thématiques et par territoire sont composées des représentants des
+acteurs locaux et des opérateurs techniques (dont les associations d’éducation populaire). Pour
+le PEDT, des comités de suivi périscolaire territoriaux sont mis en place pour renforcer les liens
+entre les acteurs (écoles, MJC, centres sociaux, etc.).
+        La chambre invite la ville à réunir et animer plus activement les instances de pilotage,
+afin de développer une dynamique partenariale et contribuer à la réussite des actions en matière
+de jeunesse et d’éducation populaire.
+
+
+
+1.3 Une organisation et un fonctionnement à améliorer
+
+
+1.3.1 Une information du conseil municipal à développer
+
+         Une information sommaire du conseil municipal relative aux MJC et à
+         l’éducation populaire
+       Les actions menées en matière d’éducation populaire et de jeunesse font l’objet
+d’informations lors des conseils municipaux, à l’occasion du vote des subventions aux
+associations. Ces délibérations rappellent, de façon relativement brève, les grands objectifs
+poursuivis ou le nombre total d’adhérents et d’activités des MJC.
+        Les rapports d’activités annuels représentent un autre vecteur d’information des
+citoyens et des élus. Ces rapports développent les principaux objectifs et actions, selon une
+présentation par politique publique. S’agissant des MJC, l’information est générale. Elle porte
+surtout sur le montant total des aides apportées par la ville.
+
+
+24
+  Indicateurs sur les publics (tranches d’âges), sur les territoires d’intervention, nombre d’actions initiées, actions
+de formations, bilans financiers.
+
+
+
+
+                                                         20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         En définitive, aucun bilan qualitatif et quantitatif des actions mises en œuvre par
+les MJC, ni plus largement de la politique d’éducation populaire, n’est présenté au conseil
+municipal. Au regard des enjeux politiques, financiers et opérationnels, la chambre invite la
+ville à enrichir l’information apportée au conseil municipal (principales actions mises en œuvre
+par les MJC, évolution du soutien financier, situation financière des acteurs notamment).
+        La commission « éducation, culture, sport, vie associative »
+       La ville a mis en place des commissions thématiques chargées d’examiner les dossiers
+présentés au conseil municipal. Les questions liées à l’éducation populaire et à la jeunesse
+relèvent de la commission « éducation, culture, sport, vie associative », composée de
+dix membres. Ces commissions municipales ne prennent pas de décisions, mais émettent des
+avis ou formulent des propositions.
+        Le règlement intérieur de la ville n’apporte pas de précisions sur l’établissement de
+procès-verbaux ou de comptes rendus des réunions des commissions. À partir de 2024,
+les procès-verbaux de la commission deviennent très succincts : ils mentionnent seulement
+l’avis de la commission et n’apportent plus d’informations complémentaires sur le contenu des
+échanges et des questions posées. Afin de garantir la bonne information des membres et
+permettre une traçabilité des principaux échanges, la chambre invite la commune à étoffer les
+comptes rendus de cette commission.
+
+
+1.3.2 Une formalisation récente des règles de prévention des conflits d’intérêts
+
+       L’article L. 1111-6 du code général des collectivités territoriales (CGCT) précise les
+règles de prévention des conflits d’intérêts pour les élus qui appartiennent aux organes
+décisionnels d’une autre personne morale publique ou privée, et les cas de déport obligatoire
+des élus intéressés lors du vote des délibérations.
+      Avant la loi du 24 décembre 2025 portant création d’un statut de l’élu local, le vote des
+subventions constituait un cas de déport obligatoire25. Or, le représentant de la ville aux conseils
+d’administration (CA) des MJC ne se déportait pas systématiquement lors du vote des
+subventions aux MJC.
+        La loi précitée du 24 décembre 2025 a limité les obligations de déport des élus lorsque
+la délibération concerne des associations subventionnées ou structures satellites aux seules
+délibérations portant attribution d’un contrat de la commande publique à l’organisme concerné.
+Le vote de subventions ne constitue plus une situation de conflit d’intérêt.
+        Par ailleurs, la ville a adopté le 17 novembre 2025 une charte de déontologie, qui établit
+un cadre de référence en matière de bonnes pratiques éthiques, venant compléter la charte de
+l’élu local instaurée par la loi du 31 mars 2015. Dans son article 3, cette charte fixe des règles
+de prévention des conflits d’intérêts et de déport. La chambre invite toutefois la ville à demeurer
+attentive à l’application des règles en matière de prévention des conflits d’intérêts.
+
+
+25
+  Rédaction antérieure : « À l'exception des délibérations portant sur une dépense obligatoire au sens de l'article
+L. 1612-15 du présent code et sur le vote du budget, les représentants mentionnés au I du présent article ne
+participent pas aux décisions de la collectivité territoriale ou du groupement attribuant à la personne morale
+concernée un contrat de la commande publique, une garantie d'emprunt ou une aide revêtant l'une des formes
+prévues au deuxième alinéa du I de l'article L. 1511 2 et au deuxième alinéa de l'article L. 1511-3… »).
+
+
+
+
+                                                       21
+                                                                                              VILLE DE NANCY
+
+
+
+
+1.3.3 Une participation aux conseils d’administration et un suivi à renforcer
+
+        Le conseil d’administration (CA) est l’instance dirigeante des MJC, qui est
+« responsable de la marche générale des associations »26 et dispose de pouvoirs importants,
+par exemple dans les domaines des ressources humaines, financier ou pédagogique. Il est
+principalement composé de bénévoles élus par l’assemblée générale27. Il est un lieu d'échange,
+de pilotage et de contrôle des actions.
+         Une représentation de la ville avec voix consultative dans les CA
+        Les statuts des MJC prévoient que le maire de Nancy ou son représentant est membre
+de droit du CA. Dans la pratique, cette représentation est principalement assurée par l’adjointe
+en charge de la vie associative et de l’éducation populaire. Parfois le maire participe lui-même
+aux conseils d’administration et aux assemblées générales.
+       La chambre observe que la ville n’a pas été en mesure de transmettre la délibération
+désignant ses représentants dans les CA des MJC, comme l’exige l’article L. 2121-33 du
+CGCT. En réponse, la ville s'est engagée à soumettre au conseil municipal, dès le second
+semestre 2026, une délibération désignant ses représentants au sein des conseils
+d'administration des MJC.
+        À la demande de la ville, une évolution des statuts de certaines MJC a été effectuée en
+2024 ou 202528. Cette modification porte sur le retrait de la voix délibérative de la ville, qui a
+désormais une voix consultative29. Selon les explications de l’ordonnateur, ce changement est
+motivé par la volonté de prévenir les risques de conflit d’intérêt ou de qualification des MJC en
+tant qu’association transparente.
+        Une association transparente est une association qui, bien qu'ayant une personnalité
+juridique distincte, est étroitement liée à une collectivité publique, au point de ne pas être
+considérée comme autonome30. La collectivité peut être tenue responsable de ses actions, et
+l'association être soumise aux règles de la comptabilité publique.
+
+        Les subventions municipales représentent en effet une part importante, parfois
+majoritaire de leurs ressources (en moyenne près de 50 % sur la période ; cf. Graphique n° 1
+: Annexe n° 3). Toutefois, un seul représentant de la ville est membre du conseil
+d’administration, sur un nombre total de membres avec voix délibérative compris
+entre 7 à 21 (en 2025). Enfin, les débats au sein des instances et les relations entretenues par la
+ville avec les MJC traduisent une volonté de respecter l’autonomie associative. Au vu de ces
+
+
+
+
+26
+   Selon les statuts des MJC.
+27
+   La CA comprend également des membres de droit, d’honneur et des membres associés.
+28
+   Quatre sur six MJC ont modifié leurs statuts.
+29
+   Les statuts prévoient que « L’association est administrée par un conseil d’administration ainsi constitué : 1° des
+membres de droit avec voix consultative : - le maire de Nancy ou son représentant ... ».
+30
+   La jurisprudence du Conseil d’État fixe les critères qui permettent au juge de qualifier une association de
+« transparente » : des conditions de création de l’association à l’initiative de personnes publiques ; un objet
+recouvrant un service public ou une activité d’intérêt général ; une influence des représentants de la collectivité
+publique en son sein et un financement provenant essentiellement de subventions publiques. Ces critères sont
+cumulatifs et sont examinés selon un faisceau d’indices. CE, décision, 5 décembre 2005, Département de la
+Dordogne , et 21 mars 2007, Commune de Boulogne-Billancourt.
+
+
+
+
+                                                        22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+éléments, la qualification d’association transparente, relevant le cas échéant de la seule
+interprétation souveraine d’un juge, ne semble pas constituer un risque.
+           Une participation régulière mais non systématique aux CA
+       En application des statuts, les réunions du CA des MJC sont organisées régulièrement
+(une fois par trimestre).
+        La chambre observe que la présence du représentant de la ville aux CA n’est pas
+systématique. Elle varie selon les années et selon les MJC31. Une présence assidue du
+représentant de la ville est constatée aux réunions des CA de la MJC Haut-du-Lièvre et de
+l’Union locale, à la différence des MJC Lillebonne ou Desforges pour lesquelles la présence est
+moins fréquente. Les absences du représentant de la ville sont parfois justifiées par la présence
+à d’autres réunions se tenant de façon concomitante.
+        La chambre encourage la ville à mettre en place une organisation permettant d’assurer
+une participation systématique aux CA, en mobilisant par exemple un(e) autre conseiller(ère)
+ou les adjoints de quartiers.
+        En outre, la ville ne dispose pas de l’ensemble des comptes rendus des CA. Un suivi
+plus rigoureux de la transmission des comptes rendus et des informations y figurant (positions
+exprimées par les membres, alertes potentielles, décisions prises) est recommandé par la
+chambre afin d’exercer pleinement son mandat d’administrateur.
+       En réponse aux observations provisoires, la commune s’est engagée à renforcer sa
+présence et le suivi des instances des MJC et de l’Union locale par une organisation renforcée
+et des nouvelles mesures : désignation des représentants de la ville dans chaque CA par
+délibération, mobilisation des adjoints de quartier comme représentants complémentaires ou
+suppléants, règles formalisées pour la transmission des comptes rendus des CA, organisation
+de réunions techniques avec les associations en cas de difficultés notamment.
+ Rappel du droit n° 1 : désigner dès à présent par une délibération les représentants de
+ la ville au sein des conseils d’administration des MJC en application de l’article
+ L. 2121-33 du CGCT.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La politique d’éducation populaire, qui répond notamment à des enjeux sociaux,
+éducatifs et culturels, nécessite d’être rapidement formalisée dans une stratégie dédiée,
+permettant d’en définir plus clairement les priorités, les dispositifs et les acteurs, notamment
+dans la perspective d’élaboration de nouvelles conventions d’objectifs et de moyens avec les
+MJC.
+        L’engagement de la ville en matière d’éducation populaire et l’attention portée aux
+MJC se traduisent par une présence régulière, mais non systématique, dans leurs conseils
+d’administration. Le fonctionnement des instances appelle un enrichissement de l’information
+apportée au conseil municipal et aux citoyens, ainsi qu’une plus forte animation des instances
+de pilotage et de coordination avec les partenaires (CTG, PEDT).
+
+
+
+31
+     L’observation agrège deux mandats municipaux (la période 2019 à juillet 2020 relève d’un mandat précédent).
+
+
+
+
+                                                        23
+                                                                                                              VILLE DE NANCY
+
+
+
+
+         2 UN SOUTIEN FINANCIER CONSTANT ET STABLE ; UN
+           PARTENARIAT OPÉRATIONNEL À RENFORCER
+
+                 Le soutien de la ville de Nancy intervient sous forme de contributions financières et
+         d’aides en nature (2.1). Les objectifs fixés par les conventions d’objectifs et de moyens méritent
+         d’être davantage priorisés dans des programmes d’actions précis (2.2). Alors que les MJC sont
+         des partenaires majeurs de l’éducation populaire et de la politique jeunesse, leur rôle dans la
+         mise en œuvre des dispositifs municipaux reste limité (2.3).
+
+
+
+         2.1 Des aides directes et indirectes traduisant un effort financier de l’ordre
+             de 4 M€ par an
+
+                  Tableau n° 2 : effort financier total en direction des MJC et l’Union locale (en euros)
+
+
+
+         Type de soutien              2019           2020            2021           2022           2023          2024       2025 (*)
+
+ Subvention de
+                                    2 283 800      2 283 799      2 293 800        2 293 800      2 110 604     2 250 467   2 142 750
+ fonctionnement
+
+ Subventions projets                  146 664        124 728        120 575         125 725        105 208        80 300       94 040
+ Subventions d’équipement               24 870         19 983         16 400         14 200         15 000        10 000       12 000
+ Aides indirectes32                 1 547 397      1 461 060      1 536 446        1 681 103      1 781 584     1 880 672   1 664 928
+ Total                              4 002 731      3 889 570      3 967 221        4 114 828      4 012 396     4 221 439   3 913 718
+ Évolution annuelle                                   - 2,8 %            2%           3,7 %         - 2,3 %          5%       - 7,3 %
+ Évol. annuelle moyenne
+                                                                            1,1 %
+ 2019/2024
+(*) la baisse des subventions de fonctionnement s’explique par la liquidation de la MJC Pichon.
+Source : données ville de Nancy retraitées CRC (subventions : montants réalisés)
+
+               L’attribution de subventions constitue le mode de soutien privilégié par la ville, ces
+         subventions n’étant pas soumises à des appels à projets.
+
+
+
+
+         32
+            Les aides indirectes correspondent aux aides dites « en nature » (c’est-à-dire des aides non monétaires comme
+         la mise à disposition de locaux, de personnel ou le paiement des charges). L’exercice 2025 n’est pas exhaustif en
+         raison du calendrier de production des données par la ville.
+
+
+
+
+                                                                    24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                           La notion de subvention
+La subvention caractérise la situation dans laquelle un organisme de droit privé, initie, définit et mène
+une action qui intéresse la collectivité publique. Elle se distingue de la commande publique par
+l’initiative privée : elle ne vise pas à répondre à un besoin de l’autorité publique préalablement identifié.
+Elle ne constitue ni la contrepartie ni la rémunération d’une prestation apportée à la personne publique.
+Ces caractéristiques sont reprises par l’article 9-1 de la loi n° 2000-321 du 12 avril 2000 relative aux
+droits des citoyens dans leurs relations avec les administrations et par la loi relative à l’économie sociale
+et solidaire du 31 juillet 2014 (dans son article 59) :
+« Constituent des subventions, au sens de la présente loi, les contributions facultatives de toute nature,
+valorisées dans l’acte d’attribution, décidées par les autorités administratives et les organismes chargés
+de la gestion d’un service public industriel et commercial, justifiées par un intérêt général et destinées
+à la réalisation d’une action ou d’un projet d’investissement, à la contribution au développement
+d’activités ou au financement global de l’activité de l’organisme de droit privé bénéficiaire ».
+
+        Conformément aux dispositions légales et règlementaires33, la ville de Nancy procède à
+un conventionnement avec les MJC et l’Union locale, qui prend la forme d’une convention
+pluriannuelle d’objectifs et de moyens. Cette pratique est préconisée par la circulaire relative
+aux relations entre les pouvoirs publics et les associations en date du 30 septembre 2015. Elle
+offre une visibilité aux associations dans la mise en œuvre de leurs activités en formalisant
+l’engagement de la ville sur la durée. Toutefois, la convention ne précise pas le montant de la
+subvention, même à titre prévisionnel, celui-ci restant soumis aux décisions d’attribution de
+subventions annuelles, ce qui peut générer une incertitude pour les associations quant au niveau
+de leur financement.
+       Afin de renforcer la portée pluriannuelle du partenariat, la chambre rappelle que la ville
+a la possibilité de recourir à une programmation pluriannuelle à travers la mise en place
+d’autorisations d’engagement (AE) et des crédits de paiement (CP) prévus par la
+nomenclature M5734. Cette évolution pourrait être examinée en lien avec un renforcement des
+engagements réciproques des partenaires.
+
+
+2.1.1 Des subventions de fonctionnement stables, reconduites sans critères objectifs
+
+        La commune accorde une subvention annuelle de fonctionnement aux MJC et à
+l’Union locale. Cette subvention est destinée au financement de la structure associative. Selon
+les conventions, la subvention recouvre une part « destinée à couvrir le coût du poste de
+direction des MJC » et une subvention « destinée à contribuer aux frais de gestion de la MJC
+et à couvrir une partie des frais de personnel correspondant au projet pédagogique et associatif
+de la MJC ».
+       En 2024, cette charge financière représente 2,25 M€ toutes MJC confondues (soit 1,6 %
+des dépenses totales de fonctionnement de la ville). Au cours de la période 2019-2025, la ville
+a voté un montant total de 15,8 M€ de subventions aux MJC et à l’Union locale. Cette
+
+
+33
+   La signature d’une convention entre la collectivité et une association est obligatoire à partir d’un seuil de
+23 000 € en application de l’article 10 de la loi du 12 avril 2000 et du décret du 6 juin 2001.
+34
+   Les montants inscrits dans les AE sont susceptibles de modification en cas de révision de la stratégie budgétaire.
+
+
+
+
+                                                        25
+                                                                                       VILLE DE NANCY
+
+
+
+
+ subvention constitue le socle des ressources des MJC. En moyenne, elle représente près de 50 %
+ des produits d’exploitation de ces associations (cf. Graphique n° 1 :Annexe n° 3Annexe n° 3).
+         En 2020, face à la crise de la covid 19, la ville a mis en place des mesures
+ exceptionnelles pour garantir la continuité du fonctionnement des MJC en maintenant
+ intégralement les subventions de fonctionnement, malgré la réduction des activités et des jauges
+ d’accueil.
+         En 2023, dans le contexte de forte augmentation des charges énergétiques pesant sur la
+ ville, notamment au titre des biens mis à disposition des MJC, et « prenant en compte la
+ situation financière saine des maisons », la ville a sollicité un effort auprès de ses partenaires
+ et a réduit les subventions de fonctionnement des MJC. Une réduction de 8 % a été décidée
+ pour l’ensemble des MJC et pour l’Union locale, à l’exception des MJC Haut-du-Lièvre et
+ Beauregard pour lesquelles l’effort a été atténué (baisse de 5 %). La délibération du
+ 20 mars 2023, fixant les montants des subventions, n’apporte pas d’explications motivant ces
+ baisses. Interrogée à ce sujet, la ville explique avoir pris en compte le caractère de QPV de la
+ MJC Haut-du-Lièvre et la fragilité sociale du quartier Beauregard.
+         Cette baisse a représenté une économie de 167 000 € pour la ville, supérieure à la hausse
+ du coût des fluides supportée au titre des biens mis à disposition (113 000 €). Dans le cadre de
+ son plan de sobriété énergétique, la ville avait fixé un objectif de réduction de la consommation
+ d’eau, d’électricité et de chauffage de 10 %, se traduisant par une baisse en 2023 des charges
+ de certaines MJC.
+        En 2024, les subventions ont été revues à la hausse pour retrouver le niveau de
+ financement équivalent à celui d’avant 202335.
+
+
+       Tableau n° 3 : subventions de fonctionnement général aux MJC (montants votés en euros)
+
+                     2019         2020         2021         2022        2023         2024         2025
+ Total des
+ subventions des   2 283 800    2 283 800    2 293 800     2 293 800   2 126 644   2 281 800    2 293 800
+ MJC et de UL
+ Évolution en %          0%        0,08 %      0,44 %           0%      - 7,29 %      7,30 %      0,53 %
+                                                                        Évolution 2025 / 2019     0,44 %
+
+Source : données ville de Nancy (délibérations) (hors subventions pour mises à disposition et subventions
+spécifiques pour projets)
+
+
+         Sur la période considérée, les MJC ont connu des hausses de leurs dépenses salariales,
+ liées à l’inflation et à des décisions nationales36, ainsi qu’aux évolutions de la convention
+
+
+
+
+ 35
+   Avant la hausse de 2024, la dernière revalorisation de la subvention est intervenue en 2018.
+ 36
+    Les avenants à la convention collective sont décidés par les organisations syndicales de salariés et des
+ organisations professionnelles d'employeurs.
+
+
+
+
+                                                      26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+collective applicable au secteur37. En l’absence de revalorisation correspondante de la
+subvention municipale, les MJC ont dû absorber seules les impacts budgétaires de ces mesures.
+        Ni les délibérations du conseil municipal ni les conventions ne définissent de mode de
+calcul ou de critères pour déterminer le niveau des subventions. Les acteurs interrogés n’ont
+pas été en mesure d’expliquer ces modalités, invoquant principalement des raisons historiques
+consistant à reconduire chaque année les enveloppes des exercices précédents.
+        Les montants des subventions attribuées varient significativement d’une MJC à l’autre.
+À titre d’exemple, la MJC Lillebonne bénéficie d’une subvention de fonctionnement d’environ
+460 000 €38 alors que les MJC Beauregard et Trois Maisons perçoivent une aide proche de
+250 000 €.
+
+
+     Graphique n° 2 : montant de subvention de fonctionnement général par MJC (moyenne 2019/2025,
+                                         montant voté en euros)
+
+
+
+
+               Source : données ville de Nancy retraité CRC (hors subventions pour mises à disposition de personnel et
+               subventions spécifiques pour projets)
+
+
+        La commune établit un ratio comparatif rapportant la subvention au nombre d’adhérents
+des MJC. Les résultats obtenus varient dans un rapport d’un à trois, démontrant une forme de
+déconnexion entre la subvention et le nombre d’adhérents. En 2024, la MJC Haut-du-Lièvre
+bénéficie d’un subventionnement de 851 € par adhérent contre 208 € pour la MJC Desforges.
+Cette situation peut s’expliquer par le faible nombre d’adhérents de la MJC Haut-du-Lièvre et
+les turbulences rencontrées par cette association ayant eu un impact sur son niveau d’activité.
+       Les attributions des subventions ne reposent pas sur des critères objectifs modulés
+annuellement, tels que le nombre d’adhérents, le coût des activités, des charges particulières ou
+
+
+37
+   La convention collective applicable aux MJC est la Convention Collective Nationale des métiers de l'Éducation,
+de la Culture, des Loisirs et de l'Animation agissant pour l'utilité sociale et environnementale, au service des
+Territoires (ÉCLAT ; IDCC 1518).
+38
+   Hors subvention spécifiquement dédiée au financement de personnels mis à disposition par la ville, qui fait
+l’objet d’un remboursement par l’association (voir infra).
+
+
+
+
+                                                         27
+                                                                                              VILLE DE NANCY
+
+
+
+
+la situation financière des associations. La chambre invite la ville à déterminer le niveau de la
+subvention de fonctionnement sur la base de critères précis, dans un objectif de transparence et
+d’équité. Ce soutien pourrait se composer d’un niveau socle et d’une part complémentaire
+tenant compte des spécificités de chaque MJC. La ville envisage de s’inspirer de la démarche
+mise en place en 2024 pour ses associations sportives39, fixant des critères de calcul de la
+subvention, en l’adaptant aux acteurs de l’éducation populaire. Dans sa réponse, l’ordonnateur
+précise que ces travaux seront engagés en 2026 en concertation avec les associations, afin
+d’inclure des critères dans les nouvelles conventions d’objectifs et de moyens à compter
+de 2028 (les conventions actuelles seraient dès lors prolongées par un avenant n° 2).
+       Sans méconnaitre l’importance de la concertation nécessaire à ces évolutions, la
+chambre émet des réserves sur le calendrier de renouvellement des conventions, tardif au regard
+des enjeux de gestion et des risques soulignés dans ce rapport.
+
+
+ Recommandation n° 2. : définir des critères d’attribution des subventions de
+ fonctionnement accordées aux MJC (lors du renouvellement des conventions d’objectifs
+ et de moyens).
+
+         Un remboursement de la subvention en cas de vacance du poste de direction : une
+         procédure tardivement stabilisée
+       La convention d’objectifs et de moyens 2023-2025 prévoit, « qu’en cas d’absence
+prolongée du poste de direction, la ville pourra demander le remboursement de subvention,
+calculé au prorata temporis ». Cette procédure a été appliquée à l’encontre de la
+MJC Haut-du-Lièvre (au titre des exercices 2023 et 202440) et de la MJC Desforges
+(exercice 2024).
+      La chambre constate que ces réductions de subvention n’ont pas été appliquées de façon
+harmonisée sur la période41 et sans prise en compte du coût réel des salaires.
+        La ville a défini les modalités d’application de cette procédure dans un avenant à la
+convention d’objectifs et de moyens en date du 17 novembre 2025 : un remboursement de
+subvention sera effectué à compter du 32ème jour d’absence, au prorata du nombre de jours et
+sur la base des coûts salariaux calculés au réel.
+
+
+
+
+39
+   Délibération du 24 juin 2024 sur les modalités d’attribution des subventions aux associations sportives : la ville
+précise le mode de calcul de la subvention socle (nombre de licenciés, charges, politique tarifaire, etc.) avec une
+bonification supplémentaire (au regard de critères qualitatifs : formation, maitrise financière, développement de
+nouvelles pratiques, etc.).
+40
+   En raison des absences sur le poste de direction, la ville a déduit du solde de la subvention annuelle une somme
+calculée sur un montant estimé de rémunération de 4 000 € et non sur la base du coût réel des salaires
+MJC Haut-du-Lièvre : 28 000 € en 2023 (juin à décembre) et 36 000 € en 2024 (janvier à mi-septembre).
+MJC Desforges : 9 333 € (du 20 septembre au 30 novembre 2024).
+41
+   La MJC Pichon a connu en 2023 une vacance de direction (avril à juin) sans réfaction de la subvention. C’est le
+cas aussi en 2022 pour la MJC Haut-du-Lièvre.
+
+
+
+
+                                                        28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.1.2 Des subventions spécifiques dont l’effet levier est à réinterroger
+
+       La ville finance par ailleurs certains projets ou manifestations portés par les MJC.
+Ces aides font l’objet d’une demande spécifique dans le dossier annuel d’instruction et
+représentent en moyenne 115 000 € par an.
+       Des aides sont par exemple accordées pour des opérations vacances, des activités
+périscolaires, ou le contrat local d’accompagnement à la scolarité (CLAS). Les subventions les
+plus importantes sur le plan financier concernent la galerie d’art (27 000 € en moyenne), l’école
+de musique (29 000 €) de la MJC Lillebonne et les projets spécifiques de la MJC Pichon
+(encadrement de la section foot par exemple : 14 000 €).
+        Dans la plupart des cas, la subvention n’est pas adossée à un coût total de projet, la
+délibération et la convention ne précisant ni de budget prévisionnel ni l’assiette des dépenses
+éligibles. Cette pratique ne permet pas d’analyser l’effet levier de la subvention sur la réalisation
+du projet, ainsi que de vérifier que la contribution financière n’excède pas le coût de l’opération.
+        Bien que la convention réserve à la ville la possibilité de limiter à trois ans le
+financement d’un projet récurrent afin d’inciter à la mobilisation de ressources propres et
+permettre le soutien d’autres projets, cette disposition n’est pas toujours respectée. La ville
+maintient ainsi ses financements pour certaines activités au-delà de ce délai (école de musique
+et galerie pour la MJC Lillebonne, projets dans les quartiers de la MJC Pichon, action avec le
+centre d’hébergement et de réinsertion sociale Camille Mathis et festival sous le sapin de la
+MJC Bazin, festival Bibasse de la MJC Trois Maisons, etc.).
+        Afin de favoriser l’amorçage de nouvelles actions en lien avec les priorités du
+partenariat, la ville s’est engagée, en réponse aux observations de la chambre, à clarifier la
+distinction entre les activités récurrentes qui relèvent de la subvention de fonctionnement et les
+projets susceptibles de bénéficier d’un financement spécifique.
+       De façon plus résiduelle, une subvention d’investissement est versée, représentant un
+montant moyen par association de 2 500 €. Elle permet l’acquisition ou le renouvellement de
+matériel administratif et technique (mobilier, bureautique, matériel de jardin, etc.). Dans sa
+réponse, l’ordonnateur précise son intention d’inciter les associations à une mutualisation des
+équipements (cf. Tableau n° 1 : Annexe n° 3).
+        Un versement des subventions par l’intermédiaire de l’Union locale
+         Les diverses catégories de subventions de la ville aux MJC sont versées par
+l’intermédiaire de l’Union locale des MJC. Ces dispositions sont prévues par les conventions
+conclues entre la ville, les MJC et l’Union locale. Cette situation est encadrée par l'article
+L. 1611-4 du CGCT, qui prévoit que « le reversement de subventions par une association est
+interdit sauf si cela est expressément prévu dans la convention signée avec la collectivité
+territoriale ».
+        Si cette situation n’appelle pas d’observations sur le plan strictement réglementaire,
+elle nuit à la lisibilité des flux financiers car la comptabilité de la ville ne permet pas d’identifier
+directement les aides par MJC. La valeur ajoutée de ce dispositif de reversement n’est par
+ailleurs pas démontrée.
+
+
+
+
+                                                  29
+                                                                                    VILLE DE NANCY
+
+
+
+
+2.1.3 Des aides en nature diverses et significatives
+
+           Une mise à disposition gratuite des locaux et le paiement des charges représentant 1,7 M€
+           par an
+        La ville met à disposition un total de 15 900 mètres carrés de locaux aux MJC,
+représentant un soutien financier en nature de l’ordre de 1,3 M€. La MJC Lillebonne dispose
+de la plus grande surface de locaux, en raison notamment de sa galerie d’art.
+        Les conventions pluriannuelles d’objectifs et de moyens42 définissent les conditions de
+mise à disposition des locaux et de leur valorisation. Cette mise à disposition, précaire et
+révocable, est valorisée sur la base de la valeur locative annuelle des bâtiments. En application
+de l’article L. 2125-1 du code général de la propriété des personnes publiques (CGPPP), les
+activités des MJC concourant à la satisfaction d’un intérêt général bénéficient d’une mise à
+disposition consentie à titre gratuit. Celle-ci fait l’objet d’une revalorisation par la ville et d’une
+déclaration annuelle dans les comptes des MJC. La revalorisation est basée sur la valeur de
+l’indice du coût de la construction.
+
+                                  Les aides en nature et leur valorisation
+La circulaire du 30 septembre 2015 relative aux nouvelles relations entre les pouvoirs publics et les
+associations prévoit le principe de valorisation des aides en nature : « Les contributions en nature, le
+plus souvent effectuées par une autorité publique à titre gratuit, ne sont cependant pas dépourvues de
+toute valeur et peuvent utilement faire l’objet d’une valorisation qui s’inscrit dans une démarche de
+transparence de l’utilisation des fonds publics. Cette valorisation permet aux organismes qui en
+bénéficient de faire état de la réalité de leurs ressources au regard de leurs activités ».
+
+
+        Les aides en nature de la ville comprennent également le paiement des charges
+locatives (gaz, électricité et eau). Elles représentent un montant annuel moyen de 195 000 € sur
+la période, avec une forte hausse en 2023 (+ 63 %) en raison de la crise énergétique.
+      D’autres aides, plus marginales, comprennent la mise à disposition à titre gratuit de
+gymnases, de salles ainsi que le prêt de matériels.
+        Selon les données transmises par la ville, les aides indirectes aux MJC représentent
+1,76 M€ en 2024. Elles se sont accrues de 27 % entre 2019 et 2024, principalement sous l’effet
+de la hausse des charges (+ 51 %) (cf. Tableau n° 2 : Annexe n° 3).
+
+
+
+
+42
+     Article 3 des conventions.
+
+
+
+
+                                                    30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                             Graphique n° 3 : aides indirectes aux MJC en 2024
+
+
+
+
+                       Source : ville de Nancy (hors mises à disposition de personnel)
+
+
+           La mise à disposition de personnel : une aide spécifique apportée à la MJC Lillebonne
+        Les aides prennent également la forme de la mise à disposition d’agents municipaux.
+Sur la période examinée, seule la MJC Lillebonne bénéficie de ce dispositif43, qui concerne à
+ce jour trois agents44.
+        Ces mises à disposition donnent lieu à la signature de conventions et à un
+remboursement par la MJC des rémunérations, en application des dispositions du code général
+de la fonction publique (CGFP) 45 et du décret n° 2008-580 du 18 juin 2008. Les trois agents
+mis à disposition ont fait l’objet d’une nouvelle période de mise à disposition à compter du
+1er janvier 2026.
+       La ville verse chaque année à la MJC une subvention correspondant au coût salarial du
+personnel. Cette subvention est en diminution sur la période en raison de la baisse du nombre
+d’agents mis à disposition.
+
+
+               Tableau n° 4 : subventions pour les mises à disposition de personnel (en euros)
+
+                          2019          2020     2021           2022         2023         2024         2025
+     MJC Lillebonne      155 201       159 857   151 440        154 469     113 095      115 357      117 664
+
+     Source : données ville de Nancy
+
+
+        La ville n’apporte pas de justifications de l’octroi de cet avantage à la MJC Lillebonne
+par rapport aux autres MJC, bien que la surface élevée de ses locaux (4 500 m2) constitue
+certainement un facteur explicatif.
+
+
+43
+   Sur la période antérieure à 2019, la MJC Bazin a bénéficié également de mises à disposition de personnel.
+44
+   Un 4ème agent était mis à disposition, qui est en retraite depuis mai 2022. Sur les trois agents actuellement mis à
+disposition, un seul agent est physiquement présent ; deux agents sont absents pour raisons de santé.
+45
+   Articles L. 512-7 et L. 512-17 du CGFP.
+
+
+
+
+                                                           31
+                                                                                            VILLE DE NANCY
+
+
+
+
+        Une valorisation perfectible des aides en nature
+       La ville met à disposition des MJC Beauregard, Pichon et Desforges, à titre gratuit, des
+écoles et restaurants scolaires pour les accueils de loisirs associatifs, dans le cadre de
+conventions spécifiques. La chambre observe que la ville ne procède pas à la valorisation dans
+ses comptes de cet avantage en nature.
+       Au-delà des mises à dispositions des bâtiments scolaires, la ville prend en charge les
+dépenses d’entretien (maintenance, sécurité incendie, alarmes, etc.) des biens affectés aux MJC.
+Ces charges peuvent représenter des montants significatifs.
+        L’information produite manque parfois de cohérence selon les outils de suivi : des écarts
+apparaissent entre les données de la direction des politiques éducatives et le centre de ressources
+de la vie associative46. Il existe également parfois des différences entre les informations des
+valorisations transmises par la ville et celles figurant dans les comptes des MJC47.
+        Au titre de l’article L. 2313-1 du CGCT, les documents budgétaires des communes
+(compte administratif) de plus de 3 500 habitants doivent être assortis, en annexes, de la liste
+des concours attribués par la commune, sous forme de subventions mais aussi de prestations en
+nature, ainsi que la liste des organismes recevant une subvention supérieure à 75 000 € ou
+représentant plus de 50 % de leurs ressources.
+        L’annexe aux comptes administratifs relative aux concours attribués à des tiers retrace
+les montants de subventions à l’Union locale ; elle mentionne certaines prestations en nature
+(loyers, matériel) rendues aux MJC mais sans les valoriser financièrement. Le paiement des
+fluides et la maintenance des locaux n’y figurent pas. Des incohérences ont été en outre relevées
+entre les tableaux de suivi internes et les annexes budgétaires.
+        La méthode de renseignement varie selon les années et les MJC ; certaines subventions
+sont parfois individualisées par MJC tandis qu’elles sont le plus souvent globalisées dans une
+ligne afférente à l’Union locale.
+        Dans un objectif de transparence et pour offrir une vision consolidée des aides, la
+chambre invite la ville à fiabiliser la valorisation des avantages en nature. Dans la réponse
+apportée à la chambre, l’ordonnateur s’engage à renforcer la cohérence et l’exhaustivité des
+informations, notamment par l’envoi aux associations d’un courrier annuel récapitulatif des
+aides indirectes valorisées.
+
+
+
+
+46
+   Centre de ressources de la vie associative : service de la ville dont la mission est d'assurer un accompagnement
+coordonné des demandes associatives ; il effectue notamment le recensement des aides apportées aux associations.
+47
+   Exemple pour la MJC Desforges : valorisation du loyer en 2024 (393 000 € dans la comptabilité de la MJC et
+198 000 € dans les données de la ville) ; valorisation des charges en 2022 (14 000 € dans les comptes de la MJC
+et 37 000 € dans les données de la ville).
+
+
+
+
+                                                       32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.2 La nécessité d’instaurer un dialogue plus approfondi sur les objectifs et
+    les actions des MJC
+
+
+2.2.1 Une variété d’activités financées
+
+       Conformément à leur objet social statuaire et à leur vocation d’éducation populaire, les
+MJC « offrent à la population, aux jeunes comme aux adultes, la possibilité de prendre
+conscience de leurs aptitudes, de développer leur personnalité et de se préparer à devenir les
+citoyens actifs et responsables d'une démocratie vivante ». « À cet effet, elles peuvent mettre à
+la disposition de la population, …, des activités socioéducatives et culturelles variées :
+pratiques, intellectuelles, artistiques, sportives, civiques, sociales, etc. ».
+       Les MJC de Nancy accueillent annuellement près de 8 000 adhérents et proposent plus
+de 250 activités et de nombreuses animations, touchant environ 30 000 personnes.
+       En 2020, le nombre d’adhérents a baissé significativement en raison de la crise sanitaire.
+Depuis, ce nombre a augmenté mais les MJC n’ont pas retrouvé le nombre d’adhérents d’avant
+la pandémie de covid 19, comme c’est le cas au sein de nombreuses associations.
+
+
+                         Tableau n° 5 : nombre d’adhérents des MJC de Nancy
+
+                                                                                       Évolution
+                        2019        2020        2021        2022     2023     2024
+                                                                                       2019/2024
+  Adhérents des
+  MJC                     8 324       5 937       6 640      7 417    8 189    7 969     - 4,3 %
+  nancéiennes
+
+ Source : données ville de Nancy retraitées par CRC
+
+
+              Graphique n° 4 : nombre et répartition des adhérents des MJC (en 2024)
+
+
+
+
+                  Source : données ville de Nancy et MJC
+
+
+
+
+                                                       33
+                                                                                     VILLE DE NANCY
+
+
+
+
+        Les actions s’articulent autour de grandes catégories suivantes :
+• Les activités dites « régulières », organisées tout au long de l’année se caractérisent par une
+  grande variété (musique, lecture, théâtre, gym, yoga, langues étrangères, photo, cuisine,
+  manga, etc.). Les disciplines artistiques, culturelles et sportives y occupent une place
+  prépondérante, représentant plus de 50 % de l’offre ;
+• Les activités spécifiques pour la jeunesse, qui consistent principalement en des accueils de
+  loisirs sans hébergement (ALSH) les mercredis et pendant les vacances scolaires, ainsi qu’en
+  l’organisation de séjours de vacances ;
+• Les évènements et projets ponctuels, ouverts à tous les publics n’acquittant pas de cotisation
+  tels que festivals de musique, concerts, fêtes (Saint-Nicolas, fête de la musique, etc.) ;
+• Le soutien et le partenariat avec d’autres associations, notamment via la mise à disposition
+  de leurs locaux. À titre d’illustration, la MJC Lillebonne accueille une centaine
+  d’associations (mise à disposition de salles, soutien administratif et de communication),
+  tandis que la MJC Trois Maisons héberge une quarantaine d’associations liées au secteur
+  culturel (répétition, création, réunions, etc.).
+
+                    Exemples de certaines activités ou manifestations des MJC
+- MJC Bazin : le festival « sous le Sapin », spectacles gratuits pour les familles en décembre avec une
+orientation forte vers l’enfance ;
+- MJC Beauregard : opération « argent de poche », mis en place par la Protection judiciaire de la jeunesse
+(PJJ) qui permet aux jeunes d’effectuer des chantiers moyennant une gratification (aménagements au
+sein de la MJC, nettoyage du quartier, maraudes, etc.) ;
+- MJC Desforges : un festival de cinéma « Klap-Klap », qui se déroule durant 3 semaines (séances,
+rencontres, animations et ateliers) pour des jeunes festivaliers ;
+- MJC Haut-du-Lièvre : accompagnement à la scolarité avec encadrement par des bénévoles ou des
+intervenants qualifiés ;
+- MJC Lillebonne : gestion d’une galerie d’art contemporain, avec formation des publics et soutien des
+artistes, et d’une école de musique (18 instruments) ;
+-MJC des Trois maisons : le « jardin partagé », lieu de sensibilisation pédagogique à l’environnement
+(animations à destination des associations, des publics scolaires, des collectivités).
+
+
+
+
+2.2.2    Des objectifs partagés et des actions à mieux identifier
+
+        Des actions qui s’inscrivent dans des orientations très générales
+        Les conventions entre la ville et les MJC formulent des « objectifs
+généraux communs », suivis d’« objectifs plus spécifiques ». Les objectifs généraux sont
+« la co-construction des politiques éducatives locales ; la promotion des valeurs de la
+république, de la laïcité et du vivre-ensemble ; la lutte contre les discriminations ». À ces
+objectifs s’ajoute une liste « d’objectifs spécifiques communs à toutes les MJC » : comme
+« accompagner, valoriser les initiatives des jeunes, développer une démocratie vivante, mener
+des actions en faveur de l’égalité des droits entre les filles et les garçons, accompagner les
+
+
+
+
+                                                   34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+dynamiques associatives du territoire, éduquer à la citoyenneté dans le respect de l’autre,
+favoriser le mieux-vivre ensemble … ».
+        Ces conventions fixent davantage des orientations générales que des objectifs précis ;
+elles ne sont pas accompagnées d’un programme d’actions établissant un lien clair entre les
+orientations politiques de la ville et les projets des MJC.
+       Lors de l’instruction des demandes de subventions, un dossier est renseigné par les
+MJC et décrit les principales actions envisagées. Ces éléments sont relativement succincts,
+renseignés parfois de façon lacunaire et font l’objet d’une analyse par les services de la ville
+peu approfondie.
+        Compte tenu de la diversité des activités mises en œuvre, il est important pour la ville
+de s’assurer de la cohérence des actions avec le caractère d’intérêt général des missions
+justifiant le financement public.
+        Des actions qui ne s’appuient pas sur des projets associatifs formalisés
+       Sans être un document obligatoire, l’élaboration d’un projet associatif formalisé est une
+bonne pratique permettant de traduire la stratégie globale de l’association et de répondre à une
+analyse des besoins du territoire. Dans leurs relations partenariales, la ville et les MJC y ont peu
+recours : si les conventions font référence aux « projets associatifs », peu de MJC ont en effet
+formalisé et validé leur projet dans un document de synthèse 48.
+         L’élaboration de projets associatifs serait de nature à développer la priorisation et la
+mise en cohérence des orientations municipales et des objectifs des MJC. La chambre invite la
+ville à faire de cette démarche un objectif central du partenariat et des conventions d’objectifs
+et de moyens49.
+        Une prise en compte de certains enjeux et des spécificités des MJC à renforcer
+        Les objectifs contenus dans les conventions-cadres présentent des « missions
+particulières ». Cette déclinaison est intéressante, car ces objectifs particuliers sont conformes
+à l’esprit de la démarche de subventionnement, qui vise à soutenir des initiatives propres aux
+associations, en fonction de leurs caractéristiques (territoriales, projets ou publics).
+        Cette démarche reste néanmoins inégale. Si les conventions précisent les axes des
+projets de la MJC Trois maisons et de la MJC Bazin, celle relative à la MJC Beauregard se
+contente de reprendre les missions communes à toutes les MJC, sans présenter d’enjeux et
+d’activités propres.
+       Au-delà des activités en direction des habitants, les conventions ne comportent pas
+d’engagements relatifs à la gestion interne. Des engagements en matière de structuration et de
+professionnalisation des associations (développement du contrôle interne, d’outils de pilotage
+budgétaire50, de la formation des administrateurs) pourraient utilement être intégrés au regard
+des enjeux auxquels ces associations sont confrontées.
+
+
+
+48
+   Sur la période du contrôle, seule la MJC Beauregard a formalisé et adopté un projet associatif. Certaines MJC
+ont mené des travaux ou une amorce de formalisation mais ces éléments sont anciens et n’ont pas été actualisés
+ou approuvés par les instances.
+49
+   La formalisation et l’actualisation des projets associatifs pourraient à moyen terme constituer une condition
+d’éligibilité des demandes de subvention.
+50
+   Renforcement du suivi financier des activités (comptabilité analytique par exemple).
+
+
+
+
+                                                      35
+                                                                                   VILLE DE NANCY
+
+
+
+
+        La thématique du développement durable, qui figurait dans les conventions 2018-2022
+comme un objectif transversal, ne figure plus dans les conventions actuelles ; il s’agit pourtant
+d’un enjeu prioritaire pour la ville de Nancy dans son projet de mandat, ainsi que pour les MJC
+de France (cf. déclaration du 30 avril 2022 évoquant « l’enjeu vital de la transition
+écologique »). D’autres évolutions majeures impactant les politiques publiques et la société,
+telles que la transition écologique, l’éducation aux médias ou la fracture numérique sont peu
+prises en compte.
+        La chambre invite la ville à renforcer sa collaboration avec les MJC afin de rendre plus
+lisibles les missions soutenues, à partir d’une analyse actualisée des enjeux et des
+caractéristiques de chaque structure. Ces évolutions favoriseront également l’évaluation des
+actions (voir infra, partie 3).
+
+
+
+2.3 Une contribution limitée des MJC aux dispositifs municipaux
+
+        La ville a engagé des réflexions avec les MJC sur deux chantiers : l’évolution de la
+tarification des activités et celle des activités périscolaires. Par ailleurs, la participation des MJC
+aux actions municipales en matière de jeunesse reste modeste.
+
+
+2.3.1 Une évolution de la tarification des activités inaboutie
+
+       Les conventions entre la ville de Nancy et les MJC prévoient l’objectif d’« une politique
+d’accessibilité au plus grand nombre, en travaillant à une offre tarifaire adaptée qui dans la
+mesure du possible tienne compte de la situation sociale, familiale et géographique des
+adhérents afin de lutter contre les inégalités sociales ».
+       Une tarification sociale est une tarification qui prend en compte les ressources des
+familles, pour rendre accessibles les activités de loisirs à tous
+
+
+
+
+                                                  36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                    Les modalités de la tarification sociale
+La tarification sociale permet une modulation des tarifs d’accueil des enfants selon les tranches de
+quotient familial (QF) et des ressources des familles. Deux types de modulations existent :
+- La déclinaison de tranches de QF51 : des tranches de QF sont définies prenant en compte la typologie
+de la famille ; ce type de tarification entraine des effets de seuils, et peut constituer un frein à
+l’accessibilité financière pour les familles.
+- L’application d’un taux d’effort au QF52 : le taux d’effort correspond à un coefficient multiplicateur
+appliqué au QF de la famille. Le taux d’effort est conditionné par un montant plancher et plafond. Ce
+système permet d’éviter les effets de seuil puisque chaque QF est multiplié par le taux (chaque famille
+paie le même pourcentage).
+Source : caisse d’allocations familiales
+
+
+        En matière éducative, la politique tarifaire de Nancy est fondée sur les QF des
+allocataires CAF pour les activités périscolaires du soir et la restauration scolaire. L’accueil
+périscolaire du matin est gratuit pour tous53. Concernant ses accueils collectifs de mineurs
+(ACM) gérés en régie (mercredis, vacances scolaires), la ville applique une tarification aux taux
+d’effort pour les familles allocataires de la CAF, selon quatre tranches de QF54. Pour les familles
+nancéiennes non allocataires de la CAF et les familles non nancéiennes (allocataires et non
+allocataires), trois tarifs forfaitaires sont institués.
+       Pour leurs activités régulières, les MJC ne déploient pas de tarification sociale
+généralisée mais certaines réductions sont appliquées pour les étudiants, les familles, ou les
+bénéficiaires de minima sociaux et demandeurs d’emploi, selon des pratiques toutefois
+hétérogènes selon les associations. Il n’existe pas de tarifs différenciés en fonction du lieu de
+résidence alors qu’une partie des adhérents ne sont pas nancéiens.
+         Concernant les ACM, les MJC pratiquent des tarifs en fonction des QF (pas de taux
+d’effort). Trois tranches de QF sont définies par les MJC (< à 800 € ; > à 800 € pour les
+allocataires de la CAF ; plein tarif pour les autres), représentant une progressivité limitée. Les
+tarifs pratiqués par les MJC, pour les QF inférieurs, sont nettement supérieurs à ceux des ACM
+municipaux55. Afin d’encourager une meilleure harmonisation, le maire a invité en avril 2024
+les MJC à engager un travail collaboratif ; quatre réunions de travail ont eu lieu entre mai 2024
+et janvier 2025.
+
+
+
+
+51
+   Le quotient familial de la CAF est calculé en prenant en compte les ressources imposables annuelles, minorées des
+abattements fiscaux, divisé par 12 et en ajoutant les prestations familiales mensuelles divisées par le nombre de parts.
+52
+   Les caisses d’allocations familiales (CAF) encouragent pour les services d’accueil de l’enfance et de la jeunesse
+la mise en œuvre d’une tarification sociale au taux d’effort. Les objectifs sont de permettre l’accessibilité aux
+services pour toutes les familles grâce à une progressivité des tarifs sans effet de seuil.
+53
+   La ville de Nancy a organisé sur chaque site un accueil périscolaire des enfants des écoles maternelles (23 sites)
+et élémentaires (22 sites). Ils sont accueillis le matin à partir de 7h30 jusqu’à 8h20.
+54
+   QF de 0 à 450 €, de 451 à 850 €, de 851 à 1 450 € et supérieur à 1 450 €
+55
+   Concernant la tarification de la ville de Nancy, il s’agit d’un tarif minimum et d’un tarif maximum. Chaque
+famille a un tarif individualisé en fonction des caractéristiques de sa situation, sur la base du QF établi par la CAF,
+les revenus et la composition de la famille.
+
+
+
+
+                                                          37
+                                                                                        VILLE DE NANCY
+
+
+
+
+              Graphique n° 5 : tarifs d’une journée d’ACM avec repas (saison 2025/2026)
+
+
+
+
+           Source : ville de Nancy et plaquettes tarifaires des MJC (la MJC Haut-du-Lièvre ne pratique pas de
+           tarif à la journée).
+        À l’issue de ces premiers travaux, les MJC estiment qu’une tarification différenciée
+entre nancéiens et non nancéiens et une tarification au taux d’effort sont difficiles à mettre en
+place compte tenu des impacts financiers et organisationnels (risque de pertes de recettes,
+recueil nécessaire des informations fiscales auprès des familles, application du règlement
+général de protection des données, nécessité de solutions logicielles, etc.).
+       À ce stade, la ville et les MJC ne disposent pas d’une connaissance suffisante de la
+typologie des publics ni des conséquences financières d’une tarification sociale renforcée. En
+raison de cette ingénierie nécessaire, la chambre invite la ville à accompagner
+méthodologiquement les MJC. Une expérimentation ciblée, assortie d’une évaluation, serait
+pertinente pour engager concrètement la démarche.
+
+
+2.3.2 Une faible participation aux activités périscolaires gratuites
+
+        Le PEDT affirme l’enjeu éducatif majeur des activités périscolaires et organise ces
+services dans la continuité des temps scolaires (restauration scolaire et modes d’accueil
+périscolaires organisés dans toutes les écoles pour prendre en charge les enfants avant et après
+la classe56).
+        Dans un objectif d’égalité des chances, des activités périscolaires gratuites sont
+proposées aux élèves d’élémentaire, sur les créneaux 16h30 - 18h00. Ces activités sportives ou
+culturelles, organisées sur un cycle de 26 séances d’octobre à juin57, sont mises en œuvre en
+
+
+
+56
+   Accueil des matins dès 7h30 (gratuit) et soirs après la classe jusqu’à 18h30 (facturé au taux d’effort) ;
+fréquentation quotidienne moyenne de 665 enfants le matin, 2 679 en restauration scolaire le midi et 1 099 en
+accueil du soir (Source CTG 2026-2030).
+57
+   Deux activités pour les écoles situées en QPV et les quartiers d’éducation prioritaires.
+
+
+
+
+                                                     38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+régie par la ville (avec ses animateurs), via des prestataires ou par subventionnement
+d’associations58 (dont les MJC).
+       Pour l’année scolaire 2025/2026, suite à un diagnostic des services périscolaires, la ville
+réorganise l’offre pour répondre à la demande des familles d’une plus grande diversification et
+souhaite s’appuyer davantage sur les MJC, dotées d’équipements adaptés et de savoir-faire
+reconnus. Ces dernières ont été tardivement sollicitées pour renforcer leur offre, leur part dans
+l’ensemble étant très réduite59.
+        Les MJC évoquent des contraintes financières (taux horaire de prise en charge par la
+ville inférieure au coût des intervenants des MJC), d’emploi du temps (le créneau horaire ciblé
+étant déjà parfois mobilisé pour des activités en direction des adhérents) et logistiques
+(déplacements des enfants). Les résultats demeurent mitigés : les MJC interviennent pour
+seulement 5 % du total des activités périscolaires en 2025/202660.
+        La Chambre rappelle que, dans ce cadre, la ville doit être attentive à respecter le cadre
+du subventionnement, consistant à soutenir des actions dont l’initiative relève des MJC.
+Si l’aide répond à un besoin exprimé par la ville en contrepartie d’un service rendu, il existe un
+risque de requalification des subventions en prestations relevant de la commande publique.
+
+
+2.3.3 Les autres dispositifs
+
+         Le contrat de ville : peu de projets soutenus
+         Seule la MJC Haut-du-Lièvre a bénéficié de 16 025 € de financements au titre du contrat
+de ville sur la période 2019-2025. La MJC Bazin, malgré sa proximité avec le secteur des
+Grands Moulins (QPV), n’a déposé aucun projet, considérant que les priorités et modalités du
+contrat de ville ne sont adaptées à ses besoins, avec des échanges restreints entre les acteurs
+institutionnels et l’association. Dans un contexte de recherche de financements, un
+accompagnement renforcé par la ville serait pertinent pour identifier les actions éligibles.
+        La MJC précise également avoir engagé des démarches avec la CAF pour étudier les
+différentes sources de financement.
+         Les aides pour les loisirs des jeunes, les actions de participation citoyenne et culturelles
+        La ville de Nancy complète les dispositifs nationaux et départementaux (« pass » de
+l’État et du département de Meurthe-et-Moselle dans les domaines du sport et de la culture61)
+par des aides financières. Le « pass Loisirs » de la ville, mis en œuvre à partir de
+septembre 2024, aide les familles au paiement de l’inscription dans une MJC ou un club
+culturel, sportif ou de loisirs62 pour les jeunes Nancéiens, de 6 à 16 ans, dont le quotient familial
+
+
+
+58
+   Une consultation est effectuée par la ville auprès des associations par courriel les invitant à proposer des activités.
+59
+   3 % du total pour l’année scolaire 2024/2025 (six groupes encadrés par les MJC sur un total de 205 groupes
+pour 1 694 enfants).
+60
+   Neuf groupes sur un total de 196.
+61
+   Les pass « sports » et « culture » de l’État, sont des aides forfaitaires versées aux jeunes conditionnées selon leur
+situation sociale et / ou leur âge (de respectivement 70 € et de 50 € par an en 2025) pour bénéficier d’activités
+sportives ou d’évènements culturels
+62
+   Ce dispositif se substitue à la « carte Nancy familles ».
+
+
+
+
+                                                           39
+                                                                                               VILLE DE NANCY
+
+
+
+
+est inférieur à 650 €63. Pour la saison 2024-2025, 30 aides financières ont été accordées via ce
+dispositif (dont 22 par les MJC, principalement Haut-du-Lièvre et Desforges) pour un coût total
+de 555 €, très inférieur à l’enveloppe prévue de 30 000 €.
+       Par ailleurs, les MJC interviennent peu dans les dispositifs municipaux de participation
+citoyenne, comme le budget participatif, « Ma ville, mon projet »64, le Hackaton ou le
+Conseil Nancéien de la Jeunesse.
+       Des actions partenariales peuvent exister dans le champ culturel, impliquant notamment
+la MJC Lillebonne à l’exemple de l’opération « La Fanfare des Enfants du Boucher », projet
+co-construit depuis 2016 entre la ville de Nancy et la MJC65.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La ville apporte un concours significatif aux MJC par des moyens financiers et
+matériels. La subvention globale de fonctionnement constitue l’aide principale, complétée par
+des subventions pour des projets ponctuels. Les critères d’attribution de ces subventions
+doivent être clarifiés.
+       Des aides indirectes sont également apportées avec la mise à disposition gratuite de
+locaux et le paiement des charges. La valorisation de ces aides et l’information fournie dans
+les documents budgétaires restent à fiabiliser.
+        Les conventions présentent un caractère très général. Un travail renforcé est utile pour
+identifier plus clairement les objectifs et les activités financées, en tenant compte des priorités
+de politiques publiques et d’une adaptation aux missions spécifiques de chaque MJC.
+
+
+
+
+3 UNE ÉVALUATION DES ACTIONS ET UN CONTRÔLE DES
+  MJC À RENFORCER
+
+        Si des procédures sont prévues par les conventions, leur mise en œuvre souffre de
+faiblesses qui rendent l’évaluation et le contrôle insuffisants (3.1). Les risques survenus,
+notamment lors de la crise de la MJC Pichon, mettent en exergue le besoin de renforcer le
+contrôle financier des associations subventionnées (3.2).
+
+
+
+
+63
+   Le montant de l'aide s'élève à 20 € pour les QF inférieurs à 451 €, 15 € pour les QF entre 451 € et 550 €, 10 €
+pour les QF entre 551 € et 650 €.
+64
+   La MJC Lillebonne participe à ce dispositif (son directeur siégeant au sein du jury et plusieurs projets collectifs
+ont été déposés).
+65
+   Ce projet s’inscrit autour des « fêtes de Saint-Nicolas » de Nancy inscrites à l'inventaire français du patrimoine
+culturel immatériel.
+
+
+
+
+                                                         40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Les obligations en matière de contrôle et d’évaluation des subventions
+L’article L. 1611-4 du CGCT précise ainsi que « Toute association, œuvre ou entreprise ayant reçu une
+subvention peut être soumise au contrôle des délégués de la collectivité qui l'a accordée. […] ». Ce
+principe se décline par différentes obligations.
+- La formalisation d’une convention pour les subventions d’un montant supérieur à 23 000 € :
+cette convention doit préciser l’objet de la subvention, son montant, ses modalités de versement et ses
+conditions d’utilisation.
+- Des documents obligatoires à produire : les associations doivent transmettre une copie certifiée de
+leurs budgets et de leurs comptes de l'exercice écoulé, ainsi que « tous documents faisant connaître les
+résultats de leur activité » (article L. 1611-4 du CGCT). Lorsque la subvention est affectée à une
+dépense déterminée, les associations doivent produire un compte rendu financier dans les six mois
+suivant la clôture de l’exercice.
+- Des obligations comptables : en cas de subvention supérieure à 153 000 €, les associations ont
+l’obligation d’établir des comptes annuels (bilan, compte de résultat et annexes), de désigner un
+commissaire aux comptes (CAC), d’appliquer le plan comptable des associations et de publier leurs
+comptes sur le site du journal officiel (articles L. 612-4 et D. 612-5 du code de commerce).
+
+
+
+
+3.1 Des procédures peu contraignantes
+
+
+3.1.1 L’instruction des demandes de subvention
+
+        Une absence de cadre à l’échelle de la collectivité
+       Alors qu’elle soutient de nombreux acteurs, la ville n’a pas mis en place de règles de
+gestion et de contrôle des subventions formalisées à l’échelle de la collectivité. Le règlement
+budgétaire et financier ne comporte pas de dispositions relatives à la gestion des subventions.
+        L’adoption de règlements d’attribution des subventions constitue une pratique de bonne
+gestion. Ces textes, votés par l’assemblée délibérante, permettent de fixer des lignes directrices
+et de valider les procédures d’instruction, d’attribution et de contrôle des subventions. Ils
+peuvent également définir les types d’aides accordées par la collectivité (subventions
+forfaitaires, proportionnelles, aides en nature, etc.) dans un objectif de transparence et d’équité
+entre les bénéficiaires. La chambre invite la ville à se doter d’un cadre de gestion des
+subventions, en étoffant son règlement budgétaire et financier et/ou en approuvant des
+règlements d’attribution.
+        Une instruction menée jusqu’en 2024 sur la base d’informations lacunaires
+        La procédure d’instruction est décrite à l’article 4 de la convention d’objectifs et de
+moyens et repose sur un dossier-type (Cf. Annexe n° 4). L’analyse des dossiers fait apparaître
+des faiblesses liées à la qualité insuffisante des informations transmises et à l’absence d’analyse
+et de contrôle robustes de la ville.
+
+
+
+
+                                                  41
+                                                                                            VILLE DE NANCY
+
+
+
+
+        La complétude des dossiers est variable selon les MJC. Certains ne sont pas complets
+ou renseignés de manière lacunaire (absence partielle ou totale des informations financières, de
+description des activités régulières de l’association ou d’informations sur les projets).
+La chambre constate que les demandes sont instruites malgré l’absence de données obligatoires
+ou le caractère lacunaire des informations ; la vérification de la complétude des dossiers ne fait
+pas l’objet d’un processus suffisamment rigoureux.
+        Afin de développer la capacité de dialogue et de contrôle, le dossier-type pourrait être
+complété par certaines pièces à rendre obligatoires, telles que l’agrément « jeunesse et
+éducation populaire » délivré par l’État66, l’agrément délivré par la CAF pour les ACM ainsi
+que les projets associatifs et pédagogiques des MJC.
+        Des améliorations dans le cadre du nouveau portail dématérialisé
+        La ville et le CCAS ont mis en œuvre, fin 2024, un nouveau portail des aides « Aiden »,
+mutualisé avec la métropole, destiné aux associations sollicitant un soutien financier ou
+matériel. Son déploiement est progressif. Il répond à un double objectif : simplifier et
+moderniser le dépôt, l’instruction et le suivi des demandes de subvention d’une part ; améliorer
+la transparence et la traçabilité des procédures d’autre part. Ce portail permet le dépôt en ligne
+des demandes de subvention, la transmission dématérialisée des pièces justificatives et le suivi
+de l’avancement des dossiers.
+       Cette modernisation des procédures représente une opportunité pour fluidifier et
+sécuriser l’instruction des subventions.
+
+
+3.1.2 Une démarche d’évaluation à outiller
+
+
+          Les modalités d’évaluation prévues par les conventions d’objectifs et de moyens
+L’évaluation vise à apprécier les réalisations au regard des objectifs initiaux. Elle ne peut être conduite
+correctement que si les partenaires se sont mis d’accord au préalable sur des objectifs quantitatifs et/ou
+qualitatifs, assortis d’indicateurs choisis en commun. Les résultats de l’évaluation servent à apprécier
+l’opportunité d’une reconduction de la subvention et/ou d’une éventuelle révision de son montant. Lors
+de la mise en place des conventions pour la période 2023-2025, la ville n’a pas effectué d’évaluation de
+l’exécution de la précédente convention, se privant de la possibilité d’améliorer le partenariat.
+Une évaluation annuelle est en revanche prévue dans les conventions 2018-2022 et 2023-2025 via une
+réunion dédiée, qui a pour objet « l’évaluation des activités de l'année écoulée et de leur conformité
+avec la présente convention en lien avec les services concernés ; une trame de critères sera travaillée
+entre services et transmise aux MJC préalablement à la réunion d’évaluation… »67.
+
+
+
+
+66
+   L'agrément jeunesse et éducation populaire (JEP) est la reconnaissance par l'État qui atteste que l’association
+participe à l'émancipation des citoyens et à l'éducation non formelle.
+67
+   Article 5-4 des conventions d’objectifs et de moyens.
+
+
+
+
+                                                       42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La nécessité de définir des objectifs mesurables et des indicateurs quantitatifs et
+        qualitatifs
+       Un processus d'évaluation nécessite une démarche structurée autour d’objectifs,
+d’actions et d’indicateurs. Or, les objectifs restent trop généraux dans les conventions. Faute de
+déclinaison suffisamment opérationnelle, les actions ne sont ni détaillées ni mesurables68.
+        La chambre observe que « la trame de critères » utilisée lors des réunions d’évaluation
+correspond à un ordre du jour et non à des indicateurs d’évaluation. Les échanges portent
+principalement sur les demandes de subventions, le programme des travaux d’entretien des
+bâtiments et certains points spécifiques par MJC. À la lecture des comptes rendus des réunions,
+il apparaît que la situation financière des associations, les données d’activités et de fréquentation
+sont peu évoquées. Afin de structurer un dialogue de gestion et d’évaluation plus efficace, la
+chambre invite à fixer un ordre du jour s’appuyant sur les objectifs partagés des conventions et
+à joindre aux comptes rendus des tableaux de suivi des engagements et des actions.
+         Les rapports d’activité des MJC peuvent constituer une base à exploiter ; certains
+décrivent les actions réalisées sur l’année (ateliers, événements, etc.) avec des données chiffrées
+(bénéficiaires, financements, partenariats, etc.). Cependant, la qualité de ces rapports est inégale
+et ils ne peuvent pas constituer à eux seuls un outil d’évaluation performant.
+        Au regard du montant des subventions accordées et afin de structurer un dispositif
+d’évaluation, la chambre invite la ville à développer avec les MJC des outils de suivi et
+d’évaluation (fiches-actions, grille d’indicateurs) portant sur l'activité (publics, fréquentation,
+nombre de projets, indicateurs sociaux et économiques du quartier par exemple) et sur la gestion
+(situation financière, tarifs, coûts des activités, etc.)69. La chambre prend note de l’engagement
+de l’ordonnateur à mettre en œuvre de telles modalités d’évaluation lors du renouvellement des
+conventions d’objectifs et de moyens70. Par ailleurs, la chambre recommande également
+d’effectuer une évaluation globale de l’exécution des conventions d’objectifs et de moyens,
+quantitative et qualitative, lors de leur renouvellement.
+
+
+ Recommandation n° 3. : mettre en place dans les conventions d’objectifs et de moyens
+ des objectifs opérationnels et des indicateurs, permettant un suivi et une évaluation des
+ actions (lors du renouvellement des conventions d’objectifs et de moyens).
+
+
+3.1.3 Un contrôle sommaire de l’usage des subventions
+
+        Pour les subventions de fonctionnement
+        Pour justifier l’usage des subventions de fonctionnement, la convention sollicite de la
+part des associations la transmission « à l’issue de son assemblée générale… » « …du compte
+d'exploitation certifié, du bilan et des annexes ; du rapport d'activité de l'année écoulée ».
+
+
+68
+   Des fiches projets sont utilisées de façon ponctuelle pour certaines manifestations, mais ces outils ne sont pas
+déployés pour le suivi des activités régulières des MJC.
+69
+   Les partenaires pourraient s’inspirer des indicateurs prévus dans la CTG ou les conventions d’objectifs et de
+moyens conclus avec les opérateurs culturels ou sportifs.
+70
+   Dans les meilleurs délais et en limitant le recours aux avenants (voir supra, parties 1.1.2 et 2.1.1)
+
+
+
+
+                                                       43
+                                                                                            VILLE DE NANCY
+
+
+
+
+La transmission de ces pièces justificatives n’est pas encadrée par un délai et ne conditionne
+pas le versement de la subvention.
+       La convention n’exige pas l’élaboration de bilans qualitatifs et quantitatifs des activités
+financées, ni la communication des rapports et documents établis par le CAC alors qu’il s’agit
+de documents essentiels pour apprécier la situation financière et la fiabilité des comptes71.
+       En outre, la ville n’a pas été en mesure de communiquer à la chambre l’intégralité des
+rapports d’assemblée générale et des rapports d’activité72 des MJC sur la période du contrôle.
+        Dans ce cadre peu contraignant, des pratiques différentes entre les MJC sont constatées
+pour justifier de l’usage des subventions. Si la plupart des associations procèdent à une clôture
+comptable au cours du premier semestre de N+1, certaines MJC73 réunissent trop tardivement
+leur assemblée générale pour approuver les comptes (à l’automne de l’exercice N+1, voire lors
+de l’année N+2). Ce calendrier ne permet pas de disposer d’une information financière dans
+des délais suffisants. Cette situation peut être problématique en cas de nécessité de disposer
+d’alertes et de prendre des mesures de redressement, comme l’a démontré la crise de
+la MJC Pichon (voir infra, partie 3.2.2).
+        La subvention de fonctionnement s’effectue annuellement par des versements de
+plusieurs acomptes, avec le versement du solde en octobre74. L’échelonnement des versements
+permettrait à la ville de conditionner le versement de la subvention à la production des pièces,
+afin de garantir leur transmission.
+         La chambre recommande :
+     - de fixer dans les conventions une date limite de transmission des pièces justificatives de
+       façon à garantir une production rapide des comptes75 ;
+     - de conditionner le versement du solde de la subvention à la transmission des pièces,
+       intégrant des modalités renforcées d’évaluation des actions.
+       Elle prend note de l’engagement de l’ordonnateur à mettre en œuvre ces modifications
+dans les prochaines conventions, ainsi qu’à rendre obligatoires dans le dossier de subvention
+des pièces supplémentaires (agrément jeunesse – éducation populaire, agrément CAF pour les
+accueils collectifs de mineurs, projets associatifs et pédagogiques).
+         Pour les subventions dédiées aux projets et manifestations
+        La convention prévoit la transmission « d’un bilan à l’issue de la manifestation ou du
+projet » et que « toute subvention dont l’objet n’a pas été réalisé pourra être réclamée par la
+ville de Nancy ». Ces subventions font l’objet d’un conventionnement spécifique entre la ville
+et les MJC, imposant la réalisation d’un bilan par la MJC.
+
+
+
+
+71
+   Dans la pratique, ceux-ci sont parfois annexés aux documents présentés en assemblée générale transmis à la
+ville mais ce n’est pas systématique. La ville ne dispose pas des rapports des CAC pour la MJC Desforges
+(exercices 2019, 2020, 2022 et 2023) ; pour la MJC Trois Maisons (de 2019 à 2023).
+72
+   L’Union locale ne produit pas de rapport d’activités.
+73
+   MJC Haut-du-Lièvre et MJC Pichon.
+74
+   Un premier acompte est versé en février après l’adoption d’une délibération d’attribution partielle en décembre.
+Des versements sont ensuite effectués à partir du mois de mai avec un dernier versement en octobre.
+75
+   Une transmission dans un délai d’un mois à compter de l’approbation des pièces par les MJC et au plus tard une
+transmission à la fin du 1er semestre de N+1.
+
+
+
+
+                                                       44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La chambre a analysé un échantillon de dossiers de subventions au titre des années 2023
+et 2024, démontrant que la plupart des subventions ne donnent pas lieu à la transmission de
+justificatifs. Lorsqu’ils sont transmis, les bilans sont très succincts et peu formalisés76. La ville
+a expliqué se référer aux rapports d’activités présentés en assemblée générale mais ceux-ci ne
+comportent pas un niveau d’informations suffisamment détaillé en termes de bilan financier et
+de description des actions (c’est par exemple le cas pour les activités périscolaires).
+        Même si les subventions portent sur des montants souvent modestes, l’absence de pièces
+justificatives ou leur caractère parcellaire ne permettent pas de vérifier le bon usage des deniers
+publics.
+        La chambre rappelle que lorsque le concours financier d’une collectivité est affecté à
+une dépense déterminée, l’association doit produire un compte rendu financier attestant la
+conformité des dépenses effectuées à l’objet de la subvention. Ce rapport doit être déposé dans
+les six mois suivant la fin de l’exercice concerné. Ce cadre règlementaire est issu de la loi du
+12 avril 2000 et son décret d’application du 6 juin 200177. La chambre invite la ville de Nancy
+à systématiser ces contrôles.
+
+
+ Recommandation n° 4. : contrôler de façon effective l’emploi des subventions via le
+ renforcement et l’analyse des pièces justificatives (dès 2026).
+
+
+
+3.2 Un contrôle de gestion et une analyse des risques à déployer rapidement
+
+        Les missions de service public local de la ville peuvent être gérées en régie ou par des
+relations avec des structures externes (dites « satellites »), de nature publique ou privée (prise
+de participation au capital de sociétés, délégations de service public (DSP), conventions avec
+des associations).
+       Le montant total des subventions octroyées par la ville en 2024 s’élève à 25,28 M€,
+représentant 18,70 % des charges de gestion. Elles se répartissent entre des entités publiques
+(Opéra national de Lorraine, centre communal d’action sociale, l’Autre canal notamment) et
+des associations de droit privé (9,7 M€).
+       Le niveau de la contribution de la ville peut être significatif dans les ressources de ces
+organismes. Il constitue par ailleurs une zone de risque compte tenu de la nature potentiellement
+vulnérable des associations.
+
+
+
+
+76
+  Par exemple via un simple courriel ou des documents non signés par la MJC.
+77
+  Loi du 12 avril 2000, le décret d’application n° 2001-495 et arrêté du Premier ministre du 11 octobre 2006.
+Le compte rendu financier est accompagné de deux annexes : une annexe comprend un commentaire sur les écarts
+entre le budget prévisionnel et la réalisation de l’action ; une annexe comprend une information qualitative. Le
+détail du compte rendu est précisé par l’arrêté du premier ministre du 11 octobre 2006 (imprimé cerfa 15059*01).
+
+
+
+
+                                                      45
+                                                                                                VILLE DE NANCY
+
+
+
+
+3.2.1     Une connaissance insuffisante des risques liés aux organismes subventionnés
+         Un contrôle à ce jour partiel, priorisé sur les DSP et les établissements culturels
+        Le contrôle de gestion est un service mutualisé depuis 2022 entre la ville et la métropole
+du Grand Nancy. Le service « études et contrôle de gestion » est intégré au sein de la direction
+des finances 78. Il a pour mission de contrôler les organismes subventionnés79 ; il est rattaché à
+la direction générale adjointe (DGA) des Ressources.
+        La ville ne dispose pas d’une vision exhaustive de l’ensemble de ses satellites et ne
+réalise pas d’analyses financières régulières des principales associations subventionnées. Son
+contrôle porte prioritairement sur un nombre limité d’organismes, considérés comme à forts
+enjeux financiers : les délégataires de service public (une quinzaine à l’échelle de la ville et de
+la métropole), et les établissements à vocation culturelle labellisés80 avec lesquels la ville
+organise chaque année une revue de gestion (les quatre établissements culturels sont
+subventionnés à hauteur de 11,4 M€).
+        En parallèle de ces contrôles récurrents, le service contrôle de gestion externe peut
+réaliser, à la demande des directions métiers ou à l’initiative de la direction des finances, des
+analyses financières ponctuelles (associations, régies personnalisées, établissements publics de
+coopération culturelle ou sociétés publiques locales). En 2024 et 2025, sept organismes ont été
+analysés (dont la MJC Pichon en 2025).
+         Une dégradation de la situation financière des MJC
+         La ville ne réalise pas à ce jour d’études de la santé financière des MJC. Or, à l’instar
+de la situation générale du secteur associatif81, celles-ci sont confrontées à des tensions (hausse
+plus forte des charges que des produits, notamment sous l’effet de l’inflation et des
+revalorisations salariales nationales) voire à des difficultés importantes.
+        La chambre a examiné les comptes des MJC présentés lors des assemblées générales
+dont les résultats figurent dans le tableau suivant.
+
+
+
+
+78
+   La direction des finances est organisée en trois services : stratégie budgétaire, qualité comptable, et études et du
+conseil de gestion.
+79
+   Il est composé de deux agents. Le premier agent est en charge du contrôle de gestion interne (suivi de l’exécution
+budgétaire de la collectivité par des tableaux de bord). Les missions du second agent portent sur le contrôle de
+gestion externe (suivi des délégations de service public et des organismes satellites de la ville et de la métropole).
+80
+   L’Opéra national de Lorraine, l’Autre canal, le Centre dramatique national, le Centre chorégraphique national.
+81
+   Avis du Conseil économique, social et environnemental (CESE ) du 28 mai 2024 « Renforcer le financement
+des associations : une urgence démocratique ».
+
+
+
+
+                                                         46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ Tableau n° 6 : résultats et ratios résultat / produits d’exploitation des MJC en euros (2019 à 2024) 82
+
+                                       2019         2020         2021         2022         2023         2024
+                   Résultat             13 520       89 271       59 928       - 1 739     - 41 230     - 26 061
+       Bazin
+                   Ratio                 2,4 %       16,8 %         12 %       - 0,3 %       -7%         - 4,1 %
+                   Résultat              6 168       90 228       88 653      55 411        10 594        9 390
+     Beauregard
+                   Ratio                 1,5 %       23,3 %       21,9 %       11,9 %        2,4 %          2%
+                   Résultat              8 219      111 536       25 400     - 80 620      - 53 897     - 51 864
+     Desforges
+                   Ratio                 0,9 %       16,6 %        3,7 %       - 9,5 %      - 6,1 %      - 5,5 %
+
+      Haut-du-     Résultat           - 18 461       36 428       32 963        7 207       37 696       15 978
+       Lièvre      Ratio                - 3,8 %       7,5 %        6,4 %        1,3 %        7,4 %        4,1 %
+                   Résultat             14 222      118 896       89 202     - 93 017    - 108 480       12 857
+     Lillebonne
+                   Ratio                 1,1 %       10,3 %        7,5 %       - 7,7 %      - 8,2 %       1,0 %
+
+       Trois       Résultat             - 3 313     100 784      128 264       16 293       - 9 195        - 274
+      Maisons      Ratio                - 0,6 %      23,4 %       23,4 %          3%        - 1,6 %         0%
+                   Résultat             16 826      102 423       32 118     - 54 431    - 125 645
+       Pichon
+                   Ratio                 2,0 %       14,7 %        4,5 %       - 6,5 %    - 14,7 %
+                   Résultat             - 2 679       6 420       - 1 570    - 35 126       - 6 397      10 704
+      ULMJC
+                   Ratio                - 0,1 %       0,3 %      - 0,1 %       - 1,2 %      - 0,2 %       0,4 %
+
+ Source : comptes de résultats des associations (résultat net)
+
+
+        Les exercices 2020 et 2021 marquent un pic d’excédents, notamment issu de l’impact
+financier positif de la crise de la covid 19. Si la réduction de l’activité au cours de cette période
+a généré un manque de ressources, elle a aussi eu pour effet de diminuer les charges. En outre,
+des mesures nationales ont permis d’alléger les dépenses de personnel (prise en charge du
+chômage partiel et exonération de cotisations sociales, bénéfice du fonds de solidarité) tandis
+que la ville a maintenu ses subventions de fonctionnement.
+        La MJC Beauregard est la seule MJC à enregistrer des résultats positifs sur l’ensemble
+de la période.
+       À partir de 2022, une dégradation générale des résultats est observée, en particulier pour
+les MJC Bazin, Desforges et Lillebonne qui enregistrent des pertes importantes. Les MJC Bazin
+et Desforges connaissent depuis 2022 un déficit structurel. Ces pertes ont pour conséquence de
+consommer une partie des réserves des associations (fonds propres83), qui subissent de fortes
+baisses (MJC Lillebonne et Desforges) et appellent des mesures rapides de redressement.
+       La MJC Haut-du-Lièvre mérite une attention particulière malgré des résultats positifs ;
+cette MJC a bénéficié d’un abandon de créance de la ville en 2023 et d’un prêt d’urgence
+
+
+
+82
+   Il est communément admis qu’un résultat net positif, représentant au moins 2 % des produits d’exploitation, est
+un indicateur de la pérennité d’une association.
+83
+   Les fonds propres sont les ressources qui appartiennent durablement à l'association.
+
+
+
+
+                                                       47
+                                                                                                 VILLE DE NANCY
+
+
+
+
+de 40 000 € de l’Union locale en 202484. Sur l’ensemble de la période, ses comptes sont certifiés
+par le CAC avec une réserve en raison d’une insuffisance des procédures et du contrôle interne.
+Une procédure d’alerte a été émise en octobre 2023, sur le fondement de l’article L. 612-3 du
+code de commerce en raison du risque de cessation de paiement. La trésorerie de l’association
+est très fragile (correspondant à 1 mois d’exploitation en moyenne).
+         Des difficultés de gouvernance et d’organisation
+       Certaines MJC rencontrent des dysfonctionnements et une instabilité de leur
+organisation, constituant des risques pour la continuité des activités, voire la pérennité des
+associations.
+        « Face aux difficultés économiques, financières et d’organisation »,
+la MJC Haut-du-Lièvre a fait l’objet d’une administration provisoire par la Fédération française
+des MJC (FFMJC), correspondant à une tutelle nationale ; cette situation très exceptionnelle a
+duré plus de trois années (du 23 février 2017 jusqu’au 21 octobre 2020)85. Cette MJC a, par
+exemple, été confrontée en 2022 à des problèmes sérieux de conformité des locaux municipaux,
+avec des avis négatifs de la commission de sécurité relatifs à l’ouverture des activités. En 2023,
+une crise interne a conduit à une démission d’une partie de la gouvernance (présidente, trésorier
+et trésorier adjoint). Un travail de restructuration et de redressement financier est engagé
+depuis 2024 par une nouvelle gouvernance et une nouvelle direction. Depuis 2024,
+la MJC Desforges est également confrontée à des changements de gouvernance (départs et
+absences de longue durée des directeurs, démissions d’administrateurs dont la présidente) et à
+des tensions internes qui fragilisent son pilotage. La chambre prend note des actions engagées
+par la nouvelle présidence et la nouvelle direction visant à réduire les tensions et stabiliser le
+fonctionnement de l’association.
+       Si des situations différentes existent selon les MJC, leur gestion nécessite d’être
+confortée, notamment par une plus forte sécurisation de leurs procédures administratives et
+financières. Dans ce contexte, une vigilance renforcée est attendue de la ville ainsi qu’un
+accompagnement des associations86.
+
+3.2.2 La liquidation de la MJC Pichon, une crise révélatrice des risques
+        La MJC Pichon a été placée en liquidation judiciaire en juin 2025 au terme d’un
+processus de dégradation financière et de grandes lacunes dans le pilotage et le contrôle de
+l’association.
+         Des désordres organisationnels et des comptes validés avec des retards importants
+         Les comptes de la MJC Pichon de l’exercice 2021 ont été présentés au cours de
+l’assemblée générale du 31 janvier 2023 ; l’exercice 202187 est alors excédentaire (32 128 €),
+certifié par le commissaire aux comptes (CAC). Le rapport moral de la présidente rappelle
+néanmoins « les conditions particulières du résultat » et les difficultés à stabiliser le poste du
+comptable.
+
+
+
+84
+   Fonds de solidarité de l’Union locale.
+85
+   Administration provisoire de la MJC par la FFMJC.
+86
+   Un renforcement des missions du CRVA pourrait à ce titre être étudié.
+87
+   Dans le cadre de la crise sanitaire de la covid 19, la MJC Pichon a été fermée au public de novembre 2020 à juin 2021.
+
+
+
+
+                                                          48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Par un courrier du 14 novembre 2023, le CAC a accepté, compte tenu du « caractère
+exceptionnel », que les comptes 2022 soient clôturés au-delà du 31 décembre 2023. Les
+comptes des exercices 2022 et 2023 ont été approuvés lors d’une même assemblée générale du
+1er octobre 2024. Ils dégageaient respectivement un déficit de 54 430 € (en 2022) et 125 644 €
+(en 2023 ; soit un déficit supérieur à 15 % des produits d’exploitation). Les comptes 2022 et
+2023 ont été certifiés avec réserve par le CAC, en raison de la « réorganisation de la direction
+et de l’équipe comptable » et « des difficultés de continuité des procédures comptables ».
+      La MJC a en effet été confrontée, sur cette période, à des départs successifs de personnel,
+notamment sur les fonctions de directeur et de comptable, cette instabilité aboutissant
+notamment à des retards dans la tenue de la comptabilité et la reprise des résultats.
+         Une alerte tardive du commissaire aux comptes
+       La crise s’est révélée en fin d’année 2024, de façon trop tardive. Les comptes rendus
+des conseils d’administration relatent les interrogations sur le modèle économique de la MJC,
+mais sans vision claire de la situation financière en l’absence de réel pilotage.
+        Le CAC a lancé le 11 février 2025 une procédure d’alerte signalant « une dégradation
+significative de la trésorerie » et préconisant des actions urgentes à mettre en place88. Par un
+courrier (non daté), la MJC a informé le CAC des diverses mesures qu’elle entendait
+prendre mais l’ampleur du déficit empêchait de redresser la situation. Le tribunal des activités
+économiques (TAE) a prononcé le 24 juin 2025 l’ouverture de la liquidation de la MJC et
+nommé un mandataire de justice en charge de la liquidation.
+        Cette liquidation illustre les zones de risques potentiels pesant sur les structures
+associatives : une instabilité au niveau du personnel89, un impact financier non maitrisé de
+certaines activités (la section football et la salle de spectacles en l’occurrence90), une gestion
+administrative et comptable défaillante, un défaut de pilotage et de contrôle des instances de
+gouvernance.
+         Une défaillance des contrôles et une réaction tardive de la ville
+        Il ressort des éléments transmis que les dossiers de suivi de la MJC Pichon tenus par la
+ville ne sont pas à jour91, plusieurs pièces importantes étant manquantes.
+       La validation très tardive des comptes n’a pas suscité de réactions formelles. La ville a
+versé chaque année les subventions de fonctionnement alors que la MJC n’a pas réuni en 2023
+d’assemblée générale pour l’approbation des comptes, comme le prévoient les statuts et la
+convention d’objectifs et de moyens 92. En réponse aux observations provisoires, l’ordonnateur
+
+
+
+88
+   Le commissaire aux comptes d'une association recevant plus de 150 000 € de subventions par an est fondé à
+ouvrir une procédure d'alerte en application des dispositions de l'article L. 612-3 du code de commerce lorsque des
+faits sont de nature à compromettre la continuité de l’exploitation.
+89
+   Départ en retraite du directeur en avril 2023 et nouveau directeur nommé absent à partir de septembre 2024 puis
+départ pour une autre MJC en janvier 2025 ; recrutement d’un manager de transition avec une mission d’audit et
+de redressement à partir du 1er février 2025. Absence de comptable pendant de longues périodes entre 2020 et
+2022. Entre janvier 2022 et juillet 2023, 70 % du personnel permanent a été remplacé.
+90
+   La MJC comptait environ 400 adhérents pour la section football (activité régulière la plus importante de la MJC).
+91
+   La ville dispose des statuts datant du 12 novembre 2003, alors que des nouveaux statuts ont été adoptés et publiés
+en 2009. La ville ne dispose pas des agréments jeunesse et éducation populaire de la MJC ni des rapports du CAC
+au titre de 2022 et 2023.
+92
+   Article 5-2 de la convention.
+
+
+
+
+                                                        49
+                                                                                          VILLE DE NANCY
+
+
+
+
+précise que ce choix a procédé d’une volonté de préserver l'accès aux activités pour les publics
+concernés.
+         La ville a manqué de vigilance de contrôle dans le contrôle de cette association, qui était
+confrontée à une désorganisation comptable et à une situation budgétaire marquée par
+l’inflation et la baisse de la subvention municipale. Une analyse du contrôle de gestion de la
+ville sur les comptes 2023 et 2024 est intervenue seulement le 27 février 2025, quatre mois
+avant la liquidation de ladite association. Ses mécanismes de contrôle se sont ainsi révélés
+insuffisants au regard de son rôle de principal financeur et de sa participation à certains conseils
+d’administration de la MJC.
+        En raison de la liquidation judiciaire, la subvention 2025 a été versée partiellement à
+hauteur de de 221 900 €93 (pour un montant total voté de 364 500 €). Suite à la disparition de
+la MJC, la ville a confié en urgence l’activité d’accueil de loisirs à la MJC Lillebonne, qui a
+bénéficié d’une subvention de 3 770 € pour assurer l’accueil de loisirs dans le bâtiment de
+l’ancienne MJC Pichon du 7 au 25 juillet 2025. D’autres charges ont été induites par cette
+liquidation94.
+       La ville a engagé à partir de l’été 2025 un travail de fond visant l’élaboration d’un
+nouveau projet social et d’éducation populaire pour le quartier Saint-Pierre-René II-Bonsecours
+(cf. Annexe n° 5).
+
+3.2.3 Une analyse de la santé financière des MJC à structurer ; une nécessaire
+      sécurisation du modèle socio-économique à accompagner
+       La chambre relève l’absence de dispositif de contrôle interne et de procédures
+formalisées pour les MJC. Or la ville, membre de droit du CA et principal financeur, représente
+un acteur essentiel dans le contrôle et la bonne gestion des MJC.
+       La ville a engagé une réflexion afin de mettre en œuvre une méthodologie et des outils
+de contrôle des structures satellites. À ce titre, le poste dédié au contrôle de gestion externe a
+pour objectif la « structuration et mise en œuvre d’un dispositif de contrôle ».
+       Afin de maitriser la survenance des risques, notamment financiers, la chambre invite la
+ville à se doter rapidement d’une cartographie de ses satellites permettant de recenser,
+hiérarchiser et prioriser ses analyses et d’organiser un plan de contrôle. Des outils d’analyse
+financière95 et d’analyse transversale des risques (sécurité des bâtiments et des personnes,
+gouvernance, organisation et vie sociale, obligations règlementaires liées à l’accueil de
+mineurs, etc.) sont à déployer.
+       Cette démarche prioritaire pour la ville nécessite une analyse des documents financiers
+et comptables96 et un travail conjoint entre la DPE, le service administratif et financier du pôle
+« Ville Éducative, Culturelle et Solidaire », et la direction des finances, conformément à
+l’organisation déconcentrée des services municipaux. Elle a vocation à nourrir un dialogue de
+
+
+93
+   Correspond à l’acompte de janvier et au versement mensuel d’avril. Ce versement anticipé a permis le paiement
+des salaires et des prestataires jusqu’en mai.
+94
+   Coût de la mission du directeur intérimaire (partagé avec l’Union locale), reprise par la ville d’un contrat
+d’apprentissage qui était au sein de l’association, changements de clé des locaux et rachat de matériel.
+95
+   Soldes de gestion, fonds propres, trésorerie, charges dont la masse salariale notamment.
+96
+   Comptes de résultat, bilan, rapports des commissaires aux comptes.
+
+
+
+
+                                                      50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+gestion approfondi avec les MJC, notamment lors des réunions annuelles d’évaluation ou lors
+de réunions techniques.
+        La chambre prend note, selon les indications de l’ordonnateur, des actions engagées
+visant à renforcer le suivi des risques financiers liés aux organismes partenaires, dont les MJC,
+via notamment l’élaboration d’une cartographie des risques et d’analyses financières régulières.
+        Plus largement, dans un contexte de mutations du secteur associatif, un travail
+partenarial sur la pérennité du modèle socio-économique des MJC est préconisé, par la
+recherche de leviers financiers (maitrise des charges, diversification et optimisation des
+ressources), d’organisation (mutualisation de moyens et partenariats renforcés) et d’activités
+(priorisation en fonction d’orientations stratégiques renforcées ; revue d’activités assise sur le
+développement de la comptabilité analytique). Dans cette optique, une mobilisation potentielle
+du dispositif local d’accompagnement (DLA)97, outil qui peut accompagner les associations
+dans leur projet stratégique et leur gestion, mérite d’être étudiée.
+       La préparation des futures conventions d’objectifs et de moyens représente une
+opportunité à saisir par la ville pour se saisir pleinement de ces enjeux avec ses partenaires.
+
+
+ Recommandation n° 5. : mettre en place un dispositif de contrôle de gestion identifiant
+ les risques liés aux organismes subventionnés et effectuer un contrôle financier des MJC
+ (dès 2026).
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Le processus d’attribution et de contrôle des subventions doit être développé à chaque
+phase (instruction, suivi et transmission des pièces justificatives) afin de garantir l’efficience
+des financements publics. La mise en œuvre du portail dématérialisé des aides représente une
+opportunité pour améliorer les procédures ; la chambre invite en outre la ville à formaliser des
+règles à l’échelle de la collectivité.
+       Le dispositif d’évaluation prévu par les conventions est à compléter par une série
+d’actions et d’indicateurs.
+       La ville entretient de nombreuses relations avec des organismes « satellites » mais n’a
+pas développé un contrôle de gestion permettant de disposer d’une vision d’ensemble des
+risques. La chambre recommande à la commune de renforcer rapidement le suivi des MJC,
+afin de maîtriser les risques et de veiller attentivement à la pérennité des associations,
+partenaires de sa politique d’éducation populaire.
+
+
+
+
+97
+  Le DLA est un dispositif public qui permet aux structures employeuses de l’économie sociale et solidaire de
+bénéficier d’accompagnements sur-mesure. Les 5 thématiques d’intervention prioritaires sont : projet et stratégie ;
+modèle socio-économique et gestion financière ; consolidation des emplois ; gouvernance et organisation interne ;
+développer les partenariats.
+
+
+
+
+                                                       51
+                                                                                                          VILLE DE NANCY
+
+
+
+
+                                                     ANNEXES
+
+
+Annexe n° 1. Liste des abréviations ................................................................................ 53
+Annexe n° 2. Informations générales ............................................................................. 54
+Annexe n° 3. Éléments financiers .........................................Erreur ! Signet non défini.
+Annexe n° 4. Procédure d’instruction des demandes de subventions ............................ 59
+Annexe n° 5. Élaboration d’un projet sur le quartier Saint-Pierre – René II -
+            Bonsecours ................................................................................................. 60
+
+
+
+
+                                                               52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                           Annexe n° 1. Liste des abréviations
+
+
+ABS ......... Analyse des besoins sociaux
+ACM ........ Accueil collectif de mineurs
+AE............ Autorisation d’engagement
+ALSH ...... Accueil de loisirs sans hébergement
+ASAE ...... Association de soutien aux activités éducatives
+CA ........... Conseil d’administration
+CAC ......... Commissaire aux comptes
+CAF ......... Caisse d’allocations familiales
+CASF ....... Code de l’action sociale et des familles
+CCAS ...... Centre communal d’action sociale
+CGCT ...... Code général des collectivités territoriales
+CGFP ....... Code général de la fonction publique
+CGPPP..... Code général de la propriété des personnes publiques
+CHRS ...... Centre d’hébergement et de réinsertion sociale
+CLAS ....... Contrat local d’accompagnement à la scolarité
+CP ............ Crédits de paiement
+CRVA ...... Centre de ressources de la vie associative
+CTEAC .... Convention territoriale d’éducation artistique et culturelle
+CTG ......... Convention territoriale globale
+DLA ......... Dispositif Local d’Accompagnement
+DPE ......... Direction des politiques éducatives
+FFMJC ..... Fédération française des maisons de la jeunesse et de la culture
+INJEP ...... Institut national de la jeunesse et de l’éducation populaire
+JEP ........... Jeunesse et éducation populaire
+MJC ......... Maison de la jeunesse et de la culture
+PEDT ....... Projet éducatif de territoire
+PJJ............ Protection judiciaire de la jeunesse
+QF ............ Quotient familial
+QPV ......... Quartier prioritaire de la ville
+RBF ......... Règlement budgétaire et financier
+RGPD ...... Règlement général de la protection des données
+TAE ......... Tribunal des activités économiques
+
+
+
+
+                                               53
+                                                                                     VILLE DE NANCY
+
+
+
+
+                               Annexe n° 2. Informations générales
+
+
+
+               Tableau n° 1 : dates de création des MJC nancéiennes et de l’Union locale
+
+                                           Libellé                Années
+                                           Bazin                   1973
+                                     Beauregard                    1981
+                                      Desforges                    1945
+                                   Haut-du-Lièvre                  1966
+                                      Lillebonne                   1967
+                                      3 maisons                    1968
+                                       Pichon                      1988
+                                     Union locale                  1974
+
+                           Source : Union locale des MJC
+
+
+                            Carte n° 1 : les cinq territoires de la ville de Nancy
+
+
+
+
+Source : convention territoriale globale
+
+
+
+
+                                                     54
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                Principales caractéristiques des territoires nancéiens
+          •   NANCY CENTRE
+Cœur historique de Nancy, ce secteur est doté d’un patrimoine et d’équipements très riches. Il est
+marqué par la très forte présence des 15-29 ans (45 % des ménages dans cette classe d’âge contre
+36 % à l’échelle de la ville), qui sont en grande partie des étudiants.
+Le secteur Charles 3 (quartier Saint Nicolas) est marqué par sa diversité culturelle, avec des
+problèmes économiques et sociaux qui se rapprochent des quartiers de la politique de la Ville.
+La MJC Lillebonne y est implantée, ainsi que le Club Saint-Nicolas, devenu récemment un
+espace de vie sociale agréé par la CAF.
+          •   NANCY NORD
+Ce secteur se caractérise par les grands ensembles issus de l’urbanisation de la fin des années
+1950, avec la présence d’un tissu associatif et de services publics permettant aux habitants de
+disposer de ressources de proximité.
+Au sein de ce quartier, le plateau de la Haye relève de la politique de la Ville. Il bénéficie du
+nouveau programme de rénovation urbaine (NPNRU) et de la labellisation « cité éducative ».
+Un taux faible de scolarisation des jeunes, un faible capital culturel et un besoin
+d’accompagnement à la scolarité y sont constatés.
+Le plateau de Haye compte plus de 9 000 habitants, dont le taux de pauvreté est de plus de 50 %.
+Une part significative de la population est étrangère et le nombre de familles monoparentales est
+élevé. Plus d’un tiers de la population à moins de 25 ans. On compte 15 établissements scolaires
+dont 2 réseaux d’éducation prioritaire renforcée.
+La MJC 3 maisons et la MJC Haut-du-Lièvre (plateau de Haye) sont installées dans le secteur
+Nord, ainsi que le centre social la Clairière.
+          •   NANCY EST
+ Cette partie de la ville se situe sur un secteur principalement industriel ; une partie du secteur,
+ « les Grands Moulins », relève de la politique de la ville. Ce quartier de la politique de la ville
+ (QPV) est toutefois le moins fragile de la métropole du Grand Nancy.
+ Il s’agit d’un quartier plutôt jeune, avec deux tranches d’âges surreprésentées : les moins de
+ 15 ans (14 % contre 12 % pour la ville) et les 30-44 ans (21 % contre 18 %). La MJC Bazin
+ est implantée dans ce quartier.
+          •   NANCY OUEST
+ C’est un quartier au caractère familial. 54 % sont des ménages d’une seule personne (4 points
+ de moins que sur la ville). 33 % des ménages sont des couples avec ou sans enfants, contre
+ 29 % pour la ville. Il s’agit d’un secteur hétérogène, constitué de catégories
+ socioprofessionnelles (CSP) élevées, mais le secteur Beauregard recense des indicateurs de
+ pauvreté proches des zones de la politique de la ville, avec des problématiques éducatives et un
+ faible niveau scolaire.
+ Ce secteur comprend la MJC Beauregard ainsi que du centre social Beauregard.
+
+
+
+
+                                                 55
+                                                                              VILLE DE NANCY
+
+
+
+
+         •   NANCY SUD
+Quartier majoritairement résidentiel, il abrite néanmoins des secteurs avec des identités propres
+(Haussonville-Blandan / Mon Désert / Saurupt / Saint Pierre - René II - Bonsecours). Le secteur
+Haussonville est un territoire relevant de la politique de la ville, impacté par la rénovation
+urbaine (900 logements sociaux).
+Ce quartier comprend la MJC Desforges ainsi que le centre social Jolibois (Haussonville).
+Le secteur René II / Bonsecours présente des enjeux importants suite à la disparition de la
+MJC Pichon.
+
+Source : CTG Ville de Nancy (2021-2025)
+
+
+
+
+                                               56
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     Annexe n° 3. Éléments financiers
+
+              Graphique n° 1 : ratio subvention de fonctionnement / produits d’exploitation des MJC
+                                                      (moyenne 2019-2024)
+
+
+
+
+Source : données ville de Nancy et comptes des MJC (hors subventions pour mises à disposition du personnel)
+
+
+               Tableau n° 1 : montant des subventions d’équipement versées par MJC (en euros)
+
+                    2019         2020         2021         2022         2023         2024         2025        Total
+ Bazin                9 500        2 300        3 000        2 000        2 000        2 000        2 000      22 800
+ Beauregard                        4 483        1 400        2 000        2 000        2 000        2 000      13 883
+ Desforges            5 840        3 400        2 100        2 000        2 000        1 000        2 000      18 340
+ Haut-du-
+                      2 500        2 300        2 500                     3 000        2 000        2 000      14 300
+ Lièvre
+ Trois
+                      1 750        1 500                     2 000        2 000        1 000        2 000      10 250
+ maisons
+ Lillebonne           2 740        3 500        2 800        2 000        2 000        2 000        2 000      17 040
+ Pichon               2 540        2 500        4 600        4 200        2 000                                15 840
+
+Source : ville de Nancy
+
+
+
+
+                                                          57
+                                                                                             VILLE DE NANCY
+
+
+
+
+                           Tableau n° 2 : aides indirectes aux MJC (en euros)
+
+
+                                                                                                          Variation
+ Type de charges         2019          2020          2021          2022           2023         2024
+                                                                                                           (en %)
+Loyers bâtiments       1 101 367     1 113 350     1 189 677     1 284 926       1 328 451    1 351 790       23 %
+Charges locatives        165 443       140 680       145 551       175 461        288 475      250 567        51 %
+Terrains gymnases         98 459        45 734        37 776        55 134         42 046      153 818        56 %
+Matériels et
+                          26 927          1 440       12 001        11 113          9 516        9 140       - 66 %
+main d'œuvre
+Total                  1 392 196     1 301 203     1 385 005     1 526 633       1 668 488    1 765 315       27 %
+
+Source : ville de Nancy, retraité CRC (hors mises à disposition de personnel).
+
+
+
+
+                                                      58
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Annexe n° 4. Procédure d’instruction des demandes de subventions
+
+
+✓      Lors de la première demande de subvention : certaines pièces obligatoires sont à
+       joindre : les statuts, la composition du conseil d’administration, le numéro de récépissé
+       de création de l’association en préfecture, la date d’inscription de la création au journal
+       officiel et le relevé d’identité bancaire ainsi que le numéro de SIRET.
+
+✓      Puis chaque année : le dossier de demande est constitué d’un tronc commun (« fiche 1 »
+       du dossier) listant les informations à transmettre :
+o      la présentation de l’association (effectif, montants des cotisations et détails des
+       subventions reçues)
+o      le bilan, le compte d’exploitation de l’année N-1 et le rapport d’activité de N-1
+o      une situation provisoire des comptes de l’année en cours
+o      et une prévision des comptes de l’année de la demande.
+
+•      Pour les subventions globales de fonctionnement : la demande doit être accompagnée
+       de la description du programme d'activités (« fiche 2 du dossier-type »)
+
+•      Pour les subventions spécifiques liées à des projets : le dossier doit inclure une
+       description du projet et un budget prévisionnel.
+
+
+Les dossiers de demande sont adressés au CRVA, service municipal qui constitue une porte
+d’entrée unique pour le traitement des subventions. Le CRVA reçoit les demandes et les
+transmets à DPE ; la vérification de la complétude des dossiers et l’instruction relève de la DPE.
+
+
+
+
+                                               59
+                                                                                 VILLE DE NANCY
+
+
+
+
+   Annexe n° 5. Élaboration d’un projet sur le quartier Saint-Pierre – René II -
+                                  Bonsecours
+
+
+Suite à la liquidation de la MJC Pichon, la ville a engagé l’élaboration d’un nouveau projet
+social et d’éducation populaire pour le quartier Saint-Pierre - René II – Bonsecours.
+Ce quartier fait l’objet d’une attention particulière de la part de la ville en raison de difficultés
+sociales (précarité, isolement, taux de chômage élevé, faible accès aux services).
+Dès l’été 2025, la ville de Nancy a engagé un travail de diagnostic territorial, en s’appuyant sur
+un cabinet extérieur, afin de disposer d’une analyse des besoins sociaux, éducatifs et culturels
+du quartier.
+Au travers de la convention territoriale globale, une réflexion partenariale a été engagée avec
+les acteurs locaux (habitants, associations, institutions), la CAF et le conseil départemental.
+Au vu du besoin marqué de renforcer l’animation sociale, les orientations de la ville visent la
+création d’une structure d’animation de la vie sociale, de type centre social, intégrant également
+le développement d’un projet d’éducation populaire et de jeunesse et un lieu culturel (salle de
+spectacle).
+Un appel à projets a été lancé en début d’année 2026 auprès des acteurs associatifs pour
+identifier un porteur de projet.
+
+
+
+
+                                                 60
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     61
+     VILLE DE NANCY
+
+
+
+
+62
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     63
+     VILLE DE NANCY
+
+
+
+
+64
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     65
+     VILLE DE NANCY
+
+
+
+
+66
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     67
+                                                                    VILLE DE NANCY
+
+
+
+
+                   « La société a le droit de demander compte
+                    à tout agent public de son administration »
+         Article 15 de la Déclaration des Droits de l’Homme et du Citoyen
+
+
+               L’intégralité de ce rapport d’observations définitives
+                         est disponible sur le site internet
+                 de la chambre régionale des comptes Grand Est :
+                        www.ccomptes.fr/fr/crc-grand-est
+
+
+
+
+               Chambre régionale des comptes Grand Est
+                       3-5, rue de la Citadelle
+                            57000 METZ
+                         Tél : 03 54 22 30 49
+
+                        grandest@crtc.ccomptes.fr
+
+                    www.ccomptes.fr/fr/crc-grand-est
+
+  https://www.linkedin.com/company/chambre-regionale-comptes-grand-est
+                   https://www.instagram.com/crcgrandest
+https://www.facebook.com/people/Chambre-régionale-des-comptes-Grand-Est
+               https://bsky.app/profile/crcgrandest.bsky.social
+
+
+
+
+                                     68
+

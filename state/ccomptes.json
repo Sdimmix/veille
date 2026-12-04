@@ -582,5 +582,33 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261202-note-thematique-Politique-en-faveur-de-recherche-et-innovation.pdf",
   "file": "2026-12-03_ccomptes_note-thematique-la-politique-en-faveur-de-la-recherche-et-de-l-innovation.txt",
   "chars": 173982
+ },
+ "/fr/publications/societe-deconomie-mixte-assemblia-cahier-ndeg-2-gouvernance-activites-et-situation": {
+  "title": "Société d’économie mixte Assemblia - Cahier n° 2 - Gouvernance, activités et situation financière (Puy-de-Dôme)",
+  "first_seen": "2026-12-04",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ARA202660.pdf",
+  "file": "2026-12-04_ccomptes_societe-d-economie-mixte-assemblia-cahier-n-2-gouvernance-activites-et-situation.txt",
+  "chars": 232875
+ },
+ "/fr/publications/les-organismes-de-gestion-collective-face-aux-enjeux-de-la-revolution-numerique": {
+  "title": "Les organismes de gestion collective face aux enjeux de la révolution numérique",
+  "first_seen": "2026-12-04",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261203-rapport-annuel-2026-CCOGDA.pdf",
+  "file": "2026-12-04_ccomptes_les-organismes-de-gestion-collective-face-aux-enjeux-de-la-revolution-numerique.txt",
+  "chars": 558393
+ },
+ "/fr/publications/commune-daugirein-ariege-0": {
+  "title": "Commune d'Augirein (Ariège)",
+  "first_seen": "2026-12-04",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/OCA2026-09-026%202%C3%A8me%20avis.pdf",
+  "file": "2026-12-04_ccomptes_commune-d-augirein-ariege.txt",
+  "chars": 23611
+ },
+ "/fr/publications/ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-culture": {
+  "title": "Ville de Nancy - Le financement et le suivi des Maisons des Jeunes et de la Culture (Meurthe-et-Moselle)",
+  "first_seen": "2026-12-04",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202652.pdf",
+  "file": "2026-12-04_ccomptes_ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-cultur.txt",
+  "chars": 164608
  }
 }
