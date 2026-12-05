@@ -325,21 +325,21 @@
   "title": "Le projet de transport en site propre de la métropole Toulon Provence Méditerranée (Var)",
   "first_seen": "2026-11-24",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-10/PAR2026-0810.pdf",
-  "file": "2026-11-24_ccomptes_le-projet-de-transport-en-site-propre-de-la-metropole-toulon-provence-mediterran.txt",
+  "file": null,
   "chars": 80254
  },
  "/fr/publications/syndicat-mixte-du-port-chef-de-baie-la-rochelle-charente-maritime": {
   "title": "Syndicat mixte du Port Chef de Baie à La Rochelle (Charente-Maritime)",
   "first_seen": "2026-11-24",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/NAR2026.42.pdf",
-  "file": "2026-11-24_ccomptes_syndicat-mixte-du-port-chef-de-baie-a-la-rochelle-charente-maritime.txt",
+  "file": null,
   "chars": 151297
  },
  "/fr/publications/synthese-annuelle-des-rapports-de-suivi-des-observations-et-recommandations-de-la-1": {
   "title": "Synthèse annuelle des rapports de suivi des observations et recommandations de la chambre régionale des comptes Auvergne-Rhône-Alpes 2025",
   "first_seen": "2026-11-24",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/Synth--se-annuelle-des-rapports-de-suivi-des-observations-et-recommandations-de-la-CRC-ARA_-L.243-9-et-L.243-9-1-du-CJF_0.pdf",
-  "file": "2026-11-24_ccomptes_synthese-annuelle-des-rapports-de-suivi-des-observations-et-recommandations-de-l.txt",
+  "file": null,
   "chars": 263364
  },
  "/fr/publications/limpact-des-recommandations-emises-par-la-chambre-en-2024-nouvelle-caledonie-exercices": {
@@ -609,6 +609,41 @@
   "first_seen": "2026-12-04",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202652.pdf",
   "file": "2026-12-04_ccomptes_ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-cultur.txt",
+  "chars": 164608
+ },
+ "/fr/publications/le-lycee-paul-gauguin-polynesie-francaise": {
+  "title": "Le lycée Paul Gauguin (Polynésie française)",
+  "first_seen": "2026-12-05",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/2026-001801_LPG_ROD2_2026-0019.pdf",
+  "file": "2026-12-05_ccomptes_le-lycee-paul-gauguin-polynesie-francaise.txt",
+  "chars": 150178
+ },
+ "/fr/publications/prevention-et-gestion-des-inondations-dans-le-bassin-genevois-lheure-du-changement": {
+  "title": "Prévention et gestion des inondations dans le bassin genevois à l'heure du changement climatique - Cahier relatif aux communes de Bonneville, Étrembières, Gaillard, Reignier-Ésery et Scientrier  (Haute-Savoie)",
+  "first_seen": "2026-12-05",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ARA202655.pdf",
+  "file": "2026-12-05_ccomptes_prevention-et-gestion-des-inondations-dans-le-bassin-genevois-a-l-heure-du-chang.txt",
+  "chars": 107309
+ },
+ "/fr/publications/commune-de-gandrange-moselle-3": {
+  "title": "Commune de Gandrange (Moselle)",
+  "first_seen": "2026-12-05",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/GER202655.pdf",
+  "file": "2026-12-05_ccomptes_commune-de-gandrange-moselle.txt",
+  "chars": 189860
+ },
+ "/fr/publications/le-livret-de-developpement-durable-et-solidaire": {
+  "title": "Le livret de développement durable et solidaire",
+  "first_seen": "2026-12-05",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261204-Livret-de-developpement-durable-et-solidaire.pdf",
+  "file": "2026-12-05_ccomptes_le-livret-de-developpement-durable-et-solidaire.txt",
+  "chars": 233369
+ },
+ "/fr/publications/ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-culture-mjc": {
+  "title": "Ville de Nancy - Le financement et le suivi des Maisons des Jeunes et de la Culture (MJC) (Meurthe-et-Moselle)",
+  "first_seen": "2026-12-05",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202652.pdf",
+  "file": "2026-12-05_ccomptes_ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-cultur.txt",
   "chars": 164608
  }
 }

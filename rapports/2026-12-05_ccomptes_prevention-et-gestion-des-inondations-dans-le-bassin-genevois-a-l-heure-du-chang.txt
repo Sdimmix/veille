@@ -1,0 +1,1902 @@
+TITRE: Prévention et gestion des inondations dans le bassin genevois à l'heure du changement climatique - Cahier relatif aux communes de Bonneville, Étrembières, Gaillard, Reignier-Ésery et Scientrier  (Haute-Savoie)
+PAGE: https://www.ccomptes.fr/fr/publications/prevention-et-gestion-des-inondations-dans-le-bassin-genevois-lheure-du-changement
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/ARA202655.pdf
+
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       PRÉVENTION ET GESTION DES
+     INONDATIONS DANS LE BASSIN
+           GENEVOIS A L’HEURE DU
+         CHANGEMENT CLIMATIQUE
+        Cahier relatif aux communes de Bonneville, Étrembières,
+                             Gaillard, Reignier-Ésery et Scientrier
+                                                   (Haute-Savoie)
+                                                                            Exercices 2019 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés, a
+                      été délibéré par la chambre le 17 juillet 2026.
+
+
+
+
+  124-126 boulevard Vivier Merle - CS 23624 - 69503 LYON cedex 03 - T +33 4 72 60 12 12 - auvergnerhonealpes@ccomptes.fr
+  PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                    CHANGEMENT CLIMATIQUE
+
+
+
+                                 AVANT-PROPOS
+
+
+        La chambre régionale des comptes Auvergne-Rhône-Alpes a procédé, dans le cadre de
+son programme de travail 2025, au contrôle des comptes et de la gestion de plusieurs
+communes, intercommunalités et syndicats mixtes du genevois français, au titre de l’enquête
+relative à la prévention et à la gestion des inondations et des épisodes de sècheresse dans le
+bassin genevois, à l’heure du changement climatique.
+
+       Cette enquête portant sur les années 2019 et suivantes s’inscrit dans le cadre d’un audit
+conjoint avec la Cour des comptes de la République et Canton de Genève, objet d’un protocole
+d’accord entre les deux institutions signé le 13 mai 2025.
+
+        Le contrôle, fondé sur la procédure de contrôle coordonné prévue aux articles R. 243-1
+et R. 243-5-1 du code des juridictions financières, donne lieu à un rapport commun à l’ensemble
+des organismes concernés, ainsi qu’au présent cahier relatif aux cinq communes retenues pour
+l’enquête, celles de Bonneville, Étrembières, Gaillard, Reignier-Ésery et Scientrier, situées en
+Haute-Savoie.
+
+       Le rapport d’observations provisoires, délibéré par la chambre le 30 mars 2026, a été
+adressé aux ordonnateurs en fonction et aux anciens ordonnateurs, aux dates récapitulées
+ci-après. Il a également été communiqué dans son intégralité à la préfète de la Haute-Savoie et
+au président du syndicat mixte d’aménagement de l’Arve et de ses affluents (SM3A), qui en
+ont accusé réception respectivement les 6 et 7 mai 2026.
+
+       Seule la commune de Bonneville a apporté une réponse aux observations provisoires.
+                                                  Date du
+                     Représentant légal en                       Date d’accusé de    Réponses et date
+ Organisme                                    courrier d’envoi
+                      fonction / précédent                          réception        de leur réception
+                                                  du ROP
+ Commune de         M. Stéphane Valli,                                              Réponse reçue le
+                                                05/05/2026         20/05/2026
+ Bonneville         maire                                                           29/06/2026
+                    M. Nicolas Tereins,                            06/05/2026
+                    maire
+ Commune
+                    Mme Anny Martin,            05/05/2026         10/05/2026       Pas de réponse
+ d’Étrembières
+                    M. Alain Bosson                                07/05/2026
+                    (anciens ordonnateurs)
+                    M. Antoine Blouin,                             06/05/2026
+ Commune de         maire
+                                                05/05/2026                          Pas de réponse
+ Gaillard           M. Jean-Paul Bosland                           07/05/2026
+                    (ancien ordonnateur)
+                    M. Lucas Pugin, maire
+                    Mme Christelle Petex                           18/05/2026
+ Commune de         (maire de 2020 à 2021)                         13/05/2026
+                                                05/05/2026                          Pas de réponse
+ Reignier-Ésery     M. Jean-François
+                    Ciclet (maire de 2001 à                         09/05/2026
+                    2020)
+                    M. Daniel Barbier
+                                                                   13/05/2026
+                    (maire et ancien
+ Commune de
+                    ordonnateur)                05/05/2026                          Pas de réponse
+ Scientrier
+                    Mme Patricia Déage
+                                                                   06/05/2026
+                    (ancien ordonnateur)
+
+
+
+
+                                                  2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La chambre régionale des comptes a arrêté ses observations définitives au cours de sa
+séance du 17 juillet 2026.
+
+
+
+
+                                             3
+  PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                    CHANGEMENT CLIMATIQUE
+
+
+
+                                             TABLE DES MATIÈRES
+
+SYNTHÈSE ...................................................................................................................... 6
+RECOMMANDATIONS .................................................................................................. 8
+INTRODUCTION ............................................................................................................. 9
+     1 UNE PRÉVENTION DES RISQUES D’INONDATION À RENFORCER
+       PAR UNE MEILLEURE APPRÉHENSION DES ALÉAS .................................. 12
+        1.1 Des risques mieux pris en compte en matière d’urbanisme, mais à
+            réévaluer ........................................................................................................... 12
+            1.1.1 Des plans de prévention des risques insuffisamment mis à jour, à
+                  compléter par d’autres sources d’information ......................................... 12
+            1.1.2 Une prise en compte croissante du risque d’inondation dans la
+                  planification urbaine et la délivrance des autorisations d’urbanisme ..... 15
+                1.1.2.1 Une prévention renforcée du risque d’inondations dans les PLU, à
+                        approfondir pour les phénomènes autres que les crues........................................... 15
+                1.1.2.2 L’attention portée à la sécurité publique dans l’octroi des autorisations
+                        d’urbanisme ............................................................................................................ 17
+        1.2 Une amélioration de la gestion des eaux de pluie et des cours d’eau à
+            poursuivre ......................................................................................................... 18
+            1.2.1 Une gestion des eaux pluviales qui tend à se renforcer mais reste
+                  parfois morcelée ...................................................................................... 18
+            1.2.2 Une articulation complexe des responsabilités pour l’entretien des
+                  cours d’eau .............................................................................................. 20
+     2 UNE PRÉPARATION AUX SITUATIONS DE CRISE EN PROGRÈS
+       MAIS À INTENSIFIER ......................................................................................... 22
+        2.1 Une information des habitants sur les risques majeurs à renforcer .................. 22
+            2.1.1 Une organisation de la sécurité civile inégale ......................................... 22
+            2.1.2 Des documents d'information communaux sur les risques majeurs à
+                  jour mais une sensibilisation aux risques trop épisodique ...................... 23
+        2.2 Des dispositifs de gestion de crise en place mais trop peu testés ..................... 24
+            2.2.1 Des plans communaux de sauvegarde récemment mis à jour, à
+                  actualiser plus régulièrement ................................................................... 24
+            2.2.2 Des moyens d’alerte variés, une vigilance à mieux organiser ................ 25
+            2.2.3 L’organisation de la résilience du poste de commandement
+                  communal ................................................................................................ 26
+            2.2.4 Des formations à la gestion de crise et des exercices trop rares ............. 27
+            2.2.5 Une organisation de l’appui aux communes en cas de crise à
+                  conforter .................................................................................................. 28
+        2.3 Le bilan et les enseignements tirés de la crue de novembre 2023 .................... 29
+            2.3.1 Un évènement globalement bien appréhendé par les communes,
+                  malgré une ampleur inattendue ............................................................... 29
+            2.3.2 Un retour à la normale rapide et accompagné ......................................... 32
+
+
+
+
+                                                                           4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             2.3.3 Une surveillance des cours d’eau à améliorer face aux difficultés
+                   de prévision et d’évaluation des situations .............................................. 33
+             2.3.4 Le renforcement des ouvrages de protection : un arbitrage parfois
+                   complexe ................................................................................................. 34
+ANNEXES ...................................................................................................................... 36
+
+
+
+
+                                                                   5
+  PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                    CHANGEMENT CLIMATIQUE
+
+
+
+                                              SYNTHÈSE
+
+       Les communes de Bonneville, Scientrier, Reignier-Ésery, Étrembières et Gaillard,
+membres de l’agglomération du Grand Genève, sont riveraines de l’Arve, principal cours d’eau
+de la Haute-Savoie. Elles sont situées sur son tronçon aval, au sein d’un territoire classé à risque
+important d’inondation du fait de sa vulnérabilité aux débordements de la rivière et de ses
+affluents.
+        Sous l’effet du changement climatique et de l’urbanisation croissante, liée au
+dynamisme démographique alimenté par la situation transfrontalière de l’agglomération
+genevoise, la fréquence de ces crises s’est accélérée. La crue historique de novembre 2023, en
+particulier, a suscité dans les communes une prise de conscience renouvelée de leur exposition
+au risque.
+
+
+                Une politique de prévention des inondations bien ancrée, mais une
+                connaissance des aléas et une maîtrise du ruissellement à améliorer
+
+        Les cinq communes, demeurées compétentes en matière de planification urbaine,
+tiennent compte de ce risque en transposant les plans de prévention des risques d’inondation
+(PPRi) dans leur plan local d’urbanisme (PLU), conformément à la loi. Toutefois, les PPRi, non
+actualisés - sauf celui de Bonneville en cours de refonte – ne sont plus adaptés dans certains
+secteurs où le risque s’est avéré supérieur aux prévisions, en particulier à Étrembières et à
+Scientrier. Les communes peuvent alors s’appuyer sur les études hydrauliques récentes pour
+réviser leur PLU et s’assurer, lors de l’octroi des autorisations d’urbanisme, que les projets de
+construction ne portent pas atteinte à la sécurité publique. À cet égard, les maires ont
+globalement fait preuve de la prudence nécessaire sur la période contrôlée.
+                        Le quartier des Eaux-Belles à Étrembières inondé le 15 novembre 2023
+
+
+
+
+Source : Le Messager.
+
+         La prévention du risque d’inondation passe aussi par le contrôle de l’artificialisation des
+sols et la protection des espaces naturels retardant l’écoulement des eaux. Ces aspects sont bien
+pris en considération dans les documents d’urbanisme, mais les phénomènes des remontées de
+nappes et le cheminement des eaux de pluie restent encore mal appréhendés. La gestion des
+
+
+
+                                                         6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+eaux pluviales et du ruissellement gagnerait par ailleurs, à Reignier-Ésery et à Scientrier, à être
+planifiée à l’échelle supra-communale. L’entretien des ruisseaux par les propriétaires privés
+riverains est en outre difficile à obtenir dans plusieurs communes.
+
+
+               Une culture du risque à renforcer par une information des habitants et des
+               entraînements à la gestion de crise plus réguliers
+
+        Les cinq communes ont révisé leur document d’information sur les risques majeurs et
+leur plan communal de sauvegarde (PCS), non mis à jour depuis longtemps dans la plupart des
+cas. Ces documents sont bien conçus dans l’ensemble, bien que les PCS puissent être rendus
+parfois plus opérationnels avec des classeurs par cellule de crise, une procédure de vigilance en
+cas de crue et une actualisation des annuaires. Surtout, des formations sur le PCS et des
+exercices, même partiels, doivent être organisés plus fréquemment, la commune de Bonneville
+faisant exception sur ce point. À Étrembières, l’organisation de la gestion de crise doit
+davantage associer la direction des services.
+        La crue de novembre 2023, qui a surpris par son ampleur, a révélé une sensibilisation
+au risque insuffisante chez certains habitants et des degrés divers de préparation à la gestion de
+crise parmi les communes. La préfecture a pris la direction des opérations de secours et le retour
+à la normale, rapide, a bien été accompagné par les communes et les sapeurs-pompiers, avec
+l’appui des intercommunalités et des associations de sécurité civile. La résistance des digues a
+aussi permis de circonscrire les dégâts de l’inondation, qui ont davantage affecté les particuliers
+et les entreprises que les collectivités elles-mêmes. L’édification d’ouvrages de protection n’est
+cependant pas toujours possible et, si la prévision des crues de l’Arve peut être améliorée, les
+communes doivent renforcer leur propre dispositif de surveillance ainsi que la culture du risque
+au sein de la population.
+
+
+
+
+                                                7
+ PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                   CHANGEMENT CLIMATIQUE
+
+
+
+                          RECOMMANDATIONS
+
+
+Recommandation        n° 1.   (communes     d’Étrembières,     Gaillard,  Reignier-Ésery,
+Scientrier) (performance) : demander aux services de l’État la mise à jour du PPRi de la
+commune.
+
+Recommandation n° 2. (tous) (performance) : Renforcer la prise en compte des risques
+d’inondation autres que ceux liées aux crues dans les plans locaux d’urbanisme.
+
+Recommandation n° 3. (commune d’Étrembières) (performance) : Mettre en place une
+organisation de la sécurité civile associant la direction des services.
+
+Recommandation n° 4. (tous) (régularité) : Informer la population sur les risques majeurs et
+mettre à jour le DICRIM au rythme prévu par l'article R. 125-13 du code de l'environnement.
+
+Recommandation        n° 5.     (communes      d’Étrembières,    Gaillard,  Reignier-Ésery,
+Scientrier) (performance) : Organiser plus régulièrement des exercices du PCS, ainsi que son
+évaluation au moins tous les cinq ans.
+
+Recommandation n° 6. (tous) (performance) : Formaliser des retours d’expérience des
+situations de gestion de crise.
+
+
+
+
+                                             8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                   INTRODUCTION
+
+        Les communes de Bonneville, Scientrier, Reignier-Ésery, Étrembières et Gaillard,
+situées en Haute-Savoie, sont riveraines de l’Arve, principal cours d’eau du département, qui
+prend sa source dans le massif du Mont-Blanc et rejoint le Rhône à Genève.
+       Elles sont situées sur le tronçon aval de la rivière, après la jonction avec le Giffre, son
+affluent majeur, et, s’agissant de la commune de Gaillard, à la confluence de l’Arve et du Foron
+qui marque la frontière franco-suisse sur une partie de son cours.
+
+
+                      Carte n° 1 : Situation géographique des cinq communes
+
+
+
+
+Source : Chambre régionale des comptes Auvergne-Rhône-Alpes.
+
+
+       Les données essentielles de ces cinq communes, membres du pôle métropolitain du
+Genevois français et de l’agglomération franco-suisse du Grand Genève, sont récapitulées
+ci-après.
+
+
+
+
+                                                   9
+       PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                         CHANGEMENT CLIMATIQUE
+
+
+
+                         Tableau n° 1 : Caractéristiques principales des cinq communes
+
+      Commune              Scientrier         Étrembières            Reignier-Ésery          Gaillard         Bonneville
+
+Nombre d’habitants
+                             1 216                2 624                   8 112               11 054            13 320
+     (2022)
+   Prévision              + 2 % par an        + 1,2 % par an          + 1,7 % par an       + 0,5 % par an    + 0,8 % par an
+ démographique           jusqu'en 2027        jusqu'en 2035           jusqu’en 2029        jusqu’en 2031     jusqu’en 2035
+      Superficie             7 km2                5 km2                  25 km2                4 km2            27 km2
+      Recettes de
+    fonctionnement        1 681 596 €          3 568 876 €            12 843 334 €         16 578 204 €      19 163 848 €
+       (CA 2024)
+                                              Communauté                                   Communauté
+                        Communauté de                                Communauté de                          Communauté de
+    EPCI à fiscalité                         d’agglomération                              d’agglomération
+                       commune Arve et                              commune Arve et                            commune
+       propre                                Annemasse - Les                              Annemasse - Les
+                           Salève                                       Salève                              Faucigny-Glières
+                                                 Voirons                                      Voirons
+                       Syndicat des eaux                            Syndicat des eaux                        Régie des eaux
+Gestion de l’eau et                          Annemasse - Les                              Annemasse - Les
+                       des Rocailles et de                          des Rocailles et de                     Faucigny-Glières
+de l’assainissement                             Voirons                                      Voirons
+                       Bellecombe (SRB)                             Bellecombe (SRB)                            (EPIC)
+Communes suisses                             Thônex, Veyrier,
+                            Aucune                                       Aucune           Thônex, Veyrier       Aucune
+  limitrophes                                   Troinex
+
+    Source : Chambre régionale des comptes.
+
+
+             Si la gestion de l’eau potable et de l’assainissement relève de trois établissements
+    publics différents dans les cinq collectivités, l’autorité commune en matière de gestion de l’eau,
+    des milieux aquatiques et de prévention des inondations (GEMAPI) est le syndicat mixte
+    d’aménagement de l’Arve et de ses affluents (SM3A)1. Le SM3A, qui exerce cette compétence
+    pour 13 intercommunalités, est la structure porteuse des outils de gestion du risque
+    d’inondation2 et du schéma de protection de la ressource en eau sur le bassin versant de l’Arve3.
+    Il est ainsi un acteur majeur de la gestion de l’eau sur le territoire.
+           Les communes de l’échantillon ont, en revanche, toutes conservé leur compétence en
+    matière de plan local d’urbanisme (PLU), même si l’instruction des demandes d’autorisation
+    d’urbanisme est le plus souvent mutualisée au niveau intercommunal.
+            L’Arve et ses affluents ont pour particularité de connaître des débordements rapides, à
+    caractère torrentiel. Le resserrement du lit de l’Arve au cours du XXe siècle, le faisant passer
+    « d’un lit en tresse à un chenal d’écoulement unique » a accéléré l’écoulement des eaux en
+    supprimant des espaces de divagation naturels. Parallèlement, son creusement pour l’extraction
+    de matériaux de construction, dans la partie aval de la rivière, a fait baisser son niveau mais
+    aussi fragilisé la stabilité des digues et des ponts4.
+
+
+
+
+1
+  La communauté de communes Faucigny-Glières, dont relève Bonneville, intervient cependant au titre de la
+  GEMAPI pour tous les cours d’eau non répertoriés par les services de l’État.
+2
+  La stratégie locale de gestion des risques d’inondation, approuvée par arrêté du préfet de la Haute-Savoie le 16
+  décembre 2016 et le programme d’actions de prévention des inondations 2020-2026 labellisé le 3 juillet 2020 par
+  le comité d’agrément du comité de bassin Rhône-Méditerranée.
+3
+  Le schéma d’aménagement et de gestion des eaux de l’Arve, approuvé par la commission locale de l’eau le 23 juin
+  2018.
+4
+  DREAL Auvergne-Rhône-Alpes, Rapport explicatif de la cartographie des surfaces inondables et des risques du
+  territoire à risque important d’inondation d’Annemasse-Cluses, mai 2019.
+
+
+
+                                                               10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Le territoire auquel appartiennent les communes, objet de l’enquête est en outre marqué
+par le dynamisme démographique, alimenté par le développement du travail frontalier (+ 8,5 %
+d’habitants pour les cinq communes dans leur ensemble entre 2011 et 2022), une densité
+croissante à l’approche de Genève et une part importante d’habitat de plain-pied. Ces
+caractéristiques, qui le rendent vulnérable en cas de crue, expliquent son classement comme
+territoire à risque important d’inondation, celui d’Annemasse-Cluses5.
+        Ce secteur a vécu, les 14 et 15 novembre 2023, la plus forte crue de l’Arve mesurée
+depuis la création de la station hydrométrique du Bout du monde à Genève, soit environ 120 ans
+d’après le SM3A. Le débit de la rivière a alors été estimé à environ 1 000 m3/s.
+        Le changement climatique, l’urbanisation et la pression sur les ressources naturelles ont
+accru la fréquence et l’intensité de ce type de crise, qui alternent avec des périodes d’étiage et
+de sécheresse.
+        Au vu de l’impact croissant de ces « crises de l’eau » et de la situation transfrontalière
+de l’agglomération genevoise, l’enquête de la chambre a porté sur la prévention et la gestion
+des risques d’inondation et de sécheresse par les principaux acteurs de la gestion de l’eau dans
+le genevois français, et sur leur relation en la matière avec leurs homologues suisses, de 2019 à
+nos jours. Cette enquête fera l’objet d’une synthèse franco-suisse réalisée avec la Cour des
+comptes de la République et du canton de Genève.
+        Les investigations concernant les cinq communes, objet du présent cahier, ont contribué
+aux observations de l’enquête et porté principalement sur la prévention et la gestion du risque
+d’inondation, la gestion des épisodes de sécheresse relevant avant tout de l’échelon
+intercommunal et du préfet de département. La prise en compte du risque de sécheresse dans
+les plans locaux d’urbanisme est néanmoins évoquée en annexe.
+        L’ampleur et la rapidité des crues telles que celle de novembre 2023, difficile à prévoir,
+font de la prévention des risques d’inondation un enjeu majeur pour les communes contrôlées,
+d’autant plus que celles-ci ont gardé la maîtrise de leur politique d’urbanisme (I). Le pouvoir
+de police des maires leur confère par ailleurs une responsabilité de premier plan dans la
+préparation aux situations de crise, devenues plus récurrentes (II).
+
+
+
+
+5
+    Défini par arrêté du 12 décembre 2012 du préfet de la région Rhône-Alpes, préfet coordonnateur de bassin.
+
+
+
+                                                        11
+    PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                      CHANGEMENT CLIMATIQUE
+
+
+
+1 UNE PRÉVENTION DES RISQUES D’INONDATION À
+  RENFORCER PAR UNE MEILLEURE APPRÉHENSION DES
+  ALÉAS
+
+
+1.1 Des risques mieux pris en compte en matière d’urbanisme, mais à
+    réévaluer
+
+      Les crues de l’Arve sont la principale cause d’inondation dans les communes, mais se
+conjuguent à d’autres facteurs de risque.
+
+
+
+                           Des risques d’inondation aux origines diverses
+Aux débordements de l’Arve s’ajoutent ceux de ses principaux affluents (Borne et Bronze à
+Bonneville, Foron du Chablais genevois à Gaillard) et de cours d’eau secondaires (Veudey,
+Arvenne à Bonneville, Ramboëx à Reignier-Ésery, Eaux-Belles à Étrembières). L’Arve en crue
+peut parfois, en empêchant certains ruisseaux de se jeter dans son lit, provoquer des
+submersions par refoulement, comme au quartier des Eaux-Belles en 2015 et 2023.
+En période de fortes pluies et d’orages, le risque d’inondation est aggravé par la remontée des
+nappes phréatiques superficielles dans les sous-sols, ainsi que par le ruissellement pluvial et la
+saturation des réseaux en milieu urbain.
+
+
+
+
+1.1.1 Des plans de prévention des risques insuffisamment mis à jour, à compléter
+      par d’autres sources d’information
+
+        La gestion des risques d’inondation au niveau communal s’appuie sur le plan de
+prévention des risques d’inondation (PPRi)6, approuvé par le préfet de département pour chaque
+collectivité concernée7. Le PPRi délimite les zones soumises à l’aléa et prévoit des interdictions
+ou des prescriptions pour y réglementer le développement urbain. Une fois approuvé, il
+s’impose comme servitude d’utilité publique au plan local d’urbanisme (PLU), auquel il doit
+être annexé.
+         Le PPRi comprend une carte de l’aléa de référence ou « carte des aléas naturels »,
+élaborée sur la base de la plus forte crue historique ou d’une crue centennale modélisée8. Cette
+carte sectorise le territoire communal en fonction du degré d’aléa résultant de ce scénario (fort,
+moyen, faible ou nul). La combinaison de la carte des aléas et des enjeux présents sur le
+territoire (habitations, établissements recevant du public, infrastructures, etc.) permet d’établir
+
+
+
+6
+  Le PPRi est un plan de prévention des risques naturels (PPRn) centré sur le risque d’inondation.
+7
+  Articles L. 562-1 à L. 562-12 du code de l’environnement.
+8
+  C’est-à-dire d’un évènement dont la probabilité annuelle est d’une chance sur cent.
+
+
+
+                                                       12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+la carte réglementaire, qui détermine les zones à risque où s’appliquent les prescriptions du
+règlement du PPRi.
+        Les PPRi des cinq communes ont été approuvés en 1998 et 2001. Ils n’ont pas été
+actualisés depuis 2011, sauf à Bonneville où la révision du plan, à l’étude depuis plusieurs
+années, est toujours en cours. Or, si les communes de Gaillard et Reignier-Ésery estiment que
+leur PPRi reflète bien le risque de crue tel qu’il s’est manifesté en 2023, deux autres ont été
+inondées dans des secteurs habités pourtant classés en zone d’aléa faible ou nul : le quartier des
+Eaux-Belles à Étrembières, déjà inondé en 2015, et les abords de l’église à Scientrier classés en
+zone non réglementée.
+
+
+            Carte n° 2 : Localisation du quartier des Eaux-Belles sur le PPRi d’Étrembières
+
+
+
+
+Source : Carte réglementaire (juin 2000) et carte des aléas (novembre 2011) du PPRi de la commune.
+
+
+       Dans ces zones construites à partir des années 2000, les PPRi sont ainsi devenus
+inadéquats faute de prescriptions suffisamment contraignantes9.
+
+
+
+
+9
+ Dans le secteur des Eaux-Belles, le PPRi prescrit une surélévation de 50 cm ou une autre technique de mise hors
+d'eau des pièces d'habitation et des infrastructures essentielles (chaudières, ascenseurs, etc.), mais le niveau d’eau
+a atteint plusieurs dizaines de centimètres dans les parties habitées de certaines maisons en 2023.
+
+
+
+                                                         13
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+                 Carte n° 3 : Localisation des abords de l’église sur le PPRi de Scientrier
+
+
+
+
+Source : Carte réglementaire (mai 2000) et carte des aléas (novembre 2011) du PPRi de la commune.
+
+        De surcroît, ces documents n’appréhendent pas de manière exhaustive le
+risque d’inondation. Le PPRi de Scientrier souligne ainsi la difficulté à évaluer le risque
+d’inondation par remontées de nappes, faute d’informations suffisantes sur ce phénomène non
+réductible à la nappe d’accompagnement de l’Arve10. Le projet de PPRn multirisques de
+Bonneville ne prend pas en compte les phénomènes d’origine anthropique tels que le
+ruissellement pluvial urbain.
+        À défaut de révision du PPRi, d’autres documents peuvent compléter utilement
+l’information des communes.
+       Il en va ainsi de la carte de risque du territoire à risque important d’inondation11, mise à
+jour en 2019, qui décline sur le territoire d’Annemasse-Cluses le plan de gestion des risques
+d’inondation du bassin Rhône-Méditerranée12. Bien que limitée au phénomène de débordement
+des cours d’eau13, son appréciation des risques est plus actualisée que celle des PPRi. C’est
+notamment le cas pour les communes d’Étrembières et Scientrier, dont les quartiers inondés en
+2023 apparaissent en zone d’aléa moyen sur la carte. Sans se substituer au PPRi, celle-ci peut
+donc être prise en compte dans la planification urbaine et la préparation à la gestion de crise14.
+
+
+
+
+10
+   La nappe d’accompagnement d’un cours d’eau, ou nappe alluviale, est une nappe d'eau souterraine voisine d'un
+cours d'eau, en liaison hydraulique étroite avec celui-ci.
+11
+   Les cartes de risque, approuvées par le préfet de bassin, sont utilisées pour définir la stratégie locale de gestion
+des risques d’inondation et doivent être révisées tous les six ans. Elles enrichissent également l’information
+délivrée par l’État aux collectivités dans le cadre du « porter à connaissance » en matière d’urbanisme. Elles
+couvrent les zones inondables selon trois scénarios : aléa de faible probabilité (période de retour de 1 000 ans), de
+probabilité moyenne (100 ans et plus), de forte probabilité (10 à 30 ans).
+12
+   En application de la directive européenne n° 2007/60/CE du 23 octobre 2007, dite « directive inondation », le
+plan de gestion des risques d’inondation fixe les objectifs de prévention des inondations au niveau d’un bassin
+hydrographique, et devait être décliné dans une stratégie locale de gestion des risques d'inondation pour chaque
+territoire à risque d’inondation important (articles L. 566-7 et suivants du code de l’environnement). Cette
+obligation d’élaborer une stratégie locale a été supprimée par la loi du 19 mai 2026 visant à soutenir les collectivités
+territoriales dans la prévention et la gestion des inondations.
+13
+   La carte de risque ne prend pas en compte les phénomènes torrentiels, ni les remontées de nappes.
+14
+   Circulaire du 14 août 2013 relative à l’élaboration des plans de gestion des risques d’inondation et à l’utilisation
+des cartes de risques pour les territoires à risque important d’inondation.
+
+
+
+                                                          14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Les études hydrauliques du SM3A peuvent également servir de référence en l’absence
+de mise à jour du PPRi, comme l’ont rappelé à la commune d’Étrembières les personnes
+publiques associées à la deuxième révision de son PLU.
+       Néanmoins, les PPRi demeurent la référence réglementaire en matière de prévention.
+Aussi le schéma d’aménagement et de gestion des eaux du bassin de l’Arve émet-il le souhait
+que l’État procède à leur mise à jour, dès lors qu’ils « s’avèrent inadaptés au regard des
+nouvelles connaissances ». Il préconise également qu’ils « intègrent l’ensemble des risques liés
+à l’eau, y compris les risques liés aux phénomènes de ruissellement »15. Le programme
+d’actions de prévention des inondations de l’Arve pour la période 2020-2026 prévoit bien la
+révision d’une dizaine de PPRi16, mais, parmi les cinq communes de l’échantillon, seule
+Bonneville est concernée.
+       La chambre recommande en conséquence aux autres communes de demander aux
+services de l’État la mise à jour de leur PPRi.
+
+
+ Recommandation n° 1. (communes         d’Étrembières,      Gaillard,     Reignier-Ésery,
+ Scientrier) (performance) : demander aux services de l’État la mise à jour du PPRi de la
+ commune.
+
+
+1.1.2 Une prise en compte croissante du risque d’inondation dans la planification
+      urbaine et la délivrance des autorisations d’urbanisme
+
+
+        1.1.2.1 Une prévention renforcée du risque d’inondations dans les PLU, à
+                approfondir pour les phénomènes autres que les crues
+
+         La prévention du risque d’inondation dans les documents d’urbanisme17 est d’abord
+assurée par la transposition systématique, dans le plan de zonage des PLU, des zones
+réglementées des PPRi. Les zones rouges à risque fort, inconstructibles, sont classées en zone
+naturelle ou agricole et la constructibilité des zones bleues, à risque moyen, est soumise aux
+prescriptions des PPRi (surélévation de 50 cm des pièces d’habitation et des équipements
+essentiels des bâtiments, réalisation de cuvelages étanches, etc.)18. À Reignier-Ésery19 comme
+à Scientrier20, les zones d’urbanisation future sont situées hors des zones réglementées du PPRi
+et à l’écart des cours d’eau. À Gaillard, l’extension des zones urbaines n’est plus autorisée.
+        Dans certains secteurs, l’inadéquation des PPRi a conduit des communes à restreindre
+les possibilités d’urbanisation à l’aune des connaissances récentes. À Étrembières, à la demande
+de l’État et du SM3A, le PLU révisé en 2019 a pris en compte l’étude d’inondabilité réalisée
+
+
+15
+   Plan d’aménagement et de gestion durable du schéma d'aménagement et de gestion des eaux de l’Arve.
+16
+   En sus de Bonneville, les communes concernées sont celles d’Ayze, Marignier, Chamonix, La Rivière Enverse,
+Verchaix, Morillon, Domancy, Passy, Glières-Val-de-borne.
+17
+   Imposée par l’article L. 101-2 du code de l’urbanisme.
+18
+   Des zones intermédiaires, dites « bleues dures », déjà construites, ne permettent que l’aménagement du niveau
+supérieur des habitations existantes pour constituer des pièces de refuge en cas d’inondation.
+19
+   Révision n°3 du PLU approuvée le 3 décembre 2019, trois modifications approuvées en 2022 et 2024.
+20
+   PLU révisé approuvé le 16 mars 2017, modification n°1 approuvée le 20 décembre 2018.
+
+
+
+                                                      15
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+par le syndicat après la crue de 2015, en déclassant en zone agricole des terrains jusqu’alors
+constructibles proches du quartier des Eaux-Belles. Dans le projet de révision n° 2 du PLU
+arrêté en 2025, de nouveaux déclassements de zones à urbaniser en zone naturelle sont prévus
+dans le même secteur, et les personnes publiques associées à la révision ont demandé d’autres
+restrictions, en cours d’arbitrage par la collectivité21. La commune de Gaillard, dans l’attente
+de la révision de son PLU datant de 201022, s’attache à convaincre les porteurs de projets
+d’accepter des contraintes plus fortes que celles du PPRi, afin de tenir compte d’une étude
+préparatoire à la carte du territoire à risque important d’inondation23.
+        D’autres documents stratégiques de rang supérieur sont à prendre en compte dans la
+politique d’urbanisme24. Ils s’imposent aux schémas de cohérence territoriale (SCoT), avec
+lesquels les PLU doivent être rendus compatibles. De manière générale, les PLU examinés
+traduisent fidèlement les objectifs de ces documents en matière de prévention des inondations,
+bien que celui de Gaillard, ancien, mérite un réexamen approfondi à l’aune du nouveau ScoT
+de l’agglomération d’Annemasse-Les Voirons adopté en 2021.
+         L’objectif de maîtrise des surfaces imperméabilisées par l’optimisation de la
+consommation foncière est ainsi partagé par l’ensemble des documents d’urbanisme. Le PLU
+de Scientrier recentre l’urbanisation sur le centre bourg, comme celui de Reignier-Ésery où la
+densification du bâti exploite les « dents creuses » et s’appuie sur des coefficients d’emprise au
+sol. Les premiers rapports sur l’artificialisation des sols, rendus obligatoires par la loi « climat
+et résilience » du 22 août 202125, font état d’un ralentissement du rythme d’urbanisation depuis
+2011 :
+
+                   Tableau n° 2 : Consommation d’espaces agricoles, naturels et forestiers
+
+                                     Consommation       Consommation           Objectif       Part de l’objectif
+                 En hectares
+                                       2011-2021          2021-2023           2021-2031         consommée
+      Bonneville                          38,8               0,37               16,73               2,2 %
+      Scientrier                          7,28                0,6                3,32              18,1 %
+      Reignier-Ésery                      33,9                4,3               15,47              27,8 %
+      Étrembières                         5,11                0,29              2,56*              11,3 %
+      Gaillard                            2,96                ND                 1,48                ND
+
+Source : Communes.
+       Les PLU veillent également à préserver les espaces naturels retardant l’écoulement des
+eaux en cas de crue, par un classement en zone naturelle ou agricole. La commune de Scientrier
+
+21
+   Remise en cause du classement en zone urbaine de secteurs situés en zone bleue du PPRi, inondés en 2015 et
+2023 et où plusieurs habitations ont fait l’objet de diagnostics de vulnérabilité (chemin des Grandes îles et chemin
+des Pralets). Inversement, un classement du quartier des Eaux-Belles en zone urbaine inondable, n’autorisant pas
+de nouvelles constructions, est recommandé à la place du projet de classement en zone naturelle jugé peu cohérent
+avec son caractère déjà urbanisé.
+22
+   Le PLU a été approuvé le 3 mai 2010, sa révision vient d’être relancée.
+23
+   Il s’agit de deux projets commerciaux en cours dans la zone d’activité de la Châtelaine, située en zone de risque
+faible du PPRi, mais que la carte de risque place en zone d’aléa moyen bien qu’elle soit protégée par une digue.
+Une augmentation des remblais est demandée afin de réhausser les accès aux bâtiments de plus d’un mètre par
+rapport au terrain naturel, au lieu de 50 cm dans le PPRi.
+24
+     Schéma directeur d’aménagement et de gestion des eaux du bassin Rhône-Méditerranée, schéma
+d’aménagement et de gestion des eaux du bassin versant de l’Arve, plan et stratégie locale de gestion du risque
+d’inondation.
+25
+   Loi du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses
+effets, modifiant l’article L. 2231-1 du code général des collectivités territoriales.
+
+
+
+                                                        16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+a renforcé la protection de la zone d’expansion des crues, de la forêt riveraine de l’Arve et des
+zones humides, en les identifiant sur le plan de zonage. Le PLU de Reignier-Ésery préserve
+également de toute occupation nouvelle le champ d’expansion des crues du Pont-Neuf et
+améliore le repérage des zones humides. À Bonneville26, une orientation d’aménagement
+programmée vise à « protéger et mettre en valeur la trame verte et bleue de la commune » en
+préservant le fonctionnement des zones humides et le caractère naturel des berges sur une
+largeur minimale de cinq mètres. Enfin à Étrembières, où plusieurs zones d’expansion des crues
+sont identifiées dans le schéma d’aménagement et de gestion des eaux27, le projet de révision
+n° 2 du PLU28 est apprécié favorablement par la commission locale de l’eau29, qui salue « la
+très bonne prise en compte dans le projet de PLU des enjeux des principaux volets du
+[schéma] », tout en émettant quelques recommandations.
+        Toutefois, comme dans les PPRi, le phénomène des remontées de nappes reste mal
+appréhendé dans les documents d’urbanisme. Il est peu documenté quant à son origine, sa
+localisation et son ampleur. C’est pourquoi la commune de Bonneville envisage de mandater la
+régie des eaux intercommunale, ou le SM3A, pour établir un diagnostic et un plan d’action en
+la matière. Par ailleurs, si les PLU s’efforcent de réguler les eaux pluviales et le ruissellement,
+le degré d’avancement des communes dans ce domaine est variable (cf. 1.2.1 infra).
+       La chambre recommande en conséquence aux communes de renforcer la prise en
+compte des risques d’inondation autres que ceux liées aux crues dans leurs plans locaux
+d’urbanisme.
+
+ Recommandation n° 2. (tous) (performance) : Renforcer la prise en compte des risques
+ d’inondation autres que ceux liées aux crues dans les plans locaux d’urbanisme.
+
+
+         1.1.2.2 L’attention portée à la sécurité publique dans l’octroi des autorisations
+                 d’urbanisme
+
+       Face à la pression foncière liée à la croissance démographique, les maires peuvent
+s’appuyer, lors de la délivrance des permis de construire, sur l’article R. 111-2 du code de
+l’urbanisme qui les autorise à refuser un projet ou à lui imposer des prescriptions spéciales, si
+ce projet est de nature à porter atteinte à la sécurité publique.
+        Sur la période contrôlée, seul le maire de Bonneville a été conduit, à six reprises, à
+refuser l’octroi d’autorisations d’urbanisme au titre du risque d’inondation30. Dans l’ensemble
+des communes, les autorisations délivrées en zone inondable ont été assorties des prescriptions
+
+
+
+
+26
+   PLU approuvé le 16 mai 2016.
+27
+   Secteur des Peupliers, du lac de Creuse, des Iles, des Eaux Belles et la confluence du Foron du Chablais Genevois
+avec l’Arve sur l’Arve.
+28
+   Révision n° 1 du PLU approuvée le 14 octobre 2019, projet de révision n° 2 arrêté le 10 mars 2025.
+29
+   La commission n’est pas réglementairement une personne publique associée à l’élaboration des PLU, mais a
+demandé à l’être aux maires et présidents d’EPCI responsables de l’élaboration des documents d’urbanisme.
+30
+   Ces cas concernaient des projets de logement, d’extension de bâtiment industriel, d’abris de jardin ou de garage
+en zone d’aléa fort ou très fort.
+
+
+
+                                                        17
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+prévues au PPRi et n’ont concerné que des zones à risque faible ou modéré, constructibles sous
+condition31.
+        Dans les zones où le risque s’est avéré supérieur à son estimation, une prudence
+particulière s’impose en l’absence de mise à jour des PPRi. À Étrembières pourtant, un permis
+a été accordé en 2019 pour la construction d’une maison dans le secteur du quartier des
+Eaux-Belles, inondé en 2015, sans être accompagné de prescriptions plus contraignantes que
+celles du PPRi32. Or, comme l’a rappelé la jurisprudence, le maire peut, après appréciation
+concrète de la situation, refuser un permis ou le subordonner à d’autres prescriptions que celles
+du plan en cas de risque d’atteinte à la sécurité publique33.
+        Lorsqu’une révision du PPRi a été engagée, le préfet peut par anticipation rendre
+immédiatement opposables certaines dispositions du projet de plan par arrêté34. À Bonneville,
+où la révision du plan est en cours, cette procédure n’a pas été utilisée, mais le préfet a demandé
+au maire d’appliquer le projet de nouvelle carte des aléas dans l’examen des demandes
+d’autorisation d’urbanisme. Cette situation n’est pas toujours comprise des particuliers, dans la
+mesure où le service du Domaine continue à se référer au PPRi en vigueur, seul opposable aux
+tiers, pour évaluer le prix des terrains.. Or le projet de nouvelle carte modifie sensiblement le
+périmètre des zones constructibles pour tenir compte des scénarios de défaillance des digues35,
+influençant à la hausse ou à la baisse, selon le cas, la valeur des terrains susceptibles d’être
+achetés ou vendus par la commune.
+        Rares sont les cas où les maires ont été conduits à exercer leur pouvoir de police de
+l’urbanisme pour faire cesser des infractions aux règles touchant au risque d’inondation. La
+commune d’Étrembières a engagé des procédures contre deux propriétaires, dont l’un a fait
+bâtir un logement sur un terrain inconstructible. À Bonneville, les interventions ont porté sur le
+stockage de déchets inertes et la construction d’abris de jardin en zone inondable.
+
+
+1.2 Une amélioration de la gestion des eaux de pluie et des cours d’eau à
+    poursuivre
+
+
+1.2.1 Une gestion des eaux pluviales qui tend à se renforcer mais reste parfois
+      morcelée
+
+        En cas de fortes pluies, la saturation des réseaux d’eaux pluviales et d’eaux usées36,
+l’obstruction des ouvrages de collecte et les phénomènes de ruissellement peuvent provoquer
+des inondations.
+
+
+31
+   Hors travaux d’infrastructures nécessaires au fonctionnement des services publics et n’aggravant pas les risques,
+comme l’extension de la station d’épuration de Gaillard, autorisée en zone de risque fort.
+32
+   Si le particulier concerné ne s’est pas déclaré comme sinistré auprès de la mairie lors de la crue de 2023, plusieurs
+de ses voisins immédiats l’ont fait, attestant de la réalité du risque dans la zone.
+33
+   Conseil d’État, 15 février 2016, n° 389103.
+34
+   Articles L. 562-2 et R. 562-6 du code de l’environnement.
+35
+    Décret n° 2019-715 du 5 juillet 2019 relatif aux plans de prévention des risques concernant les « aléas
+débordement de cours d'eau et submersion marine ».
+36
+   En particulier lorsque les réseaux d’eaux usées sont encore unitaires en tout ou partie, c’est-à-dire non séparés
+des réseaux d’eau pluviale, ce qui accélère l’arrivée à saturation des réseaux.
+
+
+
+                                                          18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Dans les zones urbanisées, la prévention de ce risque relève du service public de gestion
+des eaux pluviales urbaines, dévolu aux communes ou à leurs groupements, qui comprend la
+collecte, le transport, le stockage et le traitement des eaux pluviales37. Un zonage pluvial doit
+être établi après enquête publique pour déterminer les zones où l’infiltration et la maîtrise de
+l’écoulement des eaux sont privilégiées, et celles à équiper d’installations de collecte et de
+traitement38. Ce document obligatoire, annexé au plan local d’urbanisme, peut être accompagné
+d’un schéma directeur de gestion des eaux pluviales programmant les investissements
+nécessaires.
+        En milieu rural, la maîtrise des eaux pluviales et du ruissellement se situe à la frontière
+de plusieurs compétences. Facultative et non incluse dans la GEMAPI, bien qu’elle contribue
+à la prévention des inondations39, cette mission n’est donc pas exercée en tant que telle par le
+SM3A. En pratique, en dehors des surfaces bâties des zones urbaines, elle revient aux
+collectivités gestionnaires de la voirie, chargées de l’entretien des fossés et des réseaux
+attenants.
+        Les communes examinées sont diversement avancées dans la gestion des eaux pluviales
+et du ruissellement. Dans la majorité d’entre elles, le PLU prescrit l’infiltration à la parcelle ou
+des dispositifs de rétention en cas d’impossibilité, mais les annexes relatives aux eaux pluviales
+sont de portée variable : zonage pluvial et schéma directeur à Étrembières, zonage pluvial à
+Bonneville, simple notice de gestion des eaux pluviales à Reignier-Ésery. À Gaillard, la
+révision du PLU pourrait être l’occasion de renforcer les prescriptions de gestion de l’eau « à
+la source », que préconise le SCoT de l’agglomération40. Enfin, le PLU de Scientrier énonce le
+principe d’infiltration des eaux pluviales à la parcelle mais, faute de document de planification,
+son impact sur le risque de ruissellement reste « incertain »41.
+       La maîtrise des eaux pluviales requiert, par ailleurs, une échelle de gestion permettant
+une vision d’ensemble du fonctionnement hydraulique d’un territoire. Le schéma
+d’aménagement et de gestion des eaux de l’Arve relève, à cet égard, que « la grande majorité
+du périmètre propose au mieux une vision parcellaire de la problématique des eaux pluviales,
+au pire n’est pas encore sorti du modèle du « tout-tuyau » appliqué à l’échelle du périmètre
+communal ».
+       Au sein de l’échantillon étudié, seules les communes de Gaillard et d’Étrembières sont
+couvertes par un zonage et un schéma directeur de gestion des eaux pluviales de niveau
+intercommunal, la communauté d’agglomération étant compétente en la matière42.
+       À Bonneville, la commune a conservé sa compétence mais un schéma directeur est en
+cours d’élaboration, conjointement avec ceux des autres communes membres, dans le cadre
+
+
+37
+   Article L. 2226-1 du CGCT.
+38
+   Article L. 2224-10 du CGCT.
+39
+   Elle figure au 4° du I. de l'article L. 211-7 du code de l'environnement, qui énumère les missions de gestion du
+grand cycle de l’eau. La GEMAPI recouvre les missions définies aux 1°, 2°, 5° et 8° du I.
+40
+   Dans l’orientation d’aménagement et de programmation « climat énergie ». Le PLU actuel se contente d’imposer
+la limitation des rejets au réseau d’eaux pluviales, les modalités concrètes de gestion de l’eau étant détaillées dans
+le règlement d’assainissement intercommunal.
+41
+   Rapport de présentation du PLU : « l’impact du PLU sur les risques est globalement maîtrisé mais reste incertain
+concernant les risques de ruissellement. C’est pourquoi, il conviendra de ne pas accroître l’aléa
+inondation/ruissellement/pollutions des eaux par des aménagements urbains inadaptés. ».
+42
+   Devenue compétente avant l’obligation prévue au 1er janvier 2020 pour les communautés d’agglomération
+(article L. 5216-5 du CGCT issu de la loi n° 2018-702 du 3 août 2018 relative à la mise en œuvre du transfert des
+compétences eau et assainissement aux communautés de communes).
+
+
+
+                                                         19
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+d’un groupement de commandes coordonné par la communauté de communes
+Faucigny-Glières 43. La régie des eaux intercommunale assure la maîtrise d’ouvrage du projet
+pour en garantir la cohérence globale et l’articulation avec sa gestion de l’assainissement44.
+Les eaux de ruissellement sont incluses afin d’établir une cartographie complète des flux dans
+le schéma, dont la réalisation est prévue pour décembre 2027.
+        Dans la communauté de communes Arve et Salève, à l’inverse, l’exercice de la
+compétence de gestion des eaux pluviales reste morcelé à l’échelon communal, le bureau de
+l’EPCI n’ayant pas retenu la proposition d’un schéma communautaire. La commune de
+Reignier-Ésery poursuit donc son projet de zonage pluvial et de schéma directeur, bien
+avancé45. Scientrier envisage aussi d’établir ses propres documents pour répondre à l’obligation
+réglementaire et mieux outiller sa politique d’urbanisme46. Une réflexion élargie à l’échelle
+intercommunale serait pourtant particulièrement pertinente pour ces deux communes, que le
+relief place en fond de vallée.
+        La chambre les invite donc à relancer la proposition d’un schéma porté par l’EPCI, afin
+d’harmoniser les politiques de gestion des eaux pluviales et d’assurer la prise en compte des
+effets du ruissellement.
+
+
+1.2.2 Une articulation complexe des responsabilités pour l’entretien des cours d’eau
+
+        L’eau pluviale qui ne s’infiltre pas et n’est pas stockée vient alimenter les cours d’eau,
+dont l’entretien est indispensable pour éviter les inondations.
+        Si l’entretien de l’Arve et de ses principaux affluents est assuré par le SM3A, celui des
+cours d'eau non domaniaux incombe aux propriétaires riverains, conformément à l'article
+L. 215-14 du code de l'environnement. Il consiste à favoriser l’écoulement naturel des eaux par
+l’enlèvement des embâcles, l’élagage ou le recépage de la végétation des rives. L’autorité
+compétente en matière de GEMAPI peut intervenir sur ces ruisseaux pour des opérations
+d’entretien présentant un caractère d’intérêt général47 ou d’urgence48, ou en cas de carence des
+propriétaires riverains après mise en demeure, et à leur charge49. Le SM3A a ainsi établi
+plusieurs plans de gestion de l’Arve aval et de ses affluents dans le cadre de déclarations
+d’intérêt général.
+
+
+
+
+43
+   Le PLU de la commune envisageait une gestion des eaux pluviales sur le périmètre plus large du SCoT, mais
+cette ambition a été abandonnée pour permettre une adoption plus rapide du schéma.
+44
+   La régie des eaux intervient par ailleurs à la demande de la commune, par convention, sur les ouvrages d’eaux
+pluviales.
+45
+   La gestion des eaux pluviales a représenté une dépense d’environ 147 000 € sur la période contrôlée
+(fonctionnement et investissement), selon les données communiquées par la commune.
+46
+   Une subvention de 100 000 € a été sollicitée à cette fin auprès de l’agence de l’eau.
+47
+   Les opérations groupées d'entretien régulier d'un cours d'eau inscrites dans un plan de gestion peuvent être
+autorisées dans le cadre de la procédure de déclaration d’intérêt général (DIG) prévue à l’article L. 151-36 du code
+rural et de la pêche maritime.
+48
+   Article L. 215-15 du code de l'environnement.
+49
+   Article L. 215-16 du code de l'environnement.
+
+
+
+                                                        20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Les maires sont par ailleurs habilités, sous l'autorité du préfet, à prendre toutes les
+mesures nécessaires pour la police des cours d'eau50. Ils peuvent également intervenir au titre
+de leur pouvoir de police générale pour prévenir les inondations (cf. infra).
+        La carence des propriétaires riverains est une difficulté rencontrée par la plupart des
+communes. À Étrembières, où le débordement des Eaux-Belles a inondé le quartier adjacent en
+2023, l’entretien du ruisseau revêt une importance particulière. Le SM3A, en complément des
+travaux qu’il effectue dans le cadre de son plan de gestion, adresse régulièrement des courriers
+aux propriétaires privés pour leur rappeler leur responsabilité. Le maire de Reignier-Ésery, de
+concert avec le syndicat, fait de même pour les propriétaires riverains d’un ruisseau à risque
+particulier de débordement. Aucun maire n’a cependant recouru à son pouvoir de police pour
+contraindre des particuliers à agir, ou mettre à leur charge des travaux effectués à leur place. La
+chambre les invite à faire pleinement usage de leur pouvoir pour assurer le respect de leurs
+obligations par les propriétaires.
+       À Bonneville, traversée par de nombreux cours d’eaux et ruissellements provenant de
+la montagne, un travail d’inventaire précis a été réalisé pour établir les charges d’entretien
+respectives du SM3A, de l’EPCI et de la commune. Quelques incertitudes subsistent
+néanmoins, notamment dans des zones d’activités, où la distinction entre cours d’eau
+permanents - relevant de la GEMAPI, donc du SM3A ou de l’EPCI – et ruissellements d’eaux
+pluviales n’est pas toujours claire.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        La prise en considération du risque d’inondation est croissante dans la politique
+d’urbanisme des cinq communes, bien que la connaissance de certains facteurs de risque
+comme les remontées de nappes reste à approfondir. Les connaissances issues des évènements
+récents et les études hydrauliques permettent de suppléer, dans certains cas, à l’inadéquation
+des plans de prévention des risques d’inondation, dont les communes devraient néanmoins
+demander la mise à jour à l’État. Sur la période contrôlée, la délivrance par les maires des
+autorisations d’urbanisme a, dans l’ensemble, observé la prudence requise face aux dangers
+liés à l’eau. Les objectifs imposés aux PLU par les normes de rang supérieur - réduction de
+l’imperméabilisation des sols, préservation des espaces naturels de divagation des cours d’eau
+– concourent également à la prévention du risque.
+        Il en va de même de la gestion des eaux pluviales, dont la planification au niveau supra-
+communal gagnerait à être généralisée pour réguler les phénomènes de ruissellement à une
+échelle pertinente. L’entretien des cours d’eau, également indispensable pour maîtriser le
+risque d’inondation, tend à reposer de manière croissante sur les autorités chargées de la
+GEMAPI, l’implication des propriétaires riverains étant aléatoire et l’usage du pouvoir de
+police des maires limité en la matière.
+
+
+
+
+50
+     Article L. 215-12 du code de l'environnement.
+
+
+
+                                                     21
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+2 UNE PRÉPARATION AUX SITUATIONS DE CRISE EN
+  PROGRÈS MAIS À INTENSIFIER
+
+        La compétence dévolue au SM3A en matière de GEMAPI ne remet pas en cause le
+pouvoir de police attribué aux maires pour prévenir les inondations et les ruptures de digues51.
+Une carence dans l’exercice de ce pouvoir engage la responsabilité administrative de la
+commune52, voire la responsabilité pénale du maire lui-même53. La prévention passe aussi par
+l’information de la population sur les risques majeurs, qui incombe également à l’exécutif
+communal.
+
+
+
+2.1 Une information des habitants sur les risques majeurs à renforcer
+
+
+2.1.1 Une organisation de la sécurité civile inégale
+
+        La loi a renforcé la gouvernance communale de la sécurité civile en prévoyant, à défaut
+d’élu chargé de ces questions, la désignation par le maire d’un « correspondant incendie et
+secours » au sein du conseil municipal avant novembre 202254. Ce correspondant participe
+notamment à l’information de la population sur les risques majeurs et les mesures de
+sauvegarde, et doit rendre compte périodiquement de ses actions au conseil municipal. Les cinq
+communes ont bien désigné un correspondant, mais le rôle de ces élus pourrait être rendu plus
+visible, leurs comptes rendus s’étant limités jusqu’à présent à la présentation obligatoire du plan
+communal de sauvegarde au conseil.
+        Au sein des services municipaux, l’organisation de la sécurité civile est le plus souvent
+rattachée à la direction générale, secondée par un ou plusieurs services55. À Étrembières
+toutefois, elle repose trop exclusivement sur la police municipale, directement placée sous
+l’autorité du maire, sans communication suffisante avec la direction des services qui ne
+disposait pas elle-même, à l’ouverture du contrôle, du plan communal de sauvegarde.
+       La chambre recommande donc à la commune d’Étrembières de mettre en place une
+organisation de la sécurité civile plus transversale, associant la direction des services.
+
+
+
+
+51
+   Article L. 2212-2, 5° du CGCT.
+52
+   Par exemple, pour carence dans la prévention d’une rupture de digue, même si la commune n’en est pas
+propriétaire (CE, 14 mai 2008, Commune de Pertuis), ou insuffisance des mesures d’urgence prises au cours d’une
+d’inondation (CE, 31 mars 1965, Cts Peydessus c/ Commune de Loudenvielle).
+53
+   En cas de violation manifestement délibérée d'une obligation particulière de prudence ou de sécurité, ou de faute
+caractérisée exposant autrui à un risque d'une particulière gravité (article 121-3 du code pénal). En matière
+d'inondation, voir TGI des Sables d’Olonne, 12 décembre 2014, n° 877/2014.
+54
+   Loi n° 2021-1520 du 25 novembre 2021 visant à consolider notre modèle de sécurité civile et valoriser le
+volontariat des sapeurs-pompiers et les sapeurs-pompiers professionnels (dite loi « Matras ») et décret
+n° 2022-1091 du 29 juillet 2022 relatif aux modalités de création et d'exercice de la fonction de conseiller
+municipal correspondant incendie et secours (article D. 731-14 du code de la sécurité intérieure).
+55
+    Services techniques, police municipale, chargée de mission sur la transition écologique ou le système
+d’information géographique.
+
+
+
+                                                        22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ Recommandation n° 3. (commune d’Étrembières) (performance) : Mettre en place une
+ organisation de la sécurité civile associant la direction des services.
+
+
+2.1.2 Des documents d'information communaux sur les risques majeurs à jour mais
+      une sensibilisation aux risques trop épisodique
+
+        Lorsqu’une commune est exposée à un risque majeur, le maire est tenu de communiquer
+à la population, par tous moyens, un document d'information communal sur les risques majeurs
+(DICRIM)56. Le DICRIM doit reprendre les informations du document départemental des
+risques majeurs établi par le préfet, qui récapitule pour chaque commune les risques naturels et
+technologiques présents sur son territoire57. Il doit aussi décrire les mesures de prévention ainsi
+que les modalités d'alerte et d'organisation des secours.
+       Les DICRIM des cinq communes sont clairs et didactiques, bien que deux informations
+prévues par les textes y manquent dans la majorité des cas : la liste et le lieu d’implantation des
+repères de crue58 et les modalités d’indemnisation des catastrophes naturelles. Le DICRIM de
+Gaillard est très succinct sur la nature des risques, leur localisation et les mesures de sauvegarde,
+la commune ayant fait le choix d’un format réduit à deux pages pour en favoriser la lecture. A
+Reignier-Ésery et à Scientrier, le DICRIM propose aux habitants un modèle de plan individuel
+de mise en sûreté pour organiser les mesures de sauvegarde à leur domicile.
+        Mis à jour entre 2022 et 2024, les DICRIM ont été diffusés par de multiples canaux
+(bulletin municipal, sites internet des communes, réseaux sociaux, mise à disposition dans les
+mairies). Mais leurs précédentes versions étaient anciennes59, de même que les actions de
+communication sur les risques majeurs et les mesures de sauvegarde, alors que le maire est tenu
+d’organiser de telles actions au moins tous les deux ans dans les communes couvertes par un
+PPRi. Le DICRIM doit en outre être révisé en tant que de besoin et au moins tous les cinq ans60.
+Ces actions peuvent être financées par le fonds de prévention des risques naturels majeurs, dit
+« fonds Barnier »61, mais les communes de l’échantillon n’y ont pas fait appel.
+      La chambre recommande donc aux communes d’informer la population sur les risques
+majeurs et de mettre à jour le DICRIM selon la fréquence prévue par la réglementation.
+
+
+ Recommandation n° 4. (tous) (régularité) : Informer la population sur les risques
+ majeurs et mettre à jour le DICRIM au rythme prévu par l'article R. 125-13 du code de
+ l'environnement.
+
+
+
+
+56
+   Articles L. 125-2 et R. 125-13 du code de l’environnement.
+57
+   Dossier approuvé par arrêté du préfet de la Haute-Savoie du 31 janvier 2023.
+58
+   Article R. 563-15 du code de la sécurité intérieure.
+59
+   De 2008 à 2010 à Scientrier, Gaillard et Reignier-Ésery. Bonneville n’avait pas de DICRIM avant 2022.
+60
+   Article R. 125-13 du code de l'environnement.
+61
+   Article L. 561-3-IV du code de l’environnement.
+
+
+
+                                                     23
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+2.2 Des dispositifs de gestion de crise en place mais trop peu testés
+
+
+2.2.1 Des plans communaux de sauvegarde récemment mis à jour, à actualiser plus
+      régulièrement
+
+         En cas de catastrophe naturelle, le maire autorité de police, assure les fonctions de
+directeur des opérations de secours (DOS) avec l’assistance d’un sapeur-pompier commandant
+les opérations de secours (COS)62. Si les conséquences de l’évènement dépassent les limites ou
+les capacités d'une commune, ou si le plan Orsec est déclenché, cette fonction est assurée par
+le préfet, le maire demeurant alors responsable des mesures de soutien à la population.
+L’organisation de cette gestion de crise est l’objet du plan communal de sauvegarde (PCS),
+dont l’élaboration est obligatoire pour les communes dotées d'un PPRi ou comprises dans un
+territoire à risque important d'inondation63, et depuis 2022 pour l’ensemble des communes de
+Haute-Savoie du fait du risque sismique.
+        Chaque commune de l’échantillon dispose aujourd’hui d’un PCS, ce qui n’était pas
+toujours le cas lors de la crue de novembre 2023. Certains PCS, anciens et en cours de réécriture
+(Scientrier, Reignier-Ésery) ou trop peu connus des élus et des services (Étrembières), n’ont
+pas eu de réelle utilité pendant la crise. Celle-ci a donc servi de déclencheur ou d’accélérateur
+de la révision des PCS dans certaines collectivités.
+        La refonte des plans s’est appuyée, le plus souvent, sur des ressources expertes :
+consultants spécialisés (Gaillard, Reigner-Ésery), prestataire partenaire de l’assureur de la
+collectivité (Scientrier)64 ou agent qualifié en gestion des risques (Bonneville). La rédaction du
+PCS a résulté d’un travail interne à la commune, n’associant pas ou peu, sauf à Bonneville, de
+partenaires extérieurs (SDIS, intercommunalité, SM3A, associations agréées de sécurité civile,
+etc.). À Étrembières le PCS, qui date de 2020, a été réalisé de manière isolée par un ancien
+agent de la police municipale, ce qui a desservi son appropriation par les responsables de la
+collectivité. Son évaluation quinquennale65 doit être programmée et menée dans une démarche
+plus collective.
+        Les plans sont, pour la plupart, complets et de qualité. Les éléments essentiels à la
+gestion de crise y figurent : organigramme de crise distinguant le rôle du maire et celui du
+responsable des actions communales (RAC)66, organisation du poste de commandement
+communal (PCC) et de ses cellules spécialisées67, schéma et moyens d’alerte, annuaires
+opérationnels, fiches de mission, inventaire des ressources. Celui de Gaillard est
+particulièrement bien conçu, avec des mallettes opérationnelles pour chaque cellule du
+PCC contenant les outils utiles à l’exercice de ses missions propres (mémento opérationnel,
+cartes, moyens d’identification et de balisage). De telles mallettes ou classeurs par cellule
+
+
+62
+   Article L. 742-1 du code de la sécurité intérieure.
+63
+   Article L. 731-3 du code de la sécurité intérieure.
+64
+   Le coût des prestations est resté modeste (entre 6 000 et 8 000 €). A Scientrier, aucun coût n’a été facturé par le
+prestataire.
+65
+   Article R. 731-8 du code de la sécurité intérieure.
+66
+   Le RAC assiste le maire en coordonnant les actions au sein du PCC et en assurant le suivi des opérations de
+terrain.
+67
+   Quatre cellules au moins sont généralement prévues : commandement, logistique et technique, accueil et
+hébergement, communication.
+
+
+
+                                                         24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+mériteraient d’être expérimentés dans les autres communes, où le PCS, parfois copieux, peut
+être lourd à assimiler dans son ensemble et à déployer en situation de crise. Certains détails
+pratiques, comme le plan du PCC et son équipement matériel, ou les codes d’accès des outils
+de communication, ne sont pas toujours prévus et devraient l’être. D’autres figurent parfois à
+tort dans le PSC68.
+
+
+2.2.2 Des moyens d’alerte variés, une vigilance à mieux organiser
+
+        Une diffusion rapide et adaptée de l’alerte est essentielle en cas de crise. La majorité des
+communes s’appuie sur le dispositif FR-Alert, déployé par l’État à l’échelle nationale en 2022
+et gratuit pour les collectivités. Les maires peuvent en solliciter le déclenchement auprès du
+préfet pour diffuser des messages à l’ensemble des détenteurs d’un téléphone mobile présents
+dans la commune. A Reignier-Ésery et Gaillard, ses modalités concrètes d’activation devraient
+être insérées dans le PCS, la préfecture les ayant communiquées aux communes. Les communes
+d’Étrembières et Scientrier, qui ne connaissaient pas l’existence de FR-Alert, gagneraient à en
+envisager l’utilisation. Étrembières recourt à un outil de télé-alerte privé, délivrant des messages
+par automate d’appel aux habitants figurant sur l’annuaire des particuliers, ou ayant
+communiqué à la mairie leurs coordonnées69. Mis en place après l’inondation de 2015, ce
+système modulable sur le territoire communal a permis d’informer la population des quartiers
+concernés au plus fort de la crue de 2023.
+        L’alerte est par ailleurs diffusée, dans l’ensemble des communes, sur leur site internet,
+les réseaux sociaux, les panneaux d’affichage numérique et d’autres moyens parfois (véhicule
+équipé de haut-parleur, radios locales). Le porte-à porte est également pratiqué. Seul le PCS de
+Bonneville prévoit le recours aux sirènes du réseau national d’alerte, dont l’efficacité a toutefois
+été contestée au niveau national70.
+        Un lien permanent avec le dispositif de sécurité civile de la préfecture est également
+indispensable en situation de crise. Les PCS prévoient bien l’information de la préfecture lors
+du déclenchement du plan et la possibilité pour le préfet de prendre la direction des opérations
+de secours. En revanche, l’articulation avec le volet « inondations » du plan Orsec devrait être
+développée71, comme le rôle d’appui du service interministériel de défense et de protection
+civiles (SIDPC) et du centre opérationnel départemental (COD)72. L’expérience de 2023 a
+montré que le réflexe d’information du préfet et de liaison avec le dispositif départemental de
+gestion de crise n’était pas toujours acquis dans les communes (cf. infra).
+     La réactivité face un évènement exceptionnel impose de mobiliser rapidement les
+membres de l’organisation de crise. Cette exigence peut poser difficulté, hors heures ouvrables,
+
+
+68
+   Par exemple, le PSC de Scientrier, rédigé sur la base d’une trame type issu d’un outil numérique de gestion des
+risques, mentionne le rôle de la réserve communale de sécurité civile, qui n’existe pas, ou le secours du PCC par
+un groupe électrogène dont la commune ne dispose pas.
+69
+   L’automate appelle également les personnes inscrites sur le registre communal des personnes vulnérables (âgées
+ou en situation de handicap) prévu par l’article L. 121-6-1 du code de l’action sociale et des familles. Le coût de
+l’outil de télé-alerte est de 1 € par an par habitant, auquel s’ajoutent 10,20 € par message.
+70
+   Car insuffisamment audible et compris de la population. Voir Cour des comptes, Les systèmes d'alerte et de
+communication à la population en situation de crise, Observations définitives, septembre 2025.
+71
+   Les mesures du plan Orsec intéressant les communes ne figurent pas expressément dans les PSC.
+72
+   Le COD, animé par le SIDPC, est l’outil de gestion crise mobilisé par le préfet lorsque celui-ci prend la direction
+des opérations de secours, mais est également actif en posture de veille, d’alerte et d’appui.
+
+
+
+                                                         25
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+en l’absence d’astreinte73. Les communes de Bonneville et Gaillard ont institué un tel dispositif,
+impliquant les élus et les services techniques. A Étrembières, l’astreinte ne repose que sur le
+maire, et en période hivernale sur les services techniques pour le déneigement des routes
+communales. Reignier-Ésery et Scientrier ne disposent pas d’astreinte. La rapidité de réaction
+en cas de sinistre dépend alors de l’efficacité du rappel des personnes figurant sur l’annuaire de
+crise.
+       Les annuaires opérationnels ont été mis à jour à l’occasion de la refonte des plans
+communaux de sauvegarde, mais celui d’Étrembières doit être actualisé. Certains devraient être
+complétés avec les numéros d’astreinte du SIDPC (Gaillard, Scientrier) et des entreprises
+gestionnaires de réseaux (Scientrier). Une vérification annuelle est à prévoir dans tous les cas.
+        En cas de fortes précipitations, les communes assurent une veille météorologique et
+hydrologique sur les sites officiels (Météo France, Vigicrues)74 et sur le terrain, à l’aide des
+repères de crue. L’alerte officielle incombe à l’État, chargé d’assurer la surveillance des crues75
+au travers du service de prévision des crues Alpes du Nord en Haute-Savoie. Deux bulletins de
+vigilance sont diffusés quotidiennement par le réseau Vigicrues, échelonnés sur quatre niveaux
+d’alerte (vert, jaune, orange, rouge)76. Au niveau de vigilance orange, le préfet informe
+directement les maires des communes concernées via le système d’alerte automatisée GALA.
+         Une fois alertées, les collectivités disposent de quelques heures pour renforcer leur
+surveillance, compte tenu du délai de propagation des crues de l’Arve en zone de plaine. À cet
+égard, le PCS de Bonneville et dans une moindre mesure, celui de Gaillard, prévoient une
+gradation de la conduite à tenir en fonction des débits ou des hauteurs d’eau mesurées aux
+repères et des impacts potentiels de la crue. De telles procédures, en dépit des incertitudes
+inhérentes à la complexité des phénomènes hydrologiques, mériteraient d’être généralisées pour
+faciliter la prise de mesures de sauvegarde en temps utile. À Étrembières, le PCS se contente
+de mentionner l’existence du risque d’inondation, sans décrire les zones soumises à l’aléa, les
+repères de référence ni les mesures à prendre. La chambre invite la commune à le compléter
+pour lui donner un caractère plus opérationnel.
+
+
+2.2.3 L’organisation de la résilience du poste de commandement communal
+
+       La plupart des plans communaux de sauvegarde contiennent des mesures destinées à
+préserver la cellule de gestion de crise et à maintenir ses communications avec l’extérieur.
+        À Scientrier par exemple, une procédure mise en place à la suite de l’exercice de gestion
+de crise permet désormais d’activer le standard communal 24 heures sur 24. Pour éviter son
+encombrement, le PCS de Reignier-Ésery prévoit la mise en place d’une cellule d’information
+
+
+73
+   La commune d’Étrembières l’a expérimenté lors de la crue de mai 2015, le directeur général des services n’ayant
+pu réunir la cellule de crise qu’après une heure et demi d’appels téléphoniques en pleine nuit.
+74
+   Les communes de Bonneville, Gaillard et d’Étrembières sont également abonnées au service « Vigicrues Flash »
+proposé par le ministère chargé de l’environnement, qui avertit les autorités locales en cas de risque de crue
+soudaine de petits cours d'eau sensibles aux précipitations et non couverts par la vigilance réglementaire. Toutes
+les communes peuvent aussi s’appuyer sur le service APIC (avertissement pluies intenses à l’échelle des
+communes), qui les avertit lorsque les précipitations revêtent un caractère exceptionnel.
+75
+   Articles L. 564-1 et R. 564-1 du code de l’environnement.
+76
+   En période de crue, les niveaux de vigilance sont accompagnés de prévisions de hauteurs et de débits à plusieurs
+stations de surveillance des cours d’eau, avec une anticipation de 6 à 12 heures.
+
+
+
+                                                       26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+de la population dotée d’un numéro d’appel spécifique, afin de renseigner les habitants sur
+l’évènement en cours.
+        Pour garantir la continuité de fonctionnement du poste de commandement communal,
+un poste de repli est presque toujours prévu dans un bâtiment autre que la mairie. Une
+faiblesse demeure néanmoins en cas de coupure électrique générale : les communes ne
+disposent généralement pas de groupes électrogènes, et le recours aux moyens disponibles dans
+les structures environnantes77 n’est pas organisé.
+        La robustesse des moyens de communication est également essentielle. Le retour
+d’expérience de l’exercice réalisé à Scientrier souligne ainsi l’importance, dans cette commune
+où le réseau téléphonique est facilement saturé et où le PCS s’appuie sur un outil numérique,
+de disposer d’un amplificateur de réseau, de talkies-walkies et de moyens de fonctionnement
+en mode dégradé (supports papier). Si les autres communes disposent de moyens radio, leur
+usage en cas de crise est peu détaillé et leur portée demeure limitée78. La continuité des
+communications en situation extrême demeure néanmoins une question complexe à l’échelon
+communal.
+        Une seule commune, Étrembières, dispose d’un plan de continuité d’activité (PCA)79
+des services communaux. Ce plan, établi dans le cadre de la pandémie de Covid 19, est
+essentiellement centré sur la gestion de la crise sanitaires. Aucune commune ne dispose
+d’informations sur l’existence de PCA dans les entreprises de son territoire.
+
+
+2.2.4 Des formations à la gestion de crise et des exercices trop rares
+
+        Pour être pleinement effectif, le plan communal de sauvegarde doit être connu des élus
+et agents appelés à le mettre en œuvre, et faire l’objet d’exercices. Or, si l’obligation de
+présentation du plan au conseil municipal après son adoption a été respectée, sauf à
+Reignier-Ésery, l’information régulière et la formation des acteurs concernés sont restées
+insuffisantes dans la majorité des communes80.
+        Elles ont le plus souvent eu lieu en prévision ou à l’occasion des exercices organisés
+après la refonte des PCS. La commune de Bonneville se distingue par son effort particulier en
+la matière, avec, entre autres, deux exercices de terrain sur un scénario d’inondation réalisés en
+2020 et en 2023 avant la crue. Le SM3A et l’Institut des risques majeurs de Grenoble (IRMa)
+organisateurs de ces simulations, y ont participé, ainsi que d’autres acteurs (préfecture, SDIS,
+gendarmerie, associations de sécurité civile). Dans les autres collectivités, un seul exercice a
+été organisé. Scientrier s’est entraîné comme à Bonneville avec le SM3A et l’IRMa en 2024.
+Ailleurs, les thèmes ont varié : tuerie de masse à Reignier-Ésery en 2024, sous la direction de
+la préfecture, séisme à Gaillard en 2025, accident nucléaire à Étrembières en 2022. Ce dernier
+exercice, en associant les parents d’élèves du groupe scolaire, a permis d’impliquer la
+
+
+77
+   Comme la régie de gaz et d’électricité à Bonneville.
+78
+   La commune de Gaillard a indiqué la possibilité de recourir aux téléphones satellitaires des associations agréées
+de sécurité civile, mais ces équipements coûteux sont rares.
+79
+   Le plan de continuité d’activité, facultatif, désigne l’ensemble des dispositions prises pour « garantir à une
+organisation la reprise et la continuité de ses activités à la suite d’un sinistre ou d’un événement perturbant
+gravement son fonctionnement normal » (Secrétariat général de la défense et de la sécurité nationale, Guide pour
+réaliser un plan de continuité d’activité, 2013).
+80
+   Articles R. 731-3 et R. 731-8 du code de la sécurité intérieure.
+
+
+
+                                                        27
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+population comme le préconise la réglementation81, ce qui n’a pas été le cas dans les autres
+communes. Une telle participation peut être facilitée dans le cadre scolaire, au titre du PCS
+comme des plans particuliers de mise en sûreté des écoles.
+        Les retours d’expérience des exercices organisés à Bonneville, Reignier-Ésery et
+Scientrier confirment la robustesse des PCS, la bonne implication des collectivités et l’utilité
+de l’expérience pour les participants. Les suggestions d’amélioration portent principalement sur
+l’organisation matérielle du PCC, la mise à jour des annuaires, la résilience des moyens de
+transmission et l’importance d’un entraînement régulier, si possible annuel. Des entraînements
+« sur table », sans déploiement de l’ensemble du PCS, devraient ainsi être prévus à intervalles
+rapprochés afin de tester certaines dispositions du plan, en complément des exercices de
+terrain. Ce type de mise en situation a été expérimenté à Bonneville en 2019 et en 2022.
+       La chambre recommande donc aux communes d’organiser des exercices réguliers de
+leur PCS, et de procéder à son évaluation au moins tous les cinq ans comme le prévoit la
+réglementation.
+
+ Recommandation n° 5. (communes           d’Étrembières,    Gaillard,    Reignier-Ésery,
+ Scientrier) (performance) : Organiser plus régulièrement des exercices du PCS, ainsi que
+ son évaluation au moins tous les cinq ans.
+
+
+2.2.5 Une organisation de l’appui aux communes en cas de crise à conforter
+
+        L’ampleur des phénomènes d’inondation peut dépasser les capacités communales de
+gestion de crise, dans le cours de l’évènement ou dans la phase de retour à la normale, lorsque
+les habitants font face aux dégâts occasionnés par la crue.
+        Le renfort de bénévoles peut alors constituer un appui non négligeable. Les cinq
+communes n’ont pas constitué de réserve communale de sécurité civile82 et ne l’envisagent pas,
+jugeant difficile le maintien dans la durée d’un vivier de bénévoles formés. Elles préfèrent
+s’appuyer sur le tissu associatif existant et sur les associations agréées de sécurité civile, dont
+le réseau est important en Haute-Savoie. Les communes de Bonneville et de Reignier-Ésery ont
+ainsi conclu des conventions avec la Croix-Rouge française, la Protection civile et l’association
+départementale des sociétés de secours en montagne (ADSSM 74). En sus de leurs propres
+bénévoles, ces associations peuvent encadrer ceux des communes, comme le prévoient les PCS.
+        À Étrembières et Gaillard, les liens existant avec les associations agréées mériteraient
+d’être formalisés pour préciser les moyens susceptibles d’être mis à disposition en situation
+d’urgence, ainsi que les modalités de remboursement des frais engagés. Scientrier, dont le PCS
+n’organise pas concrètement la participation des bénévoles, gagnerait également à établir de
+telles conventions.
+
+
+81
+   Article R. 125-13 du code de l’environnement et instruction du 3 février 2025 relative à la politique nationale et
+aux orientations ministérielles relatives aux exercices territoriaux de gestion de crise pour l’année 2025.
+82
+   Constituées de citoyens volontaires et bénévoles et placées sous l’autorité du maire, les réserves communales
+de sécurité civile, facultatives, « ont pour objet d’appuyer les services concourant à la sécurité civile en cas
+d'événements excédant leurs moyens habituels ou dans des situations particulières. À cet effet, elles participent au
+soutien et à l'assistance des populations, à l'appui logistique et au rétablissement des activités » (article L. 724-1
+du code de la sécurité intérieure).
+
+
+
+                                                         28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Aucune des communes de l’échantillon n’est aujourd’hui couverte par un plan
+intercommunal de sauvegarde (PICS), organisant la solidarité intercommunale en cas de crise.
+Obligatoires pour les EPCI à fiscalité propre dont l’une au moins des communes membres est
+tenue d’élaborer un PCS, les PICS doivent être arrêtés avant le 26 novembre 202683. Ils visent
+à organiser la mutualisation des capacités des communes et la mobilisation des moyens
+intercommunaux à leur profit. Ce rôle de coordination peut être particulièrement utile en cas de
+crise, pour la répartition des renforts et des équipements (pompes, pelles mécaniques, bennes à
+déchets, groupes électrogènes). Les EPCI des cinq communes se sont fixés pour objectif
+d’établir leur PICS avant la fin 2026.
+       Dans les communes frontalières de Gaillard et Étrembières, l’organisation de la
+coopération en matière de gestion de crise n’a pas été étendue aux trois communes suisses
+voisines, au-delà de soutiens ponctuels.
+
+
+
+2.3 Le bilan et les enseignements tirés de la crue de novembre 2023
+
+
+2.3.1 Un évènement globalement bien appréhendé par les communes, malgré une
+      ampleur inattendue
+
+      Bien que les précipitations à l’origine de la crue aient été correctement prévues par
+Météo-France, leur incidence sur l’Arve a dépassé les estimations.
+
+
+
+                              L’épisode de crue des 14 et 15 novembre 2023
+
+
+L’étiage de l’Arve est historiquement hivernal et ses crues surviennent habituellement au
+printemps et en été. Pourtant, à l’automne 2023, la combinaison de fortes pluies durant plusieurs
+semaines et de la fonte du manteau neigeux, due à l’élévation de la limite pluie-neige, a
+provoqué une crue majeure les 14 et 15 novembre.
+Un nouvel épisode pluvieux commencé le lundi 13 novembre, sur des sols déjà détrempés, a
+conduit le service de prévision des crues à élever la vigilance au niveau orange 84 dès le mardi
+14 novembre au matin. Mais l’intensité des précipitations dans la journée s’est traduite par une
+montée de l’Arve beaucoup plus rapide que ne le suggéraient les prévisions. Le passage en
+vigilance rouge (crue majeure) a été déclaré pour l’Arve aval vers trois heures du matin, alors
+que des secteurs étaient déjà inondés et des évacuations en cours.
+Le 14 novembre en début de soirée, le COD a été activé en posture de direction par le préfet de
+la Haute-Savoie, qui a pris la direction de secours. Les services de secours ont été fortement
+mobilisés : au total, 271 interventions ont été assurées par les 140 sapeurs-pompiers du SDIS
+et 110 personnes ont été prises en charge.
+
+
+
+83
+     Article L. 731-4 du code de la sécurité intérieure issu de la loi Matras du 25 novembre 2021.
+84
+     Risque de crue génératrice de débordements importants.
+
+
+
+                                                          29
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+Sur l’Arve aval, les principaux débordements ont été observés à Reignier-Ésery (habitations du
+Pont-Neuf), Étrembières (lotissement des Eaux-Belles) et Gaillard (plaine maraîchère). L’eau
+n’avait pas atteint un tel niveau depuis 1968.
+Des inondations de moindre ampleur ont eu lieu fin novembre et mi-décembre 2023, en janvier
+2024 et en janvier 2025.
+
+
+        Les communes ont été très diversement affectées par l’évènement, selon leur exposition
+au risque, mais aussi leur degré de préparation et de sensibilisation des habitants.
+        A Gaillard, malgré la submersion de terres maraîchères, la crue a pu être appréhendée
+sans difficulté par les responsables municipaux. Les zones inondables, non habitées, étaient
+bien identifiées dans le PPRi et la digue de la Châtelaine, tout juste restaurée par le SM3A, a
+assuré une protection efficace contre le débordement de l’Arve.
+        La commune de Bonneville, bien préparée à la gestion de crise comme l’a souligné le
+SM3A dans son retour d’expérience, a su faire face avec efficacité à la crue, en mobilisant
+notamment la police intercommunale pour assurer une surveillance nocturne des cours d’eau.
+La résistance des ouvrages de protection sur l’Arve et le Borne a également joué un rôle
+important. Néanmoins, la difficulté à estimer le débit du Borne, dont la station de mesure est
+située très en amont de la commune, a rendu la prise de décision incertaine : malgré la consigne
+du PCS d’évacuer le quartier de Tucinge à partir du niveau de crue décennale, le maire y a
+renoncé, après avis du SM3A, alors que ce seuil était dépassé.
+       À Reignier-Ésery et à Étrembières, les équipes municipales n’ont dans un premier temps
+pas été prises au dépourvu par la montée des eaux, progressive et suivie de près grâce aux
+informations du SM3A85. A Étrembières, une astreinte ad hoc des services techniques
+communaux a été mise en place pour surveiller l’évolution des eaux dans la nuit. Mais, au
+hameau du Pont-Neuf et au lotissement des Eaux-Belles, secteurs les plus exposés de ces deux
+communes, l’habitude née de la proximité de la rivière a affaibli la conscience du risque. Au
+Pont-Neuf, le 14 novembre en fin d’après-midi, la proposition d’évacuation des
+sapeur-pompiers s’est heurtée à l’incrédulité des habitants, dont l’attitude a pu être influencée
+par des prévisions annonçant une décrue de l’Arve dans la soirée. L’accélération de la montée
+des eaux a finalement surpris tous les acteurs86. Après concertation avec le centre opérationnel
+départemental et les élus, la sous-préfète a décidé l’évacuation d’une trentaine de personnes,
+effectuée en barque par les plongeurs du SDIS aux premières heures du matin.
+
+
+
+
+85
+   L’appui de ce dernier en matière de surveillance des cours d’eau a d’ailleurs été perçu comme une nouveauté
+bienvenue par les communes.
+86
+   Un débit de plus de 1 000 m3/s a été observé, contre un maximum attendu de 700 m 3/s.
+
+
+
+                                                     30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                   Photo n° 1 : Le hameau du Pont-Neuf inondé le 15 novembre 2023
+
+
+
+
+Source : Institut des risques majeurs (IRMa).
+
+        Aux Eaux-Belles, les habitants ont également refusé d’évacuer le quartier, malgré les
+conseils du SDIS, l’information donnée par télé-alerte dans la nuit et l’ouverture de la salle des
+fêtes pour les accueillir. L’ampleur du sinistre a cependant fait évoluer la perception du risque :
+lors d’un nouvelle crue quelques semaines plus tard, des résidents des mêmes secteurs, inquiets,
+ont quitté spontanément leur domicile.
+
+                 Photo n° 2 : Le quartier des Eaux-Belles inondé le 15 novembre 2023
+
+
+
+
+Source : Le Messager.
+
+         Malgré l’absence d’anticipation de ces évacuations, l’impact de la crue a été maîtrisé
+dans l’ensemble, grâce aux mesures prises par le préfet en tant que directeur des opérations de
+secours, à la forte mobilisation du SDIS et du SM3A et à l’action des communes (diffusion de
+l’alerte, coupure de routes et de chemins, patrouilles dans les quartiers, etc.). Les collectivités
+ont déployé des élus et des agents sur le terrain, mais la plupart n’ont pas jugé nécessaire de
+déclencher officiellement leur PCS pour faire face à la crise ; seule la commune d’Étrembières
+
+
+
+
+                                                 31
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+l’a fait à la demande de la préfecture. À Bonneville, une cellule de veille restreinte constitué de
+cadres a été réunie, les chefs de service étant par ailleurs tenus de rester en alerte et joignables.
+        Hormis à Reignier-Ésery et Étrembières, peu de contacts ont été établis entre le COD et
+les maires. L’appel au SIDPC permet pourtant aux exécutifs d’informer le préfet de la situation
+locale87, de bénéficier d’une aide rapide en cas de difficultés et d’officialiser le déclenchement
+des mesures de sauvegarde.
+
+
+2.3.2 Un retour à la normale rapide et accompagné
+
+      La décrue, rapide, a permis aux habitants sinistrés de regagner leur foyer dès le
+lendemain soir de l’évacuation. Moins d’une dizaine de familles ont été relogées
+temporairement.
+       Les dégâts occasionnés par la crue ont essentiellement concerné des particuliers ou des
+entreprises : 26 foyers inondés à Étrembières88, 23 personnes et un maraîcher à Reignier-Ésery,
+une douzaine d’habitations à Bonneville, quelques maisons à Scientrier, où l’autoroute A40,
+bien que cernée de près par les eaux, n’a pas été coupée. À Gaillard, deux entreprises
+maraîchères en zone inondable ont été particulièrement touchées, avec d’importantes pertes
+d’exploitation.
+
+                            Photo n° 3 : Serre maraîchère inondée à Gaillard
+
+
+
+
+Source : Le Messager.
+
+        Une solidarité importante s’est déployée pour aider les foyers sinistrés à évacuer l’eau
+et les déchets à l’issue de la crue. Les services techniques communaux ont prêté main-forte aux
+sapeurs-pompiers, de même que les intercommunalités et les associations agréées de sécurité
+civile. Les services d’Annemasse Les Voirons Agglomération sont même intervenus hors de
+leur territoire, à Reignier-Ésery, pour pallier l’indisponibilité d’équipements de la communauté
+
+
+87
+   En cas de danger grave ou imminent affectant la commune, le maire est tenu d’informer en urgence le préfet et
+de lui faire connaître les mesures de sûreté qu’il a prescrites (article L. 2212-4 du CGCT).
+88
+   Et 282 privés d'électricité.
+
+
+
+                                                      32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+de communes. La coordination des moyens de déblaiement reste toutefois à améliorer d’après
+le SM3A, dont le prestataire en cas d’urgence est aussi celui auquel recourent certaines
+communes. Cette question est à examiner dans le cadre de l’élaboration des plans
+intercommunaux de sauvegarde.
+       S’agissant de la communication post-crise, les communes ont dans l’ensemble pu traiter
+à leur niveau les questions et attentes de la population. À Étrembières seulement, à la suite
+d’une pétition des habitants du quartier des Eaux-Belles, la médiation d’un tiers a été nécessaire.
+Le président du SM3A est intervenu lors d’une réunion publique pour justifier l’absence de
+projet de digue sur la commune, et a proposé aux habitants de bénéficier de diagnostics
+individuels de vulnérabilité89.
+       Pour les communes elles-mêmes, les dégâts sont restés limités, peu d’équipements ou
+de bâtiments communaux se trouvant dans les zones inondées90. Les équipements
+intercommunaux ont été davantage touchés, comme la station d’épuration de Scientrier
+exploitée par le syndicat des eaux des Rocailles et de Bellecombe.
+       Les démarches de reconnaissance de l’état de catastrophe naturelle ont été partout
+menées et ont permis l’inscription des cinq communes dans un arrêté du ministre de l’intérieur
+du 18 janvier 2024.
+       Bien que des enseignements aient été tirés de la crue de 2023 par les communes, dont
+la nécessité de mettre à jour leurs PCS, aucune d’entre elle n’a formalisé de retour d’expérience
+de l’évènement. Une telle démarche, qui permet d’identifier tant les dysfonctionnements que
+les bonnes pratiques, est pourtant indispensable à l’amélioration du dispositif de gestion de
+crise.
+       En conséquence, la chambre recommande aux communes d’établir à l’avenir des retours
+d’expérience des situations de gestion de crise.
+
+
+ Recommandation n° 6. (tous) (performance) : Formaliser des retours d’expérience des
+ situations de gestion de crise.
+
+
+2.3.3 Une surveillance des cours d’eau à améliorer face aux difficultés de prévision
+      et d’évaluation des situations
+
+        Les communes, à l’exception de Bonneville et Gaillard91, ont mis à jour leurs repères
+de crue depuis novembre 2023, conformément à la loi92. Cette action prévue au PAPI est
+réalisée sous maîtrise d’ouvrage du SM3A, qui définit l’emplacement des repères et en confie
+la pose et l’entretien aux collectivités. À Bonneville, la réfection des repères de crues existants
+
+
+
+89
+   Ces diagnostics, proposés par un bureau d’études mandaté par le SM3A, visent à établir un programme de
+travaux de réduction de la vulnérabilité des logements au risque d’inondation. Ces travaux peuvent être
+subventionnés jusqu’à 80 % par le fonds Barnier. Cinq diagnostics ont également été réalisés à Scientrier.
+90
+   La commune d’Étrembières estime ainsi le coût de la crue à environ 6 500 €, dont l’essentiel pour la mise à
+disposition et l’enlèvement de bennes à déchets.
+91
+   D’après le site www.reperesdecrues.developpement-durable.gouv.fr et les visites effectuées sur place.
+92
+   Article L.563-3 du code de l’environnement.
+
+
+
+                                                     33
+     PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                       CHANGEMENT CLIMATIQUE
+
+
+
+est en cours, ceux identifiés dans le PCS n’ayant pas tous été retrouvés sur le terrain en 202393.
+L’installation de nouveaux repères est à l’étude au Pont de Tucinges et une échelle
+limnimétrique est prévue par le SM3A sur la digue du Borne. En complément, les seuils d’alerte
+sur le Borne doivent être revus dans le PCS de la commune, de concert avec le syndicat.
+        S’agissant des prévisions, les limites du système de surveillance de l’Arve et des
+modèles hydrologiques ont été mises en évidence lors de la crue. En pratique, les observations
+de terrain des agents du SM3A ont souvent été indispensables aux communes. Le syndicat
+développe en outre, pour la surveillance des digues, une application de supervision de ses
+propres stations hydrométriques, permettant de visualiser les débits, de calculer des prévisions
+de crue et d’émettre des alertes. Le rôle de cet outil d’aide à la décision, dont l’ouverture aux
+communes est envisagée, ne doit cependant pas être surestimé. D’une part, les interactions entre
+la pluie et le manteau neigeux sont encore mal appréhendées et le réseau de mesure reste
+incomplet, notamment sur le Borne. D’autre part, ce système d’alerte n’a pas vocation à se
+substituer à celui, réglementaire, du réseau Vigicrue.
+        La même observation vaut pour le rôle de conseil du SM3A en situation de crise, très
+prisé des collectivités mais qui ne remplace pas le rôle décisionnel du maire ou du préfet. Par
+ailleurs, les effectifs du syndicat ne lui permettent pas d’être présent partout lors des épisodes
+de crue. Les communes doivent disposer d’une capacité propre de surveillance des cours d’eau,
+composée de personnel formé et ayant accès aux équipements communaux. Le centre
+opérationnel départemental peut également être un appui pour le maire dans certaines prises de
+décision.
+       Enfin, les communes d’Étrembières et Reignier-Ésery ont dit souhaiter un
+approfondissement de la coopération franco-suisse, afin d’améliorer les prévisions de crue et
+en particulier l’expertise en matière de modélisation. À Étrembières, les élus ont consulté
+pendant la crise le site de l'office fédéral de l'environnement suisse, dont les prévisions étaient
+mises à jour en temps réel.
+
+
+2.3.4 Le renforcement des ouvrages de protection : un arbitrage parfois complexe
+
+       Les travaux de protection contre les crues dans le bassin de l’Arve, réalisés sous maîtrise
+d’ouvrage du SM3A combinent plusieurs techniques aux effets distincts. Si les systèmes
+d’endiguement protégeant les zones urbaines augmentent la vitesse d’écoulement des eaux, les
+zones d’expansion des crues et les aménagements dits de « renaturation des cours d’eau »,
+comme le reméandrage, tendent au contraire à la ralentir.
+        Lors de la crue de 2023, les digues ont pleinement joué leur rôle à Gaillard, ainsi qu’à
+Bonneville où elles ont néanmoins été fragilisées. Des travaux de restauration ont depuis été
+réalisés (digue de la confluence Aval-Borne livrée en 2025) ou vont démarrer en 2026 (digues
+de l’Arve) pour mettre la commune à l’abri des crues centennales. À Gaillard, le rachat des
+terres maraîchères inondables par le SM3A, la communauté d’agglomération et le canton de
+Genève permet de remplacer le projet de restauration de la digue du Foron par une zone
+d’expansion des crues à la jonction avec l’Arve, dont l’aménagement est en cours. La commune
+a cédé à l’euro symbolique des terrains au SM3A pour la réalisation des travaux.
+
+
+93
+  La commune a également mis à jour la liste des points critiques, comme certaines maisons de la plaine de l’Arve
+systématiquement inondées ou des chemins à fermer en bordure des rivières, oubliés pendant la crise.
+
+
+
+                                                      34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le choix d’une solution de protection peut parfois poser difficulté, comme à Reignier-
+Ésery où l’étude pour la construction d’une digue au Pont-Neuf, engagée depuis plusieurs
+années, n’a toujours pas débouché. Le projet de digue, conçu pour répondre à une crue
+vingtennale comparable à celle de 2015, a reçu un avis négatif du département, au motif que la
+digue mettrait en danger le pont départemental en provoquant une surcharge hydraulique. Une
+étude complémentaire sur ce point a été transmise au département mais une telle digue, en tout
+état de cause, aurait été submergée par la crue de 2023. La faisabilité d’une protection contre
+une crue centennale a en outre été écartée. Si l’expropriation des terrains de la zone habitée n’a
+pas été envisagée, son coût serait vraisemblablement plus élevé pour la collectivité que celui
+du projet de digue94.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Au cours des cinq dernières années, les communes ont revu leur document communal
+d’information sur les risques majeurs et leur plan communal de sauvegarde, et réalisé au moins
+un exercice de leur plan. Ces actions constituent, dans la majorité des cas, un rattrapage
+indispensable en matière de sensibilisation de la population et de préparation à la gestion de
+crise. Les efforts entrepris doivent donc être poursuivis plus régulièrement, d’autant plus que
+la crue de novembre 2023 a révélé une insuffisante conscience du risque chez certains
+habitants.
+       Le perfectionnement souhaitable des prévisions et, lorsque cela est possible, des
+ouvrages de protection contre les crues, ne peut en outre dispenser les communes d’améliorer
+leur propre capacité de surveillance et de résilience en cas de crise, en s’appuyant notamment
+sur la solidarité intercommunale. Si l’impact de la crue de 2023 est resté relativement
+circonscrit, la proximité de l’Arve impose un renforcement de la culture du risque face à la
+récurrence des phénomènes d’inondation.
+
+
+
+
+94
+   L’indemnité d’expropriation de biens exposés peut être financée par le fonds Barnier à la double condition que
+la zone concernée soit soumise à un aléa naturel menaçant gravement des vies humaines et que les moyens de
+sauvegarde et de protection des populations soient plus coûteux que le montant de l’indemnité (articles L. 561-1 à
+L. 561-4 du code de l’environnement).
+
+
+
+                                                       35
+  PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                    CHANGEMENT CLIMATIQUE
+
+
+
+                                             ANNEXES
+
+Annexe n° 1. La prise en compte du risque de sécheresse .............................................. 37
+
+
+
+
+                                                      36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                 Annexe n° 1.La prise en compte du risque de sécheresse
+
+
+        Si le SAGE de l’Arve ne relève pas de déficit majeur de la ressource en eau à l’échelle
+du bassin versant, des tensions apparaissent localement sur les nappes du Genevois et de
+Scientrier. L’équilibre nécessaire à la fonctionnalité des milieux aquatiques est également
+fragilisé sur certains secteurs de l’Arve aval, notamment le Foron de Gaillard, où les débits
+d’étiage peuvent être très faibles, et le bassin de Reignier-Ésery95.
+        Les communes de Gaillard et d’Étrembières sont particulièrement concernées par ces
+tensions, qui ont justifié leur classement en zone de répartition des eaux (ZRE) par arrêté du
+préfet de la Haute-Savoie du 22 janvier 2014. Dans ces zones, caractérisée par un déséquilibre
+durable entre la ressource et les prélèvements en eau, tout prélèvement supérieur ou égal à 8
+m3/h dans les eaux souterraines est soumis à autorisation.
+        L’équilibre entre la ressource en eau mobilisable et les besoins liés aux projets
+d’urbanisation est un enjeu important des PLU, examiné attentivement par les services de l’État.
+À Étrembières, l’autorité environnementale, dans son avis sur la révision n° 2 du PLU, a ainsi
+jugé insuffisante la justification de l’adéquation ressource-besoin, au regard des projections
+démographiques et d’un bilan déjà déficitaire. La commune doit compléter son dossier sur ce
+point. À Reignier-Ésery et Scientrier en revanche, l’équilibre est assuré à l’horizon du PLU.
+        Les dispositions prises pour la protection de la ressource en eau dans les documents
+d’urbanisme consistent d’abord à prévenir la pollution de l’eau par la protection des captages
+d’eau potable. Des servitudes d'utilité publique identifient les périmètres de protection des
+captages, classés en zone naturelle ou agricole avec une réglementation spécifique. Ces
+périmètres ont été mieux repérés à Reignier-Ésery dans le règlement graphique du PLU, afin
+de garantir leur inconstructibilité, et étendus à Scientrier située sur une nappe stratégique. Leur
+protection a été bien prise en compte dans le projet de révision du PLU d’Étrembières, comme
+celle des nappes stratégiques du SAGE96. La préservation des zones humides, qui permettent
+de recharger les nappes phréatiques, fait également l’objet d’une attention particulière dans les
+PLU.
+        En cas d’évènement affectant l’approvisionnement en eau potable, les communes
+assurent la diffusion des arrêtés préfectoraux de restriction des usages97. Sur la période
+contrôlée, aucun maire des communes de l’échantillon n’a pris de mesure complémentaire à ces
+arrêtés98. Les communes ne sont pas intervenues pour assurer la continuité de l’alimentation en
+eau, cette responsabilité relevant des EPCI auxquels a été transférée la compétence.
+
+
+
+
+95
+   Plan d’aménagement et de gestion durable du SAGE de l’Arve, chapitre « État actuel de la ressource en eau et
+des milieux aquatiques », 2018.
+96
+   Avis du Pôle métropolitain du Genevois français, détenant depuis 2024 la compétence en matière de schéma de
+cohérence territoriale.
+97
+   Sur les panneaux d’affichage, leur site internet et les réseaux sociaux.
+98
+   Comme leur pouvoir de police générale le leur permet pour préserver l'approvisionnement en eau potable en cas
+de danger grave ou imminent.
+
+
+
+                                                      37
+PRÉVENTION ET GESTION DES INONDATIONS DANS LE BASSIN GENEVOIS A L’HEURE DU
+                                                  CHANGEMENT CLIMATIQUE
+
+
+
+
+             Chambre régionale des comptes Auvergne-Rhône-Alpes
+                       124-126 boulevard Vivier Merle
+                                  CS 23624
+                           69503 LYON Cedex 03
+
+                      auvergnerhonealpes@crtc.ccomptes.fr
+
+               https://www.ccomptes.fr/fr/crc-auvergne-rhone-alpes
+
+
+
+                                     38
+

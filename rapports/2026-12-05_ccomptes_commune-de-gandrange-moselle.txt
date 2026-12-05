@@ -1,0 +1,3490 @@
+TITRE: Commune de Gandrange (Moselle)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-gandrange-moselle-3
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/GER202655.pdf
+
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         COMMUNE DE GANDRANGE
+
+                                       (Département de la Moselle)
+                                                                      Exercices 2021 et suivants
+
+
+
+
+3-5, rue de la Citadelle 57000 METZ – T 03 54 22 30 49 – E-mail : grandest@crtc.ccomptes.fr
+                                                                                              COMMUNE DE GANDRANGE
+
+
+
+
+                                     TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 4
+     RAPPELS DU DROIT .............................................................................................. 5
+PROCÉDURE.................................................................................................................. 6
+INTRODUCTION ........................................................................................................... 7
+     1 UNE INFORMATION DES ÉLUS ET DES CITOYENS PERFECTIBLE ........... 9
+        1.1 Une lacune majeure dans le fonctionnement du conseil municipal ................... 9
+        1.2 Améliorer la transparence de l’information ..................................................... 11
+     2 UN PROCESSUS BUDGÉTAIRE ET COMPTABLE À FIABILISER, DES
+       RÉGIES À MIEUX CONTRÔLER ....................................................................... 13
+        2.1 Une architecture budgétaire à simplifier .......................................................... 13
+        2.2 Des comptes à fiabiliser ................................................................................... 14
+            2.2.1 Une comptabilité d’engagement insuffisante .......................................... 15
+            2.2.2 Une détermination et une affectation des résultats qui n’appellent
+                  pas d’observation sous réserve d’améliorer la comptabilité
+                  d’engagement .......................................................................................... 16
+            2.2.3 Des prévisions budgétaires insincères ..................................................... 17
+            2.2.4 Des progrès à poursuivre en matière de rapprochement de
+                  l’inventaire et de l’état de l’actif ............................................................. 18
+        2.3 Des régies à mieux contrôler ............................................................................ 18
+     3 UNE SITUATION FINANCIÈRE TRÈS DÉGRADÉE ....................................... 19
+        3.1 Une capacité d’autofinancement nette durablement négative .......................... 20
+            3.1.1 Des produits de gestion dominés par les ressources fiscales .................. 20
+            3.1.2 Des charges de gestion courante bien supérieures à celles des
+                  communes de la même strate et très rigides ............................................ 23
+            3.1.3 Une capacité d’autofinancement brute insuffisante pour couvrir
+                  l’annuité en capital de la dette ................................................................. 29
+        3.2 Un financement propre insuffisant pour couvrir les dépenses
+            d’équipement .................................................................................................... 30
+            3.2.1 Des dépenses d’équipement en forte baisse ............................................ 30
+            3.2.2 Des dépenses d’investissement financées essentiellement par le
+                  fonds de roulement .................................................................................. 31
+        3.3 Une situation bilancielle fragile ....................................................................... 32
+            3.3.1 Un encours de dette par habitant encore élevé ........................................ 32
+            3.3.2 Un fonds de roulement et une trésorerie à stabiliser ............................... 34
+        3.4 Le budget annexe résidence senior : un risque durable pour les finances
+            communales ...................................................................................................... 35
+            3.4.1 Un montage juridique très contraignant pour la commune ..................... 35
+
+
+
+
+                                                                   2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             3.4.2 Un budget annexe structurellement déficitaire, nécessitant un
+                   abondement du budget principal de la commune .................................... 37
+     4 DES MARGES DE MANŒUVRE RÉDUITES POUR L’AVENIR .................... 39
+        4.1 Les données constantes sur les trois scénarios ................................................. 39
+        4.2 Scénario n° 1 : une baisse trop importante des taux de fiscalité en 2026
+            et 2027 pour faire face aux dépenses d’équipement envisagées ...................... 40
+        4.3 Scénario n° 2 : une diminution constante et mesurée des taux de fiscalité
+            associée à des dépenses d’équipement plus modérées permettant une
+            couverture des charges par le financement propre disponible ......................... 41
+        4.4 Scénario n° 3 : des dépenses d’équipement difficiles à couvrir malgré
+            une diminution des taux de fiscalité seulement à compter de 2029 ................. 42
+ANNEXES ...................................................................................................................... 44
+        Annexe n° 1. Les indemnités de fonctions des élus ............................................... 45
+        Annexe n° 2. La fiabilité des comptes ................................................................... 47
+        Annexe n° 3. Analyse financière rétrospective ..................................................... 50
+        Annexe n° 4. Analyse financière prospective ........................................................ 63
+
+
+
+
+                                                                   3
+                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+                                      SYNTHÈSE
+
+       La chambre régionale des comptes Grand Est a contrôlé les comptes et la gestion de la
+commune de Gandrange pour les exercices 2021 à 2025. Commune urbaine du département de
+la Moselle construite sur la rive gauche de l’Orne, elle compte 3 029 habitants. Située dans
+l’arrondissement de Thionville, à 20 kilomètres au nord de Metz, elle appartient à la
+communauté de communes Rives de Moselle (20 communes membres pour 53 000 habitants
+environ).
+       Dotée d’un budget total de 6,3 M€ en 2025, elle employait au 1er janvier de la même
+année 57 agents.
+
+
+               Une situation financière dégradée qui réduit les marges de manœuvre pour
+               l’avenir
+
+        Alors que ses produits de gestion ont progressé tout au long de la période, la commune
+de Gandrange ne dégage pas suffisamment d’épargne de son fonctionnement pour rembourser
+sa dette et financer une partie de ses investissements, en raison notamment de la rigidité de ses
+charges structurelles. Ses charges de personnel représentent en moyenne 57 % des charges
+totales sur la période, les effectifs employés par la commune correspondant davantage au
+nombre moyen d’agents d’une commune de plus de 3 500 habitants qu’à une commune de
+3 000 habitants.
+        À cause d’une capacité d’autofinancement nette négative depuis 2022, la commune a
+beaucoup réduit ses dépenses d’équipement et son besoin de financement propre s’aggrave. Sa
+trésorerie ne représente plus que 23 jours de charges courantes à fin 2025.
+       Le budget annexe résidence senior, créé en 2023, risque de peser, à terme, sur les
+finances communales, la commune supportant seule le risque locatif et un grand nombre de
+charges.
+        Les analyses prospectives réalisées par la chambre, qu’il convient d’apprécier avec la
+prudence liée à ce type d’exercice, démontrent que le conseil municipal devra arbitrer entre la
+diminution des taux de fiscalité locale et le niveau d’investissements s’il souhaite poursuivre la
+trajectoire de redressement de la situation financière.
+
+
+               Des lacunes passées en matière d’information et de processus budgétaire
+
+       Si la commune de Gandrange respecte la plupart de ses obligations en matière
+d’information des élus et des citoyens, la chambre constate que le conseil municipal n’a pas été
+correctement informé d’un contentieux aux enjeux financiers pourtant importants pour la
+commune.
+        De même, une fois le premier jugement rendu, la commune n’a pas inscrit à son budget
+la dépense à laquelle elle avait été condamnée, fragilisant de ce fait la sincérité de ses budgets
+primitifs successifs.
+
+
+
+
+                                                4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                            RAPPELS DU DROIT
+
+Rappel du droit n° 1 : Joindre aux prochains budget primitif et compte financier unique une
+présentation brève et synthétique retraçant les informations financières essentielles,
+conformément à l’article L. 1612-35 du code général des collectivités territoriales.
+Rappel du droit n° 2 : Procéder dès à présent au contrôle des régies pour garantir leur bonne
+tenue, conformément aux termes de l’article R. 1617-17 du code général des collectivités
+territoriales (CGCT).
+
+
+
+
+                                             5
+                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+                                    PROCÉDURE
+
+       En application des articles L. 211-3 et L. 211-4 du code des juridictions financières, le
+contrôle de la commune de Gandrange a porté sur les exercices 2021 et suivants.
+      L’ouverture du contrôle a été notifiée le 24 mars 2026 à l’ordonnateur, actuel maire de
+Gandrange et le 31 mars 2026 à son prédécesseur.
+        L’entretien précédant les observations provisoires, prévu par l’article L. 243-1 du code
+des juridictions financières, a eu lieu le 28 mai 2026 avec l’ordonnateur en fonctions et l’ancien
+ordonnateur.
+       Le rapport d’observations provisoires a été transmis à l’ordonnateur le 25 juin 2026.
+Des extraits ont été adressés le 21 juillet aux tiers mis en cause.
+         Après avoir examiné les réponses reçues, la chambre a adopté les présentes observations
+définitives lors de son délibéré du 15 septembre 2026. Elles portent principalement sur la
+fiabilité des comptes et la situation financière de la commune.
+
+
+
+
+                                                6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     INTRODUCTION
+
+        Gandrange, commune urbaine du département de la Moselle construite sur la rive
+gauche de l’Orne, compte 3 029 habitants1. Située dans l’arrondissement de Thionville, à
+20 kilomètres au nord de Metz, près des axes autoroutiers A31 (qui rejoint Thionville et la
+frontière avec le Luxembourg) et A30 (qui rejoint Mont-Saint-Martin et la frontière avec la
+Belgique), elle appartient à la communauté de communes Rives de Moselle (20 communes
+membres pour 53 000 habitants environ)2.
+       Le démantèlement progressif de l’industrie sidérurgique dans la région a peu affecté
+Gandrange jusqu’à la fermeture, en 2009, de l’aciérie électrique et du train à billettes implantés
+sur son territoire.
+        En 2024, la commune de Gandrange compte 1 625 foyers fiscaux, dont 63,9 % sont non
+imposables contre 57,8 % en moyenne dans le département. Le revenu fiscal moyen par foyer
+est de 29 742 €, contre 32 618 € en moyenne dans le département3.
+       Un nouveau maire a été élu à l’issue des élections municipales de 2026. Il succède à un
+maire ayant exercé cette fonction depuis 2008.
+        La commune est en difficultés financières depuis plusieurs années. Elle a une capacité
+d’autofinancement (CAF) nette négative depuis 2022 et son encours de dette est trop élevé au
+regard du montant des ressources qu’elle parvient à dégager de sa section de fonctionnement
+pour financer le remboursement du capital de ses emprunts.
+        En 2006, la commune de Gandrange a contracté un emprunt de 4 M€ sur 20 ans auprès
+du Crédit mutuel d’Amnéville. À la suite du refus de la banque de renégocier les conditions du
+prêt, le maire a décidé le 8 novembre 2017 de prononcer unilatéralement la résolution du
+contrat. Lors de sa séance du 12 décembre 2017, le conseil municipal a validé l’interruption du
+remboursement de l’emprunt. Le litige né de cette situation a été porté devant le juge judiciaire.
+En contradiction avec les obligations réglementaires qui lui incombent, la commune de
+Gandrange n’a pas constitué de provision dans ses comptes. Or, suite à cette rupture unilatérale
+d’un contrat d’emprunt, elle a été condamnée à verser environ 2,34 M€ au Crédit mutuel. Cette
+dette n’a pas été inscrite à son budget.
+         Considérant que le budget primitif 2025 de la commune n’avait dès lors pas été adopté
+en équilibre réel, les dépenses n’ayant pas été évaluées de façon sincère, le préfet de la Moselle
+a saisi la chambre régionale des comptes.
+       Dans son avis du 27 mai 2025, celle-ci a constaté que le budget primitif 2025 de la
+commune de Gandrange n’avait pas été adopté en équilibre réel, en raison du déséquilibre
+affectant le budget principal à hauteur de 2,2 M€. Elle a par conséquent demandé au conseil
+municipal de Gandrange de rectifier le budget initial, en inscrivant les sommes dues au Crédit
+
+
+1
+  Population municipale légale en vigueur au 1er janvier 2024.
+2
+  La communauté de communes Rives de Moselle a été créée le 1er janvier 2014 par fusion des communautés de
+communes de Maizières-lès-Metz et du Sillon Mosellan. C’est un groupement à fiscalité professionnelle unique,
+c’est-à-dire qu’elle perçoit l’ensemble de la fiscalité professionnelle en lieu et place des communes.
+3
+  Données économiques de la direction générale des finances publiques (DGFiP), fiche analyse financière
+synthétique 2024.
+
+
+
+
+                                                     7
+                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+mutuel et, afin de financer cette nouvelle dépense, en augmentant les taux de fiscalité directe
+locale.
+       Par délibérations du 4 juillet 2025, le conseil municipal s’est conformé à ces
+propositions, ce que la chambre a constaté dans son avis du 16 juillet 2025.
+       L’exercice budgétaire 2025 est donc atypique, puisqu’il comprend le remboursement
+quasi-intégral d’un emprunt, et une très forte augmentation de la fiscalité directe locale pour le
+financer.
+        C’est dans ce contexte qu’intervient le contrôle des comptes et de la gestion de la
+chambre régionale des comptes Grand Est, qui porte principalement, au-delà d’une rapide étude
+de la gouvernance, sur la qualité de la gestion budgétaire et comptable ainsi que sur la situation
+financière de la commune.
+
+
+
+
+                                                8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1 UNE INFORMATION                                 DES         ÉLUS          ET       DES        CITOYENS
+  PERFECTIBLE
+
+
+1.1 Une lacune majeure dans le fonctionnement du conseil municipal
+
+        D’après l’article L. 2121-2 du code général des collectivités territoriales (CGCT), le
+conseil municipal de Gandrange compte 23 membres (commune comptant entre 2 500 et
+3 499 habitants). Aux élections municipales de mars 2026, une seule liste s’est présentée,
+« nouveau souffle pour Gandrange ». Elle a été élue au premier tour de scrutin par 45 % des
+inscrits sur les listes électorales de la commune4. Un nouveau maire a été élu le 21 mars 2026.
+Son prédécesseur avait exercé ces fonctions durant trois mandats successifs depuis 2008.
+        Conformément à l’article L. 2121-7 du CGCT5, le conseil municipal s’est réuni entre
+quatre et sept fois par an sur la période 2021-20256, et la charte de l’élu local a bien été lue lors
+des conseils municipaux d’installation de 2020 et 2026.
+        Prévue à l’article L. 2121-23 du même code, la liste des délibérations, dont l’objet est
+d’assurer l’information rapide du public sur l’activité de l’organe délibérant, figure bien aux
+registres des délibérations depuis le 1er juillet 2022 et comporte les informations requises (date
+de la séance, numéro et objet de la délibération). Elle est également affichée à la mairie,
+conformément à l’article L. 2121-25 du même code.
+        En revanche, la commune s’est conformée plus tardivement à ses obligations en matière
+de procès-verbaux des séances du conseil municipal. Ces documents7, dont le but est de
+conserver la mémoire des échanges et des décisions des séances du conseil municipal, auraient
+dû être établis dès le 1er juillet 2022. Ils ne l’ont été qu’à partir d’octobre 2023.
+       Les conseils municipaux respectivement élus en 2020 et en 2026 ont bien établi leur
+règlement intérieur dans les six mois suivant leur installation, conformément à l’article
+L. 2121-8 du même code (adoption du dernier le 8 juin 2026).
+
+
+
+
+4
+    46,86 % d’abstentions. Les bulletins blancs et nuls ont représenté 8,14 % des inscrits (source :
+https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/44/57/57242/).
+5
+  L’article L. 2121-7 du CGCT prévoit que le conseil municipal se réunit au moins une fois par trimestre.
+6
+  D’après les registres des délibérations consultés en mairie par la chambre, le conseil municipal s’est réuni six
+fois en 2021, quatre fois en 2022, six fois en 2023 et en 2024, et sept fois en 2025.
+7
+  D’après l’article L2121-15 du CGCT, « le procès-verbal de chaque séance, rédigé par le ou les secrétaires, est
+arrêté au commencement de la séance suivante, et signé par le maire et le ou les secrétaires. / Il contient la date
+et l'heure de la séance, les noms du président, des membres du conseil municipal présents ou représentés et du ou
+des secrétaires de séance, le quorum, l'ordre du jour de la séance, les délibérations adoptées et les rapports au vu
+desquels elles ont été adoptées, les demandes de scrutin particulier, le résultat des scrutins précisant, s'agissant
+des scrutins publics, le nom des votants et le sens de leur vote, et la teneur des discussions au cours de la séance.
+/ Dans la semaine qui suit la séance au cours de laquelle il a été arrêté, le procès-verbal est publié sous forme
+électronique de manière permanente et gratuite sur le site internet de la commune, lorsqu'il existe, et un exemplaire
+sur papier est mis à la disposition du public ». Voir également la fiche de la direction générale des collectivités
+locales à ce sujet.
+
+
+
+
+                                                         9
+                                                                                  COMMUNE DE GANDRANGE
+
+
+
+
+        Les indemnités de fonction versées au maire et aux adjoints sont déterminées par les
+articles L. 2123-20 et suivants du CGCT en fonction de la strate démographique de la
+commune. Elles sont indexées sur la valeur du point d’indice de la fonction publique8.
+        Les indemnités des élus votées par le conseil municipal sont conformes aux dispositions
+du CGCT. Comme le montrent les tableaux en annexe n° 1, les taux votés ont toujours été
+inférieurs au plafond défini par la loi. Si la totalité de l’enveloppe autorisée9 a été consommée
+au cours de la précédente mandature, l’enveloppe votée par la nouvelle municipalité est
+inférieure de 866 € à l’enveloppe maximum autorisée.
+        En application de l’article L. 2122-22 du CGCT, le conseil municipal de Gandrange a
+accordé des délégations permanentes au maire de la commune, par trois délibérations
+successives en 2020, 2022 et 202410 au cours du précédent mandat. En 2026, le conseil
+municipal nouvellement élu a accordé une délégation permanente au maire. Les matières
+déléguées au maire par ces différentes délibérations entrent bien dans la liste des matières
+délégables11. Le maire dispose notamment d’une délégation permanente l’autorisant à prendre
+les décisions relatives à la passation et l’exécution des marchés.
+        La consultation des procès-verbaux des conseils municipaux sur la période 2021-2025
+a permis à la chambre de constater qu’une information sur les décisions prises par le maire dans
+le cadre de ces délégations figure fréquemment à l’ordre du jour.
+       En revanche, alors que le maire a reçu délégation pour « intenter, au nom de la
+commune, les actions en justice », l’ancien maire n’a jamais rendu compte au conseil municipal
+à propos du contentieux opposant la commune au Crédit mutuel, alors que l’enjeu financier
+était particulièrement important. C’est seulement au cours du conseil municipal
+du 14 avril 2025 que le premier adjoint a donné une information à ce sujet, dans le cadre plus
+large d’une communication sur l’ensemble des contentieux en cours. Le maire alors en
+fonctions était absent pour raisons médicales.
+         Des délégations de pouvoir et de signature ont été consenties par le maire à ses adjoints,
+chacun dans un domaine de compétences déterminé. Sur la période 2020-2026, il ne s’agissait
+que de délégations de signature « en cas d’empêchement du maire » pour tous les dossiers
+relatifs au domaine de compétence attribuée à l’adjoint. Depuis mars 2026, il s’agit de
+délégation de fonctions et de signature, pour les dossiers relevant de la compétence de l’adjoint,
+qui assure « l’instruction et le suivi des dossiers » et peut signer « tous les documents y ayant
+droit ».
+       La directrice générale des services dispose également d’une délégation du maire depuis
+2022 (date de sa prise de fonction), renouvelée en 2026, à la fois en tant qu’officier d’état civil,
+et pour signer les actes d’engagement (finances). Si, depuis 2026, elle n’a plus compétence en
+
+
+8
+   Application d’un pourcentage à la valeur de l’indice brut terminal de la fonction publique (également appelé
+indice 1027), correspondant successivement à l’indice majoré 835 puis 840.
+9
+  Le plafond de l’enveloppe autorisée est défini par application des taux plafonds au nombre maximum d’adjoints
+possibles au regard de la strate démographique de la commune.
+10
+   En 2024, une délibération a été rapportée suite à une observation du préfet de la Moselle relative à l’impossibilité,
+pour le conseil municipal, de déléguer au maire toute décision concernant la préparation, la passation, le règlement
+des appels à projet lancés par la ville, ainsi que la signature de tout protocole d’accord transactionnel au nom de la
+commune.
+11
+   À l’exception de la délibération de 2022, qui comportait une mention non prévue par la loi (« décider de la
+numérotation des nouvelles constructions »).
+
+
+
+
+                                                          10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+matière de tenue des registres des délibérations et des arrêtés du maire, elle a en revanche
+délégation pour signer les actes de gestion courante.
+        Les deux agents de la police municipale ont également délégation pour signer un dépôt
+de plainte.
+
+
+
+1.2 Améliorer la transparence de l’information
+
+        Outre la communauté de communes des Rives de Moselle, Gandrange est membre de
+trois autres groupements12 : le SITEVO (syndicat intercommunal de gestion des réseaux de
+télécommunications des communes de Clouange, Gandrange, Rosselange et Vitry-sur-Orne13),
+le SIAVO (syndicat intercommunal d’assainissement de la vallée de l’Orne) et le syndicat
+interdépartemental à vocation unique Fourrière du Joli-bois de Moineville. Les rapports
+d’activité de la communauté de communes ainsi que des trois syndicats auxquels adhère la
+commune ont bien été présentés au conseil municipal durant la période contrôlée,
+conformément aux articles L. 5211-39 et D. 2224-3 du CGCT.
+        En revanche, alors que l’article L. 2541-21 du même code (propre aux communes des
+départements de la Moselle, du Bas-Rhin et du Haut-Rhin) prévoit que le maire présente tous
+les ans devant le conseil municipal un rapport sur la marche et les résultats de l'ensemble de
+l'administration pendant l'année écoulée, ce rapport n’a jamais été présenté au cours de la
+période examinée. La chambre prend note de l’engagement du maire à présenter ce rapport
+annuel dès l’exercice 2026.
+       Par ailleurs, les communes doivent établir un état chiffré de l’ensemble des indemnités
+de toutes natures dont bénéficient les élus siégeant dans leur conseil14, au titre de tout mandat
+ou de toutes fonctions exercées en leur sein et au sein de tout syndicat, toute société ou filiale
+de ces sociétés. Cet état est communiqué chaque année aux conseillers municipaux avant
+l’examen du budget. Alors que cette obligation devait être mise en œuvre avant le 15 avril 2021,
+la commune de Gandrange n’a procédé à cette communication qu’à partir de 2023.
+        Afin de renforcer l’information des citoyens et des élus et faciliter la compréhension du
+budget, l’article L. 1612-35 du CGCT15 (article L. 2313-1 jusqu’au 1er janvier 2026) prévoit
+que soit produit et joint au budget primitif et au compte financier unique une présentation brève
+et synthétique retraçant les informations financières essentielles.
+        La commune de Gandrange n’a pas produit, jusqu’à présent, ces documents. La chambre
+lui rappelle cette obligation qui contribue à un objectif de transparence. Elle prend note de
+l’engagement de l’ordonnateur de joindre la présentation brève et synthétique retraçant les
+
+
+
+12
+   D’après la base nationale sur l’intercommunalité et les autres collectivités (BANATIC).
+13
+   Syndicat de réseaux et services locaux de communications électroniques d’initiative publique au sens de l’article
+L. 1425-1 du CGCT.
+14
+   Article L. 2123-24-1-1 du CGCT.
+15
+   C’est le IV de l’article L. 1612-35 du CGCT qui prévoit cette obligation, qui s’applique également aux
+communes de moins de 3 500 habitants puisque le deuxième alinéa de l’article L. 2313-1 du CGCT prévoit
+expressément que seuls les I et II de l’article L. 1612-35 précités ne s’appliquent pas aux communes de moins de
+3 500 habitants.
+
+
+
+
+                                                        11
+                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+informations financières essentielles aux prochains compte financier unique portant sur
+l’exercice 2026 et budget primitif 2027.
+
+
+ Rappel du droit n° 1 : Joindre aux prochains budget primitif et compte financier unique
+ une présentation brève et synthétique retraçant les informations financières essentielles,
+ conformément à l’article L. 1612-35 du code général des collectivités territoriales.
+
+
+        Conformément à l’article R. 1612-58 du CGCT, la commune de Gandrange produit
+l’essentiel des annexes aux documents budgétaires, qui visent à éclairer les membres du conseil
+municipal et à les aider à prendre des décisions relatives au budget. Ces annexes revêtent une
+importance particulière car elles constituent bien souvent la seule source d’information des élus
+et citoyens sur la situation financière de la collectivité. Les principaux états annexés portent
+sur :
+  - l’état de la dette, qui permet de connaître l’état précis des emprunts contractés par la
+    collectivité (montant, durée, taux, niveau de risque, etc.), information indispensable à toute
+    décision préalable d’investissement ;
+  - les engagements hors bilan, c’est-à-dire, des engagements juridiques susceptibles d’avoir
+    une incidence financière ou patrimoniale pour la collectivité à l’avenir (garanties
+    d’emprunt accordées par la commune à des tiers et ratio de l’encours garanti par la
+    commune, concours attribués à des tiers en nature ou en subvention) ;
+  - l’état du personnel, qui permet de connaître précisément la situation de l’emploi dans la
+    commune.
+        Si, de 2020 à 2025 inclus, les comptes administratifs puis le compte financier unique de
+la commune de Gandrange comportent bien ces trois principaux états, celui relatif aux
+provisions constituées est absent de 2022 à 2024 inclus, alors que le contentieux opposant la
+commune au Crédit mutuel justifiait la constitution d’une provision. En effet, afin de respecter
+le principe comptable de prudence, les communes ont l’obligation de constituer des provisions
+dès connaissance d’un risque financier, notamment en cas de contentieux porté devant une
+juridiction, à concurrence du risque estimé, conformément aux articles L. 2321-2 et R. 2321-2
+du CGCT.
+
+
+
+
+                                               12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2 UN PROCESSUS BUDGÉTAIRE ET COMPTABLE À
+  FIABILISER, DES RÉGIES À MIEUX CONTRÔLER
+
+
+2.1 Une architecture budgétaire à simplifier
+
+        Le budget de la commune comprend un budget principal et deux budgets annexes. L’un
+enregistre les opérations relatives à la zone d’aménagement concerté (ZAC) La Bréquette.
+L’autre, créé en 2023, assure le suivi budgétaire et comptable de la résidence pour seniors
+« Albert Caputo »16. En 2025, le budget principal enregistre 91 % des produits de gestion du
+budget communal (soit 5,7 M€ sur un total de 6,3 M€), et le budget annexe de la résidence
+senior, 9 %.
+
+
+                     Tableau n° 1 : les composantes du budget de Gandrange en 2025
+
+                               En €                    Charges de gestion      Produits de gestion
+               Budget principal                                   3 958 308               5 731 756
+               Budget annexe résidence senior                       544 836                 556 389
+               Budget annexe ZAC La Bréquette                         1 264                        0
+               TOTAL                                              4 504 408               6 288 145
+
+              Source : CRC Grand Est d’après le compte financier unique
+
+
+        Créée en mai 1991, la ZAC La Bréquette ne comprend plus que trois parcelles
+disponibles à la vente, et une parcelle fait l’objet d’une procédure de rétrocession (pour non
+édification de bâtiment sur le terrain acquis dans le délai prescrit au cahier des charges de la
+zone). Cette dernière affaire a été portée devant la justice (appel en cours).
+        Conformément à l’article L. 5214-16 du CGCT, les communautés de communes
+exercent de plein droit au lieu et place des communes membres les compétences relevant de la
+« création, aménagement, entretien et gestion de zones d'activité industrielle, commerciale,
+tertiaire, artisanale, touristique, portuaire ou aéroportuaire ».
+       La ZAC La Bréquette a donc fait l’objet d’un transfert à la communauté de communes
+Rives de Moselle17et les voiries et équipements publics de la ZAC ont été mis à sa disposition18.
+Le maintien de la commercialisation des derniers terrains à l’échelon communal aurait été
+décidé d’un commun accord entre les deux parties mais n’a pas fait l’objet de délibérations
+concordantes spécifiques.
+
+
+
+16
+   Dans le reste du rapport, ce budget annexe sera désigné comme le budget annexe résidence senior.
+17
+   Cf. la délibération du conseil municipal du 23 octobre 2023 relative au transfert de zones d’activités économiques
+à la communauté de communes des Rives de Moselle parmi lesquelles figure la ZAC La Bréquette à Gandrange.
+18
+   Cf. le procès-verbal de mise à disposition de biens et d’équipements entre la commune de Gandrange et la
+communauté de communes Rives de Moselle suite au transfert de la compétence « actions de développement
+économiques » du 19 décembre 2023.
+
+
+
+
+                                                        13
+                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+        De plus, les budgets annexes constituent une exception aux principes d’unité et
+d’universalité budgétaires. En l’absence de mouvements financiers récents et dans un objectif
+de lisibilité et de rationalisation des comptes, la chambre invite la commune à clôturer le budget
+annexe de la ZAC La Bréquette, ce que l’ordonnateur prévoit d’engager au cours de l’exercice
+2027, en lien avec le comptable public. Les dépenses et recettes éventuelles issues du reliquat
+de parcelles et les frais éventuels de contentieux seraient alors pris en charge par le budget
+principal.
+
+
+
+2.2 Des comptes à fiabiliser
+
+        La fiabilité des comptes a été examinée au regard des dispositions législatives et
+réglementaires du CGCT, des prescriptions des instructions budgétaires et comptables (M14,
+puis, depuis le 1er janvier 2024, M57) et du décret n° 2012-1246 du 7 novembre 2012 relatif à
+la gestion budgétaire et comptable publique qui met en exergue les principes de régularité, de
+sincérité et d’image fidèle. La population de la commune étant inférieure à 3 500 habitants,
+certaines des règles budgétaires et comptables sont assouplies et la commune applique le plan
+de comptes abrégé.
+        En revanche, comme toutes les autres communes, Gandrange doit constituer des
+provisions dès connaissance d’un risque financier dans les trois cas obligatoires prévus par le
+code général des collectivités territoriales, afin de respecter le principe comptable de prudence,
+et notamment en cas de contentieux porté devant une juridiction, à concurrence du risque
+estimé. Or, le contentieux avec le Crédit mutuel n’a fait l’objet d’aucune provision, malgré les
+alertes répétées des services de l’État.
+       La chambre prend note de l’engagement de l’ordonnateur à constituer dorénavant des
+provisions pour risques et charges en tant que de besoin, dans le respect du principe de
+prudence.
+
+
+
+
+                                               14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ L’intervention de la chambre régionale des comptes en 2025 en raison de l’absence de prise en
+                         compte du contentieux avec le Crédit mutuel
+En 2006, la commune de Gandrange a contracté un emprunt de 4 M€ sur 20 ans auprès du Crédit mutuel
+d’Amnéville. À la suite du refus de la banque de renégocier les conditions du prêt, le maire a décidé le
+8 novembre 2017 de prononcer unilatéralement la résolution du contrat. Lors de sa séance du
+12 décembre 2017, le conseil municipal a validé l’interruption du remboursement de l’emprunt au Crédit
+Mutuel d’Amnéville. Le litige né de cette situation a été porté en justice. Mais la commune n’a pas
+constitué de provision dans ses comptes, contrairement aux dispositions des articles L. 2321-2 et
+R. 2321-2 du CGCT.
+Le 27 mai 2021, le tribunal judiciaire de Strasbourg a tranché en faveur du Crédit mutuel. La commune
+a été condamnée à respecter ses engagements envers la banque en lui versant 2 091 135,23 € au titre
+« du capital, des intérêts et des échéances dues », ainsi que 248 210,24 € au titre de l’indemnité de
+remboursement anticipé. Le jugement, exécutoire par provision, précise que ces sommes sont
+augmentées des intérêts au taux légal à compter du 27 mai 2021. La cour d’appel de Colmar a confirmé
+le jugement prononcé par le tribunal judiciaire de Strasbourg par un arrêt du 27 mars 202419. La
+commune n’a pas exécuté cette décision de justice pourtant exécutoire.
+Dans son avis du 27 mai 2025, la chambre régionale des comptes, saisie par le secrétaire général de la
+préfecture de la Moselle sur le fondement de l’article L. 1612-5 du CGCT, a constaté que le budget
+primitif 2025 de la commune de Gandrange n’avait pas été adopté en équilibre réel, en raison du
+déséquilibre affectant le budget principal à hauteur de 2,2 M€. Elle a par conséquent demandé au conseil
+municipal de Gandrange de rectifier le budget initial, en inscrivant les sommes dues au Crédit mutuel
+et, pour financer cette dépense, en portant les taux de la fiscalité directe locale à 64,49 % pour la taxe
+sur le foncier bâti, à 136,60 % pour la taxe sur le foncier non-bâti et à 32,64 % pour la taxe d’habitation
+sur les résidences secondaires.
+Par délibérations du 4 juillet 2025, le conseil municipal s’est conformé à ces propositions, ce que la
+chambre a constaté dans son avis du 16 juillet 2025.
+
+
+
+2.2.1 Une comptabilité d’engagement insuffisante
+
+       Prévue par l’article L. 1612-3820 du CGCT, la comptabilité d’engagement permet de
+donner une image fidèle des comptes de la collectivité, dès lors qu’elle permet de recenser tous
+les engagements pris sans attendre leur paiement effectif. Sa mise en œuvre nécessite une
+organisation permettant de rapprocher au plus près l’engagement juridique de l’engagement
+comptable préalable ou concomitant.
+       La commune a produit une comptabilité qui ne porte que sur la liquidation des dépenses.
+Elle comporte l’objet de la dépense, l’état soldé de l’engagement et le montant liquidé, la
+référence du bon de commande, l’imputation budgétaire et le fournisseur.
+        En revanche, la commune ne tient pas de comptabilité d’engagement. Cette dernière
+implique le suivi des montants engagés, des crédits disponibles après engagement, et des
+liquidations intervenues. L’absence de comptabilité d’engagement ne permet pas de calculer
+les restes à réaliser de façon correcte.
+
+
+19
+   La commune a été condamnée en outre à verser 4 000 € au titre des frais irrépétibles (article 700 du code de
+procédure civile).
+20
+   Depuis le 1er janvier 2026.
+
+
+
+
+                                                      15
+                                                                                               COMMUNE DE GANDRANGE
+
+
+
+
+             La chambre prend note de l’engagement de la commune à mettre en place, dès la
+      préparation du budget 2027, des outils et procédures nécessaires à la tenue d’une véritable
+      comptabilité d’engagement.
+
+
+      2.2.2 Une détermination et une affectation des résultats qui n’appellent pas
+            d’observation sous réserve d’améliorer la comptabilité d’engagement
+
+                 Les restes à réaliser
+             La comptabilisation des restes à réaliser découle de l’obligation, pour les collectivités,
+      de tenir une comptabilité d’engagement. Ces restes à réaliser correspondent aux dépenses
+      engagées et non mises en paiement au 31 décembre de l’exercice (contrats, conventions,
+      marchés ou bons de commande signés) ainsi qu’aux recettes certaines n’ayant pas donné lieu à
+      l’émission d’un titre de recettes (par exemple arrêtés attributifs de subvention, contrats
+      d’emprunts).
+              Le très faible montant des restes à réaliser en dépenses de l’exercice 2025 s’explique
+      par la situation financière très dégradée de la commune, qui l’a obligée à ne plus engager de
+      dépenses pour faire face au remboursement anticipé de l’emprunt auquel une décision de justice
+      l’a condamnée. En recettes, le montant des restes à réaliser 2024 et 2025, inscrit au vu d’un
+      protocole d’accord, résulte essentiellement du même projet de cession, dont la réalisation est
+      retardée.
+
+
+               Tableau n° 2 : restes à réaliser (RàR) du budget principal de la commune de 2021 à 2025
+
+                    En € et en %                               2021              2022             2023             2024             2025
+RàR dépenses d'équipement (c/20, 21, 23)                        638 700          552 200            84 502           58 626                5 752
+Total dépenses réelles d'investissement                       1 314 724        1 162 164          944 594           542 532        2 324 547
+RàR/dépenses réelles d'investissement                            48,6 %           47,5 %            8,9 %           10,8 %             0,2 %
+RàR recettes d'investissement                                           0        128 000            16 800          200 000          250 000
+Total recettes réelles d'investissement                         485 946          182 608          669 578           319 408          226 050
+RàR/recettes réelles d'investissement                               0%            70,1 %            2,5 %             63 %            111 %
+
+Source : CRC Grand Est d’après les documents budgétaires de la commune
+Note : les restes à réaliser en dépenses de l’exercice 2024 inscrits dans le tableau correspondent à ceux calculés par la CRC Grand
+Est dans son avis budgétaire du 27 mai 2025. Ils ont fait l’objet d’une décision modificative de la commune pour affecter les résultats.
+
+
+                 L’affectation des résultats
+              L’affectation des résultats au compte 106821 sert principalement à couvrir le besoin de
+      financement de la section d’investissement par l’excédent dégagé en section de fonctionnement.
+      Si la section d’investissement est excédentaire, l’excédent de la section de fonctionnement peut
+      alimenter le compte 1068 en investissement ou être conservé en section de fonctionnement. À
+
+
+      21
+           L. 2311-5 du CGCT jusqu’au 31 décembre 2025 - L. 1612-32 du CGCT depuis le 1er janvier 2026.
+
+
+
+
+                                                                     16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+la clôture de chaque exercice, les résultats de l’exercice précédent (N-1) et de l’exercice (N)
+sont cumulés. Le solde des restes à réaliser (recettes – dépenses) est ajouté pour déterminer
+l’éventuel besoin de financement.
+       La commune de Gandrange respecte les dispositions légales et réglementaires en
+matière d’affectation des résultats. Ceux de la section d’investissement se sont détériorés depuis
+2021 du fait de dépenses supérieures aux recettes. Le montant significatif des dépenses
+d’investissement en 2025 (2 234 547 €, correspondant essentiellement au remboursement de
+l’emprunt) a engendré un fort besoin de financement, couvert par l’excédent de la section de
+fonctionnement.
+        Cette affectation a réduit le montant du résultat cumulé excédentaire de la section de
+fonctionnement. Sans préjuger du résultat de la section de fonctionnement de l’exercice 2026,
+le résultat N-1 sera de 706 369 € (résultat 2025 retranché de la part affectée à l’investissement),
+alors qu’il était de 1,8 M€ en 2025. Un besoin de financement de la section d’investissement
+supérieur à 700 000 € ne pourrait donc plus être couvert.
+
+
+2.2.3 Des prévisions budgétaires insincères
+
+        Les taux d’exécution budgétaire (rapport entre les sommes effectivement engagées ou
+perçues au cours de l’exercice et les sommes votées par l’assemblée délibérante) permettent
+d’évaluer la qualité de la prévision budgétaire de la collectivité. Une prévision budgétaire aussi
+juste que possible participe de la sincérité budgétaire et de l’équilibre réel du budget, au sens
+de l’article L. 1612-4 du CGCT.
+         Les taux d’exécution budgétaire présentés en annexe n° 2 sont calculés à partir de la
+totalité des crédits ouverts ainsi que de la totalité des titres et mandats émis, d’après les comptes
+administratifs et le compte financier unique pour l’exercice 2025. L’analyse de la chambre porte
+sur les taux d’exécution 2020 à 2024, dans la mesure où elle est intervenue dans la conception
+du budget 2025 par les avis qu’elle a rendus.
+        En fonctionnement, les taux d’exécution des dépenses et recettes réelles ne sont pas
+satisfaisants, puisqu’à l’exception de l’année 2024, ils sont compris entre 60 % et 75 % alors
+même qu’ils sont calculés en tenant compte des décisions modificatives.
+        En investissement, les taux d’exécution des dépenses et recettes réelles sont faibles
+(inférieurs à 30 %, hors restes à réaliser, entre 2021 et 2024), ce qui signifie que la commune a
+autorisé des investissements qu’elle n’a pas réalisés car elle ne pouvait les financer. Au surplus,
+la chambre considère que les prévisions de dépenses d’investissement n’étaient pas sincères
+dans la mesure où le précédent maire ne proposait pas l’inscription en dépenses du
+remboursement du prêt au Crédit mutuel, en contradiction avec les décisions de justice.
+         La chambre prend note de la volonté de l’ordonnateur de renforcer la sincérité et la
+fiabilité des documents budgétaires à compter du budget primitif 202722.
+
+
+
+
+22
+    Cette amélioration implique la mise en place d'une programmation pluriannuelle des investissements,
+l’établissement des prévisions budgétaires au regard des capacités réelles de financement de la commune et des
+engagements juridiques connus, et la présentation régulière de l'exécution budgétaire aux élus.
+
+
+
+
+                                                     17
+                                                                  COMMUNE DE GANDRANGE
+
+
+
+
+2.2.4 Des progrès à poursuivre en matière de rapprochement de l’inventaire et de
+      l’état de l’actif
+
+        La responsabilité du suivi des immobilisations incombe conjointement à l’ordonnateur,
+qui tient un inventaire, en fonction des entrées et des sorties de biens du patrimoine de la
+commune, et au comptable public, responsable de leur enregistrement et de leur suivi à l’actif
+du bilan. Ces deux documents doivent correspondre afin de renforcer la fiabilité de
+l’information sur le patrimoine de la collectivité, ainsi que sur sa valorisation. Ils sont
+susceptibles de diverger si l’échange d’informations entre l’ordonnateur et le comptable n’est
+pas satisfaisant.
+       La commune de Gandrange a produit un inventaire physique des immobilisations au
+31 décembre 2025. La valeur nette totale de l’inventaire de l’ordonnateur (43 392 301 €)
+présente un écart de 2 028 853 € avec l’état de l’actif fourni par le comptable (45 421 154 €).
+      En janvier 2026, l’ordonnateur a mené des travaux de réforme de biens immobilisés à
+la demande du comptable. Les biens mis à la réforme représentent un montant total de
+639 882 €, ce qui réduit d’autant l’écart entre l’inventaire et l’état de l’actif.
+      La chambre prend note de l’engagement de l’ordonnateur à poursuivre les travaux de
+mise à jour de son inventaire et de rapprochement avec l’état de l’actif, en lien avec le
+comptable.
+
+
+
+2.3 Des régies à mieux contrôler
+
+        La commune de Gandrange a mis en place onze régies de recettes23 (périscolaire, centre
+aéré, colonies de vacances et camps d’adolescents, actions en faveur des aînés, médiathèque,
+location de salles municipales, programmation culturelle, droits de pêche, dons et quêtes,
+photocopies et cimetière) et une régie d’avances (programmation culturelle).
+         Les régies d’avances et de recettes sont une exception au principe de séparation entre
+l’ordonnateur et le comptable. Elles permettent, pour des raisons de commodité, à des agents
+placés sous l’autorité de l’ordonnateur et la responsabilité du comptable, d’exécuter de manière
+limitative et contrôlée, un certain nombre d’opérations. Cette procédure est notamment destinée
+à faciliter l’encaissement de recettes et le paiement de dépenses.
+       Conformément à l’article R. 1617-17 du CGCT, les régisseurs de recettes et d’avances
+sont soumis aux contrôles du comptable public assignataire et de l’ordonnateur.
+        En application de son plan de contrôle sur les régies à enjeux tous les quatre ans, le
+comptable public a procédé à ses derniers contrôles sur place en mars 2022 concernant les
+régies « médiathèque », « droits de pêche », « quêtes et dons » et « actions en faveur des
+aînés ». Les mouvements des régies sont par ailleurs régulièrement contrôlés en trésorerie. Le
+comptable n’a décelé aucune anomalie ni dysfonctionnement sur les régies contrôlées.
+     Le comptable a préconisé la clôture de la régie « photocopies » dont le dernier
+mouvement date de mai 2023. Le 21 mai 2026, dans le cadre du contrôle de la chambre, la
+
+23
+     Voir la liste des régies en annexe n° 2.
+
+
+
+
+                                                18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+commune a pris des arrêtés portant suppression des régies de recettes « médiathèque », « centre
+aéré », « périscolaire » et « colonies de vacances et camps ados », en plus de la suppression de
+la régie « photocopies ».
+        Seules les régies « dons et quêtes », « droits de pêche », « programmation culturelle »
+et « actions en faveur des aînés » demeurent actives. La régie « cimetière » n’est pas utilisée,
+mais n’a pas été supprimée. La chambre invite la commune à poursuivre la clôture des régies
+inactives.
+        Jusqu’à présent, l’ordonnateur n’a procédé à aucun contrôle des régies. Afin de garantir
+la sécurité et la bonne tenue des régies, la chambre rappelle au maire qu’il doit procéder à des
+contrôles réguliers sur chacune des régies de la commune encore actives, et prend note de sa
+volonté de mettre en place, en 2027, un programme annuel de contrôle comprenant un
+calendrier et les vérifications à opérer.
+
+
+ Rappel du droit n° 2 : Procéder dès à présent au contrôle des régies pour garantir leur
+ bonne tenue, conformément aux termes de l’article R. 1617-17 du code général des
+ collectivités territoriales (CGCT).
+
+
+
+
+3 UNE SITUATION FINANCIÈRE TRÈS DÉGRADÉE
+
+       Sauf mention particulière, les éléments d’analyse qui suivent portent uniquement sur le
+budget principal au regard de son poids (supérieur à 90 %) dans le budget de la commune. Les
+données comparatives, issues des comptes de gestion, proviennent de la direction générale des
+finances publiques (DGFiP). Elles portent sur toutes les communes de la strate de 2 000 à
+3 499 habitants du département de la Moselle, de la région Grand Est et de la France entière24.
+        En raison d’un budget primitif insincère, la chambre régionale des comptes a été saisie
+par l’autorité préfectorale en 2025. À la suite de l’avis rendu par la chambre, le conseil
+municipal a adopté une décision modificative comprenant le remboursement quasi-intégral
+d’un emprunt, ainsi qu’un effort de maîtrise des charges et une forte augmentation de la fiscalité
+directe locale pour le financer. L’analyse de l’évolution des données entre 2021 et 2025 doit
+être appréciée à la lumière de cette particularité.
+
+
+
+
+24
+  Pour l’année 2025, les comparaisons ont été établies avec 82 % des communes de la même strate pour le
+département, 79 % pour la région et 83 % pour la France entière.
+
+
+
+
+                                                  19
+                                                                               COMMUNE DE GANDRANGE
+
+
+
+
+3.1 Une capacité d’autofinancement nette durablement négative
+
+
+3.1.1 Des produits de gestion dominés par les ressources fiscales
+
+         Les produits de gestion du budget principal se composent des ressources fiscales, des
+ressources d’exploitation et des ressources institutionnelles. Les premières comportent la
+fiscalité directe locale (principalement la taxe foncière, sur les propriétés bâties et non bâties,
+et une taxe d’habitation résiduelle, ne portant que sur les résidences secondaires) ainsi que la
+fiscalité reversée25. Celle-ci vient, pour plus des trois-quarts, de l’établissement public de
+coopération intercommunal (EPCI) dont la commune est membre (le reste venant de fonds
+nationaux). Ainsi, la communauté de communes des Rives de Moselle, qui perçoit l’intégralité
+de la fiscalité professionnelle prélevée sur son territoire, en reverse une partie à ses communes
+membres, sous la forme d’attributions de compensation26 L’objectif de ce mécanisme est
+d’assurer la neutralité budgétaire des transferts de charges entre l’EPCI et ses communes
+membres.
+        La majorité des ressources d’exploitation (84 % en moyenne sur la période) sont les
+prestations de service (recettes des accueils périscolaires et des accueils de loisir sans
+hébergement (ALSH) pour les enfants et adolescents, recettes de la programmation culturelle
+« Gandrange en fête ») et les revenus locatifs (revenus des immeubles d’habitation et locations
+de salles). Les ressources institutionnelles sont principalement constituées des dotations de
+l’État et de participations de la caisse d’allocations familiales.
+
+
+
+
+25
+   Outre l’attribution de compensation reversée par la communauté de communes, la fiscalité reversée comprend
+la dotation de solidarité communautaire (DSC), le fonds national de garantie individuelle des ressources (FNGIR)
+et le fonds départemental des droits de mutation à titre onéreux (DMTO) pour les communes de moins de
+5 000 habitants.
+26
+   Pour chaque commune, l'attribution de compensation est égale au montant prélevé en matière de fiscalité
+professionnelle sur son territoire, moins celui des charges transférées qu’elle a transférées à son EPCI, au moment
+où celui-ci a lieu. L’EPCI bénéficie donc du dynamisme de cette fiscalité.
+
+
+
+
+                                                       20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             Graphique n° 1 : évolution des produits de gestion de 2021 à 2025, en euros
+
+                                   Ressources d'exploitation (dont produits exceptionnels réels)
+                                   Fiscalité totale (nette)
+                                   Ressources institutionnelles (dotations et participations de l'Etat)
+                                   TOTAL
+                                                                                                    5 731 756
+
+                                         4 241 152             4 563 755          4 504 566
+                                                                                                    618 569
+                     3 945 076
+                                                               749 797              652 059
+                      435 845             512 294
+                                                                                                   4 599 647
+                     2 949 907           3 038 872            3 136 801            3 331 606
+
+                      559 323             689 987              677 158              520 901         513 541
+                       2021                2022                    2023              2024            2025
+
+              Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+       Les ressources fiscales
+         La fiscalité reversée étant relativement stable entre 2021 et 2025 (+ 5 %), le dynamisme
+de la fiscalité totale est porté par la fiscalité directe locale (+ 44 %, en raison de l’augmentation
+très importante des taux en 2025 pour couvrir le remboursement de l’emprunt dû par la
+commune). En euros par habitant, Gandrange perçoit, sur la période, au moins un quart de
+fiscalité de plus que les communes de la même strate géographique. Les taux d’imposition ayant
+été stables entre 2021 et 2023, la progression des ressources fiscales s’explique principalement
+par celle des bases sur cette période (cf. annexe n° 3 pour une présentation détaillée de
+l’évolution des bases et des taux d’imposition).
+
+
+   Graphique n° 2 : les ressources fiscales de 2021 à 2025 en €/habitant à Gandrange et par strate
+
+                  1600
+                                                                                                          1514
+                  1400
+                  1200             983               992                  1022
+                                                                                            1088
+                  1000
+                   800
+                   600
+                   400
+                   200
+                      0
+                                 2021             2022               2023             2024          2025
+
+                                           Strate départementale            Strate régionale
+                                           Strate nationale                 Commune
+
+               Source : CRC Grand Est d’après les données direction départementale des finances publiques (DDFiP)
+
+
+
+
+                                                              21
+                                                                                      COMMUNE DE GANDRANGE
+
+
+
+
+           Les ressources d’exploitation
+        Bien qu’ayant augmenté de 42 % entre 2021 et 2025, les ressources d’exploitation
+représentent 11 % des produits de gestion sur ces deux exercices. En euros par habitant, elles
+sont supérieures à celles des communes de la même strate. Sur la période, les revenus locatifs
+représentent en moyenne 263 000 € par an, les prestations de service en moyenne 232 000 € par
+an et les ventes de produits forestiers, droits de chasse et diverses redevances d’occupation du
+domaine public en moyenne 27 000 € par an.
+
+
+Graphique n° 3 : les ressources d’exploitation (ventes et autres produits courants) de 2021 à 2025 en
+                                €/habitant à Gandrange et par strate
+
+                    250
+
+                                                                                             218
+                    200                                                                                   204
+                                                                      195
+                                                       170
+                    150                157
+
+
+                    100
+
+
+                      50
+
+
+                       0
+                                2021            2022               2023              2024          2025
+
+                                             Strate départementale        Strate régionale
+                                             Strate nationale             Commune
+
+                   Source : CRC Grand Est d’après les données DDFiP
+
+
+           Les ressources institutionnelles
+        En diminution de 8 % entre 2021 et 2025, les ressources institutionnelles de Gandrange
+sont inférieures en euros par habitant à celles des communes de la même strate. En euros par
+habitant, le montant de la dotation globale de fonctionnement (DGF) de la commune est
+particulièrement faible (11 € contre 160 € en moyenne nationale). La commune ne perçoit en
+effet que la part « péréquation » de la DGF (sa part « forfaitaire » correspondant à la
+participation de la commune au redressement des finances publiques27). Entre 2021 et 2025, la
+dotation de compensation de la réforme de la taxe professionnelle (DCRTP), et les
+compensations pour les exonérations de taxe foncière décidées par le législateur (qui
+représentent plus des deux-tiers des ressources institutionnelles) ont respectivement diminué de
+10,7 % et de 36,5 %.
+
+
+
+
+27
+     D’après l’article 159 de la loi de finances pour 2018.
+
+
+
+
+                                                              22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   Graphique n° 4 : les ressources institutionnelles (dotations et participations) de 2021 à 2025 en
+                               €/habitant à Gandrange et par strate
+
+               300
+
+               250
+                                                 225             221
+               200
+                                 186
+                                                                                      170          169
+               150
+
+               100
+
+                50
+
+                  0
+                          2021            2022              2023              2024          2025
+
+                                       Strate départementale       Strate régionale
+                                       Strate nationale            Commune
+
+              Source : CRC Grand Est d’après les données DDFiP
+
+
+
+3.1.2 Des charges de gestion courante bien supérieures à celles des communes de la
+      même strate et très rigides
+
+        Les charges de gestion du budget principal se composent des charges à caractère
+général, des charges de personnel, des subventions de fonctionnement et des autres charges de
+gestion. Alors que les charges d’intérêt ne sont pas prises en compte dans le calcul de l’excédent
+brut de fonctionnement (EBF), elles sont intégrées dans celui de la capacité d’auto-financement
+(CAF) brute. C’est pourquoi la chambre a fait le choix de les analyser avec les charges de
+gestion.
+        Sur la période examinée, les charges de personnel représentent en moyenne 57 % des
+charges totales, les charges à caractère général 35 %, les autres charges de gestion courante 5 %
+et les subventions de fonctionnement versées par la commune 3 %.
+       Hors charges d’intérêts, les charges de gestion ont augmenté de 11,2 % entre 2021 et
+2025. Les charges de personnel, les charges à caractère général et les autres charges de gestion
+courantes ont augmenté respectivement de 11,9 %, 12 % et 10,6 %, tandis que les subventions
+de fonctionnement versées par la commune ont baissé de 14,6 %.
+
+
+
+
+                                                       23
+                                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+ Graphique n° 5 : évolution des charges de gestion et des charges d’intérêt de 2021 à 2025, en euros
+
+                  5 000 000                                                                        4 635 750
+                                                                     4 491 244       4 343 856
+                  4 500 000                          4 008 809
+
+                  4 000 000         3 623 997
+
+                  3 500 000
+                                                                                                 2 349 615
+                  3 000 000                                      2 403 547
+                                                                                 2 402 881
+                  2 500 000                     2 213 925
+                                2 097 576
+                  2 000 000
+                                                                                                 677 442
+                  1 500 000
+
+                  1 000 000
+                                                                 1 638 019       1 510 926
+                                1 194 231       1 407 023                                        1 336 500
+                   500 000
+
+                          0
+                                  2021              2022           2023            2024            2025
+
+                                Autres charges de gestion (dont charges exceptionnelles réelles)
+                                Subventions de fonctionnement (dont subventions exceptionnelles)
+                                Charges de personnel
+                                Charges d'intérêt
+                                Charges à caractère général
+                                TOTAL
+
+               Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+        Le ratio de rigidité des charges structurelles permet d’apprécier le poids des dépenses
+obligatoires (charges de personnel, participations/contingents obligatoires et charges d’intérêts)
+dans l’ensemble des produits communaux. Sur la période 2021-2024, celui de Gandrange est
+supérieur de 9 à 14 points à ceux des communes de la même strate démographique. En 2025, il
+tend à se rapprocher des communes comparables sous l’effet des mesures d’économies prises
+en vue de rembourser l’emprunt dû.
+
+
+
+
+                                                           24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Graphique n° 6 : le ratio de rigidité des charges structurelles de Gandrange et par strate
+                                             de 2021 à 2025
+
+                       60%          55%         54%            55%            56%
+                       50%
+                                                                                           46%
+                       40%
+                       30%
+                       20%
+                       10%
+                        0%
+                                 2021        2022          2023        2024         2025
+
+                                 Commune            Strate nationale      Strate régionale
+
+                      Source : CRC Grand Est d’après ANAFI
+
+
+       Les charges à caractère général
+        La consommation des énergies et fluides ainsi que les achats de fournitures constituent
+le premier poste de dépenses des charges à caractère général. Après un pic en 2023 et 2024
+(600 000 € par an environ) à cause de la crise énergétique, ces dépenses ont retrouvé, en 2025,
+leur niveau de 2022 (467 000 € environ).
+       Le deuxième poste de dépenses concerne l’entretien et les réparations des biens
+communaux. Il diminue cependant de 18 % entre 2021 et 2025, en raison notamment de la
+recherche d’économies en 2025.
+        Une des spécificités de Gandrange est l’importance des moyens dédiés aux fêtes et
+cérémonies : 14 % des charges de gestion entre 2022 et 2024 (entre 200 000 € et 250 000 €
+selon les années). Ces dépenses incluaient notamment chaque année la fête de la Saint-Jean
+pour environ 35 000 €, l’organisation de festivités pour la fête des mères pour environ 9 000 €,
+la programmation culturelle de la salle des fêtes de Gandrange pour environ 35 000 € (49 627 €
+en 2023) et diverses manifestations et cadeaux pour les seniors pour environ 30 000 €. En 2025,
+ces dépenses ont été réduites à 60 594 €, soit 4,5 % des charges de gestion (dont 3 460 € pour
+la programmation culturelle de la salle des fêtes et 553 € pour la fête de la Saint Jean).
+       Enfin, l’augmentation de la fiscalité directe locale en 2025 a eu un impact sur les
+finances de la commune qui a vu sa taxe foncière passer de 80 643 € en 2024 à 178 776 € en
+2025.
+
+
+
+
+                                                    25
+                                                                                   COMMUNE DE GANDRANGE
+
+
+
+
+ Graphique n° 7 : les charges à caractère général de 2021 à 2025 en €/habitant à Gandrange et par
+                                               strate
+
+              600
+                                                                  534
+              500                                                                      494
+                                                 459
+                                                                                                           440
+              400               398
+
+              300
+
+              200
+
+              100
+
+                 0
+                         2021             2022               2023               2024                2025
+
+                                       Strate départementale        Strate régionale
+                                       Strate nationale             Commune
+
+             Source : CRC Grand Est d’après les données DDFiP
+
+
+       Les charges de personnel
+        Sur la période 2021-2025, les charges de personnel représentent en moyenne 54,5 % des
+charges de gestion courante (57,9 % en 2021 et 50,7 % en 2025). Les effectifs pourvus (en
+ETPT ou équivalents temps pleins travaillés) se sont accrus de 42,3 à 50 ce que l’ancien
+ordonnateur explique par l’internalisation des animateurs du périscolaire (de 1,8 ETPT en 2021
+à 8,44 en 2022).
+
+
+     Graphique n° 8 : évolution des effectifs (en ETPT) et des charges de personnel (en euros)
+
+           2450 000                                    2403 547         2402 881                      60,0
+           2400 000                                                                     2349 615
+           2350 000                                                                                   50,0
+                                         50,1             50,9           50,0                50,0
+           2300 000
+           2250 000                                                                                   40,0
+                          42,3         2213 925
+           2200 000
+                                                                                                      30,0
+           2150 000
+                        2097 576
+           2100 000                                                                                   20,0
+           2050 000
+           2000 000                                                                                   10,0
+           1950 000
+           1900 000                                                                                   0,0
+                          2021          2022              2023           2024                2025
+
+                             Charges de personnel (en €)
+                             Effectifs pourvus en ETPT (équivalent temps plein travaillé)
+
+        Source : CRC Grand Est d’après les comptes de gestion, l’annexe sur l’état du personnel aux comptes
+        administratifs, le compte financier unique 2025 et les rapports sociaux uniques annuels
+
+
+
+
+                                                       26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       D’après les données nationales28, alors qu’une commune de 2 000 à 3 499 habitants
+employait en moyenne 30 agents au 31 décembre 2023, Gandrange en comptait à la même date
+près du double (58), ce qui correspond davantage au nombre moyen d’agents d’une commune
+de 3 500 à 4 999 habitants (56). En euros par habitant, les charges de personnel de Gandrange
+représentent également près du double des communes de la même strate démographique.
+
+
+     Graphique n° 9 : les charges de personnel de 2021 à 2025 en €/habitant à Gandrange et par strate
+
+                  900
+                  800                                               783                  785          775
+                  700               699             723
+
+                  600
+                  500
+                  400
+                  300
+                  200
+                  100
+                     0
+                             2021            2022              2023              2024          2025
+
+                                          Strate départementale       Strate régionale
+                                          Strate nationale            Commune
+
+                 Source : CRC Grand Est d’après les données DDFiP
+
+
+          Les subventions de fonctionnement
+       Les subventions de fonctionnement comprennent la subvention versée par le budget
+général de la commune au centre communal d’action sociale (CCAS), depuis 2025 la
+subvention d’équilibre au budget annexe résidence senior, ainsi que les subventions versées aux
+personnes morales (associations) et physiques (Gandrangeois) de droit privé.
+       La commune se singularise par des subventions à ses habitants (prime de naissance de
+30 € par enfant, subvention scolaire de 50, 60 ou 120 € par enfant selon son âge). Jusqu’en
+2024, les subventions aux personnes physiques ont ainsi représenté en moyenne environ
+19 000 € par an. En 2025, seules les primes de naissance ont été maintenues.
+       S’agissant des subventions aux associations, la commune s’est dotée en juillet 2026, au
+cours du contrôle de la chambre, d’un règlement d’attribution des subventions.
+
+
+
+
+28
+  Source : https://www.collectivites-locales.gouv.fr/etudes-et-statistiques/acces-par-thematique/general/les-
+collectivites-locales-en-chiffres.
+
+
+
+
+                                                          27
+                                                                                      COMMUNE DE GANDRANGE
+
+
+
+
+           Les autres charges de gestion courante
+         Les autres charges de gestion courante, pour lesquelles les dépenses de Gandrange sont
+comparables à celles des autres communes de la même strate démographique, comprennent
+principalement les indemnités des élus (cf. supra) et les contributions aux organismes de
+regroupement (en l’espèce, essentiellement le syndicat intercommunal d’assainissement de la
+vallée de l’Orne – SIAVO, qui compte onze communes). La commune de Gandrange ayant
+confié uniquement la gestion de sa compétence relative aux eaux pluviales au SIAVO, elle
+assure le financement des dépenses correspondantes (part fixe, actuellement fixée à 30 € par
+abonné29, et part variable correspondant aux travaux d’investissement réalisés sur son
+territoire).
+
+
+ Graphique n° 10 : les autres charges de gestion courante de 2021 à 2025 en €/habitant à Gandrange
+                                            et par strate
+
+                     140
+                                                                      119
+                                                                                             114
+                     120                           106
+
+                                   90
+                     100
+                                                                                                          90
+                      80
+
+                      60
+
+                      40
+
+                      20
+
+                       0
+                                2021             2022              2023              2024          2025
+
+                                              Strate départementale       Strate régionale
+                                              Strate nationale            Commune
+
+                   Source : CRC Grand Est d’après les données DDFiP
+
+
+           Les charges d’intérêt
+        Les charges d’intérêt représentent 14 % des charges de gestion courante en 2025
+(677 442 €), contre 2 % en moyenne les autres années (71 000 € environ en moyenne entre 2021
+et 2024). En dehors de cette année atypique, elles sont néanmoins légèrement supérieures à
+celles des communes de la même strate.
+
+
+
+
+29
+     À titre indicatif, cette part s’élève à 42 180 € pour 2026.
+
+
+
+
+                                                             28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Graphique n° 11 : les charges financières de 2021 à 2025 en €/habitant à Gandrange et par strate
+
+                 250
+                                                                                                            231
+                 200
+
+                 150
+
+                 100
+
+                                   21               19                27
+                  50                                                               26
+
+                   0
+                              2021               2022              2023             2024             2025
+
+                                          Strate départementale            Strate régionale
+                                          Strate nationale                 Commune
+
+                 Source : CRC Grand Est d’après les données DDFiP
+
+
+
+3.1.3 Une capacité d’autofinancement brute insuffisante pour couvrir l’annuité en
+      capital de la dette
+
+        La capacité d’autofinancement (CAF) brute, qui correspond au résultat de
+fonctionnement de la commune (différence entre les produits et les charges de gestion) auquel
+sont retranchées les charges financières, est faible de 2021 à 2024. Dès 2022, elle est même
+inférieure au montant annuel du remboursement du capital de la dette. Son augmentation, en
+2025, est entièrement utilisée pour rembourser l’emprunt dû par la commune. Par conséquent,
+la CAF nette, qui mesure la capacité de la collectivité à dégager au niveau de son
+fonctionnement des ressources propres pour financer ses dépenses d'équipement, une fois ses
+dettes remboursées, est négative depuis 2022.
+
+
+                    Graphique n° 12 : évolution de la CAF nette de 2021 à 2025
+
+                       2 500 000                                                                   2 182 087
+                       2 000 000
+                       1 500 000
+                                                                                              1 103 241
+                       1 000 000
+                                   371 427          343 908
+                        500 000         342 959245 506                 346 254      331 091
+                                                                   71 905      178 495
+                              0
+                                        28 468           -98 401
+                       -500 000                                                     -152 596
+                                                                      -274 349                      -1 078 846
+                    -1 000 000
+                    -1 500 000
+                                        2021            2022          2023           2024           2025
+
+                               CAF brute           Remboursement capital de la dette             CAF nette
+
+                  Source : CRC Grand Est d’après les comptes de gestion
+
+
+
+
+                                                           29
+                                                                             COMMUNE DE GANDRANGE
+
+
+
+
+       La commune de Gandrange ne dégage donc pas suffisamment d’épargne de son
+fonctionnement pour rembourser sa dette et financer une partie de ses investissements.
+
+
+
+3.2 Un financement propre insuffisant pour couvrir les dépenses
+    d’équipement
+
+
+3.2.1 Des dépenses d’équipement en forte baisse
+
+       Les dépenses d’investissement sont principalement composées des dépenses
+d’équipement et du remboursement du capital annuel de la dette. La part de celui-ci dans les
+dépenses d’investissement s’accroit tout au long de la période, tandis que celle des dépenses
+d’équipement diminue.
+
+
+    Graphique n° 13 : évolution des principales dépenses d’investissement de 2021 à 2025 (en €)
+
+               2 500 000
+
+
+               2 000 000
+
+
+               1 500 000      342 959
+                                             343 908
+                                                                                           2 182 087
+               1 000 000                                     346 254
+                                                                           331 091
+                500 000       990 780
+                                             813 960
+                                                             413 920                 215 765       142 460
+                       0
+                               2021            2022            2023           2024             2025
+
+                           Dépenses d'équipement        Remboursement capital annuel de la dette
+
+             Source : CRC Grand Est d’après les comptes de gestion
+
+
+        Après le financement de deux importantes opérations d’équipement en 2020 (la
+requalification d’un quartier à Boussange pour 1,65 M€ et des travaux sur l’ancien site Arcelor
+Mittal pour 0,7 M€), les dépenses d’équipement ont connu une baisse très nette sur la période
+2021-2025. Les investissements pluriannuels passent ainsi de 882 441 € en 2021 à 136 960 €
+en 2025, pour un montant total de 2,5 M€ sur ces cinq années.
+        Les principales opérations ont porté sur la voirie communale, la rénovation du site du
+tennis club (toiture), la fin des travaux de requalification du quartier de Boussange, des travaux
+de rénovation et l’acquisition d’équipements pour l’espace culturel, le centre technique
+municipal, l’hôtel de ville et les écoles (détail en annexe n° 3). Les subventions
+d’investissement ont, en moyenne, contribué à financer ces dépenses à hauteur de 7 %.
+
+
+
+
+                                                       30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       En euros par habitant, les dépenses directes d’équipement sont très en-deçà de celles des
+communes de la même strate à partir de 2023. Par conséquent la commune court le risque de
+ne plus avoir les capacités de renouveler ses immobilisations.
+
+
+ Graphique n° 14 : dépenses directes d’équipement en €/habitant de 2021 à 2025 à Gandrange et par
+                                              strate
+
+                  500
+                  450
+                  400
+                  350               339
+                  300
+                                                    282
+                  250
+                  200                                              194
+                  150
+                  100
+                                                                                         72
+                   50                                                                                 47
+                    0
+                             2021            2022              2023              2024          2025
+
+                                          Strate départementale       Strate régionale
+                                          Strate nationale            Commune
+
+                Source : CRC Grand Est d’après les données DDFiP
+
+
+
+3.2.2 Des dépenses d’investissement financées essentiellement par le fonds de
+      roulement
+
+       Pour financer leurs investissements, les communes disposent de leur CAF nette, de
+l’emprunt, des subventions et dotations d’investissement30, des cessions d’actif, et
+éventuellement de la taxe d’aménagement. Elles peuvent également mobiliser leur fonds de
+roulement (FDR)31.
+        Entre 2021 et 2025, la commune de Gandrange a puisé dans son fonds de roulement à
+hauteur de 3 M€ et n’a contracté aucun emprunt. Ses investissements ont été financés à 70 %
+par la mobilisation du fonds de roulement.
+
+
+
+
+30
+  Dont le fonds de compensation de la taxe sur la valeur ajoutée (FCTVA).
+31
+  Le fonds de roulement est égal à la différence entre les financements disponibles à plus d'un an (les dotations et
+les réserves, les subventions d'équipement, les emprunts) et les immobilisations (investissements réalisés et en
+cours de réalisation).
+
+
+
+
+                                                          31
+                                                                               COMMUNE DE GANDRANGE
+
+
+
+
+      Graphique n° 15 : part des moyens de financement des investissements entre 2021 et 2025
+
+
+                                              2%
+
+                                                   4%
+                                                        7%                       Taxe d'aménagement
+
+                                                                                 Subventions d'équipement
+                                                                                 reçues
+                                                              17%
+                                                                                 Cessions d'actifs
+
+                                                                                 FCTVA
+
+                             70%
+                                                                                 Mobilisation FDR
+
+
+
+
+              Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+3.3 Une situation bilancielle fragile
+
+
+3.3.1 Un encours de dette par habitant encore élevé
+
+     Le coût total du remboursement de l’emprunt et du contentieux avec le Crédit mutuel
+Fin 2017, la commune de Gandrange a décidé unilatéralement d’interrompre le remboursement d’un
+emprunt contracté auprès du Crédit mutuel. Condamnée en 2021 en première instance à respecter ses
+engagements envers la banque, la commune a fait appel. Le jugement rendu en 2024 a confirmé
+l’obligation de remboursement immédiat de la totalité de l’emprunt contracté (capital et intérêts),
+assortie d’indemnités de remboursement anticipé, de pénalités de retard et de frais et dépens.
+La commune et l’organisme bancaire se sont accordés pour un montant total limité à 3 M€, au lieu des
+3 117 024 € attendus. Les intérêts et les frais de recouvrement à compter du 10 octobre 2025 jusqu’à la
+date effective du paiement n’ont pas été réclamés par la banque.
+La commune a remboursé le capital et les intérêts le 16 octobre 2025. Les autres paiements ont suivi en
+fonction de la disponibilité de la trésorerie. Le surcoût total de cet emprunt s’élève à 958 865 € (dont
+248 210 € d’indemnités de remboursement anticipé) : 457 210 € ont été versés en 2025 et 501 655 €
+relèvent de l’exercice 2026, faute de crédits suffisants en fin d’année 2025.
+La chambre constate que la commune disposait, en 2021, d’une trésorerie suffisante pour rembourser la
+totalité de l’emprunt, ce qui lui aurait permis d’économiser 710 655 €.
+
+       La commune de Gandrange n’a pas souscrit de nouveaux emprunts sur la période
+2021-2025. En 2026, la commune rembourse trois emprunts. L’un d’eux verra sa dernière
+échéance en octobre 2027. La commune dégagera alors 200 000 € par an sur la section
+d’investissement au titre du remboursement en capital. Les deux autres emprunts, souscrits en
+août 2019 auprès de deux organismes bancaires différents pour 1,75 M€ chacun, courent
+
+
+
+                                                        32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+jusqu’en 2044. Ils totalisent environ 135 000 € de remboursement en capital sur les prochains
+exercices.
+
+
+                 Graphique n° 16 : évolution de l’encours de dette de 2021 à 2025
+
+               8 000 000
+
+               7 000 000       6 330 388
+                                                5 987 342
+               6 000 000                                       5 641 889
+                                                                              5 311 262
+               5 000 000
+
+               4 000 000
+                                                                                              3 121 817
+               3 000 000
+
+               2 000 000
+
+               1 000 000
+
+                       0
+                               2021             2022           2023           2024            2025
+
+                            Encours de dette au 1er janvier     Encours de dette au 31 décembre
+
+               Source : CRC Grand Est d’après les comptes de gestion
+
+
+       À la suite du remboursement total de l’emprunt contracté auprès du Crédit mutuel,
+l’encours de dette et la capacité de désendettement du budget principal ont fortement diminué
+au 31 décembre 2025. Celle-ci est passée de 20,2 années en 2024 à 2,4 années en 2025, le
+niveau médian national étant de 3 ans en 2024.
+       Malgré tout, le montant de l’encours de dette en euros par habitant de Gandrange
+demeure élevé par rapport aux communes de la même strate démographique en 2025 (1 028 €,
+contre 594 € pour la strate départementale, 633 € pour la strate régionale et 632 € pour la strate
+nationale).
+
+
+
+
+                                                       33
+                                                                                     COMMUNE DE GANDRANGE
+
+
+
+
+ Graphique n° 17 : évolution de l’encours de dette en €/habitant de 2021 à 2025 à Gandrange et par
+                                               strate
+
+                       2500
+                                         2109         1955
+                       2000                                          1839
+                                                                                      1733
+                       1500
+
+                       1000                                                                     1028
+
+                        500
+
+                           0
+                                  2021           2022             2023           2024        2025
+
+                                          Strate départementale          Strate régionale
+                                          Strate nationale               Commune
+
+                      Source : CRC Grand Est d’après les données DDFiP
+
+
+
+3.3.2 Un fonds de roulement et une trésorerie à stabiliser
+
+       Le fonds de roulement, qui permet de couvrir le décalage entre encaissement des recettes
+et paiement des dépenses, a connu une baisse constante depuis 2021 et une chute en 2025 en
+raison de la forte baisse des dettes financières. En nombre de jours de charges courantes, il ne
+représente plus que 36,8 jours en 2025, contre 139,1 jours en 2024.
+        La trésorerie, qui résulte de la différence entre le fonds de roulement et le besoin en
+fonds de roulement (BFR)32 diminue fortement en raison de la baisse du fonds de roulement.
+Elle ne représente que 23,2 jours de charges courantes au 31 décembre 2025 alors qu’en 2024,
+elle permettait de couvrir encore environ trois mois de charges courantes (119,9 jours).
+        Bien que le fonds de roulement et la trésorerie de Gandrange diminuent fortement, le
+fonds de roulement demeure encore supérieur au besoin en fonds de roulement, ce qui signifie
+que la commune peut honorer ses créances.
+        Au regard du niveau de sa trésorerie fin 2025, la chambre invite la commune de
+Gandrange à élaborer un plan de trésorerie lui permettant de s’assurer de respecter au quotidien
+ses obligations auprès de ses créanciers.
+
+
+
+
+32
+  Le besoin en fonds de roulement (BFR) traduit le décalage entre encaissement des recettes et paiement des
+dépenses. Il est égal à la différence entre l'ensemble des créances et stocks et les dettes à court terme (dettes
+fournisseurs, dettes fiscales et sociales...). Une créance constatée, non encaissée, génère un besoin de fonds de
+roulement (c'est-à-dire de financement) alors qu'une dette non encore réglée vient diminuer ce besoin.
+
+
+
+
+                                                         34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                Graphique n° 18 : évolution de la trésorerie nette de 2021 à 2025 (en €)
+
+                 3 500 000
+
+                 3 000 000                2 758 401
+                                                             2 431 772
+                 2 500 000
+
+                 2 000 000                                                      1 736 223
+                                                                                                   1 427 074
+                 1 500 000
+
+                 1 000 000
+
+                   500 000                                                                                        295 039
+
+                         0
+                                   2021               2022               2023               2024               2025
+                  -500 000
+
+                             Fonds de roulement net global                  Besoin en fonds de roulement global
+                             Trésorerie nette
+
+               Source : CRC Grand Est d’après les comptes de gestion
+
+
+
+
+3.4 Le budget annexe résidence senior : un risque durable pour les
+    finances communales
+
+       Le budget annexe résidence senior a été créé en 2023. La résidence, qui comprend
+65 logements répartis en trois bâtiments, a été inaugurée en avril 2023 et les premiers locataires
+ont emménagé en septembre 2023. L’exercice budgétaire 2023 est donc incomplet et l’analyse
+financière de ce budget annexe ne porte que sur les seuls exercices 2024 et 2025.
+
+
+3.4.1 Un montage juridique très contraignant pour la commune
+
+        Dans le cadre du projet approuvé par délibération en date du 17 décembre 2019, un
+montage juridique tripartite33 a été mis en place : un promoteur a acheté l’emprise et construit
+la résidence, qu’il a ensuite vendue à un bailleur social34. Ce dernier s’est chargé de l’obtention
+des agréments et loue les logements au centre communal d’action sociale (CCAS) de
+Gandrange, avec lequel il a conclu une convention en date du 27 juin 2023, pour une durée de
+douze ans.
+        Alors qu’un CCAS est un établissement public administratif doté d'une personnalité
+morale distincte de la commune, disposant d’une autonomie administrative et financière
+vis-à-vis de la commune, cette dernière a fait le choix de confier la gestion locative au CCAS
+
+
+
+33
+   Préambule de la convention du 27 juin 2023 entre le bailleur social et le centre communal d’action sociale de
+Gandrange représenté par son maire.
+34
+   Vente en l’état futur d’achèvement.
+
+
+
+
+                                                              35
+                                                                                 COMMUNE DE GANDRANGE
+
+
+
+
+(gestion des entrées et sorties des résidents) et d’assurer la gestion financière de la convention,
+via un budget annexe dédié35.
+       Compte tenu de la conclusion de la convention avec le CCAS, il aurait été plus cohérent
+que ce soit lui qui porte la gestion financière par un budget annexe spécifique (même si
+financièrement, cela aurait été neutre pour la commune, qui aurait dû accroître ses transferts
+financiers au CCAS à due concurrence).
+        Par ailleurs, la chambre constate qu’aux termes de la convention, la commune de
+Gandrange assume indirectement seule le risque locatif, puisque « le CCAS s’engage à prendre
+en location l’ensemble des 65 logements de la résidence et à en rester locataire pendant toute
+la durée d’occupation de la résidence, même partielle et à en payer le loyer »,
+« indépendamment de l’existence des contrats de sous-location en cours, de l’état de vacance
+des logements et de la situation d’impayés de la part de sous-locataires »36. « Le CCAS fait son
+affaire de la vacance des logements le cas échéant ainsi que des impayés »37.
+        Pour l’ensemble de ces risques, le loyer facturé par le bailleur à Gandrange n’est
+inférieur que de 3 % au plafond annuel théorique de loyers perceptibles. Ainsi, en 2023, le
+bailleur a estimé que le plafond des loyers perceptibles (au regard des règles les encadrant)
+s’élevait à 319 611 € pour une année complète et qu’il pouvait facturer à la commune
+310 023 €38, soit un très faible écart (9 500 € environ), qui risque d’être absorbé par le montant
+des charges non récupérables (estimées en juin 2023 à 5 230 €)39.
+        De plus, si le CCAS assume logiquement les charges ordinaires du locataire, il assume
+en outre certaines charges et obligations dues par le propriétaire, notamment l’entretien courant
+et les menues réparations. De façon générale le bailleur ne prend en charge que la mise en place
+ou le remplacement complet/la réfection complète. Pour la serrurerie, les plafonds et les
+revêtements muraux, même le remplacement total est à la charge du gestionnaire40.
+       De surcroît, certains travaux pris en charge par le bailleur sont refacturés ensuite au
+CCAS (réparation et entretien de la production de chauffage, de l’ascenseur, de la ventilation
+mécanique contrôlée (VMC)/réseaux, réparation, entretien et contrôle du désenfumage, de
+l’alarme et de la détection incendie, ainsi que réparation-entretien de l’éclairage de sécurité).
+Le CCAS prend également directement en charge de nombreuses autres dépenses telles que
+l’eau et l’électricité des parties communes, la maintenance de la climatisation de la salle
+commune, l’entretien de la toiture-terrasse ainsi que des communs intérieurs et extérieurs.
+
+
+
+
+35
+   Décision du maire en date du 14 avril 2023.
+36
+   Convention du 27 juin 2023, partie I-Modalités de gestion de la résidence, I-A-Logements, 1-Baux sous statut
+HLM.
+37
+   Convention du 27 juin 2023, partie I-Modalités de gestion de la résidence, I-A-Logements, 2-Sous-location.
+38
+   Annexe 4 de la convention du 27 juin 2023, tableau des surfaces et prévisionnel des loyers, réalisé par le bailleur
+en février 2023.
+39
+   Annexe 6 de la convention du 27 juin 2023, estimatif des charges prévisionnelles (fluides, ascenseurs, VMC,
+chaudières, entretien communs et extérieur notamment) valeur juin 2023.
+40
+   Annexe 7 de la convention du 27 juin 2023, grille d’analyse du plan d’entretien bailleur / gestionnaire par nature
+des ouvrages (couverture, façades, menuiseries extérieures, serrurerie, équipements techniques production
+chauffage, revêtements – sols, muraux, plafonds, aménagement extérieur, sécurité).
+
+
+
+
+                                                         36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.4.2 Un budget annexe structurellement déficitaire, nécessitant un abondement du
+      budget principal de la commune
+
+        Les produits de gestion sont principalement constitués des loyers, qui sont contraints
+par la convention du 27 juin 2023 (qui renvoie à la convention APL – aide personnalisée au
+logement – sur le plafonnement des loyers), des charges récupérables et de la subvention
+d’équilibre du budget général. Leur augmentation de 22,4 % entre 2024 et 2025 n’est due
+qu’aux charges récupérables, les revenus locatifs restant stables.
+        Les charges de gestion comprennent pour l’essentiel toutes les dépenses mises à la
+charge de Gandrange par la convention du 27 juin 2023. Si elles augmentent dans les mêmes
+proportions que les produits entre 2024 et 2025 (+ 23,1 %), le risque de les voir augmenter plus
+fortement dans les prochaines années est important, en vue d’assurer la maintenance et
+l’entretien des bâtiments de la résidence.
+
+
+      Graphique n° 19 : évolution de l’excédent brut de fonctionnement de 2021 à 2025 (en €)
+
+        600 000                                                              556 389 544 836
+
+        500 000                                   454 448 442 286
+
+        400 000
+
+        300 000
+
+        200 000
+                       131 673
+                                 110 463
+        100 000
+                            21 209                       12 162                    11 553
+               0
+                             2023                        2024                       2025
+
+                       Produits de gestion                    Charges de gestion
+                       Excédent brut de fonctionnement
+
+       Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025
+
+
+      Le budget annexe n’ayant pas d’emprunt à sa charge, la capacité d’autofinancement
+(CAF) nette est égale à l’excédent brut de fonctionnement (EBF).
+       Dès 2024, les dépenses d’équipement sont supérieures au financement propre
+disponible, ce qui entraine un besoin de financement de ce budget.
+
+
+
+
+                                                         37
+                                                                                           COMMUNE DE GANDRANGE
+
+
+
+
+              Tableau n° 3 : le financement des investissements du budget annexe résidence senior
+
+                               En €                             2023                   2024                  2025
+            EBF = CAF brute = CAF nette ou
+                                                                      21 209               12 162                 11 553
+            disponible
+            + Fonds de compensation de la TVA
+                                                                           0                      0                 3 379
+            (FCTVA)
+            = Financement propre disponible                           21 209               12 162                 14 932
+            - Dépenses d'équipement (y compris
+                                                                       2 988               20 600                 30 082
+            travaux en régie)
+            +/- Variation autres dettes et
+                                                                   - 25 904                   - 730                 - 707
+            cautionnements
+            = Besoin (-) ou capacité (+) de
+                                                                      44 126               - 7 708              - 14 443
+            financement propre
+
+         Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025
+
+
+          La trésorerie du budget annexe a constamment diminué depuis 2023 pour s’établir à 13
+   jours de charges courantes à fin 2025, ce qui est très faible.
+
+
+              Tableau n° 4 : la trésorerie nette du budget annexe résidence senior au 31 décembre
+
+     Au 31 décembre en €                          2023                             2024                             2025
+Fonds de roulement net global                               44 126                            36 418                          21 975
+- Besoin en fonds de
+                                                             9 937                             4 748                           2 614
+roulement global
+= Trésorerie nette                                          34 189                            31 670                          19 361
+  en nombre de jours de
+                                                                113                             26,1                                  13
+charges courantes
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025. Le besoin en fonds de roulement global
+a été retraité des 44 000 € de la subvention d’équilibre versée par le budget principal, dont l’encaissement n’a été effectif qu’en
+début d’année 2026
+
+
+           Même si les questions relatives au contenu de la convention regardent au premier chef
+   le président du centre communal d’action sociale en l’état actuel du montage juridique, la
+   chambre attire l’attention de la commune sur le risque financier que représente pour elle, ce
+   budget annexe.
+
+
+
+
+                                                                 38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 DES MARGES DE MANŒUVRE RÉDUITES POUR L’AVENIR
+
+       En concertation avec l’ordonnateur, la chambre s’est livrée à une analyse prospective
+du budget principal sur les exercices 2027 à 2030, à partir du budget adopté en 2026. Trois
+scénarios différents ont été élaborés, selon plusieurs hypothèses en matière de fiscalité directe
+locale et de dépenses d’équipement. Les principaux projets d’équipement sur la mandature
+portent sur la végétalisation des cours d’écoles et les équipements sportifs.
+       Il s’agit d’un exercice différent de celui auquel la chambre s’est livrée en 2025 auprès
+de la commune de Gandrange. En 2025, la chambre est intervenue en appui du préfet de la
+Moselle en vue de rétablir l’équilibre budgétaire de la commune. Dans le présent exercice, elle
+dessine des grandes tendances, qui dépendent fortement des hypothèses retenues et de la
+capacité de la commune à les mettre en œuvre dans la durée.
+
+
+
+4.1 Les données constantes sur les trois scénarios
+
+       Les hypothèses suivantes ont été retenues dans toutes les simulations :
+  - en matière de ressources fiscales propres, il a été appliqué aux bases 2026 le taux
+    d’évolution constaté entre 2025 et 2026. Seules les hypothèses sur les taux varient d’un
+    scénario à l’autre ;
+  - le maintien de la fiscalité reversée à son niveau voté pour 2026 ;
+  - une progression des ressources d’exploitation différenciée selon leur nature (maintien des
+    revenus locatifs à leur niveau voté pour 2026, augmentation des recettes des services selon
+    la tendance constatée depuis 2023 et montant annuel moyen constaté sur la période
+    2021-2025 pour les recettes tirées de la vente de bois) ;
+  - une évolution des ressources institutionnelles conforme à la variation annuelle moyenne
+    constatée entre 2021 et 2025 ;
+  - le maintien de toutes les charges de gestion à leur niveau voté pour 2026, dans un objectif
+    de rigueur de la part de l’équipe municipale en vue de dégager un excédent de
+    fonctionnement. Par exemple, pour maintenir les charges de personnel à leur niveau de
+    2026, il est envisagé de ne pas remplacer des départs en retraite ;
+  - la prise en compte de tous les emprunts de la commune conformément à leurs tableaux
+    d’amortissements, avec la fin du remboursement d’un emprunt de 2 M€ en 2027, et
+    l’absence de souscription de tout nouvel emprunt entre 2026 et 2030 ;
+  - le maintien du FCTVA à son niveau voté pour 2026 ;
+  - une absence de perception de subventions d’investissement en 2026 et 2027, puis une
+    estimation de leur montant au quart du montant des dépenses d’équipement prévues ;
+  - le produit de la cession du terrain de l’ancien centre de recherche Arcelor Mittal, estimé à
+    2 M€, a été inscrit, par prudence, en 2027, compte tenu d’un contentieux en cours introduit
+    par un candidat dont le dossier n’a pas été retenu dans le cadre de l’appel à projet lancé par
+    la commune (réalisation d’une centaine de logements). Le calendrier de l’encaissement de
+    cette recette exceptionnelle est en effet incertain.
+
+
+
+
+                                               39
+                                                                           COMMUNE DE GANDRANGE
+
+
+
+
+       N’ont été pris en compte dans aucun des scénarios, soit en raison du calendrier dépassant
+2030, soit en raison d’une difficulté à estimer avec suffisamment de précision les montants en
+jeu :
+     - les recettes de fiscalité directe locale (augmentation des bases de taxe foncière sur les
+       propriétés bâties et non bâties) que la construction des logements précédemment cités
+       devrait engendrer ;
+     - les recettes de taxe d’aménagement liées à l’installation d’un centre logistique (AGCO41)
+       sur le site de l’ancienne aciérie déconstruite : si elles sont certaines dans leur principe, ce
+       seront des recettes exceptionnelles, le moment de leur versement n’est pas connu et leur
+       montant n’a pas encore été estimé par les services fiscaux ;
+     - la cession de certains bâtiments communaux, qui représentent 16 logements dont la vétusté
+       risque d’engendrer des coûts de travaux importants (les revenus locatifs tirés de ces
+       logements sont de l’ordre de 300 000 € annuels).
+
+
+
+4.2 Scénario n° 1 : une baisse trop importante des taux de fiscalité en 2026
+    et 2027 pour faire face aux dépenses d’équipement envisagées
+
+        En matière de fiscalité directe locale, ce scénario s’appuie sur la délibération du
+10 février 2026 qui prévoit une baisse des taux de 15 % en 2026 par rapport aux taux appliqués
+en 2025. Pour les exercices suivants, cette délibération prévoit une « une diminution pouvant
+aller jusqu’à 15 % » en 2027, et « jusqu’à 25,95 % » en 2028.
+       Toutefois, cette délibération ne fixe pas d’année de référence pour calculer la baisse des
+taux. En l’absence d’année de référence, l’hypothèse retenue par la chambre pour ce scénario
+repose sur une baisse de taux de 25 % en 2027 par rapport à 2025 et sur un maintien à ce niveau
+pour les années suivantes.
+       Le montant total prévu pour les dépenses d’équipement s’élève à 4,8 M€ sur la période
+2026-2030 (600 000 € en 2026 et 2027, puis 1,2 M€ par an à compter de 2028). À compter de
+2028, des subventions d’investissement ont été prévues à hauteur du quart des dépenses.
+        Dans ce scénario, la CAF brute permet de couvrir le remboursement en capital des
+emprunts de l’année, la CAF nette redevient positive, et le financement propre disponible
+progresse, grâce notamment aux produits de cession de 2 M€ projetés en 2027. Il demeure
+cependant insuffisant pour faire face aux dépenses d’équipement envisagées, ce qui
+engendrerait un besoin de financement entrainant une ponction sur le fonds de roulement, pour
+éviter de contracter de nouveaux emprunts qui obéreraient la CAF nette et le financement propre
+disponible.
+
+
+
+
+41
+  AGCO est une entreprise américaine de fabrication et de distribution de matériels agricoles. Le « bail en
+construction » a été signé en janvier 2026 et la demande d’inscription au livre foncier est toujours en cours.
+
+
+
+
+                                                     40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Graphique n° 20 : évolution du besoin ou de la capacité de financement dans le cadre du premier
+                                         scénario, en euros
+
+               3000 000
+
+               2500 000
+
+               2000 000
+
+               1500 000
+
+               1000 000
+
+                500 000
+
+                     0
+                              2026        2027             2028            2029    2030
+               -500 000
+
+                                       Financement propre disponible
+                                       Dépenses d'équipement
+                                       Besoin (-) ou capacité (+) de financement
+
+             Source : CRC Grand Est
+
+
+
+
+4.3 Scénario n° 2 : une diminution constante et mesurée des taux de fiscalité
+    associée à des dépenses d’équipement plus modérées permettant une
+    couverture des charges par le financement propre disponible
+
+       Dans ce deuxième scénario, les taux de fiscalité directe locale baissent de 5 % par an à
+compter de 2027 par rapport aux taux de l’année antérieure et les dépenses d’équipement
+s’élèvent à 3 M€ de 2026 à 2030 (600 000 € par an). À compter de 2028, des subventions
+d’investissement ont été prévues à hauteur du quart des dépenses.
+        Dans ce scénario, la CAF brute permet de couvrir le remboursement en capital des
+emprunts de l’année, la CAF nette redevient positive, et le financement propre disponible
+progresse, grâce notamment aux produits de cession de 2 M€ projetés en 2027. Il apparaît
+suffisant pour faire face à des dépenses d’équipement plus modérées.
+
+
+
+
+                                                 41
+                                                                           COMMUNE DE GANDRANGE
+
+
+
+
+ Graphique n° 21 : évolution de la capacité de financement dans le cadre du deuxième scénario, en
+                                               euros
+
+           3000 000
+
+           2500 000
+
+           2000 000
+
+           1500 000
+
+           1000 000
+
+            500 000
+
+                  0
+                          2026        2027             2028            2029      2030
+           -500 000
+
+                                   Financement propre disponible
+                                   Dépenses d'équipement
+                                   Besoin (-) ou capacité (+) de financement
+
+          Source : CRC Grand Est
+
+
+
+
+4.4 Scénario n° 3 : des dépenses d’équipement difficiles à couvrir malgré
+    une diminution des taux de fiscalité seulement à compter de 2029
+
+       Ce dernier scénario repose sur le maintien des taux de fiscalité votés en 2026 jusqu’en
+2028 puis sur une baisse de ces taux de 5 % par an jusqu’en 2030. Les dépenses d’équipement
+s’élèvent à 4,8 M€ sur la période 2026-2030 (600 000 € en 2026 et 2027, puis 1,2 M€ par an à
+compter de 2028). À compter de 2028, des subventions d’investissement ont été prévues à
+hauteur du quart des dépenses.
+        Dans ce scénario, la CAF brute permet de couvrir le remboursement en capital des
+emprunts de l’année, la CAF nette redevient positive, et le financement propre disponible
+progresse, grâce notamment aux produits de cession de 2 M€ projetés en 2027. Comme dans le
+premier scénario, il demeure cependant insuffisant pour faire face aux dépenses d’équipement
+envisagées, ce qui engendrerait un besoin de financement entrainant une ponction sur le fonds
+de roulement, pour éviter de contracter de nouveaux emprunts qui obéreraient la CAF nette et
+le financement propre disponible.
+
+
+
+
+                                                  42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ Graphique n° 22 : évolution du besoin ou de la capacité de financement dans le cadre du premier
+                                        scénario, en euros
+
+               3000 000
+
+               2500 000
+
+               2000 000
+
+               1500 000
+
+               1000 000
+
+                500 000
+
+                      0
+                              2026             2027            2028           2029        2030
+               -500 000
+
+                                           Financement propre disponible
+                                           Dépenses d'équipement
+                                           Besoin (-) ou capacité (+) de financement
+
+              Source : CRC Grand Est
+
+
+       C’est le troisième scénario qui permet de générer le plus de CAF nette chaque année.
+
+
+           Graphique n° 23 : évolution de la CAF nette (en euros) dans chaque scénario
+
+                900 000
+                800 000
+                700 000
+                600 000
+                500 000
+                400 000
+                300 000
+                200 000
+                100 000
+                     0
+                              2026            2027            2028            2029        2030
+
+                                       Scénario 1          Scénario 2        Scénario 3
+
+              Source : CRC Grand Est
+
+
+       La chambre constate cependant que les scénarios 1 et 3 conduisent à une ponction sur
+le fonds de roulement. Compte tenu de son montant actuel, cela n’apparait guère possible. La
+chambre invite donc la commune à limiter ses prochains investissements au seul financement
+propre disponible, selon les choix qu’elle fera en matière de fiscalité locale.
+
+
+
+
+                                                      43
+                                                                                      COMMUNE DE GANDRANGE
+
+
+
+
+                                                  ANNEXES
+
+Annexe n° 1. Les indemnités de fonctions des élus ........................................................ 45
+Annexe n° 2. La fiabilité des comptes ............................................................................ 47
+Annexe n° 3. Analyse financière rétrospective .............................................................. 50
+Annexe n° 4. Analyse financière prospective ................................................................. 63
+
+
+
+
+                                                            44
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 Annexe n° 1. Les indemnités de fonctions des élus
+
+                 Tableau n° 1 : règles applicables aux indemnités de fonctions des élus de 2021 à 2026
+
+                                                                          Du 01/01/2020 au                  Du 01/01/2022 au
+                                                                             31/12/2021                        31/12/2023
+ Valeur de l'indice brut terminal de la fonction publique               3 889,40 €                        4 025,53 €
+                                                                       Montant            Total          Montant           Total
+                                     Effectifs       Taux max         mensuel par      mensuel par      mensuel par     mensuel par
+                                                                         élu            fonction           élu           fonction
+ Maire                                           1       51,60 %        2 006,93 €         2 006,93 €     2 077,17 €      2 077,17 €
+ Adjoints                                        6       19,80 %         770,10 €          4 620,61 €      797,05 €       4 782,33 €
+ Enveloppe autorisée                                                                       6 627,54 €                     6 859,50 €
+                                                            Du 01/01/2024 au
+                                                                                                   À partir du 21/03/2026
+                                                               21/03/2026
+ Valeur de l'indice brut terminal de la fonction
+                                                         4 110,52 €                                        4 110,52 €
+ publique
+                                                                                                                            Total
+                                                       Montant            Total                          Montant
+                                                                                                                          mensuel
+                     Effectifs        Taux max        mensuel par      mensuel par         Taux max     mensuel par
+                                                                                                                             par
+                                                         élu            fonction                           élu
+                                                                                                                          fonction
+ Maire                           1         51,60 %       2 121,03 €       2 121,03 €         55,70 %       2 289,56 €    2 289,56 €
+ Adjoints                        6         19,80 %         813,88 €       4 883,30 €         21,38 %        878,83 €     5 272,98 €
+ Enveloppe
+                                                                          7 004,33 €                                     7 562,53 €
+ autorisée
+
+Source : CRC Grand Est, d’après les articles L. 2122-2, L. 2123-23 et L. 2123-24 du CGCT
+
+
+
+
+                                                                  45
+                                                                                                COMMUNE DE GANDRANGE
+
+
+
+
+            Tableau n° 2 : décisions du conseil municipal de Gandrange en matière d’indemnités de fonctions des
+                                                     élus de 2021 à 2026
+
+                                                                                Du 01/01/2020 au                   Du 01/01/2022 au
+                          Montants appliqués
+                                                                                   31/12/2021                         31/12/2023
+                                                                           Montant             Total          Montant             Total
+                                            Effectifs            Taux     mensuel par       mensuel par      mensuel par       mensuel par
+                                                                             élu             fonction           élu             fonction
+     Maire                                              1         51 %       1 983,59 €        1 983,59 €       2 053,02 €       2 053,02 €
+     Adjoints                                           6      18,65 %         725,37 €        4 352,24 €         750,76 €       4 504,57 €
+     Conseillers délégués                               1       7,50 %         291,71 €          291,71 €         301,91 €         301,91 €
+     Enveloppe consommée                                                                       6 627,54 €                        6 859,50 €
+     Total annuel                                                                             79 530,45 €                       82 314,04 €
+
+
+
+                Montants appliqués                          Du 01/01/2024 au 21/03/2026                     À partir du 21/03/2026
+                                                             Montant             Total                        Montant
+                                                                                                                                Total mensuel
+                               Effectifs         Taux       mensuel par       mensuel par        Taux        mensuel par
+                                                                                                                                 par fonction
+                                                               élu*            fonction                         élu
+ Maire                                  1        51 %           2 096,37 €       2 096,37 €     55,70 %          2 289,56 €          2 289,56 €
+ Adjoints                               6     18,65 %             766,61 €       4 599,67 €        13 %            534,37 €          3 206,21 €
+                                        4                                                        6,33 %            260,20 €          1 040,78 €
+ Conseillers délégués
+                                        1      7,50 %             308,29 €         308,29 €      3,90 %            160,31 €               160,31 €
+ Enveloppe
+                                                                                 7 004,33 €                                          6 696,86 €
+ consommée
+ Total annuel                                                                   84 051,91 €                                         80 362,31 €
+
+Source : CRC Grand Est, d’après les délibérations du 27 mai 2020 (n° 6) et du 21 mars 2026 (n° 6) du conseil municipal de Gandrange
+Note : les conseillers municipaux délégués peuvent percevoir une indemnité dans la limite du maximum des indemnités susceptibles d’être
+allouées au maire et aux adjoints (articles L. 2123-24 et L. 2123-24-1 du CGCT)
+
+
+
+
+                                                                       46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 Annexe n° 2. La fiabilité des comptes
+
+
+
+  Tableau n° 1 : la détermination et l’affectation des résultats du budget principal de 2021 à 2025
+
+                     En €                           2021            2022           2023            2024           2025
+                      Recettes                     4 164 526      4 580 676       4 927 413      4 689 449       5 930 461
+                      Dépenses                     3 833 672      4 388 168       4 929 681      4 616 680       4 896 120
+                      Résultat N                     330 855        192 508          - 2 268         72 769      1 034 341
+  Section de
+  fonctionnement      Résultat N-1 [-part
+                      affectée à                   1 856 132      2 186 987       1 952 921      1 852 134       1 796 277
+                      l'investissement]
+                      Résultat cumulé              2 186 987      2 379 495       1 950 653      1 924 903       2 830 618
+                      Recettes                       527 152        390 106         942 662        319 408         226 050
+                      Dépenses                     1 363 722      1 208 249         971 104        558 592       2 324 547
+                      Résultat N                   - 836 571       - 818 143        - 28 442      - 239 183    - 2 098 497
+                      Résultat N-1                 1 652 339        815 768          - 2 375       - 30 817      - 270 000
+  Section
+  d'investissement    Résultat cumulé                815 768         - 2 375        - 30 817      - 270 000    - 2 368 497
+                      Solde RAR                              0     - 424 200        - 67 702       141 374         244 248
+                      Capacité (+) ou
+                      Besoin (-) de                  815 768       - 426 575        - 98 519      - 128 626    - 2 124 249
+                      financement
+  c/1068                                                            426 575          98 519        128 626       2 124 249
+
+ Source : CRC Grand Est d’après les comptes administratifs et le compte financier unique du budget principal
+ Note : la CRC a relevé que la commune n’avait pas comptabilisé les restes à réaliser dans le calcul de la capacité de
+ financement en 2021. Cette pratique ne s’est pas reproduite sur les exercices suivants.
+
+
+
+
+                                                        47
+                                                                                    COMMUNE DE GANDRANGE
+
+
+
+
+Tableau n° 2 : les taux d’exécution budgétaire des dépenses et recettes réelles de fonctionnement du
+                                  budget principal de 2021 à 2025
+
+   Dépenses réelles de
+                                     2021                    2022               2023                 2024                 2025
+ fonctionnement (en €)
+ Prévisions (BP+DM)                   6 101 493              6 164 075          6 522 840             4 780 800            5 512 221
+ Réalisations                         3 793 100              4 215 170          4 656 598             4 485 954            4 832 436
+ Taux d'exécution des
+                                        62,2 %                 68,4 %              71,4 %               93,8 %                 87,7 %
+ dépenses réelles
+    Recettes réelles de
+                                     2021                    2022               2023                 2024                 2025
+  fonctionnement (en€)
+ Prévisions (BP+DM)                   5 882 669              6 167 667          6 689 280             4 787 731            5 979 904
+ Réalisations                         4 116 162              4 569 090          4 900 903             4 673 390            5 930 461
+ Taux d'exécution des
+                                            70 %               74,1 %              73,3 %               97,6 %                 99,2 %
+ recettes réelles
+
+Source : CRC Grand Est d’après les comptes administratifs et le compte financier unique de la commune
+
+
+ Tableau n° 3 : les taux d’exécution budgétaire des dépenses et recettes réelles d’investissement du
+                                  budget principal de 2021 à 2025
+
+           Dépenses réelles
+                                                2021                2022            2023               2024              2025
+       d'investissement (en €)
+ Prévisions (BP+DM)                            4 118 912            3 649 108       3 147 935         2 231 567          2 396 445
+ Réalisations                                  1 314 724            1 162 164          944 594          542 532          2 324 547
+ RàR                                               638 700           552 200            84 502            58 626               5 752
+ Taux              Taux hors RàR                   31,9 %             31,8 %             30 %            24,3 %                97 %
+ d'exécution
+ des
+ dépenses          Taux avec RàR                   47,4 %                47 %          32,7 %            26,9 %            97,2 %
+ réelles
+ Recettes réelles d'investissement
+                                                2021                2022            2023               2024              2025
+               (en €)
+ Prévisions (BP+DM)                                829 265           642 761        1 030 949           403 319            402 485
+ Réalisations                                      485 946           182 608           669 578          188 682            162 367
+ RàR                                                     0           128 000            16 800          200 000            250 000
+ Taux              Taux hors RàR                   58,6 %             28,4 %           64,9 %            46,8 %            40,3 %
+ d'exécution
+ des recettes      Taux avec RàR                   58,6 %             48,3 %           66,6 %            96,4 %           102,5 %
+ réelles
+
+Source : CRC Grand Est d’après les comptes administratifs et le compte financier unique de la commune
+Note : les restes à réaliser en dépenses de l’exercice 2024 inscrits dans le tableau correspondent à ceux arrêtés par la CRC
+Grand Est lors du contrôle des actes budgétaires, et qui ont fait l’objet d’une décision modificative de la commune pour
+affecter les résultats.
+
+
+
+
+                                                             48
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                  Tableau n° 4 : liste des régies d’avances et de recettes de la commune de Gandrange
+
+                                                                                                 Date dernier
+                                                                                                                   Date de
+                          Avances                                                     Date       contrôle par
+        Régie                                          Objet                                                     suppression
+                         ou recettes                                                création      comptable
+                                                                                                                  de la régie
+                                                                                                    public
+                                       Accueil, restauration, activités
+ Service périscolaire    Recettes                                               21/08/2003                      21/05/2026
+                                       périscolaires
+ Médiathèque             Recettes      Cartes de membres                        02/11/1978       06/04/2022     21/05/2026
+ Location de salles
+                         Recettes                                               13/12/1989
+ municipales
+
+                                       Produits des entrées des spectacles
+                                       organisés par la ville de Gandrange
+ Programmation
+                         Recettes      Vente de denrées alimentaires et de      20/09/2004
+ culturelle
+                                       boissons lors des manifestations
+                                       municipales
+
+
+                                       Rémunération, restauration,
+                                       hébergement et frais de
+                                       déplacement des artistes et
+ Programmation                         techniciens
+                         Avances                                                19/06/2013
+ culturelle                            Location de matériel scénique ou
+                                       technique
+                                       Frais de publicité et de
+                                       communication
+
+ Centre aéré             Recettes      Organisation centres aérés               20/06/1990                      21/05/2026
+ Colonies de
+ vacances et camps       Recettes                                               20/09/2004                      21/05/2026
+ ados
+ Droits de pêche         Recettes      Vente de cartes de droits de pêche       03/03/1982       15/03/2022
+ Dons et quêtes          Recettes      Notamment lors des mariages              13/12/1989       15/03/2022
+                                       Photocopies en mairie par les
+ Photocopies             Recettes                                               15/04/2013                      21/05/2026
+                                       administrés
+ Actions en faveur                     Repas, goûters, excursions et
+                         Recettes                                               15/04/2013       15/03/2022
+ des aînés                             transports
+                                                                                25/05/2021
+                                       Concessions dans les cimetières
+                                                                                (arrêté pris à
+                                       Achat de caveaux ou de                                    Régie non
+ Cimetières              Recettes                                               la demande
+                                       columbarium                                               active
+                                                                                du
+                                       Forfait pour gravure
+                                                                                comptable)
+
+Source : CRC Grand Est d’après les documents du comptable public et de la commune
+
+
+
+
+                                                                49
+                                                                                        COMMUNE DE GANDRANGE
+
+
+
+
+                                   Annexe n° 3. Analyse financière rétrospective
+
+                    Tableau n° 1 : évolution des produits de gestion de 2021 à 2025 (graphique n° 1)
+
+             En €                        2021            2022                2023                  2024                 2025
+ Fiscalité totale (nette)                 2 949 907       3 038 872             3 136 801              3 331 606        4 599 647
+ Ressources d'exploitation
+ (dont produits                             435 845         512 294              749 797                652 059           618 569
+ exceptionnels réels)
+ Ressources
+ institutionnelles
+                                            559 323         689 987              677 158                520 901           513 541
+ (dotations et
+ participations de l'État)
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+                                Tableau n° 2 : évolution des ressources fiscales de 2021 à 2025
+
+                         En €                            2021            2022               2023            2024          2025
+ Impôts locaux nets des restitutions                      694 413         727 224           772 819          936 448     2 228 851
+ + Impôts et taxes liés à la production et à la
+                                                             9 762         24 982            56 140           17 854       15 004
+ consommation énergétiques et industrielles
+ + Taxes liées à l'urbanisation et l'environnement
+                                                           10 404          10 676            11 200           12 296       12 940
+ (nettes des reversements)
+ + Autres taxes (nettes des reversements)                        0                0                0          57 517           2 932
+ = Ressources fiscales propres (nettes des
+                                                          714 579         762 882           840 159        1 024 115     2 259 727
+ restitutions) (A)
+ Attribution de compensation brute (perçue)             1 308 922       1 308 922       1 316 816          1 316 816     1 316 816
+ + Dotation de solidarité communautaire brute
+                                                          500 392         540 263           539 965          539 230      535 312
+ (perçue)
+ + Autres fiscalités reversées entre collectivités
+                                                                 0                0                0               0      - 18 743
+ locales (nettes)
+ = Totalité de fiscalité reversée entre collectivités
+                                                        1 809 314       1 849 185       1 856 781          1 856 046     1 833 385
+ locales (c)
+ +/- Contribution nette des fonds nationaux de
+                                                          536 804         536 804           536 804          536 804      536 804
+ garantie individuelle des ressources (FNGIR)
+ + Fonds de péréquation (FPIC) et de solidarité (net)    - 110 790       - 110 000          - 96 943         - 85 359     - 80 517
+ + Fonds départemental des DMTO (droits de
+ mutation à titre onéreux) pour les communes de -                0                0                0               0       50 248
+ 5000 hab.
+ = Totalité de fiscalité reversée par
+                                                          426 014         426 804           439 861          451 445      506 535
+ l'intermédiaire d'un fonds (d)
+ = Fiscalité reversée (B = c+d)                         2 235 328       2 275 989       2 296 642          2 307 491     2 339 920
+ Fiscalité totale (nette) (A+B)                         2 949 907       3 038 872       3 136 801          3 331 606     4 599 647
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+                                                                50
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                Tableau n° 3 : évolution des bases d’imposition, en euros
+
+                                     2021             2022              2023             2024             2025              2026
+Foncier bâti                        2 816 511        2 922 399          3 133 180       3 253 708        3 313 862          3 348 000
+Évolution annuelle                                        3,8 %            7,2 %            3,8 %             1,8 %                 1%
+Foncier non bâti                       37 487            39 242           30 737           32 162            31 652           31 900
+Évolution annuelle                                        4,7 %          - 21,7%             4,6%            - 1,6%            0,8 %
+Taxe d'habitation                                      101 215           154 551          146 894          115 236           100 900
+Évolution annuelle                                                        52,7 %             -5%           - 21,6 %          - 12,4 %
+
+Source : CRC Grand Est d’après les états 1259 de la commune. De 2021 à 2025 inclus, il s’agit des bases effectives. En 2026, ce
+sont les bases prévisionnelles
+
+
+                         Tableau n° 4 : évolution des taux d’imposition votés, en pourcentage
+
+                                     2021             2022              2023             2024             2025              2026
+Foncier bâti                             23,39             23,39           23,39             27,18            64,49            54,81
+Évolution annuelle                                             0                0            16,20           137,27           - 15,01
+Foncier non bâti                         60,67             60,67           60,67             70,50           136,60           116,11
+Évolution annuelle                                             0                0            16,20            93,76                 - 15
+Taxe d'habitation                                                          11,89             13,82            32,64            27,74
+Évolution annuelle                                                                           16,23           136,18           - 15,01
+
+Source : CRC Grand Est d’après les états 1259 et les délibérations de la commune
+Note de lecture des deux tableaux précédents : la taxe d’habitation ayant été supprimé sur les résidences principales à partir de
+2021, les bases ne concernent plus que les résidences secondaires et les locaux vacants. Les taux votés en 2019 par les communes
+ont été appliqués jusqu’en 2022 inclus.
+
+
+           Tableau n° 5 : les ressources fiscales de 2021 à 2025 en €/habitant à Gandrange et par strate
+                                                   (graphique n° 2)
+
+               En €               2021              2022                2023               2024               2025
+        Commune                          983                992              1 022              1 088              1 514
+        Strate
+                                         444                482                514                522                 525
+        départementale
+        Strate régionale                 498                533                564                577                 576
+        Strate nationale                 572                604                641                662                 652
+
+       Source : CRC Grand Est d’après les données DDFiP
+
+
+
+
+                                                                   51
+                                                                                            COMMUNE DE GANDRANGE
+
+
+
+
+                           Tableau n° 6 : évolution des ressources d’exploitation de 2021 à 2025
+
+                    En €                            2021                2022               2023               2024                2025
+ Domaine et récoltes (dont redevances de
+ stationnement et forfait de                           18 983             36 150             16 138             19 265              46 166
+ post-stationnement à/c 2018)
+ + Travaux, études et prestations de
+                                                      136 446            237 395            264 152            291 977             228 602
+ services
+ + Mise à disposition de personnel
+                                                              0                 0            11 365             41 932              41 347
+ facturée
+ + Remboursement de frais                                   50                 360                270                892                 795
+ = Ventes diverses, produits des services
+ et du domaine et remboursements de                   155 479            273 905            291 925            354 066             316 910
+ frais (a)
+ + Revenus locatifs et redevances (hors
+                                                      257 070            223 777            283 170            271 461             279 679
+ délégation de service public)
+ + Subventions et autres produits (dont
+                                                       23 296             14 612            174 702             26 532              21 980
+ produits exceptionnels réels)
+ = Autres produits de gestion courante
+                                                      280 366            238 389            457 872            297 993             301 660
+ (dont produits exceptionnels réels) (b)
+ = Ressources d'exploitation (dont
+                                                      435 845            512 294            749 797            652 059             618 569
+ produits exceptionnels réels) (a+b)
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+           Tableau n° 7 : les ressources d’exploitation (ventes et autres produits courants) de 2021 à 2025
+                              en €/habitant à Gandrange et par strate (graphique n° 3)
+
+                 En €                2021              2022               2023                2024                   2025
+            Commune                         157               170                    195                218                 204
+            Strate
+                                             96                   98                 129                134                 131
+            départementale
+            Strate
+                                             93               102                    120                126                 119
+            régionale
+            Strate
+                                            104               117                    130                140                 137
+            nationale
+
+          Source : CRC Grand Est d’après les données DDFiP
+
+
+
+
+                                                                   52
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                      Tableau n° 8 : évolution des ressources institutionnelles de 2021 à 2025
+
+                    En €                        2021              2022               2023            2024           2025
+ Dotation Globale de Fonctionnement                21 827          22 817             27 602          30 595             33 119
+ dont dotation forfaitaire                               0                0                 420              0                  0
+ dont dotation d'aménagement                       21 827          22 817             27 182          30 595             33 119
+ Autres dotations                                        0                0                 333             333          10 352
+ dont dotation générale de
+                                                         0                0                  0               0           10 019
+ décentralisation
+ FCTVA                                              5 929          18 475              9 985          15 211             11 782
+ Participations                                  105 553          147 731            104 798         106 391         110 637
+ dont État                                         36 763          20 141              7 702          14 648              1 673
+ dont département                                        0               470                 0              670                 0
+ dont autres                                       68 789         127 119             97 095          91 073         108 963
+ Autres attributions et participations           426 014          500 964            534 440         368 371         347 651
+ dont péréquation et compensation
+                                                 147 264          159 081            160 098          91 203             93 545
+ autre que DCRTP
+ dont dotation de compensation relais
+                                                 278 750          278 750            278 750         277 168         248 828
+ de la taxe professionnelle (DCRTP)
+ dont autres                                             0         63 133             95 592                 0            5 278
+ = Ressources institutionnelles
+                                                 559 323          689 987            677 158         520 901         513 541
+ (dotations et participations)
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+          Tableau n° 9 : les ressources institutionnelles (dotations et participations) de 2021 à 2025
+                          en €/habitant à Gandrange et par strate (graphique n° 4)
+
+         En €                2021                 2022                2023                    2024                2025
+   Commune                           186                 225                   221                   170                  169
+   Strate
+                                     240                 254                   267                   266                  271
+   départementale
+   Strate régionale                  218                 228                   239                   244                  243
+   Strate nationale                  226                 236                   243                   248                  250
+
+   Source : CRC Grand Est d’après les données DDFiP
+
+
+
+
+                                                             53
+                                                                                       COMMUNE DE GANDRANGE
+
+
+
+
+      Tableau n° 10 : évolution des charges de gestion et des charges d’intérêt de 2021 à 2025 (graphique
+                                                     n° 5)
+
+       En €                  2021                   2022                2023                  2024               2025
+ Charges à
+                               1 194 231             1 407 023            1 638 019             1 510 926         1 336 500
+ caractère général
+ + Charges de
+                               2 097 576             2 213 925            2 403 547             2 402 881         2 349 615
+ personnel
+ + Subventions de
+ fonctionnement
+                                 102 200                94 240              139 625               121 446              87 265
+ (dont subventions
+ exceptionnelles)
+ + Autres charges
+ de gestion (dont
+ charges                         167 139              234 254               226 980               228 622             184 928
+ exceptionnelles
+ réelles)
+ + Charges
+ d'intérêt et pertes              62 850                59 368               83 074                 79 980            677 442
+ de change
+ = Charges
+                               3 623 997             4 008 809            4 491 244             4 343 856         4 635 750
+ courantes
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+            Tableau n° 11 : ratio de rigidité des charges structurelles de 2021 à 2025 (graphique n° 6)
+
+                                    2021               2022               2023               2024              2025
+      Commune                            55 %               54 %               55 %               56 %            46 %
+      Strate nationale                   46 %               46 %               45 %               46 %            41 %
+      Strate régionale                   42 %               42 %               41 %               41 %            42 %
+
+     Source : CRC Grand Est d’après les données DDFiP
+
+
+        Tableau n° 12 : les charges à caractère général de 2021 à 2025 en €/habitant à Gandrange et par
+                                             strate (graphique n° 7)
+
+                En €                   2021                2022              2023              2024             2025
+    Commune                                   398                 459               534                  494           440
+    Strate départementale                     219                 252               281                  291           285
+    Strate régionale                          224                 255               280                  284           279
+    Strate nationale                          230                 257               280                  289           286
+
+   Source : CRC Grand Est d’après les données DDFiP
+
+
+
+
+                                                               54
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                      Tableau n° 13 : évolution des charges à caractère général de 2021 à 2025
+
+                      En €                             2021            2022            2023              2024       2025
+ Achats autres que les terrains à aménager              421 483         486 011        660 885           607 398    467 316
+  + Locations et charges de copropriétés                 29 856          33 007          33 284           32 623     28 901
+  + Entretien et réparations                            326 413         283 100        349 362           280 321    267 534
+  + Assurances et frais bancaires                        38 196          40 825          29 523           30 926     33 793
+  + Autres services extérieurs                           47 430         105 028          45 093           34 257     51 084
+
+  + Contrats de prestations de services                  58 167         111 708        107 249           132 320    136 091
+
+  + Honoraires, études et recherches                      9 730          11 807          19 929           40 096     31 510
+  + Publicité, publications et relations
+                                                        112 992         196 718        254 512           203 178     60 594
+ publiques
+  + Transports collectifs et de biens                    60 543          46 502          43 480           46 260     57 991
+  + Déplacements et missions                                933           2 426           1 856            1 849        549
+  + Frais postaux et télécommunications                  24 405          23 523          23 606           21 056     22 360
+  + Impôts et taxes (sauf sur personnel)                 64 083          66 366          69 241           80 643    178 776
+ = Charges à caractère général                        1 194 231       1 407 023      1 638 019       1 510 926     1 336 500
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+                                                               55
+                                                                                        COMMUNE DE GANDRANGE
+
+
+
+
+                    Tableau n° 14 : détail des fêtes, cérémonies et des publications de 2021 à 2025
+
+                       En €                             2021            2022            2023          2024         2025
+ Fêtes et cérémonies                                      83 580         165 041         224 967       180 529      48 490
+ Saint-Jean                                                               31 978          38 135        34 805           400
+ Fête des mères                                                             6 506            9 247       8 722            0
+ Fêtes des pères                                                                             5 788       5 905            0
+ Poivr' et scènes                                          6 882          20 914          49 628        29 078        2 507
+ Colis de Noël                                            16 090          18 373          16 170        16 645      14 346
+ Saint-Nicolas                                             3 204            1 188            5 068       8 035        3 759
+ Foulées Saint-Hubert                                                       3 454         11 778         3 539        2 510
+ Cérémonies                                                1 996            1 568            3 463      14 841
+ Cotisations GUSO                                                                            4 239
+ Seniors                                                   1 570                          29 729        16 406        1 890
+ Cadeaux                                                   6 523            2 128            4 863       3 925
+ Décorations de Noël                                       6 715            8 624         12 846            967
+ Reconstitution régie d'avances                           17 441          27 319          27 535        30 107      15 813
+ Publications                                              17574          26 755          24 127        19 433        6 930
+ Catalogues Poivr' et scènes                               7 061          10 774          10 560         5 695            0
+ Brochure Gandrange et vous                               10 513            6 303            8 970       8 995        4 825
+ Livrets prog culturelle Poivr' et scènes /
+                                                           3 767             500             1 831          907       1 222
+ affiches
+ TOTAL                                                   101 154         191 796         249 094       199 962      55 420
+
+Source : CRC Grand Est d’après les grands livres du budget principal de la commune de Gandrange
+
+
+                           Tableau n° 15 : évolution des charges de personnel de 2021 à 2025
+
+                    En €                           2021              2022             2023           2024         2025
+ Personnel titulaire                               1 115 872         1 212 856       1 335 154       1 438 732    1 372 200
+ Personnel non titulaire                             139 893          208 605          285 011        199 865      246 679
+ Autres emplois aidés                                 52 366           26 946           28 259         21 211        2 062
+ Rémunérations des apprentis                            1 367            8 490            8 967        10 819       10 821
+ Charges sécurité sociale et prévoyance              471 014          539 811          648 103        653 222      662 891
+ Autres charges sociales                              26 283           28 494           21 701         21 643       20 474
+ Autres charges de personnel                          21 970           20 106           26 865         21 866       21 971
+ TOTAL                                             1 828 765         2 045 309       2 354 059       2 367 359    2 337 097
+
+Source : CRC Grand Est d’après les balances des comptes de gestion et du compte financier unique
+
+
+
+
+                                                                56
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Tableau n° 16 : évolution des effectifs (physiques et en ETPT) et des charges de personnel de 2021 à
+                                               2025 (graphique n° 8)
+
+                                  2021                    2022                  2023                   2024                  2025
+ Charges de
+                                   2 097 576                  2 213 925          2 403 547              2 402 881               2 349 615
+ personnel (en €)
+ Effectifs pourvus
+ en ETPT
+                                          42,3                     50,1                50,9                     50                      50
+ (équivalent temps
+ plein travaillé)
+ Effectifs
+ physiques                                 48                       57                    58                    57                     s.o.
+ au 31 décembre
+
+Source : CRC Grand Est d’après les comptes de gestion, l’annexe sur l’état du personnel aux comptes administratifs, le compte
+financier unique 2025 et les rapports sociaux uniques (RSU) annuels.
+Note : les données RSU 2025 ne sont pas disponibles
+
+
+        Tableau n° 17 : les charges de personnel de 2021 à 2025 en €/habitant à Gandrange et par strate
+                                               (graphique n° 9)
+
+                    En €                         2021              2022            2023                2024              2025
+       Commune                                          699               723             783                 785               775
+       Strate départementale                            291               324             335                 345               341
+       Strate régionale                                 303               330             347                 356               353
+       Strate nationale                                 377               399             418                 434               431
+
+      Source : CRC Grand Est d’après les données DDFiP
+
+
+                     Tableau n° 18 : évolution des subventions de fonctionnement de 2021 à 2025
+
+                           En €                                   2021          2022            2023            2024            2025
+  Total subventions de fonctionnement                             102 200        94 240         139 625         121 446           87 265
+  Subventions au CCAS                                              25 000        25 000          28 000             25 000         9 000
+  Subventions au budget annexe résidence
+                                                                                                                                  44 000
+  senior
+  Subventions aux associations                                     58 090        57 910          93 335             68 746        34 115
+  Subventions aux personnes physiques                              19 110        11 330          18 290             27 700            150
+                                         dont naissance               420          270             270                270             150
+                                         dont scolaires            18 690        11 060          18 020             27 430              0
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+                                                                         57
+                                                                                           COMMUNE DE GANDRANGE
+
+
+
+
+        Tableau n° 19 : les autres charges de gestion courante de 2021 à 2025 en €/habitant à Gandrange et
+                                            par strate (graphique n° 10)
+
+              En €                2021                 2022                2023                2024                   2025
+        Commune                            90                 106                 119                 114                      90
+        Strate
+                                           83                  88                  92                    93                    98
+        départementale
+        Strate régionale                   87                  91                  96                    98                  104
+        Strate nationale                   96                 102                 105                 109                    113
+
+       Source : CRC Grand Est d’après les données DDFiP
+
+
+           Tableau n° 20 : les charges financières de 2021 à 2025 en €/habitant à Gandrange et par strate
+                                                  (graphique n° 11)
+
+                 En €                    2021                 2022              2023               2024                 2025
+     Commune                                      21                  19                 27                   26                231
+     Strate départementale                        14                  13                 15                   17                    22
+     Strate régionale                             15                  14                 16                   16                    17
+     Strate nationale                             17                  16                 16                   17                    16
+
+     Source : CRC Grand Est d’après les données DDFiP
+
+
+                        Tableau n° 21 : évolution de la CAF nette de 2021 à 2025 (graphique n° 12)
+
+                En €                            2021             2022               2023                 2024                 2025
+ CAF brute                                       371 427             245 506             71 905            178 495            1 103 241
+ Remboursement capital de la dette               342 959             343 908            346 254            331 091            2 182 087
+ CAF nette                                        28 468             - 98 401          - 274 349          - 152 596          - 1 078 846
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+                                                                 58
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          Tableau n° 22 : détail des opérations d’équipement pluriannuelles de 2021 à 2025, en €
+
+                                                                                                              Total
+     N°                Opération                2021        2022         2023        2024        2025
+                                                                                                            2021-2025
+  109         Tennis Club                        8 016     286 626       54 850             0           0     349 491
+  120         École élémentaire Terver           1 504             0         0           0            0         1 504
+  122         Terrain de football d'honneur            0        2 511    11 250             0           0      13 761
+  123         Centre technique municipal         8 938      86 367       37 564      37 122       6 129       176 120
+  125         Espace culturel Balavoine         52 708      65 597       58 813      16 931       2 539       196 588
+  140         Médiathèque Michel Bigare            468             0      8 822             0           0       9 290
+  142         Église Saint-Hubert               10 207             0       414              0           0      10 621
+  145         Gymnase Léo Lagrange              38 877          6 863    18 968             0           0      64 708
+  146         Espace périscolaire                9 990             0            0    21 914        379         32 283
+  147         Hôtel de ville                    67 787     111 319       12 805       1 439             0     193 349
+  1471        Accessibilité Mairie                     0         650            0           0           0        650
+  148         Voirie communale                  94 960      66 764      163 952      65 557      31 608       422 842
+              Requalification quartier
+  1483                                         266 205      32 470        4 143       2 942           0       305 760
+              Boussange
+  150         École maternelle Verlaine                0        2 755           0           0                   2 755
+  151         École élémentaire Verlaine         1 692      46 547              0        0            0        48 239
+  156         Logements communaux               27 231      45 565       14 954          0        5 307        93 057
+  162         Jeux de quilles                        0             0      1 293                                 1 293
+  165         Bâtiments communaux                    0             0         0        9 859             0       9 859
+  166         Îlot vieux village                 3 573                                                          3 573
+  167         Plan local d'urbanisme            30 535          9 551     4 803       2 640      12 870        60 400
+  169         Terrain synthétique               13 752             0         0           0            0        13 752
+  171         Cimetières communaux              13 970                          0    11 369             0      25 339
+  176         Parc municipal                    58 236          9 913                 4 258             0      72 407
+  177         Vidéoprotection                    7 459             0      3 877       1 007             0      12 344
+  184         Mittal                            36 383          3 300           0      864              0      40 547
+  185         Sécurité routière                 13 692             0         0           0            0        13 692
+  188         Police municipale                 30 980          5 457        0        2 391             0      38 828
+              Conformité électrique
+  189                                            7 631      34 403       11 313             0     8 253        61 600
+              bâtiments communaux
+  190         Distributeur de billets           60 839          1 273                                          62 112
+  191         Signalétique générale              2 408           324            0           0           0       2 732
+  193         Décorations de Noël               14 400             0     15 344             0           0      29 744
+  194         Écoles                                 0             0     26 068      17 260      63 949       107 278
+  195         Des arbres dans la ville               0             0         0        1 457       5 924         7 381
+  Total par exercice                           882 441     818 256      449 231     197 009     136 960     2 483 897
+Source : CRC Grand Est d’après les comptes administratifs et les données de la commune de Gandrange
+
+
+
+
+                                                           59
+                                                                                           COMMUNE DE GANDRANGE
+
+
+
+
+      Tableau n° 23 : évolution des principales dépenses d’investissement de 2021 à 2025 (graphique n° 13)
+
+                     En €                             2021              2022              2023            2024               2025
+Dépenses d'équipement                                 990 780           813 960            413 920           215 765          142 460
+Remboursement capital annuel de la dette              342 959           343 908            346 254           331 091        2 182 087
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+        Tableau n° 24 : dépenses directes d’équipement en €/habitant de 2021 à 2025 à Gandrange et par
+                                             strate (graphique n° 14)
+
+                                         2021                2022                  2023               2024                 2025
+  Commune                                       339                   282                 194                 72                   47
+  Strate départementale                         392                   291                 342                364                  346
+  Strate régionale                              337                   313                 371                417                  389
+  Strate nationale                              316                   344                 376                421                  435
+
+  Source : CRC Grand Est d’après les données DDFiP
+
+
+              Tableau n° 25 : part des moyens de financement des investissements entre 2021 et 2025
+                                               (graphique n° 15)
+
+                                                                                                                            Montant
+              En €                       2021            2022               2023            2024              2025
+                                                                                                                            cumulé
+Autofinancement disponible                 28 468         - 98 401          - 274 349      - 152 596      - 1 078 846                   0
+Emprunt                                          0               0                  0                0                 0                0
+Taxe d'aménagement                         28 452            36 239            14 126             5 022            579            84 418
+Subventions d'équipement reçues           117 765             2 276            56 000            16 800                0      192 841
+Cessions d'actifs                                0        120 000            172 400             25 000                0      317 400
+FCTVA                                     335 768         143 231            134 566             67 876        32 760         714 201
+Mobilisation FDR                          505 716         625 635            457 285            257 174      1 187 565       3 033 374
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+                                                                60
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     Tableau n° 26 : détail des versements au Crédit mutuel au titre du remboursement de l’emprunt,
+                                                   en €
+
+                     Date                                   Objet                                   Montant
+                 16/10/2025      Remboursement du capital + intérêts                                2 041 135
+                 21/11/2025      Paiement indemnités de remboursement anticipé                        248 210
+                 21/11/2025      Paiement des frais et dépens suite contentieux                            9 000
+                 22/12/2025      Acompte sur pénalités de retard                                      200 000
+                 Sous-total indemnités, frais et pénalités 2025                                       457 210
+                 26/01/2026      Acompte sur pénalités de retard                                      100 000
+                 26/02/2026      Acompte sur pénalités de retard                                      250 000
+                 13/03/2026      Solde des pénalités de retard                                        151 655
+                 Sous-total indemnités, frais et pénalités 2026                                       501 655
+                 Total indemnités, frais et pénalités                                                 958 865
+                 Montant total versé au crédit mutuel suite au jugement                             3 000 000
+
+                Source : CRC Grand Est d’après les documents comptables de la commune
+
+
+                Tableau n° 27 : évolution de l’encours de dette de 2021 à 2025 (graphique n° 16)
+
+                En €                         2021              2022              2023               2024              2025
+ Encours de dette au 1er janvier            6 672 230         6 330 388          5 987 342       5 641 889           5 303 502
+ Encours de dette au 31 décembre            6 330 388         5 987 342          5 641 889       5 311 262           3 121 817
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+      Tableau n° 28 : évolution de l’encours de dette en €/habitant de 2021 à 2025 à Gandrange et par
+                                          strate (graphique n° 17)
+
+              En €                  2021               2022               2023               2024                  2025
+     Commune                              2109              1955               1839               1733                1028
+     Strate départementale                 661                632                645                624                   594
+     Strate régionale                      623                618                611                624                   633
+     Strate nationale                      663                669                648                635                   632
+
+   Source : CRC Grand Est d’après les données DDFiP
+
+
+
+
+                                                              61
+                                                                                      COMMUNE DE GANDRANGE
+
+
+
+
+                Tableau n° 29 : évolution de la trésorerie nette de 2021 à 2025 (graphique n° 18)
+
+                   En €                        2021             2022             2023              2024        2025
+Fonds de roulement net global                  3 002 755       2 377 121        1 919 836          1 654 903   467 337
+Besoin en fonds de roulement
+                                                 244 354          - 54 652        183 613            227 828   172 298
+global
+Trésorerie nette                               2 758 401       2 431 772        1 736 223          1 427 074   295 039
+
+Source : CRC Grand Est d’après les comptes de gestion et le compte financier unique 2025 de la commune
+
+
+
+
+                                                             62
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                               Annexe n° 4. Analyse financière prospective
+
+                                          Tableau n° 1 : scénario prospectif n° 1
+
+               En milliers d'euros                      2026        2027            2028        2029        2030
+1.La capacité d’autofinancement brute prospective
+Ressources fiscales propres                              1 900         1 690          1 705       1 720       1 735
++ Fiscalité reversée                                     2 340         2 340          2 340       2 340       2 340
+= Fiscalité totale                                       4 240         4 030          4 045       4 060       4 075
++ Ressources d'exploitation (dont produits
+                                                           638           664           691         722         755
+exceptionnels réels)
++ Ressources institutionnelles (dotations et
+                                                           503           492           482         472         462
+participations)
+= Produits de gestion (a)                                5 381         5 186          5 218       5 253       5 292
+Charges à caractère général                              1 733         1 733          1 733       1 733       1 733
++ Charges de personnel                                   2 439         2 439          2 439       2 439       2 439
+ + Subventions de fonctionnement (dont
+                                                           109           109           109         109         109
+subventions exceptionnelles)
+ + Autres charges de gestion (dont charges
+                                                           185           185           185         185         185
+exceptionnelles)
+= Charges de gestion (b)                                 4 466         4 466          4 466       4 466       4 466
+Excédent brut de fonctionnement au fil de l'eau
+                                                           915           720           752         787         826
+(a-b)
+en % des produits de gestion                              17 %        13,9 %         14,4 %       15 %       15,6 %
++ Résultat financier réel                                  - 54         - 45           - 39        - 36        - 34
+dont intérêts d'emprunts dette ancienne                     54             45              39          36          34
+ +/- Titres et mandats annulés sur exercices
+                                                               7           7               7           7           7
+antérieurs
+= CAF brute                                                868           682           720         757         799
+en % des produits de gestion                            16,1 %        13,1 %         13,8 %      14,4 %      15,1 %
+
+
+
+
+                                                            63
+                                                                            COMMUNE DE GANDRANGE
+
+
+
+
+               En milliers d'euros                   2026       2027        2028        2029        2030
+2. Le financement des investissements prospectif
+CAF brute                                              868         682         720         757         799
+- Remboursement de la dette en capital ancienne        333         334         135         136         137
+- Remboursement de la dette en capital nouvelle             0          0           0           0           0
+= CAF nette (c)                                        534         348         585         621         661
+en % des produits de gestion                          9,9 %       6,7 %      11,2 %      11,8 %      12,5 %
++ FCTVA                                                 23             23          23          23          23
++ Subventions d'investissement reçues hors
+                                                            0          0       300         300         300
+attributions de compensation
++ Produits de cession                                       0     2 000            0           0           0
+= Recettes d'investissement hors emprunt (d)            23        2 023        323         323         323
+Financement propre disponible (c+d)                    558        2 371        908         944         984
+Fi. propre disponible / dépenses d'équipement (y
+                                                      93 %      395,1 %      75,6 %      78,7 %       82 %
+c. tvx en régie)
+- Dépenses d'équipement (y c. tvx en régie)            600         600        1 200       1 200       1 200
+
+= Besoin (-) ou capacité (+) de financement            - 42       1 771       - 292       - 256       - 216
+
+Nouveaux emprunts de l'année                                0          0           0           0           0
+
+Reconstitution (+) du fonds de roulement net
+                                                            0     1 771            0           0           0
+global sur l'exercice (si capacité de financement)
+Fonds de roulement net global (FRNG)                   425        2 196       1 904       1 648       1 433
+
+en nombre de jours de charges courantes                34,3       177,7       154,2       133,6       116,2
+
+Source : CRC Grand Est
+
+
+
+
+                                                        64
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                    Tableau n° 2 : scénario prospectif n° 2
+
+      En milliers d'euros               2026           2027          2028          2029          2030
+1. La capacité d’autofinancement brute prospective
+Ressources fiscales propres                1 900            1 820       1 744        1 671         1 601
++ Fiscalité reversée                       2 340            2 340       2 340        2 340         2 340
+= Fiscalité totale                         4 240            4 160       4 083        4 011         3 941
++ Ressources d'exploitation
+(dont produits exceptionnels                   638            664           691           722           755
+réels)
++ Ressources institutionnelles
+                                               503            492           482           472           462
+(dotations et participations)
+= Produits de gestion (a)                  5 381            5 316       5 257        5 204         5 158
+Charges à caractère général                1 733            1 733       1 733        1 733         1 733
++ Charges de personnel                     2 439            2 439       2 439        2 439         2 439
++ Subventions de
+fonctionnement (dont                           109            109           109           109           109
+subventions exceptionnelles)
++ Autres charges de gestion
+                                               185            185           185           185           185
+(dont charges exceptionnelles)
+= Charges de gestion (b)                   4 466            4 466       4 466        4 466         4 466
+Excédent brut de
+fonctionnement au fil de l'eau                 915            849           790           738           692
+(a-b)
+en % des produits de gestion                17 %            16 %         15 %       14,2 %        13,4 %
++ Résultat financier réel                      - 54           - 45          - 39          - 36          - 34
+dont intérêts d'emprunts dette
+                                                54             45             39           36            34
+ancienne
++/- Titres et mandats annulés sur
+                                                 7              7             7             7             7
+exercices antérieurs
+= CAF brute                                    868            811           759           708           665
+en % des produits de gestion              16,1 %           15,3 %      14,4 %       13,6 %        12,9 %
+
+
+
+
+                                                      65
+                                                                       COMMUNE DE GANDRANGE
+
+
+
+
+      En milliers d'euros            2026          2027         2028         2029         2030
+2. Le financement des investissements prospectif
+CAF brute                                   868           811          759          708          665
+- Remboursement de la dette en
+                                            333           334          135          136          137
+capital ancienne
+- Remboursement de la dette en
+                                              0            0            0            0            0
+capital nouvelle
+= CAF nette (c)                             534           477          624          572          528
+en % des produits de gestion            9,9 %             9%     11,9 %         11 %       10,2 %
++ Taxe d'aménagement                          0            0            0            0            0
++ FCTVA                                      23            23           23           23           23
++ Subventions d'investissement
+reçues hors attributions de                   0            0           150          150          150
+compensation
++ Produits de cession                         0         2 000           0            0            0
+= Recettes d'investissement
+                                             23         2 023          173          173          173
+hors emprunt (d)
+Financement propre
+                                            558         2 500          797          745          701
+disponible (c+d)
+Fi. propre disponible / dépenses
+                                        93 %        416,7 %     132,8 %      124,2 %      116,8 %
+d'équipement (y c. tvx en régie)
+- Dépenses d'équipement (y c.
+                                            600           600          600          600          600
+tvx en régie)
+= Besoin (-) ou capacité (+) de
+                                            - 42        1 900          197          145          101
+financement
+
+Nouveaux emprunts de l'année                  0            0            0            0            0
+
+Reconstitution (+) du fonds de
+roulement net global sur
+                                              0         1 900          489          507          523
+l'exercice (si capacité de
+financement)
+Fonds de roulement net global
+                                            425         2 325     2 522        2 667        2 768
+(FRNG)
+en nombre de jours de charges
+                                         34,3           188,1     204,3        216,2        224,5
+courantes
+
+Source : CRC Grand Est
+
+
+
+
+                                                   66
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                  Tableau n° 3 : scénario prospectif n° 3
+
+                En milliers d'euros                   2026        2027        2028        2029        2030
+ 1. La capacité d’autofinancement brute prospective
+ Ressources fiscales propres                              1 900     1 915      1 932       1 851       1 774
+ + Fiscalité reversée                                     2 340     2 340      2 340       2 340       2 340
+ = Fiscalité totale                                       4 240     4 255      4 272       4 191       4 114
+ + Ressources d'exploitations (dont produits
+                                                           638        664        691         722         755
+ exceptionnels réels)
+ + Ressources institutionnelles (dotations et
+                                                           503        492        482         472         462
+ participations)
+  = Produits de gestion (a)                               5 381     5 411      5 445       5 385       5 331
+ Charges à caractère général                              1 733     1 733      1 733       1 733       1 733
+  + Charges de personnel                                  2 439     2 439      2 439       2 439       2 439
+  + Subventions de fonctionnement (dont
+                                                           109        109        109         109         109
+ subventions exceptionnelles)
+  + Autres charges de gestion (dont charges
+                                                           185        185        185         185         185
+ exceptionnelles)
+  = Charges de gestion (b)                                4 466     4 466      4 466       4 466       4 466
+ Excédent brut de fonctionnement au fil de
+                                                           915        945        979         918         865
+ l'eau (a-b)
+ en % des produits de gestion                             17 %     17,5 %       18 %      17,1 %      16,2 %
+  + Résultat financier réel                                - 54      - 45        - 39        - 36        - 34
+ dont intérêts d'emprunts dette ancienne                     54          45          39          36          34
+  +/- Titres et mandats annulés sur exercices
+                                                             7           7           7           7           7
+ antérieurs
+  = CAF brute                                              868        907        947         889         838
+ en % des produits de gestion                            16,1 %    16,8 %     17,4 %      16,5 %      15,7 %
+
+
+
+
+                                                    67
+                                                                           COMMUNE DE GANDRANGE
+
+
+
+
+               En milliers d'euros                     2026        2027        2028        2029        2030
+ 2. Le financement des investissements prospectif
+
+
+ CAF brute                                                  868       907         947         889         838
+ - Remboursement de la dette en capital ancienne            333       334         135         136         137
+ - Remboursement de la dette en capital nouvelle              0           0           0           0           0
+ = CAF nette (c)                                            534       573         812         753         701
+ en % des produits de gestion                              9,9 %    10,6 %     14,9 %        14 %      13,1 %
+ + Taxe d'aménagement                                         0           0           0           0           0
+ + FCTVA                                                      23          23          23          23          23
+ + Subventions d'investissement reçues hors
+                                                              0           0       300         300         300
+ attributions de compensation
+ + Produits de cession                                        0      2 000            0           0           0
+ = Recettes d'investissement hors emprunt (d)                 23     2 023        323         323         323
+ Financement propre disponible (c+d)                        558      2 596      1 135       1 076       1 024
+ Fi. propre disponible / dépenses d'équipement (y
+                                                           93 %    432,6 %     94,6 %      89,6 %      85,3 %
+ c. tvx en régie)
+ - Dépenses d'équipement (y c. tvx en régie)                600       600       1 200       1 200       1 200
+
+ = Besoin (-) ou capacité (+) de financement                - 42     1 996        - 65       - 124       - 176
+ Reconstitution (+) du fonds de roulement net
+                                                              0      1 996            0           0           0
+ global sur l'exercice (si capacité de financement)
+
+ Fonds de roulement net global (FRNG)                       425      2 421      2 356       2 232       2 056
+
+ en nombre de jours de charges courantes                    34,3     195,9      190,9       180,9       166,8
+
+Source : CRC Grand Est
+
+
+
+
+                                                      68
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     69
+     COMMUNE DE GANDRANGE
+
+
+
+
+70
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     71
+                                                       COMMUNE DE GANDRANGE
+
+
+
+
+               « La société a le droit de demander compte
+                  à tout agent public de son administration »
+       Article 15 de la Déclaration des Droits de l’Homme et du Citoyen
+
+
+
+             L’intégralité de ce rapport d’observations définitives
+
+                       est disponible sur le site internet
+
+               de la chambre régionale des comptes Grand Est :
+
+                      www.ccomptes.fr/fr/crc-grand-est
+
+
+
+
+             Chambre régionale des comptes Grand Est
+                     3-5, rue de la Citadelle
+                          57000 METZ
+                      Tél. : 03 54 22 30 49
+
+                  www.ccomptes.fr/fr/crc-grand-est
+
+  https://www.linkedin.com/company/chambre-regionale-comptes-grand-est
+                   https://www.instagram.com/crcgrandest
+https://www.facebook.com/people/Chambre-régionale-des-comptes-Grand-Est
+               https://bsky.app/profile/crcgrandest.bsky.social
+
+
+
+
+                                   72
+
