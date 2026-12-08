@@ -402,7 +402,7 @@
   "title": "Communauté de communes Champagne Boischauts - Enquête relative à la \"mobilisation et aux actions du programme européen LIFE en France\" (Indre)",
   "first_seen": "2026-11-27",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/CC_CHAMPAGNE_BOISCHAUTS_ROD2_2026.pdf",
-  "file": "2026-11-27_ccomptes_communaute-de-communes-champagne-boischauts-enquete-relative-a-la-mobilisation-e.txt",
+  "file": null,
   "chars": 53640
  },
  "/fr/publications/commune-de-saint-maurice-val-de-marne-0": {
@@ -645,5 +645,39 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202652.pdf",
   "file": "2026-12-05_ccomptes_ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-cultur.txt",
   "chars": 164608
+ },
+ "/fr/publications/commune-de-saint-georges-de-loyapock-guyane-10": {
+  "title": "Commune de Saint-Georges de l'Oyapock (Guyane)",
+  "first_seen": "2026-12-08",
+  "pdf": null
+ },
+ "/fr/publications/etablissement-public-martinique-transport": {
+  "title": "Établissement public Martinique Transport",
+  "first_seen": "2026-12-08",
+  "pdf": null
+ },
+ "/fr/publications/commune-de-saint-francois-guadeloupe-21": {
+  "title": "Commune de Saint-François (Guadeloupe)",
+  "first_seen": "2026-12-08",
+  "pdf": null
+ },
+ "/fr/publications/commune-de-mazeres-ariege": {
+  "title": "Commune de Mazères (Ariège)",
+  "first_seen": "2026-12-08",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/OCR2026-53.pdf",
+  "file": "2026-12-08_ccomptes_commune-de-mazeres-ariege.txt",
+  "chars": 124817
+ },
+ "/fr/publications/commune-de-sisco-haute-corse": {
+  "title": "Commune de Sisco (Haute-Corse)",
+  "first_seen": "2026-12-08",
+  "pdf": null
+ },
+ "/fr/publications/les-ateliers-des-capucins-de-brest-societe-publique-locale-spl-et-association-fonciere": {
+  "title": "Les Ateliers des Capucins de Brest-société publique locale (SPL) et association foncière urbaine libre (AFUL) (Finistère)",
+  "first_seen": "2026-12-08",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-29.pdf",
+  "file": "2026-12-08_ccomptes_les-ateliers-des-capucins-de-brest-societe-publique-locale-spl-et-association-fo.txt",
+  "chars": 346403
  }
 }

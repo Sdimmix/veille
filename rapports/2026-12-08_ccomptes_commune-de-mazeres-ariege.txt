@@ -1,0 +1,2381 @@
+TITRE: Commune de Mazères (Ariège)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-mazeres-ariege
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/OCR2026-53.pdf
+
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                    COMMUNE DE MAZERES
+
+
+                                                                                          (Ariège)
+                                                                 Exercices 2021 et suivants
+
+
+
+
+ 500, avenue des États du Languedoc ◼ CS 70755 ◼ 34064 MONTPELLIER CEDEX 2 ◼ T +33 4 67 20 73 00 ◼
+                                 occitanie-greffe@crtc.ccomptes.fr
+                                                                    COMMUNE DE MAZERES
+
+
+
+
+                                AVANT-PROPOS
+
+       Le présent rapport d’observations définitives, une fois délibéré, est adressé aux
+représentants légaux des collectivités ou organismes contrôlés afin qu’ils apportent, s’ils le
+souhaitent, une réponse qui a vocation à l’accompagner lorsqu’il sera rendu public. C’est un
+document confidentiel réservé aux seuls destinataires, qui conserve un caractère confidentiel
+jusqu’à l’achèvement de la procédure contradictoire. Sa divulgation est donc interdite,
+conformément à l’article L. 241-4 du code des juridictions financières.
+
+
+
+
+                                              2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                         TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 5
+     RAPPELS DU DROIT .............................................................................................. 7
+RECOMMANDATIONS ................................................................................................ 8
+INTRODUCTION ........................................................................................................... 9
+     1 UNE COMMUNE RURALE QUI PRÉSENTE UNE SITUATION
+       FINANCIÈRE FAVORABLEMENT ORIENTEE ET DONT LA GESTION
+       DU DOMAINE DES OISEAUX ESPACE NATUREL REMARQUABLE
+       DOIT ETRE MIEUX SECURISEE JURIDIQUEMENT ...................................... 10
+        1.1 Une commune dynamique de l’aire d’attraction toulousaine ........................... 10
+            1.1.1 Un dynamisme démographique et socio-économique ............................ 10
+            1.1.2 Des mutualisations à l’échelon intercommunal à poursuivre et
+                  approfondir .............................................................................................. 12
+        1.2 Le domaine des oiseaux, un statut à clarifier et des points de non-
+            conformité dans la gestion ................................................................................ 13
+            1.2.1 Un parc ornithologique à vocation touristique dont le statut
+                  juridique actuel pose question ................................................................. 14
+            1.2.2 Une prise en charge d’animaux sauvages qui n’est pas régulière ........... 16
+            1.2.3 Un projet d’aménagement près de l’étang du Grévillou
+                  aléatoirement engagé ............................................................................... 18
+        1.3 Une situation financière saine, une gestion budgétaire et comptable à
+            renforcer ........................................................................................................... 19
+            1.3.1 Une situation financière globalement saine qui favorise
+                  l’autofinancement des investissements ................................................... 19
+                1.3.1.1 Des produits de gestion portés par la fiscalité locale .............................................. 20
+                1.3.1.2 Des charges de gestion concentrées sur deux postes de dépenses .......................... 21
+                1.3.1.3 Un quasi autofinancement des investissements ...................................................... 22
+             1.3.2 Une gestion budgétaire, comptable et patrimoniale à améliorer ............. 24
+                1.3.2.1     Des informations financières à enrichir .................................................................. 24
+                1.3.2.2     Des contentieux non provisionnés .......................................................................... 25
+                1.3.2.3     Des régies de recettes parfois affectées de dysfonctionnements ............................ 26
+                1.3.2.4     Un inventaire du patrimoine communal à mieux organiser .................................... 27
+        1.4 Une mise en œuvre irrégulière du RIFSEEP attribué aux agents..................... 28
+     2 UNE IMPLICATION CONSTANTE DU SECTEUR ASSOCIATIF DANS
+       LES MISSIONS COMMUNALES SOURCE DE RISQUES JURIDIQUES ....... 30
+        2.1 Un soutien communal significatif à des associations composées pour
+            partie d’élus du conseil municipal .................................................................... 30
+            2.1.1 Des financements directs qui peuvent générer des conflits
+                  d’intérêts .................................................................................................. 30
+                2.1.1.1 Un subventionnement communal en hausse qui impose une vigilance accrue
+                        pour les élus............................................................................................................ 31
+
+
+
+
+                                                                            3
+                                                                                                             COMMUNE DE MAZERES
+
+
+
+
+                2.1.1.2 Un mécanisme de reversement des droits de place à des associations
+                        atypique qui nécessite une attention ....................................................................... 33
+             2.1.2 Des mises à disposition de biens communaux non formalisées .............. 34
+        2.2 Des prestations confiées à certaines associations dans des conditions
+            juridiques à revoir ............................................................................................. 35
+            2.2.1 Une délégation de service public de l’accueil de loisirs périscolaire
+                  et extrascolaire juridiquement fragile ...................................................... 35
+                2.2.1.1 Un contrat susceptible de requalification en marché public de services................. 35
+                2.2.1.2 Une procédure de passation des contrats potentiellement irrégulière et
+                        source de contentieux ............................................................................................. 38
+             2.2.2 Les reversements de crédits d’Etat à une association : une
+                   traçabilité à améliorer .............................................................................. 39
+        2.3 Une intervention des associations dans la gestion communale du
+            domaine des oiseaux à clarifier ........................................................................ 39
+            2.3.1 Des interventions associatives multiples insuffisamment encadrées ...... 39
+            2.3.2 Des agents communaux maniant irrégulièrement des fonds pour le
+                  compte d’une association présente sur le site.......................................... 40
+ANNEXES ...................................................................................................................... 43
+        Annexe n° 1. Extrait du plan de zonage du PLU communal.................................. 44
+        Annexe n° 2. Analyse des produits et des charges de gestion................................ 45
+        Annexe n° 3. Évolution de la rémunération du personnel...................................... 46
+        Annexe n° 4. Le financement des investissements ................................................ 47
+
+
+
+
+                                                                         4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      SYNTHÈSE
+
+       La chambre régionale des comptes Occitanie a procédé à l’examen des comptes et de la
+gestion de la commune de Mazères depuis 2021 jusqu’à la période la plus récente.
+
+
+               Une commune qui présente une situation financière favorablement
+               orientée et dont la gestion d’un espace naturel remarquable « le
+               domaine des oiseaux » doit être mieux sécurisée juridiquement
+
+        Sixième commune de l’Ariège, avec 4 050 habitants en 2026, la commune de Mazères
+bénéficie de la proximité de l’agglomération toulousaine et d’un tissu industriel solide, ancré
+dans les secteurs de l’aéronautique et de la défense. Ses finances sont saines et lui ont permis
+de réaliser des investissements importants (9,1 M€ entre 2021 et 2025) tout en maitrisant son
+endettement, très faible en fin de la période contrôlée. La rénovation de l’hôtel de ville, qui
+s’inscrit dans une stratégie de maîtrise des dépenses énergétiques, a constitué la principale
+opération d’investissement réalisée depuis 2021, pour un coût évalué à 3,1 M€.
+        Le parc ornithologique du domaine des oiseau constitue un espace naturel remarquable
+de 100 ha situé au nord-ouest du territoire communal. Initialement ouvert en 2005 comme lieu
+d’accueil préservé des oiseaux sauvages, il est devenu au fil des années un lieu touristique
+notable et rayonne au-delà du territoire mazérien. Celui-ci n’est pas exploité à ce jour dans des
+conditions réglementaires pleinement conformes, notamment en matière de prise en charge
+d’animaux sauvages. Des projets d’investissements importants y ont parfois été engagés sans
+anticipation suffisante des enjeux liés à sa localisation en zone inondable.
+
+
+               Les interventions des associations dans les missions communales qui
+               exigeraient un encadrement plus étroit afin d’éviter une exposition à
+               des risques juridiques importants
+
+        La vie locale mazérienne est marquée par une forte implication des associations dans
+les missions communales. Outre la mise en œuvre de diverses actions prévues par leurs statuts
+(sport, culture…), des associations interviennent régulièrement pour organiser de nombreuses
+manifestations communales, dédiées à la valorisation du patrimoine agricole (foire du
+printemps, foire des vendanges…), l’organisation de concerts ou encore la promotion de
+traditions historiques (Les Médiévales). Elles bénéficient dans ce cadre de subventions
+communales qui sont en hausse tendancielle, les montants alloués étant passés de 147,2k€ en
+2022 à 191,7k€ en 2025.
+        Le soutien de la commune de Mazères comporte des zones de risques qui tiennent à la
+présence d’élus locaux au sein de certaines associations. La commune devrait étendre le
+dispositif de prévention des conflits d’intérêts qu’elle a mis en place depuis 2015, lors du
+versement de subventions aux associations, à l’ensemble des avantages qui leur sont accordés.
+Elle doit tout particulièrement y veiller lors des reversements de droits de place aux associations
+présidées par le maire. La commune de Mazères met également à disposition des associations
+
+
+
+
+                                                5
+                                                                      COMMUNE DE MAZERES
+
+
+
+
+des biens communaux (salles, complexes sportifs…) sans exiger de contrepartie financière sous
+la forme de paiement d’une redevance. L’établissement de conventions permettrait dans ce
+cadre de sécuriser les droits et obligations réciproques.
+        La gestion courante du domaine des oiseaux illustre un encadrement insuffisant des
+interventions des associations. Ces dernières y effectuent régulièrement des tâches (entretien
+du domaine, organisation d’animations…) sans coordination avec les services municipaux et
+sans formalisation précise de leurs responsabilités et missions respectives. Des agents
+municipaux sont également mobilisés sur leur temps de travail pour collecter les recettes issues
+du paiement des visites guidées et de la vente de produits sur place au profit d’une association
+présente sur le site. Cette organisation a été mise en place sans respecter le cadre juridique et
+comptable qu’impose le maniement de fonds publics. Ce mode de fonctionnement représente,
+tant pour les associations, que pour la commune et les élus impliqués, une zone de risque
+significative.
+
+
+
+
+                                               6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                              RAPPELS DU DROIT
+
+Rappel du droit n° 1     : Disposer de l’autorisation requise pour le centre de soin pour
+oiseaux en détresse pour se conformer à l’article L. 411-2 du code de l’environnement.
+(partiellement mis en œuvre)
+
+Rappel du droit n° 2     : Disposer des certificats de capacités pour les agents responsables
+du soin des oiseaux conformément à l’article L. 413-2 du même code. (partiellement mis en
+œuvre)
+
+Rappel du droit n° 3      : Constituer une provision dès l'ouverture d'un contentieux en
+première instance contre la commune conformément à l’article R. 2321-2 du CGCT. (Non mis
+en œuvre)
+
+Rappel du droit n° 4       : Définir les conditions de mise en œuvre du CIA pour se conformer
+à l’article L. 714-5 du code général de la fonction publique. (Non mis en œuvre)
+
+Rappel du droit n° 5      : Formaliser la mise à disposition des biens et matériels communaux
+aux associations en élaborant les actes et conventions dédiées en application de l'article L. 2122-
+21 du CGCT. (Non mis en œuvre)
+
+Rappel du droit n° 6    : Mettre en place une régie municipale propre au domaine des
+oiseaux visant à sécuriser l’encaissement des recettes publiques des visites guidées,
+conformément au décret n° 2012-1246 du 7 novembre 2012. (Non mis en œuvre)
+
+Rappel du droit n° 7       : Veiller à ce que la mobilisation des agents communaux au profit
+des associations donne lieu à la conclusion de conventions de mise à disposition conformément
+à l’article L. 512-7 du code général de la fonction publique. (Non mis en œuvre)
+
+
+
+
+                                                7
+                                                                   COMMUNE DE MAZERES
+
+
+
+
+                          RECOMMANDATIONS
+
+Recommandation n° 1. : Au regard des risques juridiques induits, réexaminer les modalités de
+dévolution de l’accueil de loisirs périscolaire et extrascolaire. (Non mise en œuvre)
+
+
+
+
+                                             8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 INTRODUCTION
+
+        Aux termes de l’article L. 211-3 du code des juridictions financières : « Par ses
+contrôles, la chambre régionale des comptes contrôle les comptes et procède à un examen de
+la gestion. Elle vérifie sur pièces et sur place la régularité des recettes et dépenses décrites
+dans les comptabilités des organismes relevant de sa compétence. Elle s’assure de l’emploi
+régulier des crédits, fonds et valeurs. L’examen de la gestion porte sur la régularité des actes
+de gestion, sur l’économie des moyens mis en œuvre et sur l’évaluation des résultats atteints
+par rapport aux objectifs fixés par l’assemblée délibérante ou par l’organe délibérant.
+L’opportunité de ces objectifs ne peut faire l’objet d’observations. (…) ». L’article L. 211-4 du
+même code dispose que : « La chambre régionale des comptes contrôle les collectivités
+territoriales et les établissements publics locaux. ».
+
+
+
+
+       En application des dispositions précitées, le contrôle des comptes et de la gestion de la
+commune de Mazères, sur les exercices 2021 et suivants, a été ouvert par lettre de la présidente
+de la chambre régionale des comptes Occitanie notifiée le 24 mars 2026 à M. Louis Marette,
+unique ordonnateur sur la période.
+      L’entretien préalable à la formulation d’observations provisoires, prévu à l’article
+L. 243-1 du code des juridictions financières, s’est tenu le 5 août 2026 avec ce dernier.
+       Lors de sa séance du 11 août 2026, la Chambre a arrêté les observations provisoires. Le
+rapport a été transmis au maire de la commune de Mazères. Des extraits les concernant ont
+également été adressés à des tiers.
+       Après avoir examiné les réponses reçues, la chambre, dans sa séance du
+14 octobre 2026, a arrêté les observations définitives présentées ci-après.
+
+
+
+
+                                               9
+                                                                        COMMUNE DE MAZERES
+
+
+
+
+1 UNE COMMUNE RURALE QUI PRÉSENTE UNE SITUATION
+  FINANCIÈRE FAVORABLEMENT ORIENTEE ET DONT LA
+  GESTION DU DOMAINE DES OISEAUX ESPACE NATUREL
+  REMARQUABLE DOIT ETRE MIEUX SECURISEE
+  JURIDIQUEMENT
+
+
+1.1 Une commune dynamique de l’aire d’attraction toulousaine
+
+
+1.1.1 Un dynamisme démographique et socio-économique
+
+        D’une superficie de 44 km², Mazères est une commune rurale située à la pointe nord-est
+du département de l’Ariège, limitrophe de ceux de l’Aude et de la Haute-Garonne. Localisée à
+20 km de Pamiers, 38 km de Foix et 53 km de Toulouse, elle est desservie par un échangeur de
+l’autoroute A 66 qui coupe le territoire communal en deux.
+
+
+             Carte n° 1 : Localisation de Mazères dans l’aire d’attraction toulousaine
+
+
+
+
+       Source : CRC Occitanie à partir de cartes.gouv.fr
+
+
+
+
+                                                    10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Avec 3 866 habitants en 2025, Mazères constitue la 6ème commune la plus peuplée du
+département de l’Ariège (115 339 habitants). Si sa population est restée globalement stable sur
+la période 2011-2025, le franchissement de la barre de 4 000 habitants a été constaté lors de la
+dernière campagne de recensement général de janvier-février 2026.
+
+
+                  Tableau n° 1 : Évolution de la population mazérienne entre 1975 et 2025
+
+                                                                                                    Variation
+                  1975    19982     1990     1999     2006     2011     2016     2025      2026
+                                                                                                   1975 - 2025
+    Nombre                2        2        2        2        3        3        3        3         4
+    d’habitants   2 071    2 355    2 519    2 616    3 127    3 726    3 854    3 866    4 050        87%
+
+Source : CRC Occitanie sur la base des données INSEE 2025 (RP 222)
+
+
+        Cette croissance démographique apparaît favorisée par la proximité de la ville de
+Toulouse qui engendre des mobilités et l’arrivée de nouveaux ménages sur le territoire
+communal, majoritairement des jeunes couples de cadres avec des enfants. La pyramide des
+âges est bien équilibrée avec une majorité de moins de 44 ans, le phénomène s’inversant à partir
+de 2016, ce qui amorce un vieillissement de la population.
+        En raison de son caractère rural marqué le territoire de la commune de Mazères est
+principalement voué à l’agriculture intensive (80 % de sa superficie), ce qui laisse une surface
+relativement réduite aux milieux naturels1. La richesse environnementale du territoire
+communal est toutefois attestée par la présence de cinq ZNIEFF2 dont trois de type I (« Cours
+de l’Hers », « plan d’eau de Mazères » et « Bois de Bédaillac et hauteurs de Calmont ») et
+deux de type II (« Basse plaine de l’Ariège et de l’Hers », et « l’Hers et ses ripisylves ») ainsi
+que du site Natura 2000 lié au cours de l’Hers, auxquels sont liées des espèces protégées de
+faune et de flore3. De nombreuses espèces d’oiseaux sont présentes, notamment sur le domaine
+des Oiseaux (voir infra). Le territoire communal est aussi couvert par un plan national d’action
+(PNA) en faveur du Milan Royal4.
+         La commune de Mazères comprend quatre zones industrielles et artisanales, générant
+environ 1 500 emplois autour d’entreprises du secteur industriel et aéronautique. Au Sud du
+territoire s’exercent certaines activités économiques présentant un caractère sensible, telles que
+la production de systèmes pyrotechniques de protection et de contremesures dans le domaine
+militaire exercées par la société Lacroix, classée Seveso 2 seuil haut5. Selon ses indications, la
+construction d’un entrepôt de logistique6 sur la zone artisanale jouxtant l’échangeur autoroutier,
+actuellement en cours d’examen, devrait générer la création de 350 à 400 nouveaux emplois.
+
+
+
+
+1
+  Les landes et les bois couvrent 7 % de la superficie de la commune hors prés et pacages.
+2
+  Zone naturelle d'intérêt écologique, faunistique et floristique.
+3
+  On distingue les ZNIEFF de type 1 (secteurs réduits de grand intérêt biologique abritant des espèces rares) de
+celles du type 2 (grands ensembles naturels fonctionnels et riches qui intègrent souvent plusieurs zones de type 1).
+4
+  Source : avis de la Mission régionale d'autorité environnementale (MRAe) Occitanie du 27 juin 2022 sur le projet
+de révision du PLU de Mazères.
+5
+  Cf délibération du CM du 16 juillet 2024.
+6
+  Stockage d’appareils électroménagers pour de grandes enseignes.
+
+
+
+
+                                                        11
+                                                                                COMMUNE DE MAZERES
+
+
+
+
+       Le projet d'aménagement et de développement durables (PADD) de la commune de
+Mazères indique qu’elle constitue avec Pamiers et Saverdun « le principal poumon économique
+de l’Ariège ».
+       Les principales catégories socio-professionnelles de la commune étaient constituées en
+2025 des ouvriers (29 %), des professions intermédiaires (25 %) et des employés (21 %). Son
+taux de chômage de 11,5 %, qui est inférieur à celui du département de l’Ariège (13,5 %),
+témoigne de son dynamisme sur un plan économique7.
+        Sur un plan architectural, Mazères est conçue sous la forme d’une bastide préservée,
+structurée autour de quadrillages réguliers. Elle comporte trois monuments historiques notables
+constitués de la halle de la place de l’église, du monument aux morts et de l’Hôtel d’Ardouin.
+Construit en 1580, ce dernier abrite un musée dédié à l’histoire de Mazères et une partie
+consacrée à la plus grande nécropole mérovingienne du sud de la France.
+
+
+1.1.2 Des mutualisations à l’échelon intercommunal à poursuivre et approfondir
+
+       La commune de Mazères constitue l’une des 34 communes membres de la communauté
+de communes des Portes de l’Ariège Pyrénées (CCPAP). Situé en bordure nord de la chaîne
+des Pyrénées, cet établissement public créé au 1er janvier 20178 fait notamment partie du schéma
+de cohérence territoriale (SCoT) de la vallée de l’Ariège approuvé le
+10 mars 20159 et constitue l’intercommunalité la plus densément peuplée du département avec
+40 642 habitants en 2022.
+       Les cinq représentants de la commune de Mazères qui y siègent statutairement lui
+permettent de participer au processus décisionnel de ses organes de gouvernance. Le maire de
+Mazères est devenu 7ème vice-président délégué à l’économie en 2026.
+       La période contrôlée a été marquée par deux transferts de compétence de la commune
+de Mazères vers la CCPAP. Il s’agit de la compétence relative à l’élaboration du PLUi10 à
+compter du 1er janvier 202511 et celle portant sur la lecture publique au 1er juillet 2025. Cette
+dernière a donné lieu, ainsi que le souligne la CCPAP en réponse, à des mutualisations d’agents
+communaux au profit de l’EPCI12 jusqu’en juillet 2026. Le noyau de compétences
+intercommunales est demeuré pour le reste stable.
+        Hors mise en œuvre des compétences d’intérêt communautaire, la commune de Mazères
+reconnaît en réponse que le nombre de services communs formellement constitués demeure à
+ce jour limité. Elle est toutefois d’ores et déjà engagée dans des actions de coopération avec la
+CCPAP, à l’instar notamment du service commun dédié à la commande publique auquel elle a
+
+
+
+7
+  Sources : INSEE dossiers de la commune de Mazères et du département de l’Ariège 2025.
+8
+  Par arrêté préfectoral du 12 octobre 2016.
+9
+  Qui classe la commune de Mazères comme « pôle d’équilibre » et comme « porte d’entrée nord » du territoire
+du SCoT avec la commune de Saverdun.
+10
+   Plan local d’urbanisme intercommunal.
+11
+   Les communes membres conservant la compétence « instruction, délivrance des permis de construire et des
+autres autorisations d’occupation des sols pour les communes dotées d’un plan local d’urbanisme ou d’une carte
+communale ».
+12
+   Etablissement public de coopération intercommunale.
+
+
+
+
+                                                     12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+adhéré en 202113, de mutualisations croisées d’agents14, d’une maîtrise d’ouvrage déléguée
+pour la mise en œuvre d’un programme de grosses réparations de voirie pour 202515 ou encore
+du programme « Petites ville de demain » qui a été prorogé jusqu’au 31 décembre 2026 afin
+d’assurer la coordination des actions engagées sur le territoire. La chambre invite la commune
+de Mazères à poursuivre et approfondir les actions de mutualisation avec la CCPAP qui peuvent
+parfois constituer un levier utile de maîtrise de l'évolution des dépenses communales, ainsi
+qu’elle l’a d’ailleurs identifié lors du débat d’orientation budgétaire (DOB) pour l’année 2026.
+
+
+
+1.2 Le domaine des oiseaux, un statut à clarifier et des points de non-
+    conformité dans la gestion
+
+     La commune de Mazères abrite au nord-ouest de son territoire un vaste domaine
+dénommé « le domaine des Oiseaux ».
+        Ouvert en 2005 à l’initiative de son maire actuel sur d’anciens lacs de gravières utilisés
+lors de la construction de l’autoroute A66, il s’étend sur une surface d’environ 100 ha dont
+30 ha de plans d’eau (étangs) et est bordé en sa partie Est par la rivière l’Hers. Une partie des
+parcelles du domaine se trouve localisée, à son extrémité Nord, sur le territoire de la commune
+limitrophe de Calmont. Si la commune de Mazères est propriétaire de la majorité des parcelles
+du domaine (environ 70 %) une partie d’entre elles relèvent de deux gestionnaires d’axes de
+communication16 et de la Fondation pour la protection des habitats de la faune sauvage17.
+
+
+
+
+13
+   Créée par la CCAP par délibération du 12 novembre 2020, il a vocation à accompagner les communes qui le
+souhaitent dans l’élaboration et la conduite de leurs procédures de marchés publics.
+14
+   Dans le cadre et en dehors du schéma de mutualisation de la CCPAP.
+15
+   Dans le cadre de la compétence voirie de la CCPAP.
+16
+   Département de l’Ariège (RD) et société Autoroutes du Sud de la France (ASF) (autoroute A66).
+17
+   Dont la gestion est déléguée par convention à la commune de Mazères par la Fédération départementale des
+chasseurs.
+
+
+
+
+                                                    13
+                                                                                     COMMUNE DE MAZERES
+
+
+
+
+                             Carte n° 2 : Plan parcellaire du domaine des Oiseaux
+
+
+
+
+           Source : commune de Mazères
+
+
+
+1.2.1 Un parc ornithologique à vocation touristique dont le statut juridique actuel
+      pose question
+
+         Le parc ornithologique du domaine des oiseaux constitue un espace naturel remarquable
+d'intérêt départemental, à la sensibilité environnementale marquée18, dédié à l'observation et à
+la préservation de la biodiversité. Corridor écologique19, il accueille plus de 235 espèces
+d’oiseaux, certaines se trouvant en transit (grande aigrette…), d’autres étant installées sur le
+site (à l’instar des faisans et cigognes blanches). Le biotope est composé de neuf kms de haies,
+quatre ha de cultures consacrées à la faune sauvage et 15 000 plans de végétaux aquatiques
+
+
+18
+     Il est inclus dans une ZNIEFF de type 1.
+19
+     Chaque année, des dizaines de millions d’oiseaux survolent les Pyrénées pour rejoindre leur destination.
+
+
+
+
+                                                         14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+(joncs, iris et nénuphars). Trois vastes plans d’eau (Étang d’Augé, Étang de Grévillou et Étang
+de Cluny) structurent le domaine.
+        La commune de Mazères y a implanté de nombreux équipements dont la plupart se
+trouvent concentrés sur l’étang d’Augé. Il s’agit notamment d’une ferme pédagogique, d’un
+verger conservatoire, d’un musée paysan, d’une ruche pédagogique, d’un centre de soins pour
+oiseaux en détresse, d’un pigeonnier restauré et d’espaces dévolus à la pêche. Il comporte aussi
+deux aires de pique-nique et un restaurant – chambres d’hôtes. Quatre caméras reliées à un
+centre de contrôle et 17 observatoires installés sur le site permettent l’observation directe (ou
+en retransmission) de l’activité des espèces présentes.
+
+
+                     Carte n° 3 : Principaux équipements du domaine des Oiseaux
+
+
+
+
+     Source : plaquette de présentation du domaine des oiseaux
+
+
+        Si le nombre de 30 000 visiteurs fréquentant le site chaque année (en accès libre ou dans
+le cadre de visites guidées payantes) évoqué par la commune doit être appréhendé avec nuance
+faute de mise en œuvre de dispositif de comptabilisation fiable20, le domaine des Oiseaux est
+devenu au fil des années un lieu touristique notable et rayonne au-delà du territoire mazérien.
+Les groupes scolaires qui s’y rendent proviennent à cet égard tant de l’Ariège que de l’Aude et
+
+
+20
+  La commune de Mazères admet que les données pour les années 2024 et 2025 ne concernent que les visiteurs
+du musée et qu’un comptage « estimatif et approximatif » est effectué en croisant diverses données (nombre de
+véhicules stationnés sur les parkings, de promeneurs filmés par les caméras et de clients du restaurant agrégés à
+ceux du musée), sachant que l’absence de clôture du domaine complexifie les calculs.
+
+
+
+
+                                                      15
+                                                                                  COMMUNE DE MAZERES
+
+
+
+
+de la Haute Garonne. L’office de tourisme intercommunal (OTI) de la communauté de
+communes des Portes de l’Ariège Pyrénées (CCPAP) y a implanté un bureau d’accueil du
+public situé dans un chalet. Selon la commune de Mazères le domaine des oiseaux constituerait
+le site le plus fréquenté des portes d’Ariège Pyrénées.
+        Ce site à la vocation touristique affichée est géré à ce jour par la commune
+conformément à l’article L. 111-1 du code de tourisme21, les compétences obligatoire et
+facultative de la CCPAP se limitant respectivement à la promotion du tourisme et la gestion
+des sentiers de randonnée sur le territoire des communes membres de l’intercommunalité.
+        Les parcelles dont la commune de Mazères est propriétaire22 relèvent à ce jour de son
+domaine privé. Or ces parcelles, que le PLU classe lui-même en zone Ndlo comme une zone
+d’« Équipement d’intérêt collectif et services publics », sont affectées à l’usage direct du public.
+Sous réserve de l’appréciation du juge administratif, un tel classement est exposé à une
+requalification dans le domaine public tel que défini à l’article L. 2111-1 du code général de la
+propriété des personnes publiques. Si l’insertion du site dans une ZNIEFF de type 1 ne fait pas,
+en elle-même, obstacle à son ouverture au public et à des activités touristiques, une réflexion
+du conseil municipal23 sur le statut juridique du domaine des oiseaux devrait, dès lors, être
+engagée.
+
+
+1.2.2 Une prise en charge d’animaux sauvages qui n’est pas régulière
+
+        La réglementation relative à la détention d’animaux sauvages, telle qu’elle est
+notamment définie dans le code de l’environnement, poursuit plusieurs objectifs. Il s’agit tant
+de respecter les équilibres écologiques et préserver la biodiversité que de garantir la sécurité et
+la santé des personnes, s’assurer du bien-être des animaux dans les structures qui les accueillent
+et promouvoir la qualité des établissements et la technicité des éleveurs.
+        Le domaine des oiseaux, qui accueille des groupes scolaires de tous âges pour
+l’organisation d’activités pédagogiques, parfois dans le cadre de conventions de partenariat
+avec des lycées24, est régulièrement confronté à des enjeux sécuritaires et sanitaires. Des
+épisodes d’épidémies de grippe aviaire se sont notamment produits au cours de la période sous
+revue, conduisant à l’abattage des oiseaux25 ou à leur confinement afin d’éviter des phénomènes
+de propagation26.
+
+
+
+
+21
+   Qui dispose que : « L'Etat, les régions, les départements et les communes sont compétents dans le domaine du
+tourisme et exercent ces compétences en coopération et de façon coordonnée. ».
+22
+   Exclusion faite de celles appartenant à la Fondation pour la protection des habitats de la faune sauvage, au
+Département de l’Ariège et à la société Autoroutes du Sud de la France.
+23
+   Selon l’article L. 2241-1 du CGCT : « Le conseil municipal délibère sur la gestion des biens et les opérations
+immobilières effectuées par la commune (…) »
+24
+   A l’instar de celles conclues par la commune de Mazères avec l’établissement public local d'enseignement et de
+formation professionnelle agricoles (EPLEFPA) de Pamiers, ayant pour objet la réalisation de travaux pratiques
+en aménagement de l’espace avec des élèves de la filière nature jardin paysage et forêt et « gestion des milieux
+naturels et de la faune »
+25
+   Notamment en février 2023 lors d’un épisode de grippe aviaire.
+26
+   Le dernier confinement, prononcé en octobre 2025 dans le cadre de mesures nationales, a été levé en mai 2026
+(cf. arrêté AGRG2613488A du 22 mai 2026).
+
+
+
+
+                                                       16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Plusieurs non conformités en matière de détention d’autorisations administratives et de
+capacités des intervenants ont pu être relevées.
+        Le centre de soin pour oiseaux en détresse, qui constitue un établissement de deuxième
+catégorie27, bénéficie d’une autorisation d’ouverture depuis 201028 conformément à l’article
+R. 413-19 du code de l’environnement. Son autorisation de transport, de détention et de relâcher
+des spécimens d'espèces protégées délivrée à compter du 19 décembre 2017 est toutefois arrivée
+à son terme en décembre 2022 ce qui rend son exploitation partiellement irrégulière au regard
+de l’article L. 411-2 du même code.
+        En outre, aucun des trois agents actuellement affectés au domaine des oiseaux
+(deux agents d’animation et un agent d’entretien) n’est titulaire des certificats de capacité29
+requis pour la présentation et l’élevage d’animaux30, en violation de l’article L. 413-2 du même
+code. L’un des deux agents d’animation est pourtant chargé quotidiennement de l’entretien
+d’animaux sur le site et du fonctionnement du centre de soins et l’agent d’entretien concerné
+exerce plusieurs missions liées à la prise en charge d’animaux. Si le second agent d’animation
+n’exerce pas en pratique de tâches liées à la manipulation d’animaux celles-ci sont néanmoins
+prévues dans sa fiche de poste.
+        En conséquence la chambre formule les deux rappels du droit suivants :
+
+
+ Rappel du droit n° 1       : Disposer de l’autorisation requise pour le centre de soin pour
+ oiseaux en détresse pour se conformer à l’article L. 411-2 du code de l’environnement.
+ (partiellement mis en œuvre)
+
+
+ Rappel du droit n° 2       : Disposer des certificats de capacités pour les agents
+ responsables du soin des oiseaux conformément à l’article L. 413-2 du même code.
+ (partiellement mis en œuvre)
+        En réponse, la préfecture de l’Ariège précise qu’une demande de renouvellement de
+l’autorisation de transport, de détention et de relâcher des spécimens d'espèces protégées est en
+cours de préparation par la commune. Elle ajoute qu’une demande de certificat de capacité a
+déjà été déposée pour l’un des agents communaux du domaine des oiseaux et qu’une seconde
+devrait l’être très prochainement.
+
+
+
+
+27
+   Etablissements qui, ne présentant pas de dangers ou inconvénients graves pour les espèces sauvages et les
+milieux naturels, doivent néanmoins respecter les prescriptions nécessaires à leur protection et à la sécurité des
+personnes.
+28
+   Arrêté du 20 juillet 2010.
+29
+   Décision administrative individuelle reconnaissant la compétence propre d’une personne à assurer la
+responsabilité de l’entretien d’animaux d’espèces non domestiques.
+30
+   Notamment des oiseaux et de la cigogne blanche.
+
+
+
+
+                                                       17
+                                                                                COMMUNE DE MAZERES
+
+
+
+
+1.2.3 Un projet d’aménagement près de l’étang du Grévillou aléatoirement engagé
+
+       La commune de Mazères réalise régulièrement des investissements sur le domaine des
+oiseaux pour y implanter des équipements en vue de la réalisation des activités qu’elle propose
+au public, à l’instar d’une « salle ornithologique et pédagogique » et d’une volière dont les coûts
+respectifs ont été respectivement évalués à 50,8k€ et 22,3k€.
+        A la fin de l’année 2023, elle a répondu à un appel à candidature de la SAFER 31 pour
+acquérir des parcelles d’environ un ha abritant un corps de ferme et ses dépendances, situées au
+lieu-dit « Grévillou » à proximité immédiate de l’étang du même nom. Outre l’acquisition du
+seul espace enclavé restant du domaine des Oiseaux, il s’agissait pour elle d’y aménager une
+« maison de la biodiversité » dont le projet « resterait à construire »32.
+
+
+                  Carte n° 4 : Localisation de l’ensemble immobilier du « Grévillou »
+
+
+
+
+        Source : commune de Mazères
+
+
+       La commune de Mazères a contracté pour ce faire un emprunt immobilier de 350k€ en
+mai 2024 pour une durée de 15 ans33. Elle escomptait également solliciter un subventionnement
+global de 273k€ HT auprès de l’État34 (182k€ HT) et du Conseil départemental de l’Ariège
+(91k€ HT)35.
+
+
+
+
+31
+   Société d'aménagement foncier et d'établissement rural.
+32
+   Cf délibération du CM du 8 décembre 2023.
+33
+   Cf délibération du CM du 6 décembre 2024.
+34
+   Au titre de la dotation d'équipement des territoires ruraux (DETR) et du Fonds National d'Aménagement et de
+Développement du Territoire (FNADT).
+35
+   Cf délibération du CM du 13 janvier 2025.
+
+
+
+
+                                                     18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Elle ne s’est toutefois pas assurée au préalable de la faisabilité d’un tel projet
+d’aménagement d’un établissement destiné à recevoir du public, alors qu’il avait vocation à être
+implanté au cœur d’une zone inondable, ce qui était de nature à compromettre toute validation
+préalable à son exploitation par les services de l’État. En outre, la commune de Mazères n’a été
+rendue destinataire à ce jour que d’une seule notification de subvention du Département de
+l’Ariège (14k€ HT) et aucune aide financière ne lui a été versée.
+       Si l’acquisition des biens immobiliers de la zone du Grévillou a permis à la commune
+d’étendre son droit de propriété sur le domaine, le projet initialement envisagé a dû être
+largement réduit dans son périmètre. La commune précise à cet égard n’avoir engagé que
+quelques travaux d’aménagement de la parcelle limités notamment à des travaux de plantations
+ainsi que la création de mares et signalétiques et d’un nichoir à hirondelles pour un total de
+21,5k€. La commune indique également avoir passé commande d’un « observatoire
+panoramique » pour un coût de 57,4k€.
+         La mise en œuvre de cette opération d’investissement témoigne d’une insuffisante
+anticipation et prise en compte par la commune des contraintes réglementaires qui se posent sur
+le site.
+
+
+
+1.3 Une situation financière saine, une gestion budgétaire et comptable à
+    renforcer
+
+
+1.3.1 Une situation financière globalement saine qui favorise l’autofinancement des
+      investissements
+
+        La commune de Mazères, qui relève de la nomenclature M57 depuis le
+1er janvier 2024, a connu une évolution de son périmètre financier. Celle-ci est liée à la clôture,
+en 2022, de l’un des deux budgets annexes qu’elle possédait jusqu’alors (à savoir l’atelier résine
+CIAT36) et aux deux transferts de compétence à la CCPAP en 2025 évoqués plus haut. Son
+budget cumulé, qui s’élevait à 18,8 M€ en 2021, a ainsi diminué à 15,5 M€ en 2025 (-18 %).
+Sa structure budgétaire se limite depuis 2023 à un budget principal et un budget annexe, relatif
+à une opération d’aménagement de deux lotissements à usage d’habitation, dont la clôture
+pourrait intervenir en 202737.
+
+
+
+
+36
+   Créé en 2007, il avait pour objet d’isoler une opération immobilière, financée par un emprunt de 73 k€ souscrit
+par la commune, tendant à la construction d’un bâtiment industriel de 375 m², mis en 2009 à la disposition d’une
+filiale de la société CIAT (Compagnie internationale André Trigano) via un crédit-bail dont le loyer mensuel
+(600 € HT) couvrait l’intégralité des frais financiers et du remboursement du capital. Au terme du contrat, en 2022,
+la société a exercé son option d’achat pour devenir propriétaire de l’atelier.
+37
+   Sur les 25 lots des deux lotissements Gaston Fébus (19 lots de 324 à 467 m² destinés aux primo accédants) et
+Chante Alouette (6 lots de 435 à 649 m² à vocation écologique), trois lots restent à vendre à ce jour dont deux sont
+sous promesse de vente (cf. délibérations du CM des 18 mars et 10 novembre 2025).
+
+
+
+
+                                                        19
+                                                                                  COMMUNE DE MAZERES
+
+
+
+
+       La commune a dégagé une capacité d’autofinancement (CAF)38 brute significative, et
+globalement en hausse de 2021 à 2025, du fait de produits de gestion (5,1M€ en 2025)
+supérieurs aux charges (3,7M€). Il doit être relevé toutefois que ces dernières ont connu une
+hausse plus importante en variation moyenne annuelle (4,3 % pour les produits et 5,6 % pour
+les charges). Le résultat financier, quoique systématiquement négatif, et les annulations de
+mandats, ont très marginalement influé sur ces résultats.
+
+                      Tableau n° 2 : Évolution de la capacité d’autofinancement brute
+
+                   en €                    2021        2022        2023         2024        2025      Variation
+ Produits de gestion (a)                  4 304 136   4 432 582   4 615 122   4 893 585   5 093 255         18%
+ Charges de gestion (b)                   3 014 504   3 344 919   3 486 242   3 777 329   3 745 409         24%
+ Excédent brut de fonctionnement (a-b)    1 289 632   1 087 663   1 128 880   1 116 256   1 347 846         5%
+           en % des produits de gestion      30,0%       24,5%       24,5%       22,8%       26,5%
+  +/- Résultat financier                    -48 121     -37 857     -48 013     -68 131     -61 825         28%
+  +/- titres et mandats annulés
+                                             5 012       6 902       9 242       31 172      18 076       261%
+ sur exercices antérieurs
+ CAF brute                                1 246 523   1 056 707   1 090 109   1 079 297   1 304 098         5%
+         en % des produits de gestion        29,0%       23,8%       23,6%       22,1%       25,6%
+
+Source : CRC Occitanie d’après les comptes de gestion
+
+
+
+         1.3.1.1 Des produits de gestion portés par la fiscalité locale
+
+        Ainsi que l’illustre notamment l’année 2025, les produits de gestion de la commune de
+Mazères sont fortement portés par la fiscalité locale (65 %), en particulier la taxe foncière
+(2,11 M€) et l’attribution de compensation (0,94 M€) versée par la CCPAP depuis 202239.
+Viennent ensuite les dotations (21 %) dont la dotation globale de fonctionnement (0,68 M€),
+ainsi que les ressources d’exploitation (14 %), notamment les revenus locatifs issus de la
+location d’appartements et de locaux commerciaux dont la commune est propriétaire (480k€)
+et les prestations de service (150k€)40.
+        La progression des produits de la fiscalité locale résulte de l’application en 2023 de la
+taxe d’habitation sur les résidences secondaires et les logements vacants, ainsi que de la
+revalorisation de son taux et de celui de la taxe foncière bâtie en 2024 (+ 83k€ de produits
+supplémentaires attendus). Le taux de cette dernière a été ajusté en 2022 à la suite de la réforme
+de la taxe d’habitation de 2021 induisant un transfert aux communes de la part départementale
+de la taxe foncière bâtie.
+
+
+
+
+38
+   Qui a vocation à assurer le remboursement de la dette en capital de la commune et contribuer au financement de
+ses dépenses d’équipement.
+39
+   Cf PV du CC de la CCPAP du 30 septembre 2021.
+40
+   Voir annexe 2.
+
+
+
+
+                                                       20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                           Tableau n° 3 : Évolution des taux d’imposition communaux
+
+                           en %                      2021         2022         2023        2024         2025
+     Taxe foncière bâtie                                 7,13       38,98        38,98       41,02       41,02
+     Taxe foncière non bâtie                             5,09       85,09        85,09       85,09       85,09
+     Taxe d'habitation sur les résidences
+     secondaires et logements vacants                               16,52        16,52       16,93       16,93
+
+Source : CRC Occitanie, d’après les comptes de gestion
+
+
+
+1.3.1.2 Des charges de gestion concentrées sur deux postes de dépenses
+
+        Les charges de gestion de la commune sont très fortement concentrées sur deux postes,
+à savoir les charges de personnel et les charges à caractère général qui représentaient
+respectivement 49 % et 41 % du total en 2025. Les subventions versées à des tiers (230k€)
+constituent une part réduite de l’ensemble (7 %)41.
+        La hausse des charges de personnel, qui s’élève à 8,8 % entre 2021 et 2025, est
+étroitement corrélée à celle des rémunérations et plus particulièrement du régime indemnitaire
+des agents42, le nombre d’ETP43 diminuant sur la période44. La commune de Mazères précise
+en réponse que le renforcement des effectifs du service de police municipale et plusieurs
+mesures nationales (hausse des cotisations patronales CNRACL 45 et revalorisation du point
+d’indice en juillet 2022 puis juillet 2023) ont également impacté ces charges. Un recours accru
+aux contractuels peut être constaté depuis 2024, même si ceux-ci sont régulièrement mobilisés
+par la commune pour faire face à des accroissements temporaires et saisonniers d’activité dans
+les services administratif, technique, d’entretien des biens communaux et d’animation,
+notamment en période estivale43
+
+
+
+
+41
+   Voir annexe 2.
+42
+   Celui-ci a augmenté de 84 % sur 2021-2025, en lien avec l’extension en 2022 du régime indemnitaire tenant
+compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) (voir infra) et la
+création d’un régime indemnitaire pour les agents de la police municipale en 2023.
+43
+   Équivalent temps plein.
+44
+   Voir annexe 3.
+45
+   La commune a chiffré la hausse induite de 228,4k€ en 2021 à 278,5k€.
+
+
+
+
+                                                      21
+                                                                                    COMMUNE DE MAZERES
+
+
+
+
+                          Tableau n° 4 : Évolution des effectifs et des charges de personnel
+
+                                                2021                    2025               Variation 2021 - 2025
+     Équivalent temps plein (ETP)                      40,76                     37,96                        -7%
+     Dont non titulaire                                 4,11                      8,57                      109%
+     Rémunération du personnel hors
+     atténuation des charges
+                                                 1 033 550 €              1 239 802 €                         20%
+
+     Atténuation des charges                       44 024 €                 163 677 €                       272%
+     Rémunération du personnel                    989 526 €               1 076 125 €                          9%
+
+Source : CRC, à partir des bulletins de salaire des agent (après traitement avec le logiciel Anapaye) et des comptes
+de gestion de la commune
+
+
+        Les charges à caractère général ont augmenté de 26 % (de 1,2 M€ en 2021 à 1,5 M€ en
+2025) sous l’effet de l’augmentation des coûts d’électricité (+100k€), de l’entretien et des
+réparations de son patrimoine (+100k€) et des contrats de prestation (+100k€).
+       La commune a constaté en 2022 que ses dépenses énergétiques (électricité et gaz)
+représentaient plus de 250k€ sur une année, répartis entre son éclairage public (25 %) et ses
+bâtiments (75 %) dont une dizaine a été qualifiée d’« énergétivores » à l’instar des écoles
+maternelle et élémentaire et du Musée Ardouin. Pour tenter de les contenir et réaliser des
+économies d’énergie, elle a entrepris de généraliser les équipements LED pour l’éclairage
+public et conclu en 2024 un marché de performance énergétique d’une durée de cinq ans
+comprenant un plan d’investissement pluriannuel de rénovation globale des bâtiments
+concernés. La rénovation d’ampleur de son hôtel de ville réalisée au cours de la période sous
+revue s’inscrit dans ce cadre (voir infra).
+        Les subventions de fonctionnement allouées par la commune sur 2021-2025, qui ont
+augmenté de 40 % (de 180k€ à 253k€), se concentrent sur son tissu associatif qui représentait
+à lui seul 75 % du subventionnement communal en 2025 (191k€). Les personnes morales de
+droit public apparaissent marginales46.
+
+
+           1.3.1.3 Un quasi autofinancement des investissements
+
+        Le financement propre disponible est constitué de la capacité d’autofinancement (CAF)
+nette et des recettes d’investissement hors emprunt, qui se composent elles-mêmes des
+subventions d’investissement, des fonds affectés à l’équipement et du Fonds de compensation
+pour la taxe de la valeur ajoutée (FCTVA). Plus la CAF est importante, moins la collectivité
+dépend des financements extérieurs pour financer son programme d’investissement. Lorsque le
+financement propre disponible est insuffisant pour couvrir les dépenses d’équipement, la
+collectivité doit, pour couvrir son besoin de financement, recourir à l’emprunt et/ou mobiliser
+les réserves disponibles dans son fonds de roulement.
+
+
+
+46
+  Si la subvention allouée à l’association foncière de Mazères est restée stable (12k€), celle du Centre communal
+d’action sociale (CCAS) est passée de 40k€ en 2021 à 50k€ en 2024.
+
+
+
+
+                                                         22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Constitué à 52 % par la CAF nette, 24 % par les subventions reçues et 14 % par le
+FCTVA, le financement propre47 de la commune de Mazères s’est élevé à 9, 2 M€ sur
+2021 – 2025. Cela lui a permis de couvrir la quasi-totalité de ses dépenses d’équipement
+(96 %). La souscription, en 2022 et 2024, de trois emprunts d’un montant cumulé de 1,49 M€48
+lui a permis dans ce contexte de reconstituer son fonds de roulement (0,9 M€).
+         Corollaire de cette situation financière favorable, l’encours de la dette de la commune
+concernait exclusivement, au 31 décembre 2025, son budget principal (1,9 M€), le budget
+annexe lotissement ne présentant plus d’encours de dette depuis 2022 et le budget annexe atelier
+CIAT résine étant clos depuis 2022. Sa capacité de désendettement (1,4 an en 2025) apparaît
+très largement en dessous du plafond de douze ans, recommandé aux communes et aux EPCI à
+fiscalité propre par certaines lois de programmation financières49.
+
+
+                              Tableau n° 5 : Évolution de la dette consolidée
+
+                en M€                        2021          2022          2023          2024          2025
+ Dette budget principal                       1,2           2,1           1,9           2,1           1,9
+ Dette budget atelier CIAT résine             0,0           0,0           0,0           0,0           0,0
+ Dette lotissement                            0,5           0,4           0,0           0,0           0,0
+ Encours de la dette consolidée (a)           1,7           2,5           1,9           2,1           1,9
+ CAF brute budget principal                   1,2           1,0           1,0           1,0           1,3
+ CAF brute BA atelier CIAT résine             0,0           0,0           0,0           0,0           0,0
+ CAF brute BA lotissement                    -0,4           0,4           0,1           0,0           0,1
+ CAF brute consolidée (b)                     0,8           1,4           1,1           1,0           1,4
+ Capacité de désendettement en
+                                              2,1           1,8           1,8           2,1           1,4
+ année (a/b)
+Source : CRC Occitanie d’après les comptes de gestion
+
+
+             Encadré 1 : la rénovation de l’hôtel de ville, principal investissement depuis 2021
+        Le montant des investissements réalisés par la commune de Mazères sur 2021-2025 s’est élevé
+à 9,1M€. Outre divers travaux sur la voirie et les bâtiments (5M€), ils ont porté sur la création de garages
+municipaux (1M€) et l’opération de rénovation énergétique et de mise en accessibilité PMR du bâtiment
+de l’hôtel de ville.
+        Cette rénovation de la mairie s’inscrit dans une stratégie de maîtrise des dépenses énergétiques.
+Financée en partie par un emprunt de la CDC (700k€) contracté en juin 2022, elle a induit la réalisation
+en onze lots distincts de nombreux travaux en site occupé, tant par les agents communaux que les usagers
+du service public. La fin des travaux a eu lieu en novembre 2024.
+        Le coût total de cette rénovation toutes prestations confondues, intérêts d’emprunt déjà
+acquittés, a été évalué à 3,1M€ au 1er avril 2026. Elle constitue la plus grosse opération d’investissement
+de la commune de Mazères depuis 2021.
+
+
+
+
+47
+   Voir annexe 4 – tableau du financement des investissements.
+48
+   Pour la rénovation de l’hôtel de ville (700k€) et la création de garages municipaux (440k€) lancées en 2022 et
+l’acquisition d’un terrain et d’une ferme au lieu-dit « Grévillou » en 2024 (350k€).
+49
+   Article 29 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques 2018-2022.
+
+
+
+
+                                                      23
+                                                                         COMMUNE DE MAZERES
+
+
+
+
+       Source : CRC Occitanie
+
+
+
+1.3.2 Une gestion budgétaire, comptable et patrimoniale à améliorer
+
+
+       1.3.2.1 Des informations financières à enrichir
+
+         Aux fins de transparence financière, l’article L. 2313-1 du code général des collectivités
+territoriales (CGCT) impose aux documents budgétaires des communes de
+3 500 habitants et plus d’indiquer en annexe notamment la liste des concours attribués par la
+commune sous forme de prestations en nature ou de subventions.
+        La commune de Mazères dispose d’un tissu associatif local dense. Ainsi qu’il sera vu
+plus loin celui-ci est activement impliqué dans la mise en œuvre de missions d’intérêt général
+relevant de la commune. En lien avec leur objet statutaire de nombreuses associations se voient
+allouer chaque année des subventions votées par le conseil municipal. Elles bénéficient
+également de la mise à disposition, à titre gratuit, de locaux et équipements de la commune à
+l’instar de salles de réunions et de complexes sportifs.
+        Plusieurs des agents de la commune de sa filière administrative ont également été mis à
+disposition, quelques heures par semaine, de son centre communal d’action sociale (CCAS) à
+partir du 1er février 2023 afin d’assurer la continuité du service à la suite d’absences pour raisons
+médicales. Ces mises à disposition de personnels communaux ont été renouvelées sans
+discontinuité depuis lors, y compris en 2026.
+        La commune de Mazères, dont la population est supérieure à 3 500 habitants, confirme
+ne pas valoriser en annexe de ses comptes annuels ces divers avantages en nature attribués à
+des tiers, en méconnaissance des dispositions précitées. Le passage à la nomenclature M57 au
+1er janvier 2024, dont elle a fait état en cours d’instruction, n’est pas de nature à la dispenser de
+cette obligation.
+
+
+
+
+                                                 24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La chambre rappelle donc à la commune la nécessité d’indiquer ces avantages en nature
+afin de garantir l’information des élus du conseil municipal et du public quant aux incidences
+financières des liens qu’elle entretient avec des entités extérieures. En réponse la commune
+précise qu’elle intègrera, après les avoir recensés, l’ensemble de ces éléments dans les annexes
+du compte financier unique dès la préparation du budget 2027.
+
+
+         1.3.2.2 Des contentieux non provisionnés
+
+        L’article R. 2321-2 du CGCT prévoit qu’une provision doit être constituée par
+délibération de l'assemblée délibérante dès l'ouverture d'un contentieux en première instance
+contre la commune, à hauteur du montant estimé par la commune de la charge qui pourrait en
+résulter en fonction du risque financier encouru. L’existence de cette provision, qui constitue
+une dépense obligatoire50, a été d’ailleurs été rappelée par le conseil municipal de Mazères
+comme découlant des principes de prudence et de sincérité51.
+        La commune de Mazères a été attraite devant la juridiction administrative par plusieurs
+de ses fonctionnaires titulaires au cours de la période sous revue. Alors que ces recours
+contentieux n’ont pas encore été tranchés à la date du présent rapport52 la commune n’a
+constitué aucune provision pour risques contentieux au motif que sa condamnation apparaîtrait
+peu probable ou faible. Il apparaît pourtant que le contentieux relatif à la radiation des cadres,
+qui a donné lieu à plusieurs décisions de justice53 générant des frais de représentation en justice,
+se caractérise par une relative complexité et pourrait être susceptible d’induire une charge
+financière significative en cas d’obligation de réintégration de l’agent dans les effectifs
+communaux et de reconstitution de sa carrière à la date de son éviction.
+       La commune devrait dans ce contexte constituer des provisions pour risques contentieux
+après avoir estimé la charge qui pourrait en résulter pour elle.
+         En conséquence la chambre formule le rappel du droit suivant :
+
+
+ Rappel du droit n° 3        : Constituer une provision dès l'ouverture d'un contentieux en
+ première instance contre la commune conformément à l’article R. 2321-2 du CGCT. (Non
+ mis en œuvre)
+         En réponse aux observations provisoires la commune de Mazères déclare prendre acte
+de cette nécessité et s’engage à constituer, dès l’exercice 2026, une première provision de 12k€
+qui sera ajustée en tant que de besoin sur l’exercice budgétaire suivant.
+
+
+
+
+50
+   En vertu du 29° de l’article L. 2321-2 du même code.
+51
+   Cf délibération du CM du 9 décembre 2022.
+52
+   Le premier, relatif à une mesure de radiation des cadres d’un premier agent communal consécutive à des retraits
+d’agréments, faisant actuellement l’objet d’un appel devant la cour administrative d’appel de Toulouse, et les deux
+autres litiges initiés par un autre agent, relatifs à une sanction disciplinaire et une affiliation à la CNRACL, n’ayant
+pas encore été jugés en première instance.
+53
+   Ordonnance du juge des référés (suspension) du 5 août 2024 et jugement (au fond) du 12 novembre 2025 du
+Tribunal administratif de Toulouse.
+
+
+
+
+                                                          25
+                                                                                       COMMUNE DE MAZERES
+
+
+
+
+         1.3.2.3 Des régies de recettes parfois affectées de dysfonctionnements
+
+        En vertu du principe de la liberté de choix du mode de gestion des services publics
+relevant de leurs compétences, les communes peuvent opter soit pour leur dévolution à un tiers
+dans le cadre d’une délégation de service public (concession ou affermage), soit les exercer
+elles-mêmes en régie. En l’espèce, à l’exception de l’accueil de loisirs périscolaire et
+extrascolaire confié à une association54, la commune de Mazères assure la gestion en régie
+directe de la quasi-totalité des services publics communaux.
+        Elle a constitué dans ce cadre quatre régies de recettes relevant de son budget principal
+relatives aux photocopies, au musée Ardouin, aux droits de place sur les marchés et à la cantine
+scolaire.
+
+
+                         Tableau n° 6 : Présentation des quatre régies municipales
+
+                                                                                                    Date du dernier
+                            Date de          Montant de
+           Libellé                                                   Identité du régisseur          contrôle réalisé
+                            création         l’encaisse
+                                                                                                      par le SGC
+                                                                Agents d’accueil de la mairie et
+           Cantine            1963            14 000€55                                             19 octobre 2021
+                                                                  agent du service scolaire
+           Musée              1995              1 500€             Agent d’accueil du musée           21 avril 2023
+         Photocopies          2001             304,90€          Directrice générale des services      27 mai 2025
+       Droits de place        2008              1 676€                     Extérieur                  27 mai 2025
+
+Source : CRC Occitanie, d’après les arrêtés municipaux des régies
+
+
+         Exception au principe de séparation des ordonnateurs et des comptables, ces régies de
+recettes permettent de faciliter l’encaissement de recettes au comptant et le paiement de
+dépenses urgentes ou de faible montant. Leur mise en place doit être effectuée dans des
+conditions permettant de garantir notamment la compétence des régisseurs et de leurs
+mandataires56, la sécurisation des fonds collectés, la transparence des tarifs facturés aux usagers
+ou encore la traçabilité des ventes de valeurs dans un registre comptable. Leur contrôle relève
+de la responsabilité conjointe du comptable public assignataire et de l’ordonnateur en vertu de
+l’article R. 1617-17 du CGCT.
+       La tenue des trois régies de recettes relatives aux photocopies, au musée Ardouin et aux
+droits de place a été considérée comme satisfaisante par le SGC lors des vérifications
+comptables diligentées. En revanche, celles relative à la cantine scolaire, qui constitue le
+montant d’encaisse le plus significatif et a généré des recettes de services de 143,6 k€ en 202557,
+a donné lieu à plusieurs réserves à la suite d’un contrôle réalisé en octobre 2021. Outre un non-
+respect du seuil d’encaisse58 et une absence de mise à jour de la nomination d’un régisseur
+suppléant, il a été relevé plus particulièrement, dans le PV de vérification du 19 octobre 2021,
+
+
+54
+   Voir partie 2.2.1 infra.
+55
+   Montant d’encaisse modifié en dernier lieu par délibération n° 2026-7-9 du 8 juillet 2026.
+56
+   Via des arrêtés de désignation.
+57
+   Cf balance des comptes 2025.
+58
+   A la date du contrôle, le montant de l’encaisse était de plus de huit fois supérieur au seuil autorisé.
+
+
+
+
+                                                          26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+que deux agents d’accueil de la commune de Mazères « manipulaient des fonds sans
+autorisation (gestion de fait) 59 ».
+        Ces manquements ont toutefois été régularisés par la mise en œuvre de mesures
+correctrices en 2022 et 2023, consistant notamment en la nomination d’un régisseur suppléant
+et de mandataires (arrêté du 8 février 2022) et l’identification d’un nouveau régisseur titulaire60
+ainsi que la formation du personnel au logiciel.
+
+
+         1.3.2.4 Un inventaire du patrimoine communal à mieux organiser
+
+       La connaissance par les collectivités territoriales de leur patrimoine, qui constitue un
+élément de leur actif immobilisé, concourt à la fiabilité et à la qualité de leur information
+financière et comptable61.
+        La commune de Mazères possède un abondant patrimoine tant immobilier (voies
+publiques, bâtiments, complexes sportifs, halles, terrains...) que mobilier (outils, équipements
+de bureau…). Pour autant sa connaissance de son patrimoine apparaît lacunaire faute de
+réalisation régulière d’inventaires physiques. Ainsi, à l’exception de l’inventaire de sa
+bibliothèque réalisé du fait du transfert de la compétence lecture publique à la communauté de
+communes des Portes de l’Ariège Pyrénées (CCPAP) au 1er juillet 2025, la commune n’a réalisé
+aucun inventaire physique de son patrimoine sur la période sous revue. L’état de son actif est
+tenu à ce jour principalement à partir des factures d’investissement acquittées et non sur la base
+d’un rapprochement avec les inventaires physiques. La qualité de la comptabilisation de son
+actif en est ainsi altérée.
+        Au regard de ces lacunes la commune de Mazères a indiqué qu’une démarche a été
+engagée au début de l’année 2026 en lien avec la conseillère aux décideurs locaux pour
+améliorer la tenue des inventaires. Elle envisage de les réaliser chaque année en désignant, sur
+chaque site ou service, un agent référent dédié à cette tâche, lesquels seraient placés sous la
+coordination des responsables correspondants et de la directrice générale des services. Elle
+ajoute en réponse aux observations provisoires de la chambre que la première campagne
+d’inventaires sera engagée dans le cadre de la préparation du budget 2027. La chambre ne peut
+que l’inciter dans cette démarche afin d’améliorer la performance de sa gestion et le pilotage
+de ses investissements.
+
+
+
+
+59
+   Selon l’article L. 131-15 du code des juridictions financières, « Toute personne qui, sans avoir la qualité de
+comptable public ou sans agir sous contrôle et pour le compte d'un comptable public, s'ingère dans le
+recouvrement de recettes affectées ou destinées à un organisme public doté d'un poste comptable ou dépendant
+d'un tel poste est, (passible des sanctions prévues à la section 3 au titre de sa gestion de fait. (…) ».
+60
+   Par arrêté du 12 septembre 2023.
+61
+   L’article 53 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique
+(dit GBCP) précise à cet égard que la comptabilité publique a notamment pour objet de permettre de présenter des
+états financiers reflétant une image fidèle du patrimoine, de la situation financière et du résultat à la date de clôture
+de l’exercice.
+
+
+
+
+                                                          27
+                                                                                    COMMUNE DE MAZERES
+
+
+
+
+1.4 Une mise en œuvre irrégulière du RIFSEEP attribué aux agents
+
+                         Encadré 2 : Le régime indemnitaire du RIFSEEP
+         Le régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de
+l'engagement professionnel (RIFSEEP) a initialement été instauré par le décret n° 2014-513 du
+20 mai 2014 dans la fonction publique d’État. Il a été généralisé ensuite dans la fonction publique
+territoriale, à partir du 1er janvier 2017, aux fonctionnaires (titulaires ou stagiaires) et aux agents
+contractuels de droit public appartenant à certains cadres d'emplois des grandes filières territoriales62.
+         Ce régime indemnitaire, qui vise à se substituer à tous les régimes indemnitaires existants, est
+constitué de deux parts cumulables :
+• L'indemnité de fonctions, de sujétions et d'expertise (IFSE), qui tient compte du niveau de
+responsabilité et d'expertise requis dans l'exercice des fonctions ainsi que de l'expérience professionnelle
+de l'agent c'est-à-dire de la connaissance acquise par la pratique ;
+• Le complément indemnitaire annuel (CIA), qui repose sur l'engagement professionnel et la manière
+de servir de l'agent appréciées chaque année dans le cadre de l’entretien d'évaluation professionnelle.
+Versé en une fois, il est modulable à la hausse ou à la baisse selon les résultats obtenus par l’agent.
+         Pour déterminer les montants attribuables, les agents concernés doivent être répartis au préalable
+dans des groupes de fonctions. L'assemblée délibérante fixe librement les plafonds annuels pour chacun
+d’entre eux dans la limite des montants maxima prévus pour les agents de l'État, conformément au
+principe de parité applicable (CAA DE BORDEAUX, N° 20BX03082, 21 décembre 2022,
+COMMUNAUTE D’AGGLOMERATION DU TERRITOIRE DE LA CÔTE OUEST).
+Source : CRC Occitanie
+
+
+       Le conseil municipal de Mazères a décidé, par délibération du 29 juin 2018, d’instaurer
+le RIFSEEP à compter du 1er juillet suivant.
+        S’agissant de l’IFSE, les cadres d’emplois ont été répartis entre différents groupes de
+fonctions au regard de trois critères réglementaires63 pour chaque catégorie d’agents et filières
+avec fixation d’un montant annuel maximal applicable.
+        Par note du 22 avril 2024 portant « actualisation du RI - IFSE » le maire de la commune
+a décidé d’augmenter, à compter du 1er mai suivant, de 40€ bruts par mois l’IFSE des agents
+éligibles. Il s’est agi « de ne pas mettre en œuvre la prime exceptionnelle de pouvoir d’achat
+(PPA) »64, dispositif « non pérenne et soumis à des critères d’éligibilité sélectifs », en lui
+substituant une IFSE majorée. L’impact de cette majoration sur les finances communales peut
+d’ores et déjà être évalué. Ainsi, le coût cumulé de l’IFSE majorée65 versée aux agents depuis
+
+
+
+
+62
+   Administrative, technique, médico-sociale, d’animation, sportive…
+63
+   Constitués en l’occurrence :
+- des fonctions d’encadrement, de coordination, de pilotage ou de conception ;
+- de la technicité, expertise, expérience ou qualification nécessaire à l’exercice des fonctions ;
+- des sujétions particulières ou degré d’exposition du poste au regard de son environnement professionnel.
+64
+   Instaurée par le décret n° 2023-1006 du 31 octobre 2023 pour certains agents publics de la fonction publique
+territoriale, cette prime était destinée à apporter un soutien financier ponctuel et soutenir le pouvoir d’achat des
+agents publics dans un contexte inflationniste.
+65
+   Qui représente un coût mensuel total de 1 588,03 euros.
+
+
+
+
+                                                        28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+le 1er mai 2024 représentait 39,7k€ en mai 2026, quand le versement de la PPA aux
+45 agents éligibles pour la seule année 2023 se serait élevé à 29,1k€66.
+         Ce nouveau régime indemnitaire, qui ne concerne pas les policiers municipaux, a été
+limité initialement au versement de l’IFSE, la mise en œuvre du CIA devant continuer « à être
+étudiée durant l’année 2018 pour une éventuelle application fin 2018 ». Il apparaît que
+huit ans plus tard, la commune de Mazères n’a toujours pas défini les plafonds applicables et
+les critères d’attribution du CIA, en dépit de plusieurs délibérations postérieures ayant apporté
+des compléments à l’IFSE67. Cette carence est contraire à l’article L. 714-5 du code général de
+la fonction publique, qui impose à l'organe délibérant d’y procéder dès lors que les services de
+l'Etat servant de référence bénéficient – comme c’est le cas du RIFSEEP - d'une indemnité
+servie en deux parts68. Aucun agent de la commune n’a ainsi perçu de versement du CIA depuis
+2018.
+       En conséquence la chambre formule le rappel du droit suivant :
+
+
+ Rappel du droit n° 4      : Définir les conditions de mise en œuvre du CIA pour se
+ conformer à l’article L. 714-5 du code général de la fonction publique. (Non mis en
+ œuvre)
+        La commune en réponse déclare qu’elle se mettra en conformité avec ces dispositions
+par l’adoption d’une délibération de son conseil municipal qui sera élaborée dans le cadre d’un
+dialogue social impliquant son comité social territorial nouvellement créé.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La commune de Mazères présente une situation financière saine, caractérisée par une
+capacité d’autofinancement significative et un endettement maîtrisé. Le dynamisme
+démographique et économique du territoire, soutenu par son intégration dans l’aire
+d’attraction toulousaine, génère des recettes fiscales locales robustes qui permettent à la
+commune de financer quasi intégralement ses investissements. Ses marges de manœuvre
+financières restent toutefois limitées par la structure des dépenses, fortement concentrées sur
+les charges de personnel et les charges à caractère général, dont la progression dépasse celle
+des produits.
+       Le parc ornithologique du domaine des oiseau constitue un espace naturel remarquable
+de 100 ha situé au nord-ouest du territoire communal. Initialement ouvert en 2005 comme
+accueil préservé des oiseaux sauvages, il est devenu au fil des années un lieu touristique notable
+et rayonne au-delà du territoire mazérien. Celui-ci n’est pas exploité à ce jour dans des
+conditions réglementaires pleinement conformes, notamment en matière de prise en charge
+d’animaux sauvages. Des projets d’investissements importants y ont parfois été engagés sans
+anticipation suffisante des enjeux liés à sa localisation en zone inondable.
+
+
+
+66
+   Chiffres produits par la commune de Mazères.
+67
+   Notamment une délibération du 25 août 2022.
+68
+   CAA DE PARIS, N° 25PA00748 et autres, 28 novembre 2025, Mme A. et autres - DEPARTEMENT DE LA
+SEINE-SAINT-DENIS.
+
+
+
+
+                                               29
+                                                                                     COMMUNE DE MAZERES
+
+
+
+
+        Enfin, la gestion budgétaire, comptable et patrimoniale de la commune apparaît
+perfectible à plusieurs égards, la commune omettant de valoriser certains avantages en nature
+consentis aux associations et ne constituant pas de provisions pour risques contentieux. Des
+irrégularités ont pu être relevées dans la tenue de certaines de ses régies de recettes, en
+particulier sa cantine scolaire et son actif communal ne fait pas l’objet d’inventaires physiques
+réguliers.
+
+
+
+
+2 UNE IMPLICATION CONSTANTE DU SECTEUR
+  ASSOCIATIF DANS LES MISSIONS COMMUNALES SOURCE
+  DE RISQUES JURIDIQUES
+
+
+2.1 Un soutien communal significatif à des associations composées pour
+    partie d’élus du conseil municipal
+
+
+2.1.1 Des financements directs qui peuvent générer des conflits d’intérêts
+
+            Encadré 3 : le subventionnement associatif, potentielle zone de risques
+         Selon l’article 9-1 de la loi n° 2000-321 du 12 avril 200069, les subventions constituent les
+contributions facultatives de toute nature, décidées notamment par les autorités administratives,
+justifiées par un intérêt général et destinées à la réalisation d'une action ou d'un projet d'investissement,
+à la contribution au développement d'activités ou au financement global de l'activité de l'organisme de
+droit privé bénéficiaire. Afin de les distinguer des marchés publics conclus par les collectivités
+publiques, il précise que :
+• les actions, projets ou activités subventionnés doivent être initiés, définis et mis en œuvre par les
+organismes de droit privé bénéficiaires ;
+• ces contributions ne peuvent constituer la rémunération de prestations individualisées répondant aux
+besoins des autorités ou organismes qui les accordent.
+         Le degré de formalisation de l’attribution de la subvention et la volumétrie des pièces à fournir
+au financeur public dépendent de son montant (la conclusion d’une convention n’étant requise qu’à
+partir de 23k€70) et de sa nature71.
+         Les élus locaux cumulent parfois leurs fonctions électives avec celles de membres (dirigeants
+ou simples adhérents) d’une association. Si ce cumul est légalement admis, il peut dans certaines
+hypothèses exister un risque de conflit d’intérêts contraire à l’article 2 de la loi du 11 octobre 2013
+
+
+69
+   Créé par la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire.
+70
+   Article 1 du décret n° 2001-321 du 6 juin 2001.
+71
+   L’alinéa 6 de l’article 10 de la loi du 12 avril 2000 précise que : « Lorsque la subvention est affectée à une
+dépense déterminée, l'organisme de droit privé bénéficiaire doit produire un compte rendu financier qui atteste
+de la conformité des dépenses effectuées à l'objet de la subvention (…) dans les six mois suivant la fin de l'exercice
+pour lequel elle a été attribuée. ».
+
+
+
+
+                                                         30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+relative à la transparence de la vie publique72. Il en est ainsi lors du vote, par délibération du conseil
+municipal, de subventions à une association dont l’élu est membre, alors même qu’il n’en a tiré aucun
+bénéfice personnel.
+         Au-delà des risques qui pèsent individuellement sur l’élu, les délibérations votées dans ce
+contexte peuvent être fragilisées juridiquement. L’article L. 2131-11 du CGCT précise en effet que sont
+entachées d’illégalité les délibérations auxquelles a pris part un membre du conseil intéressé à l'affaire
+qui en fait l'objet, soit en son nom personnel, soit comme mandataire.
+Source : CRC Occitanie
+
+
+
+         2.1.1.1 Un subventionnement communal en hausse qui impose une vigilance
+                 accrue pour les élus
+
+         La commune de Mazères dispose d’un très abondant tissu associatif local composé de
+nombreux bénévoles. Selon ses propres estimations, le nombre d’associations présentes sur le
+territoire communal en 2026 s’élevait à 73.
+        Constituées sous le régime de la loi du 1er juillet 1901, elles œuvrent dans les domaines
+sportif (tennis club, handball…), culturel (cercle des arts, musique…), générationnel (club des
+ainés…) ou encore en lien avec la nature notamment sur le domaine des oiseaux. Des
+associations, à l’instar du comité des foires et marchés de Mazères, interviennent chaque année
+pour l’organisation de manifestations culturelles et festives sur le territoire communal. Celles-
+ci sont dédiées à la valorisation du patrimoine agricole (foire du printemps, foire Al pais, foire
+des vendanges ou foire aux gras), l’organisation de concerts (Manouch Musik Festival…) et la
+promotion de traditions historiques (Les Médiévales).
+        Les associations sollicitent régulièrement dans ce cadre des subventions, dont l’examen
+est confié à deux commissions avant leur vote par le conseil municipal. La commune octroie
+des subventions au regard de l’intérêt public local de ces activités. Le montant total des
+subventions versées aux associations mazériennes sur la période sous revue a connu une hausse
+significative, passant de 128,6k€ en 2021 à 191,7k€ en 202573. Cela révèle à la fois un soutien
+croissant de la commune de Mazères au tissu associatif et une mobilisation étroite de celui-ci
+dans les missions communales. Si la commune en réponse souligne que la crise sanitaire liée à
+la pandémie de Covid-19 a conduit à une réduction du nombre de demandes de subventions par
+les associations en 2020 et que 2021 constitue une année de reprise de l’activité, elle confirme
+que le nombre d’associations subventionnées est en hausse sur la période de 2021-2025, passant
+de 45 à 59, et les montants globaux sont en hausse tendancielle depuis 2022.
+        De nombreuses associations sont composées d’élus du conseil municipal, à l’instar du
+tennis club mazérien, de l’association Pays de Cocagne, d’Orbaval, du cercle des arts et des
+jeunes mazériens ou encore de l’association autour des lacs.
+       Trois associations sont également présidées par le maire de la commune, soit en tant que
+président d’honneur (Comité des fêtes74), soit en tant que président en exercice (comité des
+
+
+72
+   Défini comme « toute situation d’interférence entre un intérêt public et des intérêts publics ou privés qui est de
+nature à influencer ou paraître influencer l’exercice indépendant, impartial et objectif d’une fonction ».
+73
+   Ces totaux, qui ne concernent que les associations, n’intègrent pas les subventions versées par la commune de
+Mazères au CCAS communal.
+74
+   Seule association dont le montant alloué chaque année (supérieur à 23k€) a justifié la conclusion de conventions.
+
+
+
+
+                                                        31
+                                                                                COMMUNE DE MAZERES
+
+
+
+
+foires et marchés et comité Fébus Aban). Leur part dans le subventionnement total est en hausse
+constante sur 2021-2025.
+
+          Tableau n° 7 : Part des subventions attribuées aux associations présidées par le maire
+
+                (en €)               2021      2022          2023    2024      2025      Total    Variation
+     Comité des foires et des
+                                     8 030    16 060     16 500     17 000    17 678    75 268     120%
+     marchés
+     Comité des fêtes                                    26 250     26 250    27 314     79 814
+     Febus Aban                               10 700     10 700     11 000    11 837     44 237
+     Total des trois associations    8 030    26 760     53 450     54 250    56 829    199 319    608%
+     Total des associations
+                                    128 656   147 189    211 442    196 267   191 685   875 239     49%
+     municipales
+     Part des trois associations      6%       18%           25%     28%       30%
+Source : CRC Occitanie, d’après les comptes de gestion / comptes financiers uniques et les délibérations
+modificatives des budgets primitifs
+
+
+       Si la commune ne dispose pas à ce jour d’une cartographie des risques d’atteinte à la
+probité, elle s’est dotée dès 2015 d’un dispositif de prévention des situations de conflits d’intérêt
+générées par le paiement de ces subventions75. Une délibération du 31 mars 2015 précise ainsi
+que les subventions allouées à des associations comportant des élus doivent faire l’objet d’un
+vote spécifique (et non groupé) en conseil municipal pour permettre leur déport tant lors des
+débats que du vote de la subvention. Ce fléchage est mis en œuvre en amont lors de la réception
+des dossiers de demandes par les services communaux.
+        Les mentions des délibérations des conseils municipaux76 sur 2021-2026 attestent de la
+mise en œuvre régulière de ce dispositif, pour autant celle-ci n’est pas systématique. Ainsi, s’il
+est expressément mentionné que le maire de la commune n’a pris part ni aux débats ni au vote
+des subventions accordées aux deux associations dont il est président en exercice, aucune
+précision n’est fournie sur ce point lors du vote des subventions au comité des fêtes et à
+l’association autour des lacs, dont il est également président d’honneur. En réponse la commune
+de Mazères indique que les fonctions de président d’honneur se limitent à une fonction
+honorifique et qu’elle veillera à ce que le maire ne soit ni rapporteur ni ne participe au vote des
+délibérations lorsqu’un doute pourrait exister sur la qualification de conseiller intéressé au sens
+de l’article L. 2131-11 du CGCT, en particulier lors de l’existence d’un intérêt de l’élu distinct
+de la généralité des habitants de la commune. La chambre relève par ailleurs qu’un risque de
+qualification de conflit d’intérêt lié à l’interférence de fonctions perdure dans cette hypothèse
+lors de toute participation du maire au processus de décision77.
+
+
+
+
+75
+   La commune dispose également d’une charte établissant un cadre déontologique des élus et d’un référent
+déontologue pour les élus locaux désigné depuis 2023.
+76
+   Qui font foi jusqu’à preuve du contraire (CE, N° 388754, 8 juin 2016, Mme G. et Mme M.).
+77
+   Loi n° 2013-907 du 11 octobre 2013 relative à la transparence de la vie publique.
+
+
+
+
+                                                        32
+  RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+           2.1.1.2 Un mécanisme de reversement des droits de place à des associations
+                   atypique qui nécessite une attention
+
+          Les marchés (couverts ou en plein air) et halles78 désignent des lieux publics où sont
+  régulièrement vendus des marchandises et produits, directement aux consommateurs (marchés
+  de détail) ou entre professionnels qui s’approvisionnent pour les besoins de leurs activité
+  (marchés de gros). En contrepartie du droit de stationnement qui peut leur être délivré sur l’un
+  des emplacements disponibles, les commerçants sont assujettis à des droits de place. Ceux-ci
+  peuvent être acquittés soit par un système d’abonnement (pour les emplacements fixes), soit
+  auprès du régisseur-placier en charge des marchés, qui attribue les emplacements vacants aux
+  commerçants non sédentaires.
+          La commune de Mazères a décidé en 2008 d’assurer directement le service public des
+  halles et marchés79, délégué jusqu’alors à un tiers. Elle a créé dans ce cadre une régie de recettes
+  pour l’encaissement des droits de place lors des marchés et foires, tout en révoquant la
+  convention de mandat conclue avec le comité des fêtes, le comité des foires et marchés et le
+  comité Fébus Aban qui percevaient alors les droits de place pour son compte80. Exception faite
+  d’une actualisation en 2022 pour la manifestation des Médiévales, les tarifs fixés par le conseil
+  municipal pour l’occupation du domaine public (rues, places et halles de ville) sont demeurés
+  stables.
+          La commune a mis en place un mécanisme de reversement des droits de place au profit
+  de ces trois associations. Il consiste à leur allouer chaque année, par diverses décisions
+  modificatives du budget, les produits de recettes perçus auprès des occupants des emplacements
+  lors de certaines manifestations qu’elles organisent sur son domaine public, à l’instar des vides
+  grenier, de la foire de printemps et de la foire du marché aux fleurs. Sur un plan budgétaire,
+  l’assemblée délibérante constate une recette supplémentaire81 et une dépense nouvelle.
+          Ainsi que l’illustre le tableau ci-dessous, le total des droits de place reversés à ces
+  trois associations sur 2021-2025 s’est élevé à 37,6k€. Le comité des foires et marchés en est le
+  principal bénéficiaire (53 %).
+
+
+                        Tableau n° 8 : Évolution des reversements des droits de place
+
+              (en €)                   2021       2022         2023      2024       2025        Total    Proportion
+
+Comité des foires et des marchés      4 057       3 957      4 172      3 524       4 212     19 922        53%
+Comité des fêtes                         -        3 148      4 739      3 690       4 298     15 875        42%
+Febus Aban                              176        168         555       275         657      1 831          5%
+Total                                  4 233      7 273      9 466      7 489       9 167     37 628          -
+
+  Source : CRC Occitanie, à partir des grands livres de la commune
+
+
+
+
+  78
+     Bâtiments susceptibles d’accueillir un marché couvert.
+  79
+     Mentionnés à l’article L. 2224-18 du CGCT.
+  80
+     Cf délibération du CM du 4 juin 2008.
+  81
+     Les droits de place perçus dans les halles, foires et marchés constituent des recettes fiscales par détermination
+  de la loi (article L. 2331-3 du CGCT).
+
+
+
+
+                                                          33
+                                                                                      COMMUNE DE MAZERES
+
+
+
+
+       La chambre analyse ce reversement des droits de place aux trois associations
+concernées, effectué pour la mise en œuvre des actions prévues par leurs statuts, comme un
+subventionnement communal à leur profit82.
+       Aucune des délibérations du conseil municipal depuis 2021 ne fait pour autant état d’un
+déport du maire de la commune lors du vote des reversements à ces organismes dont il est soit
+président en exercice soit président d’honneur. Afin de prévenir tout risque, la commune de
+Mazères devrait étendre le dispositif de prévention des situations de conflits d’intérêt applicable
+aux subventions dont elle s’est elle-même dotée depuis 2015.
+       Enfin, en agrégeant aux subventions annuelles, fléchées en tant que telles, les montants
+des reversements alloués, le comité des foires et marchés est susceptible à moyen terme de
+dépasser le seuil de 23k€ et relever de l’obligation de conclure une convention avec la commune
+de Mazères, à l’instar du comité des fêtes.
+
+
+2.1.2 Des mises à disposition de biens communaux non formalisées
+
+       La commune de Mazères met régulièrement à la disposition des associations locales
+divers bâtiments et équipements pour la plupart non directement dédiés à la mise en œuvre de
+services publics délivrés à sa population83.
+
+
+             Tableau n° 9 : Principaux biens communaux mis à disposition des associations
+
+                                                                                Date de construction
+                    Ouvrages / Équipements              Surface bâtie (m2)
+                                                                                  ou d’acquisition
+                  Complexe sportif du Coulomier                1 612                     2007
+                      Domaine du Garabaud                      1 600                     1712
+               Halle de sport- complexe Jean Vergé             1 075                 1977 à 1997
+                           Salle Phébus                         800                      1876
+                 Centre d’action culturel - cinéma              420                      1843
+                        Salle du séminaire                      400                      1856
+
+         Source : CRC Occitanie, sur la base des données produites par la commune
+
+
+       Il apparaît d’abord que ces biens immobiliers, dont la surface bâtie est parfois supérieure
+à 1 000 m², sont systématiquement mis à disposition à titre gratuit, la commune n’exigeant
+aucune contrepartie financière notamment par le paiement d’une redevance d’occupation84.
+
+
+
+
+82
+   Les conventions successives conclues avec le comité des fêtes sur la période 2023-2026 précisent à cet égard
+elles-mêmes qu’en complément du versement de sa subvention annuelle, la commune lui reversera sous forme de
+« subvention » la recette des droits de place versés par les métiers des forains et les terrasses de café dans le cadre
+de l’occupation du domaine public.
+83
+   Tels que son hôtel de ville et ses deux écoles primaire et élémentaire.
+84
+   Cf article L. 2125-1 du code général de la propriété des personnes publiques.
+
+
+
+
+                                                         34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Il doit être relevé ensuite qu’à l’exception d’un minibus qu’elle prête ponctuellement,
+la commune ne conclut aucune convention de mise à disposition de ses biens communaux,
+notamment des salles occupées par les associations, définissant les obligations et
+responsabilités de chaque partie. Leur gestion courante se limite en l’état à l’élaboration d’un
+planning de réservation effectuée chaque année en juin lors d’une réunion avec la
+vice-présidente de la commission vie associative. Aucune délibération du conseil municipal
+relative aux conditions d’occupation de ces biens n’a été produite, alors qu’il lui incombe de
+délibérer sur la gestion des biens communaux85, à charge pour le maire, sous son contrôle, d'en
+assurer l’administration en concluant tous actes à cet effet86.
+        En conséquence la chambre formule le rappel du droit suivant :
+
+
+ Rappel du droit n° 5        : Formaliser la mise à disposition des biens et matériels
+ communaux aux associations en élaborant les actes et conventions dédiées en application
+ de l'article L. 2122-21 du CGCT. (Non mis en œuvre)
+        En réponse la commune de Mazères s’engage à élaborer de telles conventions qui seront
+progressivement régularisées pour les mises à disposition existantes et systématiquement
+établies pour les nouvelles mises à disposition.
+
+
+2.2 Des prestations confiées à certaines associations dans des conditions
+    juridiques à revoir
+
+
+2.2.1 Une délégation de service public de l’accueil de loisirs périscolaire et
+      extrascolaire juridiquement fragile
+
+
+        2.2.1.1 Un contrat susceptible de requalification en marché public de services
+
+                          Encadré 4 : délégations de service public et affermage
+        Aux termes de l’article L. 1121-1 du code la commande publique, un contrat de concession est
+un contrat par lequel une autorité concédante confie la gestion d'un service public à un opérateur
+économique, à qui est transféré un risque lié à l'exploitation du service, en contrepartie soit du droit
+d'exploiter l'ouvrage ou le service qui fait l'objet du contrat, soit de ce droit assorti d'un prix. L’article
+L. 1121-3 de ce code précise qu’un contrat de concession de services peut consister à concéder la gestion
+d'un service public.
+         La différence essentielle entre un marché public et une délégation de service public (DSP)
+résulte du mode de rémunération retenu. Pour un marché public, le cocontractant bénéficie du paiement
+intégral d’un prix par la personne publique en contrepartie de la prestation délivrée87. La DSP suppose
+pour sa part un transfert de la part de risque au concessionnaire. Selon le critère antérieur à l’entrée en
+
+
+
+85
+   Cf article L. 2241-1 du CGCT.
+86
+   Cf article L. 2122-21 du CGCT.
+87
+   Fournitures, services, travaux.
+
+
+
+
+                                                     35
+                                                                                  COMMUNE DE MAZERES
+
+
+
+
+vigueur du code de la commande publique, la rémunération du cocontractant devait être
+substantiellement liée aux résultats de l'exploitation du service88. Elle implique désormais une réelle
+exposition aux aléas du contrat, de sorte que toute perte potentielle supportée par le concessionnaire ne
+doit pas être purement théorique ou négligeable89.
+        Catégorie de délégation de service public, l'affermage se définit comme un contrat par lequel le
+cocontractant s'engage à gérer un service public, à ses risques et périls, via une rémunération perçue
+auprès des usagers. En contrepartie du droit d’utiliser l’ouvrage mis à sa disposition par la personne
+publique, le concessionnaire (également appelé fermier), reverse à la personne publique une redevance
+destinée à contribuer à l’amortissement des investissements qu’elle a réalisés (surtaxe).
+Source : CRC Occitanie
+
+
+       Au cours de l’année 2019, la commune de Mazères a souhaité confier la mission
+« animation enfance / jeunesse » à l’association loisirs éducation et citoyenneté (ALEC) Grand
+Sud dans le cadre d’une délégation de service public. Celle-ci était alors déjà prise en charge
+par une autre association appelée à être dissoute et dont la convention d’objectifs arrivait à
+terme au 31 décembre 2019.
+        Une convention de DSP portant sur la « gestion d’un accueil de loisirs périscolaire et
+extrascolaire » a été conclue par la commune et l’ALEC partir du 1er mars 2020
+jusqu’au 31 décembre 2021 renouvelable deux ans. À la suite d’une nouvelle procédure
+d’attribution de la DSP une deuxième convention a été conclue au 1er janvier 2024 pouvant aller
+jusqu’au 31 décembre 2026.
+        Les conventions dont s’agit ont toutes deux entendu se placer sous le régime juridique
+de l’affermage. L’examen de leurs stipulations, telles qu’elles figurent notamment dans la
+convention du 20 janvier 2020, démontrent un déséquilibre significatif du contrat au détriment
+de la commune de Mazères ainsi qu’il sera détaillé ci-dessous.
+       Il apparaît d’abord qu’aucune redevance n’est exigée de l’ALEC par la commune en
+contrepartie de la mise à disposition de l’ensemble des biens immobiliers, mobiliers et matériels
+nécessaires à l’exploitation du service dont elle est propriétaire90. Il s’agit notamment de quatre
+bâtiments91 et des restaurants scolaires des écoles.
+       Les conventions précisent également que la rémunération du délégataire devrait être
+« substantiellement assurée par les résultats de l’exploitation ». Outre les « participations
+familiales » au fonctionnement du service, l’article 15 du contrat initial instaure deux autres
+sources de financement composées des « prestations de services de la CAF et autres
+organismes » ainsi qu’une « participation de la commune de Mazères » en « compensation
+financière » des « différentes obligations de service public à la charge du délégataire ». Les
+financements de la commune et de la CAF / MSA sur la période 2020-2024 ont représenté en
+moyenne près de 80 % des ressources du délégataire ainsi que l’illustre le tableau ci-dessous.
+Au total, la contribution de la commune s’est élevée à 1,27M€ sur 2021 - 2025.
+
+
+
+88
+   Article L. 1411-1 du CGCT, dans sa rédaction antérieure à l’ordonnance n° 2018-1074 du 26 novembre 2018
+portant partie législative du code de la commande publique.
+89
+   Article L. 1121-1 du code la commande publique précité.
+90
+   Article 3 de la convention (moyens immobiliers et mobiliers).
+91
+   Deux pour le périscolaire maternelle et élémentaire (ALAE) (coin des copains et école élémentaire Victor Hugo)
+et deux pour l’extrascolaire.
+
+
+
+
+                                                       36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       De fait, le financement du service par les usagers s’avère limité et le délégataire
+bénéficie chaque année d’une garantie de financement public ou parapublic stable et
+substantielle.
+
+
+             Tableau n° 10 : Composition des produits d’exploitation perçus par l’ALEC
+
+                                        2020
+              (en €)                (à partir de      2021       2022      2023      2024      2025
+                                      mars)92
+ Participations familiales             46 020        79 362     84 514    97 903    96 268      n.c
+ Prestation de services CAF et
+                                       61 089        69 660     71 158    108 844   109 807     n.c
+ autres organismes
+ Participation de la commune          186 717       249 066     240 373   252 306   257 171   277 993
+ Total                                293 826       398 089     396 046   459 053   463 246     n.c
+ Part des participations
+                                        84%           80%        79%       79%       79%        n.c
+ commune et CAF dans le total
+n.c : non communiqué
+Source : CRC Occitanie, à partir des comptes rendus annuels d’activité
+
+
+       A ces soutiens financiers directs de la commune doivent s’agréger les différents moyens
+du service mis à sa charge par la convention, et notamment le nettoyage quotidien des locaux
+en temps ALAE assuré par son personnel et l’achat des produits93.
+        Le reste des clauses des conventions revêt un caractère usuel, qu’il s’agisse des
+obligations du délégataire (obligations de sécurité des locaux et d’assurance) ou des modalités
+de rupture du contrat et de remise des installations et des biens à la commune. Elles ne font
+peser aucune contrainte spécifique sur le délégataire en cours d’exécution du contrat, si ce n’est
+l’obligation – objet de la prestation - d’accueillir les enfants des familles du territoire de la
+commune âgée de trois à 13 ans94.
+        Au regard de l’économie générale des conventions, l’ALEC ne peut être regardée
+comme assumant une réelle exposition aux aléas du contrat. Sous réserve de l’appréciation du
+juge administratif, les conventions de DSP ainsi conclues sont exposées à un fort risque de
+requalification en marché publics de services95. Révélatrices de l’ambiguïté de ce montage
+contractuel, les décisions du maire signant les conventions de délégation et inscrivant aux
+budgets 2020 et 2024 les sommes de 454,1k€ et 577,3k€ à verser à l’ALEC s’intitulent
+elles-mêmes « Marchés de prestations de services – convention de DSP pour la gestion d’un
+accueil de loisirs périscolaire et extrascolaire »96.
+
+
+
+
+92
+   Année mentionnée à titre informatif.
+93
+   Article 4 – Utilisation des locaux.
+94
+   Article 6 – Catégorie d’usagers.
+95
+   CE, n° 407213, B, 24 mai 2017, Société Régal des Iles.
+96
+   Décisions des 21 janvier 2020 et 29 décembre 2023.
+
+
+
+
+                                                      37
+                                                                       COMMUNE DE MAZERES
+
+
+
+
+       2.2.1.2 Une procédure de passation des contrats potentiellement irrégulière et
+               source de contentieux
+
+       Si les communes peuvent déléguer la gestion de services publics à des associations ou
+leur confier des prestations pour l’exercice de leurs missions cette mobilisation doit intervenir
+conformément aux procédures applicables.
+        La dévolution des deux conventions d’affermage au profit de l’ALEC Grand Sud par la
+commune de Mazères a été effectuée au terme d’une procédure simplifiée de passation d’un
+contrat de concession97. Une mesure de publicité a été effectuée dans ce cadre par le biais du
+profil acheteur AWS98.
+        Potentiellement requalifiables en marchés publics de services ces deux conventions
+sont susceptibles de rentrer dans le champ d’application des procédures de publicité propres à
+cette catégorie de contrats. L’absence de respect du code de la commande publique expose la
+commune de Mazères à des recours contentieux des tiers en déclaration de nullité du contrat
+assortis d’actions en responsabilité pouvant aboutir à des condamnations indemnitaires99.
+L’ALEC Grand Sud indique qu’elle candidate sur les plateformes des acheteurs publics sur la
+base du montage contractuel choisi par les collectivités publiques qu’elles sont les seules à
+définir en amont.
+       Outre ces risques contentieux, la restriction artificielle de la mise en concurrence est de
+nature à priver la commune d’une chance de voir d’autres opérateurs que son cocontractant
+alors mobilisé se manifester à une échelle plus large et proposer le cas échéant une offre
+économiquement plus avantageuse.
+       La chambre formule donc la recommandation suivante :
+
+
+ Recommandation n° 1. : Au regard des risques juridiques induits, réexaminer les
+ modalités de dévolution de l’accueil de loisirs périscolaire et extrascolaire. (Non mise en
+ œuvre)
+
+         La commune en réponse indique prendre acte de l’ensemble des éléments qui précèdent
+et avoir engagé une démarche de réexamen du dispositif, en lançant une nouvelle consultation
+destinée à garantir une mise en concurrence conforme au cadre juridique requis, qui devrait être
+mis en œuvre à compter du 1er janvier 2027.
+
+
+
+
+97
+   Cf délibération du CM du 11 octobre 2019 approuvant le recours à une DSP.
+98
+   Plateforme de dématérialisation des marchés publics.
+99
+   CAA DE BORDEAUX, N° 20BX02660, 13 décembre 2022, SOCIETE GESTION CUISINES CENTRALES
+REUNION (SOGECCIR).
+
+
+
+
+                                               38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.2.2 Les reversements de crédits d’Etat à une association : une traçabilité à
+      améliorer
+
+       Afin de lutter contre une épidémie d’influenza aviaire hautement pathogène les services
+de la DDETSPP100 de l’Ariège ont procédé, le 9 février 2023, à l’abattage de 147 oiseaux sur
+le domaine des oiseaux. L’État a versé par la suite 7 909 € à la commune de Mazères à titre
+d’indemnisation, pour le renouvellement du cheptel (7 728€) et le remboursement de frais
+annexes comprenant des matériels de désinfection acquis par la commune (180€).
+        La commune a décidé101 de reverser la somme de 7 728€ à une association intervenante
+sur le domaine des oiseaux afin de permettre, selon les indications fournies, le renouvellement
+des populations détruites.
+        Pour autant cette mission confiée à l’association, qui s’analyse comme une prestation
+de services, n’a donné lieu à la conclusion d’aucune convention avec la commune afin d’en
+préciser notamment les conditions d’exécution et de suivi ; s’il ne s’agit pas d’une obligation,
+la commune ne se dote ainsi d’aucun outil juridique pour assurer le bon pilotage de son
+prestataire dont le suivi n’est pas garanti alors que des fonds lui sont reversés à cet effet. Les
+comptes de l’association mentionnent l’achat d’animaux sur 2023-2025 (5 409,2€) et des frais
+vétérinaires (2 168,3€) sans que l’affectation intégrale des fonds reversés pour cette opération
+ait pu être vérifiée.
+
+
+
+2.3 Une intervention des associations dans la gestion communale du
+    domaine des oiseaux à clarifier
+
+        Le domaine des oiseaux se trouve actuellement géré à la fois par des agents communaux
+spécifiquement dédiés à son entretien et à son animation et diverses associations qui
+interviennent sans définition d’une stratégie d’ensemble et en dehors d’un cadre juridique
+structuré.
+
+
+2.3.1 Des interventions associatives multiples insuffisamment encadrées
+
+        De nombreuses associations interviennent régulièrement sur le domaine des oiseaux,
+dont une partie d’entre elles depuis l’ouverture du site en 2005. Certaines missions confiées
+donnent parfois lieu à des conventions ponctuelles, à l’instar de celles conclues par la commune
+avec l’ANA conservatoire d’espaces naturels d’Ariège102, le syndicat d’apiculture de l’Ariège
+et l’association Autour des lacs103 ainsi que l’association « haies ariégeoises »104.
+
+
+
+100
+    Direction départementale de l’emploi, du travail, des solidarités et de la protection des populations.
+101
+    Par délibération du CM du 23 mai 2023.
+102
+    Préservation d’une espèce de papillon rare présent sur le site.
+103
+    Mise en place d’un rucher-école départemental à vocation pédagogique relatif à la présentation des abeilles et
+des techniques d’élevage.
+104
+    Campagnes de plantation de haies autour de l’étang d’Augé.
+
+
+
+
+                                                       39
+                                                                                   COMMUNE DE MAZERES
+
+
+
+
+        La plupart des interventions associatives sont toutefois réalisées sans aucun cadre
+formalisé, ainsi que la commune l’a confirmé pour les principales associations présentes sur le
+site. Leurs bénévoles y réalisent ainsi des tâches diverses en autonomie, sans coordination avec
+les agents communaux présents sur le site (voir infra). Selon les indications fournies en cours
+d’instruction, il s’agit notamment de la remise en état des tracteurs et outils anciens du musée
+paysan (association Paysans d’autrefois), l’entretien de la vigne et des prairies (association
+passion d’antan), la promotion du site à des fins environnementales, pédagogiques et
+touristiques (association Autour des lacs) ou encore l’animation avec le peuplement des eaux
+en poissons (association Le Scion mazérien).
+        Cet interventionnisme associatif s’est accru au cours des années, comme cela a été le
+cas pour l’association « les amis du domaine des oiseaux ». Créée en 2011 afin de rassembler
+divers publics (photographes, naturalistes, ornithologues, observateurs…) autour du domaine,
+elle était initialement polarisée sur la photographie animalière. Son périmètre d’action couvre
+désormais l’entretien gracieux des observatoires, le comptage des visiteurs et des oiseaux, la
+mise en œuvre d’actions de communication et d’animations105, l’aménagement des zones du
+domaine et l’entretien général du site.
+        De fait la gestion du domaine des oiseaux est assurée à la fois par des agents des services
+communaux et des intervenants bénévoles des associations concernées, sans encadrement
+précis de leurs responsabilités et missions respectives.
+
+
+2.3.2 Des agents communaux maniant irrégulièrement des fonds pour le compte
+      d’une association présente sur le site
+
+       Le domaine des oiseaux est identifié comme un service communal à part entière dans
+l’organigramme communal. Placé sous l’autorité du maire, il comprend deux agents
+d’animation et un agent d’entretien exerçant parallèlement d’autres missions en lien avec le
+directeur des services techniques notamment l’entretien du cimetière communal.
+        Si le domaine des oiseaux est ouvert à un usage libre et gratuit du public diverses
+activités à caractère lucratif y sont exercées.
+         Les visites guidées de groupes donnent notamment lieu à des facturations
+(trois euros ou cinq euros) fixées selon l’âge des participants (enfants ou adultes) et la durée de
+la visite (journée entière ou demi-journée). Des ventes de souvenirs (cartes postales, albums de
+coloriage, DVD du domaine…) ont également lieu au sein du musée paysan, de même que la
+vente de pots de miel. Le montant de ces ventes s’est élevé à 3 714€ en 2025106.
+       Le dispositif de collecte des fonds correspondants mis en place à ce jour souffre de
+plusieurs dysfonctionnements majeurs.
+        Le premier a trait au cadre applicable aux agents publics. Les recettes issues de ces
+ventes sont perçues par les deux agents d’animation communaux pendant leur temps de travail
+pour le compte de l’association « Autour des lacs », dont la directrice générale des services de
+la commune est elle-même trésorière. Aucune des fiches de postes respectives des agents ne
+
+
+105
+      Mise en place d’une galerie de photo en ligne, organisation de concours photos…
+106
+      Chiffres fournis par la commune de Mazères n’incluant pas les ventes de miel.
+
+
+
+
+                                                        40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+mentionne l’exercice d’une telle mission et ceux-ci ne sont pas membres de cette association,
+de sorte qu’ils ne sauraient être regardés comme agissant alors en tant que bénévoles. Leur
+mobilisation dans ce contexte conduit à méconnaître leur obligation de consacrer l’intégralité
+de leur activité professionnelle aux tâches qui leur sont confiées. Cette situation induit
+également une mise à disposition d’agents communaux sans formalisation contractuelle, en
+méconnaissance de l’article L. 512-7 du code général de la fonction publique.
+         Le deuxième est d’ordre budgétaire. Si les souvenirs vendus au musée paysan sont
+directement fabriqués par l’association « Autour des lacs » et les pots de miel par un apiculteur
+local, les visites guidées du domaine des oiseaux sont assurées à l’initiative de la commune, par
+les agents communaux conformément à leurs fiches de poste et font l’objet d’une tarification
+mise en ligne sur le site internet de la commune dans la rubrique « nos offres d’animation ».
+Les recettes correspondantes ont donc vocation à être affectées au budget communal et ne
+devraient pas être collectées directement au profit d’une association, alors même qu’elle
+contribuerait à la valorisation du site107.
+        Le troisième est d’ordre comptable. Les recettes des visites guidées, qu’elles prennent
+la forme d’un paiement en espèces et chèques ou par carte bleue, sont réalisées par les deux
+agents d’animation du domaine des oiseaux sans qu’une régie de recettes dédiée n’ait été créée
+ni désignation préalable comme régisseurs accrédités ; cela est contraire à l’article 22 du décret
+du 7 novembre 2012108. En outre plusieurs défaillances comptables ont pu être relevées. Ni
+l’origine ni l’importance du stock ne sont connues des agents, à l’exception du nombre de pots
+de miel livrés annuellement. Si des outils internes recensent les visites et les entrées au musée,
+aucun ne comptabilise les recettes afférentes aux visites guidées. Aucune facture n’est émise
+pour les ventes de souvenirs ou de miel et aucun carnet à souche n’est tenu. Certains achats
+(animaux, nourriture) ont parfois été réglés en espèces par les agents eux-mêmes, sans
+intégration systématique dans les outils de suivi.
+        Le quatrième concerne la sécurisation et l’acheminement des fonds perçus. Les espèces
+et chèques sont entreposés dans un coffre-fort situé dans le musée paysan dont le code d’accès
+n’a jamais été modifié et est connu de multiples personnes (agents titulaires, stagiaires,
+personnel de l’office du tourisme). La remise des enveloppes les contenant par l’agent
+d’animation est ensuite effectuée à la mairie sans périodicité prédéfinie109 et sans remise directe
+à la direction générale des services. Les fonds transitent par l’agent d’accueil ou la secrétaire
+du maire qui n’ont pas davantage la qualité de régisseur pour les manier régulièrement. Cette
+carence dans la définition d’une procédure de sécurisation de l’encaissement des fonds expose
+la commune à des détournements potentiels, notamment des espèces versées.
+       Au regard des dysfonctionnements constatés la chambre formule auprès de la commune
+les deux rappels du droit suivants :
+
+
+ Rappel du droit n° 6      : Mettre en place une régie municipale propre au domaine des
+ oiseaux visant à sécuriser l’encaissement des recettes publiques des visites guidées,
+ conformément au décret n° 2012-1246 du 7 novembre 2012. (Non mis en œuvre)
+
+
+107
+    Les factures des visites guidées adressées par l’agent communal chargé de la facturation portent ainsi l’en-tête
+et le numéro SIRET de l’association.
+108
+    Décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
+109
+    Trois à quatre fois par an en fonction du temps disponible selon les indications fournies.
+
+
+
+
+                                                        41
+                                                                     COMMUNE DE MAZERES
+
+
+
+
+ Rappel du droit n° 7        : Veiller à ce que la mobilisation des agents communaux au
+ profit des associations donne lieu à la conclusion de conventions de mise à disposition
+ conformément à l’article L. 512-7 du code général de la fonction publique. (Non mis en
+ œuvre)
+        La commune de Mazères, qui ne conteste aucun des manquements relevés ci-dessus,
+indique en réponse qu’elle mettra en place en 2027 une régie de recettes propre à l’encaissement
+des visites guidées en concertation avec le service de gestion comptable de Pamiers, élaborera
+une procédure interne de sécurisation des encaissements et de définition des responsabilités et
+veillera à la sécurité juridique des conditions d’interventions de ses agents lors de leur
+mobilisation pour le compte d’associations.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        La vie locale mazérienne est fortement marquée par une forte intervention du monde
+associatif dans les missions communales Les associations bénéficient dans ce cadre de
+subventions communales qui ont connu une hausse significative, passant de 128,6k€ en 2021 à
+191,7k€ en 2025. Plusieurs associations comportant des élus municipaux, pour certaines son
+maire, la commune doit, pour sécuriser ses procédures, étendre le dispositif de prévention des
+conflits d’intérêts qu’elle a mis en place depuis 2015, lors du versement de subventions aux
+associations, à l’ensemble des avantages qui leur sont accordés. Elle doit également veiller à
+davantage valoriser financièrement et formaliser la mise disposition aux associations de ses
+biens communaux (salles, complexes sportifs…).
+        Les conditions dans lesquelles des prestations sont confiées à des associations
+comportent des fragilités juridiques à l’instar, en particulier, du contrat de délégation de
+service public relatif à l’accueil de loisirs, qui pourrait être exposé à une requalification en
+marché public de services par le juge administratif. L’implication d’associations dans la
+gestion communale du domaine des oiseaux n’est pas formalisée. Le reversement de recettes
+publiques au profit d’une association présente sur le site par les agents communaux qui y sont
+spécifiquement affectés ne respecte pas le cadre comptable, ce qui constitue une zone de risque
+juridique importante.
+
+
+
+
+                                              42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                              ANNEXES
+
+Annexe n° 1. Extrait du plan de zonage du PLU communal........................................... 44
+Annexe n° 2. Analyse des produits et des charges de gestion......................................... 45
+Annexe n° 3. Évolution de la rémunération du personnel............................................... 46
+Annexe n° 4. Le financement des investissements ......................................................... 47
+
+
+
+
+                                                        43
+                                                                           COMMUNE DE MAZERES
+
+
+
+
+              Annexe n° 1.Extrait du plan de zonage du PLU communal
+
+
+
+
+        [
+Source : PLU de la commune de Mazères (NB : la zone NLdo correspond aux parcelles communales du domaine
+des oiseaux)
+
+
+
+
+                                                  44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                 Annexe n° 2.Analyse des produits et des charges de gestion
+
+                               Tableau n° 11 : Évolution des produits de gestion
+
+                                                                                      Variation    Variation
+       (en €)          2021          2022         2023         2024        2025         moy.
+                                                                                      annuelle      21 - 25
+  Ressources
+  fiscales propres
+                      2 380 380     1 747 721    1 870 952    2 098 793   2 182 255        -2,1%       -8,3%
+  (nettes des
+  restitutions)
+   + Fiscalité
+                       126 308      1 087 015    1 195 331    1 191 256   1 130 972        73,0%      795,4%
+  reversée
+  = Fiscalité
+                      2 506 688     2 834 736    3 066 283    3 290 049   3 313 227        7,2%        32,2%
+  totale (nette)
+   + Ressources
+  d'exploitation
+  (dont produits       594 451        592 114     555 063      585 784      705 576        4,4%        18,7%
+  exceptionnels
+  réels*)
+   + Ressources
+  institutionnelles
+                      1 202 997     1 005 732     993 776     1 017 753   1 074 452        -2,8%      -10,7%
+  (dotations et
+  participations)
+  = Produits de
+                      4 304 136     4 432 582    4 615 122    4 893 585   5 093 255        4,3%        18,3%
+  gestion (A)
+
+
+
+Source : CRC Occitanie, d’après les comptes de gestion et les comptes financiers uniques
+
+
+                               Tableau n° 12 : Évolution des charges de gestion
+
+                                                                                      Variation    Variation
+       (en €)           2021          2022        2023         2024         2025        moy.
+                                                                                      annuelle      21 - 25
+  Charges à
+  caractère           1 227 828      1 460 755   1 368 890    1 497 651   1 548 644         6,0%       26,1%
+  général
+   + Charges de
+                      1 517 902      1 596 756   1 752 038    1 888 677   1 819 171         4,6%       19,8%
+  personnel
+   + Subventions
+  de
+  fonctionnement
+  (dont                 180 656       199 189      263 442      258 267     253 685         8,9%       40,4%
+  subventions
+  exceptionnelles*
+  )
+   + Autres
+  charges de
+  gestion (dont
+                         88 117        88 218      101 870      132 734     123 908         8,9%       40,6%
+  charges
+  exceptionnelles
+  réelles*)
+  = Charges de
+                      3 014 504      3 344 919   3 486 242    3 777 329   3 745 409         5,6%       24,2%
+  gestion (B)
+Source : CRC Occitanie, d’après les comptes de gestion et les comptes financiers uniques
+
+
+
+
+                                                         45
+                                                                                       COMMUNE DE MAZERES
+
+
+
+
+                       Annexe n° 3.Évolution de la rémunération du personnel
+                                                                                               Var.
+                                                                                                        Variation
+             en €                 2021        2022        2023        2024        2025       annuelle
+                                                                                                         simple
+                                                                                             moyenne
+Rémunération principale          843 654      830 610     891 549     926 461     859 823        0,5%        1,9%
+ + Régime indemnitaire voté
+par l'assemblée, y compris
+                                  68 317       73 551     102 665     123 161     108 238       12,2%      58,4%
+indemnités horaires pour
+heures supplémentaires
+ + Autres indemnités              17 961       19 654      17 804      20 806      20 910        3,9%      16,4%
+= Rémunérations du personnel
+                                 929 932      923 814    1 012 018   1 070 428    988 971        1,6%        6,3%
+titulaire (a)
+    en % des rémunérations du
+                                  90,0%         85,8%       87,3%       82,9%       79,8%
+personnel**
+Rémunérations et indemnités
+                                 103 539      149 723     137 705     207 234     230 248       22,1%     122,4%
+(dont HS)
++ Autres indemnités                  78         3 173       8 907      14 184      17 810      288,3%   22642,4%
+ + Indemnités de préavis et de
+                                         0           0           0           0      2 774
+licenciement
+= Rémunérations du personnel
+                                 103 618      152 896     146 613     221 417     250 831       24,7%     142,1%
+non titulaire (c)
+    en % des rémunérations du
+                                  10,0%         14,2%       12,7%       17,1%       20,2%
+personnel**
+= Rémunérations du personnel
+                                   1 033
+hors atténuations de charges                 1 076 711   1 158 631   1 291 845   1 239 802       4,7%      20,0%
+                                     550
+(a+b)
+ - Atténuations de charges        44 024       70 370      50 709     122 299     163 677       38,9%     271,8%
+= Rémunérations du personnel     989 526     1 006 341   1 107 922   1 169 546   1 076 125       2,1%        8,8%
+
+    Source : CRC Occitanie, à partir des comptes de gestion
+
+
+
+
+                                                            46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                        Annexe n° 4.Le financement des investissements
+                                                                                                     Cumul sur
+                 en €                    2021        2022         2023        2024        2025       les années
+  CAF nette                              981 045     847 036      891 665     904 829    1 122 086   4 746 661
+  Taxe d'aménagement                      53 607      39 410       40 457      19 277       4 999     157 750
+  Fonds de compensation de la TVA        159 556     305 528      237 254     286 193     325 860    1 314 391
+  Subventions d'investissement reçues     46 077     554 743      500 270     552 964     563 756    2 217 809
+
+  Fonds affectés à l'équipement          111 653     107 536      109 605     150 919     218 044     697 758
+
+  Produits de cession                     76 000            0       1 400            0           0      77 400
+  Financement propre disponible         1 427 938   1 854 252    1 780 650   1 914 182   2 234 746   9 211 769
+  Financement propre dispo /
+                                           74,2%       98,9%        91,9%       73,0%      178,1%         96%
+  Dépenses d'équipement
+  Dépenses d'équipement (y compris
+                                        1 923 795   1 874 216    1 936 972   2 621 450   1 254 850   9 611 284
+  travaux en régie)
+  Subventions d'équipement (y
+  compris subventions en nature) hors     75 000            0            0           0      9 286       84 286
+  attributions de compensation
+  Dons, subventions et prises de
+  participation en nature, reçus ou             0     86 322             0           0           0      86 322
+  donnés
+  Variation autres dettes et
+                                           -1 421         -509      -2 905       -197       -2 177      -7 210
+  cautionnements
+   Besoin (-) ou capacité (+) de
+                                        -569 436    -105 777     -153 417    -704 303     975 608    -557 325
+  financement
+  Nouveaux emprunts de l'année                  0   1 140 000            0    350 000            0   1 490 000
+  Mobilisation (-) ou reconstitution
+  (+) du fonds de roulement net         -569 436    1 034 223    -153 417    -354 303     975 608     932 675
+  global
+Source : CRC Occitanie, à partir des comptes de gestion
+
+
+
+
+                                                       47
+                                               COMMUNE DE MAZERES
+
+
+
+
+Chambre régionale des comptes Occitanie
+500, avenue des États du Languedoc
+CS 70755
+34064 MONTPELLIER CEDEX 2
+
+
+
+occitanie-greffe@crtc.ccomptes.fr
+
+
+
+
+                                          48
+
