@@ -1,0 +1,3543 @@
+TITRE: Commune de Château-Gontier-sur-Mayenne (Mayenne)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-chateau-gontier-sur-mayenne-mayenne
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-229%20Cne%20Ch%C3%A2teau-Gontier-sur-Mayenne.pdf
+
+      RAPPORT D’OBSERVATIONS DÉFINITIVES
+                          ET SA RÉPONSE
+
+
+
+                             COMMUNE DE
+                     CHÂTEAU-GONTIER-SUR-
+                                MAYENNE
+
+                                       (Département de Mayenne)
+                                                              Exercices 2021 et suivants
+
+
+
+
+      Le présent document, qui a fait l’objet d’une contradiction avec les
+destinataires concernés, a été délibéré par la chambre le 2 septembre 2026.
+
+
+
+
+             25 rue Paul Bellamy – BP 14119 – 44041 NANTES cedex 01 - www.ccomptes.fr
+                                                           COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+                                     TABLE DES MATIÈRES
+
+TABLE DES MATIÈRES .............................................................................................. 2
+RECOMMANDATIONS ................................................................................................ 7
+INTRODUCTION ........................................................................................................... 8
+     1 UNE CRÉATION CONSENSUELLE................................................................... 10
+       1.1 Une commune nouvelle fruit d’une coopération historique ............................. 11
+       1.2 Des objectifs de maintien et de développement des services à la
+           population dans un cadre budgétaire harmonisé et solidifié ............................ 11
+       1.3 Le lien de proximité avec les citoyens mériterait d’être
+           systématiquement évalué .................................................................................. 13
+       1.4 Une forte intégration de la commune nouvelle dans l’intercommunalité ........ 13
+           1.4.1 Un pacte financier et fiscal et un schéma de mutualisation à
+                 l’œuvre .................................................................................................... 14
+           1.4.2 Une organisation mutualisée des services ............................................... 15
+           1.4.3 Des effectifs en augmentation ................................................................. 15
+     2 UN DISPOSITIF DE GOUVERNANCE INSTITUTIONNELLE
+       PERFECTIBLE ...................................................................................................... 16
+       2.1 Une organisation de la gouvernance institutionnelle à améliorer .................... 16
+       2.2 Une contribution inégalement lisible des instances à la gouvernance ............. 18
+           2.2.1 Le conseil et le bureau municipal sont réunis à fréquence régulière ...... 18
+           2.2.2 Le fonctionnement des comités consultatifs appelle à
+                 l’établissement d’un bilan ....................................................................... 18
+           2.2.3 Les conseils communaux délégués n’ont pas d’activité formelle ........... 19
+       2.3 Des délégations corrigées à l’occasion du nouveau mandat ............................ 19
+       2.4 La liquidation des indemnités des élus respecte les plafonds .......................... 20
+       2.5 La formation des élus ne donne pas lieu à un débat annuel ............................. 21
+       2.6 La prévention des risques de conflit d’intérêts ................................................. 21
+     3 UNE FIABILITÉ ET UNE QUALITÉ BUDGÉTAIRE ET COMPTABLE
+       GLOBALEMENT SATISFAISANTES ................................................................ 23
+       3.1 Organisation, procédures et contrôles associés ................................................ 23
+       3.2 Calendrier, information et architecture budgétaires ......................................... 24
+           3.2.1 Le calendrier budgétaire .......................................................................... 24
+           3.2.2 L’architecture budgétaire et les états financiers annexes ........................ 25
+       3.3 Les taux d’exécution budgétaire baissent en toute fin de période .................... 25
+       3.4 Une qualité et une fiabilité comptables satisfaisantes dans l’ensemble ........... 26
+       3.5 Les opérations de fin d’exercice ....................................................................... 28
+           3.5.1 Le rattachement à l’exercice des charges et des produits........................ 28
+
+
+
+
+                                                                  2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          3.5.2 Les restes à réaliser ................................................................................. 28
+          3.5.3 La détermination et l’affectation des résultats ........................................ 29
+          3.5.4 Les provisions ......................................................................................... 29
+  4 UNE SITUATION FINANCIÈRE CONFORTABLE .......................................... 31
+    4.1 La formation de l’épargne ................................................................................ 31
+        4.1.1 Des produits de gestion inférieurs aux références de la strate
+              nationale, à l’évolution globale toutefois proche .................................... 31
+        4.1.2 Des charges de gestion inférieures aux moyennes nationales et en
+              augmentation, tirées par la hausse des charges de personnel .................. 34
+        4.1.3 Un niveau d’épargne élevé ...................................................................... 37
+    4.2 Une situation bilancielle solide ........................................................................ 39
+        4.2.1 Un fonds de roulement reconstitué.......................................................... 39
+        4.2.2 Un besoin en fonds de roulement négatif ................................................ 39
+        4.2.3 Un niveau de trésorerie particulièrement élevé au regard des
+              besoins de la commune ........................................................................... 40
+    4.3 Une augmentation de l’encours de prêts bancaires, mais une capacité de
+        désendettement favorable ................................................................................. 40
+    4.4 Des dépenses d’investissement majoritairement autofinancées ....................... 42
+    4.5 Les agrégats financiers de 2025 confirment la tendance antérieure ................. 44
+    4.6 Une projection pluriannuelle intégrant le projet de création d’un réseau
+        de chaleur urbain .............................................................................................. 45
+  5 UNE RESTAURATION SCOLAIRE ADAPTÉE AUX ENJEUX DE
+    QUALITÉ............................................................................................................... 47
+    5.1 Un service de restauration scolaire organisé en régie directe .......................... 47
+        5.1.1 Un territoire communal doté de cuisines centrales et d’une équipe
+              dédiée ...................................................................................................... 47
+        5.1.2 Les règles d’hygiène et de sécurité font l’objet de contrôles .................. 48
+    5.2 La fréquentation moyenne progresse malgré la baisse du nombre
+        d’élèves ............................................................................................................. 48
+    5.3 Une augmentation des coûts, dont le suivi est détaillé ..................................... 49
+        5.3.1 Une hausse des coûts constitués principalement des charges de
+              personnel ................................................................................................. 49
+        5.3.2 Une répartition stable des coûts entre usagers et contribuables, un
+              effort financier de la commune plus marqué pour les élèves de
+              maternelle ................................................................................................ 51
+    5.4 Une restauration scolaire en prise avec les enjeux de la transition
+        alimentaire ........................................................................................................ 52
+        5.4.1 Des résultats favorables pour la part des achats de produits bio,
+              durables et de qualité et une information des convives effective ............ 52
+        5.4.2 Un approvisionnement en produits locaux à assortir d’indicateurs ........ 54
+        5.4.3 Une stratégie pour l’équilibre alimentaire à compléter ........................... 54
+        5.4.4 Si la lutte contre le gaspillage alimentaire fait l’objet d’actions, elle
+              appelle une clarification pour la mesure du poids moyen des
+              déchets par élève ..................................................................................... 55
+
+
+
+
+                                                                 3
+                                                             COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+             5.4.5 La réduction, le réemploi et le recyclage des emballages en
+                   plastique à usage unique sont pris en compte ......................................... 55
+ANNEXE ........................................................................................................................ 57
+        Situation financière ................................................................................................ 58
+
+
+
+
+                                                                    4
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                         SYNTHÈSE
+
+
+        La chambre régionale des comptes Pays de la Loire a procédé au contrôle des comptes
+et de la gestion de la commune de Château-Gontier-sur-Mayenne (16 500 habitants), pour les
+exercices 2021 et suivants. Son budget voté en 2026 s’élevait à 48,4 M€ en dépenses, dont
+22,1 M€ en fonctionnement et 26,3 M€ en investissement.
+
+
+                Une commune nouvelle au fonctionnement harmonisé
+
+        Château-Gontier-sur-Mayenne est une commune nouvelle née en 2019 d’un
+regroupement consensuel, issu de la coopération historique de ses trois communes fondatrices.
+Cette création lui a permis d’harmoniser le fonctionnement de ses services publics locaux à
+l’échelle du nouveau territoire communal et de consolider sa situation financière, notamment
+grâce à une dotation globale de fonctionnement bonifiée.
+         Ville-centre de la communauté de communes du pays de Château-Gontier (CCPCG),
+l’organisation de ses services administratifs est fortement mutualisée avec l’intercommunalité.
+La chambre observe que malgré les mutualisations déployées au sein du nouvel ensemble, la
+taille des effectifs de la commune a augmenté sous l’effet des recrutements de personnels de
+catégorie C.
+
+
+                Une gouvernance institutionnelle qui appelle des corrections, des démarches
+                de participation citoyenne à évaluer plus systématiquement
+
+         La taille du conseil municipal a été resserrée à 35 élus, contre 71 auparavant. En raison
+de l’absence de fonctionnement effectif des conseils communaux délégués, la chambre
+recommande à l’ordonnateur de statuer sur la suppression ou le maintien de ces instances. Pour
+sa part, la création de comités consultatifs qui associent élus et citoyens, appelle un bilan qu’il
+convient de dresser pour conforter leur rôle dans le dispositif de gouvernance locale.
+        Donnant suite aux observations formulées en cours de contrôle, l’ordonnateur a pris de
+nouveaux arrêtés qui mettent fin à l’irrégularité des délégations accordées aux conseillers
+délégués. La détermination des indemnités de fonction des élus donne désormais lieu à deux
+délibérations distinctes. En complément de ces corrections, la chambre recommande que soit
+tenu le débat annuel sur la formation des élus.
+        Attentive au lien de proximité avec les citoyens, la commune nouvelle a déployé
+plusieurs démarches participatives dont l’évaluation mériterait d’être généralisée afin de mesurer
+le niveau de satisfaction des habitants qui y prennent part.
+
+
+
+
+                                                 5
+                                              COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+                 Une fiabilité et une qualité budgétaire et comptable globalement satisfaisantes
+
+        La commune respecte les obligations de mise en ligne des informations financières
+essentielles. Toutefois, l’ouverture d’une rubrique spécifique sur son site internet faciliterait un
+accès plus direct du grand public à ces informations.
+        Les indicateurs et résultats d’activité montrent une tenue bien assurée des chaînes de
+dépenses et de recettes. Le contrôle et le suivi des opérations tenant à la gestion patrimoniale sont
+maîtrisés et adaptés aux enjeux. La chambre demande toutefois l’inscription d’une dotation aux
+provisions pour comptes épargne-temps (CET) et invite à la passation d’une convention avec
+l’organisme de gestion de l’enseignement catholique (OGEC), pour les subventions octroyées
+qui ne relèvent pas des participations obligatoires de la commune.
+
+
+                 Une situation financière confortable et un encours d’emprunts en hausse mais
+                 soutenable
+
+       La situation financière et bilantielle de Château-Gontier-sur-Mayenne est confortable au
+cours de la période sous revue. Elle résulte de recettes dynamiques, notamment tirées par un
+niveau élevé de DGF et, parallèlement, de dépenses de fonctionnement à l’évolution globale
+contenue, nonobstant une progression en leur sein des charges de personnel.
+         L’épargne dégagée du cycle de fonctionnement a permis à la commune d’autofinancer
+très largement ses investissements. Pourtant, la chambre constate qu’elle a mobilisé inutilement
+un emprunt d’un montant de 2,2 M€ en 2022 et qui, à son terme, aura généré des frais financiers
+coûteux, soit 127 905 € d’intérêts et participé à une accumulation de trésorerie excédant
+fortement ses besoins.
+        À compter de 2026, l’enjeu pour la commune est de piloter une forte accélération de son
+rythme moyen d’investissement pour conjuguer la réalisation d’équipements programmés
+antérieurement avec la création d’un réseau de chaleur urbain (RCU). D’un coût global
+prévisionnel de 20 M€, cette dernière opération conduira à une augmentation de l’encours de
+dette bancaire communale de 10 M€. In fine, la capacité de désendettement de la commune sera
+portée à 4,4 années de CAF, ce qui la maintiendra encore éloignée des seuils d’alerte.
+
+
+                 Une restauration scolaire adaptée aux enjeux de qualité, une connaissance
+                 précise des coûts de revient des repas
+
+        Organisés en régie, les restaurants scolaires de la commune atteignent les objectifs de la
+loi Egalim relatifs à la part cumulée des achats en produits bio, durables et de qualité. Par ailleurs,
+la réduction des emballages en plastique à usage unique est effective et des mesures de lutte
+contre le gaspillage alimentaire sont menées. En complément de ces actions, la chambre demande
+l’adoption du plan de diversification des sources de protéines.
+         Le taux de fréquentation de la restauration scolaire a progressé malgré la baisse du
+nombre d’élèves. La commune, qui a mis en place une tarification sociale, dispose d’une
+connaissance précise de ses coûts de revient qui ont augmenté de 6,3 %, entre 2021 et 2024. Leur
+répartition entre usagers et contribuables est stable sur la période (en moyenne 50 %), avec un
+effort plus marqué de la commune en direction des élèves de maternelle.
+
+
+
+
+                                                   6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                            RECOMMANDATIONS
+
+Recommandation n° 1. : Statuer sur la suppression ou le maintien des conseils communaux
+délégués et, dans la seconde hypothèse, veiller au respect des obligations énumérées aux articles
+L. 2113-10 à L. 2113-19 du CGCT.
+
+Recommandation n° 2. : Établir annuellement l’état récapitulatif des indemnités de toute
+nature, perçues par les élus tel qu’il est prévu par les dispositions de l’article L. 2123-24-1-1 du
+CGCT.
+
+Recommandation n° 3. : Organiser la tenue du débat annuel sur la formation des élus,
+conformément aux termes de l’article L. 2123-12 du CGCT.
+
+Recommandation n° 4. : Constituer, sans délais, une provision pour compte épargne-temps,
+conformément à l’instruction budgétaire et comptable M 57, incluant les charges sociales
+(article 6 du décret n° 2004-878 du 26 août 2004, relatif au compte épargne-temps dans la
+fonction publique territoriale).
+
+Recommandation n° 5. : Ouvrir pour l’exercice 2027, un budget annexe pour la tenue des
+opérations du réseau de chaleur urbain constitutif d’un service public industriel et commercial
+de la commune.
+
+Recommandation n° 6. : Élaborer sans délai un plan de diversification des sources de
+protéines, conformément aux termes de l’article L. 230-5-4 du code rural et de la pêche
+maritime (CRPM).
+
+
+
+
+                                                 7
+                                            COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+                                        INTRODUCTION
+
+        Procédure
+         La chambre régionale des comptes a procédé au contrôle des comptes et de la gestion
+de la commune de Château-Gontier-sur-Mayenne, à compter de l’exercice 2021 jusqu’à nos
+jours et de 2019 à nos jours pour les observations rattachées à deux enquêtes régionales de la
+chambre portant sur les communes nouvelles et la gestion locale de la restauration collective.
+        L’ouverture du contrôle a été notifiée, par courrier du 3 février 2026, à
+M. Philippe HENRY, maire en fonctions et unique ordonnateur de la période sous revue.
+L’entretien de début de contrôle a été réalisé le 25 février 2026. L’entretien de fin de contrôle
+prévu par l’article L. 243-1 du CJF, s’est tenu avec l’ordonnateur le 29 avril 2026.
+       Lors de sa séance du 29 mai 2026, la chambre régionale des comptes a arrêté ses
+observations provisoires. Le maire a transmis sa réponse à ces observations le 7 juillet 2026.
+       Lors de sa séance du 2 septembre 2026, la chambre régionale des comptes a arrêté ses
+observations définitives contenues dans le présent rapport.
+
+        Présentation de la commune
+      Carte n° 1 : Situation géographique (département de la Mayenne et bassins de vie voisins)
+
+
+
+
+Source : Observatoire des territoires
+
+
+
+
+                                                 8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Commune de 16 500 habitants, chef-lieu de sous-préfecture, d’arrondissement et de
+canton, Château-Gontier-sur-Mayenne est la seconde ville la plus peuplée du département. Aire
+d'attraction et zone d'emploi (environ 12 000) à dominante industrielle1, elle est située dans un
+bassin de vie formé de vingt communes et 33 000 habitants (cf. carte supra) qui constitue en
+grande partie le territoire de la communauté de communes du pays de Château-Gontier
+(CCPCG), dont elle est membre.
+        Concernant l’offre territoriale de soins, Château-Gontier-sur-Mayenne, siège du centre
+hospitalier du Haut-Anjou (CHHA), compte deux maisons de santé pluriprofessionnelles
+(MSP) et 10,9 médecins généralistes pour 10 000 habitants (5,7 pour le département de la
+Mayenne et 7,8 pour la région Pays de la Loire)2.
+        Après l’augmentation continue de la taille de sa population entre 1999 et 2015, la
+commune enregistre une baisse de 0,3 % (-319 habitants)3 entre 2016 (16 858 habitants) et
+2022 (16 539 habitants), supérieure à celles du département (-0,1 %) et de l’intercommunalité
+(-0,2 %). Château-Gontier-sur-Mayenne connaît un vieillissement plus important de sa
+population que le département et l’intercommunalité. En effet, les plus de 60 ans sont passés de
+29 % en 2011 à 37 % en 20224 et les moins de 30 ans de 34 % à 30 %5.
+
+
+            Tableau n° 1 : Situation économique et sociale des ménages de la commune en 2022
+                                                       Château-Gontier
+                                                                         CC pays de Château-Gontier Département 53
+                                                       sur Mayenne
+ Part des ménages fiscaux imposés en 2021, en %        46,3 %            46,8 %                     47,3 %
+ Médiane du revenu disponible         /   unité   de
+                                                       22 410 €          22 310 €                   22 230 €
+ consommation en 2021, en €
+ Taux de pauvreté en 2022, en %                        10,5 %            9,9 %                      11,5 %
+Sources : INSEE, comparateur de territoires
+
+
+        Les indicateurs de revenus placent la commune au-dessus de la moyenne du
+département et de l’EPCI pour le montant du revenu disponible et légèrement en deçà pour le
+taux des ménages imposés (cf. tableau supra).
+        Le taux de chômage au 2ème trimestre 2025 (4,6 %) est inférieur aux taux départemental
+(5,5 %), régional (6,1 %) et national (7,3 %).
+        Le tissu économique communal est constitué de 706 établissements, dont 70 % de
+moins de 10 salariés6. L’industrie représente 25,5 % du taux d’emploi (Mayenne : 20,6 %) ; le
+secteur du commerce, des transports et des services 36 % (Mayenne : 37,5 %), l’administration
+publique, l’enseignement, la santé 30,6 % (Mayenne : 28,1 %), la construction 5,9 %
+(Mayenne : 6,7 %) et l’agriculture 1,1 % (Mayenne : 7,1 %).
+
+
+
+
+        1
+          Il existe 23 zones d’emploi en région Pays de la Loire, réparties en 7 classes selon l’orientation
+économique dominante.
+       2
+         Source : site internet « cartosante.atlasante.fr ».
+       3
+         Source : comparateur de territoires de l’Insee.
+       4
+         Département 53 : 25 % à 30 %. Intercommunalité : 25 % à 31 %.
+       5
+         Département 53 : 36 % à 34 %. Intercommunalité : 37 % à 33 %.
+       6
+         Intercommunalité : 1 035 entreprises, dont 747 de moins de 10 salariés (72 % du total).
+
+
+
+
+                                                                9
+                                                       COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+       Au sein des catégories socioprofessionnelles représentatives de la population
+communale, la part des retraités (40 %) est prépondérante et celle des ouvriers, des professions
+intermédiaires et des employés s’élève respectivement à 15 %, 13 % et 12 %7.
+         Le parc de logements (8 866 au total, soit 59 % des 14 953 du territoire intercommunal),
+est constitué à 90 % de résidences principales (85,5 % à l’échelle départementale et 89 % pour
+l’intercommunalité) et 61 % des ménages sont propriétaires de leur résidence principale
+(département : 67 %, CCPCG : 68 %). Le taux communal de logements sociaux, s’établit à
+14,4 % en 20258.
+        Le taux de résidences secondaires de la commune (2,4 %) est inférieur à ceux de la
+Mayenne (5,3 %) et de l’intercommunalité (3,5 %). Pour sa part, le taux de logements vacants
+s’élève à 6,9 % (département : 9,2 %, CCPCG : 7 %).
+
+
+                                 Tableau n° 2 : Budgets exécutés (exercice 2024)
+
+                                    Recettes réelles   de   Dépenses réelles de   Recettes        réelles   Dépenses      réelles
+ Libellé du budget annexe
+                                    fonctionnement          fonctionnement        d’investissement          d’investissement
+ Budget principal                   18 295 558 €            14 564 423 €          11 053 739 €              8 518 866 €
+ BA Lotissement LA MOINERIE         314 882 €               365 581 €             36 191 €                  283 391 €
+ BA Lotissement LES JARRIAIS        847 319 €               847 319 €             837 265 €                 842 292 €
+ BA Lotissement LA MITRAIE          825 030 €               891 304 €             746 042 €                 824 906 €
+ Total des BA                       1 987 231 €             2 104 204 €           1 619 498 €               1 950 589 €
+ Total général                      20 282 789 €            16 668 627 €          12 673 237 €              10 469 455 €
+Source : comptes financiers uniques
+
+
+        Au 31 décembre 2024 (cf. tableau supra), la commune a réalisé en cumul 16,7 M€ de
+dépenses de fonctionnement (14,6 M€, soit 87 % du total sur le budget principal) et 10,5 M€
+de dépenses d’investissement (8,5 M€, soit 81 % du total sur le budget principal). Les trois
+budgets annexes (BA) « lotissement » ont représenté 13 % des dépenses totales de
+fonctionnement (2,1 M€) et 19 % des dépenses d’investissement (1,95 M€).
+
+
+1 UNE CRÉATION CONSENSUELLE
+       Créée le 1er janvier 20199, Château-Gontier-sur-Mayenne fait partie des 845 communes
+nouvelles recensées au 1er janvier 2025 au plan national10, dont treize sont situées dans le
+département de la Mayenne.
+
+
+
+
+          7
+              Intercommunalité : retraités : 33 % ; ouvriers : 18 % ; professions intermédiaires : 13 % ; employés :
+13,5 %.
+          8
+          Source fiche DGF 2025 (1 176 logements rapportés à 8 486 logements « TH » de la commune).
+          9
+           Arrêté du 14 novembre 2018 modifié par arrêté du 22 novembre 2018. Journal officiel n° 0295 du
+21 décembre 2018 (NOR : TERB1833267A).
+        10
+           Source : direction générale des collectivités locales (DGCL).
+
+
+
+
+                                                            10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La commune fait partie des 1 646 communes du programme « petites villes de
+demain »11, au titre duquel le maire a signé une convention d’adhésion en 202112, ainsi qu’une
+convention d’opération de revitalisation du territoire (ORT).
+
+1.1 Une commune nouvelle fruit d’une coopération historique
+
+        La commune nouvelle est composée des trois communes déléguées de
+Château-Gontier-Bazouges (11 500 habitants), Azé (3 400 habitants) et Saint-Fort
+(1 600 habitants).
+        Une charte de création adoptée par les conseils municipaux des communes fondatrices
+présente la pratique d’une coopération bien ancrée. Elle expose l’objectif de créer une centralité
+unie et motrice au sein de la CCPCG, afin de contribuer à l’attractivité du « Sud Mayenne »,
+mais aussi d’anticiper dans le contexte de l’élaboration du schéma départemental de coopération
+intercommunale (SDCI)13 une nouvelle étape en matière d’évolution des périmètres des
+communes et/ou de l’intercommunalité14.
+         Au total, Château-Gontier-sur-Mayenne forme une aire urbaine au cœur d’un bassin de
+vie couvrant le territoire intercommunal. Sa charte constitutive est explicite quant aux raisons
+qui ont conduit à sa création. La commune nouvelle n’a pas initialement élaboré de projet de
+territoire, mais a inscrit son action dans le cadre plus large de son EPCI de rattachement. Elle
+s’est ensuite dotée d’un projet de mandat 2020-2026.
+
+1.2 Des objectifs de maintien et de développement des services à la
+    population dans un cadre budgétaire harmonisé et solidifié
+
+        Selon l’ordonnateur, la création de la commune nouvelle, qui devenait la seconde du
+département en taille de population, visait à optimiser les performances de gestion en accélérant
+les mutualisations, à maintenir des services publics locaux de qualité ainsi qu’à renforcer la
+représentativité du territoire dans ses relations avec les partenaires publics (État, région,
+département, agences nationales, EPCI).
+         Sa mise en œuvre a permis la mise en commun de prestations (restauration scolaire et
+activités périscolaires), l’extension de démarches citoyennes (Pass’citoyen15, journées
+citoyennes, agenda 21), le développement de politiques publiques tenant notamment à la
+mobilité (desserte de transport public et aménagements du réseau de mobilités douces), mais
+aussi à la sécurité avec l’extension géographique des missions de la police municipale.
+
+
+
+
+         11
+              Le programme est piloté par l’agence nationale de la cohésion des territoires (ANCT). Lancé en
+octobre 2020, il soutient les communes de moins de 20 000 habitants pour revitaliser leurs centres-villes, améliorer
+l'attractivité locale et renforcer les services aux habitants.
+           12
+              Délibération n° CM-025-021 du 30 mars 2021.
+           13
+              Approuvé par arrêté préfectoral du 25 mars 2016.
+           14
+              Notamment la création d’une communauté d’agglomération de 50 000 habitants remplissant la
+condition de la présence d’une commune de 15 000 habitants.
+           15
+              En contrepartie de trente heures d'engagement dans des domaines, culturels, solidaires ou citoyens, les
+jeunes de 16/17 ans bénéficient d'une aide de 250 euros pour financer leur permis de conduire ou leur BAFA.
+
+
+
+
+                                                        11
+                                                  COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+        Alors que la dotation globale de fonctionnement (DGF) des communes historiques
+évoluait tendanciellement à la baisse, Château-Gontier-sur-Mayenne a bénéficié à sa création
+de moyens financiers stabilisés, en raison notamment de la bonification de sa DGF.
+        Depuis la création de la commune nouvelle, le montant de sa DGF est passé de 3,8 M€
+à 4 M€, soit une progression dynamique de 6,3 %, liée d’une part, à la majoration de la dotation
+de solidarité rurale (fraction « bourg-centre ») en raison du classement de la commune en zone
+« France ruralités revitalisation »16 et, d’autre part, à la mise en place en 2024, de la part
+garantie17.
+       En ce qui concerne la fiscalité, les élus ont ajusté les taux de la commune nouvelle sur
+un seul exercice budgétaire, en raison de leur faible écart entre les communes fondatrices.
+L’harmonisation a été votée sur la base des taux les plus bas (ceux d’Azé).
+        En parallèle, à la rentrée 2019, il a été procédé à la refonte et à l’harmonisation des
+tranches tarifaires par quotient familial (QF), pour la fixation des tarifs des services de
+restauration scolaire, d’accueil périscolaire et de loisirs sans hébergement (ALSH).
+        La commune nouvelle qui dispose d’une bonne connaissance de son patrimoine, en a
+harmonisé la gestion et le suivi (consommations en énergie, gestion des interventions). Elle a
+procédé à un état des lieux puis établi un diagnostic chiffré de ses voiries, afin de prioriser les
+actions à mener sur son nouveau périmètre territorial et éclairer les choix budgétaires à arrêter
+dans le cadre du plan de mandat 2020-2026.
+        En complément de ces actions, la chambre signale à l’ordonnateur la possibilité
+d’élaborer un schéma directeur immobilier énergétique (SDIE)18pour accompagner la conduite
+de la politique immobilière de la commune.
+        En parallèle, elle souligne l’intérêt de passer une convention avec un opérateur du
+logement social pour l’attribution et la gestion des logements communaux à usage locatif 19, ce
+qui présenterait l’avantage de soulager la commune des sujétions inhérentes à la charge
+d’instruction et de sélection des dossiers de candidatures, tout en la maintenant associée au
+dispositif. Cela autoriserait, de surcroît, la mise en œuvre du dispositif de cotation de la
+demande20.
+
+
+
+
+         16
+            La réforme des zones de revitalisation rurale (ZRR) adoptée en loi de finances pour 2024 en fixe le
+zonage. 17 800 communes sont concernées au plan national, dont 182 en Mayenne.
+         17
+            Article L. 2113-22-1 III du CGCT.
+         18
+             Notamment pour l’application de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du
+logement, de l'aménagement et du numérique (article 175), qui impose une baisse des consommations des
+bâtiments tertiaires de 40 % en 2030 par rapport à 2012.
+         19
+             Cf. ROD-OPH-Mayenne-PL-2025-239. La politique d’attribution des logements communaux à la
+location constitue un angle mort au plan départemental.
+         20
+            Issu de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l'aménagement et
+du numérique (dite loi ELAN), le système de cotation constitue une aide à la décision tant pour la désignation des
+candidatures examinées en commission d'attribution que pour l'attribution des logements sociaux.
+
+
+
+
+                                                       12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1.3 Le lien de proximité                          avec       les      citoyens   mériterait   d’être
+    systématiquement évalué
+
+        La création de la commune nouvelle a été précédée de réunions publiques de
+présentation et d’explication aux habitants du rôle de la nouvelle entité, tenues en septembre et
+octobre 2018. Environ 700 habitants, soit 4 % de la population totale, ont pris part au vote pour
+le choix du nom de la commune nouvelle, ce qui demeure limité.
+        Le choix du maintien des mairies déléguées de Saint-Fort et Azé, vise à la préservation
+du lien de proximité avec les habitants notamment à travers la prise de rendez-vous avec les
+élus, la délivrance des actes d’état civil, l’organisation de cérémonies de mariage, la
+transmission et le suivi de l’enregistrement des doléances transmises aux services techniques
+(700 demandes par an ont été enregistrées en moyenne, entre 2021 et 2025).
+         La commune nouvelle a généralisé des démarches initiées dans les communes
+fondatrices, telle l’organisation par la commune d’Azé d’une journée citoyenne autour de
+projets collectifs et participatifs au sein de l’espace public (selon ses informations, cette
+initiative regroupe de 40 à 50 habitants par édition annuelle).
+         En septembre 2020, le conseil municipal a adopté une charte de démocratie locale pour
+« garantir le lien entre les citoyens et les élus et améliorer la décision publique en s’appuyant
+sur les avis et l’expertise d’usage des habitants »21, dont une évaluation a été réalisée en début
+d’année 202422.
+        Il ressort de l’analyse de ce bilan par la chambre, que la volonté d’associer les citoyens
+à divers degrés d’implication (information, consultation, concertation et co-construction)
+apparaît assez clairement, mais qu’il n’est cependant pas possible de connaître, pour l’ensemble
+des démarches, l’appréciation portée par les participants sur la qualité et l’intérêt des échanges.
+En réponse aux observations provisoires, l’ordonnateur informe de l’existence de
+questionnaires de satisfaction adressés aux participants à la consultation sur l’aménagement du
+champ de foire et du skate-park. Il précise toutefois que la démarche d’évaluation n’est pas
+systématique. Du point de vue de la chambre, sa généralisation renforcerait la capacité de la
+commune à mesurer l’atteinte des objectifs de la charte de démocratie locale mentionnée supra.
+
+1.4 Une forte intégration de la commune nouvelle dans l’intercommunalité
+        La communauté de communes du pays de Château-Gontier (CCPCG) créée le
+1 janvier 2000, regroupe seize communes et une population d’environ 30 000 habitants. Le
+ er
+
+maire de Château-Gontier-sur-Mayenne préside l’intercommunalité depuis 2008. La commune
+nouvelle, qui en est le siège et la ville-centre, dispose avec 55 % de la population totale, de
+18 sièges de délégués communautaires sur les 38 de l’EPCI.
+
+
+
+
+       21
+            Délibération n° CM-097-2020 du 22 septembre 2020.
+       22
+            PV du conseil municipal du 30 janvier 2024 (point 1.3).
+
+
+
+
+                                                       13
+                                               COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+1.4.1 Un pacte financier et fiscal et un schéma de mutualisation à l’œuvre
+
+        La commune nouvelle et la CCPCG ont adopté en 2013, par délibérations concordantes,
+un pacte financier et fiscal qui institue un dispositif de révision annuelle des attributions de
+compensation et qui prévoit une répartition dérogatoire libre du fonds de péréquation des
+ressources intercommunales et communales (FPIC), dont le montant est intégralement alloué
+aux communes membres23. L’EPCI a instauré, en 200524, une dotation de solidarité
+communautaire (DSC)25.
+        En 2024, la commune a perçu un montant de fiscalité reversée par la CCPCG de
+584 970 €, dont 332 614 € d’attributions de compensation, 306 341 € de fonds de péréquation
+intercommunal (FPIC) et a effectué un reversement 53 985 € au titre de la dotation de solidarité
+communautaire.
+
+  Graphique n° 1 : Coefficient d’intégration fiscale de la CCPCG comparé à sa strate de référence
+                                        (période 2013-2025)
+   0,6
+   0,5
+   0,4
+   0,3
+   0,2
+   0,1                                   CIF CCPCG            CIF moyen de la strate
+     0
+          2013   2014   2015    2016   2017    2018    2019    2020     2021      2022   2023   2024   2025
+Source : CRC selon fiches DGF
+
+
+        Le coefficient d’intégration fiscale (CIF) de la CCPCG26 se situe à un niveau très
+supérieur aux taux moyens de la strate de référence27 (cf. graphique supra).
+        Le rapport de mutualisation 2015-202028 détaille les mutualisations mises en œuvre
+entre la CCPCG et Château-Gontier-sur-Mayenne, définies dans le cadre du schéma de
+mutualisation et de la convention adoptés entre elles, en 201529.
+        Le dispositif de mutualisation est assorti d’une refacturation des charges de personnel,
+des charges de fonctionnement général des services et des charges locatives. Leur répartition
+est déterminée selon une quote-part définie en fonction du caractère permanent ou variable des
+mutualisations.
+
+
+
+
+         23
+            Délibérations n° CC-092-2021 du 22 juin 2021, n° CC-075-2022 du 28 juin 2022, n° CC-89-2023 du
+27 juin 2023 et n° CC-082-2024 du 18 juin 2024.
+         24
+            Délibération n° CC-111-2005 du 29 novembre 2005.
+         25
+            Article L. 5211-28-4 du CGCT.
+         26
+            Calculé comme suit : recettes de la CC – compensations (AC/DSC) / recettes de la CC + celles des
+communes.
+         27
+            Constituée de 287 communautés de communes de 25 000 à 49 999 habitants.
+         28
+            Article L. 5211-39-1 du CGCT.
+         29
+            Délibération n° 075/2015 du 14 décembre 2015.
+
+
+
+
+                                                      14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Enfin, la commune nouvelle et la CCPCG mutualisent les systèmes d’informations (SI)
+et les logiciels pour la gestion des ressources humaines (paie, carrières, absences, formation,
+fiches de poste). La passation des marchés relatifs aux moyens généraux s’effectue dans le cadre
+de groupements de commandes constitués entre elles30.
+
+1.4.2 Une organisation mutualisée des services
+
+        Les services administratifs de la commune nouvelle et de la CCPCG sont mutualisés
+(depuis 2016 pour l’administration de Château-Gontier Bazouges dont la CCPCG, était déjà
+l’employeur unique). Au cours de la période sous revue, sont intervenues la suppression (en
+2021) de la fonction de directeur de cabinet-communication, ainsi que la fusion (en 2022) de
+deux directions du pôle « politiques publiques ».
+        En 2025, l’organigramme des services mutualisés de la commune nouvelle et de la
+CCPCG31 est constitué de deux pôles rattachés au directeur général des services, composés
+respectivement de trois et de quatre directions.
+         Selon le rapport d’orientations budgétaires (ROB) 2026, les effectifs globaux de
+l’administration mutualisée, comportaient au 31 décembre 2025, 358 agents permanents
+(266 titulaires et 92 contractuels), dont 50 % mis à disposition de la commune. La filière
+technique avec 167 agents représente 47 % des effectifs et les filières administrative (75 agents,
+21 %), animation (45 agents, 13 %) culturelle (39 agents 11 %) et sociale-médico-sociale
+(21 agents, 6 %).
+
+1.4.3 Des effectifs en augmentation
+
+        Selon ses informations, la création de la commune nouvelle a conduit à l’intégration
+des équipes des communes historiques au sein de l’administration mutualisée, sans refonte de
+l’organigramme, ainsi qu’à l’uniformisation du régime indemnitaire des agents. Aucun poste
+d’encadrement supplémentaire n’a été créé.
+        Avant la création de la commune nouvelle, la taille cumulée des effectifs des communes
+historiques s’établissait à 147,95 ETP et, au total, à 295,18 ETP avec ceux de la CCPCG
+(20,71 A ; 61,26 B et 213,21 C). Elle a augmenté de 11 % puisqu’au 31 décembre 2025
+l’administration mutualisée comportait 327,86 ETP (16,36 A, 78,54 B et 232,98 C), dont
+158,54 ETP (soit 48 % du total) concernant la commune nouvelle.
+         Malgré l’instauration de l’organigramme mutualisé des services précité, les effectifs de
+la commune nouvelle ont globalement augmenté de 7 %, essentiellement sous l’effet des
+recrutements de catégorie C (+14,88 ETP, soit 12 %). Ceci s’explique, selon l’ordonnateur, par
+les ajustements réalisés au niveau des services « Espaces verts » et « Fêtes-Logistique ».
+
+
+
+
+       30
+            Par exemple l’entretien des espaces verts (délibération n° DELCM2025-058 du 14 octobre 2025).
+       31
+            Au total, 38 services, parmi lesquels 22 sont mutualisés, 8 sont communaux et 8 sont intercommunaux.
+
+
+
+
+                                                       15
+                                                  COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+ ______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+         La commune nouvelle, fruit d’une coopération historique entre ses trois communes
+ fondatrices, forme une aire urbaine située au sein d’un bassin de vie qui recouvre, pour
+ l’essentiel, le territoire intercommunal.
+         En devenant la deuxième ville la plus peuplée du département,
+ Château-Gontier-sur-Mayenne visait à optimiser ses performances de gestion en favorisant les
+ mutualisations, à maintenir des services publics locaux, à étendre sur l’ensemble de son
+ territoire les prestations assurées auprès des populations des communes historiques et à
+ renforcer ainsi son attractivité.
+         La commune nouvelle est attentive au lien de proximité. Toutefois les démarches
+ d’association mériteraient de faire l’objet d’évaluations généralisées, pour apprécier le niveau
+ de satisfaction des citoyens prenant part à la vie démocratique locale.
+        L’évolution de ses principaux ratios financiers témoigne que le budget de la commune
+ a gagné en robustesse, notamment en raison d’une DGF bonifiée. Le suivi précis du patrimoine
+ communal pourrait être prolongé par l’élaboration d’un SDIE et par le transfert de la gestion
+ des biens locatifs à un bailleur social.
+         Les relations de la commune nouvelle et de la CCPCG sont fortement intégrées. Malgré
+ l’instauration d’un organigramme commun des services mutualisés, la création de
+ Château-Gontier-sur-Mayenne a conduit à une augmentation de ses effectifs globaux, tirée par
+ de forts recrutements d’agents de catégorie C.
+
+
+
+ 2 UN DISPOSITIF DE GOUVERNANCE INSTITUTIONNELLE
+   PERFECTIBLE
+
+        Avant la création de la commune nouvelle, les conseils municipaux des trois communes
+historiques étaient constitués de 71 élus. Le conseil municipal de la commune nouvelle est
+désormais composé de 35 élus.
+
+ 2.1 Une organisation de la gouvernance institutionnelle à améliorer
+       À l’issue des élections municipales de 2020 et de 2026, le conseil municipal de
+Château-Gontier-sur-Mayenne comprend outre le maire32, neuf adjoints (dix précédemment)33,
+trois maires de communes déléguées34, trois adjoints au maire de commune déléguée35 et
+19 conseillers municipaux (18 précédemment).
+
+
+         32
+                Délibération n° CM-023-2020 du 26 mai 2020 et n° DELCM2026-021 du 22 mars 2026.
+         33
+               . Délibérations n° CM-027-2020, n° CM-028-2020 du 26 mai 2020, n° DELCM2026-025 et
+ n° DELCM2026-026 du 22 mars 2026. Nombre maximal autorisé de 10 adjoints, étant précisé que conformément
+ à l'article L. 2113-13 du CGCT, les maires délégués exercent également les fonctions d'adjoints au maire de la
+ commune nouvelle sans être comptabilisés au titre de la limite fixée à l'article L. 2122-2 du CGCT.
+            34
+                Délibérations    n° CM-024-2020,   n° CM-025-2020,         n° CM-026-2020       du   26 mai 2020,
+ n° DELCM2026-022, n° DELCM2026-023 et n° DELCM2026-024 du 22 mars 2026.
+            35
+                Délibérations    n° CM-032-2020,   n° CM-033-2020,         n° CM-034-2020       du   26 mai 2020,
+ n° DELCM2026-033, n° DELCM2026-034 et n° DELCM2026-035 du 22 mars 2026.
+
+
+
+
+                                                       16
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Sauf lorsque les délibérations concordantes des conseils municipaux l’ont exclu, la
+création de la commune nouvelle emporte, d’une part, la création de communes déléguées dont
+les limites géographiques correspondent à celles des anciennes communes36 et, d’autre part,
+l’installation de plein droit d’un maire délégué ainsi que d'une annexe de la mairie dans laquelle
+sont établis les actes de l'état civil relatifs aux événements survenus dans les limites territoriales
+de la commune déléguée37. En revanche, la création des conseils communaux délégués est
+facultative38.
+        En l’occurrence, la collectivité a décidé d’instaurer, pour chacune des trois communes
+historiques, un conseil communal délégué39 comportant un adjoint au maire délégué40. Au total,
+les conseils communaux délégués regroupent 35 sièges d’élus, soit autant que le conseil
+municipal de la commune nouvelle.
+         La volonté des élus était de maintenir une proximité et une disponibilité auprès des
+habitants et des associations, à l’instar du fonctionnement des adjoints de quartier au sein de
+certaines municipalités. Le procès-verbal d’installation du conseil municipal du 26 mai 2020
+indiquait : « Ces conseils pourront se réunir à leur convenance en fonction des sujets qui
+concerneront directement les communes déléguées, notamment de vie locale, mais la plupart des
+sujets se traiteront dans les commissions de la commune nouvelle ».
+        Le conseil municipal a créé trois commissions obligatoires (commission d'appel d'offres,
+commission communale pour l'accessibilité aux personnes handicapées et commission
+consultative des services publics locaux).
+        Il a également institué, en 2020, en application de l’article L. 2143-2 du CGCT, six
+comités consultatifs41 mixant la participation d’élus du conseil municipal et de citoyens recrutés
+après appel à candidatures par voie de presse et via le site internet de la commune. Chaque comité
+consultatif, composé de cinq à onze membres, est présidé par un membre du conseil municipal
+désigné par le maire.
+         La chambre observe, qu’en leur sein, la répartition femmes-hommes est assez
+hétérogène42. De surcroît, la composition de ces instances n’est décrite que pour les élus43. Par
+ailleurs, il n’existe pas de règlement intérieur fixant notamment leurs modalités de
+fonctionnement et la périodicité de leurs réunions.
+
+
+
+
+          36
+              Article L. 2113-10 du CGCT.
+          37
+              Article L. 2113-11 du CGCT.
+          38
+              Article L. 2113-12 du CGCT.
+          39
+                Délibérations n° CM-029-2020 du 26 mai 2020 et n° DELCM2026-027 du 22 mars 2026
+ (Château-Gontier-Bazouges : 20 membres) ; n° CM-030-2020 du 26 mai 2020 et n° DELCM2026-028 du
+ 22 mars 2026 (Azé : 10 membres) ; n° CM-031-2020 du 26 mai 2020 et n° DELCM2026-029 du 22 mars 2026
+ (Saint-Fort : cinq membres).
+          40
+                 Délibérations n° CM-035-2020, n° CM-036-2020, n° CM-037-2020 du 26 mai 2020,
+ n° DELCM2026-030, n° DELCM2026-031 et n° DELCM2026-032 du 22 mars 2026.
+          41
+             . Éducation-loisirs-jeunesse ; Cadre de vie ; Vie locale ; Commerces et artisanat ; Solidarités ; Marchés
+ commerciaux.
+          42
+              Article L. 2121-22 du CGCT.
+          43
+              Délibérations n° CM-046-2020 et n° CM-047-2020 du 23 juin 2020.
+
+
+
+
+                                                         17
+                                               COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+        Au total, la taille du conseil municipal a été resserrée à 35 élus. En prenant en compte les
+35 sièges des conseils communaux délégués, le nombre cumulé de sièges (70) demeure proche
+de la situation avant la création de la commune nouvelle, soit 71. L’instauration de comités
+consultatifs faisant fonction de commissions municipales est une initiative originale qui appelle
+cependant à la vigilance quant à l’absence de règlement intérieur, pour leur fonctionnement.
+
+ 2.2 Une contribution inégalement lisible des instances à la gouvernance
+
+        Conformément à l’article L. 2121-8 du code général des collectivités territoriales
+(CGCT), le conseil municipal de Château-Gontier-sur-Mayenne a adopté son règlement intérieur
+dans le délai de six mois suivant son installation44.
+
+ 2.2.1 Le conseil et le bureau municipal sont réunis à fréquence régulière
+
+         Sur la période du 1er janvier 2021 au 31 décembre 2025, le conseil municipal s’est réuni
+en moyenne huit fois par an, soit un peu moins que prévu par le règlement intérieur (une fois par
+mois, hors le mois d’août), mais cependant bien au-delà des dispositions du CGCT45. Le contenu
+des procès-verbaux de l’instance rend compte, de façon synthétique, des sujets inscrits à l’ordre
+du jour.
+        Le taux moyen de participation des élus à l’instance s’établit à 72 % et, en tenant compte
+des procurations, à 86 %. La chambre observe que le taux « hors procuration » a diminué de 80 %
+en 2021, à 75 % en 2022, puis à 69 % sur les trois années suivantes, ce qui doit constituer un
+point de vigilance pour l’ordonnateur.
+        Pour sa part, le bureau municipal composé du maire, les maires délégués, les adjoints de
+la commune nouvelle et des communes déléguées, est réuni une fois par semaine. Le directeur
+général des services assiste aux réunions. La présence des membres du bureau aux réunions est
+soutenue et les relevés de réunion sont de nature à éclairer la prise de décision du conseil
+municipal46.
+
+
+ 2.2.2 Le fonctionnement des comités consultatifs appelle à l’établissement d’un bilan
+
+        Selon les indications de la commune, les comités consultatifs se réunissent trois à quatre
+fois par an, sans que leurs réunions donnent systématiquement lieu à la rédaction de comptes
+rendus formalisés de leurs travaux, dont l’objet est, selon l’ordonnateur, d’émettre des
+propositions à inscrire à l’ordre du jour des séances du bureau et/ou du conseil municipal.
+         La chambre observe, qu’en pratique, les comités sont associés à l’étude des projets
+d’aménagement urbain de la commune et à l’attribution des subventions aux associations.
+Toutefois, la contribution des comités consultatifs à la vie démocratique communale n’a pas fait
+l’objet d’évaluation de la part de la commune nouvelle.
+
+
+
+         44
+            Délibérations n° CM-040-2020 du 23 juin 2020 et n° CM-002-2024 du 30 janvier 2024.
+         45
+            Article L. 2121-7 imposant au moins une réunion par trimestre.
+         46
+            Examen des relevés de décision du 7 octobre au 16 décembre 2026.
+
+
+
+
+                                                    18
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         En réponse, l’ordonnateur indique qu’un des objets des comités participatifs est d'assurer
+une forme de pédagogie sur l'action publique auprès de personnes qui ne souhaitent pas exercer,
+au moins à court terme, un mandat d'élu. La chambre considère qu’un bilan de la participation
+citoyenne au sein des comités consultatifs et plus largement du fonctionnement de ces instances,
+doit être dressé, afin de mesurer leur apport au dispositif de gouvernance municipale.
+
+ 2.2.3 Les conseils communaux délégués n’ont pas d’activité formelle
+
+        En pratique, l’activité des conseils délégués est inexistante (pas de calendrier de séance,
+pas d’ordre du jour, pas de comptes rendus diffusés). Cette situation apparaît contraire à l’article
+L. 2113-18 du CGCT, qui impose aux conseils délégués les mêmes règles de fonctionnement que
+les conseils municipaux47.
+         En instituant des conseils communaux délégués, la commune se doit de respecter
+l’ensemble des dispositions prévues aux articles L. 2113-10 à L. 2113-19 du CGCT. L’article
+L. 2113-17-1 CGCT prévoit que le conseil municipal de la commune nouvelle adopte, dans les
+six mois qui suivent son installation, un règlement spécial organisant l'information et la
+consultation des communes déléguées concernant les affaires dont l'exécution est prévue, tout ou
+partie, sur leur territoire, notamment l’adoption ou la modification du plan local d’urbanisme
+(PLU). De manière générale, toute décision d’équipement de la commune nouvelle affectant une
+commune déléguée devrait viser l’avis du conseil de la commune déléguée concernée, ce qui
+n’est pas le cas.
+         En l’absence d’avis préalable obligatoire des conseils délégués auquel les délibérations
+de la commune devraient se référer, les actes et décisions de la commune nouvelle se trouvent
+fragilisés juridiquement.
+        La chambre recommande en conséquence à l’ordonnateur de statuer sur la suppression
+de ces instances48 si la collectivité considère qu’elles n’ont pas d’utilité, ou sur leur maintien, ce
+qui l’oblige dans ce cas, à respecter l’ensemble des règles énumérées aux articles L. 2113-10 à
+L. 2113-19 du CGCT.
+
+  Recommandation n° 1. : Statuer sur la suppression ou le maintien des conseils
+  communaux délégués et, dans la seconde hypothèse, veiller au respect des obligations
+  énumérées aux articles L. 2113-10 à L. 2113-19 du CGCT.
+
+ 2.3 Des délégations corrigées à l’occasion du nouveau mandat
+        Lors de sa séance du 26 mai 2020, le conseil municipal a délégué au maire une liste
+d’attributions49 parmi celles énumérées à l’article L. 2122-22 du CGCT. Leur examen, par
+rapprochement avec le texte précité, n’appelle pas d’observation. Le maire informe régulièrement
+l’assemblée des décisions prises dans le cadre de la délégation de compétence reçue du conseil
+municipal50.
+
+
+         47
+              Notamment les articles L. 2121-7 imposant au moins une réunion trimestrielle ; L. 2121-10 prescrivant
+ l’établissement d’un ordre du jour ; L. 2121-15 exigeant la rédaction de procès-verbaux.
+           48
+              Article L. 2113-10 du CGCT : « Le conseil municipal de la commune nouvelle peut décider la
+ suppression d'une partie ou de l'ensemble des communes déléguées, dans un délai qu'il détermine ».
+           49
+              Délibération n° DELCM2026-036 du 22 mars 2026.
+           50
+              Article L. 2122 23 du CGCT.
+
+
+
+
+                                                        19
+                                                   COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+       Le CGCT51 ouvre la possibilité pour le maire, sous sa surveillance et sa responsabilité,
+de déléguer, par arrêté, une partie de ses fonctions à un ou plusieurs de ses adjoints et à des
+membres du conseil municipal.
+         Sur le précédent mandat (2020-2026), plusieurs délégations étaient irrégulières. D’une
+part, celles accordées aux adjoints aux maires des communes déléguées qui procédaient à tort du
+maire de la commune nouvelle et non d’un maire délégué52. D’autre part, celles accordées aux
+trois conseillers municipaux délégués53 qui ne revêtaient pas un caractère effectif car le
+délégataire était « délégué » auprès d'un adjoint au maire54.
+        Sur le mandat en cours, la prise des arrêtés pour les délégations aux adjoints aux maires
+des communes déléguées55, ainsi que pour le conseiller municipal délégué56, montre que les
+irrégularités relevées et qui faisaient porter des risques juridiques induits par des actes pris par
+une autorité incompétente, ont été corrigées. Pour sa part, l’examen des arrêtés de délégation
+pour les adjoints au maire57 et les maires délégués58 n’appelle pas d’observation.
+
+ 2.4 La liquidation des indemnités des élus respecte les plafonds
+
+         Lors du précédent            mandat, alors que le conseil municipal de
+Château-Gontier-sur-Mayenne a décidé d’appliquer la majoration « commune chef-lieu
+d’arrondissement », les indemnités du maire et des adjoints de la commune nouvelle 59 n’ont
+cependant pas fait l’objet d’un vote distinct et ont été en conséquence instituées à tort par une
+seule délibération60. Cette irrégularité, signalée au cours du déroulement du présent contrôle, a
+été corrigée à l’ouverture du nouveau mandat par la prise de deux délibérations distinctes61.
+       La charte de création de la commune nouvelle a prévu l’harmonisation du régime des
+indemnités de fonction des élus dont le montant voté est inférieur aux plafonds autorisés.
+        La détermination de l’enveloppe totale des indemnités de fonction respecte les
+dispositions prévues par le CGCT62. La liquidation des indemnités est conforme aux taux votés
+par le conseil municipal.
+        Toutefois, la chambre constate que la commune ne produit pas annuellement aux
+conseillers municipaux, avant l'examen du budget de la commune63, l’état présentant l'ensemble
+des indemnités de toute nature dont bénéficient les élus siégeant au conseil municipal64. Elle
+demande à ce qu’il soit mis fin à ce manquement pour l’avenir.
+
+
+         51
+              Article L. 2122-18 du CGCT.
+         52
+              Arrêtés du maire n° 300 à 302 du 10 juin 2020.
+           53
+              Arrêtés du maire n° 735, 736 et 737 du 23 novembre 2020.
+           54
+              CE, 1er février 1989, n° 82231.
+           55
+              Arrêtés n° 324 à n° 326 du 1er avril 2026.
+           56
+              Arrêté du maire n° 295 bis du 30 mars 2026.
+           57
+              Arrêtés du maire n° 286 à n°294 du 27 mars 2026.
+           58
+              Arrêtés du maire n° 283, 284 et 285 du 27 mars 2026.
+           59
+              Article L. 2123-24.
+           60
+              PV d’installation du conseil municipal (question 1.11) et délibération n° CM-039-2020 du 26 mai 2020.
+           61
+              Délibérations n° DELCM2026-038BIS et n° DELCM2026-039 du 22 mars 2026.
+           62
+              Articles L. 2123-24 et R. 2123-23 du CGCT.
+           63
+              Article L. 2123-24-1-1 du CGCT.
+           64
+              Loi n° 2019-1461 du 27 décembre 2019 relative à l'engagement dans la vie locale et à la proximité de
+ l'action publique et article L. 2123-24-1-1 du CGCT.
+
+
+
+
+                                                        20
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Recommandation n° 2. : Établir annuellement l’état récapitulatif des indemnités de
+  toute nature, perçues par les élus tel qu’il est prévu par les dispositions de l’article
+  L. 2123-24-1-1 du CGCT.
+
+ 2.5 La formation des élus ne donne pas lieu à un débat annuel
+
+        Les membres du conseil municipal ont droit à une formation adaptée à leurs fonctions.
+Les frais de formation constituent une dépense obligatoire pour les collectivités territoriales. Le
+montant des dépenses de formation ne peut être inférieur à 2 % du montant total des indemnités
+de fonction qui peuvent être allouées aux membres du conseil municipal, ni excéder 20 % de ce
+même montant65.
+        Il apparaît, au cours de la période sous revue, que les crédits de formation inscrits aux
+budgets primitifs sont conformes au taux minimal de 2 %, mais que les taux de consommation
+desdits crédits sont nuls.
+         La chambre constate, durant la période 2021-2025, l’absence du tableau récapitulant
+nominativement les actions de formation en annexe aux comptes administratifs et aux comptes
+financiers uniques, ainsi que le défaut de tenue d’un débat annuel au sein du conseil municipal
+relatif à la formation des élus de la commune66. Il est signalé que les élus titulaires d’une
+délégation doivent obligatoirement suivre une formation lors de la première année du mandat.
+         Elle recommande ainsi à l’ordonnateur d’organiser la tenue dudit débat annuel.
+
+
+  Recommandation n° 3. : Organiser la tenue du débat annuel sur la formation des élus,
+  conformément aux termes de l’article L. 2123-12 du CGCT.
+
+ 2.6 La prévention des risques de conflit d’intérêts
+
+        Conformément à l’article L. 2121-7 du CGCT, lors de la séance d’installation du conseil
+municipal du 26 mai 2020, il a été donné lecture par le maire de la charte de l’élu local (sans
+précision de la remise d’une copie aux élus). La désignation d’un référent déontologue de l’élu
+local67 est intervenue en fin d’année 202368. Les agents disposent également d’un référent
+déontologue (mission exercée par le centre de gestion de la Mayenne). La chambre invite la
+commune à leur rappeler régulièrement, par tout moyen, leurs obligations déontologiques et la
+possibilité de saisir le référent déontologue.
+
+
+
+
+          65
+            Article L. 2123-14 du CGCT.
+          66
+            Article L. 2123-12 du CGCT.
+         67
+            Article 218 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la
+ déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS) ; décret
+ n° 2022-1520 du 6 décembre 2022 relatif au déontologue de l’élu local.
+         68
+            Délibération n° CM-102-2023 du 5 décembre 2023.
+
+
+
+
+                                                          21
+                                                     COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+       La commune a instauré, en 2020, une procédure de déclaration d’intérêts qui recense
+l’ensemble des activités, des fonctions, des mandats et des participations exercées par les
+membres du conseil municipal, ce qui est positif.
+         L’article 6 du décret n° 2014-90 du 31 janvier 2014, portant application de l'article 2 de
+la loi du 11 octobre 2013, prévoit l’obligation de prendre un arrêté de déport pour les conseillers
+municipaux, titulaires d’une délégation de signature qui se trouveraient dans une situation de
+conflit d’intérêts69.
+        Si aucun arrêté de déport n’a été pris au cours de la période sous revue, plusieurs procès-
+verbaux de séances du conseil municipal mentionnent des cas de non-participation au vote. Pour
+les élus qui ont un rôle exécutif dans les structures ou associations subventionnées, les
+délibérations précisent qu’ils ont quitté la salle et n’ont pas participé au débat ni au vote.
+        En complément des démarches mises en œuvre, l’ordonnateur est encouragé à élaborer
+une cartographie des risques d’atteinte à la probité, telle que mentionnée par le guide pratique
+AFA-AMF à l’attention des élus du bloc communal, de novembre 202470.
+
+ ______________________ CONCLUSION INTERMÉDIAIRE ______________________
+         À partir de mai 2020, la taille du conseil municipal de Château-Gontier-sur-Mayenne
+ a été resserrée à 35 élus. La commune a fait le choix de conserver des conseils communaux
+ délégués et de créer des comités consultatifs faisant fonction de commissions municipales.
+         La chambre constate le rythme régulier des réunions du conseil municipal, dont la
+ participation est toutefois en baisse. En raison de l’absence de fonctionnement effectif des
+ conseils communaux délégués, elle recommande à l’ordonnateur de statuer sur leur
+ suppression ou sur leur maintien, cette seconde alternative implique alors de veiller au respect
+ des obligations énumérées aux articles L. 2113-10 à L. 2113-19 du CGCT.
+        Le fonctionnement des comités consultatifs nécessite d’en dresser un bilan pour mesurer
+ leur apport au dispositif de gouvernance.
+        La chambre relève la régularisation des arrêtés de délégations accordées aux
+ conseillers municipaux délégués et aux adjoints aux maires des communes déléguées, pris à
+ l’occasion de l’installation du nouveau conseil sous la présente mandature 2026-2032. Il a
+ également été remédié à l’absence de prise de délibération pour la majoration des indemnités
+ de fonction des élus concernés. Toutefois, l’absence de transmission de l’état informatif annuel
+ aux membres du conseil municipal, doit être corrigée.
+        En l’absence de tenue du débat annuel sur la formation des élus au cours de la période
+ sous revue, il est demandé à l’ordonnateur de procéder à cette formalité obligatoire.
+         La commune est attentive aux démarches tenant à la prévention des risques de conflit
+ d’intérêts. L’ordonnateur pourrait toutefois élaborer une cartographie des risques en
+ complément des démarches existantes.
+
+
+
+
+           69
+              La loi n° 2013-907 du 11 octobre 2013 relative à la transparence de la vie publique définit la notion de
+ conflit d’intérêts comme : « toute situation d’interférence entre un intérêt public et des intérêts publics ou privés
+ qui est de nature à influencer, ou paraître influencer, l’exercice indépendant, impartial et objectif d’une fonction ».
+           70
+              Page 48.
+
+
+
+
+                                                          22
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ 3 UNE FIABILITÉ ET UNE QUALITÉ BUDGÉTAIRE ET
+   COMPTABLE GLOBALEMENT SATISFAISANTES
+
+ 3.1 Organisation, procédures et contrôles associés
+
+        Organisé en trois services (budget/comptabilité, contrôle de gestion, subventions), le pôle
+« Finances » de la commune, est constitué de 13 personnes (12,8 ETP). Il anime et assure le
+contrôle interne budgétaire et comptable, en relation avec les services gestionnaires et les
+régisseurs.
+        La chambre constate l’existence d’une cartographie des processus comptables qui
+pourrait être complétée d’une formalisation du mode opératoire des contrôles internes opérés par
+chaque agent, afin d’en assurer la traçabilité et la pérennité en cas de changements au sein des
+équipes.
+        La commune tient une comptabilité d’engagement des dépenses71 qui s’exerce dans un
+cadre déconcentré. La vérification par échantillon des pièces d’engagement et notamment du
+respect des habilitations et des seuils de délégation (élus et fonctionnaires), a montré que cette
+procédure est correctement appliquée et bien contrôlée par le pôle « Finances ». Afin de limiter
+la production de pièces au format papier, la chambre encourage l’ordonnateur à procéder à la
+dématérialisation complète de la chaîne d’engagement.
+        Les taux d’engagement sur les montants de dépenses réelles de fonctionnement des
+chapitre 011 et 65, ainsi que sur le montant des dépenses réelles des chapitres 20, 21 et 23 du
+budget principal (exercice 2025), sont corrects.
+        La commune reçoit ses factures en quasi-totalité sous forme dématérialisée, via la
+plate-forme publique Chorus. Le pôle « Finances » envoie les factures au service gestionnaire à
+l’origine de la commande pour la certification du service fait.
+       Sur la période sous revue, malgré l’augmentation de 7,5 % du nombre de mandats de
+dépenses émis (de 8 001 à 8 601), le délai global de paiement (DGP) de la commune diminue et
+passe de 19,43 jours en 2021 (dont 17,73 jours pour l’ordonnateur et 1,7 jours pour le
+comptable), à 15,53 jours en 2025 (dont 13,4 jours pour l’ordonnateur et 2,13 jours pour le
+comptable).
+        Au cours de la période 2021-2025, le taux de recouvrement des produits locaux n’est
+jamais inférieur à celui obtenu en 2021, soit 99,35 %72 et le montant des créances admises en
+non-valeur est contenu (13 373 € en cumul et 2 675 € en moyenne annuelle). L’examen de l’état
+des restes à recouvrer d’un montant total de 140 380 €, au 31 mars 2026, n’appelle pas de
+remarque. La majorité des titres concerne les exercices 2024 à 2026 et représente 92 % du
+montant total.
+
+
+
+
+          71
+             L'engagement est l'acte par lequel une personne morale créée ou constate à son encontre une obligation
+ de laquelle résultera une dépense.
+          72
+             2022 : 99,67 %, 2023 : 99,43 %, 2024 : 99,45 % et 2025 : 99,38 %.
+
+
+
+
+                                                        23
+                                                COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+        Selon les informations de la commune, neuf régies sont actives en 2026 (sept régies de
+recettes et deux régies d’avances). Au regard du montant des mouvements annuels
+d’encaissements et de dépenses, les enjeux financiers portent sur la régie en charge des opérations
+des services périscolaires et d’accueils de loisirs (montant encaissé en 2025 : 689 543 €).
+        Leur contrôle par l’ordonnateur est bien assuré par le pôle « Finances », qui vérifie
+notamment que les défauts de paiement des usagers donnent bien lieu à l’émission de titres pour
+leur prise en charge et leur recouvrement par le service de gestion comptable (SGC) de
+Château-Gontier. Ce service a réalisé deux contrôles récents73 de la régie susvisée, dont les
+conclusions montrent un fonctionnement globalement conforme aux règles en vigueur.
+        Au total, les indicateurs et résultats d’activité montrent une tenue bien assurée des
+chaînes de la dépense et de la recette.
+
+ 3.2 Calendrier, information et architecture budgétaires
+
+        La commune a décidé du passage à la nomenclature M5774, à effet du 1er janvier 202475
+et a adopté son règlement budgétaire et financier (RBF)76.
+
+ 3.2.1 Le calendrier budgétaire
+
+        L’attention de l’ordonnateur est appelée sur le besoin d’actualiser le règlement intérieur
+du conseil municipal, d’une part pour le délai dans lequel doit intervenir le débat d’orientation
+budgétaire (DOB), à savoir dix semaines et non plus deux mois comme indiqué à ce règlement
+et, d’autre part, pour préciser le contenu77 et le délai de présentation du rapport d’orientation
+budgétaire (ROB), soit douze jours78.
+
+        Au cours de la période sous revue, la commune a tenu son DOB, voté ses budgets et
+approuvé ses comptes administratifs (CA) et comptes financiers uniques (CFU), dans le respect
+des délais prévus par la réglementation79.
+        Les données produites aux membres du conseil municipal de la commune regroupent les
+principales informations utiles à la tenue du DOB. Il apparaît cependant que le rapport
+d’orientation budgétaire (ROB) ne contient pas les informations relatives à l’évolution
+prévisionnelle des effectifs (nombre et catégorie) et à la présentation des engagements
+pluriannuels sous forme d’autorisations de programme80. Il convient donc de le compléter.
+
+
+
+
+         73
+            Procès-verbaux des 15 juin 2023 et 22 avril 2025.
+         74
+            Délibération n° CM-086-2023 du 19 septembre 2023.
+         75
+            Délibération n° CM-087-2023 du 19 septembre 2023.
+         76
+            Article L. 1612-30 du CGCT.
+         77
+            Article L. 1612-26 du CGCT.
+         78
+            Article L. 5217-10-4 du CGCT.
+         79
+            Articles L. 1612-12, L. 1612-13, L. 1612-26 et L. 1612-8 du CGCT.
+         80
+            Article R. 1612-49 du CGCT.
+
+
+
+
+                                                     24
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        En prolongement de l’information financière due aux élus, le CGCT fait obligation aux
+communes de rendre disponible sur leur site internet une présentation brève et synthétique
+retraçant les informations financières essentielles, le rapport d'orientation budgétaire (ROB)
+adressé au conseil municipal à l’occasion du DOB, ainsi que la note explicative de synthèse
+annexée au budget primitif et au compte administratif81.
+         En l’occurrence, ces éléments sont mis en ligne sur le site de la commune depuis
+juillet 2025, à l’appui des convocations du conseil municipal (notes de synthèse) et, en annexes
+aux délibérations afférentes à la tenue du DOB (ROB, budgets, comptes financiers uniques). La
+chambre signale que les collectivités de taille comparable ouvrent une rubrique « Finances » sur
+leur site, qui regroupe l’ensemble des informations budgétaires publiables et encourage
+l’ordonnateur à procéder de la sorte.
+
+ 3.2.2 L’architecture budgétaire et les états financiers annexes
+
+        La commune a fait le choix d’un vote par nature avec présentation fonctionnelle, au
+niveau du chapitre, avec vote formel sur les chapitres « opérations d’équipement ».
+        Les maquettes disponibles pour le CFU sont correctement utilisées. Pour sa présentation
+croisée, le budget principal comporte neuf fonctions offrant une lecture détaillée des opérations.
+        Les annexes à caractère obligatoire sont jointes au compte financier unique de l’exercice
+2024 et notamment celle intitulée « impact du budget pour la transition écologique »82.
+        Les états relatifs à la dette sont toujours complétés sur la période et conformes aux
+données des comptes administratifs 2021 à 2023 et du compte financier unique 2024.
+L’intégralité des emprunts est classifiée en catégorie A1 de la charte « Gissler » (risque faible).
+        Les états des engagements hors bilan retracés au CFU, montrent que la commune est
+garante d’un encours d’emprunts de 8,34 M€ au 31 décembre 2024, qui concerne intégralement
+l’entreprise sociale pour l’habitat (ESH) Podeliha, filiale du groupe Action logement83.
+        Elle détient 206 parts, soit 20 600 € des 40 300 € du capital social de la société anonyme
+d’économie mixte (SAEM) du parc Saint-Fiacre, créée en 2011 et dont le maire de
+Château-Gontier-sur-Mayenne est le président. Les enjeux financiers de la SAEM sont limités et
+ne paraissent pas exposer la commune à un risque important.
+
+ 3.3 Les taux d’exécution budgétaire baissent en toute fin de période
+
+        Rapporté au budget primitif, le poids des décisions modificatives (DM) croît
+sensiblement pour la section d’investissement en 2024 et en 2025, exercices au cours desquels la
+commune a ouvert respectivement à mi-année84 et en toute fin d’année85, des crédits pour des
+montants significatifs.
+
+
+
+         81
+            Articles L. 2313-1 et R. 2313-8 du CGCT, dans leur rédaction antérieure au 1 er janvier 2026.
+         82
+            Article L. 1612-23 du CGCT.
+         83
+            Le groupe collecte au plan national la participation des employeurs à l’effort de construction (PEEC).
+         84
+            Délibération n° CM-59-2024 du 25 juin 2024.
+         85
+            Délibérations n° DELCM2025-083 et n° DELCM2025-084 du 16 décembre 2025.
+
+
+
+
+                                                       25
+                                                   COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+         Bien qu’en baisse sur l’exercice 2025, le taux d’exécution des dépenses de
+fonctionnement du budget principal est en moyenne correct sur la période sous revue (92 %). En
+recettes, il s’établit à 107,4 %, la commune faisant preuve de prudence dans ses prévisions.
+         Les taux d’exécution des dépenses de la section d’investissement, hors et avec restes à
+réaliser (RAR), s’amenuisent en 2025, malgré la mise en place d’autorisations de programme
+(AP)86 assorties de crédits de paiement (CP) et actualisées87 (salle de sport de Saint-Fort, groupe
+scolaire Prévert, réseau de chaleur urbain). Il appartient à l’ordonnateur d’être attentif, dès
+l’exercice 2026, à ce que la situation demeure exceptionnelle.
+        En recettes d’investissement le taux moyen de la période sous revue s’établit
+respectivement à 43 % (hors RAR) et à 76,9 % (RAR inclus).
+
+ 3.4 Une qualité et une fiabilité comptables satisfaisantes dans l’ensemble
+
+        La fiabilité des comptes a été examinée au regard des dispositions du CGCT, des
+prescriptions des instructions budgétaires et comptables (M14 et M57) et du décret n° 2012-1246
+du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
+        La tenue de l’inventaire de la commune est bien assurée. Chacune des immobilisations
+(incorporelle, corporelle ou financière), dont la collectivité est propriétaire, affectataire, ou
+bénéficiaire au titre d’une mise à disposition, fait l’objet d’une fiche « inventaire » détaillée et
+d’un numéro unique attribué lors de l’émission du mandat d’acquisition du bien.
+        Chaque année, un contrôle des immobilisations, dont la valeur nette comptable (VNC)
+est nulle, est réalisé avec les services gestionnaires qui tiennent leurs inventaires physiques. À
+défaut d’utilisation, ils sont sortis de l’inventaire et de l’actif par mise au rebut.
+         Un rapprochement contradictoire et formalisé de l’inventaire de l’ordonnateur et de l’état
+de l’actif du comptable est réalisé chaque année, ce qui constitue une bonne pratique.
+       Le rapprochement effectué par la chambre entre l’inventaire, l’état de l’actif et la balance
+des comptes au 31 décembre 2025 (montant global de l’actif brut en fin d’exercice :
+172 902 403 €), n’appelle pas d’observation.
+        Dans le cadre du passage à la nomenclature M57, la commune a pris une délibération
+instaurant la méthode du prorata temporis et fixant un seuil unitaire de 1 000 €, en deçà duquel
+les immobilisations de peu de valeur peuvent être amorties en un an88.
+         La commune procède à l’amortissement de son actif immobilisé, à l’exception
+notamment des réseaux et installations de voirie. L’attention de l’ordonnateur est appelée sur
+l’intérêt de pratiquer l’amortissement facultatif des travaux sur les réseaux et les installations de
+voirie (compte 215), qui constituent, en 2025, le second poste le plus important de l’actif corporel
+de la commune (53 845 788 €, soit 58 % du total).
+
+
+
+         86
+             Le recours à la procédure des AP/CP facilite la gestion et la lisibilité de l’exécution des opérations
+ d’investissement programmées sur plusieurs exercices. Elle permet à la collectivité de ne pas faire supporter sur
+ un seul budget l’intégralité d’une dépense pluriannuelle, mais seulement les dépenses à régler au cours de
+ l’exercice.
+          87
+             Délibération n° DELCM2026-10 du 24 février 2026.
+          88
+             Délibération n° CM-089-2023 du 19 septembre 2023.
+
+
+
+
+                                                        26
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Le rapprochement, au 31 décembre 2025, entre l’inventaire, l’état de l’actif et la balance,
+du montant des amortissements cumulés (12 104 080 €, dont 1 491 571 € pour l’exercice 2025),
+a montré leur exacte concordance.
+        Nonobstant l’absence d’enregistrements au compte 23 pour les exercices 2020 à 2023,
+situation susceptible d’altérer l’image comptable du patrimoine de la commune, l’examen des
+opérations constitutives du solde du compte 231 à la date du 31 décembre 2025 (en cumul
+480 008 €) n’appelle pas d’observation.
+        L’examen des écritures de stock des trois budgets annexes « lotissement » n’appelle pas
+d’observation. La commune a mis en place un suivi extracomptable pour chaque opération par
+lotissement, ce qui permet un suivi précis de leur coût de production individualisé.
+        Sur la période 2021-2024, la commune a attribué aux organismes et personnes de droit
+privé un montant total de 1,96 M€ de concours financiers, dont la majeure partie (1,65 M€, soit
+84 %) concerne l’organisme de gestion de l’enseignement catholique (OGEC).
+
+               Tableau n° 3 : Concours financiers versés aux organismes de droit privé (2021-2024)
+                                                                                             Total cumulé période
+  En €                          2021       2022      2023         2024        2025
+                                                                                             2021-2025
+
+  Subventions            aux
+  personnes de droit privé
+                                370 177    388 456   373 111      390 964     439 143        1 961 851
+  Imputations         totales
+  inscrites au compte 65748
+
+  Associations                  62 506     79 472    60 909       78 761      70 411         352 059
+  -dont Castel Shopping         4 000      17 000    4 000        17 000      11 000         53 000
+  -dont CCI Mayenne             11 220     11 220    11 220       11 220      11 220         56 100
+  OGEC
+                                316 658    317 994   320 947      320 793     369 332        1 645 724
+
+  -dont          subventions
+  notamment au titre de la
+  restauration       scolaire
+  (imputés au compte 65748)     107 346    104 681   101 344      98 378      92 263         504 012
+
+  -dont participations et
+  contingents    obligatoires
+  (imputés à tort au compte     209 312    213 313   219 603      222 415     277 069        1 141 712
+  65748)
+
+ Source : comptes administratifs et comptes financiers uniques
+
+
+        À cet égard, il est signalé à l’ordonnateur que la part représentative des frais de
+fonctionnement accordés par le contrat d’association qui lie la commune aux écoles privées
+(classes maternelles et élémentaires)89, constitue une participation obligatoire90 (1,1 M€ en
+cumul sur la période 2021-2024), dont l’imputation doit intervenir au compte 655891. Le
+responsable du SGC de Château-Gontier a fait connaître la prise en compte désormais effective
+de cette obligation.
+
+
+          89
+             Délibérations n° CM-099-2020 du 3 novembre 2020 et n° CM-41-2025 du 24 juin 2025.
+          90
+             Article L. 442-5-1 du code de l’éducation. Circulaire n° 2012-025 du 12 février 2012 portant règles de
+ prise en charge par les communes des dépenses de fonctionnement des écoles privées sous contrat.
+          91
+             Cf. guide des imputations budgétaires et comptables (septembre 2024), page 129.
+
+
+
+
+                                                        27
+                                                   COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+        Les montants attribués au titre des sorties pédagogiques et de la restauration scolaire
+(504 012 € en cumul sur la période 2021-2024), relèvent de contributions facultatives92 et
+s’avèrent correctement imputés au compte 65748 (cf. tableau supra). À ce propos, la chambre
+observe qu’aucun objectif, notamment relatif à la loi « Egalim », n’accompagne l’attribution de
+la subvention versée au titre de la restauration scolaire93 et encourage en conséquence
+l’ordonnateur à conventionner, en ce sens, avec l’OGEC.
+       Concernant les subventions aux associations, soit 0,35 M€ en cumul sur la période
+2021-2024, il ressort que la chambre de commerce et d’industrie (CCI) de la Mayenne et l’union
+commerciale Castel-Shopping ont perçu, au cours de la période sous revue, un montant total de
+0,10 M€, soit 31 % du total cumulé (cf. tableau supra).
+         La commune a passé une convention triennale de subventionnement pour le financement
+partagé d’un emploi de manager de centre-ville, avec la CCI et l’union commerciale précitée.
+Selon l’ordonnateur, les soutiens accordés à l’union précitée font l’objet d’un examen annuel
+(dossier de demande, comptes annuels, PV assemblée générale, budget prévisionnel) avant
+décision d’octroi. La subvention d’un montant cumulé de 25 000 € sur cinq ans, accordée pour
+l’organisation du marché de Noël, est versée à l’appui du bilan financier de l’opération et des
+justificatifs de dépenses et de recettes.
+        Au total, la chambre constate une qualité comptable globalement satisfaisante. Le
+contrôle et le suivi des opérations tenant à la gestion patrimoniale sont bien assurés. Elle invite
+l’ordonnateur à conventionner pour la subvention versée au titre de la restauration à l’OGEC qui
+ne relève pas du versement d’une participation obligatoire. Bien que les montants annuels
+n’atteignent pas 23 000 €, il pourrait également être procédé à la réalisation d’une convention de
+subventionnement avec l’union commerciale précitée.
+
+ 3.5 Les opérations de fin d’exercice
+
+ 3.5.1 Le rattachement à l’exercice des charges et des produits
+
+        La commune procède, au rattachement des charges et des produits de la section de
+fonctionnement pour des montants cohérents avec le volume annuel des dépenses et recettes
+(1,3 % des charges de gestion et 0,5 % des produits de gestion). L’examen des opérations de
+l’exercice 2025 n’appelle pas de remarque.
+
+ 3.5.2 Les restes à réaliser
+
+          Les restes à réaliser (RAR) de la section d'investissement arrêtés à la clôture de l'exercice
+correspondent aux dépenses engagées non mandatées et aux recettes certaines n'ayant pas donné
+lieu à l'émission d'un titre94. Leur correcte évaluation permet de définir un résultat qui donne une
+image fidèle de l’année comptable écoulée.
+
+
+
+         92
+            Article L. 533-1 du code de l’éducation : « les collectivités territoriales peuvent faire bénéficier des
+ mesures à caractère social tout enfant sans considération de l’établissement d’enseignement qu’il fréquente ».
+         93
+            83 364 € en 2021, 87 438 € en 2022, 92 599 € en 2023, 89 787 € en 2024 et 83 627 € en 2025.
+         94
+            Article R. 2311-11 du CGCT.
+
+
+
+
+                                                        28
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Le contrôle des pièces justificatives des restes à réaliser arrêtés au 31 décembre 2025 en
+dépenses (1 338 680 €) et en recettes (11 181 018 €), n’appelle pas d’observation.
+
+ 3.5.3 La détermination et l’affectation des résultats
+
+        Les décisions et opérations d'affectation anticipées95 et définitives des résultats de la
+période sous revue, n'appellent pas d'observation.
+
+ 3.5.4 Les provisions
+
+        La commune a, conformément à l’article R. 2321-2 du CGCT, constitué une dotation aux
+provisions relative aux créances douteuses (montant en solde au 31 décembre 2025 :
+16 694,38°€)96.
+        L’instruction budgétaire et comptable M 57 rend obligatoire la constitution d’une
+provision pour compte épargne-temps (CET) même si les jours épargnés ne peuvent être utilisés
+que sous forme de congés, les jours maintenus sur le CET à la clôture de l’exercice donnent lieu
+à constitution d’une provision pour charges.
+
+ Les provisions pour compte-épargne-temps (CET)
+ Le recueil des normes comptables pour les entités publiques locales a été publié par arrêté du
+ 13 novembre 2023, conformément à l'article 54 du décret n° 2012-1246 du 7 novembre 2012
+ relatif à la gestion budgétaire et comptable publique.
+ L’article 2 de l’arrêté susmentionné précise : « les dispositions du présent arrêté sont
+ applicables aux collectivités territoriales, leurs groupements et leurs établissements
+ publics…». Elles s’appliquent donc aux communes, qui constituent des collectivités
+ territoriales.
+ La norme comptable n° 12 sur l’évaluation des passifs non financiers dispose que « les
+ provisions pour charges non financières de toute nature sont constituées notamment des
+ provisions pour compte épargne-temps ».
+
+         Dans sa réponse aux observations provisoires, l’ordonnateur indique : « la collectivité a
+fait le choix de ne pas délibérer pour permettre le paiement des jours épargnés sur le compte
+épargne-temps (CET). Aussi le seul cas obligatoire d’indemnisation porte sur le décès d’un
+agent ». Il considère qu’il n’est pas significatif ou pertinent, à l’échelle du budget de la commune,
+d’inscrire une provision pour CET.
+
+
+
+
+         95
+              Article L. 1612-32 du CGCT.
+         96
+              Arrêté du maire n° 856/2025 du 21 octobre 2025.
+
+
+
+
+                                                       29
+                                                     COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+         La chambre rappelle que si la constitution d’une provision pour CET ne relève pas d’une
+dépense obligatoire au sens de l’article R. 2321-1 du CGCT, il n’en demeure pas moins qu’elle
+est obligatoire au titre du principe de prudence rappelé par le recueil des normes comptables pour
+les entités publiques locales (cf. encadré supra). Elle demande en conséquence à l’ordonnateur
+de constituer cette provision, conformément à l’instruction M 5797, en incluant les charges
+sociales (article 6 du décret n° 2004-878 du 26 août 2004, relatif au compte épargne-temps dans
+la fonction publique territoriale).
+
+
+  Recommandation n° 4. : Constituer, sans délais, une provision pour compte épargne-
+  temps, conformément à l’instruction budgétaire et comptable M 57, incluant les charges
+  sociales (article 6 du décret n° 2004-878 du 26 août 2004, relatif au compte
+  épargne-temps dans la fonction publique territoriale).
+
+
+ ______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+         L’organisation de la fonction finances est satisfaisante. Les indicateurs et résultats
+ d’activité montrent une tenue bien assurée des chaînes de la dépense et de la recette. En
+ complément de l’existant, la chambre encourage la commune à mettre en place une
+ dématérialisation complète des engagements de dépenses, ainsi qu’une cartographie des
+ risques appuyée d’une formalisation de la documentation relative aux contrôles internes
+ réalisés.
+       Les taux d’exécution budgétaire des dépenses de la section d’investissement diminuent
+ en 2025, malgré la mise en place d’autorisations de programme assorties de crédits de
+ paiement. La chambre invite en conséquence l’ordonnateur à la vigilance sur ce point.
+         Les obligations de mise en ligne des informations financières essentielles sont
+ respectées. Toutefois, pour leur meilleure accessibilité au grand public, l’ordonnateur
+ pourrait, à l’instar des collectivités de taille identique, procéder à l’ouverture d’une rubrique
+ spécifique sur le site internet de la commune. Enfin, il convient d’apporter quelques
+ compléments au rapport d’orientation budgétaire (ROB).
+         Au plan de la qualité comptable, le contrôle et le suivi des opérations tenant notamment
+ à la gestion patrimoniale sont satisfaisants. La chambre invite toutefois à veiller à l’exacte
+ imputation comptable des participations obligatoires et encourage l’ordonnateur à
+ conventionner avec l’OGEC pour la subvention versée au titre de la restauration scolaire. Bien
+ que les montants annuels n’atteignent pas 23 000 €, une convention de subvention pourrait être
+ conclue avec l’union commerciale Castel-shopping.
+         Si les opérations de fin d’exercice sont globalement maîtrisées, la chambre demande
+ toutefois l’inscription d’une dotation aux provisions pour les comptes-épargne-temps (CET).
+
+
+
+
+         97
+              Instruction budgétaire et comptable M57, tome 1, titre 2, chapitre 2, § 5 (compte 154).
+
+
+
+
+                                                          30
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ 4 UNE SITUATION FINANCIÈRE CONFORTABLE
+
+ 4.1        La formation de l’épargne98
+
+ 4.1.1 Des produits de gestion inférieurs aux références de la strate nationale99, à
+       l’évolution globale toutefois proche
+
+           Graphique n° 2 : Évolution des produits de gestion de la commune en euros (2021-2024)
+   20 000 000
+
+   15 000 000
+
+   10 000 000
+
+    5 000 000
+
+             0
+                             2021                            2022                     2023                            2024
+           Ressources fiscales propres (nettes des restitutions)           Fiscalité reversée
+           Ressources d'exploitation                                       Ressources institutionnelles (dotations et participations)
+           Total produits de gestion
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+         D’un montant total de 15,8 M€ en 2021 et de 17,5 M€ en 2024, les produits de gestion
+de Château-Gontier-sur-Mayenne progressent de 1,7 M€ (+10,9 %) sur la période
+(cf. graphique supra). À la clôture provisoire de l’exercice 2025, les produits de gestion de la
+commune s’élèvent à 18 M€ (soit une progression de 2,9 % par rapport à 2024).
+
+          Graphique n° 3 : Évolution du ratio « produits de fonctionnement en euros par habitant »
+                                                 (2021-2024)
+  2 000               1 301                           1 369                       1 433                            1 467
+
+  1 000                901                             924                         957                             1 011
+
+
+     0
+                      2021                             2022                       2023                              2024
+                                 Ratio national (en € par habitant)             Ratio communal (en € par habitant)
+
+ Source : CRC selon les comptes des collectivités disponibles sur le site impots.gouv.fr
+
+
+        En moyenne par habitant, les produits de fonctionnement de la commune, soit, 1 011 €
+en 2024 (1 467 € pour la moyenne nationale), sont inférieurs à ceux de la strate de référence100
+(cf. graphique supra). Il est observé que l’évolution du ratio communal au cours de la période
+sous revue est proche de celle du ratio national (respectivement 12,2 % et 12,8 %).
+
+
+
+            98
+               Cf. tableau n° 4 en annexe.
+            99
+               Communes de 10 000 à 20 000 habitants.
+            100
+                Composée de 564 communes de 10 000 à 20 000 habitants appartenant à un groupement fiscalisé.
+
+
+
+
+                                                                      31
+                                                              COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+           Graphique n° 4 : Répartition par nature des produits de gestion de la commune (2024)
+
+
+                                                           34%
+                                                                            51%
+                                                             12%
+                                                                   3%
+
+
+
+             Ressources fiscales propres (nettes des restitutions)         Fiscalité reversée
+             Ressources d'exploitation                                     Ressources institutionnelles (dotations et participations)
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+         Les ressources fiscales propres (cf. graphique supra) constituent en 2024, le premier
+poste des produits de gestion de la commune avec 51 % du total, suivi des ressources
+institutionnelles (34 % du total), des ressources d’exploitation (12 % du total) et de la fiscalité
+reversée par la CCPCG (3 % du total).
+        En premier lieu, les ressources fiscales de la commune d’un montant de 9 M€ en 2024,
+ont augmenté de 1,1 M€ (+13,6 %) au cours de la période sous revue. Le produit des impôts
+directs locaux (8 M€) en représente l’essentiel du total en 2024 (89 %). Les droits
+d’enregistrement et de publicité foncière (0,55 M€), qui enregistrent sur la période une
+diminution sensible de 27 %, liée à la baisse des droits de mutation à titre onéreux (DMTO),
+pèsent 6 % du total. Pour sa part, le produit des impôts et taxes liés à la production et à la
+consommation énergétique et industrielle (0,4 M€), représente 4 % du total.
+
+          Graphique n° 5 : Évolution du ratio « Impôts locaux en euros par habitant » (2021-2024)
+  1 000                                                                               646                               675
+                      576                              597
+                                                       398                            432                               461
+    500               384
+
+      0
+                      2021                            2022                           2023                            2024
+                                 Ratio national (en € par habitant)            Ratio communal (en € par habitant)
+
+ Source : CRC selon les comptes des collectivités disponibles sur le site impots.gouv.fr
+
+       En moyenne par habitant, le produit des impôts locaux de la commune, soit 461 € en
+2024 (675 € pour la moyenne nationale), sont inférieurs à ceux de la strate de référence. Il est
+observé que l’évolution du ratio communal au cours de la période sous revue est cependant plus
+marquée qu’au plan national (respectivement 20 % et 17 %).
+
+   Graphique n° 6 : Évolution du ratio « Produit de la taxe foncière sur les propriétés bâties en euros
+                                      par habitant » (2021-2024)
+
+  1 000                                                                            600                            626
+                                                    559                                                           443
+    500              369                            385                            414
+
+      0
+                     2021                           2022                           2023                          2024
+
+                              Ratio national (en € par habitant)            Ratio communal (en € par habitant)
+
+ Source : CRC selon les comptes des collectivités disponibles sur le site impots.gouv.fr
+
+
+
+
+                                                                      32
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         En moyenne par habitant, le produit de la taxe foncière sur les propriétés bâties (TFPB)
+de la commune, soit 443 € en 2024 (626 € pour la moyenne nationale), est inférieur à celui de la
+strate de référence (cf. graphique supra).
+        Sur la période de référence, le montant des bases nettes de TFPB imposées progresse de
+20,1 M€ à 24 M€ (+19 %). En euros par habitant, le montant des bases nettes augmente de
+1 148 € à 1 382 € (+20,4 %). Bien qu’inférieur sur la période de référence au ratio de la strate
+nationale qui progresse de 1 339 € à 1 518 € (+13,4 %), son évolution est toutefois beaucoup plus
+dynamique.
+        Depuis la création de la commune nouvelle, les élus n’ont pas modifié les taux de fiscalité
+directe locale, lesquels se situent sur toute la période en deçà des taux moyens nationaux et
+départementaux. Dans ce contexte, la hausse des recettes fiscales s’explique par l’évolution du
+coefficient de revalorisation des valeurs locatives déterminé en loi de finances101.
+        En deuxième lieu, le montant des ressources institutionnelles s’établit à 5,9 M€ en 2024.
+Constitué de 4 M€ de dotation globale de fonctionnement (DGF), soit 68 % du total ; de 1,85 M€
+de participations et autres attributions, soit 31 % du total, ainsi que de 0,035 M€ (soit 0,6 % du
+total) de fonds de compensation de la TVA (FCTVA), leur montant global a progressé de
+0,53 M€ entre 2021 et 2024 (+10 %).
+
+                 Graphique n° 7 : Évolution du ratio « DGF en euros par habitant » (2021-2024)
+     300
+                       221                           214                     216                         231
+     200               174                          176                       180                         182
+
+     100
+
+       0
+                       2021                         2022                      2023                         2024
+                              Ratio national (en € par habitant)        Ratio communal (en € par habitant)
+
+ Source : CRC selon les comptes des collectivités disponibles sur le site impots.gouv.fr
+
+
+        La commune bénéficie d’un montant de DGF102 de 231 € par habitant en 2024, qui lui
+permet (cf. graphique supra) de se situer au-dessus des strates de référence nationale et
+régionale103 (respectivement 182 € et 213 € par habitant en 2024).
+
+
+
+
+           101
+               Décidée en loi de finances jusqu’en 2017, puis à compter de 2018 basée sur l’évolution de l’indice des
+ prix à la consommation harmonisé (IPCH) entre novembre N-2 et novembre N-1.
+           102
+               4 M€, réparti entre 2,2 M€ de dotation forfaitaire (55 % du total) et 1,8 M€ de dotation d’aménagement
+ (45 % du total).
+           103
+               Composée de 32 communes de 10 000 à 20 000 habitants de la région Pays de la Loire.
+
+
+
+
+                                                                   33
+                                                   COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+         En troisième lieu, le montant total des ressources d’exploitation s’établit à 2,1 M€ en
+2024 et progresse de 0,19 M€ entre 2021 et 2024 (+ 9,9 %). En son sein, les recettes des
+services104 représentent 0,8 M€ (39 % du total)105 ; les remboursements de frais (émanant
+essentiellement de la CCPCG), 0,6 M€ (27 % du total)106 ; les revenus locatifs, 0,5 M€ (25 % du
+total)107 ; les redevances domaniales, 0,15 M€ (7 % du total)108 ; les subventions et autres
+produits, 0,04 M€ (2 % du total)109.
+        Au total, les produits de gestion de la commune ont augmenté entre 2021 et 2024 de
+1,7 M€ (+10,9 %), en raison de la progression des produits de la fiscalité locale (+1,1 M€), des
+ressources institutionnelles (+0,5 M€) et, dans une moindre mesure, des recettes d’exploitation
+(+0,19 M€). Pour sa part, la fiscalité reversée par l’intercommunalité a diminué de 0,07 M€ sur
+la période (-10 %).
+
+
+ 4.1.2 Des charges de gestion inférieures aux moyennes nationales et en augmentation,
+       tirées par la hausse des charges de personnel
+
+         Graphique n° 8 : Évolution des charges de gestion de la commune en euros (2021-2024)
+
+  14 000 000
+  12 000 000
+  10 000 000
+   8 000 000
+   6 000 000
+   4 000 000
+   2 000 000
+          0
+                          2021                  2022                    2023                       2024
+
+           Charges à caractère général       Charges de personnel              Subventions de fonctionnement
+           Autres charges de gestion         Total charges de gestion
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+        D’un montant total de 12,5 M€ en 2024, les charges de gestion de
+Château-Gontier-sur-Mayenne ont enregistré, entre 2021 et 2024 (cf. graphique supra), une
+augmentation de 1,2 M€ (+11 %). À la clôture provisoire de l’exercice 2025, les charges de
+gestion de la commune s’élevaient à 12,3 M€ (soit une diminution de 1,8 % par rapport à 2024).
+
+
+
+
+          104
+              Dont la restauration scolaire, le périscolaire (0,48 M€).
+          105
+              En augmentation de 10,8 % sur la période sur revue (de 717 688 € à 795 504 €).
+          106
+              En augmentation de 22,3 % sur la période sur revue (de 455 106 € à 556 624 €).
+          107
+              En augmentation de 21,6 % sur la période sur revue (de 431 192 € à 524 146 €).
+          108
+              En augmentation de 15,7 % sur la période sur revue (de 125 400 € à 145 145 €).
+          109
+              En diminution de 73,5 % sur la période sur revue (de 144 818 € à 38 316 €).
+
+
+
+
+                                                         34
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Graphique n° 9 : Évolution du ratio « charges de fonctionnement par habitant » (2021-2024)
+   2 000
+                         1 116                          1 175                           1 225                            1 260
+
+   1 000                 651                             675                             712                             730
+
+
+       0
+                         2021                            2022                            2023                            2024
+                                   Ratio national (en € par habitant)             Ratio communal (en € par habitant)
+
+ Source : CRC selon les comptes des collectivités disponibles sur le site impots.gouv.fr
+
+
+         En euros par habitant, les charges de fonctionnement de la commune, soit, 730 € en 2024
+(1 260 € pour la moyenne nationale), sont inférieures à celles de la strate de référence
+(cf. graphique supra). Il est observé que l’évolution du ratio communal au cours de la période
+sous revue est proche de celle du ratio national (respectivement 12,1 % et 12,9 %).
+
+           Graphique n° 10 : Répartition par nature des charges de gestion de la commune (2024)
+                                                           3%                1%
+                                                   7%
+                                                                               28%
+
+
+                                                                 61%
+
+
+
+           Charges à caractère général                  Charges de personnel                         Subventions de fonctionnement
+           Autres charges de gestion                    Charges d'intérêt et pertes de change
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+         En premier lieu, les charges de personnel constituaient, en 2024, le premier poste des
+charges de gestion de la commune avec 60,5 % du total (cf. graphique supra), suivi des charges
+à caractère général (28 % du total), des subventions (7 % du total), des autres charges (3 % du
+total) et des charges d’intérêts (1 % du total).
+
+     Graphique n° 11 : Évolution des charges de personnel en euros et en pourcentage des charges
+                                       courantes (2021-2024)
+                                                                                                              7 660 279
+  8 000 000                                                                        7 428 633                                         61,0%
+                                                                                                                    60,5%
+  7 500 000                                        6 923 118                          59,7%                                          60,0%
+                     6 773 831
+  7 000 000             59,2%                           58,4%                                                                        59,0%
+  6 500 000                                                                                                                          58,0%
+  6 000 000                                                                                                                          57,0%
+                           2021                         2022                          2023                        2024
+
+                                  Charges totales de personnel               Charges de personnel / charges courantes
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+        Entre 2021 et 2024, le montant refacturé des charges de personnel à la commune nouvelle
+par la CCPCG, a augmenté de 13 %, passant de 6 773 831 € à 7 660 279 € (cf. graphique supra).
+
+
+
+
+                                                                        35
+                                                                COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+         Cette hausse englobe les augmentations du point d’indice (3,5% au 1er juillet 2022, 1,5%
+au 1er juillet 2023) et l’attribution de cinq points d’indice majoré sur toutes les grilles indiciaires
+au 1er janvier 2024.
+        L’évolution plus particulière de 7 % entre 2022 et 2023 (soit 0,5 M€), s’explique par la
+revalorisation de l’indemnité de fonctions, de sujétions et d’expertise (IFSE) des personnels de
+la commune, ainsi que par la création d’un poste de chargé d’opération, d’un poste pour répondre
+à la demande de renouvellement des titres (cartes nationales d’identité et passeports) et de deux
+emplois mutualisés avec la CCPCG (chargés de mission « Petites villes de demain » et
+« prévention des risques psychosociaux » (RPS).
+
+          Graphique n° 12 : Évolution du ratio « charges de personnel par habitant » (2021-2024)
+  1 000                                                  700                                720                               744
+                      672
+                                                         394                                425                               441
+   500                385
+
+
+     0
+                      2021                              2022                                2023                           2024
+                                    Ratio national (en € par habitant)                   Ratio communal (en € par habitant)
+
+ Source : CRC selon les comptes des collectivités disponibles sur le site impots.gouv.fr
+
+
+        Toutefois, le niveau de ces charges de personnel demeure contenu. En effet, en euros par
+habitant, il s’établissait, en 2024 à 441 €, soit en deçà de la moyenne nationale (744 €).
+        En deuxième lieu, les charges à caractère général, d’un montant de 3,6 M€ en 2024, ont
+progressé de 0,26 M€ entre 2021 et 2024, (7,9 %), principalement en raison de l’augmentation
+des postes « contrats de prestations de services » (+0,09 M€), « achats » (0,07 M€) et « relations
+publiques » (0,05 M€).
+
+  Graphique n° 13 : Évolution des charges à caractère général nettes des remboursements de frais en
+                                         euros (2021-2024)
+   4 000 000                                      3 625 501                          3 630 072                     3 598 380
+                  3 335 223
+                                                                3 101 435                          3 114 884                        3 041 756
+                                2 880 117
+   3 000 000
+
+   2 000 000
+
+   1 000 000
+
+           0             -455 106                         -524 066                          -515 188                      -556 624
+                             2021                           2022                              2023                            2024
+  -1 000 000
+         Charges à caractère général        Remboursement de frais            Charges à caractère général nettes des remboursements de frais
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+       Après remboursements de frais par la CCPCG, les charges à caractère général nettes de
+la commune s’élèvent en fin de période à 3 M€ (cf. graphique supra), soit une évolution de
+0,16 M€ (+5,6 %).
+
+
+
+
+                                                                         36
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Graphique n° 14 : Évolution du ratio « achats et charges externes en euros par habitant »
+                                             (2021-2024)
+
+     400                                           296                    317                            326
+                     265
+                                                   203                     204                           204
+     200             187
+
+       0
+                     2021                          2022                   2023                           2024
+
+                              Ratio national (en € par habitant)    Ratio communal (en € par habitant)
+
+   Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+         En euros par habitant (cf. graphique supra), les postes achats et charges externes de la
+commune s’établissaient à 204 € en 2024, soit un niveau inférieur à celui de la strate nationale
+(326 €).
+        En troisième lieu, les subventions et autres charges de gestion, d’un montant cumulé de
+1,28 M€ en 2024 (respectivement 0,94 M€ et 0,32 M€) progressent au global de 91 660 €
+(respectivement 70 263 € et 21 397 €) entre 2021 et 2024, soit, 7,7 %. Cette variation s’explique
+essentiellement par la hausse des subventions versées au centre communal d’action sociale
+(CCAS) et par l’augmentation du montant des charges sociales afférentes aux indemnités de
+fonction des élus.
+          Au total, les charges de gestion de la commune ont augmenté de 1,2 M€, entre 2021 et
+2024, soit une progression de 11 %, identique à celle des produits de gestion. Cette augmentation
+est liée, d’une part, à l’évolution de 0,9 M€ des charges de personnel (72 % du total de la hausse)
+et, d’autre part, des charges à caractère général, de 0,26 M€ (21 % du total de la hausse). Le ratio
+de rigidité des charges structurelles110 s’établit en 2024 à 44,3 %, soit un niveau bien plus
+favorable que celui de la strate nationale (54 %) et régionale (48 %).
+
+
+ 4.1.3 Un niveau d’épargne élevé
+
+
+        En raison de recettes dynamiques, tirées notamment de sa DGF bonifiée et,
+parallèlement, de dépenses de fonctionnement dont l’augmentation est contenue et identique à
+celles des produits, la commune a dégagé une épargne annuelle significative, au cours de la
+période sous revue.
+
+
+
+
+          110
+              Ce ratio permet d’apprécier la proportion des dépenses « obligatoires », à savoir les charges de
+ personnel, les contingents et participations (par exemple la participation aux services départementaux d’incendie
+ et de secours) et les charges d’intérêts par rapport aux produits de fonctionnement réels. Plus il est élevé, plus la
+ marge de manœuvre de la collectivité est faible.
+
+
+
+
+                                                               37
+                                                            COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+   Graphique n° 15 : Évolution de l’excédent brut de fonctionnement en euros et en pourcentage des
+                                    produits de gestion (2021-2024)
+  5 200 000            28,6%                                                                          28,5%       29,0%
+  5 000 000                                                                                                       28,5%
+                                                                                                  5 010 841       28,0%
+  4 800 000                                       27,6%
+                                                                                                                  27,5%
+  4 600 000        4 521 348                                              26,5%                                   27,0%
+  4 400 000                                    4 491 811               4 442 747                                  26,5%
+                                                                                                                  26,0%
+  4 200 000                                                                                                       25,5%
+  4 000 000                                                                                                       25,0%
+                     2021                        2022                     2023                      2024
+
+
+                               Excédent brut de fonctionnement             en % des produits de gestion
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+        L’excédent brut de fonctionnement (EBF)111 de la commune, qui s’élevait à 5 M€ en
+2024 (28,5 % des produits de gestion)112 s’est apprécié de 0,66 M€ au cours de la période sous
+revue (+15,2 %).
+      En euros par habitant, l’EBF de la commune, soit 288 € en 2024, est supérieur à la
+moyenne de la strate nationale (225 €).
+
+  Graphique n° 16 : Évolution de la capacité d’autofinancement brute en euros et en pourcentage des
+                                   produits de gestion (2021-2024)
+
+  5 000 000                                                                                               27,9%     29,0%
+  4 800 000           27,8%                                                                          4 889 356      28,0%
+                                                  27,0%
+  4 600 000                                                                                                         27,0%
+                                                                           25,6%
+                    4 392 463                   4 385 417
+  4 400 000                                                              4 303 477                                  26,0%
+  4 200 000                                                                                                         25,0%
+  4 000 000                                                                                                         24,0%
+                      2021                        2022                      2023                          2024
+
+                                           CAF brute              en % des produits de gestion
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+       La capacité d’autofinancement (CAF) brute113 de la commune, soit 4,8 M€ en 2024
+(27,9 % des produits de gestion)114, s’est appréciée de 0,3 M€ (+ 7 %) au cours de la période sous
+revue.
+       En euros par habitant, la CAF brute de la commune, soit 281 € en 2024, est supérieure à
+la moyenne de la strate nationale (207 €).
+
+
+
+
+          111
+              L’EBF résulte de la soustraction : produits de gestion - charges de gestion.
+          112
+              Strate nationale : 15,3 % ; strate régionale : 22 %.
+          113
+              La CAF brute se calcule en déduisant de l’EBF les résultats financiers et exceptionnels.
+          114
+              Strate nationale : 14 % ; strate régionale : 20 %.
+
+
+
+
+                                                                 38
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Graphique n° 17 : Évolution de la capacité d’autofinancement nette en euros et en pourcentage des
+                                   produits de gestion (2021-2024)
+
+  6 000 000                                                                                                   24,0%
+                                                                                                    22,0%     22,0%
+  4 000 000              20,5%                   20,1%                    18,6%
+                                                                                                  3 860 626   20,0%
+  2 000 000            3 245 435                3 273 725                3 116 737
+                                                                                                              18,0%
+         0                                                                                                    16,0%
+                         2021                     2022                      2023                    2024
+
+                                            CAF nette           en % des produits de gestion
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+        La capacité d’autofinancement (CAF) nette115 de la commune, soit 3,9 M€ en 2024 (22 %
+des produits de gestion)116, s’est appréciée de 0,6 M€ (+19 %) au cours de la période sous revue.
+       En moyenne par habitant, la CAF nette de la commune, soit 222 € en 2024, est supérieure
+à la moyenne de la strate nationale (123 €).
+        Au total, la chambre relève un niveau élevé, en proportion des produits de
+fonctionnement de la commune, de l’EBF, de la CAF brute et de la CAF nette. Les indicateurs
+d’autofinancement de Château-Gontier-sur-Mayenne s’apprécient et se situent, au cours de la
+période sous revue, au-dessus des références des strates nationale et régionale.
+
+
+ 4.2 Une situation bilancielle solide
+
+ 4.2.1 Un fonds de roulement reconstitué
+
+       Le fonds de roulement net global (FRNG) consolidé de la commune qui s’élevait à
+7,9 M€ en 2021, a fortement augmenté de 3,3 M€ (+42 %) pour s’établir à 11,2 M€ en 2024.
+Cette évolution du FRNG s’explique par une progression des ressources stables de 17,8 M€
+(+12 %), plus forte que celle des emplois immobilisés (14,5 M€, soit 10,4 %).
+
+ 4.2.2 Un besoin en fonds de roulement négatif
+
+        Le besoin en fonds de roulement (BFR) de la commune est, à l’exception de l’année
+2021, négatif sur tous les autres exercices de la période sous revue. Ce constat indique que la
+couverture en trésorerie du décalage entre les décaissements (dettes fournisseurs) et les
+encaissements (créances clients), ne génère aucune tension.
+        Au total, la situation bilantielle de la commune est solide.
+
+
+
+
+          115
+                Il s’agit de la CAF brute dont est soustraite l’annuité en capital de la dette.
+          116
+                Strate nationale : 8,35 % ; strate régionale : 14 %.
+
+
+
+
+                                                             39
+                                                                  COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+ 4.2.3 Un niveau de trésorerie particulièrement élevé au regard des besoins de la
+       commune
+
+   Graphique n° 18 : Évolution de la trésorerie, en euros et en nombre de jours de charges courantes
+                                              (2021-2024)
+
+  15 000 000                                                                                                                             400,0
+                                                                                                                   374,3
+                                                                                      328,5
+                                                                                                                                         300,0
+  10 000 000               256,9                          257,3
+                                                                                                                                         200,0
+                                                                                                              12 983 501
+   5 000 000                                                                       11 229 264
+                         8 048 618                     8 385 993                                                                         100,0
+
+          0                                                                                                                              0,0
+                           2021                           2022                        2023                         2024
+
+                                      =Trésorerie nette                 en nombre de jours de charges courantes
+
+ Source : CRC, selon données des comptes administratifs et comptes financiers uniques
+
+
+        Le niveau de la trésorerie de la commune s’apprécie très fortement de 8 M€ à 12,9 M€
+au cours de la période sous revue (cf. graphique supra), soit une progression de 4,9 M€ (+61 %).
+La trésorerie représente l'équivalent de 257 jours de charges courantes en 2021 et 374 jours en
+2024, soit pour cet exercice une référence très supérieure à la moyenne nationale (111 jours) et à
+la moyenne régionale (140 jours). Ce ratio montre une situation qui excède très largement la
+référence usuelle d’un besoin de couverture de 90 jours de charges courantes.
+        À la clôture provisoire de l’exercice 2025, la trésorerie s’établissait à 8,4 M€ et
+représentait l’équivalent de 244 jours de charges en fin de période (soit 8,1 mois). Bien qu’en
+diminution par rapport à 2024, le niveau de couverture excède encore largement le besoin.
+
+
+ 4.3 Une augmentation de l’encours de prêts bancaires, mais une capacité de
+     désendettement favorable
+
+               Graphique n° 19 : Évolution encours et intérêts de la dette en euros (2021-2024)
+
+    10 000 000                                                                                            9 243 342
+                                                      8 466 659
+     8 000 000            7 422 572                                             7 273 236
+
+     6 000 000
+     4 000 000
+                                          1 203 234                 1 140 403                1 186 739                  1 028 730
+     2 000 000                     132 837                    122 811                  136 895                    117 721
+
+               0
+                              2021                            2022                           2023                          2024
+
+               Encours de la dette consolidée         Intérêts des emprunts et dettes consolidés      - Annuité en capital de la dette
+
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+
+
+                                                                      40
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         L’encours global d’emprunts de la commune qui s’élevait à 7,4 M€ en 2021, a
+sensiblement progressé de 1,8 M€ (+25 %) pour s’établir à 9,2 M€ en 2024, en lien avec la
+mobilisation, sur la période, de deux nouveaux emprunts d’un montant cumulé de 5,2 M€.
+L’ensemble est classé au niveau de risque le plus faible (A1 selon la charte Gissler117). Au
+31 décembre 2024, l’annuité de la dette de la commune s’élevait à 66 € par habitant (105 € pour
+la strate nationale), soit un niveau sensiblement inférieur.
+         Pour leur part, les montants des intérêts dont le taux apparent baisse de 1,8 % à 1,3 % et
+l’annuité en capital de la dette, diminuent respectivement de 11 % et de 14,5 %
+(cf. graphique supra)118.
+       À la clôture provisoire de l’exercice 2025, l’encours de dette baisse de 9,2 M€ à 8,1 M€
+(-12 %). Les charges d’intérêt qui s’élèvent à 0,17 M€ (contre 0,13 M€ en 2021), augmentent de
+30 % et le taux d’intérêt apparent s’accroît, passant à 2,1 % (contre 1,8 % en 2021).
+
+            Graphique n° 20 : Évolution du ratio « encours de dette par habitant » (2021-2024)
+   1 000
+                     801                           787                     788                     791
+     800            786                              796                   785                     790
+                                                                                                   532
+     600                                            480
+                     420                                                    415
+     400
+
+     200
+
+       0
+                    2021                             2022                   2023                    2024
+                           Encours de dette par habitant         Strate nationale          Strate régionale
+ Source : CRC selon comptes de gestion et comptes financiers uniques
+
+
+         En 2024, l’encours de dette de la commune, constamment inférieur aux références des
+strates nationale et régionale (cf. graphique supra), s’élevait à 532 € par habitant (791 € pour la
+strate nationale et 790 € pour la strate régionale).
+       La capacité de désendettement de la commune119 s’établissait en 2024, à 1,9 année de
+CAF (1,7 année en 2021), ce qui la situe bien en deçà des références nationale (4,8 années de
+CAF) et régionale (3,6 années de CAF), ainsi que des seuils d’alerte prudentiels (9 à 12 années).
+         À la clôture provisoire de l’exercice 2025, la capacité de désendettement de la commune
+s’établit à 1,5 année de CAF.
+        Au total, bien que l’encours d’emprunts bancaires de la commune augmente
+sensiblement, il demeure inférieur en moyenne par habitant aux strates nationale et régionale. Sa
+capacité de désendettement la situe à un niveau éloigné des seuils d’alerte.
+
+
+
+           117
+              Classification des emprunts suivant la typologie de la circulaire du 25 juin 2010 sur les produits
+ financiers offerts aux collectivités territoriales (NOR : IOCB1015077C) : les emprunts sont classés selon une
+ matrice à double entrée : le chiffre (de 1 à 5) traduit la complexité de l’indice servant au calcul des intérêts de
+ l’emprunt et la lettre (de A à E) exprime le degré de complexité de la formule de calcul des intérêts (les emprunts
+ A1 étant les moins à risque).
+          118
+              Cf. tableau n° 5 en annexe.
+          119
+              Encours de dette/CAF brute consolidée.
+
+
+
+
+                                                            41
+                                                               COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+ 4.4 Des dépenses d’investissement majoritairement autofinancées
+
+                Graphique n° 21 : Évolution des dépenses d’équipement en euros (2021-2025)
+
+                                                                                                               9 115 …
+              10 000 000                                                                     6 462 182
+                                                          5 916 …
+               8 000 000
+                                  4 181 490                                  4 309 161
+               6 000 000
+               4 000 000
+               2 000 000
+                       0
+                                   2021              2022                  2023              2024          2025
+
+ Source : CRC, selon comptes administratifs et comptes financiers uniques
+
+
+        Les dépenses d’investissement de la commune connaissent une forte augmentation en fin
+de période, passant de 4,2 M€ en 2021, à 6,5 M€ en 2024, puis à 9,1 M€, en 2025.
+
+  Graphique n° 22 : Évolution du ratio « dépenses d’équipement en euros par habitant » (2021-2025)
+
+                                                                                                         530
+                600                                                        360 381       372 381 379
+                                 291 322       336 324 355
+                400        238                                       246
+                200
+                   0
+                              2021                2022                 2023                2024           2025
+
+                                               Commune         Strate nationale      Strate régionale
+
+ Source : CRC, selon données des comptes administratifs et comptes financiers uniques
+
+
+         Les dépenses d’équipement de la commune s’élevaient à 372 € par habitant en 2024
+(381 € pour la strate nationale et 379 € pour la strate régionale). À l’exception des années 2021
+et 2023, le ratio communal est proche du ratio national, mais cependant inférieur à celui de la
+strate régionale (cf. graphique supra).
+
+             Graphique n° 23 : Principaux investissements réalisés en euros, période 2021-2025
+
+        189 - Voirie - Eclairage public                                                                                  11 671 335
+
+   203 - Ecoles et restaurants scolaires                               4 856 546
+
+            880 - Equipements sportifs                              4 357 363
+
+                   097 - Hôtel de Ville        2 099 092
+
+  111 - Matériels techniques - mobilier       1 868 828
+
+          630 - Bâtiments communaux        1 103 213
+
+               188 - Affaires foncières    972 574
+
+                         212 - Réseaux     598 928
+
+
+ Source : CRC à partir des CA, CFU et données informatives de la commune
+
+
+
+
+                                                                       42
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          Les dépenses d’équipement les plus significatives de la période (cf. graphique supra) ont
+concerné la voirie et l’éclairage public pour 11,7 M€, soit 40 % du total (avec notamment
+l’entretien annuel de la voierie, la requalification des entrées de ville, les liaisons douces) ;
+l’entretien des cinq groupes scolaires et la restructuration de l’école Jacques Prévert pour 4,9 M€,
+soit 17 % du total ; les équipements sportifs et la construction d’un gymnase à Saint-Fort pour
+4,4 M€, soit 15 % du total ; la rénovation de l’hôtel de ville et de pays pour 2,1 M€, soit 7 % du
+total ; l’acquisition de matériels technique et de mobilier pour 1,9 M€ ; les bâtiments communaux
+(dont la rénovation de la salle Choiseau-Pont Perdreau à Azé), pour 1,1 M€, soit 4 % du total.
+        En cumul sur la période 2021 à 2025, le montant des dépenses d’équipement (hors
+subventions d’investissement versées par la commune, soit 2,26 M€) et du financement propre
+de la commune s’élèvent respectivement à 30 M€ et à 29,4 M€120. Le taux d’autofinancement
+des investissements de la commune varie au plus bas de 76 % en 2025, à un maximum de 127 %
+en 2023 et s’établit sur la période 2021-2025, à 98 % en moyenne.
+        Les ressources constituant le financement propre consolidé de la commune sont
+composées à hauteur de 61 % de la CAF nette cumulée (17,9 M€) et pour 40 % d’autres recettes
+d’investissement (hors emprunt) pour 11,5 M€, dont 4,4 M€ de FCTVA, 3,3 M€ de subventions
+reçues, 2,1 M€ de fonds affectés à l’équipement, de 0,9 M€ de produits de cessions et de 0,8 M€
+de taxe d’aménagement.
+         Pour sa part, le recours à l’emprunt représente, en cumul sur la période 2021-2025, un
+montant de 5,2 M€. En regard de ses besoins de financement cumulés, soit 3 M€, la commune
+aurait dû éviter de mobiliser, fin 2022, un emprunt de 2,2 M€. En effet, la charge d’intérêts
+afférente pour ce motif constituera, à l’échéance du prêt en septembre 2032, un surcoût global de
+127 905 €, dont 70 618 €121 ont déjà acquittés par la commune. Selon les estimations de la
+chambre, le montant susmentionné des intérêts payés représente 10,4 % du montant total des
+intérêts totaux réglés au titre de l’encours global de dette au cours la période sous revue
+(681 381 €), ce qui est significatif. Dans sa réponse aux observations provisoires, l’ordonnateur
+invoque une politique d’investissement pluriannuelle, justifiant le recours aux prêts bancaires, à
+périodicité récurrente. La chambre ne partage pas cette approche et maintient son analyse sur les
+conséquences d’une mobilisation mécaniquement anticipée de l’emprunt, telles que décrites
+supra.
+        Au total, la commune a très majoritairement autofinancé ses investissements. Au regard
+de ses ressources propres disponibles, elle a recouru inutilement à l’emprunt en 2022. Si cette
+opération a contribué à la reconstitution de son fonds de roulement, elle a surtout généré des frais
+financiers évitables et coûteux, ainsi que participé à une accumulation de trésorerie excédant très
+fortement ses besoins.
+
+
+
+
+         120
+              Cf. tableau n° 6 en annexe.
+         121
+              Montant calculé au 31 mars 2026 sur la base d’un emprunt de 2,2 M€, d’une durée de dix ans et
+ souscrit au taux effectif global trimestriel de 0,29 %.
+
+
+
+
+                                                    43
+                                                             COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+ 4.5 Les agrégats financiers de 2025 confirment la tendance antérieure
+
+          Graphique n° 24 : Évolution des produits et des charges de gestion en euros (2021-2025)
+                   15 823 327                16 265 141             16 783 814                17 554 072               18 065 276
+  20 000 000
+
+  10 000 000                                                                                12 543 231                 12 322 305
+                    11 301 980              11 773 329              12 341 067
+            0
+                        2021                   2022                     2023                    2024                     2025
+                                            Produits de gestion                         Charges de gestion
+
+
+ Source : CRC, selon comptes administratifs et comptes financiers uniques
+
+
+        Entre 2024 et 2025, les produits de gestion augmentent de 0,17 M€, soit 3 %, tandis que
+les charges de gestion diminuent de 0,2 M€, soit -1,8 % (cf. graphique supra).
+
+            Graphique n° 25 : Évolution du ratio « excédent brut de fonctionnement/produits de
+                                      fonctionnement » (2021-2025)
+
+  40%
+  30%
+  20%
+  10%
+   0%
+                 2021                      2022                    2023                       2024                      2025
+
+                        Taux d'Excédent brut de fonctionnement                 Strate nationale               Strate régionale
+
+ Source : CRC, selon comptes administratifs et comptes financiers uniques
+
+
+         Le taux d’EBF rapporté aux produits de fonctionnement, constamment supérieur à celui
+des strates nationale et régionale (cf. graphique supra), s’établit à 32 % en 2025 (29 % en 2021).
+
+          Graphique n° 26 : Niveau et évolution des trois épargnes en millions d’euros (2021-2025)
+   8,00                                                                                                                5,74
+                                           4,39                                              4,89                      5,57
+                 4,39                                              4,30                      5,00
+   6,00          4,52                      4,49                    4,44
+                                                                                                                       4,42
+   4,00                                                                                      3,86
+                 3,25                      3,27                    3,12
+   2,00
+
+   0,00
+                 2021                      2022                    2023                      2024                      2025
+                           Excédent brut de fonctionnement             CAF brute             CAF nette ou disponible
+ Source : CRC, selon comptes administratifs et comptes financiers uniques
+
+
+         Le montant des trois épargnes de la commune progresse sur la période
+(cf. graphique supra). En 2025, l’EBF s’établit à 5,7 M€ (4,5 M€ en 2021) ; la CAF brute à
+5,6 M€ (4,4 M€ en 2021) et la CAF nette à 4,4 M€ (3,3 M€ en 2021).
+
+
+
+
+                                                                  44
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Au total, les principaux indicateurs financiers et bilantiels122 de la commune sont bien
+orientés à la clôture provisoire de l’exercice 2025 et confirment ainsi la tendance précédente.
+
+ 4.6 Une projection pluriannuelle intégrant le projet de création d’un réseau
+     de chaleur urbain
+
+        Afin de déterminer la capacité d’autofinancement dégagée par le cycle de
+fonctionnement et définir une trajectoire budgétaire, la commune a élaboré un plan pluriannuel
+de fonctionnement (PPF) pour la période du mandat 2020-2026.
+        La chambre observe que la construction des hypothèses de l’exercice 2026 en
+fonctionnement, soit 17,7 M€ de recettes (-3,8 %) et 13,5 M€ de dépenses (+6,7 %), tout comme
+la projection des taux d’EBF (23 %), de CAF brute (22 %) et de CAF nette (12,5 %), semblent
+prudente et réalistes par rapport à l’exercice 2025.
+         Les prévisions initiales du plan pluriannuel d’investissement (PPI) d’un montant de
+50,2 M€, ont été réajustées début 2026, à hauteur de 59,9 M€, afin de prendre en compte la
+création d’un réseau de chaleur urbain (RCU) dont la mise en service est programmée au cours
+de l'année 2027123. En effet, la commune a candidaté124, en 2023, à l’appel à projet national de
+l’ADEME « réseaux de chaleur renouvelables », puis a décidé, en 2024, d’assurer la gestion du
+RCU en régie125. Elle a passé, en 2025, un marché global de performance, (article L. 2171-3 du
+code de la commande publique) ayant pour objet la conception des ouvrages, la réalisation des
+travaux et l'exploitation du service pour une durée de dix ans 126. La chambre rappelle que
+l’activité de création et d’exploitation d’un réseau de chaleur urbain constitue par nature, y
+compris en régie directe, un service public industriel et commercial (SPIC). Elle demande en
+conséquence à l’ordonnateur d’ouvrir un budget annexe pour en retracer les opérations.
+
+
+  Recommandation n° 5. : Ouvrir pour l’exercice 2027, un budget annexe pour la tenue
+  des opérations du réseau de chaleur urbain constitutif d’un service public industriel et
+  commercial de la commune.
+
+         Le PPI de la commune prévoit le financement de 23 M€ d’investissements sur le seul
+exercice 2026. La chambre considère que la réalisation de cette projection suppose une
+augmentation sensible du rythme d’engagement et de réalisation des dépenses, soit 12,3 M€ pour
+le projet du RCU et 10,7 M€ pour les autres opérations d’équipement. Cet objectif qui équivaut
+à réaliser 62 % du montant total cumulé des investissements de la période 2020-2025 (soit 37 M€
+en cumul) sur un seul exercice annuel, apparaît difficilement atteignable, d’autant plus qu’à la
+date du 29 avril 2026, le montant effectif des dépenses d’investissement ne s’élève qu’à 3,6 M€.
+
+
+
+          122
+             Cf. tableaux n° 7 et 8 en annexe.
+          123
+             Le projet consiste à créer une chaufferie biomasse au bois, ainsi qu’un réseau de 7,5 km qui distribuera
+ 21 099 MWh utiles de chaleur. L’énergie produite alimentera sur le secteur « rive gauche » de la Mayenne, le
+ centre hospitalier du Haut-Anjou, des immeubles d’habitation, trois lycées, un collège, plusieurs bâtiments
+ communaux et intercommunaux et trois entreprises industrielles, pour un total surface chauffée de 168 156 m².
+         124
+             Délibération n° CM-082-2023 du 19 septembre 2023.
+         125
+             Délibération n° CM-010-2024 du 27 février 2024.
+         126
+             Délibérations n° DELCM2025-081 et n° DELCM2025-082 du 16 décembre 2025.
+
+
+
+
+                                                         45
+                                                   COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+        Le PPI indique un financement des opérations d’investissement de l’exercice 2026 au
+moyen de 54 % de ressources propres (au total 12,4 M€), complétées par la mobilisation d’un
+emprunt de 10,6 M€ affecté au financement de la construction du RCU, dont la mobilisation
+portera l’encours global de dette de la commune à 18,7 M€127. L’annuité passera de 1,1 M€ à
+1,6 M€ et les charges financières représenteront 0,37 M€, soit 0,17 M€ liés la dette ancienne et
+0,19 M€ à l’emprunt nouveau.
+        La projection montre qu’après la réalisation de ce nouvel emprunt, la capacité de
+désendettement de la commune s’établira, fin 2026, à 4,4 années de CAF, ce qui la maintiendra
+éloignée des seuils d’alerte.
+        Elle met également en évidence une diminution des capacités d’épargne de la commune
+en 2026, notamment de la CAF nette, dont le montant estimé à 2,2 M€ représentera toutefois
+encore 58 % du montant moyen de la période 2021-2024 (3,8 M€).
+        Au total, les projections d’investissement de la commune apparaissent soutenables au
+plan financier.
+
+
+ ______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+         La situation financière de Château-Gontier-sur-Mayenne, est confortable tout au long
+ de la période sous revue.
+         Ses produits de gestion ont augmenté, entre 2021 et 2024, de 1,7 M€, soit 11 %,
+ principalement sous l’effet de la progression du montant des recettes fiscales de 1 M€ et des
+ recettes institutionnelles de 0,5 M€. Ses charges de gestion ont également augmenté dans la
+ même proportion de 11 %, soit de 1,2 M€. Cette hausse est principalement liée à l’évolution du
+ montant des charges de personnel de 0,9 M€. Pour sa part, le ratio de rigidité des charges
+ structurelles de la commune reste contenu et s’établit, en 2024, à 44,3 %, soit un niveau plus
+ favorable que celui des strates régionale (48 %) et nationale (54 %).
+        Le niveau des indicateurs d’épargne (EBF et CAF brute) est significatif sur toute la
+ période sous revue, tout comme le montant, après remboursement de l’annuité d’emprunt, de
+ sa CAF nette.
+         Au cours de la période sous revue, la commune a très majoritairement financé ses
+ investissements au moyen de ses ressources propres disponibles. Au regard de leur montant,
+ elle a inutilement mobilisé, en 2022, un emprunt de 2,2 M€, qui a certes participé à la
+ reconstitution de son fonds de roulement, mais a engendré des frais financiers évitables et
+ coûteux. Il a aussi contribué à l’accumulation d’un niveau de trésorerie excédant très fortement
+ ses besoins.
+        L’encours d’emprunts bancaires de la commune augmente fortement, avec la
+ souscription d’un nouveau prêt de 10 M€ et passe de 8,1 M€ en 2025 à 18,7 M€, en 2026. Sa
+ capacité de désendettement se maintient toutefois à un niveau éloigné des seuils d’alerte
+ (au maximum 4,4 années de CAF en 2026).
+
+
+
+
+        127
+              L’encours d’emprunts s’établira à 17 M€, fin 2026, après remboursement de l’annuité de l’exercice.
+
+
+
+
+                                                        46
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Si les projections financières de la commune paraissent réalistes en fonctionnement, les
+ prévisions de dépenses d’investissement sur l’exercice 2026 lui imposent de conjuguer la
+ réalisation des opérations d’équipement déjà programmées, avec le projet de création d’un
+ réseau de chaleur urbain (RCU), d’un coût global de 20 M€, dont 10 M€ à sa charge.
+        La chambre demande à l’ordonnateur de procéder à l’ouverture d’un budget annexe
+ pour la tenue des opérations du RCU qui constitue un service public industriel et commercial
+ (SPIC), ainsi qu’à créer et réunir les instances de gouvernance ad’hoc.
+
+
+
+
+ 5 UNE RESTAURATION SCOLAIRE ADAPTÉE AUX ENJEUX
+   DE QUALITÉ
+
+ 5.1 Un service de restauration scolaire organisé en régie directe
+
+ 5.1.1 Un territoire communal doté de cuisines centrales et d’une équipe dédiée
+
+        Le service de restauration scolaire couvre les cinq écoles publiques du territoire
+communal qui comptent 865 élèves en 2025. La commune assure en régie directe l'intégralité de
+la chaîne de production et de distribution des repas, de l'approvisionnement jusqu'au service des
+repas aux enfants.
+         Le dispositif s'appuie sur une cuisine centrale, deux cuisines de production, situées
+chacune au sein d'un groupe scolaire et qui assurent à la fois la production des repas pour
+l'établissement d'implantation128, ainsi que l’approvisionnement en liaison chaude129 de deux
+offices de remise en température (cuisines satellites) et de la crèche130 Selon ses informations, la
+capacité de production de la commune s’élève à 750 repas en moyenne par jour, en période
+scolaire.
+         Les cuisines centrales ont produit au total, en 2023, 134 672 repas, soit 99 726 pour les
+élèves des écoles, 6 942 pour les adultes des écoles, 19 946 pour les mercredis et les accueils de
+loisirs et 7 741 pour la crèche. En 2024, 132 982 repas (dont 96 838 pour les élèves des écoles).
+En 2025, 125 869 repas, dont 95 288 pour les élèves des écoles131.
+       L’équipe de restauration scolaire est constituée de 19 agents, équivalents à 15,5 ETP en
+2025 (21 agents, équivalents à 17,7 ETP en 2022).
+
+
+
+
+         128
+             Écoles Jean Guéhenno, Jean de la Fontaine et Chant d’oiseau.
+         129
+             Les cuisines satellites sont équipées pour la remise en température et le service des repas, mais ne
+ disposent pas de capacité de production autonome.
+         130
+             Écoles du Bout du Monde et Jacques Prévert.
+         131
+             Sources : rapport d’activité 2024 et site internet de la commune (Tous les services pour la famille /
+ Menus – Restauration scolaire).
+
+
+
+
+                                                        47
+                                                   COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+ 5.1.2 Les règles d’hygiène et de sécurité font l’objet de contrôles
+
+        En matière de sécurité, les comptes-rendus d’intervention produits par la commune
+attestent de la réalisation ponctuelle d’opérations de contrôle et d’entretien des appareils et des
+équipements de cuisson, de réfrigération, de lavage, de stockage des cinq cuisines de la
+commune. Les installations électriques, gaz et incendie font l’objet de vérifications ponctuelles.
+        Par ailleurs, la commune a fait l’objet de deux inspections sanitaires réalisées par les
+services de la direction départementale de l’emploi, du travail, des solidarités et de la protection
+des populations (DDETSPP) de la Mayenne, en 2023 et 2024. Il ressort de ces contrôles que le
+niveau d’hygiène des cuisines contrôlées est qualifié de « satisfaisant ».
+
+
+ 5.2 La fréquentation moyenne progresse malgré la baisse du nombre
+     d’élèves
+
+    Graphique n° 27 : Nombre de repas servis aux élèves dans les restaurants scolaires (2021-2024)
+
+  250 000                                                             99 726
+                  94 474                   96 922                                      96 838
+  200 000
+  150 000                                  65 722                     72 382           70 036
+                  63 939
+  100 000
+                   30 535                  31 200                     27 344           26 802
+   50 000
+       0
+                   2021                     2022                      2023             2024
+
+                                     Maternelles       Elémentaires            Total
+
+ Source : CRC d’après les données de la commune
+
+
+        Le nombre global de repas servis aux élèves de maternelle et de primaire, entre 2021
+(94 474) et 2024 (96 838) augmente de 2 364 unités, soit 2,5 %. Cette évolution recouvre, d’une
+part, une diminution de 12,2 % du nombre de repas servis aux élèves des classes maternelles, de
+30 535 à 26 802 et, d’autre part, une hausse de 9,5 % du nombre de repas servis aux élèves des
+classes élémentaires, de 63 939 à 70 036 (cf. graphique supra).
+        Toutefois, il est observé depuis 2024, une tendance à la baisse du nombre de repas
+produits, confirmée sur l’exercice 2025 (95 288 repas), en grande partie liée à l’évolution
+structurelle de la démographie des effectifs scolaires (1 031 élèves en 2021 à 865 en 2025).
+
+
+
+
+                                                      48
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Graphique n° 28 : Évolution du nombre de repas produits et du taux de fréquentation de la
+                                        restauration scolaire
+
+   120 000                                                                                                  79%               80%
+                                                              99 726                 77%
+                       94 474            96 922                                      96 838                   95 288
+   100 000                                                                                                                    75%
+                                                        73%
+    80 000                         70%
+                                                                                                                              70%
+    60 000
+                  66%
+                                                                                                                              65%
+    40 000
+
+    20 000                                                                                                                    60%
+               1 031               990                  982                    910                      865
+        0                                                                                                                     55%
+                    2021             2022                  2023                   2024                     2025
+             Effectifs scolaires     Nombre annuel de repas            Part des élèves fréquentant la restauration scolaire
+
+ Source : CRC d’après les données de la commune
+
+
+        La baisse amorcée, en 2024, du nombre total de repas servis aux élèves des écoles
+publiques du primaire de la commune s’explique par une diminution des effectifs, mais
+s’accompagne toutefois d’un taux moyen de fréquentation qui s’apprécie sensiblement sur la
+période, passant de 66 % à 79 % (cf. graphique supra).
+        Selon des projections externes, la commune perdrait, entre les rentrées scolaires 2025-
+2026 et 2028-2029, une soixantaine d’élèves, soit une baisse de 12 % des effectifs. Face à ce
+constat, l’ordonnateur indique avoir conduit une réflexion sur la confection, par les cuisines de
+la commune, de repas destinés au portage à domicile qui a conclu, à ce stade, à une impossibilité
+logistique.
+
+
+ 5.3 Une augmentation des coûts, dont le suivi est détaillé
+
+ 5.3.1 Une hausse des coûts constitués principalement des charges de personnel
+
+        L’identification des coûts de la restauration scolaire est bien assurée grâce à la tenue
+d’une comptabilité analytique détaillée qui les distingue pour les élèves des classes maternelles
+et élémentaires. Les coûts globaux incluent l’ensemble des charges se rapportant à l’activité, y
+compris l’amortissement des équipements. Ils s’établissaient à 823 139 € en 2021 et à 896 909 €
+en 2024, soit une hausse, sur la période, de 73 770 € (+9 %).
+        Le coût moyen unitaire d’un repas qui s’élevait à 8,71 € (dont 6,19 € de charges de
+personnel et 1,72 € d’aliments) en 2021, a augmenté de 6,3 % pour s’établir à 9,26 €, en 2024
+(dont 6,64 € de charges de personnel et 1,86 € d’aliments). Ces deux principaux postes,
+constitutifs de 90 % du coût de revient moyen d’un repas, ont respectivement augmenté de 7,2 %
+et 7,8 % sur la période.
+
+
+
+
+                                                        49
+                                               COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+     Graphique n° 29 : Coût de revient détaillé des repas pour les élèves de maternelle (2021-2024)
+
+       15,00 €                                                   12,46 €
+                                                                                        11,96 €
+                             10,02 €      10,64 €
+                                                                 0,20 €                   0,17 €
+       10,00 €                0,15 €        0,19 €
+                                                                  8,54 €                  6,81 €
+                              5,21 €        6,61 €
+        5,00 €
+                              4,29 €        3,64 €                3,60 €                  4,67 €
+        0,00 €                0,38 €        0,19 €                0,12 €                   0,31 €
+                              2 021         2 022                 2 023                    2 024
+             Administration                 Production repas                Livraison, service, encadrement
+             Entretien technique            Coût d'un repas
+ CRC, selon données de la commune
+
+        Graphique n° 30 : Coût de revient détaillé des repas pour les élèves de niveau élémentaire
+                                              (2021-2024)
+   10,00 €                8,09 €          8,02 €                                            8,23 €
+                                                                 7,40 €
+                          0,15 €          0,19 €                                           0,17 €
+                                                                 0,20 €
+                          3,28 €                                                           3,08 €
+    5,00 €                                3,99 €                 3,49 €
+                          4,29 €                                                           4,67 €
+                                          3,64 €                 3,60 €
+    0,00 €                0,38 €          0,19 €                 0,12 €                    0,31 €
+                          2 021           2 022                  2 023                     2 024
+                 Administration              Production repas                 Livraison, service, encadrement
+                 Entretien technique         Coût d'un repas
+
+ CRC, selon données de la commune
+
+
+        En détail, le coût moyen pour les repas des élèves des classes de maternelle s’établissait
+à 11,96 € en 2024, contre 10,02 € en 2021, soit une hausse de 19,4 %, représentant 1,94 €, dont
+notamment 1,60 €, lié à l’augmentation des charges du personnel affecté au service et à
+l’encadrement et 0,14 € tenant aux prix d’achat des denrées alimentaires.
+        Pour les élèves des classes élémentaires, le coût moyen du repas était de 8,23 € en 2024,
+contre 8,09 € en 2021, soit une hausse de 1,7 % (cf. graphiques supra).
+        En 2024, le coût moyen d’un repas scolaire pour les élèves de maternelle était
+majoritairement constitué des charges afférentes au service et à l’encadrement (6,81 €, soit 57 %)
+et des charges liées à la production (4,67 €, dont 1,86 € de denrées alimentaires, soit 39 %). Le
+coût moyen d’un repas scolaire pour les élèves des classes élémentaires est, pour sa part,
+majoritairement constitué des charges liées à la production (4,67 €, dont 1,86 € de denrées
+alimentaires, soit 57 %) et des charges afférentes au service et à l’encadrement (3,08 €, soit
+37 %).
+        L’écart de coût de revient s’explique par un besoin plus conséquent de moyens humains
+pour le service et l’encadrement des repas des élèves de maternelle.
+
+
+
+
+                                                     50
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ 5.3.2 Une répartition stable des coûts entre usagers et contribuables, un effort
+       financier de la commune plus marqué pour les élèves de maternelle
+
+        À sa création, la commune nouvelle a décidé d’uniformiser ses tarifs ainsi que les
+tranches de quotient familial. Elle a ensuite appliqué une stabilité des tarifs jusqu’en 2023, puis
+a procédé à des revalorisations en 2024 et 2025 (hausse homogène globale de l’ordre de 7 % pour
+les élèves résidents de la commune). La tarification sociale de la commune comporte huit
+tranches progressives étalonnées de moins de 450 € de revenus mensuels (7 % des familles),
+jusqu’à plus de 1 500 € (50 % des familles). En 2025, la grille tarifaire s’échelonne, de 2,53 € à
+4,72 €.
+
+
+    Graphique n° 31 : Répartition entre usagers et contribuables pour le financement du coût de la
+                         restauration scolaire (élémentaires et maternelles)
+
+                                                                                        Coût de
+   10,00                                                                                revient moyen
+               8,72               8,87             8,79              9,27
+                                                                                        par repas
+    8,00
+                                                                                        Encaissement
+    6,00                                                                                moyen par
+                                                   4,79              4,94
+               4,66               4,55                                                  repas (part
+    4,00                          4,32                               4,33               usagers)
+               4,06                                4,00
+                                                                                        Reste à charge
+    2,00                                                                                de la
+                                                                                        commune
+    0,00                                                                                (part
+               2021               2022             2023              2024               contribuables)
+ Source : CRC, selon données de la commune
+
+
+        En 2024, la répartition du coût moyen total d’un repas scolaire de 9,27 € (maternelle et
+élémentaire) s’élevait à 47 %, soit 4,33 € à la charge de l’usager et 53 % à la charge du
+contribuable, soit 4,94 € (cf. graphique supra).
+
+    Graphique n° 32 : Répartition entre usagers et contribuables pour le financement du coût de la
+                                  restauration scolaire (maternelle)
+                                                                                        Coût de
+   14,00                                                                                revient moyen
+                                                   12,46             11,96
+   12,00                          10,64                                                 par repas
+                10,02
+   10,00
+                                                   7,80                                 Encaissement
+    8,00                                                              6,99              moyen par
+                6,04              6,41
+    6,00                                                                                repas (part
+    4,00                                                                                usagers)
+                                                   4,66              4,97
+                3,98              4,23                                                  Reste à
+    2,00
+                                                                                        charge de la
+    0,00                                                                                commune
+               2021               2022             2023              2024               (part
+                                                                                        contribuables)
+ Source : CRC, selon données de la commune
+
+
+
+
+                                                 51
+                                                        COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+    Graphique n° 33 : Répartition entre usagers et contribuables pour le financement du coût de la
+                                 restauration scolaire (élémentaire)
+
+   9,00                                                                                  8,23               Coût de revient
+                  8,09               8,02
+   8,00                                                         7,41                                        moyen par repas
+   7,00
+   6,00
+   5,00                             4,36                                                4,08                Encaissement
+                 4,09                                           3,76
+   4,00                                                                                                     moyen par repas
+   3,00          4,00                                                                   4,15                (part usagers)
+                                    3,66                        3,65
+   2,00
+   1,00
+                                                                                                            Reste à charge de la
+   0,00
+                                                                                                            commune (part
+                 2021               2022                        2023                    2024                contribuables)
+
+ Source : CRC, selon données de la commune
+
+
+        En détail, la répartition s’établit, d’une part pour les repas des élèves de maternelle, à
+42 % à la charge des usagers, soit 4,97 € et 58 % à la charge des contribuables, soit 6,99 € et,
+d’autre part, pour les repas des élèves de niveau élémentaire à 49 % à la charge des usagers, soit
+4,08 € et 51 % à la charge des contribuables, soit 4,15 € (cf. graphiques supra).
+        Au total, la chambre constate un suivi précis et détaillé du coût de revient des repas
+scolaires, dont l’augmentation provient pour l’essentiel de la hausse des charges de personnel.
+La commune consent un effort financier plus important à travers la participation des
+contribuables au coût de repas des élèves de maternelle.
+
+ 5.4 Une restauration scolaire en prise avec les enjeux de la transition
+     alimentaire
+
+ 5.4.1 Des résultats favorables pour la part des achats de produits bio, durables et de
+       qualité et une information des convives effective
+
+        La commune applique pour tous ses restaurants scolaires, les dispositions relatives aux
+obligations déclaratives des données d'achat sur la plateforme numérique « Ma Cantine ».
+
+           Graphique n° 34 : Résultats obtenus pour les objectifs de la loi Egalim (2022-2025)
+
+  80%
+                                                  62%                              58%                          62%
+  60%                     56%                                          50%
+           50%                       50%                                                            50%
+                                                  36%                              29% 29%                      34%
+  40%                   29% 27%                         26%                                                           28%
+                 20%                        20%                              20%                          20%
+  20%
+   0%
+                   2022                      2023                             2024                         2025
+                                   Objectif produits durables et de qualité, dont bio
+                                   Dont objectif produits bio
+                                   Réalisations produits durables et de qualité (hors bio)
+                                   Réalisations produits bio seuls
+                                   Réalisations totales produits durables et de qualité, dont bio
+
+ Source : CRC, site ma-cantine.agriculture.gouv.fr
+
+
+
+
+                                                              52
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Les objectifs de l’article 24 de la loi Egalim132, codifiés sous les articles L. 230- 5- 1 à
+L. 230-5-7 du code rural et de la pêche maritime (au moins 50 % de produits de qualité et
+durables, dont au moins 20 % de produits biologiques), sont atteints par la commune
+(cf. graphique supra).
+        Pour l'année 2025, les données télédéclarées sur le site « ma cantine », indiquent une
+valeur totale des achats alimentaires de 235 014 € (HT) et une valeur des achats alimentaires en
+bio de 65 626 € (HT), soit un taux de 28 % (26 % en 2024 pour les communes de 10 000 à
+100 000 habitants).
+        La part cumulée de produits bio avec les produits durables et de qualité de la commune
+s’élevait à 62 % (49 % en 2024, pour les communes de 10 000 à 100 000 habitants), ce qui la
+positionne favorablement en regard des résultats nationaux (43 % des communes de 10 000 à
+100 000 habitants atteignent ou dépassent 50 %)133.
+        La loi « climat et résilience »134 est venue renforcer certains objectifs déjà présents dans
+la loi Egalim. À compter du 1er janvier 2024, la proportion d’achats de la famille de denrées
+viandes et poissons doit être composée au moins de 60°% de produits de qualité et durables.
+Selon les informations saisies sur le site « ma cantine » pour l’année 2025, ces deux
+sous-objectifs sont atteints par la commune qui se procure 74 % de viande et volaille (100 %
+origine France) et 89 % de poissons répertoriés comme durables et de qualité.
+        La loi a introduit une obligation de transparence vis-à-vis des convives et de leurs
+familles (article L. 230-5-1 du CRPM). À cet égard, la commune indique informer les usagers de
+la part des produits durables et de qualité, dont la part de produits biologiques, par voie
+d’affichage dans les restaurants scolaires. La communication électronique de ces informations,
+ainsi que des menus hebdomadaires, est réalisée en parallèle sur le site internet.
+         La commune a actualisé, en 2023, le règlement intérieur de la restauration scolaire.
+Conformément à l’article 256 de la loi « climat et résilience » précitée, elle a mis en ligne un
+outil de réservation des repas accessible depuis son site internet135. Les enfants doivent être
+inscrits au préalable et les réservations s’effectuent en ligne sur le portail famille de la commune.
+Les repas peuvent être réservés entre chaque période de vacances scolaires (par exemple du jour
+de la rentrée en septembre aux vacances d’automne), ou à l’année. Les modifications ou les
+annulations des réservations doivent s’effectuer au plus tard la veille de la prise de repas à 8h.
+Tout repas commandé et non-annulé dans les délais est facturé136.
+         Sur l'ensemble de la période contrôlée, aucun retour négatif n'a été enregistré par le canal
+du formulaire de contact en ligne (famille@chateaugontier.fr), l'adresse électronique orientant
+vers l’espace citoyen (www.ville-chateau-gontier.fr), ou les comptes-rendus des conseils d'école.
+
+
+
+
+          132
+                Loi n° 2018-938 du 30 octobre 2018 pour l'équilibre des relations commerciales dans le secteur
+ agricole et alimentaire et une alimentation saine, durable et accessible à tous.
+           133
+               Informations tirées du bilan annuel 2025 de l’application des objectifs d’approvisionnement fixés à la
+ restauration collective. Rapport du gouvernement au parlement établi conformément à l’article L. 230-5-1 du code
+ rural et de la pêche maritime (CRPM).
+           134
+               Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de
+ la résilience face à ses effets.
+           135
+               https://chateaugontier.portail-familles.app/
+           136
+               Délibération n° CM-053-2023 du 20 juin 2023.
+
+
+
+
+                                                         53
+                                                    COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+ 5.4.2 Un approvisionnement en produits locaux à assortir d’indicateurs
+
+        Selon ses informations, la commune ne rencontre pas de difficultés majeures pour
+l’approvisionnement en produits biologiques et de qualité durable, en raison de l’existence d'un
+réseau de producteurs locaux sur le territoire mayennais couvrant l'ensemble des familles de
+produits nécessaires à la confection des repas (une trentaine d'exploitations et d’entreprises
+agroalimentaires permettent de satisfaire les besoins en circuit court). Les restaurants scolaires
+de la commune recourent notamment à la plateforme de distribution « m@Yon court »137, qui
+offre un accès à une gamme étendue de produits locaux, tant conventionnels que biologiques.
+         La chambre considère qu’il serait pertinent d’assortir la politique d’approvisionnement
+d’une définition de l’achat local et d’un objectif cible qui ne sont précisés ni par la commune, ni
+par le projet alimentaire territorial (PAT) du Sud-Mayenne138.
+
+ 5.4.3 Une stratégie pour l’équilibre alimentaire à compléter
+
+        La loi a défini des obligations portant sur la diversification des sources de protéines, avec
+la mise en place d’un plan pluriannuel de diversification pour les restaurants servant plus de
+200 repas par jour et la proposition obligatoire d’un menu végétarien par semaine en restauration
+scolaire (article L. 230-5-6 du CRPM).
+        La commune a mis en place un menu végétarien hebdomadaire et indique respecter les
+recommandations nutritionnelles du groupement d'étude des marchés de restauration collective
+et de nutrition (GEMRCN) qui définissent les grammages adaptés selon la nature des aliments et
+l'âge des enfants. Elle n’a cependant pas adopté de plan de diversification des sources de
+protéines. En son absence et, compte tenu de son caractère obligatoire aux termes de l’article
+L. 230-5-4 du CRPM, la chambre en demande l’adoption.
+
+
+  Recommandation n° 6. : Élaborer sans délai un plan de diversification des sources de
+  protéines, conformément aux termes de l’article L. 230-5-4 du code rural et de la pêche
+  maritime (CRPM).
+
+         Par ailleurs, la stratégie de la commune pour l’équilibre alimentaire pourrait donner lieu,
+pour l’information des élus et des convives, à un document stratégique ciblant ses actions
+prioritaires et en objectivant son accomplissement. Celles-ci pourraient notamment concerner la
+diminution des quantités de viande au bénéfice de leur meilleure qualité, la place plus grande
+accordée aux légumineuses, aux céréales et aux oléagineux, le développement des plats faits
+« maison » et son corollaire, la réduction des produits ultra-transformés139.
+
+
+
+          137
+              Plateforme logistique et entreprise d'insertion, dont la légumerie 53 est à l’origine.
+          138
+              Le droit en vigueur interdit toute préférence géographique dans les marchés publics, au titre de la
+ non-discrimination entre opérateurs économiques.
+          139
+              Selon l’agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail
+ (Anses), les aliments dits ultra-transformés, se caractérisent par le recours à certains procédés de transformation et
+ par l’ajout d’additifs dits cosmétiques et de substances rarement utilisées lors de la préparation des repas à
+ domicile, comme les isolats de protéines ou les huiles hydrogénées. Ces additifs et autres substances ajoutées
+ servent notamment à modifier la texture, le goût ou faciliter la préparation.
+
+
+
+
+                                                          54
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ 5.4.4 Si la lutte contre le gaspillage alimentaire fait l’objet d’actions, elle appelle une
+       clarification pour la mesure du poids moyen des déchets par élève
+
+        Aux termes de l’article L. 541-15-3 du code de l’environnement, tous les opérateurs de
+la restauration collective doivent engager une démarche de lutte contre le gaspillage
+alimentaire140.
+        La commune n’a pas procédé à un diagnostic préalable formalisé141. Selon ses
+indications, elle a cependant initié plusieurs actions, d’une part, pour contenir les stocks et
+diminuer ainsi les risques de pertes de denrées et, d’autre part, adapter les grammages des repas
+pour limiter les surplus en fin de service. Elle a, en complément, déployé des démarches
+pédagogiques portant sur le tri des déchets et le compostage pour sensibiliser les enfants à la
+protection de l'environnement.
+        Selon ses indications, les pesées réalisées entre 2021 et 2024 ont mis en évidence une
+baisse du poids global de déchets de 10,7 tonnes à 8,6 tonnes, soit une diminution de 20 %. La
+quantité quotidienne de déchets par enfant est passée de 15 grammes en 2022, à 8 grammes en
+2025, soit une réduction de près de 47 % sur la période.
+         Bien qu’en progrès, ces données, très en deçà des références (moyenne ADEME 2024 :
+99 grammes/repas), interrogent sur la pertinence du dispositif de mesure et notamment la prise
+en compte de la totalité des volumes de déchets produits tant par les trois cuisines centrales que
+par les cinq restaurants des écoles.
+
+ 5.4.5 La réduction, le réemploi et le recyclage des emballages en plastique à usage
+       unique sont pris en compte
+
+         Plusieurs dispositions spécifiques issues des lois Egalim, « climat et résilience » et
+AGEC   142
+            concourent à la mise en œuvre de la stratégie nationale pour la réduction, la
+réutilisation, le réemploi et le recyclage des emballages en plastique à usage unique.
+        L’interdiction de l’usage des contenants en plastique pour la cuisson, le réchauffage et le
+service en restauration scolaire est respectée. Les contenants de cuisson, de réchauffage et de
+service en plastique ont été remplacés par des équipements alternatifs durables au sein des
+cuisines et restaurants scolaires. Le service est assuré au moyen d’assiettes réemployables et
+l'ensemble des ustensiles à usage unique (gobelets, assiettes jetables, couverts, pailles et
+contenants en polystyrène) ont été retirés du service. Les bouteilles d'eau en plastique ont été
+remplacées par des fontaines à eau et des carafes.
+
+
+
+
+          140
+               Lois n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte et
+ n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire.
+           141
+               Article L. 541-15-3 du code de l’environnement : « les opérateurs agroalimentaires mettent en place,
+ avant le 1er janvier 2021, une démarche de lutte contre le gaspillage alimentaire ». « Ils engagent une telle
+ démarche à l'issue de la réalisation d'un diagnostic préalable comprenant, outre une estimation des quantités de
+ denrées alimentaires gaspillées et de leur coût, une estimation des approvisionnements en produits issus de
+ l'agriculture biologique ou autres produits mentionnés à l'article L.°230-5-1 du code rural et de la pêche maritime
+ que les économies liées à la réduction de ce gaspillage leur auraient permis de financer ».
+           142
+               Loi n° 2020-105 relative à la lutte contre le gaspillage et à l’économie circulaire du 10 février 2020.
+
+
+
+
+                                                         55
+                                          COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Les cinq restaurants scolaires de la commune sont organisés en régie directe. Il ressort
+que le niveau d’hygiène des deux cuisines centrales contrôlées par les services de la DDETSPP
+de la Mayenne, est qualifié de « satisfaisant ».
+         Nonobstant une baisse du nombre de repas produits et servis dans les restaurants
+scolaires du niveau primaire à compter de 2024 qu’explique l’évolution démographique des
+effectifs des classes maternelles, leur taux de fréquentation s’est apprécié sur la période.
+        La chambre constate un suivi analytique précis du coût de revient des repas, dont
+l’augmentation de 6,3 % entre 2021 et 2024 provient, pour l’essentiel, de la hausse des charges
+de personnel. La commune, qui a mis en place une tarification sociale, est attentive à la
+répartition des coûts entre usagers et contribuables.
+       Les objectifs de la loi Egalim pour la part des achats de produits bio, de qualité et
+durables, sont atteints. Les restaurants scolaires ont intégré les mesures de suppression de
+l’usage du plastique et mènent des actions pour lutter contre le gaspillage alimentaire.
+        La commune a instauré un repas végétarien hebdomadaire, participant ainsi à la
+diversification des sources de protéines, pour laquelle la chambre demande cependant à
+l’ordonnateur d’adopter un plan pluriannuel obligatoire.
+       Pour sa part, l’achat local pourrait être assorti d’une définition (localisation
+kilométrique des fournisseurs) et d’un objectif cible en pourcentage des approvisionnements
+qui à ce jour ne sont déterminés ni par la commune, ni par le projet alimentaire territorial
+(PAT) du Sud-Mayenne.
+
+
+
+
+                                              56
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                         ANNEXE
+
+Situation financière ......................................................................................................... 58
+
+
+
+
+                                                                  57
+                                                                COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+                                                          Situation financière
+
+                        Tableau n° 4 : Formation de l’épargne 2021-2024 (budget principal)
+
+                                                                                                                      Variation
+ En €                                                             2021         2022         2023         2024
+                                                                                                                      2021/2024 en %
+
+ Ressources fiscales propres (nettes des restitutions)            7 927 522    8 142 833    8 659 285    9 007 569    13,6%
+
+ + Fiscalité reversée                                             650 226      673 378      633 568      584 970      -10,0%
+
+ = Fiscalité totale (nette)                                       8 577 748    8 816 211    9 292 853    9 592 539    11,8%
+
+
+ + Ressources d'exploitation                                      1 874 551    1 981 410    1 999 740    2 059 735    9,9%
+
+
+ + Ressources institutionnelles (dotations et participations)     5 368 460    5 467 519    5 491 221    5 901 798    9,9%
+
+
+ + Production immobilisée, travaux en régie                       2 568        0            0            0            -100,0%
+
+ = Produits de gestion (A)                                        15 823 327   16 265 141   16 783 814   17 554 072   10,9%
+
+ Charges à caractère général                                      3 335 223    3 625 501    3 630 072    3 598 380    7,9%
+
+ + Charges de personnel                                           6 773 844    6 943 185    7 449 303    7 660 279    13,1%
+
+
+ + Subventions de fonctionnement                                  873 490      880 952      930 686      943 752      8,0%
+
+
+ + Autres charges de gestion                                      319 423      323 691      331 006      340 820      6,7%
+
+
+ = Charges de gestion (B)                                         11 301 980   11 773 329   12 341 067   12 543 231   11,0%
+
+ Excédent brut de fonctionnement (A-B)                            4 521 348    4 491 811    4 442 747    5 010 841    10,8%
+
+ En % des produits de gestion                                     28,6%        27,6%        26,5%        28,5%
+
+ +/- Résultat financier                                           -131 992     -122 674     -136 895     -117 721
+
+ +/- Titres et mandats annulés sur exercices antérieurs           3 108        16 279       -2 375       -3 764
+
+ = CAF brute                                                      4 392 463    4 385 417    4 303 477    4 889 356    11,3%
+
+ En % des produits de gestion                                     27,8%        27,0%        25,6%        27,9%
+
+ - Annuité en capital de la dette                                 1 147 029    1 111 692    1 186 739    1 028 730    -10,3%
+
+ = CAF nette ou disponible (C)                                    3 245 435    3 273 725    3 116 737    3 860 626    19%
+
+ En % des produits de gestion                                     20,5%        20,1%        18,6%        22%
+
+Source : CRC à partir des comptes de gestion et des comptes financiers uniques
+
+
+
+
+                                                                   58
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Tableau n° 5 : Évolution de l’endettement consolidé de la commune 2021-2024
+
+                                                                                                                              Variation
+  En €                                                2021             2022               2023               2024
+                                                                                                                              2021/2024 en %
+
+  Encours de la dette agrégée                         7 902 572        8 946 659          7 753 236          9 723 342        23,0%
+
+  Dettes réciproques                                  480 000          480 000            480 000            480 000          0,0%
+
+  = Encours de la dette consolidée (tous budgets)     7 422 572        8 466 659          7 273 236          9 243 342
+
+  / CAF brute consolidée tous budgets                 4 455 287        4 286 724          4 411 064          4 772 383        7,1%
+
+  = Capacité de désendettement en années (dette
+                                                      1,7              2,0                1,6                1,9
+  consolidée/CAF brute consolidée)
+
+  Intérêts des emprunts et dettes consolidés          132 837          122 811            136 895            117 721          -11,4%
+
+  / Encours de la dette consolidée                    7 422 572        8 466 659          7 273 236          9 243 342        24,5%
+
+  = Taux apparent de la dette consolidée (tous
+                                                      1,8%             1,5%               1,9%               1,3%
+  budgets)
+
+Source : CRC à partir des comptes de gestion et des comptes financiers uniques
+
+
+           Tableau n° 6 : Financement propre disponible et dépenses d’équipement 2021-2025
+
+   En €                                               2021         2022            2023             2024            2025             Total période
+
+
+  CAF nette ou disponible ©                           3 245 435    3 273 725       3 116 737        3 860 626       4 419 041        17 915 564
+
+
+  Taxe d'aménagement                                  160 212      203 685         228 971          66 041          115 752          774 662
+
+   + Fonds de compensation de la TVA (FCTVA)          596 371      960 691         563 214          798 193         1 468 845        4 387 315
+
+   + Subventions d'investissement reçues hors
+                                                      650 790      483 234         739 691          1 151 535       269 065          3 294 314
+  attributions de compensation
+
+   + Fonds affectés à l'équipement (amendes de
+                                                      286 225      242 287         387 485          535 253         669 520          2 120 769
+  police en particulier)
+
+   + Produits de cession                              62 500       232 000         419 883          216 752         10 900           942 035
+
+
+  = Recettes d'inv. hors emprunt (D)                  1 756 099    2 121 896       2 339 243        2 767 775       2 534 082        11 519 095
+
+
+  = Financement propre disponible (C+D)               5 001 533    5 395 621       5 455 981        6 628 401       6 953 123        29 434 659
+
+     Financement propre dispo          /   Dépenses
+                                                      119,6%       91,2%           126,6%           102,6%          76,3%
+  d'équipement (y c. tvx en régie)
+
+   - Dépenses d'équipement (y compris travaux en
+                                                      4 181 490    5 916 002       4 309 161        6 462 182       9 115 582        29 984 417
+  régie )
+
+
+
+
+                                                                  59
+                                                                 COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+   En €                                                   2021         2022        2023      2024        2025             Total période
+
+   - Subventions d'équipement (y compris
+  subventions en nature) hors attributions de             583 208      252 080     494 957   640 368     291 745          2 262 358
+  compensation
+
+
+   - Participations et inv. financiers nets               -207 000     0           0         0           0                -207 000
+
+
+   +/- Variation autres dettes et cautionnements          212 215      6 709       5 885     364         2 729            227 902
+
+  = Besoin (-) ou capacité (+) de financement
+                                                          231 620      -779 171    645 978   -474 513    -2 456 933       -2 833 019
+  propre
+
+
+   - Reprise sur excédents capitalisés                    0            161917,81   0         0           0                161 918
+
+
+  = Besoin (-) ou capacité (+) de financement             231 620      -941 089    645 978   -474 513    -2 456 933       -2 994 936
+
+
+  Nouveaux emprunts de l'année (y compris
+                                                          0            2 200 000   0         3 000 000                    5 200 000
+  pénalités de réaménagement)
+
+  Mobilisation (-) ou reconstitution (+) du fonds de
+                                                          231 620      1 258 911   645 978   2 525 487   -2 456 327       2 205 669
+  roulement net global
+
+Source : CRC à partir des comptes de gestion et des comptes financiers uniques
+
+
+                            Tableau n° 7 : Données agrégées de l’exercice 2025 (provisoires)
+
+  En €                                                                                                       2025
+
+  Ressources fiscales propres (nettes des restitutions)                                                      9 318 827
+   + Fiscalité reversée                                                                                      558 069
+  = Fiscalité totale (nette)                                                                                 9 876 896
+   + Ressources d'exploitation (dont produits exceptionnels réels*)                                          2 111 953
+  Ressources institutionnelles (dotations et participations)                                                 6 076 427
+  = Produits de gestion (A)                                                                                  18 065 276
+  Charges à caractère général                                                                                3 671 740
+   + Charges de personnel                                                                                    7 511 290
+   + Subventions de fonctionnement (dont subventions exceptionnelles*)                                       793 993
+   + Autres charges de gestion (dont charges exceptionnelles réelles*)                                       345 282
+  = Charges de gestion (B)                                                                                   12 322 305
+  Excédent brut de fonctionnement (A-B)                                                                      5 742 970
+     En % des produits de gestion                                                                            31,8%
+   +/- Résultat financier                                                                                    -172 099
+   +/- Titres et mandats annulés sur exercices antérieurs                                                    -2 204
+  = CAF brute                                                                                                5 568 667
+     En % des produits de gestion                                                                            30,8%
+  CAF brute                                                                                                  5 568 667
+   - Annuité en capital de la dette                                                                          1 149 626
+   = CAF nette ou disponible (C)                                                                             4 419 041
+  Taxe d'aménagement                                                                                         115 752
+   + Fonds de compensation de la TVA (FCTVA)                                                                 1 468 845
+   + Subventions d'investissement reçues hors attributions de compensation                                   269 065
+
+
+
+
+                                                                      60
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  En €                                                                                                         2025
+
+  + Fonds affectés à l'équipement (amendes de police en particulier)                                           669 520
+  + Produits de cession                                                                                        10 900
+  = Recettes d'inv. hors emprunt (D)                                                                           2 534 082
+  = Financement propre disponible (C+D)                                                                        6 953 123
+     Financement propre dispo / Dépenses d'équipement (y c. travaux en régie)                                  76,3%
+  - Dépenses d'équipement (y compris travaux en régie)                                                         9 115 582
+  - Subventions d'équipement (y compris subventions en nature) hors attributions de compensation               291 745
+  +/- Variation autres dettes et cautionnements                                                                2 729
+  = Besoin (-) ou capacité (+) de financement propre                                                           -2 456 933
+  - Reprise sur excédents capitalisés                                                                          0
+  = Besoin (-) ou capacité (+) de financement                                                                  -2 456 933
+  = Encours de dette du BP au 31 décembre                                                                      8 089 992
+  Charge d'intérêts et pertes nettes de change                                                                 172 099
+  Taux d'intérêt apparent du budget principal (BP)                                                             2,1%
+  Capacité de désendettement BP en années (dette / CAF brute du BP)                                            1,5
+
+ Source : CRC à partir des comptes de gestion et des comptes financiers uniques
+
+
+                       Tableau n° 8 : Situation bilantielle de l’exercice 2025 (provisoire)
+
+  En €                                                                                   Au 31 décembre 2025
+
+  Fonds de roulement net global                                                          10 060 837
+
+  En nombre de jours de charges courantes                                                293,9
+
+  - Besoin en fonds de roulement global                                                  1 695 494
+
+  =Trésorerie nette                                                                      8 365 343
+
+    En nombre de jours de charges courantes                                              244,4
+
+ Source : CRC à partir des comptes de gestion et des comptes financiers uniques
+
+
+
+
+                                                                 61
+                      COMMUNE DE CHÂTEAU-GONTIER-SUR-MAYENNE
+
+
+
+
+Les publications de la chambre régionale des comptes
+                   Pays de la Loire
+             sont disponibles sur le site :
+          www.ccomptes.fr/crc-pays-de-la-loire
+
+
+
+
+    Chambre régionale des comptes Pays de la Loire
+                 25 rue Paul Bellamy
+                      BP 14119
+               44041 Nantes cédex 01
+
+                    Adresse mél.
+              paysdelaloire@ccomptes.fr
+
+
+
+
+                         62
+

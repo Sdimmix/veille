@@ -409,7 +409,7 @@
   "title": "Commune de Saint-Maurice (Val-de-Marne)",
   "first_seen": "2026-11-28",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/IDR2026-36.pdf",
-  "file": "2026-11-28_ccomptes_commune-de-saint-maurice-val-de-marne.txt",
+  "file": null,
   "chars": 176912
  },
  "/fr/publications/mission-locale-de-bastia-haute-corse": {
@@ -421,28 +421,28 @@
   "title": "Établissement public de coopération culturelle \"Maison des Métallos\" (Ville de Paris)",
   "first_seen": "2026-11-28",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/IDR2026-44.pdf",
-  "file": "2026-11-28_ccomptes_etablissement-public-de-cooperation-culturelle-maison-des-metallos-ville-de-pari.txt",
+  "file": null,
   "chars": 170216
  },
  "/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh": {
   "title": "Les entrepôts de données de santé hospitaliers (EDSH)",
   "first_seen": "2026-11-28",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/20261127-S2026-1156-Entrepots_donnees_hospitalieres.pdf",
-  "file": "2026-11-28_ccomptes_les-entrepots-de-donnees-de-sante-hospitaliers-edsh.txt",
+  "file": null,
   "chars": 419352
  },
  "/fr/publications/communaute-de-communes-de-la-beauce-loiretaine-loiret": {
   "title": "Communauté de communes de la Beauce Loirétaine (Loiret)",
   "first_seen": "2026-11-28",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/CVLR-2026-025---CCBeauce-Loir--taine-ROD2_2026.pdf",
-  "file": "2026-11-28_ccomptes_communaute-de-communes-de-la-beauce-loiretaine-loiret.txt",
+  "file": null,
   "chars": 191128
  },
  "/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer": {
   "title": "Les marchés interministériels de formation des agents de l’État : un usage à recentrer",
   "first_seen": "2026-11-28",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/20261126-S2026-1176-Marches-interministeriels-formation-agents-Etat.pdf",
-  "file": "2026-11-28_ccomptes_les-marches-interministeriels-de-formation-des-agents-de-l-etat-un-usage-a-recen.txt",
+  "file": null,
   "chars": 336620
  },
  "/fr/publications/laction-de-lunion-europeenne-en-nouvelle-caledonie-nouvelle-caledonie": {
@@ -679,5 +679,47 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-29.pdf",
   "file": "2026-12-08_ccomptes_les-ateliers-des-capucins-de-brest-societe-publique-locale-spl-et-association-fo.txt",
   "chars": 346403
+ },
+ "/fr/publications/commune-de-chateau-gontier-sur-mayenne-mayenne": {
+  "title": "Commune de Château-Gontier-sur-Mayenne (Mayenne)",
+  "first_seen": "2026-12-09",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-229%20Cne%20Ch%C3%A2teau-Gontier-sur-Mayenne.pdf",
+  "file": "2026-12-09_ccomptes_commune-de-chateau-gontier-sur-mayenne-mayenne.txt",
+  "chars": 193147
+ },
+ "/fr/publications/la-situation-financiere-de-luniversite-de-lille": {
+  "title": "La situation financière de l’université de Lille",
+  "first_seen": "2026-12-09",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261208-S2026-1308-Situation-financiere-universite-Lille.pdf",
+  "file": "2026-12-09_ccomptes_la-situation-financiere-de-l-universite-de-lille.txt",
+  "chars": 213954
+ },
+ "/fr/publications/region-ile-de-france-6": {
+  "title": "Région Île-de-France",
+  "first_seen": "2026-12-09",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/IDA2026-35.pdf",
+  "file": "2026-12-09_ccomptes_region-ile-de-france.txt",
+  "chars": 9972
+ },
+ "/fr/publications/commune-darrancourt-essonne-2e-avis": {
+  "title": "Commune d'Arrancourt (Essonne) (2e avis)",
+  "first_seen": "2026-12-09",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/IDA2026-31-1.pdf",
+  "file": "2026-12-09_ccomptes_commune-d-arrancourt-essonne-2e-avis.txt",
+  "chars": 8000
+ },
+ "/fr/publications/le-familistere-godin-aisne": {
+  "title": "Le Familistère Godin (Aisne)",
+  "first_seen": "2026-12-09",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/HFR2026-055.pdf",
+  "file": "2026-12-09_ccomptes_le-familistere-godin-aisne.txt",
+  "chars": 193419
+ },
+ "/fr/publications/service-departemental-dincendie-et-de-secours-de-la-dordogne-sdis-24-dordogne": {
+  "title": "Service départemental d'incendie et de secours de la Dordogne - SDIS 24 (Dordogne)",
+  "first_seen": "2026-12-09",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/NAR2026-043.pdf",
+  "file": "2026-12-09_ccomptes_service-departemental-d-incendie-et-de-secours-de-la-dordogne-sdis-24-dordogne.txt",
+  "chars": 368168
  }
 }

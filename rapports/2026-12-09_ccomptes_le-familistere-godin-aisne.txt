@@ -1,0 +1,3279 @@
+TITRE: Le Familistère Godin (Aisne)
+PAGE: https://www.ccomptes.fr/fr/publications/le-familistere-godin-aisne
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/HFR2026-055.pdf
+
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+                        ET SES RÉPONSES
+
+
+
+                             LE FAMILISTÈRE GODIN
+                                       Syndicat mixte du Familistère Godin,
+                                                        Régie du Familistère,
+                          Association de préfiguration du Familistère campus
+                                                                      (Aisne)
+
+                                  Enquête régionale sur les musées en Hauts-de-France
+
+
+                                                                    Exercices 2020 et suivants
+
+
+
+
+Le présent document, qui fait l’objet d’une contradiction avec les destinataires concernés,
+                     a été délibéré par la chambre le 8 juillet 2026.
+
+
+
+
+       14, rue du Marché au Filé - 62012 – Arras cedex  Téléphone : 03 21 50 75 00 www.ccomptes.fr
+                                                       CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                                     TABLE DES MATIÈRES
+
+
+RECOMMANDATIONS ............................................................................................ 4
+INTRODUCTION ....................................................................................................... 6
+1 L’AMÉNAGEMENT DU MUSÉE DU FAMILISTÈRE ........................................ 7
+  1.1 Un musée sur la mémoire d’une « utopie réalisée »........................................... 7
+      1.1.1 Un site historique au cœur de la Thiérache ............................................... 8
+      1.1.2 Une gouvernance du Familistère Godin à conforter ................................. 9
+  1.2 La mise en œuvre réussie du programme « UTOPIA » jusqu’en 2021 ........... 13
+      1.2.1 Le projet de préservation du Familistère ................................................. 13
+      1.2.2 Le programme Utopia porté par le département de l’Aisne et la
+            commune de Guise au travers du syndicat mixte .................................... 13
+  1.3 Un pilotage stratégique en inadéquation avec les projets depuis 2021 ............ 14
+      1.3.1 Une absence de financement pour le programme « Utopia IV »
+            2021-2027................................................................................................ 14
+      1.3.2 Une réflexion inaboutie portée par l’association de préfiguration
+            du Familistère Campus ............................................................................ 16
+      1.3.3 L’absence d’un réel projet scientifique et culturel validé par l’État ....... 18
+2 DES ACTIVITÉS ADAPTÉES À L’ACCUEIL DU PUBLIC, MAIS UN MUSÉE
+  À REDYNAMISER ............................................................................................... 21
+  2.1 Une stratégie de développement des publics à définir ..................................... 21
+      2.1.1 Un accueil des publics adapté aux missions d’une expérience muséale
+            originale ................................................................................................... 21
+      2.1.2 Une connaissance des publics à renforcer pour structurer la stratégie
+            de l’établissement .................................................................................... 23
+  2.2 Le patrimoine du Familistère : une préservation garantie, mais une diffusion
+      encore à améliorer ............................................................................................ 25
+      2.2.1 La gestion des collections ....................................................................... 25
+      2.2.2 Le travail d’analyse et de diffusion des collections ................................ 27
+  2.3 Des activités culturelles, commerciales et de médiation adaptées, à mieux
+      coordonner ........................................................................................................ 28
+      2.3.1 Les expositions et une programmation culturelle ciblées ....................... 28
+      2.3.2 Un développement de la médiation à poursuivre .................................... 29
+      2.3.3 Des activités commerciales utiles à l’accueil du public .......................... 30
+3 UNE GESTION ADMINISTRATIVE ET COMPTABLE DÉFAILLANTE ....... 32
+  3.1 Une organisation du travail à clarifier .............................................................. 32
+      3.1.1 Une confusion entre les fonctions de direction du site et du programme
+            Utopia ...................................................................................................... 32
+      3.1.2 Une organisation du travail à revoir ........................................................ 33
+  3.2 Des achats du syndicat qui s’exonèrent du cadre juridique.............................. 34
+      3.2.1 Des procédures à définir pour sécuriser les achats .................................. 34
+
+
+
+                                                              1
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          3.2.2 De nombreuses irrégularités dans l’exécution des marchés publics,
+                susceptibles d’engager la responsabilité du président du syndicat ......... 36
+    3.3 Une gestion patrimoniale du syndicat mixte à conforter .................................. 40
+        3.3.1 Un champ territorial d’intervention à clarifier ........................................ 40
+        3.3.2 Un règlement budgétaire et financier à préciser...................................... 41
+        3.3.3 Un bilan comptable insincère, conséquence d’un défaut de fiabilité
+              dans le recensement du patrimoine du syndicat mixte ............................ 41
+  4 UNE TRAJECTOIRE FINANCIÈRE CONTRASTÉE ........................................ 44
+    4.1 Les déterminants d’exploitation de la régie mis à mal par la hausse des frais
+        de personnel ...................................................................................................... 44
+    4.2 Une situation financière équilibrée pour le syndicat ........................................ 45
+    4.3 Une capacité d’autofinancement sous contrainte pour le syndicat et la régie,
+        confortée par un plan de retour à l’équilibre .................................................... 46
+    4.4 Une absence de perspectives lisibles pour 2026 .............................................. 48
+  ANNEXES ................................................................................................................ 50
+
+
+
+
+                                                                2
+                                            CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                                         SYNTHÈSE
+
+
+        Le Familistère est le « musée de France » le plus fréquenté dans l’Aisne avec près de
+60 000 visiteurs par an, ce qui en fait un outil d’attractivité territoriale pour la Thiérache.
+Situé à Guise, il se compose d’un lieu d’habitat, le « palais social » (10 000 m²), de ses
+dépendances (10 000 m²), d’espaces publics, d’un jardin d’agrément (1,2 ha) et d’un parc
+(10 ha), où est présentée l’œuvre technique et sociale de son fondateur, Jean-Baptiste André
+Godin. Un syndicat mixte, créé en 2000 par le département de l’Aisne et la commune de Guise,
+est chargé de la conservation des collections du musée, ainsi que de l’aménagement et la gestion
+du site, tandis qu’une régie, créée en 2005, assure les missions d’accueil du public avec
+l’organisation de la médiation et des activités commerciales. Ces deux établissements disposent
+de produits de gestion cumulés de 3 M€ en 2025, et d’une équipe de 63 personnes.
+        Le programme d’aménagement du site et du musée, dénommé Utopia, a pu être déployé
+sur une vingtaine d’années en trois étapes pour un montant total de 56,9 M€ HT. En revanche,
+la quatrième phase de ce programme avec la création d’un hébergement multistandard,
+dénommé Familistère Campus, n’a pas pu être réalisée à défaut d’accord financier entre
+le département de l’Aisne, la région Hauts-de-France et l’État. L’objectif était de porter la
+fréquentation annuelle à plus de 100 000 visiteurs. Une association de préfiguration du
+Familistère Campus a été créée en 2023, bénéficiant d’un financement départemental de 0,6 M€
+sur trois années avec l’objectif d’organiser la réflexion sur les projets d’hébergement,
+de restauration et de formation. Pour autant, à ce jour, aucun accord entre ces principaux
+financeurs n’a pu être obtenu sur la 4e étape du programme Utopia estimée à près de 28 M€,
+alors que l’association devrait être dissoute en 2026. D’ici là, la chambre recommande au
+syndicat et à la régie de définir leur stratégie et un modèle économique susceptible d’obtenir
+un accord des principaux financeurs publics.
+        Dans sa configuration actuelle, le musée du Familistère a atteint un palier de
+fréquentation depuis 2018. Il a su compenser les effets de la crise sanitaire pour retrouver,
+à partir de 2023, son rythme d’activité à plus de 60 000 visiteurs par an. La majeure partie des
+missions définies par le code du patrimoine pour les musées de France sont mises en œuvre.
+Les collections sont préservées, accessibles au public et font l’objet de projets de recherche
+scientifique. Les équipes du Familistère déploient un programme de médiation complet à
+destination de l’ensemble des types de public (individuel, groupes, famille, jeunes, scolaires),
+complété, en 2025, par un outil de visite en réalité virtuelle. Toutefois, la chambre rappelle
+l’obligation d’établir un projet scientifique et culturel pour associer les partenaires stratégiques
+et recommande de réaliser une nouvelle étude sur les attentes des visiteurs, nécessaire à
+la définition d’une stratégie des publics précisant les axes relatifs au tourisme et au projet
+éducatif.
+        La situation financière du syndicat est équilibrée. En revanche, celle de la régie suit une
+trajectoire déficitaire. Ces deux établissements ont adopté un plan d’économie, en 2025, mais
+ne sont pas en mesure d’en mesurer les effets. La chambre leur recommande d’adopter une
+prospective financière, ainsi qu’un plan pluriannuel d’investissement. De la même manière,
+plusieurs actions ont été engagées, en 2025, pour garantir une gestion plus régulière des
+ressources humaines et des achats. La chambre recommande au syndicat et à la régie de
+poursuivre ces efforts de gestion, dans l’immédiat, et quelles que soient les perspectives à plus
+long terme sur la gouvernance et l’aménagement du site.
+
+
+
+
+                                                 3
+  RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                             RECOMMANDATIONS
+                        (classées dans l’ordre de citation dans le rapport)
+
+                              Rappels au droit (régularité)
+
+                                                              Mise en Mise en
+                                                                                 Non mis
+                  Degré de mise en œuvre                       œuvre    œuvre               Page
+                                                                                 en œuvre
+                                                              complète partielle
+Rappel au droit n° 1 (au syndicat) : se doter, dans les
+meilleurs délais, d’un projet scientifique et culturel, en                          X       19
+application de l’article L. 441-2 du code du patrimoine.
+Rappel au droit n° 2 (au syndicat) : adopter un plan de
+sauvegarde des biens culturels pour l’ensemble des
+                                                                                    X       27
+collections muséales conformément à l’article R. 741-8 du
+code du patrimoine.
+Rappel au droit n° 3 (au syndicat) : publier les données
+essentielles des marchés publics conformément à                                     X       40
+l’article R. 2196-1 du code de la commande publique.
+Rappel au droit n° 4 (au syndicat) : garantir la régularité
+des engagements juridiques et comptables, conformément
+                                                                                    X       40
+au décret n°2012-1246 du 7 novembre 2012 relatif à la
+gestion budgétaire et comptable publique.
+Rappel au droit n° 5 (au syndicat) : appliquer les règles
+du code de la commande publique relatives à la définition                           X       40
+du besoin et à l’exécution des contrats.
+Rappel au droit n° 6 (au syndicat) : mettre en place un
+inventaire physique complet des biens, et fiabiliser
+l'inventaire comptable, conformément au recueil des
+normes comptables pour les entités publiques locales et à                           X       42
+l’instruction budgétaire et comptable M57, en veillant à sa
+concordance avec l'état de l'actif suivi par le comptable
+public.
+Rappel au droit n° 7 (au syndicat) : adopter une
+délibération fixant les modalités d’amortissements des
+biens, conformément au recueil des normes comptables                                X       43
+pour les entités publiques locales et à l’instruction
+budgétaire et comptable M57.
+
+
+
+
+                                                 4
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                             Recommandations (Performance)
+
+                                                                    Mise en Mise en
+                                                                                       Non mis
+                    Degré de mise en œuvre                           œuvre    œuvre               Page
+                                                                                       en œuvre
+                                                                    complète partielle
+Recommandation n° 1 (au syndicat et à la régie) : définir
+la stratégie et le modèle économique du site, sans déléguer                               X       18
+cette tâche à un tiers.
+Recommandation n° 2 (au syndicat et à la régie) : se
+doter d’une stratégie des publics fondée sur des enquêtes                       X                 24
+périodiques de fréquentation.
+Recommandation n° 3 (au syndicat, à la régie et à
+l’association) : clarifier le rôle du syndicat, de la régie et de
+l’association dans la direction du site et du projet Utopia,                              X       32
+dans le respect de l’objet statutaire de chacune des
+structures.
+Recommandation n° 4 (au syndicat) : sécuriser les
+achats, notamment par la mise en place d’un guide de                                      X       40
+procédure interne et une nomenclature achats.
+Recommandation n° 5 (au syndicat) : actualiser les
+statuts en précisant le périmètre d’intervention spécifique                               X       41
+du syndicat mixte.
+Recommandation n° 6 (au syndicat et à la régie) : établir
+une prospective financière associée à un plan pluriannuel                                 X       48
+d’investissement.
+
+
+
+
+                                                      5
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 INTRODUCTION
+
+        Le contrôle coordonné des comptes et de la gestion du syndicat mixte du
+Familistère Godin, de la régie du Familistère, et de l’association de préfiguration du Familistère
+Campus, pour les années 2020 et suivantes, a été ouvert par lettres du président de la chambre,
+adressées le 13 juin 2025, à M. Hugues Cochet, président du syndicat mixte en fonctions
+depuis 2021, le 25 juillet 2025 à M. Jean-Pierre Balligand, en qualité d’ancien président du
+syndicat mixte de 2014 à 2021, le 4 septembre 2025, à M. Balligand, en qualité de président en
+fonctions de l’association depuis sa création en 2023, ainsi qu’à Mme Amélie Godbert,
+directrice de la régie en fonctions depuis 2021, et à M. Alexandre Vitel, ancien directeur de
+la régie.
+       Le contrôle a été mené en application de l’article R. 243-5-1 du code des juridictions
+financières, portant de façon coordonnée sur plusieurs organismes soumis à la compétence de
+la chambre, et dont les observations figurent dans un rapport unique.
+       En application de l’article L. 243-1 du code des juridictions financières, les entretiens
+de fin de contrôle ont eu lieu le 7 novembre 2025 avec M. Cochet, le même jour avec
+Mme Godbert, le 9 décembre avec M. Vitel, le 10 décembre avec M. Balligand.
+        La chambre, dans sa séance du 3 février 2026 a formulé des observations provisoires,
+dans le cadre de l’enquête thématique régionale relative aux musées de France. Celles-ci ont
+été notifiées aux dirigeants en fonctions sur la période de contrôle, ainsi qu’aux tiers concernés.
+        Après avoir examiné leurs réponses, la chambre, dans sa séance du 8 juillet 2026, a
+arrêté les observations définitives suivantes relatives à l’aménagement du musée du Familistère,
+à ses activités, à sa gestion et à sa situation financière.
+
+
+
+
+                                                6
+                                                   CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+1 L’AMÉNAGEMENT DU MUSÉE DU FAMILISTÈRE
+
+        Le Familistère est le « musée de France » le plus fréquenté de l’Aisne (données
+ministère de la culture, 2025). Le syndicat mixte du Familistère Godin, créé par le département
+de l’Aisne et la commune de Guise est chargé de la préservation du patrimoine et de la mémoire
+de ce site. Ce programme d’aménagement réalisé sur une vingtaine d’années rencontre depuis
+2021 des difficultés de financement.
+
+
+
+1.1 Un musée sur la mémoire d’une « utopie réalisée »
+
+               De l’expérimentation du « Familistère » au musée de site emblématique
+       Au XVIIIe et au XIXe siècles, le développement industriel a posé des questions inédites
+    d’organisation de la vie quotidienne des salariés et de leurs familles, parfois confrontés à des
+    conditions indignes, comme à Lille dans le quartier Saint-Sauveur où étaient concentrées
+    11 filatures1. En France, comme dans l’ensemble des pays en cours d’industrialisation, des lieux
+    d’habitation expérimentaux ont été conçus, avant que ces solutions soient généralisées au travers
+    des cités ouvrières, puis des habitations à bon marché (HBM) instaurées par une loi de 1894.
+        Le Familistère a été construit entre 1859 et 1884, à l’initiative de Jean-Baptiste André Godin,
+    pour proposer un lieu d’habitation et de vie à plusieurs centaines de familles. L’accès à des
+    services mutualisés modernes pour répondre à un ensemble de besoins quotidiens en fait l’une
+    des expérimentations sociales les plus complètes au monde. Chacune de ce type d’initiatives a été
+    le reflet d’une production industrielle, d’innovations architecturales, mais aussi de courants de
+    pensée auxquels leurs fondateurs se rattachaient. Jean-Baptiste André Godin s’est ainsi inspiré
+    des théories utopistes de Charles Fourier sur le modèle du « Phalanstère ».
+       Comme pour le Familistère, des sites emblématiques, tels que la saline royale d’Arc-et-Senans
+    (1775), le Grand Hornu (1830) en Belgique, Saltaire (1853) et le port Sunlight (1887)
+    en Angleterre, la colonia Güell (1890) en Espagne, le Margarethenhöhe (1909) en Allemagne font
+    l’objet de mesures de protection au XXe siècle au titre du patrimoine industriel historique, dont la
+    gestion est confiée à un établissement culturel. Il en est de même pour la cité des électriciens
+    (1857) à Bruay-la-Buissière, dont la gestion a été reprise en régie par la communauté
+    d’agglomération Béthune-Bruay Artois Lys Romane en 2025. Ceux-ci s’ajoutent aux musées
+    consacrés à la production industrielle (pour la région Hauts-de-France, avec les musées d’art et
+    d’industrie de Roubaix, la cité internationale de la dentelle et de la mode de Calais, la fosse
+    minière du 9-9 bis de Oignies, le musée historique miner de Lewarde, le musée maritime et
+    portuaire de Dunkerque) ou à des établissements culturels installés dans un bâtiment industriel
+    (comme à Paris, avec la Cité des sciences et de l’industrie ou encore les Halles de la Villette).
+
+
+
+
+1
+    Cf. Louis-René Villermé, Tableau de l’état physique et moral des ouvriers employés dans les manufactures de
+    coton, de laine et de soie, 1840. Cette étude réalisée à la demande de l’Académie des sciences morales a conduit
+    à l’adoption de deux lois : l’une sur l’interdiction du travail des enfants de moins de 8 ans en 1841 et l’autre
+    sur l’interdiction de la location des logements insalubres. Par ailleurs, le réaménagement du quartier
+    Saint-Sauveur à Lille envisagé au début du XXe siècle a été différé jusqu’en 1956.
+
+
+
+
+                                                         7
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1.1.1 Un site historique au cœur de la Thiérache
+
+         Le Familistère se situe à Guise, une commune de près de 5 000 habitants, au sein de la
+Thiérache, territoire de bocage, au nord du département de l’Aisne entre les agglomérations de
+Saint-Quentin, Laon et Maubeuge. La ville n’est plus desservie par le train depuis 1966.
+Selon l’office de tourisme de la Thiérache, le Familistère est l’un des sites remarquables de ce
+territoire, ce qui lui confère une fonction d’attractivité et de développement territorial.
+
+                              Photo n° 1 : Le site du Familistère à Guise (02)
+
+
+
+
+         Source : syndicat mixte du Familistère Godin.
+
+
+        Jean-Baptiste André Godin (1817-1888) est le fondateur du Familistère de Guise appelé
+également « Palais social ». À la suite de l’implantation d’une manufacture d’appareils de
+chauffage et de cuisson à Guise2 en 1840, il a imaginé, conçu, puis a fait construire, à côté de
+celle-ci, une cité ouvrière destinée à accueillir environ 2 000 habitants. Ce lieu, dénommé
+Familistère, était un espace de vie communautaire où les salariés et leurs familles cohabitaient.
+        L’inauguration du premier pavillon du « Palais Social » a lieu en 1860. En 1870,
+une commission administrative est instituée pour gérer à la fois le Familistère, mais aussi l’usine.
+Cette organisation voulue par Jean-Baptiste André Godin s’articule autour de la participation des
+salariés au capital de l’entreprise, et la création de groupes et d’unions des travailleurs pour proposer
+des améliorations sur tout sujet industriel ou domestique. En août 1880, l’« association coopérative
+du capital et du travail, société du Familistère de Guise » est constituée pour formaliser une
+gouvernance chargée d’assurer la solidarité entre ses membres avec la gestion : 1. des immeubles
+d’habitation du Familistère ; 2. des magasins ; 3. des usines de Guise et de Laeken3. En 1888, le
+testament de M. Godin transfère la pleine propriété de l’entreprise aux salariés-administrateurs4
+(cf. schéma de fonctionnement de l’association en annexe 1). L’administration du Familistère par
+cette association prend fin en juin 1968, alors que l’entreprise rencontre des difficultés
+commerciales.
+
+
+2
+    À son apogée, dans les années 1950, l’entreprise Godin employait plus de 4 500 personnes et produisait près
+    de 120 000 poêles de chauffage par an. Devenue une filiale de l’entreprise Cheminées Philippe basée à
+    Béthune, le site de Guise est encore en exploitation, et produit 50 000 unités par an.
+3
+    Succursale industrielle implantée en Belgique, à proximité de la ville de Bruxelles.
+4
+    Dirigée par un « administrateur-gérant », élu par les plus anciens des « Familistériens ».
+
+
+
+
+                                                         8
+                                               CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+        Dans les années 1970, la nouvelle société SA Godin, qui succède à l’association, a cédé
+les bâtiments des services collectifs à la commune de Guise et a vendu les appartements aux
+anciens salariés de l’usine et à leur famille. Dans les années 1970 et 1980, le syndic de
+copropriété n’a pas été en mesure d’assurer l’entretien des bâtiments et des verrières. Après une
+première tentative infructueuse de revitalisation sous la forme d’une opération programmée
+d’amélioration de l’habitat (OPAH) des trois immeubles du Familistère, dans les années 1990,
+la commune de Guise et le département de l’Aisne ont engagé conjointement un projet visant à
+valoriser l’histoire du site et à renforcer l’attractivité du territoire, avec le classement d’utilité
+publique en 2022 et le rachat du site (cf. annexe 3).
+
+
+1.1.2 Une gouvernance du Familistère Godin à conforter
+
+        Les missions sont réparties entre le syndicat et la régie. Le syndicat assure le portage
+administratif et financier du programme Utopia, l’entretien des biens et le pilotage du site.
+La régie, dotée d’un statut industriel et commercial, porte la gestion de l’accueil du public.
+Une convention établie pour cinq ans définit les relations entre le syndicat et la régie, et pourra
+être clarifiée lors de son renouvellement, en 2026.
+
+
+        1.1.2.1 Le syndicat mixte pour le pilotage du site et la gestion des biens
+
+                                    La gestion des syndicats mixtes
+      Le syndicat mixte du Familistère Godin est régi par les articles L. 5721-1 et suivants du code
+   général des collectivités territoriales (CGCT). Son cadre de gestion est défini par référence à celui
+   des communes, en fonction de leur assimilation à une strate de population. Pour les emplois de
+   direction, l’article 1er du décret n° 2000-954 du 22 septembre 2000 définit les critères à prendre
+   en compte (compétences exercées, importance du budget et nombre et qualification des agents à
+   encadrer).
+        Le syndicat mixte a été créé par le département de l’Aisne et la commune de Guise,
+par arrêté du 17 novembre 2000. Le syndicat a pour objet la protection, la réhabilitation, la mise
+en valeur et l’ouverture au public du Familistère dans divers domaines tels que la culture,
+le social, l’économie, le tourisme, l’urbanisme et l’habitat. Trois arrêtés complètent ses statuts :
+en 2001, sur l’administration de l’aile nord des économats ; en 2007, pour l’autoriser à réaliser
+des travaux au Familistère pour le compte de tiers ; et en 2016, pour modifier la composition
+du bureau.
+        Le pilotage de la conservation des collections et la maîtrise d’ouvrage du programme de
+transformation du site se sont appuyés sur un programme dénommé « UTOPIA », conçu à partir
+d’une étude de programmation et de faisabilité portant sur la valorisation culturelle et
+touristique du Familistère Godin, confiée au bureau d’études BICFL.
+
+
+
+
+                                                    9
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le syndicat est présidé par M. Cochet, depuis 2021, après l’avoir été par M. Balligand,
+de 2014 à 2021. Le comité syndical est constitué de six délégués : quatre représentants du
+département de l’Aisne et deux de la commune de Guise. La contribution financière aux frais
+de fonctionnement est répartie entre le département (90 %) et la commune (10 %), avec un
+plafond maximal de contribution pour celle-ci5. Les procès-verbaux du comité syndical devront
+être publiés sur le site internet du syndicat, conformément à l’article R. 2131-1 du CGCT.
+Le bureau, dont la composition est déterminée dans les statuts du syndicat6 ne s’est pas réuni
+sur la période de contrôle, ce qui constitue une lacune dans le pilotage de l’établissement.
+De même, le règlement intérieur de 2021 prévoit la possibilité de création d’un conseil de
+développement et d’un conseil scientifique pour aider le syndicat dans la définition de sa
+stratégie et de ses programmes de travaux. À ce jour, ces conseils n’ont pas été créés, ce qui
+limite ses relations avec ses partenaires stratégiques. La chambre invite le syndicat mixte à
+conforter sa gouvernance.
+        En réponse aux observations provisoires de la chambre, l’ancien président du syndicat
+mixte rappelle l’importance du dialogue de gestion avec le département de l’Aisne et la
+concertation permanente menée avec les services de l’État tout au long de la réhabilitation du
+site. Le président en fonctions du syndicat souligne l’importance de conforter et sécuriser le
+fonctionnement du syndicat mixte, notamment en ce qui concerne sa direction.
+
+
+               L’appellation « Musée de France », un régime protecteur des collections
+       La loi du 4 janvier 2002 relative aux musées de France établit la première définition juridique
+    d’un musée, qui « est une collection permanente composée de biens dont la conservation et la
+    présentation revêtent un intérêt public et organisée en vue de la connaissance, de l’éducation et
+    du plaisir du public » (article L. 410-1 du code du patrimoine).
+        L’appellation « Musée de France » est attribuée à des collections, et non à une structure
+    muséale. En France, 1 217 collections ont reçu cette appellation (au 1er août 2025) ; 82 %
+    appartiennent à des collectivités territoriales, 13 % à des personnes de droit privé à but non
+    lucratif, et 5 % à l’État. La protection de ces collections est garantie par leur caractère inaliénable
+    et imprescriptible.
+
+        Le Familistère a obtenu l’appellation Musée de France, le 1er février 2003, par arrêté du
+17 septembre 2003, en application de l’article 18-2 de la loi du 4 janvier 2002 précitée, ce qui
+l’engage à mettre en œuvre les obligations prévues au code du patrimoine (cf. : partie 2).
+À sa création, le musée du Familistère reprend les collections constituées, dès les années 1920,
+et classées par l’État en 1957 (cf. infra). La commune de Guise, devenue propriétaire dans les
+années 1990, en avait alors confié la gestion à deux associations, jusqu’à la création du syndicat
+mixte : l’« association pour la fondation Godin », consacrée à la diffusion de l’œuvre du
+fondateur, et l’« association théâtre, musique et danse » pour la sauvegarde et l’animation du
+théâtre.
+
+
+
+
+5
+    Ce plafond est fixé à 5 % des recettes budgétaires ordinaires de la commune, recettes d’ordre et reports
+    d’excédents de fonctionnement exclus. Ce montant pourra être dépassé par délibération du conseil municipal
+    de la commune de Guise.
+6
+    Le bureau est composé du président, de deux vice-présidents, d’un secrétaire et d’un trésorier, un de ces sièges
+    étant obligatoirement tenu par un des membres titulaires de la commune de Guise.
+
+
+
+
+                                                        10
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+        1.1.2.2 La « régie du Familistère » pour la gestion des activités d’accueil du
+                public
+
+
+    Régie dotée de la personnalité morale et de l’autonomie financière chargée de la gestion
+                      d’un service public industriel et commercial (SPIC)
+      Une régie personnalisée est un établissement public local disposant d’une entière autonomie
+   par rapport à la collectivité ou l’établissement qui l’a créé, et dont le fonctionnement est déterminé
+   par le CGCT, qui précise les règles applicables pour les services publics industriels et
+   commerciaux (article L. 2221-10 du CGCT).
+       Dans ce cas, le directeur est le représentant légal et l’ordonnateur de la régie (article R. 2221-28
+   du CGCT), sous l’autorité et le contrôle du président du conseil d’administration, qui le nomme et
+   peut mettre fin à ses fonctions (article R. 2221-21du CGCT). Le compte financier doit être présenté,
+   chaque année, au conseil d’administration en annexe à un rapport du directeur indiquant les mesures
+   à prendre pour : 1. abaisser les prix de revient ; 2. accroître la productivité ; 3. donner plus de
+   satisfaction aux usagers ; 4. d’une manière générale, maintenir l’exploitation de la régie au niveau
+   du progrès technique en modernisant les installations et l’organisation (article R. 222150 du CGCT).
+   Le conseil d’administration délibère de toute question relative au fonctionnement de la régie (article
+   R. 2221-18 du CGCT et suivants), notamment pour les redevances (article R. 2221-38 du CGCT)
+   pour garantir l’équilibre financier du budget.
+
+        Le syndicat mixte du Familistère Godin, par délibération du 1er décembre 2005, a créé
+un SPIC confié à la « Régie du Familistère ». Cette régie gère et exploite l’ensemble des
+services destinés aux visiteurs du Familistère Godin, la location de locaux et l’organisation de
+colloques et de séminaires ainsi que l’accueil de spectacles. Par ailleurs, elle participe à
+l’organisation de toutes les manifestations décidées par le syndicat. Cette distinction des
+activités entre le syndicat et la régie ne répond pas à une obligation réglementaire. La gestion
+d’activités par une régie autonome peut présenter plus de souplesse, mais cela contribue
+également à multiplier les règles applicables.
+         La régie est administrée par un conseil d’administration (CA) composé de trois membres
+du comité syndical du syndicat mixte et de deux personnalités qualifiées, désignées par le
+comité syndical, sur proposition de son président. La présidente du CA de la régie,
+Mme Corinne Monfront, depuis 2020, a nommé, en 2021, dans les conditions prévues à
+l’article L. 2221-10 du CGCT, la directrice et représentante légale de cette régie,
+Mme Émilie Godbert, au départ de M. Alexandre Vitel. Le CA lui a octroyé une délégation
+portant sur les marchés publics et les contrats de location.
+        Des bilans mensuels et un bilan annuel sont transmis aux membres du CA. Les tarifs
+sont fixés, chaque année, par délibération, et le rapport d’activité est diffusé sur le site internet
+de l’établissement. Néanmoins, ce dernier n’est pas présenté aux membres du CA, qui ne
+peuvent débattre sur les lignes directrices de la stratégie commerciale. La chambre invite
+l’établissement à s’assurer de cette présentation annuelle, en application de l’article R. 2221 50
+du CGCT, et à établir les procès-verbaux des réunions du CA. En réponse aux observations de
+la chambre, la directrice de la régie indique que ces dispositions seront appliquées.
+
+
+
+
+                                                     11
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       1.1.2.3 Une association chargée de repenser la gouvernance du site
+
+        Le syndicat a participé à la création de l’association de préfiguration du Familistère
+Campus par délibération de février 2023. Créée le 5 avril 2023, elle bénéficie d’un financement
+du département de l’Aisne à hauteur de 0,6 M€ sur trois ans. Elle a pour objet d’animer la
+réflexion sur les projets d’hébergement, de restauration et de formation prévus dans l’aile
+gauche du Familistère, ce qui l’amène à proposer un schéma de gouvernance adapté aux
+évolutions du site. M. Balligand qui n’est plus membre du comité syndical depuis 2021,
+la préside à partir de 2023.
+        Son assemblée générale regroupe trois collèges (institutions, coopérateurs privés,
+personnalités qualifiées), avec l’objectif d’animer la réflexion pour obtenir un accord de
+principe des financeurs sur les projets du Familistère Campus et de l’hébergement, prévus dans
+l’aile gauche. L’État et la région Hauts-de-France ne sont pas membres de cette association,
+mais sont représentés lors des réunions de travail et des assemblées générales. En mars 2025,
+l’association a modifié son objet social et ses objectifs et a pris le nom d’« association de
+préfiguration du Familistère coopératif ». Ce nouvel objet social tend à pérenniser l’association
+en lui assignant une réflexion à horizon 2035.
+        Les perspectives de création d’un hébergement géré par un partenaire privé, ainsi que
+de valorisation du foncier du site, ont conduit à relancer la réflexion sur la gouvernance du site.
+L’association a envisagé plusieurs schémas de gouvernance combinant différents types de
+structures juridiques. Dans le même temps, la commune de Guise, le syndicat mixte du
+Familistère et la communauté de communes Thiérache Sambre et Oise (CCTSO) ont créé
+en 2024 l’association « Solutions culturelles », dont l’action porte sur le cinéma de Guise, les
+musiques actuelles et la lecture publique.
+         Ces initiatives n’ont pas permis, jusqu’à présent, de clarifier le mode de gestion adéquat
+pour l’évolution du site. Lors de l’assemblée générale du 4 juillet 2025, l’association a présenté
+deux scénarios d’organisation. Le premier propose la création d’une société publique locale
+absorbant l’activité du syndicat et de la régie, et d’une foncière pour porter les terrains et
+bâtiments. Dans un second scénario, l’association serait transformée en société coopérative
+d’intérêt collectif (SCIC) et assurerait la coordination générale du site. Toutefois,
+la multiplication de structures aux statuts variés et leurs flux financiers croisés peuvent
+présenter des risques juridiques et financiers pour les différents partenaires, sans garantir la
+cohérence du projet. Les hypothèses de travail n’ont pas envisagé la création d’un établissement
+public de coopération culturelle (EPCC), qui pourrait être adapté à ce type de projet.
+L’objectif principal est la valorisation économique et touristique du site, dont le rayonnement
+dépend de son musée. Cependant, le code du patrimoine interdit la gestion d'une collection
+d'un musée de France par une société, même ayant un statut public, en application de
+l’article L. 410-2 du code du patrimoine. La chambre invite donc l'association à proposer
+un modèle d’organisation compatible avec la gestion d’un musée.
+       Après deux ans de réflexion, les partenaires publics et privés du projet n’ont pas adopté
+de schéma d’organisation, ce qui n’a pas permis à l’association de poursuivre les actions de
+préfiguration pour lesquelles elle avait été créée.
+
+
+
+
+                                                12
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+1.2 La mise en œuvre réussie du programme « UTOPIA » jusqu’en 2021
+
+
+1.2.1 Le projet de préservation du Familistère
+
+        La structuration de ce « musée de site habité7 » a été réalisée, jusqu’en 2021, en trois
+étapes successives portant sur la réhabilitation des bâtiments, l’aménagement des espaces
+extérieurs et la conception de la muséographie. Le site s’étend sur 13 ha (hectares) dont 1 ha
+pour le bâtiment du « Palais social » et ses logements. Le lieu est composé d’un parc (10 ha),
+d’un jardin d’agrément (1,2 ha), d’une place centrale, et de différents bâtiments (10 000 m²)
+affectés pour chacun à l’un des aspects du projet social et éducatif imaginé par son fondateur
+en 1860.
+        Les bâtiments remarquables ont été classés aux monuments historiques, en 1991,
+considérant que « le Familistère Godin à Guise présente au point de vue de l’histoire et de l’art
+un intérêt public en raison de l’intérêt exceptionnel et unique au monde de cet ensemble comme
+application concrète des principes du socialisme phalanstérien du XIXème siècle et de la valeur
+architecturale et historique des différents éléments qui le composent ». Par conséquent,
+la transformation du site a dû respecter l’organisation et l’architecture ayant justifié
+ce classement aux monuments historiques. Le droit de propriété est grevé de servitudes, qui,
+même si elles ne dessaisissent pas le propriétaire de son bien, en limitent l’usage et
+la disposition, voire le contraignent à participer à la conservation du monument.
+        Le site dans son ensemble fait partie intégrante du projet muséal. En revanche, le code
+du patrimoine n’établit aucun lien légal entre les deux régimes de protection des bâtiments
+classés comme monuments historiques et de la collection « Musée de France ». Cela ne facilite
+pas un pilotage unifié des relations avec les services de l’État, et ne garantit pas la préservation,
+sur le long terme, du lien entre ces deux dimensions du musée.
+
+
+1.2.2 Le programme Utopia porté par le département de l’Aisne et la commune de
+      Guise au travers du syndicat mixte
+
+        Le programme Utopia, élaboré en 1996 par le bureau d’études d’ingénierie culturelle
+(BICFL), sert toujours de guide au projet de « valorisation culturelle, touristique, sociale et
+économique du site ». Il propose la création d’un musée, mais l’intègre dans un ensemble
+d’actions, en prise avec le territoire de la Thiérache, pour conférer au Familistère un rôle de
+développement territorial. Il porte sur l’ensemble du site (bâtiments et abords) avec l’idée d’une
+programmation de milliers de mètres carrés d’exposition, de promenade et d’expérimentation :
+des mises en scène régulières de la vie de la communauté sur la place centrale, un hébergement
+multistandard dans l’aile gauche, des logements dans l’aile droite, un jardin d’agrément,
+la restauration du théâtre, du lavoir-piscine, des économats et de l’appartement de M. Godin.
+
+
+
+
+7
+    Cf. L’Album du Familistère, Collectif, Frédéric K. Panni (Sous la direction de), Hugues Fontaine (Sous la
+    direction de), 2017, « Les éditions du Familistère ».
+
+
+
+
+                                                     13
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        À partir de 1998, ce programme a été soutenu par le département de l’Aisne.
+Cette opération s’inscrivait dans un mouvement national et international de reconversion du
+patrimoine industriel. L’objectif affiché était de faire du Familistère un site touristique et
+culturel de destination (pour 70 000 à 100 000 visiteurs par an), en même temps qu’une vitrine
+pour le pays de la Thiérache, de créer des emplois et de diffuser une image positive du
+département de l’Aisne et de la région. Il était prévu de réaliser les aménagements des abords
+du Familistère (jardins, place et bâtiments annexes) parallèlement à l’acquisition publique des
+logements.
+       Le programme Utopia est ainsi devenu un projet structurant pour l’Aisne. De 2000
+à 2021, il a été décliné en trois phases (Utopia I, II, III), adossées à trois contrats de plan
+État-région (CPER). Chacune des phases visait à développer le rayonnement du site à une
+échelle territoriale plus étendue : locale et départementale pour la phase I (2000-2006) ;
+régionale pour la phase II (2007-2013) ; nationale et internationale pour la phase III
+(2014-2020).
+        Le budget total investi sur cette période a été de 56,9 M€ HT, avec des financements du
+département et du syndicat mixte (48 %), de l’État (25 %), de la région Picardie puis
+Hauts-de-France (23 %), et de l’Europe (4 %). Les trois phases (de 2000 à 2021) ont vu
+se concrétiser : 1. l’aménagement du pavillon central pour 18 M€ (4 M€ de restauration et 14 M€
+de muséographie) ; 2. le jardin d’agrément ouvert au public en 2004 (0,2 M€), puis le parc de la
+presqu’île (1,9 M€) ; 3. la buanderie-piscine (2,7 M€ pour les travaux et 0,3 M€ pour la
+muséographie) ; 4. l’ouverture de l’appartement Godin (0,8 M€) et du théâtre (2,3 M€ de
+restauration et 0,9 M€ de scénographie) ; 5. la rénovation du bâti (20,9 M€) ; 6. Les aménagements
+extérieurs (place centrale et parkings de 150 places) (5,5 M€) ; 7. Des espaces d’accueil de
+séminaires, colloques, conférences (3,4 M€). La réalisation de ces aménagements a renforcé la
+capacité d’accueil du Familistère, à chaque étape jusqu’à atteindre un pic de fréquentation en 2017.
+Par la suite, la phase III ne s’est pas traduite par son augmentation.
+
+
+
+1.3 Un pilotage stratégique en inadéquation avec les projets depuis 2021
+
+
+1.3.1 Une absence de financement pour le programme « Utopia IV » 2021-2027
+
+        Le syndicat mixte du Familistère Godin a cherché à poursuivre son programme de
+développement par une 4e phase pour la période 2021-2027, notamment avec l’aménagement des
+deux ailes du palais social. Selon ce plan, l’aile droite conserverait une vocation d’habitat social,
+alors que l’aile gauche pourrait accueillir différentes activités économiques et sociales, dont un
+lieu d’hébergement. Au regard de l’investissement déjà réalisé sur le site avec les financements
+de la région Hauts-de-France et de l’État, la concrétisation de ces deux projets visait à amplifier
+les effets d’entraînement du Familistère sur le développement territorial de la Thiérache.
+        La répartition des activités entre les deux ailes du bâtiment avait été retenue dès 2002 par
+le syndicat pour préserver la vocation première du Familistère. Le projet d’hébergement avait
+déjà été identifié comme nécessaire à la poursuite du développement du potentiel touristique du
+site. Malgré plusieurs tentatives, ces projets complexes n’avaient pas pu être engagés jusqu’à
+présent.
+
+
+
+
+                                                 14
+                                             CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+          Schéma n° 1 : Réalisation du programme Utopia 2000-2021 et projet Utopia IV
+
+
+
+
+           Source : syndicat mixte du Familistère Godin.
+
+
+       Le programme « Utopia IV » est structuré autour de quatre axes qui prolongent les trois
+phases précédentes. Ces orientations se traduisent par 1. la création de 77 logements sociaux
+(aile droite) ; 2. le portage du projet « Familistère Campus » (aile gauche) avec un lieu
+d’hébergement multistandard ; 3. des travaux sur les monuments historiques portant sur les
+façades de l’aile droite et du pavillon central ; 4. l’aménagement de l’atelier des pompes en
+résidence d’artistes ; 5. l’extension des réserves des collections du musée, la création de
+parkings, ainsi qu’une réflexion sur la production énergétique pour le site du Familistère et la
+commune de Guise sous maîtrise d’ouvrage de la CCTSO.
+        Le syndicat mixte a sollicité les services de l’État pour l’inscription du programme
+« Utopia IV » au CPER 2021-2027 (pour 27,64 M€ HT). Celui-ci n’a pas été retenu dans
+le cadre de ce contrat, ni dans le cadre du plan de relance en 2021 (pour 7,4 M€ HT).
+La réalisation de ce projet est suspendue depuis lors. Seul le projet de réhabilitation des
+logements sur l’aile droite, retenu dans le cadre du pacte Sambre-Avesnois-Thiérache, est entré
+dans une phase opérationnelle, en partenariat avec CDC Habitat social. Le syndicat mixte
+prévoit la signature d’une convention de gestion avec l’office public de l’habitat de l’Aisne
+(OPAL 02), ce qui nécessite encore de finaliser le plan de financement pour la réalisation des
+travaux estimés, à mai 2024, à 8,3 M€ HT, sur la base d’un avant-projet définitif.
+
+
+
+
+                                                   15
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1.3.2 Une réflexion inaboutie portée par l’association de préfiguration du Familistère
+      Campus
+
+        Le syndicat, confronté à l’absence de réponse de l’État et de la région sur la phase IV
+du programme Utopia, a initié la création d’une association de préfiguration, en 2023.
+Dans ce cadre, le programme de la phase IV a été retravaillé pour élargir le nombre de
+partenaires. Le Familistère pourrait accueillir une médiathèque, une antenne de la médecine du
+travail, ou des projets de la mission locale et de France Travail. A contrario, un projet de
+halte-garderie est abandonné. Une étude, cofinancée par l’agence de l’environnement et
+de la maîtrise de l’énergie (Ademe), a également porté sur l’intégration du site à un réseau de
+chaleur projeté par la commune de Guise. Ces différentes options n’ont pas encore fait l’objet
+d’études de programmation ou d’un chiffrage financier. Malgré la multiplication d’actions
+diverses et variées par cette association, de 2023 à 2026, aucun accord de principe n’a pu être
+obtenu à ce stade de la part des principaux financeurs publics.
+        Le budget initial prévisionnel détaillé du programme Utopia IV en investissement
+(hors réhabilitation des logements), présenté en novembre 2021, était de 27,64 M€ HT.
+Le nouveau budget présenté lors du comité de pilotage du 24 mai 2024 faisait ensuite état d’un
+montant de 24,33 M€ HT, avec des restrictions sur la partie muséale8. À présent, aucun budget
+prévisionnel stable n’a pu être présenté pour éclairer les membres de l’association sur
+les incidences financières des choix proposés.
+
+
+      Tableau n° 1 : Modifications du budget prévisionnel de la phase IV du programme Utopia
+
+                  En millions d’euros                        Novembre 2021        Mai 2024          Évolution
+Projet Familistère campus (aile gauche)                          16,00             15,60              - 2,5 %
+Valorisation du patrimoine                                        6,77              8,00            + 18,21 %
+Cadre de vie urbain paysagé et architectural                      3,20               0               - 100 %
+Aménagements muséographiques et artistiques                       1,36              0,73            - 46,22 %
+Aménagements et équipements services techniques,
+                                                                  0,32                 0             - 100 %
+équipement transport, jardin et bureau
+TOTAL                                                             27,64              24,33          - 11,98 %
+Source : chambre régionale des comptes, à partir des données du syndicat mixte du Familistère Godin.
+
+
+
+
+8
+    Au regard des contraintes financières, le budget prévisionnel consacré aux aménagements muséographiques et
+    artistiques est revu à la baisse de près de moitié, avec le retrait de dépenses sur la scénographie (0,45 M€ HT)
+    et la réalisation d’œuvres d’art (0,24 M€ HT). Quelles que soient les hypothèses retenues d’occupation des
+    ailes du Familistère, le pavillon central resterait dédié au musée, élément central pour le rayonnement du site.
+
+
+
+
+                                                        16
+                                                  CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+         Le 1er septembre 2023, le syndicat a signé un contrat de maîtrise d’œuvre pour un projet
+de travaux portant sur l’aile gauche du Familistère, alors qu’il venait de créer une association
+de préfiguration pour redéfinir les aménagements. Cette prestation était prématurée, en
+l’absence de programme et de plan de financement, ce qui contrevient aux dispositions de
+l’article L. 2421-39 du code de la commande publique. Ces études, estimées à 0,79 M€ et
+cofinancées par le département de l’Aisne pour 0,36 M€, ont commencé à être réalisées avec
+une dépense totale effective de 0,12 M€, avant que le contrat ne soit résilié par le syndicat mixte
+en juin 2025.
+         Au 1er février 2026, des incertitudes persistaient sur ce projet, empêchant les partenaires
+de se positionner. L’équilibre économique de l’hébergement lié à un restaurant reste à
+modéliser. L’étude réalisée sur la formation professionnelle ne permet pas de définir les
+orientations pour le développement d’une offre de formation, idée première du Familistère
+Campus. L’EPCC de la Saline royale d'Arc-et-Senans, situé en Bourgogne-Franche-Comté, est
+cité comme exemple, car il présente de nombreux points communs avec le Familistère, même
+s’il n’a pas abouti.
+        À la fin de l’exercice 2025, le plan de financement en investissement et
+en fonctionnement n’est pas encore défini. Les hypothèses présentées en assemblée générale
+n’ont pas encore fait l’objet d’un accord de principe de la part des opérateurs publics ou privés.
+Les dernières hypothèses de travail évoquent un niveau de loyer cible de 160 €/m²/an
+(correspondant à une configuration d’un hébergement de 200 lits), mais sans avoir défini si ce
+niveau était réaliste pour les différents opérateurs publics ou privés qui occuperaient le site.
+Deux scénarios évoquent des besoins de cofinancement public de l’ordre de 4,9 M€ à 6,6 M€,
+sans clarifier les différences entre les deux approches. En réponse aux observations provisoires
+de la chambre, le président de l’association considère nécessaire d’atteindre une occupation
+prévisionnelle d’au moins 55 % de l’aile gauche avant d’engager les travaux.
+        Depuis 2023, l’association de préfiguration a défini des hypothèses de programmation
+pour neuf thématiques en associant, à des actions et études, des partenaires publics et privés.
+Le Familistère Campus est retenu, au titre de la stratégie de retour à l’emploi, dans le cadre du
+plan du Pacte pour la Sambre-Avesnois-Thiérache. En revanche, les thématiques liées à
+l’hébergement, la restauration et les séminaires, travaillées avec un partenaire privé membre de
+l’association, n’ont pas bénéficié d’avancées notables.
+        L’association a dispersé ses efforts en mobilisant de nombreux partenaires, sans traiter
+les sujets principaux de la formation et de l’hébergement, qui avaient conduit à sa création.
+Par ailleurs, ces actions auraient pu être réalisées directement par le syndicat mixte et pourront
+se poursuivre après la dissolution de l'association. La phase IV nécessite une implication
+financière de la région Hauts-de-France et de l’État. La réflexion portée par l’association ne
+peut pas tenir lieu de définition d’une stratégie pour le syndicat mixte.
+
+
+
+
+9
+    « Le maître d'ouvrage élabore le programme et fixe l'enveloppe financière prévisionnelle de l'opération avant
+    tout commencement des études d'avant-projet par le maître d’œuvre. Il peut préciser le programme et
+    l'enveloppe financière avant tout commencement des études de projet par le maître d'œuvre. »
+
+
+
+
+                                                       17
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Or, il appartient à une personne publique de définir et de mettre en œuvre la stratégie
+qui relève de sa seule prérogative. Le syndicat et la régie doivent donc établir leur stratégie et
+le modèle économique du site, en accord avec leurs financeurs publics.
+
+
+ Recommandation n° 1 (au syndicat et à la régie) : définir la stratégie et le modèle
+ économique du site, sans déléguer cette tâche à un tiers.
+
+        En réponse aux observations provisoires de la chambre, la directrice de la régie indique
+avoir engagé une réflexion sur la stratégie et le modèle économique de celle-ci. Le président de
+l’association et le président en fonctions du syndicat font état de l’ensemble des projets menés
+par l’association. Le président du syndicat considère par ailleurs que les travaux menés par
+l’association ont été importants et ont connu des avancées significatives, mais ils ont subi des
+ralentissements du fait d’une réorganisation interne jugée prioritaire du syndicat mixte.
+
+
+1.3.3 L’absence d’un réel projet scientifique et culturel validé par l’État
+
+                   Le projet scientifique et culturel (PSC) d’un musée de France
+       Le PSC constitue une feuille de route stratégique et doit faire l’objet d’une validation par
+   le ministère de la culture qui examine le projet, s’assure de sa cohérence avec les priorités
+   nationales et délivre un agrément officiel. Il est le premier document opérationnel et stratégique
+   d’un musée. Il en définit l’identité et les orientations, détermine des objectifs et analyse les
+   moyens nécessaires. C’est un outil de gouvernance qui constitue une feuille de route des actions
+   scientifiques et culturelles, déterminée en cohérence avec le cadre plus global des politiques
+   publiques. Le ministère de la culture recommande une mise à jour tous les cinq ans pour assurer
+   la cohérence avec l’évolution de l’établissement et ses projets.
+       L’article L. 441-2 du code du patrimoine le rend obligatoire pour tout « musée de France ».
+   Depuis 2016, le cadre juridique impose que le PSC des musées de France soit soumis à une
+   validation par l’État. La loi du 4 janvier 2020 a renforcé cette obligation, en précisant qu’il doit
+   être élaboré, adopté et validé dans le cadre d’une démarche collective et participative. La
+   circulaire n° 2007-007 du 26 avril 2007 portant charte de déontologie des conservateurs de
+   patrimoine et autres responsables scientifiques des musées de France pour l’application de
+   l’article L. 442-8 du code du patrimoine, spécifie (article 1.2.1) que ce PSC est conçu par
+   le conservateur du musée. L’octroi d’une subvention de l’État à un projet de construction,
+   d’extension ou de réaménagement d’un musée de France est subordonné à la validation préalable
+   de ce document prévu à l’article D. 442-15 du même code.
+
+        Le syndicat mixte du Familistère Godin dispose d’un document de décembre 2002
+estampillé « étape 2 », faisant office de PSC du musée. Celui-ci a été élaboré par le conservateur
+du musée, à partir du programme Utopia, mais n’a pas été validé par l’État. De par l’obsolescence
+du document et l’absence de validation des services de l’État, il ne peut être regardé comme un
+PSC. Il revient à l’organisme chargé du musée de solliciter la validation des services de l’État.
+
+
+
+
+                                                   18
+                                                   CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+        Le projet du Familistère a porté sur les bâtiments, le musée et le patrimoine immatériel.
+Il ne s’agit donc pas seulement de la gestion d’une collection, au sens du code du patrimoine,
+mais, selon la définition du Conseil international des musées, d’une « institution permanente, à
+but non lucratif et au service de la société, qui se consacre à la recherche, la collecte, la
+conservation, l’interprétation et l’exposition du patrimoine matériel et immatériel10 ».
+L’absence d’un PSC intégrant l’ensemble de ces dimensions limite le dialogue stratégique entre
+le Familistère et ses partenaires.
+        Le département de l’Aisne a assuré le financement de la réhabilitation des bâtiments,
+en lien avec l’État et la région Picardie devenue Hauts-de-France. En revanche, la définition du
+PSC peut aussi être confrontée à un manque de lisibilité des politiques publiques conjointes
+portées par l’État, la région, le département et les intercommunalités en matière d’éducation,
+de formation, de tourisme, et de culture. À titre d’exemple, le Familistère est bien intégré au
+schéma touristique de l’Aisne 2024-2028, et au projet de contrat régional de rayonnement
+touristique de la Thiérache et de l’Avesnois, mais ces documents ne définissent pas d’actions
+pour le site. Le pôle d’équilibre territorial et rural du pays de Thiérache n’a pas établi de plan
+d’action lié au site.
+        Le ministère de la culture n’a pas demandé la finalisation du PSC, en dépit des exigences
+réglementaires, et alors même que l’État a cofinancé des actions et qu’il participe à la réflexion
+sur le devenir du Familistère. L’État suit, de manière sectorielle, les trois dimensions culturelles
+du musée (liées à l’appellation Musée de France, au classement aux monuments historiques, et
+à l’action culturelle), ce qui amoindrit une approche globale11.
+        Le rapport d’activité annuel établi par la direction du site permet de rendre compte au
+comité syndical et d’informer les partenaires institutionnels. Pour autant, ces collectivités n'ont
+pas défini d’orientations et d’objectifs au syndicat, n’ont pas demandé l’actualisation du PSC
+ou son articulation avec leurs actions éducatives et culturelles. La direction du Familistère n’a
+eu qu’un contact limité avec les établissements publics du tourisme, ou avec les services de
+l’État. Ce travail partenarial limité a contribué à l’absence de validation de la phase IV du projet
+Utopia, en 2021, sans que l’association de préfiguration ne parvienne à le relancer, depuis 2023.
+La multiplication des études, pour un total d’1 M€ entre 2023 et 2026, par le syndicat et
+l’association n’a pas conduit à la définition d’une nouvelle stratégie pour le site du Familistère.
+        La chambre recommande de revoir la méthode de travail, en commençant par
+la validation d’un PSC intégrant les aspects touristiques et économiques du projet Utopia.
+Les dimensions scientifiques du Familistère sont désormais bien identifiées, même si elles
+doivent être actualisées. En revanche, leur articulation avec les autres politiques publiques doit
+être définie avec le concours des partenaires publics et privés du musée.
+
+
+ Rappel au droit n° 1 (au syndicat) : se doter, dans les meilleurs délais, d’un projet
+ scientifique et culturel, en application de l’article L. 441-2 du code du patrimoine.
+
+
+
+10
+     Le patrimoine culturel immatériel (PCI), défini par une convention internationale de l’Unesco de 2023, englobe
+     les pratiques, savoirs, traditions orales, événements festifs, arts du spectacle, savoir-faire artisanaux et
+     connaissances liées à la nature, transmis et recréés collectivement par les communautés.
+11
+     Par exemple, le Familistère a signé un contrat culture ruralité pour des résidences d'artiste, avant que le
+     ministère de la culture n’en confie la gestion aux intercommunalités. La communauté de communes en a donc
+     repris le suivi en régie directe, sans toutefois disposer de cette compétence.
+
+
+
+
+                                                        19
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        En réponse aux observations provisoires de la chambre, le président du syndicat et
+le président du conseil départemental confirment le caractère prioritaire de l’adoption du projet
+scientifique et culturel.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+        De la conception du programme Utopia, en 1998, jusqu’en 2021, le syndicat mixte du
+Familistère de Guise a su mener à bien la rénovation du site pour un coût total de 56,9 M€ HT.
+Une régie industrielle et commerciale a été créée, en 2005, pour la gestion du musée.
+En revanche, depuis 2021, le pilotage stratégique s’est avéré inadéquat pour porter la phase IV
+du programme Utopia. Seule la création de logements sociaux dans l’aile droite a été engagée,
+en partenariat avec CDC Habitat. Malgré des études successives, le projet scientifique et
+culturel du musée n’a pas été finalisé, ce qui a réduit l’ancrage du Familistère au sein du
+territoire. Le projet Familistère Campus a engendré un coût d’étude d’1 M€ entre 2023 et 2026,
+sans parvenir à faire émerger un accord de principe parmi les financeurs (État, région,
+département). La création d’une association de préfiguration financée par le département de
+l’Aisne a été une source de complexité supplémentaire, avec plusieurs étapes de redéfinition du
+programme. Il convient à présent de réaliser le projet scientifique et culturel du musée.
+
+
+
+
+                                               20
+                                              CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+2 DES ACTIVITÉS ADAPTÉES À L’ACCUEIL DU PUBLIC,
+  MAIS UN MUSÉE À REDYNAMISER
+
+                            Les missions assignées aux musées de France
+       Les missions des musées de France sont prévues à l’article L. 441-2 du code du patrimoine,
+   à savoir : 1. conserver, restaurer, étudier et enrichir les collections ; 2. rendre les collections
+   accessibles au public le plus large ; 3. concevoir et mettre en œuvre des actions d’éducation et de
+   diffusion visant à assurer l’égal accès de tous à la culture ; 4. contribuer aux progrès de la
+   connaissance et de la recherche ainsi qu’à leur diffusion.
+
+        Le public est accueilli au Familistère dans des conditions adaptées pour découvrir un
+site muséal original, au sein duquel la conservation des collections est garantie. Les activités
+culturelles et commerciales contribuent à la fréquentation du site, mais elles doivent être
+conçues en fonction d’objectifs de médiation et de rayonnement du site.
+
+2.1 Une stratégie de développement des publics à définir
+
+2.1.1 Un accueil des publics adapté aux missions d’une expérience muséale originale
+
+        Le Familistère répond à l’article L. 442-7 du code du patrimoine, qui dispose que
+« chaque musée de France dispose d’un service ayant en charge les actions d’accueil du public,
+de diffusion, d’animation et de médiation culturelles ». L’accueil des publics est assuré par
+les différents services de la régie du Familistère, qui assure la médiation et l’animation
+culturelle.
+        L’accueil du public correspond à l’orientation de l’esquisse de projet scientifique et
+culturel défini par le syndicat, avec une approche centrée, pour l’essentiel, sur le public adulte
+et les groupes, autour de la notion d’utopie et des réalisations historiques de
+Jean-Baptiste André Godin. Cette orientation ciblée a permis de répondre à une demande
+significative, le positionnant comme le musée le plus fréquenté de l’Aisne, sans pour autant être
+bien identifié à l’échelle de l’ensemble de la région Hauts-de-France.
+         L’aménagement et la muséographie du Familistère se sont concentrés sur les projets
+imaginés par Jean-Baptiste André Godin au XIXe siècle, ce qui permet aux visiteurs de
+comprendre l’ambition initiale et de pouvoir imaginer la vie quotidienne des habitants. Le projet
+est donc d’inscrire le musée au sein du site. Les expositions se déploient au sein du pavillon
+central, mais l’ensemble du site est utilisé pour l’accueil des visiteurs. Le concept est de
+reconstituer des expériences correspondant aux différents lieux : assister à un spectacle au sein
+du théâtre, se promener dans les jardins, déjeuner dans les anciens économats. Suivant cette
+approche, la bibliothèque publique du Familistère, propriété de la commune de Guise,
+est toujours en activité. Cette mise en scène originale est liée à la spécificité des bâtiments et
+du parc qui constituent, en tant que tels, une œuvre architecturale. Le musée se centre à la fois
+sur la production de l’usine Godin et sur la vie quotidienne des salariés, et des habitants,
+à la différence du musée de la mine de Lewarde. Il porte uniquement des collections en rapport
+avec le site et ne présente pas d’autres fonds de peinture ou sculpture, comme c’est le cas pour
+le musée de la Piscine à Roubaix.
+
+
+
+
+                                                   21
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Cette stratégie, définie dans l’esquisse de PSC de 2002, est restée l’objectif premier du
+syndicat, mais elle n’a jamais fait l’objet d’un programme d’action pour en préciser la mise
+en œuvre pour les différentes catégories de publics. Dès lors, les initiatives ont été menées,
+sans s’inscrire dans une approche globale et cohérente, ni bénéficier d’un suivi particulier par
+les équipes. Par exemple, le conseil scientifique n’a pas été créé. Les jeux, conçus pour les
+publics jeunes, ne sont à présent plus utilisables. Le musée déploie un dispositif
+d’ambassadeurs, mais l’association des amis du Familistère a été dissoute.
+        La muséographie du Familistère, ciblée sur l’expérience des visiteurs, avec l’idée de
+faire vivre une « utopie réalisée », n’est pas incluse dans une perspective plus globale des
+sciences et de l’industrie. Le syndicat n’a pas conclu de convention de partenariat plus large
+avec le Centre national des arts et métiers (CNAM), ou même avec la cité des sciences et
+de l’industrie. Selon une enquête de 2025 réalisée par le ministère de la culture, seulement 7 %
+des musées de France sont consacrés aux techniques et à l’industrie. Sur les 148 expositions
+d’intérêt national réalisées depuis 2020, seules trois étaient liées au patrimoine industriel, dont
+une sur la fabrication du verre, portée par l’écomusée de l’Avesnois.
+       La fréquentation du musée dépasse 60 000 visiteurs par an depuis 2014. Elle a connu
+une hausse continue depuis la création du syndicat, avant de culminer à 72 000 personnes
+en 2017, année du bicentenaire de la naissance de Jean-Baptiste André Godin. Tous les
+aménagements et commodités nécessaires à l’accueil du public ont été réalisés. Le site n’est
+pas accessible par le train, mais sa localisation facilite l’accès en voiture. Les visiteurs arrivent
+directement sur la place principale, entre le pavillon central et les économats, pour accéder à
+deux parkings à proximité immédiate.
+        Le Familistère est ainsi devenu le premier musée du département de l’Aisne, alors que
+les autres musées axonais accueillent près de 15 000 visiteurs par an, à l’exception du musée
+départemental de la caverne du Dragon, consacré au tourisme de mémoire de la
+Première Guerre Mondiale, autour du Chemin des Dames, qui reçoit 40 000 visiteurs.
+Le Familistère représente près de la moitié de la fréquentation totale des 15 musées de France
+de l’Aisne.
+        Après un pic de fréquentation, en 2017, le Familistère a connu, pour la première fois
+depuis sa création, une baisse du nombre de visiteurs, en 2018 et 2019, suivie d’une chute en
+2020 et 2021, en raison des fermetures imposées par la crise sanitaire (environ 25 000 personnes
+accueillies), avant de retrouver son niveau antérieur, en 2023 et 2024. Aucune action spécifique
+n’a été nécessaire pour rétablir ce niveau. À présent, la fréquentation individuelle a repris sa
+croissance (43 000 visiteurs en 2024, contre 38 100 en 2019), contrairement à l’accueil
+des groupes, qui reste en deçà des chiffres de 2019. Alors qu’il cherchait à être ouvert presque
+en continu (6 jours sur 7), le mode de fonctionnement se rapproche à présent de celui des autres
+musées. La fréquentation moyenne est de 189 visiteurs par jour en 2024, pour 345 jours ouverts.
+
+
+
+
+                                                 22
+                                                    CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                        Graphique n° 1 : Fréquentation du musée depuis sa création
+
+       80 000
+                                                                                  72 367
+       70 000                                                          65 290              62 340             64 901
+
+       60 000
+                                                           53 587
+       50 000
+
+       40 000
+
+       30 000
+
+       20 000
+
+       10 000
+
+            0
+
+
+
+
+Source : chambre régionale des comptes, à partir des données du syndicat et de la régie.
+
+        Les groupes représentent près de 33 % de la fréquentation totale, dont la moitié pour les
+groupes scolaires. Le musée connaît une forte activité d’avril à septembre, et une moindre
+fréquentation hivernale (décembre-janvier-février), auxquels s’ajoutent, le reste de l’année,
+des pics de fréquentation pendant les vacances scolaires intermédiaires et les ponts. Le suivi de
+la fréquentation s’effectue avec le logiciel de billetterie12. Une part limitée de la fréquentation,
+liée aux tarifs réduits (près de 22 %), correspond surtout à des étudiants, à des enfants de moins
+de six ans, et à des partenariats. L’accès à titre gratuit représente environ 10 % des visiteurs.
+         Les opérations nationales culturelles contribuent à la fréquentation. En 2023,
+1 575 personnes ont participé aux journées européennes du patrimoine, contre 1 775 en 2024.
+D’autres opérations nationales (nuit aux musées, journée d’architecture, rendez-vous au jardin)
+ou régionales (jardin en scène, pleine d’été) cofinancées par la région et l’État, ont une moindre
+visibilité.
+
+2.1.2 Une connaissance des publics à renforcer pour structurer la stratégie de
+      l’établissement
+
+        Le Familistère s’est fixé pour objectif d’atteindre 100 000 visiteurs, ce qui impliquerait
+d’adopter le PSC, ainsi que la stratégie des publics. À ce stade, cet objectif n’est pas atteignable,
+en l’absence d’un programme d’action adapté pour chacun des publics cibles. Le Familistère a
+engagé une réflexion, en 2024, autour de plusieurs axes qui n’étaient pas suffisamment
+développés jusqu’alors : le tourisme, l’ancrage territorial, la culture industrielle et scientifique,
+la typologie des publics (scolaires ; jeunes et étudiants ; famille ; seniors). Chacun de ces axes
+présente un potentiel de développement de la fréquentation.
+
+
+12
+     Le suivi de la fréquentation est réalisé via le logiciel Awoo, de la société Partenaires talents, acquis en 2017,
+     avec un croisement des données journalières recensées par les équipes, notamment en ce qui concerne le
+     nombre de personnes par groupe. Le musée proposant un billet unique pour la visite des collections
+     permanentes et des expositions temporaires, il n’existe aucune donnée qui permette d’objectiver l’éventuel
+     impact direct des expositions temporaires sur le niveau de fréquentation du musée.
+
+
+
+
+                                                          23
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le Familistère n’a qu’une connaissance limitée des attentes des publics, ce qui ne lui
+permet pas à ce stade de concevoir une stratégie adaptée. Des enquêtes annuelles de satisfaction
+(accueil, ambiance, information, locaux, sécurité) sont réalisées, selon lesquelles le taux de
+satisfaction est de plus de 90 %. Les visiteurs viennent de l’Aisne (15 %), du Nord (17 %),
+des trois autres départements situés dans la région (17 %), d’Île-de-France (13 %) et d’ailleurs
+(37 %).
+       Toutefois, aucune étude sur les publics n’a encore pu être menée. Il n’est donc pas
+possible de connaître le profil des visiteurs. Un questionnaire est diffusé auprès d’eux depuis
+juin 2025. L’analyse des réponses sera utile pour renforcer la connaissance des attentes
+des publics. La chambre recommande à l’établissement de réaliser une enquête sur les publics
+pour mieux identifier les attentes des profils types. Cette enquête devrait contribuer à enrichir
+les orientations du nouveau PSC, que ce soit sur la muséographie ou sur l’accueil et
+la médiation.
+        L’ancrage territorial pourrait également faire l’objet d’un plan d’action.
+Aucun aménagement spécifique n’amène les visiteurs vers la ville de Guise, les commerces du
+centre-ville et le château des ducs de Guise. Il n’y a pas de lien particulier avec l’usine Godin,
+toujours en activité et située à proximité immédiate du site. En 2022, le Familistère a établi
+un partenariat avec les fonderies de Sougland, situées dans la commune de Saint-Michel
+(Aisne), pour la visite de cette entreprise, et a prévu de renforcer ses liens avec le centre
+historique minier de Lewarde.
+        Plusieurs actions ont déjà été engagées, depuis 2021, pour renforcer l’attractivité
+touristique du site, en partenariat avec l’office de tourisme de la Thiérache. Selon une estimation
+du comité départemental du tourisme, la Thiérache accueille, chaque année, jusqu’à
+820 000 nuitées, et la vélo-route 3, qui passe à proximité du site, a une fréquentation de
+30 000 cyclistes par an. Le Familistère est ainsi labellisé « qualité tourisme ». L’ensemble des
+informations est traduit en anglais, mais pas encore en néerlandais et en allemand. La régie
+assure le suivi de la fréquentation des publics issus d’autres pays, qui s’établit à près de 5 %
+du nombre total de visiteurs. Des programmes à la journée associent des visites du château
+des ducs de Guise, du musée Matisse ou des villes de Laon, Fourmies, et Saint-Quentin.
+L’office de tourisme de cette dernière n’identifie pas le Familistère de manière spécifique.
+À ce stade, la fréquentation reste limitée. Par ailleurs, un réseau des 13 musées de la Thiérache
+a été créé, en 2025, par l’office de tourisme de ce territoire, ce qui peut permettre d’engager une
+dynamique sur le tourisme culturel. Ces actions sont encore trop récentes pour en établir
+un bilan, et elles ne s’inscrivent pas au sein d’une stratégie d’ensemble. Par conséquent,
+la chambre recommande au syndicat et à la régie d’établir conjointement une stratégie des
+publics adaptée.
+
+
+ Recommandation n° 2 (au syndicat et à la régie) : se doter d’une stratégie des publics
+ fondée sur des enquêtes périodiques de fréquentation.
+
+       En réponse aux observations provisoires de la chambre, la directrice de la régie indique
+avoir engagé l’élaboration d’une stratégie des publics.
+
+
+
+
+                                                24
+                                                    CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+2.2 Le patrimoine du Familistère : une préservation garantie, mais une
+    diffusion encore à améliorer
+
+2.2.1 La gestion des collections
+
+        Les collections appartenant au Familistère sont des « trésors nationaux », en application
+de l’article L. 111-1 1° du code du patrimoine. Ces biens publics sont, par conséquent,
+inaliénables et imprescriptibles (articles L. 451-5 et L. 3111-1 du même code). Ils ne peuvent
+être ni cédés ni détruits. La loi prévoit, en complément, des règles de gestion spécifiques
+(enrichissement, diffusion, inventaire, récolement) pour garantir leur préservation et l’accès du
+public. Le service de conservation du Familistère se compose d’un conservateur et d’un attaché
+de conservation, ce qui permet de mener à bien les missions prévues au code du patrimoine.
+        L’inscription au patrimoine de la Nation des collections du Familistère a été engagée
+en 1957, ce qui a permis de les enrichir, par étapes, sur plusieurs thématiques : les productions
+industrielles de la manufacture Godin, l’habitat et l’architecture du Familistère, l’œuvre de
+son fondateur et de son épouse, l’association coopérative du capital et du travail. Celles-ci
+permettent d’appréhender, de manière concrète, l’activité de l’usine, la vie quotidienne
+des employés et des habitants du Familistère, de 1840 à aujourd’hui. La gestion des collections
+n’a pas été mutualisée ou coordonnée avec les musées de la région sur des thématiques
+similaires, notamment l’écomusée de l’Avesnois. Au 31 septembre 2025, les collections
+se composent de 4 461 pièces, dont 210 en dépôt, auxquelles s’ajoutent 612 objets inscrits sur
+une liste administrative. L’établissement ne dispose pas d’un document de présentation des
+collections, ce qui pourra être établi.
+        Il a su enrichir ses collections avec un coût financier réduit, essentiellement par des dons
+de particuliers. La dernière acquisition à titre onéreux, cofinancée par le département de l’Aisne,
+date de 2019, avec six œuvres d’un coût total de 1 500 €. Les ajouts sont cohérents avec l’objet
+du musée, même si aucun document ne formalise la politique d’acquisition. Chaque don a été
+validé par le comité syndical et a fait l’objet d’un avis de la commission scientifique régionale
+d’acquisition sur l’intérêt public, préalable à l’inscription du bien à l’inventaire réglementaire
+des collections. Cet avis aurait dû être conditionné, par l’État, à la validation d’un PSC,
+en application du code du patrimoine.
+        Les collections ont été constituées en cinq étapes. Les deux premières sont issues du
+musée historique de Guise, aussi dénommé musée Marcel Migrenne13, constitué, en 1976, à partir
+du musée de la société du Familistère, créé dans les années 1920. Celui-ci avait réuni
+568 photographies, dont les plus anciennes sont des aristotypes14 représentant le Familistère et
+l’usine dans les années 1860. Une autre série de photographies prises en vue aérienne date
+des années 1920. Lors du lancement du programme Utopia, une troisième partie des collections
+a été inscrite, en 1999, à l’inventaire du musée, avec 925 œuvres et objets. La quatrième partie
+est constituée, entre 2000 et 2012, pour atteindre 3 554 pièces, dont près de 400 objets liés à
+la production de l’usine Godin, et près de 500 à l’activité de la société du Familistère
+(avec l’école, la bibliothèque, les activités sportives et musicales), ainsi que des pièces de mobilier
+et d’architecture conservées sur site.
+
+
+13
+     Marcel Migrenne était le bibliothécaire-conservateur du premier musée du Familistère.
+14
+     Un aristotype est le premier papier photographique présensibilisé et prêt à l’emploi fabriqué en grande quantité
+     à partir des années 1860, avant d’être remplacé, dans les années 1880, par une autre technologie.
+
+
+
+
+                                                         25
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Le musée bénéficie aussi de plusieurs dépôts réalisés entre 2002 et 2009, dont un par le Cnam, et
+un ensemble issu des archives départementales de l’Aisne. Enfin, depuis 2012, l’enrichissement
+des collections dépend des opportunités de dons. En 2024, le musée a pu intégrer 269 ouvrages
+de l’ancienne bibliothèque publique du Familistère, qui étaient détenus par un particulier.
+La pièce la plus ancienne est un poêle en fonte produit dans les années 1840, avant
+l’industrialisation de fabrication par les usines Godin.
+        La circulaire du 21 octobre 2025 relative aux principes et procédures relatifs aux
+acquisitions des musées de France et applicables aux libéralités indique que « la procédure
+interne d’acquisition doit être formalisée dans un document écrit, le cas échéant annexé au PSC,
+et ensuite validée en conseil d’administration pour les établissements publics ou en commission
+scientifique du musée ou par le chef d’établissement ». La chambre invite le syndicat à rédiger
+ce document et à le joindre au PSC, dont la chambre rappelle le caractère obligatoire.
+        Les collections sont dans un bon état général de conservation et ne nécessitent pas
+d’opération urgente de restauration. La dernière campagne importante a été réalisée pour le
+bicentenaire de la naissance de Jean-Baptiste André Godin, en 2017. De manière ponctuelle,
+11 opérations ont été réalisées, depuis la création du syndicat, avec des cofinancements du
+département et de l’État, dont la dernière, en 2021, sur deux appareils de chauffage et
+de cuisson, pour un total de 21 000 €. L’esquisse de PSC du musée souligne, de manière
+succincte, la nécessité d’une action constante portée à la restauration des œuvres. Néanmoins,
+aucun programme n’a été défini. Les collections sont conservées par l’établissement dans
+les réserves, au sein d’un bâtiment conçu en 2004 dans le respect des normes de conservation,
+ce qui permet de réduire le risque d’oxydation des pièces en fonte. La collection principale,
+composée de pièces en fonte émaillée, ne présente pas de risque majeur de détérioration.
+En revanche, le musée dispose également de photographies, de lettres ou de registres liés
+à l’activité du Familistère, qui imposent une plus grande vigilance.
+        Ce bâtiment de 350 m² a été conçu sur le site pour répondre aux besoins immédiats
+du musée. La capacité de cette réserve est à présent insuffisante pour y stocker l’ensemble
+des œuvres. Plusieurs pièces volumineuses, que ce soit des poêles ou des cuisinières,
+sont actuellement entreposées dans l’aile gauche du Familistère. Cette solution reste
+temporaire, et une réflexion est en cours pour déterminer une solution pérenne. Les archives du
+Familistère sont conservées par le Cnam, à Paris. Une réserve supplémentaire de 250 m²,
+nécessaire à la conservation des dons plus récents, est prévue par le syndicat.
+        L’établissement ne dispose pas d’un plan de sauvegarde des biens culturels situés
+au musée, alors que le site se situe en zone inondable. Il a connu deux crues historiques de
+la rivière Oise, en 1910 et 1993 (à 1,10 mètre), ainsi qu’une inondation, en 1954. Le bâtiment
+des réserves est surélevé sur pilotis à cette hauteur pour protéger les œuvres.
+         Toutefois, le décret n° 2005-1157 du 13 septembre 2005 relatif au plan Orsec15 crée, en son
+article 816, une obligation en matière de sauvegarde du patrimoine17. Un plan de sauvegarde des
+biens culturels doit mettre en place des mesures permettant de prioriser les œuvres en cas de sinistre.
+
+
+15
+     Ce décret vient en application de l’article 14 de la loi du 13 août 2004 de modernisation de la sécurité civile.
+     Les dispositions du décret Orsec ont été codifiées par décret n° 2014-1253 du 27 octobre 2014.
+16
+     Codifié à l’article R. 741-8 du code de la sécurité intérieure.
+17
+     Article R. 741-8 du code de la sécurité intérieure : « Les dispositions générales du dispositif opérationnel Orsec
+     départemental définissent […] 5° Les modes d’action communs à plusieurs types d’événements, parmi lesquels
+     ceux destinés à assurer : […] c) La protection des biens, du patrimoine culturel et de l’environnement ».
+
+
+
+
+                                                          26
+                                                      CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+       La chambre rappelle, dès lors, au syndicat son obligation d’adopter un plan de
+sauvegarde, dans les meilleurs délais, compte tenu des enjeux de conservation des collections,
+et d’une mise en jeu possible de sa responsabilité juridique en cas de sinistre.
+
+
+ Rappel au droit n° 2 (au syndicat) : adopter un plan de sauvegarde des biens culturels
+ pour l’ensemble des collections muséales, conformément à l’article R. 741-8 du code du
+ patrimoine.
+
+       En réponse aux observations provisoires de la chambre, le président du syndicat
+confirme le caractère prioritaire de l’adoption de ce plan de sauvegarde.
+
+2.2.2 Le travail d’analyse et de diffusion des collections
+
+       L’établissement satisfait aux obligations de connaissance de ses collections concernant
+l’inventaire18 et le récolement19,prévus aux articles L. 451-2 et D. 451-16 et suivants du code
+du patrimoine. L’inventaire est tenu en format numérique. Chaque don y est inscrit, après
+délibération du comité syndical, et après accord de la commission régionale d’acquisition des
+musées de France. Un exemplaire est édité, chaque année. Le premier récolement, achevé au
+31 décembre 2015, a recensé 3 779 œuvres, soit la totalité de celles inscrites à l’inventaire.
+Le plan du deuxième récolement n’a pas été présenté à l’assemblée délibérante. L’établissement
+doit à présent achever cette deuxième campagne, dont l’échéance était fixée au
+31 décembre 2025.
+        Les collections du musée pâtissent d’un manque de visibilité auprès du grand public.
+Le Familistère a conçu des outils pour y répondre, sans définir pour autant un plan d’action.
+À la date du 31 décembre 2025, près de 305 pièces sont enregistrées sur le site internet, soit à
+peine 6 % des collections. La chambre invite l’établissement à poursuivre ce travail, qui enrichit
+le porté à connaissance du grand public des œuvres qu’elle possède. Le site internet du musée
+est intuitif et complet, avec un plan en 3D du lieu et des vidéos, ce qui permet au visiteur de
+préparer seul sa visite avant sa venue au musée, et de réserver ses activités ou d’acheter un
+ouvrage en ligne.
+       Deux applications numériques ont été conçues : l’une, en 2014, sur la découverte des
+utopies dans le monde, et la seconde, en 2017, à partir du « livre des visiteurs et visiteuses du
+Familistère », signé par des personnalités entre 1864 et 1979. Depuis 2016, le Familistère a
+engagé une campagne de numérisation, dénommée « FamiliLettre », de la correspondance de
+Jean-Baptiste André Godin et de Marie Godet, en partenariat avec le CNAM. Celle-ci se
+compose de plus de 20 000 lettres écrites entre 1848 et 1908. Plusieurs d’entre elles sont mises
+en ligne sur le site internet du Familistère.
+
+
+
+
+18
+     Conformément aux articles D. 451-16 à D. 451-21 du code du patrimoine, l’inventaire permet de définir la
+     consistance de la collection en identifiant les œuvres appartenant au domaine public par leur inscription sur un
+     registre infalsifiable, dit inventaire réglementaire, titré, daté et paraphé par le professionnel responsable des
+     collections, dont il est fait une copie annuelle actualisée.
+19
+     Prévu à l’article 11 de l’arrêté du 25 mai 2004 précité, le récolement, réalisé par le conservateur, sous l’autorité
+     du responsable légal de l’établissement, vise à s’assurer que les biens sont correctement identifiés, décrits et
+     localisés.
+
+
+
+
+                                                           27
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        L’ensemble des travaux menés par le syndicat et la régie participe du rayonnement de
+la marque commerciale Godin. Toutefois, cela n’a pas été mené en collaboration avec
+l’entreprise devenue propriétaire de l’usine Godin, à Guise, qui dispose d’un espace muséal non
+accessible au grand public.
+
+
+2.3 Des activités culturelles, commerciales et de médiation adaptées, à
+    mieux coordonner
+
+2.3.1 Les expositions et une programmation culturelle ciblées
+
+        Les activités culturelles au sein du site se répartissent entre les expositions et le spectacle
+vivant. Celles-ci valorisent le patrimoine matériel et immatériel du Familistère avec un coût
+mesuré, mais n’ont pas permis de renforcer l’attractivité du site ou le lien avec le territoire.
+Il y aura lieu au sein du projet scientifique et culturel de clarifier les objectifs recherchés.
+        Le parcours visiteur de l’exposition permanente a été conçu en 2002, et cette
+scénographie pourrait être actualisée. Il est multiple, avec la possibilité de déambuler librement
+sur l’ensemble du site, avec aussi bien la découverte des bâtiments, des collections permanentes
+ou d’une exposition temporaire. Le pavillon central accueille 440 œuvres issues de l’inventaire
+(soit 9 % de l’ensemble des réserves) présentées au public. Il se prolonge avec trois autres
+espaces : au sein de l’économat, avec une salle d’introduction ; l’appartement de
+Jean-Baptiste André Godin sur l’aile droite ; et un lieu présentant le réseau international autour
+des « Fabriques de l’Utopie », développé en 2020 par les équipes du Familistère pour prolonger
+les outils déjà créés sur ce thème, pour un budget de 0,3 M€.
+         Les expositions temporaires enrichissent le parcours visiteur. Toutefois, le syndicat ne
+les a pas conçues pour renforcer l’attractivité du site à l’échelle régionale. Leur budget est donc
+maîtrisé. Neuf expositions temporaires ont été proposées entre 2020 et mai 2025, soit en
+moyenne une à deux par an, avec une programmation éclectique alternant des thèmes
+historiques ou contemporains comme, par exemple, une exposition de photographies20 du
+territoire, dans le cadre du festival « Les photaumnales », du 20 septembre 2025 au
+4 janvier 2026.
+        Les expositions sont conçues par le service de conservation du Familistère, avec ou sans
+commissaire associé, et peuvent s’accompagner de résidences d’artistes, toujours avec un coût
+réduit. Le programme annuel est présenté au comité syndical, mais les expositions temporaires
+ne font pas l’objet d’une programmation pluriannuelle, ce qui en limite l’anticipation,
+la négociation des coûts et le travail préalable de médiation. La chambre invite le syndicat et
+la régie à engager une réflexion sur la programmation des expositions temporaires sur un cycle
+pluriannuel.
+        De la même manière, la programmation culturelle aurait pu être mobilisée pour
+renforcer le rayonnement du Familistère. Le festival du 1er mai est devenu un temps fort de
+l’activité culturelle du site, avec une fréquentation sur le week-end de près de 8 000 personnes,
+dont près de 2 000 visitent le musée.
+
+
+20
+     Cette exposition est consacrée aux œuvres d’Alexa Brunet sur la Thiérache, et de Stéphanie Lacombe sur
+     la Champagne picarde.
+
+
+
+
+                                                     28
+                                                  CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+Pour autant, ce niveau de fréquentation reste réduit et n’a pas réellement contribué à la diffusion
+culturelle des collections. Un festival similaire peut atteindre jusqu’à 30 000 personnes21.
+Depuis la réhabilitation du théâtre, le Familistère a pu y organiser une programmation
+culturelle, avec une vingtaine de représentations par an, dont la moitié pendant le seul mois de
+juin, soit une fréquentation de près de 3 500 personnes. L’organisation de cette programmation
+pourrait faire l’objet d’un partenariat avec l’une des scènes nationales d’art du spectacle de la
+région Hauts-de-France.
+        Le Familistère dispose d’une stratégie de communication, depuis 2022, adaptée à sa
+programmation muséale et culturelle. Elle couvre le territoire situé entre Lille, Amiens, Reims,
+et dans une moindre mesure, l’ensemble de la région Hauts-de-France. Pour autant, le syndicat
+ne pourra renforcer l’attractivité du site sans s’inscrire dans un événement d’intérêt régional ou
+national.
+
+
+2.3.2 Un développement de la médiation à poursuivre
+
+        Près de deux tiers des visiteurs s’inscrivent à l’une des visites guidées en individuel ou
+en groupe. La médiation culturelle, qui consiste à créer du lien, de l’échange ou de la rencontre
+entre des œuvres et des publics, représente une activité essentielle pour le Familistère.
+Cette activité est indispensable pour faciliter la visite du Familistère, qui doit pouvoir être
+illustrée, surtout pour le patrimoine immatériel, à la différence d’autres types de collections plus
+accessibles. Dans cette optique, le syndicat et la régie ont accordé une place importante à
+la médiation, en y consacrant des moyens adéquats. Toutefois, ils n’ont pas défini de ligne
+directrice, en l’absence de PSC partagé. La médiation du Familistère se concentre sur
+les activités avec le public, mais pourrait incarner le patrimoine immatériel du musée, autour
+des enjeux d’éducation à la science et aux techniques.
+       Ce service se compose de cinq médiateurs, dont le responsable de l’équipe22. Le suivi
+des données d’activité a été renforcé, depuis 2022. Les bilans annuels restent succincts.
+L’offre de médiation est ajustée, chaque année, en fonction de l’actualité. En l’absence
+d’orientation, ces bilans ne permettent pas de vérifier l’adéquation des outils développés.
+        L’accès à cette offre de médiation est facilité par la tarification. Pour le tarif d’entrée de
+base de 11 €, celui de la visite guidée est majoré de 3 €. La participation est également de 3 €
+pour l’ensemble des autres offres de médiation. Cela permet à un visiteur de pouvoir passer
+toute la journée pour un coût complet de 17 €. Les visiteurs peuvent également utiliser une
+documentation et des « vidéo balade » (traduites en anglais et en néerlandais).
+       Chaque année, près de 500 groupes23 visitent le site, pour une capacité d’accueil de
+1 100 créneaux. Cette activité correspond à un tiers de la fréquentation totale du site, et
+se répartit de manière équilibrée entre les publics « adultes » et « scolaires ».
+
+
+
+21
+     Ce niveau de fréquentation est atteint, par exemple, par le festival des Turbulentes, organisé par la scène
+     nationale du Boulon à Vieux-Condé.
+22
+     La loi du 7 juillet 2016 prévoit que les visites guidées au sein des musées de France et des monuments
+     historiques sont dispensées par des guides-conférenciers titulaires d’une carte professionnelle.
+23
+     L’établissement comptabilise un groupe à partir de 20 personnes. Néanmoins, l’accueil de groupes de sept
+     personnes conduit à mobiliser un créneau, mais sans bénéfice du tarif de groupe.
+
+
+
+
+                                                       29
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Depuis 2019, le Familistère est également labellisé pour l’accueil de publics porteurs de
+handicap (auditif, mental, moteur et visuel), et dispose d’outils de médiation adaptés. Pour
+autant, les équipes de médiation ne mènent pas d’interventions hors les murs.
+       Le service de médiation a développé une offre de plus d’une douzaine de thématiques
+pour les différents aspects de la vie et de l’activité du Familistère. Des ateliers pour le public
+individuel sont proposés pour certaines journées spécifiques, comme les journées européennes
+du patrimoine. En outre, des ateliers de pratiques artistiques (sculpture, photo, mosaïque),
+d’expression (atelier porte-voix) ou de réflexion (salon des utopies), sont proposés avec une
+douzaine de formats différents24. Un « escape game » sur les thèmes « l’énigme de
+l’ingénieure » et « vol des statuts » est proposé depuis 2022. Une balade en réalité virtuelle a
+également été créée en février 2025.
+        Le service éducatif, avec deux enseignantes de l’Éducation nationale, a développé des
+actions à destination du public scolaire et jeune, avec des ateliers. Le Familistère a conclu des
+partenariats avec le collège et le lycée implantés à Guise. Néanmoins, le nombre de groupes
+scolaires reste limité (234 en 2024), même s’il progresse par rapport à 2022. Là aussi,
+la localisation du Familistère est un obstacle pour organiser des déplacements de groupes,
+au regard du coût des transports, même pour la vingtaine d’établissements du secondaire
+présents dans un rayon de 50 km. Une stratégie spécifique pour ce public reste à concevoir,
+en partenariat avec le rectorat et les collectivités concernées, afin de développer leur
+fréquentation.
+        De la même manière, peu de partenariats le conduisent à développer des actions
+culturelles dans et hors les murs du musée. Quelques actions (avec France Travail pour les
+demandeurs d’emploi, ou pour des dispositifs financés par la DRAC) sont menées, mais restent
+limitées. Au point que le familistère ne figure pas dans les documents stratégiques de la région
+et du département relatifs à la jeunesse, à la formation et à l’autonomie.
+        Enfin, la médiation n’est pas conçue en lien avec l’élaboration de la programmation
+culturelle (expositions, spectacle vivant et festival), et selon une ligne directrice commune,
+ce qui ne permet pas aux publics de bénéficier d’une offre globale. Par conséquent, la chambre
+invite le syndicat et la régie à combiner la définition de la programmation culturelle et
+la médiation, en recourant, en tant que de besoin, au CNAM et à la cité des sciences et
+de l’industrie.
+
+2.3.3 Des activités commerciales utiles à l’accueil du public
+
+       Le Familistère organise trois activités commerciales, qui renforcent la qualité de
+l’accueil des publics : la boutique, la restauration et l’accueil de séminaires d’entreprises.
+Celles-ci sont complémentaires et contribuent à l’attractivité du site. Elles représentent la moitié
+des produits de l’activité de la régie, qui veille à assurer leur équilibre économique. Pour la
+boutique, le prix des livres et des objets permet également de dégager une marge commerciale,
+avec des produits liés au musée et aux expositions temporaires. La boutique ne vend plus
+d’ustensiles de cuisine de la marque Godin depuis 2023, en raison de l’arrêt de la production à
+Guise, ce qui fait chuter le panier moyen dépensé par client.
+
+
+24
+     Par exemple, des visites thématiques, découvertes, contées, chantées, des café-signes, des expériences au
+     musée pour les 18 mois-3 ans, des ateliers dessins, de la sophrologie.
+
+
+
+
+                                                      30
+                                            CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+        Le Familistère accueille, chaque année, une cinquantaine de séminaires d’entreprises,
+avec des groupes pouvant aller jusqu’à 400 personnes. Le prix moyen annuel pour cette activité
+a doublé, entre 2022 et 2024, pour atteindre 45 € par personne. En revanche, la gestion de
+la restauration est une activité plus complexe à organiser en régie directe, ce qui a conduit
+le Familistère, en 2025, à en externaliser la gestion. Le restaurateur (retenu pour trois ans) verse
+au Familistère une redevance pour occupation temporaire du domaine public, composée d’une
+part fixe de 1 000 € par mois pour le loyer, et d’une part variable de 3,5 % du chiffre d’affaires
+la première année, puis de 5 % pour les deux suivantes.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      Le syndicat et la régie du Familistère remplissent conjointement les missions dévolues
+aux musées de France par le code du patrimoine.
+       Les collections sont préservées, grâce à une connaissance de l’ensemble des pièces.
+Le syndicat a assuré leur enrichissement à un coût réduit.
+       L’offre de médiation et les activités culturelles et commerciales sont adaptées au public.
+Ces activités, ainsi que le site internet et l’offre numérique, concourent à la notoriété du
+Familistère.
+        La chambre recommande la réalisation d’une enquête sur les publics, afin de mieux
+identifier leurs attentes, et de définir une stratégie de développement de la fréquentation.
+       Sur cette base, la régie et le syndicat pourront renouveler des partenariats stratégiques
+avec les autres acteurs de la culture, du tourisme et de l’éducation.
+
+
+
+
+                                                31
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3 UNE GESTION                     ADMINISTRATIVE                    ET       COMPTABLE
+  DÉFAILLANTE
+
+       La gestion administrative et comptable doit être améliorée pour les trois organismes
+(syndicat, régie et association), principalement en termes d’organisation du travail. Pour le
+syndicat mixte, les efforts doivent également porter sur les achats et le suivi patrimonial.
+
+
+
+3.1 Une organisation du travail à clarifier
+
+
+3.1.1 Une confusion entre les fonctions de direction du site et du programme Utopia
+
+        L’organisation des fonctions de direction du site, d’une part, et du pilotage du
+programme Utopia, d’autre part, a été modifiée à deux reprises, depuis 2021, avant d’être
+fusionnée, en octobre 2025. Elle est répartie entre la direction du syndicat, la direction de
+la régie, et à partir de 2023, s’ajoute la direction de l’association de préfiguration consacrée à
+la phase IV du programme Utopia.
+       Précédemment, le directeur général du syndicat de 2000 à mars 2025, assurait la gestion
+du syndicat et le pilotage du programme Utopia, sous la responsabilité du président du syndicat.
+De mars à octobre 2025, ce dernier a nommé un nouveau directeur du syndicat. Ce poste est
+vacant depuis octobre 2025.
+        Depuis la création de la régie, en 2005, son directeur était également nommé directeur
+général adjoint du syndicat mixte, ce qui assurait une cohérence entre l’action de ces deux
+organismes. À partir de 2021, sous la présidence de l’actuel ordonnateur du syndicat, ce lien a
+été rompu entre le syndicat et la régie. L’action de la directrice de la régie a été recentrée sur
+la gestion de l’accueil des publics, alors que le directeur du syndicat est responsable de
+la gestion des collections et des fonctions supports (communication, espaces verts, bâtiment) et
+assure le pilotage du programme Utopia.
+        À partir de 2023, la création de l’association de préfiguration du Familistère campus
+(APFC) a conduit à l’émergence d’un troisième acteur. Le directeur et gérant de la société Z,
+ancien prestataire du syndicat mixte (cf. paragraphe infra) a pris ses fonctions de directeur de
+l’association, en juillet 2023, dans le cadre d’un contrat à durée déterminée de droit privé, pour
+conduire l’ensemble des actions nécessaires à la réflexion sur la phase IV du programme
+Utopia. Les directeurs du syndicat et de la régie ont été associés aux travaux de réflexion de
+l’APFC. En revanche, les initiatives et les actions de l’association n’ont pas été concertées,
+jusqu’à supplanter le syndicat et la régie dans la direction du site et du programme Utopia.
+La chambre relève que cette multiplicité d’acteurs non encadrée a été source de
+dysfonctionnements.
+
+
+ Recommandation n° 3 (au syndicat, à la régie et à l’association) : clarifier le rôle du
+ syndicat, de la régie et de l’association dans la direction du site et du programme Utopia,
+ dans le respect de l’objet statutaire de chacune des structures.
+
+
+
+
+                                               32
+                                            CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+        En réponse aux observations provisoires de la chambre, la directrice de la régie indique
+avoir engagé la rédaction d’une fiche de poste précisant le périmètre d’intervention de la régie,
+dans le respect de son objet statutaire, afin de clarifier son rôle.
+
+
+3.1.2 Une organisation du travail à revoir
+
+       La chambre a relevé des irrégularités et des points d’amélioration dans l’organisation
+du travail, et invite le syndicat et l’association à veiller de manière plus stricte à l’application
+du cadre légal.
+
+
+       3.1.2.1 L’évaluation des fonctions de direction
+
+        L’article L. 521-1 du code général de la fonction publique précise que « l'appréciation
+de la valeur professionnelle d'un fonctionnaire se fonde sur une évaluation individuelle donnant
+lieu à un compte rendu qui lui est communiqué ». Il s’agit d’une obligation légale pour le
+syndicat mixte et la régie. L’association, quant à elle, reste libre de prévoir ce type de dispositif
+d’évaluation annuelle, qui serait néanmoins de bonne gestion au regard de son objet social.
+        La directrice de la régie a été évaluée chaque année. En revanche, le syndicat mixte et
+l’association n’ont pas mis en place de dispositif d’évaluation des fonctions de direction
+générale. Aucun objectif annuel n’a été assigné aux directeurs du syndicat et de l’association.
+Ainsi, la chambre rappelle au syndicat l’obligation d’évaluer le directeur sur l’atteinte
+d’objectifs fixés par la gouvernance et invite l’association à en faire de même.
+
+
+       3.1.2.2 Les modalités d’organisation du temps de travail
+
+         Début 2025, un audit interne a relevé de nombreux dysfonctionnements, ainsi qu’une
+organisation « à la carte », sans respect du cadre légal. Il a été relevé plusieurs irrégularités dans
+l’organisation de travail d’un agent de la direction, coordinateur général du programme
+UTOPIA : travail en distanciel sans autorisation, non-respect des cycles légaux de travail,
+absence d’autorisation de cumul d’activités, utilisation d’un hébergement du syndicat mixte à
+des fins personnelles et sans autorisation. Faute d’accord sur la mise en place d’une nouvelle
+organisation de travail, il a été mis fin aux fonctions de cet agent, par rupture conventionnelle,
+dont la convention a été signée le 13 mai 2025 pour une cessation définitive de ses fonctions au
+1er juillet 2025. Le montant de l’indemnité spécifique versée à l’agent a été fixé d’un commun
+accord à 35 000 €.
+        Par ailleurs, la rémunération du directeur de l’association a été augmentée de 50 % au
+1er janvier 2025. Sa rémunération brute mensuelle, pour son contrat à mi-temps, est passée de
+2 880 € à 4 320 €. Cette hausse représente un montant total de 20 045 €, de janvier 2025 à
+juin 2026. Elle contribue également à augmenter l’indemnité de fin de contrat à durée
+déterminée, de 10 080 € à 12 960 €. Pour autant, aucun avenant au contrat de travail n’est venu
+acter la modification du montant de la rémunération. L’absence d’acte juridique formalisant
+cette augmentation présente un risque de qualification d’abus de biens sociaux.
+
+
+
+
+                                                 33
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+En réponse aux observations provisoires de la chambre, le directeur de l’association indique
+que l’augmentation salariale correspond à une évolution des missions assumées au sein du
+syndicat mixte et à un surcroît significatif d’activité validé par les responsables de l’association
+et du syndicat mixte. La chambre rappelle que la réalisation de ce type de mission par une
+personne extérieure à un établissement public est interdite par le code général de la fonction
+publique et notamment l’article L. 334-1, et appelle le président à y mettre un terme.
+       De même, la responsable des ressources humaines25 indique avoir travaillé en distanciel
+à temps plein de 2020 à 2024, dans une ville située hors de la région Hauts-de-France.
+Ces dispositions contreviennent à l’article 3 du décret du 11 février 2016, qui fixe un nombre
+de jours minimum en présentiel.
+        L’affichage des plannings des agents du syndicat mixte indique clairement les jours
+télétravaillés26. A contrario, les missions d’accueil du public confiées aux agents de la régie
+sont peu compatibles avec le télétravail.
+         Le syndicat mixte n’a effectué aucune démarche auprès du comité social territorial du
+centre de gestion de la fonction publique territoriale de l’Aisne, et aucune délibération
+instaurant cette modalité d’organisation de travail n’a été prise. Le règlement intérieur du
+syndicat mixte à destination des agents27, quant à lui, a été rédigé en février 2011, avant la mise
+en place de cette organisation en télétravail. Le règlement intérieur de la régie du Familistère a,
+lui, été élaboré en février 2016.
+         La chambre appelle le syndicat mixte à respecter les textes relatifs à l’organisation du
+travail, et notamment le télétravail.
+
+
+3.2 Des achats du syndicat qui s’exonèrent du cadre juridique
+
+3.2.1 Des procédures à définir pour sécuriser les achats
+
+
+                             Les compétences de la commission d’appel d’offres
+        La commission d’appel d’offres (CAO) est une instance décisionnelle. Elle intervient
+     obligatoirement dans les procédures formalisées de marchés publics (appels d’offres, marché
+     négocié, dialogue compétitif, etc.), et facultativement dans les procédures adaptées. Les montants
+     au-dessus desquels sont déterminées les procédures formalisées sont fixés par le code de la
+     commande publique et peuvent varier d’une année sur l’autre.
+        Elle analyse les candidatures et les offres des entreprises et attribue le marché au candidat
+     présentant l’offre économiquement la plus avantageuse.
+
+
+
+
+25
+     En poste depuis août 2001.
+26
+     L’article 133 de la loi du 12 mars 2012 a reconnu la possibilité, pour les fonctionnaires notamment, d’exercer
+     leurs fonctions dans le cadre du télétravail tel, qu’il est défini à l’article L. 1222 9 du code du travail, tel que
+     précisé par le décret n° 2016 151 du 11 février 2016 modifié par le décret n° 2020 524 du 5 mai 2020.
+27
+     L’objet de ce règlement intérieur est le rappel des droits et obligations du personnel du syndicat mixte, la
+     formalisation des règles relatives à la gestion du temps de travail, le rappel de la réglementation en matière
+     d’hygiène et de sécurité, et en matière de discipline.
+
+
+
+
+                                                           34
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+       Le syndicat mixte, conformément à la règlementation, a procédé à l’élection des
+membres de la CAO28. Sa constitution respecte le CGCT, à savoir cinq membres titulaires et
+cinq membres suppléants. Le président du syndicat mixte n’a pas désigné de représentant et
+préside cette instance. La CAO est donc composée à l’identique du comité syndical. Elle se
+réunit en fonction d’attributions qui lui ont été conférées par le comité syndical, via un
+règlement spécifique à cette commission. Celui-ci a été voté lors des élections du comité
+syndical, en 2020, et n’a pas fait l’objet d’un nouveau vote après le renouvellement du comité,
+en 2021, ce qui devra être le cas après les élections de 2026.
+        Le syndicat mixte n’a pas défini de procédure en matière d’achat public. Aucun guide
+de procédure d’achats, règlement spécifique ou même formalisation d’une nomenclature achats
+n’ont été mis en place. Les achats réalisés en fonctionnement sont réalisés « au coup par coup ».
+Il n’existe aucune computation des achats qui permettrait de déterminer les procédures du code
+de la commande publique à respecter.
+        La chambre constate, par ailleurs, la mise en place d’un « comité d’analyse des offres »,
+dans le cadre de certaines procédures29. Celui-ci, dont la composition diffère selon les marchés,
+analyse les candidatures et les offres et procède à la remise d’un rapport d’analyse des offres à
+destination de la CAO.
+       Enfin, pour une procédure d’appel d’offres ouvert européen, portant sur une prestation
+de « maîtrise d’œuvre pour les aménagements intérieurs de l’aile gauche du Palais social destiné
+au Familistère Campus », le syndicat mixte a également créé un comité d’usage. Celui-ci est
+composé du directeur de l’APFC30, qui n’avait pas encore pris ses fonctions31 lors de l’analyse
+des candidatures et des offres32 (effectuées en juin 2023), et d’un représentant de chacune des
+deux sociétés faisant partie du collège des coopérateurs de l’APFC. Il est à noter également que
+le nom de l’intéressé est cité dans les documents de consultation établis en mai 2023.
+Les membres de ce comité d’usage ont également participé au comité d’analyse des offres pour
+ce marché, ce qui peut présenter un risque de conflit d’intérêts entre un organisme public et
+une personne privée intervenant sans titre.
+        Quant à la publicité des marchés, le site internet du Familistère Godin dispose d’une
+page sur les marchés publics. Le dernier marché en consultation concerne un marché de maîtrise
+d’œuvre, de 2023, dont le lien ne fonctionne plus. Les procédures sont dématérialisées,
+conformément au code de la commande publique, via la plateforme Xmarches. En revanche,
+le syndicat mixte ne publie pas les données essentielles (article R. 2196-1 du code de la
+commande publique) que sont : 1. la procédure de passation du marché ; 2. le contenu du
+contrat ; 3. l’exécution du marché et, le cas échéant, sa modification.
+        La chambre rappelle au syndicat mixte l’obligation de procéder à la publication des
+données essentielles de ses marchés, dans le cadre de l’accès à l’information. Elle l’appelle
+également à sécuriser ses achats, notamment par la mise en place d’un guide de procédure
+interne et d’une nomenclature achats.
+
+
+28
+     Les membres ont été élus le 29 septembre 2021.
+29
+     Marché de maîtrise d’œuvre pour les aménagements intérieurs de l’aile gauche et palais social pour le
+     Familistère Campus / Marché d’études de montage opérationnel, institutionnel, juridique et économique du
+     Familistère Campus.
+30
+     Association de préfiguration du Familistère campus.
+31
+     La prise de poste du directeur de l’APFC est le 1er juillet 2023.
+32
+     29 juin 2023.
+
+
+
+
+                                                      35
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.2.2 De nombreuses irrégularités dans l’exécution des marchés publics, susceptibles
+      d’engager la responsabilité du président du syndicat
+
+       Le syndicat mixte dispose d’un tableau de suivi des marchés 2020-2024 portant sur
+21 marchés33. Les marchés principaux portent sur des dépenses d’investissement et sont passés
+en procédure adaptée, sauf un marché de 2023 portant sur « la maîtrise d’œuvre pour les
+aménagements intérieurs de l’aile gauche du Palais social dédiée au Familistère campus »,
+passé en procédure formalisée avec une publication au BOAMP34 et au JOUE35. Les procédures
+appliquées et les publicités de ces marchés sont conformes au code de la commande publique.
+La chambre invite le syndicat mixte à indiquer les numéros de marché associés aux procédures.
+        La chambre a contrôlé quatre marchés, et a relevé 18 irrégularités, dont les principales
+sont présentées ci-après. Il ressort de ces éléments que le président du syndicat mixte n’a pas
+respecté les dispositions du code de la commande publique à de multiples reprises, à tous les
+stades des marchés, depuis 2020.
+
+
+          3.2.2.1 Des engagements effectués sans cadre juridique approprié
+
+
+3.2.2.1.1 Le paiement de prestations contractualisées dans le cadre d’un marché public à un
+          titulaire autre que celui retenu par le comité syndical dans le cadre de ce marché
+
+        Le 1er vice-président, par délégation du président du syndicat mixte, a signé un marché
+avec la société X, en avril 2021, à la suite d’une décision du comité syndical du 26 mars 2021
+sur des travaux d’aménagement intérieur de trois appartements dans le pavillon central du
+Familistère36.
+         De nombreuses irrégularités ont été relevées pour l’exécution de ce marché, notamment,
+la contractualisation sur la base d’une offre non conforme au dossier de consultation,
+la signature d’un procès-verbal de réception sans réserve, malgré 78 réserves identifiées,
+la non-application des pénalités de retard, et le paiement de factures à un titulaire différent du
+titulaire initial du marché.
+         Pour ce dernier point, la chambre relève que la société X, titulaire du marché, a réalisé
+des travaux au premier semestre 2021, mais que le syndicat mixte a mandaté l’intégralité des
+travaux à la société Y, dont le nom est très proche de celui de la société X, et qui a été créée
+trois mois après la signature du marché, pour un montant de 312 122 € TTC. Les numéros de
+SIRET et les RIB diffèrent. Mais l'adresse du siège social et la signature des deux sociétés sont
+identiques. Or, aucun avenant de transfert n'a été produit pour formaliser ce changement de
+titulaire du marché.
+
+
+
+
+33
+     Neuf marchés en 2020, quatre en 2021, quatre en 2022, deux en 2023, et deux en 2024.
+34
+     Bulletin officiel des annonces des marchés publics.
+35
+     Journal officiel de l’union européenne.
+36
+     Marché n°2021-smfg-001.
+
+
+
+
+                                                      36
+                                                   CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+        La chambre a identifié cette même irrégularité pour un marché signé également avec
+la société X, en octobre 2020, par le même vice-président, par délégation du président
+du syndicat mixte, autorisé par délibération du comité syndical du 15 septembre 2020, pour des
+travaux d’entretien de la verrière du pavillon central37 (phase ouest en tranche ferme et phase
+est en tranche conditionnelle). L’intégralité des travaux de la tranche conditionnelle a été
+facturée par la société Y, pour un montant de 108 548 € TTC, soit plus de 60 % du montant du
+marché (180 56438 €).
+        La chambre observe, enfin, que le service de gestion comptable (SGC) de Hirson a réglé
+les factures à ce tiers, sans disposer des pièces justificatives du changement de titulaire de ces
+deux marchés. Les marchés signés avec la société X ont été utilisés comme justificatifs de
+paiement39 pour les premiers mandatements à la Y. Le président du syndicat mixte a autorisé
+le paiement à une entreprise différente de celle retenue par le comité syndical, et le comptable
+public a validé ce paiement irrégulier.
+        Par ailleurs, le syndicat mixte n'a pas respecté les mesures d'exécution du contrat,
+notamment l'application des pénalités de retard prévues à l'article 7.2 du CCAP40. Malgré des
+retards constatés par le maître d'œuvre et consignés dans les comptes-rendus de chantier, aucune
+pénalité n'a été appliquée, y compris pour « la non-remise ou non diffusion des documents
+nécessaires à l’ordonnancement ou à la coordination des travaux (calendrier détaillé
+d’exécution, plans d’exécution, notes de calcul, notes techniques, études de détails, plans de
+synthèse, etc.) » fixée à 500 € par jour de retard calendaire. La chambre évalue ces pénalités de
+retard à plus de 350 000 €, supérieur au montant total des travaux payé à l’entreprise.
+      Enfin la chambre relève que la décision de réception de travaux, signée par le même élu,
+devenu entretemps président du syndicat mixte, fixe une date de fin de travaux sans réserve au
+17 novembre 2021, malgré la présence de 78 réserves listées dans deux annexes.
+        Celui-ci indique avoir procédé aux examens et vérifications nécessaires et constate que
+les épreuves prévues au marché ont été effectuées, les travaux et prestations ont été exécutés,
+les ouvrages sont conformes aux spécifications du marché public, les conditions de pose des
+équipements sont conformes aux spécifications des fournisseurs. Le syndicat mixte n'a pas
+transmis d’autres comptes-rendus de chantier. Il a mandaté l’intégralité du marché,
+le 20 décembre 2021, en présentant au comptable public un procès-verbal de réception
+des travaux sans réserves signé le 19 novembre 2021 et un état liquidatif du maître d’œuvre
+soldant l’ensemble de l’opération au 26 novembre 2021. Un document de suivi des réserves,
+établi au 22 mars 2022, liste les travaux restant à effectuer et indique que certaines prestations
+sont supprimées. Or, elles avaient déjà fait l’objet d’une facturation en décembre 2021.
+Cela concerne la restauration des sols et tommettes de l’appartement 218-219, et la pose de
+plinthes en bois.
+        En réponse aux observations de la chambre, le président en fonctions du syndicat
+reconnaît l’absence d’avenant de transfert et s’engage à les formaliser systématiquement.
+Il explique la décision de ne pas appliquer des pénalités de retard au regard de circonstances
+exceptionnelles.
+
+
+37
+     Marché n°2020-smfg-004.
+38
+     Retraité par la chambre. Des factures ont été liquidées sur ce marché, alors qu’elles ne la concernaient pas.
+39
+     Mandats 637 pour le marché de travaux d’entretien de la verrière du pavillon centre phase ouest et mandat 639
+     pour les travaux d’aménagement intérieur de trois appartements du pavillon central.
+40
+     Cahier des clauses administratives particulières, document contractuel du marché.
+
+
+
+
+                                                        37
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.2.2.1.2 Le paiement de prestations dans le cadre d’un marché public ne faisant pas partie de
+          l’objet du marché.
+
+        Le président du syndicat mixte a signé un marché de maîtrise d’œuvre avec un
+groupement de sociétés, dont le mandataire est l’une d’entre elles, pour « l’aménagement de
+l’aile gauche pour le Familistère Campus », à la suite d’une décision du comité syndical du
+27 juillet 2023. Dans le cadre de ce marché, le président du syndicat mixte, a également signé
+quatre devis supplémentaires41 pour des études portant sur les économats et la bibliothèque,
+pour un montant total de 29 093 € TTC.
+        Cependant, le président du syndicat mixte, également maire de Guise, a signé des
+prestations concernant la bibliothèque, qui ne relève pas du périmètre du syndicat mais de
+la commune de Guise, qui en assure la gestion. La chambre observe également que les devis
+sont des actes de régularisation, la date des devis coïncidant presque toutes avec celles de la
+facturation.
+        Ainsi, le président du syndicat mixte, a engagé des prestations hors marché, dont une
+partie a été réalisée sur des biens appartenant à la commune dont il est le maire. Dans ce cadre,
+le syndicat mixte est invité, si aucun obstacle juridique et réglementaire ne s’y oppose, à établir
+un protocole d’accord avec la commune pour obtenir le remboursement des prestations
+effectuées dans les bâtiments dont elle est propriétaire et facturées indûment au syndicat mixte.
+
+          3.2.2.2 Le paiement de prestations non réalisées ou hors cadre contractuel,
+                  conséquence de l’absence de vérification du service fait
+        La chambre relève que des marchés ont été payés dans leur intégralité, alors que les
+prestations n’ont pas été réalisées ou l’ont été partiellement.
+
+3.2.2.2.1 Marché de programmation artistique et direction technique du spectacle vivant
+       Pour les saisons culturelles 2019-2020 à 2023-202442, le syndicat mixte a signé, chaque
+        43
+année , un contrat avec l’association Furies, titulaire de cette prestation depuis 2017, pour la
+programmation artistique et la direction technique du spectacle vivant du Familistère.
+Le syndicat mixte n’a pas été en mesure de présenter les publications relatives aux mises en
+concurrence sur cette période. La chambre considère que cette prestation est récurrente, chaque
+année, et aurait dû faire l’objet d’un marché pluriannuel. Son montant cumulé, sur la période
+de contrôle, est supérieur à 68 900 €44.
+       En réponse aux observations de la chambre, le président en fonctions du syndicat
+indique que les prestations réalisées ont répondu aux besoins du syndicat mixte.
+
+
+
+
+41
+     Deux de ces entreprises indiquent, sur leurs documents, une extension du périmètre de leur mission initiale.
+     La chambre constate également que le dossier marché transmis par le syndicat mixte inclut l’ensemble des
+     documents portant sur ces prestations.
+42
+     Les périodes des saisons culturelles vont de septembre N à juin N+1.
+43
+      Pour les saisons 2019-2020 et 2020-2021, par M. Cochet, alors en sa qualité de vice-président, par délégation
+     du président du syndicat mixte / Pour les saisons : 2021-2022, 2022-2023 et 2023-2024, par M. Cochet en tant
+     que président du syndicat mixte.
+44
+     120 162 € depuis 2017.
+
+
+
+
+                                                        38
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+3.2.2.2.2 Marché « études de montage opérationnel, institutionnel, juridique et économique
+          du Familistère »
+         Ce contrat a été signé, par le président du syndicat mixte, avec un groupement
+d’entreprises, sur la base d’un cahier des charges faisant état des attendus sur ce marché, ainsi
+que sur l’offre présentée par ce groupement. Le syndicat n’a pas été en mesure de présenter les
+livrables conformes au cahier des charges et à l’offre du titulaire. Néanmoins, il présente un
+document de synthèse des entretiens menés entre le 29 mars et le 19 mai 2022, une maquette
+financière ainsi qu’un projet de statuts pour la création d’une association de préfiguration.
+Ainsi la société n’a pas réalisé la mission pour laquelle elle avait été retenue. Le syndicat mixte
+aurait dû dénoncer ce marché et procéder à une nouvelle consultation conformément à
+l’article L. 2195-1 et suivants du code de la commande publique. Par ailleurs, le président du
+syndicat a signé un avenant pour ce marché, hors période contractuelle, modifiant la répartition
+des honoraires entre mandataires.
+        Par la suite, l’APFC a recruté, le gérant de la société A, comme directeur. Celui-ci
+a ensuite fait réaliser l’objet premier de l’étude, confiée initialement à la société A, dans le cadre
+d’un autre contrat, par l’un des candidats qui avait été évincé en 2022. Les résultats de cette
+étude annoncée à l’assemblée générale du 5 juillet 2024 ont été présentés en assemblée générale
+du 5 juillet 2025. Le paiement des prestations hors marché est évalué par la chambre à 46 680 €.
+       En réponse aux observations provisoires de la chambre, le président en fonctions du
+syndicat reconnaît avoir fait évoluer les études attendues pour répondre aux besoins du syndicat
+mixte.
+
+3.2.2.2.3 Marché : « maîtrise d’œuvre pour les aménagements intérieurs de l’aile gauche du
+          Palais social dédié au Familistère campus »
+
+       Ce marché a été conclu entre le syndicat et un groupement de sociétés dont le mandataire
+est un cabinet d’architectes. Les études d’esquisse ont été payées à 100 %, alors qu’une
+délibération du comité syndical du 13 juin 2025 a décidé de la résiliation du marché,
+en indiquant solder financièrement la tranche ferme au stade d’avancement de 50 % pour les
+études d’esquisse. Le paiement de la prestation sans service fait est donc de 29 106 € TTC.
+
+        3.2.2.3 La possibilité de récupérer les sommes indûment versées
+
+       La chambre considère que la charge résultant de ces anomalies de facturation est de
+92 230 € pour les paiements indus aux entreprises. Lorsqu’aucune règlementation n’y fait
+obstacle, il convient au syndicat mixte de récupérer les sommes indûment versées.
+
+                          Tableau n° 2 : Détail de indus des marchés contrôlés
+
+     Titulaire                                       Marché                                   Montant en €
+Association Furies    Programmation artistique et direction technique du spectacle vivant             16 444
+                      Études de montage opérationnel, institutionnel, juridique et
+Groupement A                                                                                          46 680
+                      économique du Familistère campus
+Groupement            Maîtrise d'œuvre pour les aménagements intérieurs de l'aile gauche du
+                                                                                                      29 106
+mandataire            Palais Social dédiée au Familistère campus
+                                           Total                                                      92 230
+Source : chambre régionale des comptes, à partir des données du syndicat mixte.
+
+
+
+
+                                                     39
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Par ailleurs, la chambre recommande l’élaboration de protocoles d’accord, sous réserve
+de l’absence d’obstacles juridiques et réglementaires : 1. Avec la société Y pour déterminer le
+montant définitif, d’une part, des pénalités de retard dont le montant total excède le prix marché,
+et d’autre part, des prestations non réalisées ; 2. Avec la commune de Guise pour le
+remboursement des prestations effectuées dans les bâtiments dont elle est propriétaire et
+facturées au syndicat mixte.
+        Au regard de l’ensemble de ces observations, la chambre rappelle la nécessité d’une
+application stricte et rigoureuse de l’ensemble des règles de la commande publique pour
+garantir la régularité des engagements juridiques et comptables. Les données essentielles des
+marchés publics devront être publiées. La chambre recommande également la mise en place
+d’un guide de procédure interne, ainsi qu’une nomenclature des achats.
+
+
+ Rappel au droit n° 3 (au syndicat) : publier les données essentielles des marchés publics,
+ conformément à l’article R. 2196-1 du code de la commande publique.
+
+        En réponse aux observations provisoires de la chambre, le président en fonctions du
+syndicat indique mettre en place un dispositif de traçabilité des publications pour les procédures
+à venir.
+ Rappel au droit n° 4 (au syndicat) : garantir la régularité des engagements juridiques
+ et comptables, conformément au décret n° 2012-1246 du 7 novembre 2012 relatif à la
+ gestion budgétaire et comptable publique.
+
+ Rappel au droit n° 5 (au syndicat) : appliquer les règles du code de la commande
+ publique relatives à la définition du besoin et à l’exécution des contrats.
+
+ Recommandation n° 4 (au syndicat) : sécuriser les achats, notamment par la mise en
+ place d’un guide de procédure interne et une nomenclature achats.
+
+       En réponse aux observations provisoires de la chambre, le président en fonctions du
+syndicat s’engage à adopter un guide des procédures internes.
+
+
+3.3 Une gestion patrimoniale du syndicat mixte à conforter
+
+3.3.1 Un champ territorial d’intervention à clarifier
+
+        Le champ territorial du syndicat mixte, défini à l'article 2 des statuts, couvre l'ensemble
+du site du Familistère, sans détailler les parcelles et bâtiments entrant dans son périmètre
+d’intervention. La commune de Guise a mis à disposition, dans le cadre du transfert de
+compétence au syndicat, certains biens ou parcelles repris dans une convention spécifique
+signée entre les deux entités.
+        Par ailleurs, le syndicat a mandaté, en 2002, la société d’équipement du département de
+l’Aisne (SEDA) pour faire l’acquisition de l’ensemble des bâtiments du Palais social
+(pavillon central, ailes gauche et droite) et des appartements situés à l’intérieur.
+
+
+
+
+                                                40
+                                           CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+Le syndicat mixte est devenu propriétaire de ces biens, en 2008 pour le pavillon central, et
+en 2009 pour les ailes gauche et droite, soit les terrains et bâtiments référencés au cadastre sous
+les numéros AW de 172 à 175.
+        Dans un premier temps, le syndicat n’a pas été en mesure d’indiquer avec précision son
+périmètre d’intervention, hormis pour les bâtiments « écoles » et « bibliothèque », propriétés
+de la commune de Guise. À partir du relevé de propriété transmis par la commune de Guise, et
+de la convention de mise à disposition signée en 2004, la chambre a été en mesure de déterminer
+le périmètre d’intervention du syndicat (cf. tableau en annexe 5). Seules trois parcelles restent
+à caractériser, en raison d’informations contradictoires. Elles sont listées en tant que parcelles
+mises à disposition par la commune de Guise, mais aussi en tant que propriété du syndicat
+mixte. À ce jour, ce dernier n’a pas été en mesure de présenter un acte de propriété de ces
+parcelles. La chambre l’invite à s’assurer de sa pleine propriété des biens, et de la conformité
+des mises à disposition dont il bénéficie.
+        La chambre l’appelle également à actualiser ses statuts, en précisant son périmètre
+d’intervention.
+
+
+ Recommandation n° 5 (au syndicat) : actualiser les statuts en précisant le périmètre
+ d’intervention spécifique du syndicat mixte.
+
+       En réponse aux observations provisoires de la chambre, le président en fonctions du
+syndicat reconnaît la nécessité d’actualiser les statuts, mais que ce travail est suspendu à une
+redéfinition du projet pour le site et de la gouvernance.
+
+3.3.2 Un règlement budgétaire et financier à préciser
+
+        Le règlement budgétaire et financier (RBF) du syndicat a été adopté le 9 février 2024, à
+la suite du passage à l’instruction budgétaire et comptable M57, le 1er janvier 2024.
+        Il précise les éléments sur lesquels les élus doivent se prononcer. Il peut se limiter aux
+obligations légales minimales, mais également inclure des modalités de gestion
+supplémentaires, telles que le report des crédits afférents à une autorisation de programme,
+les règles internes de gestion (vote du budget, exécution, information des élus et des citoyens),
+et le rappel des normes budgétaires, comptables et financières (évaluation des provisions et
+dépréciations, amortissements, etc.).
+       Le RBF du syndicat reprend principalement les normes, principes et méthodes
+budgétaires, comptables et financières. La chambre lui recommande de le compléter pour
+l’adapter à sa gestion, et de préciser les choix sur les options offertes par la réglementation.
+
+3.3.3 Un bilan comptable insincère, conséquence d’un défaut de fiabilité dans le
+      recensement du patrimoine du syndicat mixte
+
+        Le suivi des immobilisations est une responsabilité partagée entre l'ordonnateur et
+le comptable public. Le recensement et l’identification des biens par un inventaire comptable
+incombe au syndicat mixte. La chambre n’a pu identifier ni les biens patrimoniaux propriétés
+du syndicat mixte, ni les biens mis à disposition par la commune de Guise, qui doivent faire
+l’objet d’une inscription à l’inventaire.
+
+
+
+
+                                                41
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Par ailleurs, elle relève des irrégularités dans l'affectation des prestations, notamment des
+dépenses non conformes aux objets des opérations, ce qui augmente le montant des dépenses
+éligibles aux subventions (cf. annexe n° 6). La chambre rappelle que ces pratiques faussent la
+valeur nette comptable de l’actif du syndicat et contreviennent à la réglementation.
+        Par exemple, des dépenses hors champ ont été intégrées dans l'opération de restauration
+des façades extérieures du pavillon central (opération 132 : 26 683 € TTC) et dans l’opération
+d'études de maîtrise d'œuvre pour l’aménagement intérieur de l’aile gauche (opération 141 :
+43 709 € TTC). Le syndicat mixte n'a pas sollicité l’autorisation du département de l’Aisne pour
+inclure ces travaux ou prestations dans les demandes de subventions. La chambre lui rappelle
+la nécessité de garantir l’homogénéité des opérations.
+        Par ailleurs, l’établissement n’a pas été en mesure de présenter un inventaire physique
+exhaustif des biens mobiliers. La chambre l’appelle à réaliser cet inventaire et à procéder à la
+mise au rebut des matériels hors service, le cas échéant. Le comptable public est, quant à lui,
+responsable de l’enregistrement et du suivi des immobilisations à l’actif du bilan. L’inventaire
+comptable de l’ordonnateur et l’état de l’actif du comptable doivent correspondre strictement
+pour assurer la fiabilité du bilan. Le syndicat dispose d’un inventaire comptable non concordant
+avec l’état de l’actif du comptable. La chambre relève un écart entre les deux documents de
+plus de 9 M€ (cf. annexe 7), ainsi que d’autres anomalies : des numéros d’inventaire différents,
+des valeurs d’origine des biens qui ne correspondent pas, des durées d’amortissement
+contradictoires, et donc des valeurs nettes comptables discordantes.
+        Au regard des anomalies identifiées, la chambre recommande au syndicat de rétablir la
+concordance entre son inventaire et l’état de l’actif du comptable public, conformément à la
+norme n° 6 du Recueil des normes comptables pour les entités publiques locales et à
+l’instruction budgétaire M57. Le CNOCP précise qu’à compter de la date d’entrée en vigueur
+de celui-ci, les biens culturels et historiques acquis sont comptabilisés à leur coût d’acquisition,
+ou pour ceux reçus à titre gratuit (dons, dations ou legs), à la valeur dite fiscale ou à la valeur à
+dire d’expert (norme 17 du Recueil).
+
+
+ Rappel au droit n° 6 (au syndicat) : mettre en place un inventaire physique complet des
+ biens, et fiabiliser l’inventaire comptable, conformément au Recueil des normes
+ comptables pour les entités publiques locales et à l’instruction budgétaire et comptable
+ M57, en veillant à sa concordance avec l’état de l’actif suivi par le comptable public.
+
+       En réponse aux observations provisoires de la chambre, le président en fonctions du
+syndicat s’engage à mettre en œuvre ce rappel au droit.
+        L’amortissement des immobilisations permet de constater la diminution de la valeur
+d’un actif et d’assurer les ressources nécessaires à son renouvellement. Les durées
+d’amortissement sont fixées par l’assemblée délibérante, en se basant sur la durée probable
+d’utilisation du bien ou sur les préconisations réglementaires. L’inventaire comptable du
+syndicat étant erroné, cela entraîne, de facto, un défaut de fiabilité des montants
+d’amortissement.
+        Les services de l’État, en 2003, ont classé le syndicat mixte dans la strate d’une
+collectivité de 2 000 habitants, ce qui lui conférait la possibilité de ne pas procéder à
+l’amortissement de ses biens. Néanmoins, il a décidé, dès sa création, d’amortir certains biens.
+
+
+
+
+                                                 42
+                                                 CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+Les critères portant sur ce classement, à savoir les compétences, l’importance du budget et
+le nombre et la qualification des personnes à encadrer ont évolué. La chambre invite le syndicat
+à interroger les services de l’État pour actualiser son assimilation à une strate de population.
+
+
+        La délibération fixant la durée des amortissements, actuellement en vigueur, a été prise
+le 25 mars 2010. La chambre relève que la rédaction d’un paragraphe de cette délibération est
+contraire à l’article R. 2321-1 du CGCT, et que le syndicat n’applique pas cette délibération
+pour une partie des biens amortis : 11 % des amortissements en cours ne coïncident pas avec
+les durées fixées dans la délibération45. Pour certains matériels, il est indiqué une durée
+supérieure à 99 ans. Par ailleurs, l’avis du CNOCP de 201246 précise que les biens historiques
+et culturels ne sont plus amortissables à partir de 2013. Si un amortissement sur ce type de bien
+est en cours, celui-ci se clôt au 31 décembre 2012. La chambre invite le syndicat à se conformer
+à cette réglementation.
+        Enfin, l’instruction budgétaire et comptable M57 impose l’amortissement des
+immobilisations à la date de mise en service du bien. Cette méthode constitue le régime de droit
+commun et s’applique de manière prospective. Seules les exceptions prévues par
+la réglementation sont autorisées, et il n’est pas possible d’y déroger de manière générale.
+La chambre constate des retards dans l’application de cette règle et demande au syndicat de
+se mettre en conformité avec la norme n° 6 du Recueil des normes comptables pour les entités
+publiques et les prescriptions réglementaires de la M57 sur la gestion des amortissements.
+
+
+ Rappel au droit n° 7 (au syndicat) : adopter une délibération fixant les modalités
+ d’amortissement des biens, conformément au Recueil des normes comptables pour les
+ entités publiques locales et à l’instruction budgétaire et comptable M57.
+
+       En réponse aux observations provisoires de la chambre, le président en fonctions du
+syndicat s’engage à mettre en œuvre ce rappel au droit.
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La chambre a identifié plusieurs irrégularités et points d’amélioration dans la gestion
+des trois organismes. La fonction de direction du site est à présent éclatée entre trois
+organismes, avec la création de l’association de préfiguration. La chambre leur recommande
+de rétablir une organisation du travail conforme aux statuts des trois entités. Le cadre du temps
+applicable à chacun devra également être clarifié.
+       Par ailleurs, la gestion des achats du syndicat mixte présente un grand nombre
+d’irrégularités. Il convient de veiller au respect du code de la commande publique.
+         De la même manière, la gestion patrimoniale devra être confortée pour en garantir la
+fiabilité.
+
+
+
+45
+     37 biens sur 319 immobilisations en cours.
+46
+     Avis n° 2012–07 du 18 octobre 2012 du conseil de normalisation des comptes publics (CNOCP) relatif aux
+     biens historiques et culturels qui liste les biens entrant dans cette catégorie et notamment les monuments
+     historiques
+
+
+
+
+                                                      43
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 UNE TRAJECTOIRE FINANCIÈRE CONTRASTÉE
+
+                                        Remarques liminaires
+     L’analyse financière porte à la fois sur chacune des trois entités, syndicat, régie et association,
+   mais s’emploie également à apporter une vision consolidée du résultat financier.
+       Chaque organisme a un objet déterminé. Le syndicat assure le portage des coûts administratifs,
+   la gestion des collections, ainsi que le financement du programme de rénovation du Familistère.
+   La régie est chargée de l’exploitation commerciale du site. L’association a un objet déterminé de
+   préfiguration, pour lequel elle finance des études et des charges de personnel. La gestion
+   financière et comptable est mutualisée pour la régie et pour le syndicat, depuis 2024.
+
+        La situation financière de la régie du Familistère suit une trajectoire déficitaire, alors
+que celle du syndicat mixte est satisfaisante. Leur capacité de financement se trouve sous
+contrainte, ce qui les a conduits à adopter un plan de retour à l’équilibre, en 2025. Toutefois,
+les perspectives pour 2026 manquent de lisibilité.
+
+
+
+4.1 Les déterminants d’exploitation de la régie mis à mal par la hausse des
+    frais de personnel
+
+        Les produits de la régie du Familistère se sont élevés à 1 M€ en 2025, un niveau
+supérieur à celui de 2019 (0,9 M€), après une baisse importante en 2020 et 2021 liée à la crise
+sanitaire. Ils se répartissent entre la boutique (18 %), le restaurant (36 %), et la tarification du
+musée (46 %). La tenue de la régie d’avances et de recettes n’appelle pas d’observation.
+
+
+Tableau n° 3 : Part moyenne des produits de gestion courante de la régie du Familistère (2020-2025)
+
+          boutique    restaurant    tarification musée
+
+
+         18%                       36%                                         46%
+
+
+
+   Source : chambre régionale des comptes, à partir des comptes de la régie.
+
+
+        Depuis 2020, les charges de gestion ont augmenté plus vite que les produits de gestion,
+ce qui a engendré un déficit d’exploitation. Les consommations intermédiaires de la régie se
+sont élevées à 0,39 M€ en 2024, après une augmentation correspondant à la reprise de l’activité,
+à la suite de la crise sanitaire. La valeur ajoutée est restée globalement stable et proche de
+l’équilibre, avec 0,66 M€ en 2024.
+
+
+
+
+                                                         44
+                                                   CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                                    Tableau n° 4 : Le personnel de la régie
+
+                       En €                          2020    2021          2022        2023    2024      2025
+Charges de personnel                                483 513 497 793       618 036     788 255 923 127    886 801
+Effectifs                                             42      41            41          50      56        49
+Nombre d’ETP                                        21,68   21,03         27,46       29,58   32,53       ND
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+       Pour autant, les charges de personnel ont augmenté de 0,43 M€ en 2024, par rapport
+à 2020 (de 0,48 M€ à 0,92 M€). Le passage des agents d’un contrat aidé vers un CDI, à partir
+de 2019, s’est accompagné d’une revalorisation de la quotité de travail moyenne47.
+
+4.2 Une situation financière équilibrée pour le syndicat
+        Les produits de gestion du syndicat se sont élevés à 1,7 M€ en 2025, après une
+augmentation de 0,4 M€ entre 2020 et 2024. Le département de l’Aisne apporte la majeure
+partie des produits, mais finance aussi des investissements pour un total de 2,3 M€ par an,
+en moyenne, entre 2020 et 2025. Ces financements se répartissent entre la contribution au
+fonctionnement (1,5 M€), après une revalorisation en 2021 dans le cadre d’un dialogue de
+gestion, et le remboursement du capital et des intérêts des emprunts et des subventions
+d’investissement (0,8 M€). La contribution de la commune de Guise a été de 0,16 M€
+en moyenne annuelle sur la période, et a connu une revalorisation similaire en 2021.
+
+         Tableau n° 5 : Contribution du département de l’Aisne au financement du Familistère
+
+                  En €                       2020             2021        2022           2023           2024
+Contribution au fonctionnement               1 260 050        1 556 341   1 610 000      1 532 000      1 575 000
+Remboursement du capital                       753 111          791 249     562 276        583 152        480 979
+Remboursement des intérêts                     187 473          146 455     116 622        108 673         84 607
+Subvention d’investissement                     40 177          107 260      20 000        220 869        164 265
+TOTAL                                        2 240 811        2 601 305   2 308 898      2 444 694      2 304 851
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+        Les charges de gestion du syndicat ont augmenté sur la période, passant de 1,4 M€
+en 2020 à 1,5 M€ en 2025. Après une forte augmentation entre 2020 et 2023 (notamment liées
+au coût de l’énergie), les charges à caractère général sont revenues à 0,6 M€ en 2025.
+Les charges de personnel ont augmenté de 0,64 M€ en 2020 à 0,81 M€ en 2024, avant une
+baisse modérée en 2025 à 0,78 M€. Les effectifs se composent des filières : 1. administrative
+(six agents) ; 2. technique (cinq agents) ; 3. culturelle (trois agents). Ils sont passés de 12 ETP
+en 2020 à 14,7 en 2023, avec l’augmentation de la quotité de travail lors du remplacement de
+trois agents contractuels.
+
+
+47
+     La quotité de travail moyenne est passée de 0,41 ETP/salarié à 0,64 ETP/salarié, et le coût salarial moyen de
+     25 800 € à 28 800 €/salarié, entre 2019 et 2024. Cela a concerné en particulier les équipes d’accueil
+     (+ 1,4 ETP), du restaurant (+ 2,4 ETP) et de la médiation (+ 3 ETP). Deux ETP supplémentaires ont concerné
+     le recrutement de trois personnes sur des fonctions de développement de l’activité, et dont les contrats
+     d’apprentissage s’achèvent en 2026.
+
+
+
+
+                                                         45
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                    Tableau n° 6 : Le personnel du syndicat
+
+                          En €                             2020        2021        2022        2023        2024
+Charges de personnel                                       647 662     639 919     727 602     777 651     814 142
+Effectifs                                                   14          15          14          15          15
+Nombre d’ETP                                                12          14         13,7        14,7        14,7
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+       L’appui financier du département de l’Aisne garantit au syndicat la couverture de ses
+charges de gestion, malgré les hausses constatées, ce qui permet d’assurer sa situation
+financière. Le syndicat conserve une situation financière équilibrée.
+
+
+
+4.3 Une capacité d’autofinancement sous contrainte pour le syndicat et la
+    régie, confortée par un plan de retour à l’équilibre
+
+        La capacité d’autofinancement du syndicat s’est améliorée en 2024 et en 2025,
+par rapport aux années antérieures. Celle-ci est principalement due à des économies sur
+l’activité culturelle et à la perception de subventions complémentaires sur des projets.
+Le financement propre disponible du syndicat varie en fonction des subventions perçues.
+       Il ne dispose pas d’un plan pluriannuel d’investissement adopté par le comité syndical,
+mais assure un suivi de l’exécution comptable des opérations. Les dépenses d’investissement
+correspondent, en quasi-totalité, à la mise en œuvre de programmes de rénovation. La structure
+financière du syndicat ne lui permettrait pas de financer de nouvelles rénovations sans
+les subventions, en quasi-totalité de l’État, de la région et du département.
+        Sur la période 2020-2025, 6,8 M€ de travaux ont été réalisés pour achever la rénovation
+de la voûte de l’une des deux ailes. Le syndicat a perçu 4,3 M€ de subventions d’investissement
+supplémentaires, provenant de l’État, de la région et du département, ainsi qu’1,6 M€ au titre
+du fonds de compensation pour la TVA, et a mobilisé ses fonds propres pour couvrir le besoin
+de financement restant. À titre de comparaison, le syndicat avait réalisé 30,6 M€ de travaux
+entre 2011 et 2019. Aucun emprunt supplémentaire n’a été souscrit sur la période. L’encours de
+la dette est passé de 4,9 M€ au 1er janvier 2020 à 1 M€ au 1er janvier 2026, avec une extinction
+prévue en 203148.
+
+
+
+
+48
+     L’encours de la dette ne présente pas de risque, avec 78 % classé A1 sur l’échelle de Gissler, et 22 %, A2.
+
+
+
+
+                                                         46
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+ Graphique n° 2 : Produits de gestion courante consolidés pour la régie et le syndicat de 2020 à 2024
+
+             3,5    Ressources d'exploitation     Ressources institutionnelles          total
+
+
+  Millions
+                                                                                                3,09
+             3,0                                           2,87                  2,88
+
+             2,5                       2,33
+                   1,96                                                                           1,91
+             2,0                                         1,80                    1,73
+
+             1,5                        1,75
+                   1,48
+             1,0
+
+             0,5                                         1,07                    1,15             1,19
+                   0,48                 0,58
+             0,0
+                   2020                 2021            2022                     2023             2024
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+        Le syndicat disposait de marges de manœuvre, en 2020, qu’il a mobilisées pour couvrir
+l’augmentation de ses dépenses, ainsi que les besoins de financement de la régie, avec quatre
+versements de subventions d’équilibre sans justification, au titre de l’article L. 2224-2 du CGCT,
+ou d’obligations de service public. À présent, le syndicat et la régie ont été contraints d’engager
+un plan de retour à l’équilibre, mis en œuvre en 2025, mais qui pourra nécessiter des actions
+complémentaires en 2026. Si ce contexte devait se prolonger et retarder un retour à l’équilibre de
+la régie, le syndicat et la régie devront définir une approche financière et juridique adéquate.
+Comme la chambre régionale des comptes l’a relevé dans un rapport de 2025, la situation
+financière du département de l’Aisne ne permettrait pas d’augmenter sa contribution.
+
+
+                          Graphique n° 3 : La trésorerie de la régie et du syndicat
+                             (en M€ et en nombre de jours de charge courante)
+
+
+
+
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                      47
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.4 Une absence de perspectives lisibles pour 2026
+
+       Les perspectives financières à moyen terme pourraient dépendre des orientations
+déterminées par le département de l’Aisne et par la commune de Guise, en tant que membres
+du syndicat mixte, en lien avec les principaux partenaires publics que sont la région
+Hauts-de-France et l’État. Cette réflexion se poursuit au sein de l’association de préfiguration
+du Familistère Coopératif (APFC), sans aboutir à un accord des principaux financeurs.
+        L’APFC est financée par le département, à hauteur de 0,6 M€, soit 0,2 M€ par an sur trois
+exercices, pour porter les réflexions sur l’avenir du site, avec une réfaction de 61 000 € au titre
+des économies budgétaires en 2024. L’association a établi son compte de gestion sur la période
+du 20 avril 2023 au 31 décembre 2024, avec un total de produits de 0,38 M€, et de charges de
+0,28 M€, soit un résultat de 0,1 M€. Les dépenses sur les exercices 2023 et 2024 se répartissent
+entre les achats (0,13 M€) dont plusieurs études de définition, et les charges de personnel et de
+fonctionnement (0,15 M€), avec deux postes : celui de direction et celui de chargé de mission.
+Ces deux emplois ont été créés sous la forme de contrats à durée déterminée de 36 mois,
+correspondant à l’objectif d’une fin de mission de préfiguration au 30 juin 2026, même si les
+statuts de l’association ne le précisent pas. Le budget 2025 de cette dernière a été présenté à
+l’équilibre. Au 31 octobre 2025, la trésorerie disponible peut lui permettre d’assurer son
+fonctionnement courant jusqu’au 30 juin 2026, mais sans pouvoir cofinancer d’autres études.
+       Dès lors, le syndicat et la régie doivent mener à bien la définition d’une stratégie et d’un
+nouveau modèle économique du site du Familistère, en accord avec les principaux financeurs
+publics. Dès à présent, le syndicat et la régie doivent être en mesure d’assurer le fonctionnement
+courant du site. À cette fin, la chambre leur recommande d’établir sans délai une prospective
+financière associée à un plan pluriannuel d’investissement.
+
+
+ Recommandation n° 6 (au syndicat et à la régie) : établir une prospective financière
+ associée à un plan pluriannuel d’investissement.
+
+       En réponse aux observations provisoires de la chambre, la directrice de la régie indique
+avoir engagé l’élaboration d’une prospective financière.
+
+
+
+
+                                                48
+                                           CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+        La répartition de la gestion du Familistère entre un syndicat et une régie industrielle et
+commerciale a été une garantie de la transparence des flux financiers. Le syndicat pilote
+les investissements de rénovation des bâtiments du site, alors que la régie emploie ses produits
+de gestion au financement des activités du musée.
+      Entre 2023 et 2025, l’association de préfiguration du Familistère Campus a accru les
+dépenses d’études sur les perspectives du site à hauteur de 0,6 M€.
+        Le déséquilibre des comptes de la régie issu de la crise sanitaire 2020-2021, mais aussi
+d’une augmentation non maîtrisée de la masse salariale à partir de 2023, a été compensé par
+le syndicat. Celui-ci et la régie ont engagé, depuis 2025, un plan de retour à l’équilibre.
+       Leur pilotage conjoint devra à présent s’appuyer sur une prospective financière, ainsi
+qu’un plan pluriannuel d’investissement.
+
+                                                *
+                                              * *
+
+
+
+
+                                               49
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                  ANNEXES
+
+Annexe n° 1.Fonctionnement de l’association coopérative du travail et du capital ....... 51
+Annexe n° 2.Liste des études réalisées par le syndicat mixte du Familistère Godin ...... 52
+Annexe n° 3.Le programme Utopia ................................................................................ 53
+Annexe n° 4.Les activités du musée................................................................................ 55
+Annexe n° 5.Liste des parcelles situées sur le site du Familistère Godin ....................... 56
+Annexe n° 6.Liste des dépenses hors opérations mandatées sur des opérations
+            faisant l’objet d’une subvention ................................................................. 57
+Annexe n° 7.Montants nets de l’inventaire comptable du SMFG et de l’état de
+            l’actif du comptable public – au 31 décembre 2024 (en euros) ................. 58
+Annexe n° 8.Situation financière de la régie ................................................................... 59
+Annexe n° 9.Situation financière du syndicat ................................................................. 61
+Annexe n° 10.Analyse consolidée................................................................................... 64
+
+
+
+
+                                                            50
+                                                                        CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+               Annexe n° 1.Fonctionnement de l’association coopérative du travail et du capital
+
+
+
+
+Source : syndicat mixte du Familistère Godin.
+
+
+
+
+                                                      51
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Annexe n° 2.Liste des études réalisées par le syndicat mixte du Familistère Godin
+
+
+Juillet 2021 : Rapport « Voltère Forhom et ESS Trinity avocats » phase 2 (juillet 2021) : étude
+d’ingénierie pour la faisabilité opérationnelle du Familistère campus : montage pressenti,
+hypothèses d’exploitation et projections financières
+Juin 2021 : Évènement « Familistère Acte 2 » animé par le groupement Voltere, Forhom et ESS
+Trinity avocats
+Novembre 2020 : Pré-programmation du Familistère Campus
+Octobre 2020 : Événement « Familistère Remix » : suite à l’étude Auxilia : marathon créatif :
+mobiliser, créer, imaginer des concepts, animé par Auxilia
+2016 : Étude Voltère : Étude d’ingénierie pour la faisabilité puis la programmation du
+Familistère campus (analyse des études déjà réalisées, analyse du marché : dispositifs de
+formation, « économie sociale et solidaire », recommandations et positionnement sur les
+composantes hébergement et formation, prédimensionnement pour la partie hébergement,
+identification des opérateurs pour la partie hébergement
+Septembre 2005 : Étude du bureau d’étude PARICA : Programmation du pavillon central
+Mai 2005 : Étude du bureau d’études PARICA : Programmation de l’appartement Godin et de
+la buanderie Piscine
+Décembre 2004 : Étude de Jean-Claude Wallach (art culture et développement) : éléments de
+réflexion et préconisations en vue d’une définition d’un cadre institutionnel de développement
+et de gestion des services publics
+Juin 2003 : Étude « Pingat-Bécard & Palay » (urbaniste & architecte associés) : les incidences
+de circulation et d’aménagement de la ville de Guise induites par le projet UTOPIA du
+Familistère Godin
+Décembre 2002 : Étude MaHoc : validation et faisabilité d’un ensemble hôtelier thématique au
+Familistère de Guise
+Décembre 2000 : Étude CDCités : stratégie d’intervention sur le patrimoine immobilier en
+copropriété du Familistère Godin : faisabilité des orientations retenues et propositions de mise
+en œuvre.
+
+
+
+
+                                              52
+                                                   CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                                  Annexe n° 3.Le programme Utopia
+        Le programme Utopia repose sur les articulations suivantes : 1. Le concept initial ancré
+dans le lieu et son histoire, dans la mixité des usages domestiques, sociaux, culturels et
+touristiques, pour une ambition croissante du local vers l’international ; 2. La programmation
+générale puis détaillée des contenus (culturels, scientifiques, artistiques, sociaux, touristiques,
+économiques) en adéquation avec des contenants : bâtiments classés au titre des monuments
+historiques, espaces publics mais aussi site internet ; 3. La définition des investissements et de
+leur portage qui aboutit à la création du syndicat mixte ; 4. Les modalités de l’exploitation et
+de la gestion des activités touristiques avec la création par le syndicat mixte d’une régie de
+service public industriel et commercial. Ce premier programme a été actualisé en 2008, puis à
+nouveau en 2016, mais les lignes directrices restent stables, ce qui en garantit la mise en œuvre.
+         L’arrêté du 4 juillet 1991 porte classement49 : des façades, toitures et verrières du
+bâtiment d’habitation central et de ses deux ailes, des façades et toitures des écoles, du théâtre
+en totalité, du groupe de bâtiments désignés sous le nom « économats »50, du kiosque à
+musique, de la place précédant le bâtiment d’habitation central avec le monument érigé à la
+mémoire de Godin. Cet arrêté leur confère le niveau de protection le plus élevé au titre des
+monuments historiques51 intégrant un périmètre de 500 mètres pour les abords au titre de
+l’article L. 621-30 du code du patrimoine.
+       Le conseil syndical du syndicat mixte52 a autorisé la signature d’une convention d’utilité
+publique au profit de la SEDA53 en vue de procéder à la restructuration du Familistère Godin
+et de réaliser le programme Utopia. La préfecture de l’Aisne, par arrêté du 17 juin 2005,
+a déclaré d’utilité publique le projet de restructuration du Familistère Godin et la réalisation du
+programme Utopia sur le territoire de la commune de Guise. Les services de l’État ont autorisé
+la SEDA à acquérir, à l’amiable, les immeubles nécessaires à la réalisation de cette opération
+dans un délai de cinq ans à compter de la publication de l’arrêté. Cet arrêté a été prorogé de
+cinq ans en 2010. Ces immeubles ainsi que les parcelles attenantes ont ensuite fait l’objet d’une
+vente au profit du syndicat mixte.
+        Les fonctions historiques du Familistère se répartissent entre 1. l’éducation, avec une
+école mixte et obligatoire jusqu’à 14 ans ; une crèche pour les plus jeunes (0 à 6 ans) ;
+des classes de formation à l’usine pour les plus âgés ; l’apprentissage de la natation grâce à une
+piscine à fond mobile accolée à la buanderie ; 2. la culture, avec un théâtre, construit dès 1870
+ainsi qu’une bibliothèque et un kiosque à musique ; 3. la vie quotidienne, avec un magasin
+coopératif de vente de produits de première nécessité à prix coûtant ; 4. l’hygiène, avec l’eau
+courante à tous les étages ; une buanderie collective pour laver le linge ; des espaces aérés et
+éclairés par des verrières ouvertes sur le ciel et des appartements traversants.
+
+
+
+
+49
+     146 835 édifices et immeubles sont protégés au titre des monuments historiques (classés ou inscrits) au
+     1er août 2025 (depuis l’année 1940). Données du site data.culture.gouv.fr.
+50
+     Ce bâtiment abritait à l’origine : la buvette, le casino, la boulangerie, l’alimentation et la salle d’escrime.
+51
+     Le premier niveau de protection est l’inscription.
+52
+     Par délibération du 17 mai 2002.
+53
+     Société d’équipement du département de l’Aisne.
+
+
+
+
+                                                         53
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Deux autres immeubles d’habitation plus éloignés du site principal n’ont pas été intégrés
+dans ce périmètre et sont aujourd’hui détenus par des propriétaires privés. La commune de
+Guise n’a pas transféré au syndicat mixte, le bâtiment « écoles » et la bibliothèque54.
+Néanmoins le périmètre d’intervention du syndicat mixte reste à clarifier. Le syndicat mixte
+indique être propriétaire de trois parcelles alors que la commune de Guise indique également
+en être propriétaire.
+         Le programme « Utopia IV » est structuré autour de quatre axes qui prolongent les
+3 phases précédentes : 1. Développer les transitions sociales, la citoyenneté et le développement
+culturel local en installant le projet dans sa dimension internationale : accueil des visiteurs,
+centre de documentation et de recherche des Fabriques de l’Utopie, atelier des pompes pour des
+résidences artistiques, projets numériques et multimédia, infrastructures d’éducation,
+de formation et de séminaires, structure et sécurité pour le Familistère campus dans l’aile
+gauche, dispositifs innovants pour les logements dans l’aile droite avec CDC Habitat ;
+2. Achever la restauration, la rénovation et la valorisation du patrimoine bâti, pour les façades
+et les toitures55 ; 3. Améliorer le cadre de vie urbain, paysagé et architectural, en réponse aux
+besoins de mobilité : fontainerie du jardin historique à restaurer, abords du Familistère avec des
+parkings adaptés, création de parkings touristiques aux abords, accueil de véhicules électriques
+(en lien avec le Pacte Sambre Avesnois Thiérache), aménagement du jardin public de la
+presqu’île, design dans les espaces publics, aménagement sur les existants ; 4. Compléter les
+aménagements muséographiques et artistiques ainsi que les équipements : extension des
+réserves, enrichissements et évolutions muséographiques et scénographiques, créations de
+corpus d’œuvres pour la cour sonore du pavillon central, aménagements et équipements des
+services techniques et autres.
+
+
+
+
+54
+     Toujours en activité.
+55
+     Pavillon central à achever au sud et à réaliser à l’ouest, au nord et à l’est. Aile droite pour toutes les façades.
+
+
+
+
+                                                            54
+                                                    CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                                Annexe n° 4.Les activités du musée
+
+         Tableau n° 7 : Évolution de la fréquentation journalière du musée entre 2019 et 2024
+
+                                             2019           2020           2021    2022           2023         2024
+Nombre réel de jours d’ouverture              338           207            211      343            355         345
+Nombre de visiteurs annuels                  62 325     22 230         25 981      53 934         66 034      65 135
+Nombre moyen de visiteurs par jour            184           107            123      157            186         189
+Source : chambre régionale des comptes, à partir des données de fréquentation de l’établissement.
+
+
+              Tableau n° 8 : Œuvres exposées lors des expositions temporaires au musée
+                               entre 2021 et 2025, et leur provenance
+
+                                                               Dont nombre Dont nombre
+                                                      Nombre                                                 Coût
+                                                                 d’œuvres       d’œuvres
+       Intitulé de l’exposition temporaire            d’œuvres                                             analytique
+                                                               provenant des provenant d’un
+                                                      exposées                                                en €
+                                                                  réserves     autre fonds
+Le monde rêvé de Pume Bylex                             100                 0               100             52 495
+(26/06/2020 – 19/07/2021
+Anima(ex)musica : bestiaire utopique
+                                                         12                 0               12              44 667
+(17/02/201 – 26/05/201)
+Une journée en utopie : collections des FRAC des
+                                                         85                 0               85              18 376
+Hauts-de-France (04/09/2021 – 14/11/2021)
+« Debout, toujours » de Stéphane Thidet
+                                                            1               0                1               6 200
+(04/06/2022 – 15/07/2022)
+En bonne compagnie ! Portraits collectifs du
+                                                         65                 35              30               5 323
+Familistère et du CRP/(15/09/2022 – 27/11/2022)
+Surface commune (28/10/2023 – 22/12/2023)                25                 0               25                 0
+Anima(ex)musica : bestiaire utopique
+                                                         16                 0               16              96 965
+(01/05/2024 – 22/09/2024)
+BD – Rue de la Grande Truanderie
+                                                         15                 0               15                400
+(02/04/2025 – 05/06/2005)
+Godin et la publicité (06/06/2025 – 02/11/2025)         130                 79              51              10 152
+Source : chambre régionale des comptes, à partir des recensements effectués par le syndicat.
+
+
+                       Tableau n° 9 : Dons d’œuvres au musée entre 2019 et 2024
+
+                                             2019           2020       2021        2022           2023         2024
+Nombre de dons                                 2                0           2       3              32              6
+Source : chambre régionale des comptes, à partir des données du syndicat.
+
+
+                                   Tableau n° 10 : Panier moyen par client
+
+      En €               2020                2021                   2022             2023                   2024
+Boutique                        36,86               37,82                  34,91            17,01                  17,10
+Économats                       17,19               18,59                  16,24            16,66                  16,36
+Source : chambre régionale des comptes, à partir des données de l’établissement.
+
+
+
+
+                                                        55
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Annexe n° 5.Liste des parcelles situées sur le site du Familistère Godin
+
+
+
+
+Source : chambre régionale des comptes, à partir des relevés de propriétés et de la convention de mise à
+disposition suite au transfert de compétence entre la commune de Guise et le syndicat mixte du Familistère Godin.
+
+
+
+
+                                                       56
+                                                CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+   Annexe n° 6.Liste des dépenses hors opérations mandatées sur des opérations
+                         faisant l’objet d’une subvention
+
+
+
+
+Source : chambre régionale des comptes, à partir des documents transmis par le syndicat mixte.
+
+
+
+
+                                                     57
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Annexe n° 7.Montants nets de l’inventaire comptable du SMFG et de l’état de
+               l’actif du comptable public – au 31 décembre 2024 (en euros)
+                                                                          Inventaire État de
+ Compte                              Intitulé                             comptable l’actif du         Écart
+                                                                          du SMFG comptable
+ 2031 Frais d’études                                                               0    46 284    - 46 284
+ 2051 Concessions et droits similaires                                             0      3 783     - 3 783
+ 2088 Autres immobilisations corporelles                                       3 902    14 651    - 10 749
+       Agencements et aménagements de terrains - Autres
+ 2128                                                                           0     43 120      - 43 120
+       agencements et aménagements
+ 21318 Constructions - Autres bâtiments publics                                 0 2 417 087 - 2 417 087
+       Installations générales, agencements, aménagements des
+ 21351                                                                          0 4 423 295 - 4 423 295
+       constructions - Bâtiments publics
+       Installations générales, agencements, aménagements des
+ 2138                                                                  48 474 606 36 813 928   11 660 678
+       constructions - Autres constructions
+215731 Matériel et outillage technique - Matériel roulant                   2 625      3 000          - 375
+       Matériel et outillage technique - Autre mat. et outillage de
+215738                                                                        813     10 315        - 9 502
+       voirie
+ 21578 Matériel et outillage technique - Autre matériel technique             396      1 625        - 1 229
+ 2158 Autres installations, matériels et outillages techniques             16 658     -2 466        19 124
+ 21611 Biens historiques et culturelles immobiliers-Biens sous-jacents    633 594     58 959      574 635
+ 21621 Biens historiques et culturelles mobiliers-Biens sous-jacents            0    304 053    - 304 053
+       Biens historiques et culturelles mobiliers - Dépenses
+ 21622                                                                          0    522 315    - 522 315
+       ultérieures mobilisées
+ 21713 Terrains aménagés autres que voirie                                      0      2 077        - 2 077
+ 21721 Plantations d’arbres et d’arbustes                                 569 871    559 333        10 538
+ 21738 Bâtiments privés - Autres constructions                                  0    687 359    - 687 359
+       Autres immobilisations corporelles - Installations générales,
+ 2181                                                                      38 278    765 717    - 727 439
+       agencements et aménagements divers
+ 21828 Matériel de transport - Autre matériel de transport                  2 812     10 267        - 7 455
+ 21838 Matériel informatique - Autre matériel informatique                 13 061     30 222      - 17 161
+       Matériel de bureau et mobilier - Autres mat. de bureau et
+ 21848                                                                      3 016     20 967      - 17 951
+       mobilier
+ 2185 Matériel de bureau et mobilier -Matériel de téléphonie                    0        419          - 419
+ 2188 Matériel de bureau et mobilier - Autres                              27 832    410 901    - 383 069
+ 2313 Immobilisations corporelles en cours – Constructions                506 746 10 608 908 - 10 102 162
+       Immobilisations corporelles en cours - Restauration de biens
+ 2316                                                                           0     49 092      - 49 092
+       historiques et culturels
+       Immobilisations incorporelles en cours - Avances versées sur
+  238                                                                           0     65 498      - 65 498
+       commandes d’immobilisations en cours
+       Autres immobilisations financières-Dépôts et cautionnements
+  275                                                                           0        537          - 537
+       versés
+ 27633 Créances sur des collectivités publiques – département                   0 1 821 038 - 1 821 038
+                               TOTAL                                   50 294 210 59 692 284 - 9 398 074
+Source : chambre régionale des comptes, à partir de l’état de l’actif du comptable et de l’inventaire comptable du
+syndicat mixte.
+
+
+
+
+                                                       58
+                                                         CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                             Annexe n° 8.Situation financière de la régie
+
+                                   Tableau n° 11 : Situation financière de la régie
+
+                En €                          2020          2021              2022           2023           2024        2025
+ Total des produits                           471 650       764 328         1 020 108      1 040 962       1 074 222   1 163 751
+ Total des charges                            684 385       707 169         1 000 968      1 192 358       1 320 806   1 231 136
+   dont consommations
+                                              200 425       208 662           382 441        403 623        397 065     343 789
+   intermédiaires
+   dont charges nettes de personnel
+   (y compris atténuations de                 483 513       497 793           618 036        788 255        923 127     886 801
+   charges)
+ Excédent brut d’exploitation             - 212 735          57 159            19 140      - 151 396       - 246 584    - 36 089
+ Résultat financier                               0               0                 0              0               0           0
+ Résultat exceptionnel (hors
+                                                4 029       339 087           - 41 905           669            426       1 760
+ cessions)
+ Capacité d’autofinancement
+                                          - 208 705         396 245           - 22 765     - 150 727       - 246 158    - 34 330
+ brute (CAF)
+ Annuité en capital de la dette                   0               0                  0             0               0           0
+ Capacité d’autofinancement nette         - 208 705         396 245           - 22 765     - 150 727       - 246 158    - 34 330
+ Recettes d’investissement hors
+                                                     0               0               0               0             0           0
+ emprunt (y compris cessions)
+ Financement propre disponible            - 208 705         396 245           - 22 765     - 150 727       - 246 158    - 34 330
+ Dépenses d’équipement (y compris
+                                                4 121           1 327            8 275         4 851         10 322         460
+ travaux en régie)
+ Besoin (-) ou capacité (+) de
+                                          - 212 826         394 918           - 31 040     - 155 578       - 256 481    - 97 740
+ financement
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+               Graphique n° 4 : L’évolution des produits et des dépenses d’exploitation (en €)
+
+                       1 400 000                                                               1 320 806
+                       1 200 000
+                       1 000 000                                                               1 074 222
+                         800 000        684 385
+                         600 000
+                         400 000       471 650
+                         200 000
+                               0
+                                       2020          2021            2022          2023         2024
+
+                                      Produits d'exploitation               Charges d'exploitation
+
+
+                       Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                                59
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                  Tableau n° 12 : Structure des charges de gestion courante de la régie
+
+                   En €                        2020          2021      2022      2023      2024      2025
+Charges à caractère général                    200 871       209 374 382 931 404 101 397 678 344 333
+Charges de personnel                           483 513       497 793 618 036 788 255 923 127 886 801
+Subventions (M43)                                    0             0         0         0         0         -
+Autres charges de gestion                            2             0         2         1         2         -
+Charges d’intérêt et pertes nettes de change         0             0         0         0         0         -
+Charges courantes                              684 385       707 169 1 000 968 1 192 358 1 320 806 1 231 136
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+                          Tableau n° 13 : Rémunération du personnel de la régie
+
+               En €                     2020          2021          2022      2023       2024       2025
+Rémunérations du personnel               348 711      311 903       466 626   608 018    708 811    660 257
++ Charges sociales                        78 871      130 243        73 782    90 808    119 829    189 039
++ Impôts et taxes sur rémunérations        1 666        1 636         8 852    12 610     13 378     20 593
++ Autres charges de personnel              9 596        9 120        17 432    19 224     21 000     16 912
+= Charges de personnel interne           438 843      452 903       566 693   730 660    863 018    886 801
++ Charges personnel externe (y c.
+                                          44 670       44 890        51 344    57 595      60 109           0
+accueilli)
+= Charges de personnel totale            483 513      497 793       618 036   788 255    923 127    886 801
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                       60
+                                                         CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                               Annexe n° 9.Situation financière du syndicat
+
+                                   Tableau n° 14 : Situation financière du syndicat
+
+                   En €                      2020          2021            2022        2023        2024        2025
+Produits de gestion (hors produits
+exceptionnels) (y compris production        1 593 535     1 855 177        1 913 357   1 849 388   2 027 513   1 719 252
+immobilisée, travaux en régie)
+  dont participations État                          0             0                0           0      35 000      21 204
+  dont participations région                        0             0                0           0      48 811       7 500
+  dont participation départements           1 260 050     1 556 341        1 610 000   1 532 000   1 575 000   1 450 000
+  dont participation communes                 152 876       153 063          160 000     170 000     180 000     180 000
+Charges de gestion (hors charges
+                                            1 401 102     1 643 693        1 739 342   1 773 870   1 702 195   1 518 506
+exceptionnelles)
+  dont charges à caractère général            647 785       724 135         955 467     990 643     868 446     616 875
+  dont charges nettes de personnel
+                                              647 785       724 135         955 467     990 643     868 446     785 250
+  (y compris atténuations de charges)
+  dont subventions de fonctionnement
+  aux associations et autres pers. de         100 000       273 668          50 000           0           0     110 000
+  droit privée
+Résultat de gestion                           192 433       211 484         174 016      75 518     325 318     200 745
+Excédent brut d’exploitation                  192 433       211 484         174 016      75 518     325 318     200 745
+Résultat financier                             22 686        13 498          11 312       9 947       4 039      52 246
+Résultat exceptionnel (hors cessions)               0             0               0           0           0           0
+(+/-) Titres au mandats annulés sur
+                                                     0            0           3 208      18 100      - 1 000        3 089
+exercices
+Capacité d’autofinancement brute
+                                              215 119       224 982         188 535     103 565     328 357     256 080
+(CAF)
+Annuité en capital de la dette                 762 364       791 249         562 277     583 153     604 889     627 521
+Capacité d’autofinancement nette             - 547 245     - 566 267       - 373 742   - 479 588   - 276 531   - 371 441
+Recettes d’investissement hors emprunt
+                                            2 219 385     1 932 365         401 240     317 687     994 060     973 703
+(y compris cessions)
+Financement propre disponible               1 672 140     1 366 097          27 499    - 161 901    717 528     602 262
+Dépenses d’équipement (y compris
+                                            2 911 099     2 058 686         473 390     907 838     291 792     144 603
+travaux en régie)
+Nouveaux emprunts de l’année                    1 000             0               0           0           0            0
+Encours de dette du budget principal au
+                                            4 229 443     3 438 194        2 875 917   2 292 764   1 687 876   1 060 355
+31/12
+Capacité de désendettement BP en
+                                              20            15              15          22           5          4
+années (dette/CAF brute du BP)
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                            61
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            Graphique n° 5 : L’évolution des charges et des produits de gestion du syndicat
+
+                   2 500 000
+
+                   2 000 000
+
+                   1 500 000
+
+                   1 000 000
+
+                    500 000
+
+                            0
+                                 2020          2021              2022          2023           2024
+
+                                      Produits de gestion               Charges de gestion
+
+
+                 Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+                 Tableau n° 15 : Structure des charges de gestion courante du syndicat
+
+                   En €                         2020             2021         2022           2023     2024     2025
+Charges à caractère général                   647 785 724 135 955 467 990 643 868 446 616 875
+Charges de personnel                          647 662 639 919 727 602 777 651 814 142 785 250
+Subventions (M43)                             100 000 273 668      50 000          0         0 110 000
+Autres charges de gestion                       5 654     5 971     6 273      5 577   19 608     6 382
+Charges d’intérêt et pertes nettes de change - 22 686 - 13 498 - 11 312      - 9 947   - 4 039 - 52 246
+Charges courantes                           1 378 416 1 630 195 1 728 030 1 763 923 1 698 156 1 466 261
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+                          Tableau n° 16 : Rémunération du personnel du syndicat
+
+               En €                      2020          2021               2022         2023          2024      2025
+Rémunérations du personnel               439 166       420 599            478 946      512 878       537 023   499 023
++ Charges sociales                       190 270       198 764            219 411      236 197       250 456   243 604
++ Impôts et taxes sur rémunérations        6 677         7 141              8 173        9 090         9 471     8 632
++ Autres charges de personnel             11 549        13 416              8 258        6 672         3 960         0
+= Charges de personnel interne           647 662       639 919            714 788      764 837       800 910   751 259
++ Charges personnel externe (y c.
+                                                 0                0        12 814        12 814       13 231    33 990
+accueilli)
+= Charges de personnel totale            647 662       639 919            727 602      777 651       814 142   785 250
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                            62
+                                                         CONTRÔLE COORDONNÉ - LE FAMILISTÈRE GODIN
+
+
+
+
+                           Tableau n° 17 : La capacité d’autofinancement brut du syndicat
+
+           Au 31 décembre en €                2020          2021            2022        2023        2024        2025
+Produits de gestion (A)                      1 593 535     1 855 177       1 913 357   1 849 388   2 027 513    1 719 252
+Charges de gestion (B)                       1 401 102     1 643 693       1 739 342   1 773 870   1 702 195    1 518 506
+= Excédent brut d’exploitation (A-B)           192 433       211 484         174 016      75 518     325 318      200 745
+- Résultat financier                            22 686        13 498          11 312       9 947        4 039      52 246
+- Titres et mandats annulés                          0             0           3 208      18 100      - 1 000       3 089
+CAF Brute                                      215 119       224 982         188 535     103 565     328 357     256 080
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                            63
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                        Annexe n° 10.Analyse consolidée
+
+                                    Tableau n° 18 : Produits de gestion consolidées
+
+                    En €                      2020          2021            2022         2023        2024    Total 20/24
+ Ressources d’exploitation                     480 930       582 399       1 073 991    1 147 304   1 185 279 4 469 903
+ Ressources institutionnelles                1 480 539     1 752 170       1 800 163    1 731 791   1 909 549 8 674 212
+ Total des produits de gestion               1 961 470     2 334 569       2 874 155    2 879 095   3 094 829 13 144 118
+Source : chambre régionale des comptes à partir des comptes de gestion du syndicat.
+
+
+                                    Tableau n° 19 : Dépenses de gestion consolidées
+
+                   En €                       2020          2021            2022         2023        2024    Total 20/24
+ Charges à caractère général                   848 656       933 509       1 338 398    1 394 744   1 266 124 5 781 431
+ Charges de personnel                        1 131 175     1 137 712       1 345 638    1 565 906   1 737 269 6 917 700
+ Total des charges de gestion                1 979 832     2 071 221       2 684 036    2 960 650   3 003 393 12 699 132
+Source : chambre régionale des comptes, à partir des comptes de gestion du syndicat.
+
+
+                                 Tableau n° 20 : Le fonds de roulement et la trésorerie
+
+       Le syndicat
+          Au 31 décembre en €                 2020          2021            2022        2023         2024       2025
+Fonds de roulement net global                  977 430     1 076 090       1 192 476     705 890    1 612 605           -
+   dont subvention à la régie                - 100 000     - 273 668         - 50 000           0           0   - 110 000
+- Besoin en fonds de roulement global        - 143 581       - 88 414        - 43 575    - 41 111       2 206           -
+=Trésorerie nette                            1 121 011     1 164 505       1 236 050     747 000    1 610 399           -
+
+       La régie
+          Au 31 décembre en €                2020          2021            2022         2023        2024        2025
+Fonds de roulement net global                 241 238       636 157         605 116      449 538     193 058           -
+   dont subvention perçue                     100 000       273 668          50 000            0           0     110 000
+- Besoin en fonds de roulement global          23 746        11 227          66 496      135 502      17 837           -
+=Trésorerie nette                             217 492       624 930         538 620      314 036     175 221           -
+Source : chambre régionale des comptes, à partir des comptes de gestion.
+
+
+
+
+                                                            64
+                             RÉPONSES AU RAPPORT
+                       D’OBSERVATIONS DÉFINITIVES
+
+                                         LE FAMILISTÈRE GODIN
+                                         Syndicat mixte du Familistère Godin,
+                                                          Régie du Familistère,
+                            Association de préfiguration du Familistère campus
+
+                                                                                     (Aisne)
+                                   Enquête régionale sur les musées en Hauts-de-France
+
+                                                              Exercices 2020 et suivants
+
+
+
+2 réponses reçues :
+
+- M. Hugues COCHET, Président du syndicat mixte du Familistère Godin.
+- M. Jean-Pierre BALLIGAND, ancien Président du syndicat mixte du Familistère Godin.
+
+
+
+
+Article L. 243-5 du code des juridictions financières :
+« Les destinataires du rapport d’observations disposent d’un délai d’un mois pour adresser au greffe
+de la chambre régionale des comptes une réponse écrite. Dès lors qu’elles ont été adressées dans le
+délai précité, ces réponses sont jointes au rapport. Elles engagent la seule responsabilité de leurs
+auteurs ».
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                Chambre régionale des comptes Hauts-de-France
+                 14 rue du Marché au Filé – 620212 Arras cedex
+
+
+                    Adresse mél : hautsdefrance@ccomptes.fr
+
+                     https://www.ccomptes.fr/fr/crc-hauts-de-france
+
+
+
+
+                Chambre régionale des comptes Hauts-de-France
+                 14 rue du Marché au Filé – 620212 Arras cedex
+
+                    Adresse mél : hautsdefrance@ccomptes.fr
+
+                  https://www.ccomptes.fr/fr/crc-hauts-de-france
+
+
+
+
+                                        66
+

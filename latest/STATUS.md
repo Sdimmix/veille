@@ -1,13 +1,13 @@
-# STATUS collecte - 2026-12-08T05:35 UTC
+# STATUS collecte - 2026-12-09T06:16 UTC
 
 - OK   RSS Le Monde - Une 16 articles <72h (16 dans le flux)
 - OK   RSS Le Monde - Économie 20 articles <72h (20 dans le flux)
 - OK   RSS Le Monde - Politique 20 articles <72h (20 dans le flux)
 - OK   RSS Le Monde - Société 20 articles <72h (20 dans le flux)
-- OK   RSS Le Figaro - Actualités 20 articles <72h (20 dans le flux)
+- OK   RSS Le Figaro - Actualités 19 articles <72h (19 dans le flux)
 - OK   RSS Le Figaro - Économie 18 articles <72h (20 dans le flux)
-- OK   RSS Le Figaro - Politique 9 articles <72h (20 dans le flux)
-- OK   RSS Le Figaro - Conjoncture 8 articles <72h (20 dans le flux)
+- OK   RSS Le Figaro - Politique 12 articles <72h (20 dans le flux)
+- OK   RSS Le Figaro - Conjoncture 16 articles <72h (20 dans le flux)
 - ÉCHEC RSS Les Échos - Une https://www.lesechos.fr/rss.xml : 403 Client Error: Forbidden for url: https://www.lesechos.fr/rss.xml
 - ÉCHEC RSS Les Échos - Économie https://www.lesechos.fr/rss/rss_economie.xml : 403 Client Error: Forbidden for url: https://www.lesechos.fr/rss/rss_econ
 - ÉCHEC RSS Les Échos - Politique https://www.lesechos.fr/rss/rss_politique.xml : 403 Client Error: Forbidden for url: https://www.lesechos.fr/rss/rss_pol
@@ -20,30 +20,30 @@
 - OK   RSS Le Parisien - Politique 100 articles <72h (100 dans le flux)
 - OK   RSS La Croix 50 articles <72h (50 dans le flux)
 - OK   RSS L'Humanité 20 articles <72h (20 dans le flux)
-- OK   RSS L'Opinion 55 articles <72h (250 dans le flux)
+- OK   RSS L'Opinion 93 articles <72h (250 dans le flux)
 - OK   RSS Marianne 20 articles <72h (20 dans le flux)
 - ÉCHEC RSS Le Point https://www.lepoint.fr/economie/rss.xml : 403 Client Error: Forbidden for url: https://www.lepoint.fr/economie/rss.xml
-- ÉCHEC RSS L'Express https://www.lexpress.fr/rss/alaune.xml : ('Connection aborted.', HTTPException('got more than 100 headers'))
-- OK   RSS Challenges 40 articles <72h (50 dans le flux)
-- OK   RSS La Tribune 20 articles <72h (20 dans le flux)
+- OK   RSS L'Express 60 articles <72h (100 dans le flux)
+- OK   RSS Challenges 50 articles <72h (50 dans le flux)
+- OK   RSS La Tribune 18 articles <72h (20 dans le flux)
 - OK   RSS Mediapart 10 articles <72h (10 dans le flux)
 - OK   RSS BFM - Économie 30 articles <72h (30 dans le flux)
 - OK   RSS BFM - Politique 30 articles <72h (30 dans le flux)
 - OK   RSS RMC 30 articles <72h (30 dans le flux)
 - OK   RSS Europe 1 50 articles <72h (50 dans le flux)
-- OK   RSS Public Sénat 44 articles <72h (60 dans le flux)
-- OK   RSS LCP 12 articles <72h (100 dans le flux)
+- OK   RSS Public Sénat 59 articles <72h (60 dans le flux)
+- OK   RSS LCP 21 articles <72h (100 dans le flux)
 - ÉCHEC RSS Acteurs publics https://acteurspublics.fr/rss/actualites : flux vide
 - ÉCHEC RSS Gazette des communes https://www.lagazettedescommunes.com/rss : 403 Client Error: Forbidden for url: https://www.lagazettedescommunes.com/arc
 - ÉCHEC RSS Banque des Territoires https://www.banquedesterritoires.fr/actualites/rss.xml : 404 Client Error: Not Found for url: https://www.banquedesterri
 - ÉCHEC RSS Capital https://www.capital.fr/economie-politique/rss : 404 Client Error: Not Found for url: https://www.capital.fr/economie-pol
 - OK   RSS Ouest-France 10 articles <72h (10 dans le flux)
-- OK   RSS 20 Minutes 29 articles <72h (30 dans le flux)
+- OK   RSS 20 Minutes 30 articles <72h (30 dans le flux)
 - OK   RSS Le JDD 50 articles <72h (50 dans le flux)
-- OK   RSS Reporterre 12 articles <72h (60 dans le flux)
-- OK   JO diagnostic 9450 fichiers, 4563 articles, 332 structures, exemples : ['20261206-002039/jorf/global/conteneur/JORF/CONT/00/00/55/19/55/JORFCONT000055195520.xml', '20261206-002039/jorf/global/section_ta/JORF/SCTA/00/00/55/19/57/JORFSCTA000055195717.xml', '20261206-002039/jorf/global/texte/struct/JORF/TEXT/00/00/55/19/55/JORFTEXT000055195524.xml']
-- OK   JO (DILA) 332 textes, 76 signalés, archives: ['JORF_20261206-002039.tar.gz', 'JORF_20261206-205548.tar.gz', 'JORF_20261207-212957.tar.gz', 'JORF_20261208-002515.tar.gz']
-- OK   BOAMP exemple de montants 26-117981 : ['valeurBasse=40000', 'valeurHaute=3500000']
-- OK   BOAMP 500 avis, 23 signalés
+- OK   RSS Reporterre 20 articles <72h (60 dans le flux)
+- OK   JO diagnostic 17530 fichiers, 8912 articles, 547 structures, exemples : ['20261207-212957/jorf/global/conteneur/JORF/CONT/00/00/55/19/55/JORFCONT000055195520.xml', '20261207-212957/jorf/global/conteneur/JORF/CONT/00/00/55/19/43/JORFCONT000055194340.xml', '20261207-212957/jorf/global/conteneur/JORF/CONT/00/00/55/18/17/JORFCONT000055181771.xml']
+- OK   JO (DILA) 547 textes, 136 signalés, archives: ['JORF_20261207-212957.tar.gz', 'JORF_20261208-002515.tar.gz', 'JORF_20261208-215442.tar.gz', 'JORF_20261209-025942.tar.gz']
+- OK   BOAMP exemple de montants 26-118893 : ['valeur=1145000']
+- OK   BOAMP 500 avis, 18 signalés
 - OK   TED 100 avis
-- OK   Cour des comptes 20 publications listées, 2 nouveaux PDF lus
+- OK   Cour des comptes 20 publications listées, 6 nouveaux PDF lus
