@@ -1,5 +1,9 @@
 # Rapports Cour des comptes / CRC (texte intégral dans rapports/)
 
+- 2026-12-10 | Commune de Rezé (Loire-Atlantique) | 257297 caractères | rapports/2026-12-10_ccomptes_commune-de-reze-loire-atlantique.txt | https://www.ccomptes.fr/fr/publications/commune-de-reze-loire-atlantique
+- 2026-12-10 | Établissement de coopération culturel (EPCC ) Centre Pompidou-Metz (Moselle) | 204948 caractères | rapports/2026-12-10_ccomptes_etablissement-de-cooperation-culturel-epcc-centre-pompidou-metz-moselle.txt | https://www.ccomptes.fr/fr/publications/etablissement-de-cooperation-culturel-epcc-centre-pompidou-metz-moselle
+- 2026-12-10 | Service départemental d'incendie et de secours de l'Orne (SDIS 61) | 283688 caractères | rapports/2026-12-10_ccomptes_service-departemental-d-incendie-et-de-secours-de-l-orne-sdis-61.txt | https://www.ccomptes.fr/fr/publications/service-departemental-dincendie-et-de-secours-de-lorne-sdis-61-0
+- 2026-12-10 | Communauté d'agglomération de Moulins (Allier) | 181251 caractères | rapports/2026-12-10_ccomptes_communaute-d-agglomeration-de-moulins-allier.txt | https://www.ccomptes.fr/fr/publications/communaute-dagglomeration-de-moulins-allier-0
 - 2026-12-09 | Commune de Château-Gontier-sur-Mayenne (Mayenne) | 193147 caractères | rapports/2026-12-09_ccomptes_commune-de-chateau-gontier-sur-mayenne-mayenne.txt | https://www.ccomptes.fr/fr/publications/commune-de-chateau-gontier-sur-mayenne-mayenne
 - 2026-12-09 | La situation financière de l’université de Lille | 213954 caractères | rapports/2026-12-09_ccomptes_la-situation-financiere-de-l-universite-de-lille.txt | https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille
 - 2026-12-09 | Région Île-de-France | 9972 caractères | rapports/2026-12-09_ccomptes_region-ile-de-france.txt | https://www.ccomptes.fr/fr/publications/region-ile-de-france-6

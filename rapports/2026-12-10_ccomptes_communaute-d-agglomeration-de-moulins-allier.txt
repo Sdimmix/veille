@@ -1,0 +1,3087 @@
+TITRE: Communauté d'agglomération de Moulins (Allier)
+PAGE: https://www.ccomptes.fr/fr/publications/communaute-dagglomeration-de-moulins-allier-0
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/ARA202659.pdf
+
+         RAPPORT D’OBSERVATIONS DÉFINITIVES
+                             ET SA RÉPONSE
+
+
+              COMMUNAUTÉ
+D’AGGLOMÉRATION DE MOULINS
+                                                                                                      (Allier)
+
+
+
+                                                                              Exercices 2019 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés, a
+                     été délibéré par la chambre le 2 septembre 2026.
+
+
+
+
+  124-126 boulevard Vivier Merle - CS 23624 - 69503 LYON cedex 03 - T +33 4 72 60 12 12 - auvergnerhonealpes@ccomptes.fr
+                                           COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+                                 AVANT PROPOS
+
+      La chambre régionale des comptes Auvergne-Rhône-Alpes a procédé, dans le cadre de
+son programme de travail 2025, au contrôle des comptes et de la gestion de Moulins
+communauté, pour les exercices 2019 et suivants.
+       Ce contrôle a été réalisé dans le cadre d’une enquête régionale, relative à la mise en
+œuvre de la compétence dite « gestion des milieux aquatiques et de la prévention des
+inondations » (GEMAPI) par les établissements publics de coopération intercommunale
+(EPCI). Il a donc porté exclusivement sur ce thème.
+       Il a été engagé par lettre du 9 septembre 2025, adressée à M. Pierre-André Périssol,
+président de la communauté d’agglomération Moulins communauté, seul ordonnateur en
+fonctions sur la période de contrôle.
+       Le contrôle a été mené sur pièces et sur place. L’entretien préalable à la formulation des
+observations, prévu à l’article L. 243-1 du code des juridictions financières, a eu lieu
+9 mars 2026 avec M. Périssol.
+        Délibéré par la chambre le 24 mars 2026, le rapport d’observations provisoires été
+notifié le 27 mai 2026 à M. Périssol, ancien ordonnateur, ainsi que le 7 juillet 2026 à
+M. Benoît Faivre, élu président de l’agglomération le 14 avril 2026.
+        Après avoir examiné les réponses écrites reçues, la chambre a arrêté les observations
+définitives ci-après, lors de sa séance du 2 septembre 2026.
+
+
+
+
+                                               2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                   TABLE DES MATIÈRES
+
+  SYNTHÈSE ................................................................................................................ 5
+  RECOMMANDATIONS ............................................................................................ 7
+  INTRODUCTION ....................................................................................................... 8
+  1 UN TERRITOIRE EXPOSÉ AU PHÉNOMÈNE DE CRUES ............................. 10
+    1.1 Le territoire et ses enjeux liés aux inondations ................................................ 10
+    1.2 Les compétences exercées par Moulins communauté ...................................... 11
+    1.3 L’organisation de la compétence GEMAPI ..................................................... 13
+  2 LA CONNAISSANCE DU RISQUE ET L’INFORMATION DE LA
+    POPULATION ....................................................................................................... 14
+    2.1 La planification du risque d’inondation, déclinée à partir de la directive
+        « inondation » ................................................................................................... 16
+        2.1.1 Le plan de gestion du risque d’inondation Loire-Bretagne ..................... 18
+        2.1.2 La stratégie locale de gestion du risque d’inondations (SLGRI) et
+              le plan de prévention du risque d’inondations (PPRI) du territoire
+              du secteur de Moulins ............................................................................. 19
+        2.1.3 Les plans de préventions du risque d’inondation des autres
+              territoires de l’agglomération .................................................................. 22
+    2.2 La prise en compte du risque d’inondations dans les schémas de l’agence
+        de l’eau Loire-Bretagne .................................................................................... 23
+    2.3 La planification du risque dans les schémas régionaux d’aménagement
+        de développement durable et d’égalité des territoires (SRADDET) ................ 24
+    2.4 La mise à jour de la connaissance dans le contexte du changement
+        climatique ......................................................................................................... 25
+    2.5 La surveillance et la prévision des crues .......................................................... 26
+    2.6 L’information auprès de la population ............................................................. 27
+        2.6.1 L’information documentaire ................................................................... 27
+        2.6.2 Les autres moyens d’information ............................................................ 28
+        2.6.3 La préparation de la gestion de crise ....................................................... 28
+  3 LES ACTIONS DE PRÉVENTION ...................................................................... 31
+    3.1 La prise en compte du risque d’inondations dans l’aménagement du
+        territoire ............................................................................................................ 31
+        3.1.1 Dans la stratégie locale de gestion du risque d’inondations
+               (SLGRI) ................................................................................................... 31
+        3.1.2 Dans le schéma de cohérence territoriale ................................................ 32
+        3.1.3 Dans le plan climat air énergie territorial ................................................ 37
+    3.2 La gestion des digues ....................................................................................... 37
+        3.2.1 La gestion du système d’endiguement : de la stratégie locale de
+              gestion du risque d’inondations de 2018 aux orientations du plan
+              de gestion du risque d’inondations de 2022 ............................................ 39
+
+
+
+
+                                                                  3
+                                                        COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+        3.2.2 Un transfert de la compétence en matière de gestion des
+              digues, assorti d’une période de transition de 2018 à 2023 .................... 40
+        3.2.3 Un transfert complet depuis le 1er janvier 2024 ...................................... 43
+        3.2.4 La convention de gestion confiée à l’établissement public Loire ........... 44
+4 LA PRÉVENTION DES INONDATIONS DANS LES FINANCES
+  PUBLIQUES LOCALES ....................................................................................... 47
+  4.1 Situation financière de l’agglomération ........................................................... 47
+  4.2 Le financement de la prévention des inondations ............................................ 48
+      4.2.1 Une action phare avant 2024 : la contribution à la sécurisation des
+            digues ...................................................................................................... 48
+      4.2.2 Les actions à partir de 2024 et leur financement ..................................... 49
+      4.2.3 L’intégration des digues dans l’actif de la communauté ......................... 52
+ANNEXES ................................................................................................................ 54
+
+
+
+
+                                                              4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      SYNTHÈSE
+
+        La communauté d’agglomération de Moulins se situe dans le bassin versant Loire
+Bretagne et est traversée par deux cours d’eau sujets au risque d’inondations de la Loire et de
+l’Allier. Dix-huit des quarante-quatre communes la composant sont ainsi assujetties à des plans
+de prévention du risque d’inondation. Six d’entre elles, riveraines de l’Allier (dont Moulins),
+ont de surcroît été classées par l’État comme territoire à risque important d’inondation, ce qui
+implique un certain nombre d’obligations de planification et de prévention en la matière. Enfin,
+Moulins et Bressolles sont concernées par un système d’endiguement d’une dizaine de
+kilomètres de long, comprenant des digues de défense.
+        Tirant les enseignements de cette configuration territoriale particulière, la communauté
+a choisi de se doter de la compétence en matière de gestion des milieux aquatiques et de
+prévention des inondations (dite GEMAPI), dès 2016, alors qu’elle n’y était pas encore obligée
+par la loi.
+
+            Des documents relatifs au risque d’inondation obsolètes ou
+       manquants, une information de la population minimaliste
+       Divers documents de planification sont réglementairement requis concernant le risque
+d’inondations, qui encadrent eux-mêmes l’aménagement des territoires concernés.
+        D’une part, les schémas de l’agence de l’eau Loire Bretagne : schéma directeur
+d’aménagement et de gestion des eaux (SDAGE) et schéma d’aménagement de gestion des
+eaux (SAGE) organisent la gestion des cours d’eau à diverses échelles. Moulins communauté
+est concernée par un SDAGE et deux SAGE, qui évoquent pour ce qui concerne la rivière Allier,
+le risque d’inondations, avec des conséquences en matière de gestion des milieux aquatiques.
+        D’autre part, le plan de gestion du risque d’inondation Loire Bretagne a été décliné dans
+une stratégie locale pour ce qui concerne le territoire à risque important d’inondation autour de
+la commune de Moulins. Cette stratégie, qui n’est plus requise par la loi depuis le 19 mai 2026,
+n’avait toutefois pas été mise à jour depuis 2018. En outre, aucun programme d’actions de
+prévention des inondations (PAPI) n’a été adopté. Ce dernier constitue pourtant une feuille de
+route essentielle au vu des caractéristiques du territoire.
+        L’information délivrée aux populations par la communauté sur le risque d’inondation
+existe, mais elle est minimaliste et mériterait d’être enrichie. La préparation à la crise devrait
+en particulier faire l’objet de dispositifs plus robustes qu’ils ne le sont actuellement, avec
+notamment l’élaboration d’un plan intercommunal de sauvegarde.
+         S’agissant des différents documents de planification du territoire, le schéma de
+cohérence territoriale (SCoT) adopté par Moulins communauté en février 2026 intègre les
+prescriptions du schéma régional d’aménagement, de développement durable et d’égalité des
+territoires (SRADDET) et du SDAGE, en particulier dans leurs dispositions relatives à la
+prévention des inondations. Quant au plan climat air énergie territorial (PCAET), de conception
+plus récente, la mise en œuvre des quelques mesures contribuant à la prévention des inondations
+n’apparait pas effective, ou n’est pas documentée.
+
+
+
+
+                                                5
+                                            COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+           Un système d’endiguement sous la responsabilité de Moulins
+       communauté, présentant plusieurs fragilités
+        Malgré des actions de restauration intervenues principalement jusqu’en 2021, le système
+d’endiguement mis à la disposition de la communauté d’agglomération en 2019 présente encore
+des fragilités. L’attention de ses gestionnaires a encore été appelée depuis 2022 sur la nécessité
+de contrôler, en particulier, faune et végétation pouvant menacer la stabilité des ouvrages. En
+outre, la surveillance des ouvrages fait l’objet d’obligations réglementaires qui ont été
+partiellement remplis au cours de l’année 2026 par Moulins communauté. Désormais
+directement responsable de son entretien et de sa surveillance, la communauté a du s’organiser
+afin de veiller à sa sécurité en tout temps.
+
+              Des dépenses très en deçà des besoins, et surfinancés par le produit
+       de la taxe GEMAPI en 2025
+       En dépit de la configuration de son territoire et d’une situation financière satisfaisante,
+Moulins communauté a très peu dépensé pour exercer sa compétence GEMAPI sur la période
+contrôlée par la chambre. L’absence de programme d’actions pour la prévention des
+inondations, et l’implication très récente dans la gestion directe des digues expliquent l’absence
+de programmation pluriannuelle d’investissement envisagée en soutien d’une compétence
+pourtant acquise depuis une dizaine d’années.
+       La récente adoption du principe de la taxe GEMAPI par le conseil communautaire
+oblige d’autant plus Moulins communauté à se doter d’un plan d’actions et d’une
+programmation pluriannuelle des dépenses, financées sur une ressource spécialement affectée,
+afin d’exercer pleinement une compétence de première importance pour la population, en
+termes de sécurité des personnes et de protection des biens.
+
+
+
+
+                                                6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                          RECOMMANDATIONS
+
+Recommandation n° 1. (performance) : Élaborer un programme d’action de la prévention des
+inondations.
+
+Recommandation n° 2. (performance) : Créer un espace d’information réservé au risque
+d’inondation et aux recommandations de prévention, sur le site internet de la communauté
+d’agglomération.
+
+Recommandation n° 3. (régularité) : Adopter un plan intercommunal de sauvegarde,
+conformément aux prescriptions des articles L. 731-4 et R. 731-5 du code de la sécurité
+intérieure.
+
+Recommandation n° 4. (régularité) : Produire les documents requis par l’arrêté préfectoral du
+2 juin 2024.
+
+Recommandation n° 5. (performance) : Établir une programmation pluriannuelle des
+investissements pour les actions de mise en œuvre de la compétence GEMAPI.
+
+Recommandation n° 6. (régularité) : Fixer le produit de la taxe GEMAPI conformément à
+l’article 1530 bis du code général des impôts.
+
+
+
+
+                                             7
+                                                  COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+                                      INTRODUCTION
+
+        Située dans le département de l’Allier, la communauté d’agglomération Moulins
+communauté est un territoire urbain et rural situé au nord-est de la région
+Auvergne-Rhône-Alpes, à 1h30 de Clermont-Ferrand et à 2h30 de Lyon. Elle est la deuxième
+communauté d’agglomération du département en importance démographique, après celle de
+Vichy1. Créée au 1er janvier 20172 par la fusion de trois structures intercommunales3 et
+l’intégration de deux communes du département de la Nièvre4, Moulins communauté regroupe
+44 communes pour 64 246 habitants, avec une densité moyenne de 48,1 habitants par km²5. Les
+communes de Moulins et d’Yzeure représentent près de la moitié de la population de
+l’établissement public de coopération intercommunale (EPCI), composé par ailleurs de
+29 communes de moins de 1 000 habitants.
+
+        Carte n° 1 : Les communes de la communauté d’agglomération Moulins communauté
+
+
+
+
+Source : site internet de Moulins communauté.
+
+       Moulins communauté se situe dans le bassin hydrographique de Loire-Bretagne, qui
+s’étend sur 156 400 km² et 6 654 km de côtes. Il est traversé par 135 000 km de cours d’eau
+issus du bassin de la Loire et de ses affluents (117 000 km²), du bassin des fleuves côtiers
+
+
+1
+  83 990 habitants en 2023 selon la préfecture de l’Allier.
+2
+  Arrêté préfectoral n° 3185/2016 signé le 1er décembre 2016 par le préfet de la Nièvre et le 5 décembre 2016 par
+le préfet de l’Allier.
+3
+  Communauté d’agglomération de Moulins, communauté de communes du Pays de Chevagnes en Sologne
+Bourbonnaise et communauté de communes du Pays de Lévis en Bocage Bourbonnais.
+4
+  Communes de Dornes et Saint-Parize-en-Viry.
+5
+   Source : Insee, données 2022. La densité du département de l’Allier est de 45,6 habitants/km² mais
+120 habitants/km² au niveau national métropolitain.
+
+
+
+
+                                                       8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+bretons (29 700 km²) et du bassin des fleuves côtiers vendéens et du marais poitevin
+(8 900 km²). Il concerne ainsi 8 régions et 36 départements, soit 28 % du territoire
+métropolitain6.
+
+                        Carte n° 2 : Territoire couvert par le bassin Loire Bretagne
+
+
+
+
+Source : Agence de l’eau Loire-Bretagne.
+
+       Le réseau hydrographique du département de l’Allier, d’une longueur de près de
+4 000 km², est constitué de 3 bassins versants : ceux de la Loire, de l’Allier et du Cher, ainsi
+que de leurs affluents respectifs. Ce territoire est partagé en deux sous-bassins administratifs :
+« Loire moyenne » à l’ouest et « Allier-Loire amont » à l’est.
+         Moulins communauté fait partie du sous-bassin « Allier-Loire amont ». L’Allier, rivière
+domaniale, est le principal cours d’eau traversant le territoire de l’EPCI, la Loire parcourant sa
+limite     nord-est     (communes       de    Gannay-sur-Loire,       Saint-Martin-des-Lais     et
+Ganay-sur-Engièvre). Le territoire Allier-Loire amont couvre 32 628 km² et constitue un
+territoire de tête de bassin versant. Le sous-bassin « Allier-Loire amont » est exposé aux crues
+océaniques7 et mixtes8, plus ponctuellement cévenoles9.
+      Après avoir abordé les enjeux liés au risque d’inondation, puis l’organisation de la
+compétence en matière de gestion des milieux aquatiques et de prévention des inondations
+(GEMAPI) au sein de Moulins communauté, le présent rapport traite successivement de la
+
+
+6
+  Source : Schéma directeur de prévision des crues du bassin Loire-Bretagne 2025-2030 (DREAL Centre-Val de
+Loire) et site de l’Agence de l’eau Loire-Bretagne.
+7
+  Les crues océaniques sont provoquées par une suite de précipitations venant de l’Atlantique, pénétrant par l’ouest
+du bassin. Elles ont lieu en hiver et au printemps et peuvent être amplifiées par la fonte des neiges. Les reliefs tels
+que le Massif central jouent un rôle important dans la répartition des précipitations et leur cumul.
+8
+  Par conjonction d’une crue cévenole et d’une crue océanique. De caractère exceptionnel, ce phénomène provoque
+des crues de grande ampleur.
+9
+  Les crues cévenoles ne concernent, en principe, que l’amont du bassin de la Loire, mais peuvent déborder sur les
+hauts bassins de l’Allier et de la Loire en cas de remontée du front orageux depuis le bassin versant de la
+Méditerranée. Ce risque de crue survient notamment en automne, à l’issue du réchauffement estival des eaux de
+la Méditerranée (source : rapport de présentation de la cartographie du risque d’inondation sur le secteur de
+Moulins).
+
+
+
+
+                                                          9
+                                                   COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+connaissance du risque sur le territoire et l’information auprès de la population, des actions de
+prévention mises en œuvre, et enfin de l’impact financier du risque d’inondation pour
+l’intercommunalité.
+
+
+1 UN TERRITOIRE EXPOSÉ AU PHÉNOMÈNE DE CRUES
+
+
+1.1 Le territoire et ses enjeux liés aux inondations
+
+       Le territoire de Moulins communauté est sujet à risque d’inondations de la rivière
+domaniale Allier et de ses affluents. Ainsi, le schéma de cohérence territoriale (SCoT) le
+concernant précise que 57 arrêtés de catastrophes naturelles ont été pris sur le territoire entre
+1982 et 2025, dont 23 arrêtés relatifs à des inondations et/ou coulées de boue, pour
+44 communes concernées.
+       Six communes appartenant à Moulins communauté (Avermes, Neuvy, Moulins,
+Bressolles, Yzeure et Toulon-sur-Allier), particulièrement concernées par un risque
+d’inondation en cas de crue de l’Allier, font partie de l’un des trois territoires à risque important
+(TRI) identifiés dans le département. Ces communes ont fait l’objet d’une cartographie des
+zones inondables en fonction du type de crue (trentennale, moyenne et exceptionnelle)10.
+
+               Carte n° 3 : Territoire inondable en cas de crue exceptionnelle de l’Allier
+                                    dans l’agglomération de Moulins
+
+
+
+
+Source : stratégie locale de gestion du risque inondation (SLGRI) de Moulins (en bleu la zone inondable, en
+orange la zone agglomérée).
+
+
+
+
+10
+  La crue trentennale est celle qui se produit le plus fréquemment (tous les 30 ans environ), tandis que les crues
+moyennes et exceptionnelles sont plus rares (période de retour égale ou supérieure à 100 ans pour l’une et de
+1 000 ans pour l’autre) – voir glossaire pour plus de précisions sur la période de retour.
+
+
+
+
+                                                       10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La dernière crue d’envergure dans le secteur de Moulins11 a été enregistrée en décembre
+2003, atteignant une hauteur de 2,28 mètres (mesurée à l’échelle du pont Régemortes).
+Toutefois, elle reste bien moins importante que la crue historique enregistrée en novembre
+1790 (6,22 mètres)12. Des crues rapides liées à des épisodes pluvieux d’intensité exceptionnelle
+peuvent également se produire. Il en a été ainsi pour la commune d’Avermes en 1983, qui a
+connu des inondations importantes par suite du débordement du ruisseau de la Rigolée13.
+
+                 Tableau n° 1 : Principales crues enregistrées dans le secteur de Moulins
+                         Année                                             Hauteur (en mètres)
+                         1790                                                     6,22
+                         1835                                                     4,62
+                         1846                                                     5,20
+                         1856                                                     5,42
+                         1866                                                     5,20
+                         1907                                                     3,10
+                         1913                                                     3,30
+                         1943                                                     3,55
+                         2003                                                     2,28
+Source : chambre régionale des comptes, à partir du plan communal de sauvegarde de Moulins et la DREAL
+Auvergne-Rhône-Alpes (la crue centennale est fixée à 4,45 mètres).
+
+       D’après le document d’information communal sur les risques majeurs (DICRIM) de la
+commune de Moulins, le territoire de Moulins communauté est également concerné par un
+risque de submersion, en cas de rupture de barrage14, s’agissant notamment des principaux
+ouvrages :
+• des barrages EDF de Fades-Besserve et de celui de Queuille (situés sur la rivière Sioule,
+  dans le Puy-de-Dôme), dont l’onde de submersion pourrait atteindre Moulins et ses alentours
+  près de 10h30 après la rupture ;
+• le barrage de Villerest (situé dans la Loire), dont l’onde de submersion pourrait atteindre
+  l’ensemble des communes riveraines du fleuve Loire dans le département de l’Allier (dont
+  les trois communes appartenant à Moulins communauté).
+
+
+1.2 Les compétences exercées par Moulins communauté
+
+      Moulins communauté est une communauté d’agglomération, dont les statuts ont été
+approuvés par arrêté inter préfectoral n° 2866/202315. Certaines des compétences ont donné
+
+
+11
+   Un historique des crues de l’Allier à Moulins a été constitué par la fédération de la région Auvergne pour la
+nature et l’environnement.
+12
+   L’inondation résultant de la crue historique de 1790 a été aggravée par une rupture de digue (levée des Garceaux,
+avenue d’Orvilliers). Source : DREAL Centre Val de Loire.
+13
+   Cité dans le dossier départemental des risques majeurs.
+14
+   Le phénomène de rupture de barrage correspond à une destruction partielle (brèche, rupture de banne) ou totale
+de l’ouvrage. Il provoque la formation d’une onde de submersion entraînant une élévation brutale du niveau des
+eaux en aval.
+15
+   Les statuts sont modifiés à plusieurs reprises au cours de la période de contrôle : sont ainsi applicables
+successivement les arrêtés inter-préfectoraux du 21 novembre 2018 n° 332/2018, du 20 janvier 2022 n° 137/2022
+et du 15 février 2023 n° 495/2023.
+
+
+
+
+                                                        11
+                                                      COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+lieu à transfert ou ont connu une évolution de périmètre précisé au cours de la période sous
+contrôle.
+
+                            Tableau n° 2 : Compétences de Moulins communauté
+
+             Obligatoires                           Optionnelles                           Supplémentaires
+Développement économique             Jusqu’au 31 décembre 2019 : Accompagnement d’action d’implantation
+                                     Assainissement des eaux usées et de développement de l’enseignement
+                                     (article L. 2224-8 du CGCT)       supérieur, par le biais de convention avec
+                                                                       l’État et les autorités académiques
+Aménagement          de     l’espace Protection et mise en valeur de Ouvrages structurants : aménagements
+communautaire (dont SCoT, schéma de l’environnement et du cadre de vie routiers de desserte du Logiparc 03 dont les
+secteur et zones d’aménagement                                         connections à l’A79 et la RN7, 2e pont sur
+concerté à vocation industrielle,                                      l’Allier
+artisanale, commerciale ou tertiaire
+d’initiative communautaire)
+
+
+Équilibre social de l’habitat (dont PLH, Construction,         aménagement, Santé (dont contrat local de santé
+politique du logement communautaire, entretien et gestion d’équipements
+logement            social       d’intérêt culturels et sportifs d’intérêt
+communautaire)                             communautaire
+Politique de la ville (dont diagnostic de Action       sociale      d’intérêt Soutien aux projets de très haut débit
+territoire et contrat de ville)            communautaire
+Gestion des milieux aquatiques et                                             Actions de mise en place de réseau
+prévention des inondations                                                    permettant      le    développement      des
+                                                                              technologies de l’information et de la
+                                                                              communication
+Accueil des gens du voyage                                                    Participation         financière        pour
+                                                                              l’accompagnement de l’hippodrome
+Collecte et traitement des déchets des                                        Participations     à     l’organisation   de
+ménages et déchets assimilés                                                  manifestations d’animation touristique
+À compter de janvier 2020 : eau                                               Création, entretien et exploitation des
+                                                                              infrastructures de charges pour véhicules
+                                                                              électriques
+À compter de janvier 2020 :                                                   Groupe d’action locale « Territoire bourbon
+assainissement des eaux usées (article                                        Pays de Moulins Auvergne »
+L. 2224-8 du CGCT)
+À compter de janvier 2020 : gestion des                                       Pays d’art et d’histoire
+eaux pluviales urbaines (article L. 2226-
+1 du CGCT)
+                                                                              Création et gestion d’une maison France
+                                                                              Service multisites16
+                                                                              Versement des contributions au service
+                                                                              d’incendie et de secours17
+                                                                              Gestion d’un minibus18
+
+                                                                               Jusqu’au 31 décembre 2019 : gestion des
+                                                                               eaux pluviales urbaines (article L. 2226-1
+                                                                               du CGCT)
+Source : statuts de la communauté d’agglomération de 2023 et délibérations de prise de compétence au cours de
+la période contrôlée.
+
+
+
+
+16
+   Compétence prise par délibération du 14 octobre 2022.
+17
+   À partir du 1er janvier 2024, compétence prise par délibération du 30 juin 2023.
+18
+   Compétence abandonnée par délibération du 14 octobre 2022.
+
+
+
+
+                                                           12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Moulins communauté par délibération du 4 mars 2016 a fait le choix de prendre, par
+anticipation de l’obligation légale, la compétence en matière de GEMAPI, au sens de
+l’article L. 211-7 du code de l’environnement.
+
+
+1.3 L’organisation de la compétence GEMAPI
+
+        L’article L. 211-7 du code de l’environnement décompose la compétence GEMAPI en
+quatre items :
+• l’aménagement des bassins hydrographiques ;
+• l’entretien et l’aménagement des cours d’eau et lac 19 ;
+• la protection et la restauration des sites, des écosystèmes aquatiques et des zones humides
+  ainsi que des formations boisées riveraines ;
+• la défense contre les inondations et les submersions marines.
+       La responsabilité des autres missions liées au grand cycle de l’eau20, donc hors
+GEMAPI, et définies dans ce même article du code de l’environnement, n’est pas attribuée à
+un acteur spécialement identifié. Ainsi, plusieurs missions qui concourent également à la
+prévention des inondations ne sont pas comprises dans la GEMAPI :
+• la maîtrise des eaux pluviales et du ruissellement ;
+• les aménagements hydrauliques concourant à la sécurité civile ;
+• l’animation et la concertation concernant la prévention du risque inondation.
+       La gouvernance de la compétence GEMAPI repose, au niveau de l’exécutif
+communautaire, sur un conseiller délégué aux ouvrages de protection contre les crues.
+S’agissant des commissions préparatoires au conseil communautaire, une commission
+consacrée à l’assainissement, eau et GEMAPI a été créée.
+       La chambre observe qu’aucun membre de l’exécutif ne bénéficiait de délégation
+couvrant spécifiquement la gestion des milieux aquatiques, pas plus sur le mandat
+2020-2026 que sur le précédent. Cependant, depuis les élections de mars 2026, le neuvième
+vice-président détient une délégation relative à l’eau, l’assainissement et la GEMAPI.
+        Au niveau de l’administration, la direction générale adjointe « Aménagement,
+urbanisme, services techniques, sport, transition écologique, environnement » comporte une
+direction de l’eau et de l’assainissement, dotée d’un poste de chargé de mission GEMAPI21.
+        Moulins communauté a décidé d’adhérer – dès le 15 juin 2015, dans la perspective de
+l’élaboration de la stratégie locale de gestion du risque inondation (SLGRI) – à l’établissement
+public de bassin Loire.
+
+
+
+
+19
+   Y compris ses accès.
+20
+   Le « grand cycle de l’eau » désigne le cycle naturel de l’eau au niveau planétaire : précipitations, écoulement
+jusqu’à la mer, puis condensation. Il complète ce qu’on nomme le « petit cycle de l’eau » qui comprend, après sa
+captation, sa potabilisation, sa distribution et son assainissement avant retour à la nature.
+21
+   Ainsi qu’une assistante administrative.
+
+
+
+
+                                                       13
+                                               COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+                   Qu’est-ce qu’un établissement public territorial de bassin ?
+
+      Un établissement public territorial de bassin (EPTB) est défini à l’article L. 213-12 du code de
+  l’environnement. Il s’agit d’un groupement de collectivités constitué en vue de faciliter la
+  prévention des inondations, la gestion équilibrée et durable de la ressource en eau, la préservation,
+  la gestion et la restauration de la biodiversité des écosystèmes aquatiques et des zones humides,
+  ainsi que de contribuer à l’élaboration et au suivi des schémas d’aménagement et de gestion des
+  eaux (SAGE).
+     L’EPTB rassemble tous les niveaux de collectivités agissant dans le domaine de l’eau. Il est
+  ainsi l’outil permettant de faciliter l’exercice de leurs compétences respectives, à l’échelle adaptée
+  du bassin. L’EPTB peut constituer le porte-parole du projet partagé des élus pour le bassin, et
+  conclure à ce titre des partenariats en particulier avec les agences de l’eau et les directions
+  régionales de l’environnement, de l’aménagement et du logement (DREAL).
+      Pour ce qui concerne le bassin de la Loire, il est composé des collectivités concernées : six
+  régions (Auvergne Rhône Alpes, Bourgogne Franche Comté, Centre Val de Loire, Nouvelle
+  Aquitaine, Occitanie, Pays de la Loire), seize départements (Allier, Ardèche, Cher, Creuse, Haute
+  Loire, Haute Vienne, Indre et Loire, Loir et Cher, Loire, Loire Atlantique, Loiret, Lozère, Maine
+  et Loire ; Nièvre, Puy de Dôme, Saône et Loire) et quarante intercommunalités.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+       La communauté d’agglomération de Moulins appartient au bassin versant Loire
+Bretagne traversé par deux cours d’eau sujets au risque d’inondations, la Loire et l’Allier. Six
+communes riveraines de l’Allier, dont Moulins, sont considérées comme territoire à risque
+important d’inondation, dont il résulte diverses contraintes en matière de planification et de
+prévention.
+        Consciente des enjeux attachés à cette configuration territoriale particulière,
+l’établissement public a décidé de se doter de la compétence en matière de gestion des milieux
+aquatiques et de prévention des inondations (GEMAPI) dès 2016, alors qu’elle n’y était pas
+encore obligée par la loi.
+
+
+
+
+2 LA CONNAISSANCE DU RISQUE ET L’INFORMATION DE LA
+  POPULATION
+
+       La connaissance du risque d’inondation couvre l’ensemble des informations relatives
+au contexte local (bassins, météorologie) aux aléas, expositions, vulnérabilité et enjeux liées
+aux inondations, pouvant survenir par débordement ou ruissellement, permettant de définir et
+cartographier les zones inondables et donnant lieu à différents scenarii d’inondation.
+
+
+
+
+                                                   14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                       Schéma n° 1 : Les différents documents de planification de l’eau
+
+
+
+
+Source : PGRI 2022-27 Rhône-Méditerranée – Note de lecture : la SLGRI a été supprimée depuis la loi du
+19 mai 2026.
+
+       L’exercice de la compétence GEMAPI s’inscrit dans un univers particulièrement
+encadré et normé, matérialisé par de documents de planification à différents échelons
+géographiques.
+           La directive n° 2007/60/CE du 23 octobre 200722 est à l’origine :
+• de la stratégie nationale de gestion des risques inondations (SNGRI) arrêtée en 2014. Elle
+  vise trois objectifs : augmenter la sécurité des populations, réduire le coût des dommages et
+  raccourcir le délai de retour à la normale dans les territoires sinistrés ;
+• des plans de gestion du risque d’inondation (PGRI) adoptés23 dans chaque bassin
+  hydrographique. Ils posent la stratégie générale ;
+• des stratégies locales de gestion du risque d’inondation (SLGRI), élaborées sur les
+  124 territoires à risque important d’inondations (TRI).
+        Se conjuguant au dispositif de prévention des inondations, la gestion de l’eau a donné
+lieu à un exercice de planification complet, avec des schémas directeurs d’aménagement et de
+
+
+
+22
+     Directive du Parlement Européen et du Conseil relative à l’évaluation et à la gestion des risques d’inondation.
+23
+     Les PGRI sont arrêtés par le préfet coordonnateur de bassin.
+
+
+
+
+                                                          15
+                                            COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+gestion des eaux (SDAGE) au niveau du bassin hydrographique, puis des schémas
+d’aménagement et de gestion des eaux (SAGE, facultatifs) au niveau des sous-bassins versants.
+         Les deux séries de documents, prévention des inondations et organisation de la gestion
+du grand cycle de l’eau, doivent être compatibles. Enfin, les documents d’aménagement et
+d’urbanisme sont également contingents des dispositifs de prévention des inondations. Lorsque
+le risque le justifie, le plan de prévention du risque d’inondations (PPRI) contient des servitudes
+d’utilité publique, affectant l’utilisation des sols qui doivent être annexées au plan local
+d’urbanisme.
+
+
+2.1 La planification du risque d’inondation, déclinée à partir de la directive
+    « inondation »
+
+       La directive européenne du 23 octobre 2007 (cf. supra), vise à réduire les conséquences
+négatives liées aux inondations. Sa mise en œuvre comporte quatre étapes :
+• la réalisation d’une évaluation préliminaire des risques ;
+• la sélection des territoires à risque important d’inondations (TRI) ;
+• la cartographie des zones inondables sur chaque TRI ;
+• la définition d’une politique d’intervention par bassin sous la forme d’un plan de gestion du
+  risque d’inondations (PGRI).
+        Si le PGRI est opposable à l’administration et à ses décisions (notamment les PPRI)
+mais il ne l’est pas directement aux tiers. La déclinaison du PGRI, concernant le territoire de
+Moulins a été, jusqu’en mai 2026, la stratégie locale de gestion du risque d’inondations
+(SLGRI).
+
+
+
+
+                                                16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Schéma n° 2 : De la directive européenne à la stratégie locale sur le risque inondation
+
+
+
+
+Source : stratégie locale de gestion du risque inondation de Moulins communauté.
+
+
+                 La loi du 19 mai 2026 visant à soutenir les collectivités territoriales
+                           dans la prévention et la gestion des inondations
+
+       Cette loi a institué plusieurs mesures visant à faciliter la gestion des cours d’eau (en autorisant
+   le passage par décret des règles générales concernant les mesures d’entretien régulier des cours
+   d’eau et interventions au titre de la GEMAPI), et à s’adapter aux urgences (en confortant les
+   interventions d’urgence rendues « nécessaires à la suite d’une inondation ou permettant d’en
+   éviter la réitération à court terme » et en réduisant les délais de consultation du public pour ces
+   interventions).
+       Elle conforte les programmes d’actions de prévention des inondations (PAPI), tout en
+   supprimant certains documents sur les risques d’inondations (SLGRI). Dans le détail s’agissant
+   de l’agencement de ces documents de planification du risque inondation : l'article L. 563-3-1 du
+   code de l'environnement dispose dorénavant que les collectivités territoriales ou leurs
+   groupements peuvent élaborer un PAPI, selon le cahier des charges fixé par l’État, et que ce PAPI
+   est soumis à labellisation de l'Etat. Le code de l’expropriation pour cause d’utilité publique et le
+   code de l’environnement sont modifiés par la loi, qui prévoit des mesures destinées à simplifier
+   l'élaboration des PAPI et la réalisation des travaux et aménagements qui y sont prévus.
+      La loi a également fait évoluer le cadre des plans de préventions des risques naturels, en les
+   soumettant à l’avis des établissements publics de coopération intercommunale compétents en
+   matière de documents d'urbanisme.
+      Elle a enfin créé une réserve d’ingénierie territoriale, composée d’agents publics territoriaux
+   parmi des collectivités volontaires, pour accompagner les communes sinistrées ou
+   particulièrement exposées aux inondations.
+
+
+
+
+                                                     17
+                                                   COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+2.1.1 Le plan de gestion du risque d’inondation Loire-Bretagne
+
+       Les deux PGRI Loire-Bretagne, en vigueur durant la période de contrôle (2016-202124
+et 2022-2027), comportent six grands objectifs25 et, pour ce qui concerne le dernier PGRI de
+2022-27, 46 actions26 :
+• préserver les capacités d’écoulement des crues, leurs zones d’expansion et les capacités de
+  ralentissement des submersions marines (sept actions dont la préservation dans les zones
+  inondables des capacités d’expansion des crues et de ralentissement des submersions
+  marines, et la non aggravation du risque par la réalisation de nouveaux systèmes
+  d’endiguement) ;
+• planifier l’organisation et l’aménagement du territoire en tenant compte du risque (15 actions
+  dont la prise en compte du risque de défaillance des systèmes d’endiguement, la cohérence
+  des PPR, l’adaptation des nouvelles constructions et la prise en compte des populations
+  sensibles) ;
+• réduire les dommages aux personnes et aux biens implantés en zone inondable (huit actions
+  dont la réduction de la vulnérabilité des services utiles à un retour à la normale rapide, la
+  réduction de la vulnérabilité des installations pouvant générer une pollution ou un danger
+  pour la population, et la délocalisation hors zone inondable des enjeux générant un risque
+  important) ;
+• intégrer les ouvrages de protection contre les inondations dans une approche globale (cinq
+  actions dont les études préalables aux aménagements de protection contre les inondations, et
+  l’unification de la maîtrise d’ouvrage et de la gestion des ouvrages de protection) ;
+• améliorer la connaissance et la conscience du risque inondation (six actions dont les
+  informations apportées par les stratégies locales de gestion des risques d’inondation) ;
+• se préparer à la crise et favoriser le retour à la normale (sept actions dont la continuité
+  d’activités des services utiles à la gestion de crise ou nécessaires à la satisfaction des besoins
+  prioritaires à la population, et la mise en sécurité des servies utiles à un retour rapide à une
+  situation normale).
+        Un débat en commission « eau, assainissement, GEMAPI » a été organisé le
+19 mai 2021, avant l’adoption du PGRI 2022-2027 par le conseil communautaire. L’attention
+des conseillers a été alors particulièrement appelée sur l’intégration des dispositions du second
+objectif concernant l’aménagement du territoire, ainsi que sur l’intégration des dispositions
+concernant la gestion de crise dans la SLGRI. Les membres de la commission ont également
+appelé à réaliser des exercices de mise en situation de crise, exercices mentionnés dans la
+SLGRI. Le conseil communautaire a rendu un avis favorable, à l’unanimité, sur le PGRI lors
+de sa séance du 29 juin 2021.
+
+
+
+
+24
+   Arrêté du 23 novembre 2015.
+25
+   Dont quatre sont communs en tout ou partie avec le schéma directeur d’aménagement et de gestion de l’eau
+(SDAGE).
+26
+   Auxquelles est associée une cinquantaine d’indicateurs de suivi, en complément de la mise à jour de l’évaluation
+préliminaire des risques d’inondations.
+
+
+
+
+                                                       18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.1.2 La stratégie locale de gestion du risque d’inondations (SLGRI) et le plan de
+      prévention du risque d’inondations (PPRI) du territoire du secteur de Moulins
+
+           2.1.2.1 La stratégie locale de gestion du risque inondation
+
+       Par arrêté du 22 octobre 2018 fixant la liste des territoires à risque important
+d’inondations (TRI), le préfet coordonnateur du bassin Loire-Bretagne27 a identifié comme tel
+le secteur de Moulins (composé des communes d’Avermes, Bressolles, Moulins, Neuvy,
+Toulon-sur-Allier et Yzeure). Les six communes ont été impliquées dans l’élaboration de la
+SLGRI, validée par le préfet de l’Allier par arrêté n° 3442/2018, en date du 6 décembre 2018.
+
+                     Schéma n° 3 : Déclinaison opérationnelle de la SLGRI du territoire
+                                à risque important d’inondations de Moulins
+
+
+
+
+Source : stratégie locale de gestion du risque d’inondations.
+
+        Conformément aux attendus du PGRI, la SLGRI retient six objectifs et 18 fiches actions,
+abordant la préservation des capacités d’écoulement, la planification de l’organisation et
+l’aménagement du territoire, la réduction des dommages, l’intégration des ouvrages de
+protection dans une approche globale, l’amélioration de la culture du risque et la préparation à
+la crise. Sa structure porteuse est Moulins communauté, qui se trouve ainsi chargée de la mise
+en œuvre et de l’animation du programme d’actions que la SLGRI contient.
+        La SLGRI, adoptée en 2018, met en avant la vulnérabilité particulière du TRI du fait
+que le territoire « peut être coupé en deux par un épisode de crue moyenne ou exceptionnelle ».
+
+
+
+27
+     Préfet de la région Centre-Val de Loire.
+
+
+
+
+                                                       19
+                                                                       COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+        Or, les capacités d’hébergement, bien que suffisantes en théorie, sont déséquilibrées entre les
+        rives gauche et droite de l’Allier.
+                S’agissant de l’impact sur la vie économique, la SLGRI de 2018 indique qu’aucune zone
+        d’activité n’est située en zone inondable, mais que 45 commerces et entreprises ont été recensés
+        dans l’emprise de la crue moyenne. Enfin, des équipements structurants ont été répertoriés
+        comme étant situés en zone inondable : ainsi du Centre national des costumes de scène, des
+        captages d’eau alimentant l’agglomération, des stations d’épurations d’Avermes et de
+        Bressolles, ou encore du centre d’exposition et de la salle d’Isléa à Avermes. Le nombre
+        d’emplois exposés par une crue exceptionnelle a été estimé à 3 411, soit 20 % des emplois
+        existant sur les six communes du TRI alors répertoriés.
+
+                                             Tableau n° 3 : Les objectifs de la SLGRI 2018
+
+                      Risques                                                   Prise en compte
+                                Prise en compte                                                                          La
+                  d’inondations                                                  des affluents
+   Capacité                     des inondations                 Protection des                                     préparation à
+                   connexes à                   Réduction de la                 dans la gestion La culture du                     La résilience
+ d’écoulement                        dans le                    zones à enjeux                                      la gestion de
+                     l’Allier :                  vulnérabilité                     du risque     risque sur le TRI                  du TRI
+  de l’Allier                   développement                      du TRI                                            crise sur le
+                   affluents et                                                inondation sur le
+                                 du territoire                                                                           TRI
+                  milieu urbain                                                       TRI
+
+Préserver les   Définir des       Prendre en       Inciter à réaliser Conforter les      Améliorer la    Informer,           Inciter à         Inciter à faire
+zones           interventions     compte le risque ou faire réaliser digues              connaissance de sensibiliser les    prendre ou faire ou faire
+d’expansion des d’entretien, de   d’inondation     des diagnostics de                    l’aléa sur les  particuliers mais prendre des         réaliser les
+crues en amont débroussaillage et dans les         vulnérabilité du                      affluents de    aussi les           mesures de        plans de
+du TRI de       surtout de        documents        bâti aux                              l’Allier        entreprises,        gestion de crise continuité
+Moulins         rétention d’eau à d’urbanisme      inondations                                           exploitations       aux services      d’activité
+                la parcelle dans                                                                         agricoles,          utiles lors d’une
+                tous les petits                                                                          administrations et inondation
+                bassins versants                                                                         autres services
+                                                                                                         utiles à la gestion
+                                                                                                         de crise, et le
+                                                                                                         jeune public
+                Intégrer la gestion Maitriser le   Inciter à réaliser Entretenir     Améliorer la        Poser et entretenir Inciter à
+                des inondations foncier et le bâti ou faire réaliser régulièrement connaissance des des repères de           prendre ou faire
+                sur les affluents à en zone        des diagnostics de les digues     phénomènes          crues aux endroits prendre des
+                la gestion des      inondable      vulnérabilité aux                 d’érosion et        stratégiques du mesures de
+                eaux pluviales                     inondations des                   d’ensablement des TRI                   gestion de crise
+                                                   réseaux et                        parcelles agricoles                     aux
+                                                   installations                     utilisées comme                         établissements
+                                                   pouvant générer                   zones d’expansion                       abritant ou
+                                                   une pollution ou                  des crues                               constituant un
+                                                   un danger                                                                 patrimoine
+                                                                                                                             culturel
+                                                                      Considérer les                     Réviser             Se préparer à
+                                                                      limites de                         régulièrement les une crise
+                                                                      protection du                      DICRIM et les       majeure si les
+                                                                      système                            transmettre à la digues venaient
+                                                                      d’endiguement                      population pour à être
+                                                                      du TRI                             informer sur le     submergées en
+                                                                                                         risque inondation réalisant un
+                                                                                                                             plan
+                                                                                                                             intercommunal
+                                                                                                                             de sauvegarde
+                                                                                                         Organiser et        Participer à des
+                                                                                                         valoriser le retour exercices de
+                                                                                                         d’expérience suite simulation
+                                                                                                         à un événement d’une
+                                                                                                                             inondation
+                                                                                                                             mettant en jeu
+                                                                                                                             au même
+                                                                                                                             moment
+                                                                                                                             l’ensemble des
+                                                                                                                             communes du
+                                                                                                                             TRI
+        Source : SLGRI 2018.
+
+
+
+
+                                                                             20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Au total, deux plans de gestion du risque d’inondations et une stratégie locale du risque
+d’inondations ont couvert la période de contrôle pour le territoire de Moulins. Cependant,
+malgré l’adoption en 2022 d’un nouveau plan de gestion du risque d’inondations, la stratégie
+locale n’a pas été actualisée pour prendre en considération les objectifs nouvellement fixés,
+alors même que d’importants travaux de confortement des digues et d’édification d’un nouveau
+pont sur l’Allier avaient été effectués. Si une modélisation des effets attendus « post-travaux »
+de confortement (pour un débit de 3 900m3/s) a été élaborée pour Moulins communauté, cet
+exercice de modélisation demeure isolé et n’a pas été inséré dans la SLGRI. La loi du
+19 mai 2026 ayant supprimé l’obligation d’adopter un tel document, sa mise à jour n’est donc
+plus nécessaire.
+       Cependant, la communauté ne s’est pas encore dotée d’un programme d’action de la
+prévention des inondations (PAPI) durant la période de contrôle.
+        Un PAPI a pour objet de « promouvoir une gestion globale et équilibrée du risque
+inondation, pensée à l’échelle d’un bassin de risque cohérent au regard de l’aléa et des
+particularités du territoire considéré » selon l’instruction du gouvernement du 29 juin 2017.
+C’est un outil de contractualisation entre l’État et les collectivités permettant la mise en œuvre
+d’une politique pensée à l’échelle du bassin de risque. Il combine ainsi des actions de gestion
+de l’aléa (réhabilitation des zones d’expansion des crues, ralentissement dynamique, ouvrages
+de protection) et de réduction de la vulnérabilité des personnes, des biens et des territoires
+(limitation stricte de l’urbanisation des zones inondables, réduction de la vulnérabilité des
+constructions et des installations qui s’y situent, amélioration de la prévision et de la gestion
+des crises). Une fois qu’ils ont donné lieu à convention, les projets d’un PAPI sont prioritaires
+pour bénéficier de financements de l’État.
+
+                 Schéma n° 4 : Les plans et stratégies de gestion du risque inondations
+                    applicables à Moulins communauté sur la période sous contrôle
+
+
+                                      2015-2022           2022-2027
+                                        PGRI                PGRI
+
+                                                     2018 - 2026
+                                                       SLGRI
+
+Source : chambre régionale des comptes.
+
+       Les diverses lacunes relevées s’expliquent par le fait que la communauté n’a pas retenu
+comme prioritaire la question de la prévention des inondations. Les services de la communauté
+espèrent pour leur part qu’un PAPI puisse être élaboré durant le prochain mandat, à partir de
+2026. La chambre engage Moulins communauté à s’investir dans une telle démarche, et ce sans
+attendre du fait du processus long d’élaboration28.
+
+
+
+
+28
+  À titre illustratif, si entre la décision d’engager une démarche de PAPI et l’aboutissement des études préalables,
+un délai de trois ans est généralement constaté, le rapport d’information sénatorial fait au nom de la commission
+de l’aménagement du territoire et du développement durable et de la commission des finances par la mission
+conjointe de contrôle relative aux inondations de survenues en 2023 et au début de l’année 2024 relevait la
+complexité de cette phase préalable dont la durée pouvait atteindre plus de cinq ans.
+
+
+
+
+                                                        21
+                                                  COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+ Recommandation n° 1. (performance) : Élaborer un programme d’action de la
+ prévention des inondations.
+
+        2.1.2.2 Le plan de prévention du risque d’inondation
+
+       Il appartient à l’État d’élaborer un plan de prévention du risque d’inondation, en
+application de l’article L. 562-1 du code de l’environnement. Le PPRI de l’agglomération
+moulinoise a été arrêté le 31 mai 201729. Il couvre les communes d’Avermes, Bressolles,
+Moulins, Neuvy et Toulon-sur-Allier. Il s’impose aux documents d’urbanisme, contraignant les
+conditions d’occupation du sol en zone inondable.
+
+
+2.1.3 Les plans de préventions du risque d’inondation des autres territoires de
+      l’agglomération
+
+       En dehors du territoire à risque important (TRI) de Moulins, le risque d’inondation est
+présent sur d’autres secteurs du périmètre intercommunal. Ils sont définis dans les différents
+plans de préventions des risques inondation (PPRI), à savoir :
+• le PPRI du Val d’Allier (arrêté préfectoral n° 244/2006 du 30 janvier 2006), couvrant les
+  communes d’Aubigny, Bagneux, Château-sur-Allier, Montilly, Le Veurdre,
+  Saint Léopardin-d’Augy, Trevol et Villeneuve-sur-Allier ;
+• le PPRI Plaine d’Allier (arrêté préfectoral n° 2186/2008 du 23 mai 2008), couvrant les
+  communes de Bessay-sur-Allier, Chemilly et Toulon-sur-Allier30 ;
+• le PPRI Fleuve Loire (arrêté préfectoral n° 1044/2019 du 4 avril 2019 modifié par le
+  n° 1771/2023 du 5 juillet 2023), couvrant les communes de Garnat-sur-Engièvre,
+  Saint-Martin-des-Lais et Gannay-sur-Loire31, et faisant en particulier référence (dans la note
+  de présentation) au barrage de Villerest et de son rôle de prévention des inondations,
+  notamment sur le secteur à l’aval de Roanne, avant la confluence avec l’Allier, soit donc pour
+  partie sur le territoire de Moulins communauté.
+       En application de l’article L.562-1 du code de l’environnement, les PPRI doivent être
+compatibles avec les dispositions du PGRI, contenant au cas d’espèce 17 actions opposables
+aux PPRI. Selon les constats de la chambre, les références au PGRI apparaissent bien, dans les
+notes de présentations des PPRI, postérieurs à son élaboration (c’est-à-dire ceux de
+l’agglomération moulinoise et du fleuve Loire).
+       En définitive, 2632 des 44 communes que compte la communauté ne sont pas concernées
+par un PPRI.
+
+
+
+
+29
+   Arrêté préfectoral n° 1385/17.
+30
+   Ainsi que, hors du territoire de Moulins communauté : Billy, Châtel de Neuvre, Contigny, Créchy, La Ferté
+Hauterive, Marcenat, Monétay sur Allier, Paray sous Briailles, Saint Loup, Saint Pourçain sur Sioule et Varennes
+sur Allier.
+31
+   Ainsi que, hors du territoire de Moulins communauté : Avrilly, Luneau, Chassenard, Molinet, Coulanges,
+Pierrefitte sur Loire, Diou, Dompierre sur Besbre, Beaulon.
+32
+   Aurouer, Besson, Bresnay, Chapeau, Chevagnes, Chézy, Coulandon, Couzon, Dornes, Gennetines, Gouise, La
+Chapelle aux Chasses, Limoise, Lurcy-Levis, Lusigny, Marigny, Montbeugny, Neuilly le Réal, Neure, Paray le
+Fresil, Pouzy Mésangy, Saint Ennemond, Saint Parize en Viry, Souvigny et Thiel sur Acolin.
+
+
+
+
+                                                      22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.2 La prise en compte du risque d’inondations dans les schémas de l’agence
+    de l’eau Loire-Bretagne
+
+                    Carte n° 4 : Encadrement de la ressource en eau sur le territoire
+
+
+
+
+Source : diagnostic du territoire du SCoT.
+
+        Le schéma directeur d’aménagement et de gestion des eaux (SDAGE) du bassin
+Loire-Bretagne 2022-202733 définit la stratégie à appliquer pour « retrouver des eaux en bon
+état ». Il prévoit notamment une orientation 1I, relative à la politique de prévention des
+inondations : « préserver les capacités d’écoulement des crues, leurs zones d’expansion et les
+capacités de ralentissement des submersions marines ». Le SDAGE a été approuvé par
+délibération du 29 juin 2021 du conseil communautaire.
+        Selon le document de présentation, le SCoT de Moulins communauté comporte une
+partie relative à la compatibilité du schéma avec les orientations définies au SDAGE, s’agissant
+en particulier de la préconisation 89 traitant du maintien de la fonctionnalité des zones
+d’expansion des crues, par l’interdiction de leur urbanisation et imperméabilisation,
+conformément à l’orientation du SDAGE.
+        Le SAGE du bassin versant Allier aval couvre l’essentiel du territoire de la communauté
+d’agglomération. Il est porté par l’établissement public Loire. Approuvé par arrêté
+inter-préfectoral du 13 novembre 2015, il comporte huit grands enjeux, dont l’enjeu n° 3 « vivre
+avec/ à côté de la rivière en cas de crues », associé à trois objectifs généraux :
+
+
+
+33
+   Le précédent schéma, établi sur la période 2016-2021, retenait notamment le même objectif relatif à la
+préservation des capacités d’écoulement des crues.
+
+
+
+
+                                                   23
+                                            COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+• coordonner les actions à l’échelle du bassin versant (dans l’optique d’un plan de gestion de
+  la directive inondations) : concernant spécifiquement Moulins communauté, le SAGE
+  rappelle l’obligation de cohérence entre les différents documents de planification (PPRI,
+  SLGRI, etc.). L’objectif encourage également les collectivités, détentrices de la compétente
+  GEMAPI, à réaliser des études quant à l’opportunité de leurs programmes d’actions ;
+• mettre en place une communication sur la « culture du risque » des acteurs, des particuliers,
+  entreprises : à cet égard le SAGE recommande d’engager des études hydrauliques sur
+  plusieurs bassins versants, prioritaires au regard du risque inondation et pour lesquels le
+  niveau de connaissance est considéré comme faible, et plus spécifiquement dans les TRI, de
+  conduire des études ciblées permettant d’évaluer la vulnérabilité des biens et des personnes.
+  Le TRI est également désigné comme territoire prioritaire pour l’amélioration des
+  connaissances, et des dispositifs de suivi et d’alerte en vue d’entretenir la mémoire du risque ;
+• gérer les écoulements et le risque d’inondation pour protéger les populations : l’axe Allier est
+  ici encore prioritaire, en vue de restaurer les zones naturelles d’expansion des crues, mais
+  aussi de limiter le ruissellement des eaux pluviales et leur rejet. La réalisation de schémas
+  directeurs des eaux pluviales est encouragée. En outre, il est préconisé de favoriser la
+  réduction de la vulnérabilité des biens exposés, en commençant par le diagnostic du bâti et
+  des activités économiques concernées.
+        Un règlement a également été adopté dans le cadre du SAGE, renforçant la portée
+juridique de certaines de ses dispositions, dans la mesure où son contenu est opposable aux tiers
+et à l’administration. La chambre relève que ce document comprend l’encadrement de
+nouveaux ouvrages, travaux et aménagements dans l’espace de mobilité optimal de l’Allier, qui
+pourraient créer un obstacle. Elle note aussi que le SCoT de Moulins communauté intègre bien
+la question de la compatibilité de ses prescriptions (en l’occurrence les n° 85 et 89) avec les
+dispositions du SAGE Allier aval.
+        Une commune, Lurcy-Lévis, située au nord de la communauté, est partiellement
+comprise dans le périmètre du SAGE Yèvre Auron. Celui-ci a été approuvé le 25 avril 2014 par
+arrêté préfectoral n° 2014-1-0309. Les objectifs généraux de ce SAGE ne font pas figurer
+explicitement le risque d’inondation. Toutefois son 4ème objectif (« reconquérir la qualité des
+écosystèmes aquatiques, des sites et zones humides ») et les articles 8 à 11 de son règlement
+concourent directement, par la gestion des milieux aquatiques, à la prévention des inondations.
+
+
+2.3 La planification du risque dans les schémas régionaux d’aménagement
+    de développement durable et d’égalité des territoires (SRADDET)
+
+         Le schéma régional d’aménagement de développement durable et d’égalité des
+territoires (SRADDET) doit être compatible avec les orientations des plans de gestion du risque
+d’inondation (PGRI), en application de l’article L. 4251-2 du code général des collectivités
+territoriales (CGCT).
+         Le schéma « Ambition Territoire 2030 » a été adopté par le conseil régional d’Auvergne
+Rhône Alpes, le 19 décembre 2019. Définissant la stratégie régionale pour l’avenir des
+territoires, il est opposable aux documents de planification et d’urbanisme de rang inférieur
+(SCoT, PLU). L’adaptation au risque inondation et la gestion des ruissellements sont prises en
+considération par plusieurs objectifs stratégiques. Ainsi à titre d’exemple, l’objectif stratégique
+4.3, qui rappelle la nécessité de mieux anticiper les phénomènes intenses, notamment les crues,
+
+
+
+
+                                                24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+dont les caractéristiques et les effets sont sujets à évolutions du fait du changement climatique
+et des mutations des territoires, et de tenir compte des risques naturels dans l’élaboration des
+documents de planification et d’urbanisme. Un fascicule annexé au schéma rassemble les règles
+opposables aux documents d’urbanisme, dont la règle n° 43 relative à la réduction de la
+vulnérabilité des territoires vis-à-vis des risques naturels. En la matière le SCoT de Moulins
+communauté, adopté en février 2026, explicite la démarche de compatibilité avec le
+SRADDET, établissant un lien entre la prescription n° 89, relative aux mesures de prévention
+et de réduction de vulnérabilité pour le risque inondation, avec la règle n° 43 du SRADDET.
+       Le SRADDET de la région Bourgogne-Franche-Comté, approuvé le
+16 septembre 2020, couvre le territoire des deux communes nivernaises de l’agglomération de
+Moulins. Le SCoT de cette dernière s’attache ainsi également à la compatibilité de ses
+prescriptions en l’occurrence la règle (n° 89) avec le SRADDET, bourguignon, s’agissant
+notamment de sa règle n° 1734.
+
+
+2.4 La mise à jour de la connaissance dans le contexte du changement
+    climatique
+
+       L’ancien SDAGE Loire Bretagne a été complété en 2018 d’un plan d’adaptation au
+changement climatique, comportant 23 propositions d’actions pour les gestionnaires du risque
+inondations. Le SDAGE en vigueur, adopté en 2022, inclus désormais une stratégie
+d’adaptation et d’atténuation au dérèglement climatique pour le bassin. Les préconisations de
+ces documents demeurent toutefois très générales ; elles ne sont pas déclinées en projections
+précises pour chaque territoire du bassin.
+        Le SAGE Allier aval fait état d’une étude sur l’impact du changement climatique sur
+son territoire, réalisée en 2017. Cette étude, ancienne, est désormais datée, en ce qu’elle reposait
+sur le scénario A1B (médian en termes d’évolution thermique, soit + 2,8 ° au niveau mondial
+en 2100, hypothèse aujourd’hui invalidée par la trajectoire de réchauffement de référence pour
+l’adaptation au changement climatique 35) du 4e rapport du GIEC (datant de 2007). L’étude
+présentait plusieurs projections possibles pour la rivière Allier (température de l’eau, débit, taux
+de recharge en eau souterraine, etc.). Elle soulignait que les modèles climatiques utilisés avaient
+« plus de difficultés à restituer la variabilité naturelle du climat et son caractère aléatoire,
+notamment pour les extrêmes climatiques à l’origine des crues. Le niveau de confiance sur les
+tendances pour les crues est donc moindre. Les données produites ains que les outils de
+modélisation utilisés ne permettent pas d’anticiper correctement l’évolution des crues ».
+        En écho à cette étude, plus récemment, le SCoT de la communauté indique pour sa part
+que, s’agissant des effets potentiels du changement climatique sur le risque inondations, qu’« il
+existe beaucoup d’incertitudes. Mais dans le pire des cas, le changement climatique est
+susceptible d’augmenter l’occurrence d’évènements extrêmes et de modifier le régime des
+pluies. Cela pourrait engendrer une augmentation du risque inondations avec des épisodes
+
+
+34
+   « Les documents d’urbanisme déterminent dans la limite de leurs compétences les moyens de protéger les zones
+d’expansion de crues naturelles ou artificielles, les secteurs de ruissellement et les pelouses à proximité des
+boisements ».
+35
+   La trajectoire de réchauffement de référence pour l’adaptation au changement climatique (dite TRACC) établie
+par la France est désormais de + 4°C en 2100 au niveau national et +3°C au niveau mondial.
+
+
+
+
+                                                      25
+                                              COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+pluvieux plus forts, et des volumes d’eau plus importants, et donc des ruissellements plus
+importants d’autant plus élevés si l’imperméabilisation des sols n’est pas réduite d’ici là. ».
+        Le diagnostic établi en 2021 par Moulins communauté, dans le cadre de son plan climat
+air énergie territorial (PCAET), rappelle encore que « les politiques territoriales de la
+[communauté d’agglomération] de Moulins devront intégrer la notion de changement
+climatique et ses effets potentiels dont il faudra tenir compte à l’avenir (SAGE, PPRN, SCoT) ».
+Ledit plan comporte une cartographie identifiant les infrastructures menacées par le
+changement climatique. De l’avis de la chambre, cette démarche mérite d’être approfondie et
+affinée, en sorte de pouvoir adapter les mesures d’information des populations et de protection,
+et au besoin de modifier le régime d’occupation des sols et des usages.
+
+    Carte n° 5 : Impacts du changement climatique sur les activités pour Moulins communauté
+
+
+
+
+Source : stratégie du PCAET de Moulins communauté, 2021.
+
+       La communauté d’agglomération ne disposant pas d’éléments de projection plus précis,
+malgré les enjeux de risque important d’inondations pointés sur son territoire, la chambre
+engage la collectivité à diligenter une étude sur l’impact du changement climatique en termes
+d’inondations.
+
+
+2.5 La surveillance et la prévision des crues
+
+        Les articles L. 564-1 à L. 564-3 du code de l’environnement prévoient que l’organisation
+de la surveillance, de la prévision et de la transmission de l’information sur les crues est assurée
+par l’État, les articles en question précisant que « les collectivités territoriales ou leurs
+groupements peuvent accéder gratuitement, pour les besoins du fonctionnement de leurs
+
+
+
+                                                  26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+systèmes de surveillance, aux données recueillies et aux prévisions élaborées grâce aux
+dispositifs de surveillance mis en place par l’État, ses établissements publics et les exploitants
+d’ouvrages hydrauliques. ».
+       Pour le bassin Loire Bretagne, le dispositif est organisé par le schéma directeur de
+prévision des crues approuvé le 21 décembre 2012, qui constitue l’une des parties intégrantes
+du plan de gestion du risque d’inondations. Cinq services sont impliqués dans la mission de
+prévision : pour ce qui concerne Moulins communauté, il s’agit du service de prévision des
+crues (SPC) Loire Allier Cher Indre.
+        La prévision des précipitations procède de différents vecteurs d’information
+disponibles, relevant de Météo France et des services de l’État. Elle repose d’abord sur les
+bulletins météorologiques et le système d’alerte pluies intenses (APIC ) qui permet de disposer
+d’une information en temps réel de l’existence de fortes précipitations à l’échelle d’une
+commune. Le service Vigicrues diffuse des informations sur le comportement des cours d’eau.
+Il est pris en charge par le SPC : c’est sur cet outil que Moulins communauté a choisi de se
+reposer.
+
+
+2.6 L’information auprès de la population
+
+        Le droit à l’information des populations sur les risques majeurs figure dans le code de
+l’environnement (article L. 125-2). Il répond à l’objectif n° 1 de la stratégie nationale de gestion
+du risque d’inondations visant à augmenter la sécurité des personnes. L’information des
+populations face aux risques naturels relève d’une responsabilité collective des pouvoirs
+publics, en premier lieu les services de l’État, les communes, puis les intercommunalités. La
+population dispose de plusieurs vecteurs et moyens d’information sur le risque d’inondation.
+
+
+2.6.1 L’information documentaire
+
+       Le dossier départemental sur les risques majeurs de l’Allier a fait l’objet d’un arrêté
+préfectoral en date du 28 octobre 2024. Outil de communication auprès des populations, il est
+consultable sur le site internet de la préfecture.
+       Le document d’information communal sur les risques majeurs (DICRIM) indique les
+mesures de prévention, de protection et de sauvegarde au regard des risques majeurs
+susceptibles d’affecter la commune. Les mesures comportent, en tant que de besoin, les
+consignes de sécurité à mettre en œuvre en cas de réalisation du risque. Pour les communes
+concernées par un plan de prévention des risques (PPR) prescrit ou approuvé, les maires doivent
+informer la population, au moins une fois tous les 2 ans, sur les points suivants :
+• caractéristiques des risques naturels connus ;
+• mesures de prévention et de sauvegarde possibles ;
+• dispositions du PPRI ;
+• modalités d’alerte et d’organisation des secours ;
+• mesures prises par la commune pour gérer le risque ;
+• garanties prévues par les assurances en matière de catastrophe naturelle.
+
+
+
+
+                                                27
+                                                COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+        Les DICRIM incombent aux maires des communes. En conséquence logique,
+l’intercommunalité de Moulins communauté n’en a pas élaboré. 17 communes36 sont a priori
+concernées par l’obligation de tenir un DICRIM. N’étant pas concernés au premier chef, les
+services de Moulins communauté n’assurent aucun suivi particulier à ce sujet.
+       L’information « acquéreur locataire » est un dispositif visant à tenir les acquéreurs et
+les locataires de biens immobiliers informés de l’existence de certains risques (naturels,
+technologiques, sismiques, etc.). Elle relève de la compétence de l’État (formulaire,
+informations). La communauté d’agglomération ne dispose pas de données sur le nombre de
+propriétaires et locataires, ayant pu être spécialement informés dans le cadre de ce dispositif.
+
+
+2.6.2 Les autres moyens d’information
+
+       Les repères de crue matérialisent les niveaux atteints aux dates des crues historiques
+d’un cours d’eau. Facilement identifiables, ils constituent un moyen efficace pour diffuser et
+entretenir localement la connaissance et la conscience du risque d’inondation. Ils permettent
+également d’affiner le savoir et l’expertise des crues historiques, et d’élaborer les atlas des
+zones inondables et les plans de prévention. Dans le périmètre de l’agglomération, cinq repères
+de crues ont été implantés, sur le seul territoire de la commune de Moulins.
+       De manière plus générale, il a été observé que le site internet de Moulins communauté
+ne comporte pas de pages ou d’un espace traitant spécifiquement du risque d’inondations. La
+chambre engage la communauté à communiquer plus par ce vecteur offrant un large accès, pour
+mieux sensibiliser notamment les propriétaires riverains à leurs obligations d’entretien de la
+végétation et de bonne tenue des berges.
+
+
+ Recommandation n° 2. (performance) : Créer un espace d’information réservé au risque
+ d’inondation et aux recommandations de prévention, sur le site internet de la communauté
+ d’agglomération.
+
+
+2.6.3 La préparation de la gestion de crise
+
+        La communauté d’agglomération a indiqué à la chambre n’avoir organisé aucun
+exercice en vue de la préparation de la population et des services publics à une crise liée à une
+inondation. Elle a toutefois mentionné vouloir en organiser, à la faveur de l’adoption d’un PAPI
+à venir.
+
+        2.6.3.1 Le plan de sauvegarde
+
+       Conformément à l’article L. 2212-2 5° du CGCT, le maire, sous le contrôle administratif
+du représentant de l’État, est au centre du dispositif de gestion de crise et d’information des
+populations s’agissant des inondations.
+
+
+
+36
+ Aubigny, Avermes, Bagneux, Bessay-sur-Allier, Bressolles, Chemilly, Gannay-sur-Loire, Garnat-sur-Engièvre,
+Montilly, Moulins, Neuvy, Saint-Léopardin-d’Augy, Saint-Martin-des-Lais, Toulon-sur-Allier, Trevol Le
+Veurdre, Villeneuve-sur-Allier.
+
+
+
+
+                                                    28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le plan communal de sauvegarde (PCS) est un document visant à organiser les moyens
+communaux existants pour faire face aux situations d’urgence. Il est obligatoire pour les
+communes dotées d’un plan de prévention des risques naturels prévisibles approuvé (PPRN).
+Parmi les communes membres de Moulins communauté, seule Moulins a mis en place un plan
+communal de sauvegarde37, adopté en 2014. Le plan était censé être révisé au plus tard à l’issue
+d’une période de cinq ans. Il est obsolète pour bon nombre de ses dispositions ignorant la
+réalisation du nouveau pont sur l’Allier, ou les travaux de confortement des digues intervenus
+entre 2018 et 2021.
+       Les communes membres d’un EPCI à fiscalité propre dont au moins une commune est
+soumise à l’obligation de se doter d’un plan communal de sauvegarde doivent élaborer un plan
+intercommunal de sauvegarde38. Ce plan permet à une commune sinistrée de solliciter les
+moyens propres de l’établissement public, ainsi que les moyens mutualisés des communes-
+membres de l’intercommunalité. Il vise également à organiser la continuité des compétences
+exercées par l’EPCI en période de crise (voirie, eau potable, assainissement, etc.). Le
+14 octobre 2022, le conseil communautaire a adopté son projet de territoire, intitulé « Ambition
+2040 ». Ce projet comporte une seule mesure nouvelle, en matière de GEMAPI, consistant en
+l’adoption d’un plan intercommunal de sauvegarde, qui n’était toujours pas adopté en 2026 au
+terme du contrôle de la chambre.
+       En conséquence, la chambre recommande à la communauté d’agglomération d’adopter
+un plan intercommunal de sauvegarde.
+
+
+ Recommandation n° 3. (régularité) : Adopter un plan intercommunal de sauvegarde,
+ conformément aux prescriptions des articles L. 731-4 et R. 731-5 du code de la sécurité
+ intérieure.
+
+           2.6.3.2 L’organisation interne de la communauté d’agglomération pour la
+                   préparation à la gestion de crise
+
+       Moulins communauté a décidé de mettre en place une continuité de service, sur les jours
+ouvrés, au regard du risque d’inondations, pour laquelle il y a eu un appel à volontaires auprès
+des personnels de la communauté.
+        L’organisation de ce dispositif est évoquée dans le compte rendu de la visite
+d’inspection sur le système d’endiguement, réalisée par la DREAL d’Auvergne-Rhône-Alpes
+en octobre 2025. Il y est fait état d’une douzaine d’agents volontaires mais de l’absence d’un
+dispositif d’astreinte permettant de faire face, dans le cas où la crise survient en dehors de jours
+ouvrés (constat considéré comme une lacune d’importance). La DREAL a en conséquence
+demandé à Moulins communauté, dans son rapport d’inspection, que le document
+d’organisation pour assurer l’exploitation, l’entretien et la surveillance des digues prenne en
+compte les modalités d’activation du dispositif, même en cas de crue venant à se déclencher
+durant le week-end.
+        Le plan de formation des agents affectés à la surveillance avait été mené à bien dans les
+délais impartis, soit avant le 31 janvier 2026, comme demandé par la DREAL. La chambre note
+
+
+37
+     Prévu à l’article L. 731-3 du code de la sécurité intérieure et rendu obligatoire pour les communes en TRI.
+38
+     Article L. 731-4 du code de la sécurité intérieure.
+
+
+
+
+                                                          29
+                                           COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+que le règlement d’astreinte adopté par Moulins communauté le 25 juin 2025, doublé du livret
+de surveillance précisant les attentes en matière de surveillance des digues, ont pu nourrir le
+document d’organisation attendu. En réponse aux observations provisoires de la chambre,
+l’ordonnateur nouvellement élu a indiqué que le document d’organisation avait fait l’objet
+d’une validation par la DREAL le 28 mai 2026.
+       Les personnels communautaires volontaires ont vocation à être épaulés par une mise à
+disposition de personnels de la commune de Moulins pour assurer la surveillance du système
+d’endiguement en période de crise. Cette mise à disposition a fait l’objet d’une convention
+signée le 29 septembre 2025, aux termes de laquelle Moulins communauté s’engage à
+rembourser à la commune les dépenses de personnels engagées. Aucune dépense n’a été
+constatée à ce titre sur l’exercice 2025.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      Différents documents de planification sont réglementairement requis, afin de prendre
+en compte le risque d’inondations, et qui gouvernent les règles d’aménagement des territoires
+concernés.
+         En premier lieu, les schémas de l’agence de l’eau Loire Bretagne (schéma directeur
+d’aménagement et de gestion des eaux – SDAGE – et schéma d’aménagement de gestion des
+eaux – SAGE) organisent la gestion des cours d’eau à diverses échelles. Moulins communauté
+est ainsi couverte par un SDAGE et deux SAGE qui évoquent, pour ce qui concerne la rivière
+Allier, le risque d’inondations comme composante de sa gestion.
+        Le plan de gestion du risque d’inondations Loire Bretagne a été également décliné dans
+la stratégie locale pour ce qui concerne le territoire à risque important d’inondations aux
+alentours de la commune de Moulins. Mais cette stratégie n’a pas été actualisée ni amendée
+entre 2018 et sa suppression en 2026, ce qui en affectait grandement la pertinence. Par ailleurs,
+aucun programme d’actions de prévention des inondations n’a été adopté. Un tel programme
+constituerait une feuille de route essentielle, compte tenu des caractéristiques du territoire
+exposé au risque d’inondations, pour plusieurs de ses secteurs les plus peuplés.
+       Enfin, l’information de la population par la communauté d’agglomération sur le risque
+d’inondations demeure minimaliste. En particulier, la préparation à la crise doit faire l’objet
+de dispositifs plus robustes, dont un plan intercommunal de sauvegarde qui reste à élaborer.
+
+
+
+
+                                               30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3 LES ACTIONS DE PRÉVENTION
+
+
+3.1 La prise en compte du risque d’inondations dans l’aménagement du
+    territoire
+
+3.1.1 Dans la stratégie locale de gestion du risque d’inondations (SLGRI)
+
+       Adoptée en 2018, la SLGRI pointait plusieurs projets d’aménagement, prévus dans des
+secteurs situés en zone inondable :
+• aménagement de dents creuses dans le quartier de la Madeleine (Moulins), comprenant les
+  quartiers de Murière39, de Saint Paul40 et du Pont Chinard41 ;
+
+             Photo n° 1 : Programme d’aménagement de la zone de la Murière, en 2015
+
+
+
+
+Source : SLGRI.
+• construction d’un nouveau pont à l’aval du pont Régemortes, en continuité du cours de
+  Bercy ;
+• projet global autour des berges de l’Allier : promenades piétonnes, vélos, skate park, liaison
+  mode doux sur le pont, extension du centre national des costumes de scène.
+       La même SLGRI concluait à la nécessité d’organiser des actions de restauration et
+d’entretien des digues42, en particulier celle de Bressolles, d’un coût estimé à de 3 M€.
+       La stratégie locale identifiait aussi plusieurs actions susceptibles d’avoir un impact, en
+termes d’aménagement du territoire, au nombre lesquelles :
+
+
+
+
+39
+   900 m² d’emprise au sol en zone d’aléa inondation fort, 4000 m² d’emprise au sol en zone d’aléa modéré.
+40
+   1 200 m² d’emprise au sol. Le projet de PLU de Moulins prévoyait alors la réalisation d’une opération de
+40 logements.
+41
+   Classement en zone urbanisée d’aléas fort et modéré.
+42
+   Objectifs opérationnels 4A « Conforter les digues » et 4B « Entretenir régulièrement les digues ».
+
+
+
+
+                                                    31
+                                           COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+• objectif 1A – Préserver les zones d’expansion des crues en amont du TRI de Moulins : il
+  s’agissait de mettre en place des mesures de gestion de l’occupation du sol, et de renforcer
+  les contraintes en limitant l’endiguement aux seules zones à enjeux à protéger (les zones déjà
+  urbanisées). L’indicateur de suivi proposé reposait sur le nombre d’hectares de zones
+  d’expansion de crues à préserver ou à restaurer, et sur le nombre de participants impliqués.
+  La chambre observe que ces indicateurs ne correspondent pas à l’objectif de préserver, mais
+  seulement d’identifier la problématique ;
+• objectif 2A – Prendre en compte le risque d’inondations dans les documents d’urbanisme :
+  le PPRI ne prenait pas en compte les risques de débordement et de « divagation » des
+  affluents, alors que leurs bassins versants s’urbanisaient. L’objectif fixé visait donc à être
+  « plus ambitieux en termes de zones concernées par la réglementation de l’occupation et de
+  l’utilisation des sols dans les SCoT et PLU, et s’assurer une cohérence dans la
+  réglementation de cette occupation sur l’ensemble du TRI ». L’indicateur de suivi proposé
+  tenait au nombre de documents d’urbanisme intégrant le risque d’inondation, à rapporter au
+  nombre de documents d’urbanisme approuvés ;
+• objectif 2B – Maîtriser le foncier et le bâti en zone inondable : il s’agissait d’engager des
+  acquisitions de terrains stratégiques pour la prévention ou la gestion des inondations, afin
+  d’en garder la maitrise. L’indicateur proposé se référait au nombre d’hectares et de parcelles
+  en zone inondable possédés par Moulins communauté, l’une des communes du TRI ou
+  appartenant à la réserve naturelle du Val d’Allier, rapporté à la superficie des terrains non
+  urbanisés ;
+• objectif 3A – Inciter à réaliser ou faire réaliser des diagnostics de vulnérabilité du bâti aux
+  inondations, consistant à identifier les points sensibles à inondations, évaluer les dommages
+  potentiels, et formuler les préconisations adaptées pour réduire la vulnérabilité : les
+  indicateurs de cet objectif étaient multiples : nombre de cibles sensibilisées ; nombre de
+  diagnostics réalisés ; nombre d’aménagements réalisés ; ou encore nombre de mesures prises
+  en compte ;
+• objectif 3B – Inciter à réaliser ou faire réaliser des diagnostics de vulnérabilité aux
+  inondations des réseaux et installations pouvant générer une pollution ou un danger, par les
+  mêmes actions que celles prévues à l’objectif 3A mais contenues aux seuls réseaux et
+  installations visées : les indicateurs de suivi étaient les mêmes que pour l’objectif 3A.
+        Le second pont a été construit, la digue de Bressolles confortée et les aménagements de
+berges réalisés pour partie. Cependant, Moulins communauté n’a établi aucun bilan ni n’a suivi
+les indicateurs prévus par la SLGRI.
+       La chambre engage donc la communauté d’agglomération à s’impliquer davantage, en
+termes de détermination des objectifs et d’élaboration d’indicateurs appropriés, de mesure puis
+de suivi, pour la prochaine stratégie locale.
+
+
+3.1.2 Dans le schéma de cohérence territoriale
+
+        En application des articles L. 131-1, L. 131-7 du code de l’urbanisme, les schémas de
+cohérence territoriale (SCoT), plans locaux d’urbanisme (PLU) et tous autres documents en
+tenant lieu, doivent être compatibles avec les objectifs de gestion, orientations fondamentales
+
+
+
+
+                                               32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+et dispositions définis par le PGRI. Le PGRI Loire Bretagne précise que les dispositions
+applicables aux SCoT et aux PLU sont au nombre de 1143.
+       Il n’existe pas de plan local d’urbanisme intercommunal à Moulins communauté. Il
+s’ensuit que les plans locaux d’urbanisme et cartes communales continuent de relever de la
+compétence des communes.
+       Le périmètre du SCoT de l’agglomération de Moulins, arrêté par le préfet de l’Allier le
+20 septembre 2002, couvre celui de la communauté d’agglomération. La communauté a adopté
+son SCoT par délibération du 16 décembre 2011. Ce dernier a ensuite été révisé par délibération
+du 11 juillet 2014. L’extension de périmètre de l’agglomération a entrainé l’extension du
+SCoT44, actée par délibération du 15 décembre 2017. Le conseil communautaire a approuvé
+l’évolution en un « SCoT modernisé », par délibération du 29 juin 2021. Ce dernier a fait l’objet
+d’une évaluation en application de l’article L. 143-28 du code de l’urbanisme, approuvée par
+délibération du 14 mai 2025.
+       Lors de cette même séance du 14 mai 2025, un nouveau projet de SCoT comportant un
+rapport de présentation, un projet d’aménagement stratégique et un document d’orientation et
+d’objectif, a été adopté par le conseil communautaire. Le projet a ensuite été soumis, pour avis
+aux communes membres de l’agglomération, ainsi qu’à diverses autres parties prenantes45. Le
+SCoT, en sa version définitive, a été approuvé par le conseil communautaire le 26 février 2026.
+         La chambre a examiné le contenu de ce SCoT au regard du risque d’inondation présent
+sur le territoire.
+         Le projet d’aménagement stratégique (PAS) doit, en application de l’article L. 141-3 du
+code de l’urbanisme, définir les objectifs de développement et d’aménagement du territoire à
+un horizon de 20 ans, qui doivent viser en particulier une gestion économe de l’espace et
+permettre de contenir l’artificialisation des sols. Le projet d’aménagement stratégique doit en
+la matière fixer, par tranches de dix années, un objectif de réduction du rythme de
+l’artificialisation. Au cas d’espèce le document de référence du PAS est le projet de territoire
+« Ambition 2040 ». Le PAS s’organise en trois grandes parties, consacrées au développement
+économique, à la préservation de l’environnement, et à l’armature urbaine et l’organisation
+territoriale présentant l’offre de services. La chambre observe que les territoires identifiés par
+le PAS comme zones du territoire à risque important d’inondation (TRI) comptent les « cœur(s)
+
+
+
+
+43
+   Préservation des zones inondables non urbanisées, préservation dans les zones inondables des capacités
+d’expansion des crues et de ralentissement des submersions marines, non aggravation du risque par la réalisation
+de nouveaux systèmes d’endiguement,, zones inondables potentiellement dangereuses, indicateurs sur la prise en
+compte du risque d’inondation, informations relatives aux mesures de gestion du risque d’inondation, prévenir
+voire réduire le ruissellement et la pollution des eaux pluviales, limiter les apports d’eaux de ruissellement dans
+les réseaux d’eaux pluviales et le milieu naturel dans le cadre des aménagements, délocalisation hors zone
+inondable des enjeux générant un risque important, devenir des biens acquis en raison de la gravité du danger
+encouru.
+44
+   En application de l’article L. 143-12 du code de l’urbanisme.
+45
+   Au cas d’espèce : les EPCI directement intéressés, les communes limitrophes, le représentant des organismes
+HLM propriétaires ou gestionnaires de logements situés sur le territoire, la commission départementale de la
+préservation des espaces naturels agricoles et forestiers de l’Allier, et les personnes publiques associées
+mentionnées aux articles L. 132-7 et L. 132-8 du code de l’urbanisme.
+
+
+
+
+                                                       33
+                                                  COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+urbain(s) » et « communes périurbaines dynamiques », c’est-à-dire les secteurs où le
+développement économique46 et démographique47 attendu et souhaité est le plus important.
+
+     Carte n° 6 : Armature territoriale du schéma de cohérence territoriale de Moulins communauté
+
+
+
+
+Source : projet d’aménagement stratégique.
+
+      S’agissant de la réduction du rythme d’artificialisation, l’objectif assigné vise une
+consommation annuelle d’espaces naturels, agricoles et forestiers, de - 56,7 % entre 2021 et
+2031 par rapport à la période 2011-2021, puis de - 66 % jusqu’à 2040.
+        Le document d’orientations et d’objectifs (DOO) détermine, en application des articles
+L. 141-4 et suivants du code de l’urbanisme, les conditions d’application du projet
+d’aménagement stratégique. Ses orientations doivent s’inscrire dans un objectif de
+développement équilibré, prenant en considération les transitions écologique et énergétique, la
+lutte contre l’étalement urbain, la prévention des risques naturels, la préservation et la
+valorisation de la biodiversité, des ressources naturelles et des espaces naturels, agricoles et
+forestiers.
+
+
+
+
+46
+  Le PAS indique la volonté de créer 95 emplois par an pendant 20 ans.
+47
+  Le PAS indique la volonté d’accueillir 150 habitants supplémentaires par an pendant 20 ans, ce qui porterait la
+population à 67 200 habitants. La construction de 3 816 logements supplémentaires sur la période serait donc
+nécessaire.
+
+
+
+
+                                                       34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Or le DOO de l’agglomération de Moulins préconise, en sa première partie, l’extension
+des zones d’activités48 à hauteur de 52,3 hectares49 sur les 20 prochaines années, lesdites zones
+d’activités couvrant 458 hectares en 2025, dont 91 hectares encore disponibles. La plupart des
+zones existantes (74 %), et celles à venir (78 %), considérées comme « stratégiques », sont
+situées sur les communes de Montbeugny, Yzeure, Avermes et Toulon sur Allier, c’est-à-dire
+dans trois communes du TRI.
+
+                             Carte n° 7 : Occupation du sol des zones d’activités
+
+
+
+
+Source : diagnostic de territoire préalable au SCoT.
+
+        La prescription n° 12 du document d’orientations et d’objectifs engage toutefois à la
+prise en compte des enjeux environnementaux dans les zones d’activités, notamment par une
+approche amont-aval du ruissellement et par la limitation de l’imperméabilisation des sols.
+       En complément, la prescription n° 24 traitant du développement des activités
+commerciales, limite à +10 % la création de surfaces supplémentaires dans les sites
+commerciaux périphériques et la conditionne à une désimperméabilisation d’au moins 20 %
+des surfaces imperméabilisées incluses dans le périmètre opérationnel. De manière générale,
+
+
+
+48
+   Prescription 8 : en tout premier lieu de Logiparc, zone d’activité centrée sur la logistique, situé sur les communes
+d’Yzeure, Toulon sur Allier et Montbeugny.
+49
+   Le DOO autorise également des extensions diffuses d’entreprises hors zones d’activité à hauteur de 10 hectares,
+que les documents d’urbanisme locaux devront positionner « en tant que de besoin » (Préconisation 9 du DOO).
+En outre, le DOO autorise également l’artificialisation de 15 ha par la création d’un nouveau camping et
+hébergement à Thiel pour la clientèle du parc de loisirs Le Pal. En conclusion, les consommations maximales du
+DOO pour l’économie s’établissent à 77,3 hectares (prescription 94 du DOO).
+
+
+
+
+                                                         35
+                                            COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+la prescription n° 25 exige de devoir justifier, dans les documents locaux d’urbanisme, de
+l’enveloppe foncière réservée aux secteurs d’implantation de commerces périphériques.
+       La prescription n° 46 (qui appartient à la deuxième partie du document) impose aux
+documents d’urbanisme de réaliser une analyse des capacités de densification et de mutation
+des espaces bâtis, en tenant compte des enjeux du territoire, et notamment de la nécessité
+d’adaptation au changement climatique (risques naturels et leurs évolutions).
+        Le point D de la troisième partie vise à « préserver les ressources et prévenir les risques
+et nuisances pour favoriser l’atténuation et l’adaptation climatique ». À cette fin, la
+prescription n° 85 privilégie une gestion individuelle des eaux pluviales, et engage à « protéger
+les réseaux de haies présentant un intérêt hydraulique et permettant de maitriser le
+ruissellement et l’érosion des sols ». S’agissant des constructions nouvelles destinées au
+logement, la prescription n° 94 en fixe la surface maximale à 101 hectares (point E relatif au
+respect du ZAN50).
+        La prescription n° 89 est la plus directement liée au risque d’inondation. Entendant y
+inclure les risques naturels, elle comporte plusieurs niveaux de contrainte :
+• dans les espaces exposés aux risques naturels connus et encadrés par des documents
+  prescriptifs : en intégrant dans les choix de développement ou les objectifs de construction
+  de logements, les zones à risques des plans de prévention du risque d’inondations (PPRI), en
+  reportant les zones de risques sur les documents graphiques des documents d’urbanisme
+  locaux et en traduisant, dans les pièces opposables, les prescriptions des PPRI ;
+• dans les espaces exposés aux risques naturels communs et peu encadrés : en s’appuyant sur
+  les connaissances disponibles pour limiter voire interdire les nouvelles implantations et
+  l’évolution des constructions existantes, et en mesurant leur vulnérabilité ;
+• dans les zones « sensibles aux inondations » : les espaces seront identifiés prioritairement en
+  zones A (agricole) ou N (naturelle), les zones d’expansion des crues ne seront pas urbanisées
+  ni imperméabilisées ; les dynamiques hydrauliques naturelles des cours d’eau seront
+  préservées ; les éléments naturels qui contribuent à la gestion du ruissellement et au
+  piétinement des sols seront protégés, et les sites rendus inconstructibles du PPRN seront
+  valorisés par des aménagements en lien avec la trame verte et bleue.
+       Une dernière recommandation (n° 20) traite des mesures de prévention du risque et de
+réduction de la vulnérabilité, dans le cas d’autorisation de nouvelles constructions dans les
+zones d’aléa moyen d’inondation.
+        En pratique, de l’avis des élus et responsables de services, Moulins communauté est en
+mesure de s’assurer de la compatibilité de l’ensemble du corpus de règles énoncées ci-dessus
+avec les dispositions des PLU, en sa qualité de personne publique associée. De plus, son service
+mutualisé « Administration du droit des sols (ADS) » suit « les autorisations d’urbanisme et
+permis de construire au regard du risque d’inondations pour les communes munies d’un
+document d’urbanisme ». Les agents y « vérifient la conformité d’un projet qui serait concerné
+par un PPRI ». La responsabilité finale revient cependant au maire qui « doit ensuite procéder
+à la conformité obligatoire des autorisations délivrées en PPRI pour s’assurer de la bonne
+prise en compte du risque au titre de ses polices de l’urbanisme et de la sécurité publique ».
+
+
+
+
+50
+     « zéro artificialisation nette ».
+
+
+
+
+                                                36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.1.3 Dans le plan climat air énergie territorial
+
+        Le PCAET, tel que défini par l’article L. 229-26 du code de l’environnement, est un
+outil de planification qui permet aux collectivités d’aborder l’ensemble de la problématique air,
+énergie et climat sur leur territoire. Il comporte en particulier les objectifs de la collectivité en
+vue d’atténuer le changement climatique, et de s’y adapter. Le programme d’actions doit aussi
+viser à améliorer l’efficacité énergétique, à développer les réseaux de distribution d’électricité,
+de gaz et de chaleur, à augmenter la production d’énergie renouvelable, à réduire l’empreinte
+environnementale du numérique, à favoriser la biodiversité et à limiter les émissions de gaz à
+effet de serre. L’élaboration d’un PCAET est obligatoire pour les EPCI à fiscalité propre
+comptant plus de 50 000 habitants.
+        Une de ses fiches action traite de la préservation des cours d’eau alluviaux, de leur
+dynamique fluviale et des nappes alluviales. Elle décrit le dispositif porté par le conservatoire
+d’espaces naturels51 de l’Allier qui permet l’acquisition, à l’amiable, de terrains touchés par
+l’érosion sur les berges des rivières, en vue d’éviter les constructions de protection des berges,
+en sorte de préserver ainsi les facultés d’écoulement des cours d’eau dans l’ensemble de la zone
+alluviale. La préservation ou la restauration de la dynamique fluviale des cours d’eau favorise
+également l’augmentation de la capacité de stockage en eau des nappes alluviales et donc les
+capacités d’extension des cours d’eau sans toucher les populations.
+       L’ordonnateur nouvellement élu a indiqué à la chambre, en réponse aux observations
+provisoires, qu’il considérait que la fiche traitant de l’inventaire des zones humides participait
+également à l’écrêtement des crues.
+         Le bilan établi en 2025 à mi-parcours du PCAET fait ressortir que le dispositif de la
+fiche action d’acquisition des berges est en phase de déploiement, du fait, pour partie de
+difficultés de mobilisation des financements escomptés52. Aucune acquisition n’a pu être ainsi
+réalisée entre 2021 et 2023, le long des principaux cours d’eau du département de l’Allier. Une
+forêt alluviale était en cours d’acquisition pour environ 18 hectares sur l’île du Veurdre en 2025.
+S’agissant de la seconde fiche action considérée, concernant l’inventaire des zones humides, le
+bilan à mi-parcours ne donne aucune précision sur le nombre de communes ou de surfaces
+concernées par Moulins communauté.
+
+
+3.2 La gestion des digues
+
+       Pour contenir les risques d’inondation, un système d’endiguement d’une dizaine de
+kilomètres comptant huit digues domaniales équipe les berges de l’Allier sur le territoire des
+communes de Moulins et de Bressolles. Ces ouvrages, pour lesquels l’autorisation a été
+renouvelée par arrêtés préfectoraux du 11 mars 2020 et dernièrement du 2 juin 2024, donnent
+
+
+
+
+51
+   Association créée en 1992, œuvrant pour une connaissance, préservation, gestion et valorisation du patrimoine
+naturel.
+52
+   Les financements attendus devaient provenir de l’agence de l’eau et du fonds vert. Il est indiqué des « retards
+et complexité des demandes de subventions » dans le bilan à mi-parcours.
+
+
+
+
+                                                       37
+                                                   COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+lieu à surveillance en période de crue et hors crue, pour prévenir tout risque d’inondation (ou
+d’aggravation d’inondation) occasionné par une rupture de digue53.
+        En 2017, en ses consignes adressées à la communauté d’agglomération, la direction
+départementale des territoires (DDT) de l’Allier observait pour les digues domaniales que « les
+zones endiguées restent soumises à un risque d’inondation lié au risque de ruptures brutales
+ou de submersion des digues, ou aux remontées par remous, par réseaux ou remontées de
+nappes. Les digues peuvent même aggraver les risques pour les installations situées à proximité
+lors d’une défaillance. Leur existence ne supprime donc pas le risque mais en modifie la nature
+et la probabilité du survenue »54. Il était ainsi estimé qu’en rive droite, le tertre de Chambonnet
+et la levée des Gâteaux concernaient de l’ordre de 5 000 habitants et qu’en rive gauche, les
+autres levées et tertre en touchaient quelque 3 300. En cas de rupture de la levée de Bressolles,
+le quartier de La Madeleine aurait été plus particulièrement et fortement impacté selon l’analyse
+de la DDT.
+       Le rapport d’inspection de 2025 établi par la DREAL relève que la zone protégée
+concerne près de 6 600 personnes (3 165 habitants et 3 437 emplois).
+
+                            Carte n° 8 : Le système d’endiguement de Moulins
+
+
+
+
+Source : dossier départemental des risques majeurs (DDRM).
+
+
+
+
+53
+   En vertu des dispositions du IV de l’article 59 de la loi du 27 janvier 2014 (dite loi MAPTAM), la gestion des
+digues domaniales est transférée aux EPCI à compter du 29 janvier 2024. Auparavant, cette gestion était du ressort
+de la direction départementale des territoires (DDT).
+54
+   Source : consignes écrites de la DDT sur le système d’endiguement de Moulins, 2017.
+
+
+
+
+                                                       38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.2.1    La gestion du système d’endiguement : de la stratégie locale de gestion du
+        risque d’inondations de 2018 aux orientations du plan de gestion du risque
+        d’inondations de 2022
+
+        La stratégie locale de 2018 faisait ressortir que « le niveau de protection apparent, défini
+comme le niveau de protection en supposant les digues résistantes aux contraintes imposées
+par un aléa hydraulique, est variable selon les digues : protection pour les crues proches d’une
+crue moyenne mais le risque de rupture de certains de ces ouvrages dégrade ce niveau de
+protection », les travaux de confortement étant alors sous maitrise d’ouvrage de l’État. Était en
+particulier pointé un besoin de restauration pour la digue de Bressolles ; pour le reste, différents
+objectifs de confortement et d’entretien des digues étaient proposés, de même que le réexamen
+des limites de protection du système d’endiguement du territoire à risque important
+d’inondation.
+        Une fiche de la SLGRI de 2018 était spécialement consacrée au confortement des digues
+(objectif 4A) ; elle prévoyait de :
+• diagnostiquer et traiter les deux ouvrages traversants situés sur la levée de Bressolles et sur
+  celle de la Brasserie (points de faiblesse des deux levées) ;
+• diagnostiquer tous les ouvrages traversants du système d’endiguement ;
+• conforter la levée de Bressolles par l’aménagement d’un épaulement, au droit des tronçons
+  présentant la plus forte probabilité de rupture ;
+• aménager un chemin en pied de digues pour faciliter la surveillance et les interventions
+  d’entretien, et un accès prioritaire pour la levée de Bressolles.
+         Une seconde fiche traitait des limites de protection du système d’endiguement du
+territoire à risque important d’inondation, envisageant des mesures et dispositions adaptées en
+cas de dépassement des limites (dispositif d’évacuation, réduction de la vulnérabilité des
+secteurs a priori protégés, dispositif de préservation des ouvrages). L’indicateur de suivi de
+l’action consistait en l’insertion de la problématique dans le plan intercommunal de sauvegarde,
+ce qui n’a pu être réalisé faute d’adoption dudit plan.
+        Le plan de gestion du risque d’inondations Loire Bretagne de 2022 indique pour sa part,
+que « sur l’axe de la Loire Moyenne, la question centrale que pose la prise de compétence
+GEMAPI est celle de la gestion des digues de protection contre les inondations dont une grande
+majorité […] était gérée par les services de l’État. Un projet d’aménagement d’intérêt commun
+porté par l’établissement public territorial de bassin de la Loire pour la gestion des
+infrastructures de protection [a ainsi exploré] les possibilités de gestion de ces ouvrages dans
+le nouveau cadre fixé par la GEMAPI ».
+
+
+
+
+                                                39
+                                                  COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+3.2.2 Un transfert de la compétence en matière de gestion des digues, assorti d’une
+      période de transition de 2018 à 2023
+
+         3.2.2.1 Un transfert de compétence à Moulins communauté, avec gestion conservée
+                 par les services de l’État (la direction départementale des territoires de
+                 l’Allier)
+
+        La loi MAPTAM du 27 janvier 2014, qui a identifié la compétence GEMAPI, a prévu
+en ses article 5855 et 5956 le transfert de droit de la gestion des digues appartenant aux personnes
+morales de droit public, aux collectivités ou à leurs groupements porteurs de ladite compétence
+au 29 janvier 2024. La période de transition en ayant résulté a accentué la complexité de
+l’enchevêtrement des compétences, et des différents acteurs publics ayant à connaître de la
+gestion des ouvrages de protection.
+
+                La gestion des digues : une multiplicité d’acteurs et de responsabilités
+
+        Depuis la loi MAPTAM, les EPCI porteurs de la compétence GEMAPI ont l’obligation
+     d’entretenir les ouvrages publics qui ont été mis à leur disposition.
+         Les digues n’ayant pas exclusivement vocation à assurer la protection contre les inondations
+     et submersions, mais y contribuant, sont également mises à disposition des personnes publiques
+     compétentes en matière de GEMAPI (article L. 566-12-1 et II du code de l’environnement). Il
+     peut en particulier s’agir de remblais routiers ou ferroviaires ; des conventions doivent alors être
+     conclues pour régler les conditions précises de la mise à disposition, en vue d’organiser les
+     différents usages de l’ouvrage.
+        En revanche, s’agissant des ouvrages privés, leur bon entretien continue de relever de leur
+     propriétaire, en application des articles 1242 et suivants du code civil. Si l’autorité détentrice de
+     la compétence GEMAPI juge nécessaire d’inclure un ou plusieurs ouvrages privés dans un
+     système d’endiguement, il lui faut recourir aux voies de droit lui permettant d’intervenir sur les
+     propriétés privées (déclarations d’intérêt général ; conventions ; servitudes…).
+         Les communes sont également impliquées, par l’effet des pouvoirs de police du maire
+     (article L. 2212-2-5° du CGCT), qui n’ont pas été affectés par la création de la compétence
+     GEMAPI. Il s’ensuit que les maires et le représentant de l’État dans le département doivent
+     prendre toutes mesures utiles, lorsqu’ils sont informés d’un risque de défaillance des ouvrages,
+     menaçant la sécurité publique des habitants.
+
+        Par délibération du conseil communautaire du 14 décembre 2018, Moulins communauté
+a pris la compétence en matière de gestion des ouvrages de protection. Plusieurs conventions
+ont été par suite mises en place avec les propriétaires des digues :
+
+
+55
+   Codifié à l’article L. 566-12-1 du code de l’environnement.
+56
+   Son point IV dispose que « L’État ou l’un de ses établissements publics, lorsqu’il gère des digues à la date
+d’entrée en vigueur de la présente loi, continue d’assurer cette gestion pour le compte de la commune ou de
+l’établissement public de coopération intercommunale à fiscalité propre compétent pour la défense contre les
+inondations et contre la mer pendant une durée de dix ans à compter de cette date. Une convention détermine
+l’étendue de ce concours et les moyens matériels et humains qui y sont consacrés. Elle ne peut être modifiée qu’à
+l’initiative de la commune ou de l’établissement public de coopération intercommunale à fiscalité propre. Les
+charges qui sont transférées font l’objet, dans le cadre d’une convention, d’une compensation. Pendant cette
+période, le financement des travaux de mise en conformité des ouvrages avec les exigences réglementaires et
+légales incombe à l’État ».
+
+
+
+
+                                                      40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+• avec l’État : par convention du 16 janvier 2019, l’État a continué d’assurer la gestion57 des
+  digues domaniales, sont les levées58 de la Brasserie, de Bressolles, de la Charbonnière et des
+  Gâteaux, jusqu’au 27 janvier 2024. La convention comporte en annexe les consignes écrites
+  de la direction départementale des territoires (DDT) de l’Allier, intéressant le système
+  d’endiguement de Moulins, et s’agissant des instructions de surveillance des ouvrages en
+  toutes circonstances et de celles d’exploitation en période de crue ;
+• avec le département de l’Allier : par convention du 21 janvier 2019, la levée de la Queune59
+  a été mise à la disposition de la communauté d’agglomération de Moulins, étant précisé
+  qu’« une période de transition est prévue jusqu’au 1er janvier 2020 pendant laquelle les
+  parties ont convenu que le Département garde cette compétence ». Cette digue porte la route
+  départementale 13, qui est présumée (selon la convention) n’inclure que les seules couches
+  hydrocarbonées demeurées de la compétence du département. La fonction routière de la
+  digue induit des contraintes d’exploitation de part et d’autre, énumérées et précisées à
+  l’article 4.2 de la convention60 ;
+• avec SNCF réseau : pour ce qui concerne le remblai de la Madeleine61, dont l’usage premier
+  ne tient pas à la prévention des inondations bien qu’y participant, et de ce fait inclus dans le
+  système d’endiguement, mis à disposition et placé sous maitrise d’ouvrage de la communauté
+  d’agglomération. Un protocole de « surveillance, maintenance et réalisation de travaux sur
+  l’ouvrage » a été défini, aux termes duquel Moulins communauté est dorénavant seule
+  responsable des aménagements nécessaires pour l’adaptation de l’ouvrage à la prévention des
+  inondations.
+         S’agissant des digues domaniales et du remblai de la Madeleine, un état des lieux a été
+dressé et établi par la DDT de l’Allier, et annexé à la délibération. Il révélait de nombreuses
+fragilités sur les levées domaniales, en particulier celle de Bressolles, selon les constats et
+diagnostics de la visite technique approfondie effectuée en 2017.
+        Les directives relatives à l’entretien de ouvrages préconisent un entretien de la
+végétation, assuré pour partie par la commune de Moulins, en application d’un accord intervenu
+en 1996 par l’effet d’un échange de courriers, et par des prestataires privés. L’élimination des
+animaux fouisseurs était assurée en lien avec la DREAL Centre-Val-de-Loire et le service
+environnement de la DDT. La maintenance des ouvrages dits transversaux (vannes et clapets)62
+était assurée par la DDT. Le système de surveillance dans son ensemble relevait finalement de
+la responsabilité de la DDT, que ce soit en période normale ou en cas de crue.
+
+
+
+
+57
+   Comprenant respect de la réglementation applicable aux digues au moment de la signature de la convention, et
+régularisation des digues en système d’endiguement conformément aux dispositions du décret n° 2015526 du
+12 mai 2015 et le respect des obligations qui en découlent (notamment celles du chapitre IV du titre V du livre V
+du code de l’environnement).
+58
+   Classées par la police de l’eau par arrêté préfectoral n° 3637/2010 du 29 décembre 2010, puis par arrêté
+complémentaire n° 1247/13 du 3 mai 2013.
+59
+   Classée par la police de l’eau par arrêté préfectoral n° 3636/2010 du 29 décembre 2010. Puis par arrêté
+complémentaire n° 1245/13 du 3 mai 2013.
+60
+   Consistant notamment en la nécessité que les deux collectivités travaillent de concert pour les travaux lourds
+envisagés sur la route et sur la digue soient anticipés et communiqués avec une anticipation de 2 ans.
+61
+   Classé par arrêté préfectoral n° 3638/2010 du 29/12/2010 modifié par l’arrêté complémentaire n° 1246/13.
+62
+   Au cas présent : une vanne sur la levée de Bressolles, permettant de passage des eaux de ruissellement des
+coteaux de Bressolles, qui peut être fermée pour isoler le val en cas de crue de l’Allier ; et un clapet anti retour
+ayant la même fonction, sur la levée de la Brasserie.
+
+
+
+
+                                                        41
+                                                       COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+Cette organisation, préexistence au transfert de compétence, a perduré durant la période
+transitoire de 2019 à 2023.
+
+        3.2.2.2 Des digues ayant fait l’objet de travaux de confortement constatés en 2022
+
+         À Moulins, quatre visites techniques approfondies ont été effectuées en 2022, par suite
+de travaux de confortement intervenus sur les digues objet de la visite de 2017. Ces visites, si
+elles ont permis de constater certains travaux de confortement, ont aussi révélé des désordres
+liés à l’absence d’entretien adéquat de la végétation et à la présence d’animaux fouisseurs. Des
+désordres plus graves ont été constatés sur les levées de la Charbonnière et des Gâteaux.
+
+                Tableau n° 4 : Comptes rendus des visites techniques approfondies de 2022
+      Levée                 Brasserie                Bressolles               Charbonnière                  Gâteaux
+                    Confortement de la
+                    digue : construction
+                    d’un mur de réhausse de                              Remise en état d’une
+      Travaux
+                    340 mètres linéaires                                 risberme, avec mise en
+    intervenus                                  Dévégétalisation
+                    visant à garantir un                                 place d’un revêtement
+   depuis 2017
+                    niveau de protection                                 de graves
+                    suffisante pour les crues
+                    centennales
+                    État général moyen,
+                                                                         Mauvais état, remblai       État de l’ouvrage
+                    travaux de réhausse du      Bon état général sauf
+                                                                         affaissé en partie sud,     difficilement
+                    mur encore en cours,        dans la partie sud de
+                                                                         désordres liés aux          appréciable du fait
+                    végétation abondante        la digue où une
+  Constatations                                                          animaux fouisseurs,         d’une végétation
+                    empêchant certains          végétation abondante
+                                                                         végétation gênante et       envahissante, mais
+                    constats, déplacement       a empêché les
+                                                                         dangereuse, érosion         pas de risque de ruine
+                    d’un transformateur         constats
+                                                                         fluviale                    immédiate.
+                    électrique effectif
+                                                                         Aucun désordre de
+                                                                         catégorie « réparation
+                                                                         d’urgence »
+                                                                                                     Aucun désordre de
+                                                                         Des désordres de type
+                                                                                                     catégorie « réparation
+                                                                         mouvements,
+                                                                                                     d’urgence »
+                                                                         affaissements
+                    Aucun désordre de           Aucun désordre de                                    Des désordres de type
+                                                                         nécessitant entretien ou
+                    catégorie « réparation      catégorie « réparation                               végétation gênante
+                                                                         réparation (déjà
+   Analyse de       d’urgence »                 d’urgence »                                          nécessitant entretien
+                                                                         constatés en 2017) :
+    risque          Des désordres de type       Des désordres de type                                et débroussaillage,
+                                                                         remise en état
+                    végétation gênante          végétation gênante                                   ainsi que la nécessité
+                                                                         nécessaire afin
+                    nécessitant entretien       nécessitant entretien                                d’un diagnostic de
+                                                                         d’assurer la stabilité de
+                                                                                                     l’enrochement au sud,
+                                                                         la digue
+                                                                                                     afin de s’assurer de sa
+                                                                         Surveillance
+                                                                                                     stabilité
+                                                                         particulière à avoir sur
+                                                                         des arbres inclinés
+                                                                         contribuant à l’érosion
+                                                                                                     Surveillance de
+                                                                                                     mouvements de
+                                                                         Recharge du corps de        terrain du corps de
+                                                Surveillance de          remblai après traitement    remblai, ainsi que de
+                    Gestion de la
+                                                mouvements de            des terriers des animaux    l’érosion en
+                    végétation, lutte contre
+                                                terrain du corps de      fouisseurs, suivi des       particulier au sud de
+                    les animaux fouisseurs,
+                                                remblai, ainsi que de    zones d’érosion             l’ouvrage, pouvant
+  Préconisations    surveillance d’un
+                                                l’érosion, gestion de    (possibilité de devoir      nécessiter des
+                    affouillement
+                                                la végétation, lutte     remblayer), gestion de      interventions de
+                    (possibilité de devoir
+                                                contre les animaux       la végétation, lutte        « descente » pour
+                    remblayer)
+                                                fouisseurs               contre les animaux          éviter des dommages,
+                                                                         fouisseurs                  gestion de la
+                                                                                                     végétation, diagnostic
+                                                                                                     d’un enrochement
+
+
+
+
+                                                            42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Levée              Brasserie               Bressolles            Charbonnière                 Gâteaux
+                                                                                            pouvant entrainer des
+                                                                                            travaux de
+                                                                                            stabilisation
+Source : chambre régionale des comptes, à partir des comptes rendus de visite approfondie des levées de la
+Brasserie, de Bressolles, de la Charbonnière et des Gâteaux.
+
+
+3.2.3 Un transfert complet depuis le 1er janvier 2024
+
+        Le décret n° 2023-1074 a précisé les conditions de transfert au sortir de la période
+transitoire prévue par la loi MAPTAM. Le décret n° 2023-1075 a précisé le cadre du soutien
+financier pour les travaux concernant les digues transférées, apporté par le fonds de prévention
+des risques naturels majeurs (dit fonds Barnier).
+        Par délibération du 12 décembre 2023, le conseil communautaire a entériné la mise à
+disposition des digues domaniales de l’Allier par l’État, et la conclusion de la convention entre
+l’État et la communauté d’agglomération de Moulins. Cette convention de mise à disposition
+précise que l’EPCI est gestionnaire et exploitant des digues domaniales, sans en devenir
+propriétaire. Il bénéficie cependant d’un appui de l’État pour une durée minimale d’un an,
+s’agissant en particulier des informations relatives à la gestion des digues telle qu’elle s’est
+déroulée durant la période transitoire. La convention organise également les modalités de
+transfert du marché de maitrise d’œuvre relatif aux travaux de confortement du système
+d’endiguement de Moulins (dont le titulaire est EGIS). L’État s’engage encore, par l’effet de la
+convention, à financer à hauteur de 80 % les travaux de « confortement ou maintien du niveau
+de protection » du système d’endiguement de Moulins. Une soulte de 0,19 M€ est réservée au
+bénéfice de l’établissement public Loire, par la même convention, pour l’ensemble des
+systèmes transférés63, à charge pour l’établissement public Loire de s’assurer qu’aucun des
+travaux concernés ne puissent être subventionné au-delà de 100 %.
+        En conséquence des mises à disposition, prenant en compte les conventions ad hoc et
+les comptes rendus des visites techniques approfondies, un arrêté préfectoral est intervenu le
+2 juin 2024 aux fins de déterminer les prescriptions complémentaires au système
+d’endiguement sur les communes de Moulins et Bressolles. Le niveau de protection en a été
+alors relevé en rive gauche de l’Allier, à celui de la crue centennale64. L’arrêté comporte des
+obligations de production de documents visant à organiser l’exploitation, l’entretien et la
+surveillance en toutes circonstances, qui s’imposent à tout gestionnaire des digues, soit Moulins
+communauté en l’occurrence à qui il est demandé de produire les pièces suivantes, constitutives
+du document attendu :
+• d’ici le 31 juillet 2024, les modalités de surveillance spécifique des secteurs identifiés dans
+  la visite technique approfondie de 2022, ainsi que le recensement de l’ensemble des ouvrages
+  traversants avec leurs caractéristiques, contrôles et interventions associées ;
+• avant le 31 décembre 2025, un plan de gestion de la végétation.
+        Un rapport d’inspection du système d’endiguement a été établi le 1er décembre 2025 par
+le service de contrôle de la sûreté des ouvrages hydrauliques de la DREAL. Le rapport pointe,
+
+
+63
+   C’est-à-dire ceux de la plateforme de Vichy de l’EPL Loire, soit les systèmes de Roanne, Digoin, Vichy, Moulins
+et Charensac.
+64
+   Soit un débit d’environ 3 900 m/s correspondant à un niveau de 4,45m au pont de Régemortes.
+
+
+
+
+                                                       43
+                                                 COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+en particulier, que les obligations prescrites par l’arrêté préfectoral de 2024 n’ont pas été
+remplies par Moulins communauté.
+        Un rappel est spécialement délivré pour le plan de gestion de la végétation, attendu pour
+la fin 2025 : en cas de retard, le gestionnaire devra en justifier la raison par courrier avant le
+1er mars 2026. Par suite, Moulins communauté a demandé par courrier du
+10 février 2026 adressé à la DREAL un report de l’échéance sine die, arguant des difficultés
+intervenues dans l’application de la convention de gestion des digues avec l’établissement
+public Loire (voir infra).
+        Au surplus, seule une synthèse du document d’organisation avait été produite, lors de
+l’inspection de la DREAL, carence constitutive d’une non-conformité réglementaire65. Une
+nouvelle échéance a été fixée à Moulins communauté pour produire ce document au
+31 mai 2026. Moulins communauté a en effet produit le 22 mai 2026 un document
+d’organisation en toute circonstance, permettant la levée donc la non-conformité réglementaire
+en date du 28 mai 2026.
+        Le rapport d’inspection opère par ailleurs le suivi de l’ensemble des désordres évoqués
+lors des visites techniques approfondies de 2022. Il préconise le suivi des entretiens et
+réparations réalisées, l’entretien attentif de la végétation et la poursuite de la lutte contre les
+animaux fouisseurs. Outre la non-conformité évoquée ci-dessus, neuf demandes sont formulées
+quant au système d’endiguement ; toutefois le rapport conclut à l’absence d’élément manifeste
+susceptible de remettre en question le jugement favorable porté précédemment sur la sécurité
+de l’ouvrage.
+        Il convient en tout état de cause que Moulins communauté produise au plus vite les
+documents attendus par la préfecture de l’Allier depuis 2024, obligation de production rappelée
+par la DREAL en 2025 et participant directement à la mise en sécurité des populations.
+
+
+ Recommandation n° 4. (régularité) : Produire les documents requis par l’arrêté
+ préfectoral du 2 juin 2024.
+
+
+3.2.4 La convention de gestion confiée à l’établissement public Loire
+
+        La communauté d’agglomération a confié à l’établissement public territorial de bassin
+Loire (services et effectifs de la plateforme de Vichy) la gestion du système d’endiguement mis
+à sa disposition en 2024, Moulins communauté étant adhérente depuis 2015 de l’établissement
+public Loire. Ce dernier a mis en place un projet d’aménagement d’intérêt commun (PAIC), en
+application de l’article L. 213-12 VI du code de l’environnement, devant tenir lieu de feuille de
+route de l’établissement au service des EPCI du bassin gérant des systèmes d’endiguement.
+Dans ce cadre, du fait de la mise à disposition du système d’endiguement, une convention en
+confiant la gestion à l’établissement public Loire a été adoptée par Moulins communauté le
+3 avril 2024.
+      Engageant la communauté pour 34 941 € annuels, sur les quatre années d’effet de la
+convention (2024-2028), cette dernière comporte diverses prestations de surveillance des
+
+
+65
+  Il s’agit du non-respect d’une obligation prévue explicitement par la réglementation, de faits contraires aux
+prescriptions applicables au sens de l’Article L. 171-6 du code de l’environnement.
+
+
+
+
+                                                      44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+digues confiées à l’établissement public Loire. Pour l’accomplissement de ces missions, au
+bénéfice de l’ensemble des EPCI du territoire parties à la convention66, l’établissement public
+estimé le coût humain et matériel à 138 500 € par an, auxquels s’ajoutent 34 000 € pour les
+visites techniques approfondies. Les coûts sont répartis, selon les termes de la convention, en
+fonction du linéaire de digues et de la population des EPCI concernés.
+
+     Tableau n° 5 : Missions confiées en 2024 à l’établissement public territorial de bassin Loire
+                    concernant la gestion du système d’endiguement de Moulins
+            En période normale                               En période de crise                  En période post crise
+                                                 Surveillance et intervention (dont
+ Assistance à maitrise d’ouvrage et conseil
+                                                 participation à la coordination et mise en
+ pour l’entretien léger (fauchage, réfection
+                                                 œuvre des consignes de surveillance et de     Missions d’inspection      et
+ légère, entretien des chemins et ouvrages
+                                                 gestion si grosse crue ou incident, conseil   contrôle post crise
+ annexes, déboisement, gestion des
+                                                 au délégant, lancement et suivi des travaux
+ fouisseurs)
+                                                 d’urgence)
+ Maitrise d’ouvrage pour l’entretien
+                                                 Appui technique et analyse des situations     Appui technique, expertise,
+ lourd (purge et comblement de fontis,
+                                                 pour les travaux d’urgence                    diagnostic des désordres
+ glissement de talus...)
+ Une visite de surveillance par an               Retour d’expérience                           Retour d’expérience
+ Suivi des autorisations et superpositions
+ d’affectation (AOT, DT/ DICT)
+ Rédaction et actualisation des documents
+ réglementaires (dossier d’ouvrage,
+ document d’organisation et consignes
+ écrites, rapports de surveillance), formation
+ des agents du délégant
+ Maitrise d’ouvrage des études et travaux de
+ sécurisation (dont construction du
+ prévisionnel pluriannuel d’investissement,
+ visites techniques approfondies tous les 4
+ ans, lancement et suivi des études de
+ danger, montage et suivi des dossiers de
+ demande de subvention)
+ Assistance à la rédaction des documents
+ réglementaires (plan de surveillance,
+ dossier d’autorisation)
+Source : convention de délégation de gestion.
+
+        La convention, de gestion signée le 3 avril 2024 fait état de plusieurs carences affectant
+le système d’endiguement de Moulins, en particulier l’absence de document d’organisation en
+toutes circonstances et de rapport de surveillance, en écho donc aux observations déjà formulées
+par les services de l’État. Elle identifiait plusieurs actions à mettre en œuvre début 2024 :
+organiser la surveillance, rédiger le document d’organisation en toutes circonstances, lancer et
+suivre un marché d’entretien, et assurer le suivi administratif.
+        Depuis lors, une simple synthèse de document d’organisation a été produite en
+septembre 2025 par l’établissement public Loire et les services de Moulins communauté, le
+document d’organisation complet étant toujours en cours de rédaction. S’agissant de la
+surveillance hors période de crise, elle est assurée chaque mois par le chargé de mission de
+Moulins communauté, qui établit des rapports de surveillance réguliers.
+
+
+
+66
+   C’est-à-dire, outre Moulins communauté, les communautés d’agglomération du Puy-en-Velay, de Vichy et de
+Montluçon, les communautés de communes Forez-Est, du grand Charolais, de Saint Pourçain Sioule Limagne et
+la Roannaise de l’eau.
+
+
+
+
+                                                             45
+                                            COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+        La mise en œuvre de la convention passée avec l’établissement public Loire a connu des
+difficultés d’importance, du fait principalement que les 14 systèmes d’endiguement à surveiller
+par la plateforme de Vichy (comptant deux agents seulement) sont très éloignés les uns des
+autres et présentent une configuration particulière (linéaire peu élevé, conjugué à un grand
+nombre d’ouvrages). Il en résulte, selon l’établissement public Loire, que le besoin en main
+d’œuvre pour assurer les missions convenues dans la convention a été sous-évalué. En février
+2026, les EPCI signataires ont reçu un projet d’avenant, tendant à réduire substantiellement les
+prestations attendues de l’établissement public Loire, et renvoyant de fait aux EPCI bien plus
+de charges et responsabilités directes, en particulier pour la gestion des crises et la
+programmation pluriannuelle des investissements intéressant les digues. Par ailleurs,
+l’établissement public Loire a préconisé, à l’issue de l’inspection du système d’endiguement
+réalisée fin 2025, le transfert de gestion à son bénéfice, pour le 31 mai 2026, en sorte que la
+convention puisse être pleinement mise en œuvre.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        En matière de prévention, le schéma de cohérence territoriale (SCoT) adopté par
+Moulins communauté en février 2026 explicite l’application des schémas régionaux
+d’aménagement, de développement durable et d’égalité des territoires (dits SRADDET) et du
+SDAGE, leurs dispositions traitant de la prévention des inondations. En revanche, la stratégie
+locale de gestion du risque d’inondation, arrêtée en 2018, n’a été ni mise en œuvre ni actualisée
+depuis lors. De conception plus récente, le plan climat air énergie territorial comporte une
+seule mesure relative aux inondations, dont la mise en œuvre a pris du retard.
+        Le système d’endiguement mis à la disposition de la communauté d’agglomération en
+2019, malgré des actions de restauration intervenues jusqu’à 2021, présente encore des
+fragilités. L’attention de ses gestionnaires a été appelée à diverses reprises sur la nécessité de
+contrôler plus spécialement la faune et la végétation pouvant menacer la stabilité des ouvrages.
+Au surplus, la communauté d’agglomération ne respecte pas ses obligations réglementaires,
+en matière de surveillance des ouvrages. Désormais directement responsable de l’entretien et
+de la surveillance du système d’endiguement, la communauté doit s’organiser sans délai pour
+en assurer la sécurité en tout temps.
+       L’intercommunalité de Moulins communauté doit s’employer à mieux suivre l’ensemble
+des documents de planification énonçant, au plan local, des objectifs et préconisations en
+matière de prévention des inondations. Elle doit aussi s’attacher à assurer la surveillance, la
+restauration et l’entretien de son système d’endiguement.
+
+
+
+
+                                               46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 LA PRÉVENTION DES INONDATIONS DANS LES FINANCES
+  PUBLIQUES LOCALES
+
+
+4.1 Situation financière de l’agglomération
+
+       Le budget de la communauté d’agglomération comporte une dizaine de composantes :
+le budget principal67, et de neuf à dix budgets annexes68 sur la période de contrôle. Les produits
+de gestion du budget principal représentent en 2025 de l’ordre de 70 % de l’ensemble des
+produits de gestion de l’intercommunalité (hors mouvements entre composantes).
+
+                     Tableau n° 6 : Les produits de gestion des différentes composantes
+                                 du budget de Moulins communauté (en €)
+     Composantes du budget         2019          2020          2021         2022          2023         2024
+ Principal                       21 555 653    21 102 025    21 448 173   101 655 334   24 150 406   28 381 314
+ Annexe centre aqualudique          32 215        34 086        33 949        33 791       34 088       37 607
+ Annexe foire exposition           175 822       285 427       293 062       250 492      253 309      356 591
+ Annexe portes de l’Allier                58            1             0      816 651             0            0
+ Annexe multiservices                     0             0             0            0
+ Annexe parking                     86 544        40 097        98 370        79 583       79 702       81 773
+ Annexe énergie                     21 730        22 040          6 128       21 885       18 130       23 954
+ Annexe transports                3 574 168     3 798 158     4 010 824     4 275 598    4 745 811    4 836 167
+ Annexe eau                                     3 941 550     2 423 346     2 756 362    2 628 459    2 803 864
+ Annexe assainissement            3 919 173     4 119 144     3 829 344     4 027 774    4 742 992    4 648 355
+ collectif
+ Annexe SPANC                       30 178        35 778        39 368        45 753       43 015       60 371
+Source : comptes de gestion des différentes composantes du budget de Moulins communauté.
+
+       Dans le cadre du présent contrôle circonscrit à l’exercice de la compétence GEMAPI,
+ce sont les données du budget principal (au demeurant la plus importante composante
+budgétaire) qui ont été analysées, en ce que les opérations de recettes et de dépenses liées à la
+GEMAPI y sont retracées.
+       En 2024, les dépenses du budget principal de Moulins communauté se sont établies à
+53 M€, dont 10,5 M€ au titre d’opérations d’investissement. Durant la période de contrôle, la
+capacité d’autofinancement brute (CAF)69 du budget principal a atteint de 25 % à 30 % des
+
+
+
+
+67
+   Passé de la nomenclature comptable M14 à M57 en 2023.
+68
+   Quatre puis trois budgets annexes en M14-M57 : l’espace forme du centre aqualudique, le centre d’exposition,
+la zone artisanale « portes de l’Allier », et jusqu’en 2023 l’espace « multiservices » ; un budget annexe en M4,
+consacré aux parcs de stationnement ; un budget annexe en M41 propre à la production d’énergie solaire ; un
+budget annexe en M43 consacré aux transports ; deux (2019) puis trois (à partir de 2020) budgets annexes en M49
+voués à l’eau, à l’assainissement collectif et l’assainissement non collectif (SPANC).
+69
+   La CAF brute représente l’excédent des recettes de fonctionnement sur les charges de fonctionnement et permet
+d’évaluer la capacité d’une collectivité à financer ses investissements et rembourser sa dette.
+
+
+
+
+                                                        47
+                                                       COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+produits de gestion, soit un niveau satisfaisant. En 2022, les opérations exceptionnelles70 liées
+à la liquidation de Moulins Habitat ont porté, facialement et artificiellement, la CAF à près de
+84 % des produits de gestion. De 2019 à 2024, le montant cumulé des dépenses d’équipement71
+a atteint 190 M€ - soit quelque 30 M€ l’an en moyenne. Hors opérations exceptionnelles de
+comptabilisation de la liquidation de Moulins Habitat et subventions d’investissement allouées,
+l’effort d’équipement a dépassé 18 M€ l’an en moyenne, couvert à hauteur de quelque 6 M€
+d’autofinancement (niveau moyen annuel).
+        Le rythme des investissements a fléchi en fin de période, en 2024. Par la bonne tenue
+de la capacité d’autofinancement, le recours à l’emprunt est demeuré contenu avec une durée
+de désendettement n’excédant pas 2,8 années fin 2024.
+
+             Tableau n° 7 : Indicateurs financiers et investissement au budget principal, 2019-2024
+                   en €               2019          2020           2021           2022           2023          2024
+ CAF brute                            7 363 084     6 238 985      6 304 913     85 043 885      6 024 664     6 532 446
+     % des produits de gestion          34,2 %        29,6 %         29,4 %         83,7 %         24,9 %        23,0 %
+ Dépenses d’investissement           10 807 992    12 932 453     19 223 586    105 436 036     29 536 568    10 531 122
+ Encours de dette du BP au 31
+                                      8 083 694     7 360 154     10 728 382     13 144         17 445 570    18 127 202
+ décembre
+ Capacité de désendettement en
+                                             1,1           1,2            1,7             0,2           2,9           2,8
+ années (dette BP/CAF brute du BP)
+ Fonds de roulement net global       17 555 510    15 020 289     18 218 401     15 300 405     13 111 497    20 692 023
+ en nbre de jours de charges
+                                         451,6         368,9          437,8           336,2         264,3         345,6
+ courantes
+
+Source : comptes de gestion du budget principal.
+
+
+
+4.2 Le financement de la prévention des inondations
+
+4.2.1 Une action phare avant 2024 : la contribution à la sécurisation des digues
+
+       De 2017 à 2021, la mise en sûreté des deux levées du système d’endiguement de
+Moulins, la levée de Bressolles et celle de la Brasserie, a été conduite sous la maitrise d’ouvrage
+de l’État, le montant prévisionnel en ayant été estimé à 3 M€. Moulins communauté s’est
+engagé par délibération du 27 janvier 2017 à financer l’opération à hauteur de 20 %, soit
+600 000 €. Le solde de 2,4 M€ devait être financé par l’État par le biais du FPRNM72. Sur la
+période de contrôle, deux versements étaient attendus de l’intercommunalité (200 000 € en
+
+
+70
+   Le grand livre 2022 évoque la liquidation de Moulins Habitat, ayant donné lieu à un excédent de quasi 79 M €.
+Cet excédent de fonctionnement qualifié d’« artificiel » par la communauté, s’est doublé d’un fort déficit en section
+d’investissement, du fait de l’achat d’actions d’Evoléa, nouvel établissement public HLM.
+71
+   Dépenses d’investissement : dépenses d’équipement (y compris travaux en régie) + subventions d’équipement
+(y compris subventions en nature) hors attributions de compensation. Ce montant comprend l’investissement
+réalisé dans le nouvel outil office HLM Evoléa (voir supra).
+72
+   Le fonds de prévention des risques naturels majeurs (FPRNM), également appelé fonds Barnier, a été créé par
+la loi 95-101 du 2 février 1995 relative au renforcement de la protection de l’environnement avec pour but initial
+de financer les indemnités d’expropriation de biens exposés à un risque naturel majeur. Son utilisation a depuis
+évolué et il est devenu la principale source de financement de la politique nationale de prévention des risques
+naturels. Il a pour objectif d’améliorer la sécurité des personnes face aux risques naturels et de réduire les
+dommages aux biens.
+
+
+
+
+                                                             48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2019, puis 140 000 € en 2020). En définitive, la contribution de 140 000 € prévue pour 2020
+n’a pas été appelée. De surcroît, 262 000 € ont fait l’objet d’un remboursement par l’État durant
+l’exercice 2024, en conséquence d’un coût de l’opération contenu en définitive à 1 024 395 €.
+        Hormis cette action de sécurisation, le contrat territorial de la plaine alluviale de la Loire
+Bourguignonne a bénéficié de l’octroi de subventions, par délibération du 16 décembre 2022,
+consenties à deux organismes portant des interventions de gestion des milieux aquatiques : le
+Conservatoire des espaces naturels pour 4 456 € en soutien d’un inventaire des zones humides,
+et la Fédération de la pêche pour 2 489 € pour un diagnostic du fonctionnement hydrologique
+de petits affluents de la Loire. S’y ajoute, en théorie, la contribution de Moulins communauté à
+l’établissement public Loire pour l’animation de l’ensemble (1 401 € annuels entre 2022 et
+2026), pour laquelle les mandatements ont été en définitive moindres (à peine 2 000 € de 2022 à
+2024). Ce contrat porte les seules actions pouvant être considérées comme relevant de la gestion
+des milieux aquatiques.
+
+
+4.2.2 Les actions à partir de 2024 et leur financement
+
+         4.2.2.1 Le contrat territorial du Val d’Allier alluvial : la prévision de dépenses
+                 d’investissement à engager après 2026
+
+         Le contrat territorial du Val d’Allier alluvial, adopté par Moulins communauté le
+14 octobre 2022 pour la période de 2023 à 2027, est coordonné par l’établissement public Loire.
+Moulins communauté s’y est en particulier investie, comme maitre d’ouvrage de l’action de
+restauration sur les petits affluents et d’amélioration des continuités écologiques, pour laquelle
+elle s’est engagée à hauteur d’un financement de 120 000 € (dépenses d’investissement) sur
+trois ans (2026-2028)73. Du fait de subventions attendues du FEDER et de l’Agence de l’eau,
+l’effort contributif de Moulins communauté devrait être contenu à 24 000 €. Cette action vise à
+favoriser les écoulements des affluents de l’Allier, pour prévenir les débordements et
+inondations, par des solutions fondées sur la nature.
+        L’action a débuté par la réalisation d’une étude (non financée par Moulins communauté)
+sur le fonctionnement des affluents, dont le diagnostic a été livré en mars 2025 et doit permettre
+à l’établissement public Loire de concevoir une stratégie de gestion des affluents de l’Allier. La
+chambre observe que si cette action est de nature à améliorer la connaissance, par Moulins
+communauté, des affluents de l’Allier, l’étude n’avait pas encore traité, début 2026, les
+développements en résultant en termes de la GEMAPI. Le comité de pilotage de l’étude, réuni
+en novembre 2025, a évoqué la stratégie à définir, s’agissant notamment de l’objectif 3.3, de la
+limitation de l’aléa crue, par l’effet de techniques de restauration hydromorphologique.
+Plusieurs options ont été envisagées : reméandrage74, découverture de cours d’eau, « lit
+emboité »75, arasement ou requalification d’ouvrages hydrauliques entravant les écoulements.
+L’ensemble des interventions a été présenté comme relevant de priorités secondaires.
+
+
+73
+   Le pilote de ce contrat, l’établissement public Loire, avait pris deux ans pour évaluer et tirer le bilan du précédent
+contrat. Les deux premières années d’existence du contrat actuel ont été consacrées au diagnostic « petits
+affluents » à réaliser par l’EPL aux termes de la fiche action B15.
+74
+   Le reméandrage consiste à remettre le cours d’eau dans ses anciens méandres ou à créer un nouveau tracé pour
+redonner au cours d’eau une morphologie sinueuse se rapprochant de son style fluvial naturel.
+75
+   On parle de « lit emboité » lorsque on fait passer un lit mineur dans un lit majeur afin de profiter de la capacité
+de dissipation de ce dernier.
+
+
+
+
+                                                          49
+                                                        COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+        Il appartient à Moulins communauté de se positionner désormais sur les suites à donner
+à l’étude réalisée.
+
+          4.2.2.2 La surveillance et l’entretien des digues
+
+       La convention de gestion des digues signée en 2024 avec l’EP Loire a donné lieu à
+plusieurs facturations, selon les services de Moulins communauté, de 13 976 € au titre de 202476
+puis de 36 407 € au titre de 202577, montants qui ne correspondent pas à ce qui était prévu par
+la convention (montants de caractère purement prévisionnel).
+        Par délibération du 3 octobre 2025, le conseil communautaire a autorisé le président de
+l’agglomération à signer une convention avec la ville de Moulins pour la surveillance des
+digues. La convention en question emporte mise à disposition des agents communaux auprès
+de la communauté, moyennant remboursement « intégral des différents frais supportés par la
+ville […] sur la base d’un état analytique annuel des dépenses effectivement engagées pour
+l’exercice considéré ». Aucun paiement n’a été observé à ce titre sur l’exercice 2025.
+       Moulins communauté a produit quelques justificatifs de dépenses d’entretien des
+digues, à hauteur de 42 741 € pour 202478 et de 30 795 € pour 202579.
+
+          4.2.2.3 Les autres dépenses
+
+       Toujours selon les données de Moulins communauté (la compétence GEMAPI ne
+correspondant pas à des comptes d’imputation des dépenses identifiées comme telles), les autres
+dépenses diverses pouvant être rattachées à l’exercice de la compétence GEMAPI, se sont
+élevées à :
+• 42 973 € en 202480, puis 66 254 € en 202581, pour le personnel y étant affecté ;
+• 1 975 € en fonctionnement et 1 198 € 82 en investissement, pour des achats de matériels et
+  vêtements de travail en 2025.
+
+                      Tableau n° 8 : Dépenses engagées au titre de la GEMAPI (en €)
+                 Objet de la dépense                     2019      2020   2021   2022     2023     2024       2025
+                  Travaux de confortement des digues     200 000                                  - 262 000
+Investissement
+                  Divers matériels                                                                             1 198
+                  Subvention au CEN                                               4 456
+Fonctionnement    Subvention à la fédération de pêche                             2 489
+                  Animation du contrat par l’EP Loire                              453      794        739
+
+
+
+76
+   13 976 € facturés en juillet 2024 et un solde de 1 223,59 € en décembre 2024.
+77
+   27 952,80 € facturés en mars.
+78
+   Correspondant à trois factures d’une entreprise privée pour de l’entretien d’espaces verts : 13 348,80 € en
+novembre 2024, puis 16 044 € et 13 348,80 € en décembre 2024.
+79
+   Dont 1 084,03 € facturés par la commune de Moulins pour un « entretien d’espaces verts », 12 458,34 € et
+15429,54 € par une entreprise privée.
+80
+   Correspondant à 20 % du temps de travail du directeur de l’eau et à 50 % de temps de travail de l’assistante du
+service GEMAPI.
+81
+   Correspondant à l’équivalent de 2024 ainsi que le nouveau poste de technicien GEMAPI, pour 100 % de son
+temps.
+82
+   Un ordinateur pour 1 198 €.
+
+
+
+
+                                                           50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Objet de la dépense                    2019       2020       2021       2022       2023      2024       2025
+                 Convention surveillance des digues                                                          13 976    36 407
+                 Entretien espaces verts digues                                                              42 742    30 795
+                 Divers petits équipements                                                                              1 975
+                 Salaires                                                                                     42 974   66 254
+Dont GEMA                                                    0          0          0    7 398       794         739           0
+Dont PI                                               200 000           0          0          0          0 - 162 309 136 630
+Source : chambre régionale des comptes, à partir des réponses et justificatifs de Moulins communauté.
+
+        S’y ajoutent, pour une large part, les dépenses liées à l’adhésion à l’établissement public
+Loire, d’un montant de 1 927 € par an.
+
+          4.2.2.4 La mise en œuvre de la taxe GEMAPI en 2025
+
+       La taxe GEMAPI, créée par la loi du 27 janvier 2014 de modernisation de l’action
+publique territoriale et d’affirmation des métropoles, est régie par l’article 1530 bis du code
+général des impôts.
+       C’est une imposition facultative, dont la mise en place doit être autorisée par
+l’assemblée délibérante de l’EPCI, avant le 15 avril de l’année N pour l’année N+1.
+L’assemblée délibérante vote un produit, qui détermine le taux de la taxe à appliquer. Le produit
+ne peut excéder le montant annuel prévisionnel des charges de fonctionnement et
+d’investissement liées à l’exercice de la compétence GEMAPI, ni être supérieur à 40 € par
+habitant. L’impôt est réparti par l’administration fiscale auprès des contribuables, personnes
+physiques ou morales propriétaires de biens fonciers.
+        Par délibération du 25 septembre 2024, le conseil communautaire a décidé de
+l’instauration de la taxe GEMAPI à compter du 1er janvier 202583. Selon la motivation de la
+délibération, la mise en place de la taxe est réputée faire suite au transfert de gestion et
+d’entretien des digues domaniales, intervenu au 29 janvier 2024 au bénéfice de
+l’intercommunalité. La même délibération, indique qu’« une partie des missions a été confiée
+moyennant rémunération à l’établissement public Loire par le biais d’une convention de
+délégation de gestion ». Les débats en conseil communautaire font ressortir une estimation du
+montant cible des dépenses, consacrées à l’entretien des berges et à la surveillance des digues,
+de 150 000 € à 160 000 € annuels, dont 50 000 € à 60 000 € au titre de l’emploi d’un technicien.
+Un montant total de 300 000 € l’an y est évoqué, incluant la gestion des milieux aquatiques.
+        Le produit de la taxe appelée en 2025 s’est établi à 250 000 €. Lors de la séance du
+3 avril 2025 ayant fixé le montant cible, les dépenses prévues ont été évaluées à 288 000 € en
+fonctionnement et à 22 000 € en investissement, avec une répartition prévisionnelle de 68 % du
+produit de la taxe au bénéfice de la prévention des inondations, et de 32 % pour la gestion des
+milieux aquatiques. La chambre observe que selon les données de l’intercommunalité, 55 % du
+produit de la taxe n’ont pas été consommés, ni même engagés pour des dépenses GEMAPI sur
+2025.
+       Or le produit de la taxe GEMAPI est affecté, par l’effet de l’article L. 1530 bis du code
+général des impôts, à titre exclusif au financement des dépenses GEMAPI de fonctionnement
+
+83
+  Dans la même délibération, l’établissement précise que « jusqu’en 2024, Moulins communauté ne levait pas de
+taxe GEMAPI du fait de l’absence de charges réelles de fonctionnement et d’investissement en la matière ».
+
+
+
+
+                                                        51
+                                                     COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+et d’investissement, y compris celles exposées au titre du renouvellement des installations et du
+remboursement des annuités des emprunts. La chambre rappelle que le produit de la taxe appelé
+en 2025 doit ainsi nécessairement participer au financement d’une dépense exposée à raison de
+la compétence GEMAPI84. Elle engage en conséquence la communauté d’agglomération à s’en
+tenir à ce principe d’affectation spéciale, et à déterminer le produit levé sur la base d’une
+projection fiable des dépenses venant en soutien des actions GEMAPI. C’est d’ailleurs le sens
+de l’engagement pris par le conseil communautaire dans son pacte financier et fiscal.
+        En réponse aux observations provisoires de la chambre, le président nouvellement élu a
+indiqué que le produit appelé d’une année sur l’autre tenait compte de la consommation
+précédente des crédits. S’il est exact que la communauté d’agglomération a délibéré le
+30 avril 2026 en tenant compte d’un « reliquat » de 113 273 € de crédits issu de la taxe
+GEMAPI 2025, le produit estimé « nécessaire au financement de la taxe GEMAPI » demeure
+toutefois fixé à 250 000 € pour 2026, sans que ce montant soit documenté.
+       Au surplus, Moulins communauté a indiqué à la chambre ne pas avoir réalisé de
+prospective sur les actions à venir, au titre de la GEMAPI, et en particulier en investissement.
+Pour ce faire, l’établissement public a précisé vouloir s’appuyer sur un état des lieux précis et
+à jour de son patrimoine, étape pour laquelle elle avait souhaité attendre la visite technique
+approfondie de la DREAL qui aurait eu lieu en juillet 2026. Le président de Moulins
+communauté envisageait donc, en août 2026, de lancer une étude diagnostic sur l’état des cours
+d’eau, dans la perspective ensuite d’établir une programmation pluriannuelle d’investissement.
+       Afin d’évaluer précisément le montant à appeler et d’exercer pleinement sa compétence
+dans une perspective pluriannuelle, la chambre recommande à Moulins communauté d’élaborer
+rapidement un programme pluriannuel des investissements relatifs à la GEMAPI. Celui-ci
+pourra être ajusté à la suite des études menées. L’agglomération devra par conséquent réviser
+annuellement le produit de la taxe GEMAPI.
+
+
+ Recommandation n° 5. (performance) : Établir une programmation pluriannuelle des
+ investissements pour les actions de mise en œuvre de la compétence GEMAPI.
+
+ Recommandation n° 6. (régularité) : Fixer le produit de la taxe GEMAPI conformément
+ à l’article 1530 bis du code général des impôts.
+
+
+4.2.3 L’intégration des digues dans l’actif de la communauté
+
+      Dans son avis n° 2023-03 du 19 octobre 2023 relatif au traitement comptable des digues
+domaniales, le conseil de normalisation des comptes publics a estimé que les digues devaient
+
+
+84
+   Le ministère de la transition écologique et de la cohésion des territoires indique ainsi dans son guide de
+« questions réponses sur la compétence GEMAPI » que « le vote de la taxe ne pouvant pas être pluriannuel, il
+appartient à l’EPCI-FP disposant d’une visibilité pluriannuelle sur la dépense de déterminer le montant annuel
+du produit de la taxe qui sera ensuite réparti entre les différents redevables. Si la dépense prévue n’est pas réalisée
+l’année N alors que la taxe a été levée, alors le budget annexe dégagera un excédent qui sera reporté sur l’exercice
+suivant et sera disponible pour financer les dépenses lors de leur réalisation. S’agissant du montant global attendu
+du produit de la taxe, ce dernier doit être au plus égal à la couverture du coût prévisionnel annuel des charges de
+fonctionnement et d’investissement résultant de l’exercice de la compétence GEMAPI ».
+
+
+
+
+                                                         52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+être comptabilisées, dès leur mise à disposition, à l’actif du bilan des autorités chargées de la
+GEMAPI, en tant que « constructions » au chapitre des immobilisations corporelles. Il a
+également indiqué que la durée d’utilisation de tels ouvrages pourrait ne pas être
+« déterminable », en raison de l’obligation d’entretien « permanent et régulier » faite par la
+réglementation à celui qui en a la garde et la charge de gestion. Dans ces conditions, il ne peut
+y avoir de traduction comptable de l’obsolescence de l’ouvrage, par la voie de l’amortissement.
+Il convient donc plutôt de comptabiliser une provision pour charges, à hauteur du montant des
+travaux d’entretien, de réparation, et diverses actions de surveillance visant à prévenir la
+dégradation effective de l’actif.
+       Au cas d’espèce, les services préfectoraux ont communiqué, par un courrier en date du
+29 octobre 2024, la valeur des ouvrages domaniaux mis à disposition. Chiffrée à 25,992 M€,
+cette valeur des ouvrages n’a pas encore été inscrite à l’actif de la communauté
+d’agglomération.
+        Au surplus, conformément à l’avis du conseil de normalisation des comptes publics, la
+communauté d’agglomération doit traduire comptablement son obligation d’entretien des
+digues, par la constitution d’une provision pour charge à répartir sur plusieurs exercices, en
+particulier une provision pour gros entretien et grande révision (compte 1572). Or aucune
+provision n’a été enregistrée, pas plus en 2024 qu’en 2025, alors que les perspectives
+d’interventions et d’investissements à entreprendre dans les années à venir, selon les propres
+études de diagnostic et projections de la communauté d’agglomération, incitent à ne pas en
+différer la constitution.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Malgré les caractéristiques de son territoire et une situation de relative aisance
+financière, Moulins communauté n’a que très peu dépensé au titre de l’exercice de la
+compétence GEMAPI sur la période de contrôle. L’absence de programme d’actions pour la
+prévention des inondations, et l’implication très récente dans la gestion directe des digues,
+peuvent expliquer l’absence de programmation pluriannuelle d’investissement, bien que
+l’intercommunalité ait décidé de se doter de la compétence il y a plus d’une dizaine d’années
+sans y être encore contrainte par la loi.
+       La récente mise en place de la taxe GEMAPI oblige d’autant plus la communauté
+d’agglomération à se doter d’une stratégie locale, d’un plan d’actions et d’une programmation
+aboutie des dépenses, étant rappelé que la compétence GEMAPI est porteuse d’enjeux vitaux
+pour la population, en termes de protection et de mise à l’abri comme de préservation du milieu
+aquatique.
+
+
+
+
+                                               53
+                                                            COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+                                                      ANNEXES
+
+Annexe n° 1. Glossaire .................................................................................................... 55
+Annexe n° 2. Liste des abréviations ................................................................................ 57
+Annexe n° 3. Capacités d’autofinancement, dettes et capacités de désendettement
+            des différentes composantes du budget ...................................................... 58
+Annexe n° 4. L’interprétation de la notion d’accès au cours d’eau par
+            Moulins communauté ................................................................................. 60
+
+
+
+
+                                                                 54
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                       Annexe n° 1. Glossaire
+
+
+Aléa : phénomène naturel de nature aléatoire85.
+Aménagements hydrauliques : un aménagement hydraulique participe à la protection contre
+les inondations ou les submersions, mais comprend des ouvrages de rétention d’une partie des
+crues, comme les barrages écrêteurs de crue ou les casiers de rétention de crue, ou des ouvrages
+stockant d’autres écoulements pour qu’ils ne provoquent pas d’inondation, comme l’eau
+amenée par les vagues lors de tempêtes maritimes ou les eaux de ruissellement issues
+d’événements pluvieux intenses.
+Débordement des cours d’eau : inondation liée au débordement du milieu par temps de crue
+ou en cas de défaut d’entretien (embâcle, dépôt solide, …).
+Débordement des réseaux : inondation liée aux débordements des réseaux soit par défaut
+capacitaire, soit par dysfonctionnement ou dégradation localisée.
+Inondation : submersion temporaire par l’eau de terres émergées, quelle qu’en soit l’origine, à
+l’exclusion des inondations dues aux réseaux de collecte des eaux usées, y compris les réseaux
+unitaires (article L. 566-1 du code de l’environnement).
+Levée : désigne une digue construite parallèlement au cours d’eau, sur ses abords, pour prévenir
+des inondations ou des crues.
+Ruissellement : inondation générée par les écoulements de surface sur les obstacles situés sur
+les zones de transfert et d’accumulation.
+Ouvrages hydrauliques : barrages, canaux, digues et systèmes de protection contre les
+inondations ou contre les submersions et les aménagements hydrauliques86.
+Période de retour : le temps de réapparition d’un événement. C’est l’intervalle de temps
+moyen (en général en années) qui sépare une crue d’une grandeur donnée d’une deuxième crue
+de grandeur équivalente. Les différentes périodes de retour des crues : crue quinquennale (Q5)
+qui a un risque sur 5 de se produire chaque année ; crue décennale (Q10) qui a un risque sur
+10 de se produire chaque année ; crue trentennale (Q30) qui a un risque sur 30 de se produire
+chaque année ; crue centennale (Q100) qui a un risque sur 100 de se produire chaque année. Il
+faut distinguer probabilité de retour de crue et intervalle de temps. Ainsi une crue centennale
+ne va pas se produire tous les 100 ans. Plus la période de retour est faible (ex : Q5), moins le
+cours d’eau sortira de son lit et moins les dégâts seront importants. Et inversement : plus la
+période est longue (ex : Q30), plus importants seront la crue et les dégâts. Une crue
+quinquennale est presque une crue banale, se limitant à quelques débordements du cours d’eau.
+Prescription du DOO : orientations juridiquement opposables, qui s’imposent aux documents
+d’urbanisme et de planification de rang inférieur.
+Recommandation du DOO : intentions générales, ne présentant pas de caractère obligatoire
+mais qui sont proposées à titre de complément des prescriptions, pour faciliter leur application.
+
+
+
+85
+  D’après le Ministère de la transition écologique et de la cohésion des territoires.
+86
+  Les définitions des types d’ouvrages hydrauliques sont issues de : https://www.ecologie.gouv.fr/politiques-
+publiques/ouvrages-hydrauliques-barrages-digues
+
+
+
+
+                                                     55
+                                                       COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+Risque d’inondation87 : il correspond à la confrontation en un même lieu géographique d’un
+aléa, d’une exposition et d’une vulnérabilité, c’est-à-dire un événement d’inondation
+potentiellement dangereux, avec des enjeux susceptibles de subir des dommages ou des
+préjudices. Ces enjeux peuvent êtres humains, économiques, culturels ou environnementaux.
+Système d’endiguement : aux termes de l’article R. 562-13 du code de l’environnement :
+ensemble des ouvrages (digues, tout ouvrage contribuant à son bon fonctionnement : dispositifs
+de régulation des écoulements hydrauliques (vannes stations de pompage) protégeant une zone
+exposée au risque d’inondation ou de submersion marine.
+Trame verte et bleue : corridors (ou « continuités ») écologiques visant à permettre les
+déplacements et interactions des espèces, à la fois dans leurs milieux naturels terrestres et
+aquatiques, visant à préserver la biodiversité et le fonctionnement des écosystèmes.
+Vulnérabilité : résistance des enjeux (personnes, biens, activités humaines) face à un
+évènement donné88. C’est la conjonction entre l’aléa et la vulnérabilité qui crée le risque.
+
+
+
+
+87
+     D’après l’observatoire territorial des risques d’inondation.
+88
+     D’après le Ministère de la transition écologique et de la cohésion des territoires.
+
+
+
+
+                                                           56
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                            Annexe n° 2.Liste des abréviations
+
+DDRM : dossier départemental des risques majeurs.
+DICRIM : document d’information communal sur les risques majeurs.
+DOO : document d’orientation et d’objectifs, un des trois documents formant le SCoT.
+EPTB : établissement public territorial de bassin, pour le présent rapport : celui de la Loire.
+GEMAPI : gestion des milieux aquatiques et prévention des inondations.
+PAPI : programmes d’actions de prévention des inondations.
+PAS : projet d’aménagement stratégique, un des trois documents formant le SCoT.
+PCAET : plan climat air énergie territorial.
+PGRI : plan de gestion du risque inondation.
+PLU : plan local d’urbanisme.
+PLUI : plan local d’urbanisme intercommunal.
+PPRN : plans de prévention des risques naturels.
+PPRI : plans de prévention des risques inondation.
+SAGE : schéma d’aménagement et de gestion des eaux.
+SCoT : schéma de cohérence territoriale.
+SDAGE : schéma directeur d’aménagement et de gestion des eaux.
+SLGRI : stratégie locale de gestion du risque inondation.
+SNGRI : stratégie nationale de gestion du risque inondation.
+SRADDET : schéma régional d’aménagement, de développement durable et d’égalité des
+territoires.
+TRI : territoire à risque important d’inondation.
+
+
+
+
+                                               57
+                                                        COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+Annexe n° 3.Capacités d’autofinancement, dettes et capacités de désendettement
+                   des différentes composantes du budget
+
+                               Tableau n° 9 : Capacité d’autofinancement brute
+    Composantes du budget            2019             2020           2021           2022         2023         2024
+ Principal                          7 363 084        6 238 985      6 304 913     85 043 885    6 024 664    6 532 446
+ Annexe centre aqualudique               - 310              550            - 79            0            0            0
+ Annexe foire exposition               58 251          184 086        198 465        161 825      169 454      177 422
+ Annexe portes de l’Allier                   0        -638 799                0      978 585            0    - 888 585
+ Annexe multiservices                  - 1 385          - 1 653        - 1 639             0
+ Annexe parking                          7 600         -34 333         29 549         14 461       24 326       24 946
+ Annexe énergie                        13 828           14 870         - 3 510        21 215       17 099       23 010
+ Annexe transports                     54 878          -54 143         95 750        434 096      613 114      482 428
+ Annexe eau                                          4 017 305      1 225 177      1 331 353      976 441    1 568 875
+ Annexe assainissement collectif    1 459 675        1 492 210      1 111 457        863 154    1 116 382    1 232 874
+ Annexe SPANC                          - 5 831          15 575         22 580         35 354       14 137       39 086
+Source : comptes de gestion des différentes composantes du budget de Moulins communauté.
+
+
+                              Tableau n° 10 : Capacité d’autofinancement nette
+    Composantes du budget            2019             2020           2021           2022         2023         2024
+ Principal                          6 750 998        5 610 445      5 722 365     84 464 922    5 324 374    5 704 078
+ Annexe centre aqualudique                - 310              550            -79            0            0            0
+ Annexe foire exposition            - 136 156          - 19 588               0            0            1           -1
+ Annexe portes de l’Allier                    0      - 638 799                0      978 585            0    - 888 585
+ Annexe multiservices                   - 1 385          - 1 653        - 1 639            0
+ Annexe parking                           7 600         -34 333         29 549        14 461      24 326        24 946
+ Annexe énergie                         - 2 128          - 1 819      - 20 965        10 187       5 984        11 807
+ Annexe transports                    - 79 163       - 192 646        - 62 549       254 510     444 327       317 652
+ Annexe eau                                          3 690 475        116 117        968 321     590 324     1 161 085
+ Annexe assainissement collectif      430 339          411 037         -35 242       141 651     364 674       452 190
+ Annexe SPANC                          - 5 831           15 575         22 580        35 354      14 137        39 086
+Source : comptes de gestion des différentes composantes du budget de Moulins communauté.
+
+                                                  Tableau n° 11 : Dette
+    Composantes du budget           2019              2020           2021           2022         2023         2024
+ Principal                         8 083 694         7 360 154     10 728 382     13 144 120   17 445 570   18 127 202
+ Annexe centre aqualudique                 0                 0              0              0            0            0
+ Annexe foire exposition           2 561 767         2 358 093      2 159 628      1 997 803    1 828 350    1 650 928
+ Annexe portes de l’Allier                 0                 0              0              0            0            0
+ Annexe multiservices                  1 440             1 440          1 440          1 440
+ Annexe parking                            0                 0              0              0            0            0
+ Annexe énergie                      157 045           140 356        138 240        127 212      116 097      104 894
+ Annexe transports                 1 464 535         1 626 032      1 994 097      1 814 511    1 645 724    1 480 948
+ Annexe eau                                            173 170         44 110        181 077      294 960      387 170
+ Annexe assainissement collectif   8 910 168         8 628 994      7 914 650      7 793 147    7 541 439    7 260 755
+ Annexe SPANC                              0                 0              0              0            0            0
+Source : comptes de gestion des différentes composantes du budget de Moulins communauté.
+
+
+
+
+                                                             58
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Tableau n° 12 : Capacité de désendettement (dette / capacité d’autofinancement brute)
+         Composantes du budget           2019        2020       2021       2022        2023      2024
+ Principal                                   1,1          1,2        1,7       0,2         2,9          2,8
+ Annexe centre aqualudique                     0            0          0         0           0            0
+ Annexe foire exposition                    44,0        12,8       10,9       12,3        10,8          9,3
+ Annexe portes de l’Allier                     0            0          0         0           0            0
+ Annexe multiservices                      - 1,0        - 0,9      - 0,9         0
+ Annexe parking                                0            0          0         0           0            0
+ Annexe énergie                             11,4          9,4    - 39,4        6,0         6,8          4,6
+ Annexe transports                          26,7       -30,0       20,8        4,2         2,7          3,1
+ Annexe eau                                               0,0        0,0       0,1         0,3          0,2
+ Annexe assainissement collectif             6,1          5,8        7,1       9,0         6,8          5,9
+ Annexe SPANC                                  0            0          0         0           0            0
+Source : comptes de gestion des différentes composantes du budget de Moulins communauté.
+
+
+
+
+                                                    59
+                                                 COMMUNAUTE D’AGGLOMERATION DE MOULINS
+
+
+
+
+           Annexe n° 4. L’interprétation de la notion d’accès au cours d’eau par
+                                  Moulins communauté
+             Le 2° de l’article L. 211-7 du code de l’environnement précise que l’accès au cours
+     d’eau fait partie de la compétence en matière de gestion des milieux aquatiques et de la
+     prévention des inondations. Sur les cours d’eau domaniaux89, l’entretien (dont les accès) peut
+     donc être pris en charge au titre de la GEMAPI. Il n’y a cependant pas d’obligation à
+     intervenir que si la collectivité porteuse de la compétence GEMAPI l’estime nécessaire à
+     travers une déclaration d’intérêt général ou en cas d’urgence. Le motif d’une cohérence
+     d’intervention avec la gestion des systèmes d’endiguement peut être avancé pour la prise en
+     charge de cet entretien dans la déclaration d’intérêt général.
+             Moulins communauté a toutefois considéré que cet accès devait être direct et a donc
+     exclu du périmètre de la GEMAPI l’entretien de sentiers longeant la rivière Allier mais n’y
+     accédant pas. L’ensemble s’inscrit dans le schéma de valorisation de la réserve naturelle du
+     Val d’Allier
+             Ainsi, n’a pas été retenu par Moulins communauté dans ses dépenses relatives à la
+     GEMAPI son engagement dans le précédent contrat du Val d’Allier aval, pour la période
+     2015-2020, lequel comprenait la maitrise d’ouvrage par Moulins communauté d’actions
+     d’entretien d’un sentier longeant la rivière (le sentier des Castors) et d’un site complet
+     comprenant de la ripisylve (le site de Chavennes).
+             Entre 2019 et 2025, divers prestataires ont en effet été mobilisés pour l’entretien de
+     sentiers en espaces naturels. La chambre observe que dans cette période, ces entretiens ont
+     donné lieu à des dépenses de 104 462,22 € justifiées (ou non) par des factures de divers
+     prestataires dont les services ont parfois été sollicités de gré à gré90. À partir de 2024, cet
+     entretien a toutefois fait l’objet de deux marchés successifs passés sous la forme de lots
+     d’accords cadre91.
+             Ces dépenses ne sont pas considérées par Moulins communauté comme relevant de
+     la GEMAPI.
+
+
+
+
+89
+   Source : CEREMA.
+90
+   Les entreprises ADEF, Brebis des Côteaux, Solicity ont ainsi été sollicitées de façon directe jusqu’en
+2023 compris sans mise en concurrence particulière.
+91
+   En 2024 : un marché d’un an pour un montant de 13 500 € au minimum et 23 500 € HT au maximum attribué à
+l’entreprise ADEF Galatée ; en 2025 : marché de quatre ans, pour un montant de 56 000 € au minimum et 80 000 €
+au maximum attribué à l’entreprise ID Verde.
+
+
+
+
+                                                     60
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Chambre régionale des comptes Auvergne-Rhône-Alpes
+                        124-126 boulevard Vivier Merle
+                                   CS 23624
+                            69503 LYON Cedex 03
+
+                       auvergnerhonealpes@crtc.ccomptes.fr
+
+                https://www.ccomptes.fr/fr/crc-auvergne-rhone-alpes
+
+
+
+                                       61
+

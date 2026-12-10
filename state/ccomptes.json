@@ -721,5 +721,38 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/NAR2026-043.pdf",
   "file": "2026-12-09_ccomptes_service-departemental-d-incendie-et-de-secours-de-la-dordogne-sdis-24-dordogne.txt",
   "chars": 368168
+ },
+ "/fr/publications/commune-de-reze-loire-atlantique": {
+  "title": "Commune de Rezé (Loire-Atlantique)",
+  "first_seen": "2026-12-10",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-232%20Cne%20de%20Rez%C3%A9.pdf",
+  "file": "2026-12-10_ccomptes_commune-de-reze-loire-atlantique.txt",
+  "chars": 257297
+ },
+ "/fr/publications/commune-de-canala-2eme-avis-budgetaire-budget-annexe-de-leau-vote-en-desequilibre": {
+  "title": "Commune de Canala (2ème Avis budgétaire - budget annexe de l'eau, vote en déséquilibre) (Nouvelle-Calédonie)",
+  "first_seen": "2026-12-10",
+  "pdf": null
+ },
+ "/fr/publications/etablissement-de-cooperation-culturel-epcc-centre-pompidou-metz-moselle": {
+  "title": "Établissement de coopération culturel (EPCC ) Centre Pompidou-Metz (Moselle)",
+  "first_seen": "2026-12-10",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202651.pdf",
+  "file": "2026-12-10_ccomptes_etablissement-de-cooperation-culturel-epcc-centre-pompidou-metz-moselle.txt",
+  "chars": 204948
+ },
+ "/fr/publications/service-departemental-dincendie-et-de-secours-de-lorne-sdis-61-0": {
+  "title": "Service départemental d'incendie et de secours de l'Orne (SDIS 61)",
+  "first_seen": "2026-12-10",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/NDR2026-30.pdf",
+  "file": "2026-12-10_ccomptes_service-departemental-d-incendie-et-de-secours-de-l-orne-sdis-61.txt",
+  "chars": 283688
+ },
+ "/fr/publications/communaute-dagglomeration-de-moulins-allier-0": {
+  "title": "Communauté d'agglomération de Moulins (Allier)",
+  "first_seen": "2026-12-10",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ARA202659.pdf",
+  "file": "2026-12-10_ccomptes_communaute-d-agglomeration-de-moulins-allier.txt",
+  "chars": 181251
  }
 }
