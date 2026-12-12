@@ -1,0 +1,1500 @@
+TITRE: Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) « Les jardins d’Iroise de Mansle » (Charente)
+PAGE: https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/20261211-S2026-1355-arret-EHPAD-Les-jardins-d-Iroise-a-Mansle.pdf
+
+        CHAMBRE DU CONTENTIEUX                        ÉTABLISSEMENT D’HÉBERGEMENT
+                    -------                              POUR PERSONNES AGÉES
+             Première section                       DÉPENDANTES (EHPAD) « LES JARDINS
+                    -------                          D’IROISE DE MANSLE » (CHARENTE)
+           Arrêt n° S-2026-1355
+                                                                     Affaire n° 147
+    Audience publique du 3 novembre 2026
+
+        Prononcé du 11 décembre 2026
+
+
+
+                                    République française,
+                                  Au nom du peuple français,
+
+                                             La Cour,
+
+
+Vu le code de l’action sociale et des familles ;
+
+Vu le code de commerce ;
+
+Vu le code des juridictions financières ;
+
+Vu la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, notamment son article
+168 ;
+
+Vu l’arrêté du 30 mai 2008 fixant la liste du petit matériel médical et des fournitures médicales
+et la liste du matériel médical amortissable compris dans le tarif journalier afférent aux soins ;
+
+Vu les arrêtés des 23 décembre 2019, 15 décembre 2020, 15 décembre 2021,
+14 décembre 2022 et 20 décembre 2023 relatifs au plan comptable applicable aux
+établissements et services privés sociaux et médico-sociaux relevant du I de l’article L. 312-1
+du code de l’action sociale et des familles ;
+
+Vu l’arrêté du 27 décembre 2016 dans ses versions successives, fixant les modèles de
+documents mentionnés aux articles R. 314-211, R. 314-216, R. 314-217, R. 314-219,
+R. 314-223, R. 314-224, R. 314-225, R. 314-232, R. 314-233, R. 314-240 et R. 314-242 du
+code de l’action sociale et des familles ;
+
+Vu la communication du 28 novembre 2024, enregistrée le même jour au parquet général près
+la Cour des comptes, par laquelle le procureur financier près la chambre régionale des
+comptes Nouvelle-Aquitaine a transmis au ministère public le déféré décidé par cette chambre
+dans sa séance du 14 février 2024 et portant sur des faits susceptibles de constituer des
+infractions prévues par le code des juridictions financières ;
+
+Vu le réquisitoire du 16 janvier 2025 par lequel la procureure générale près la Cour des
+comptes a saisi la juridiction de cette affaire ;
+
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                        2 / 25
+
+
+Vu la décision du 21 février 2025 par laquelle le président de la chambre du contentieux a
+désigné M. Nicolas-Raphaël FOUQUE, premier conseiller de chambre régionale des comptes,
+magistrat chargé de l'instruction de l'affaire ;
+
+Vu l’ordonnance de mise en cause de M. X, notifiée à l’intéressé,                          avec   le
+réquisitoire, le 8 juillet 2025, et notifiée au ministère public le 9 juillet 2025 ;
+
+Vu l’ordonnance de règlement notifiée à M. X ainsi qu’au ministère public                         le
+20 avril 2026 ;
+
+Vu la communication le 20 avril 2026 du dossier de la procédure au ministère public près la
+Cour des comptes ;
+
+Vu la décision de la procureure générale près la Cour des comptes renvoyant M. X
+devant la Cour des comptes, notifiée à l’intéressé le 19 juillet 2026 ;
+
+Vu le mémoire en défense produit le 17 septembre 2026 par Me Xavier BADIN, dans l’intérêt
+de M. X, communiqué le 12 octobre 2026 au ministère public ;
+
+Vu la convocation de M. X à l’audience publique du 3 novembre 2026, notifiée à
+l’intéressé le 24 septembre 2026 ;
+
+Vu le mémoire en réplique de la procureure générale près la Cour des comptes du
+20 octobre 2026, communiqué le même jour à M. X ;
+
+Vu le mémoire en duplique produit par Me BADIN, dans l’intérêt de M. X, le
+30 octobre 2026, communiqué le même jour au ministère public ;
+
+Vu les autres pièces du dossier ;
+
+Entendu, lors de l’audience publique du 3 novembre 2026, M. Sébastien HEINTZ, substitut
+général, et Mme Véronique HAMAYON, procureure générale, en la présentation de la décision
+de renvoi et en leurs réquisitions ;
+
+Entendu en son témoignage, sous la foi du serment, M. Y, chef                                     de
+service, adjoint au directeur général à la direction générale de la cohésion sociale ;
+
+Entendu M. X, assisté de Me BADIN, ayant été informés dès l’ouverture de l’audience
+de leur droit de garder le silence et invités à présenter leurs explications et observations, la
+défense ayant eu la parole en dernier ;
+
+Entendu en délibéré M. Laurent GEORGES, premier conseiller de chambre régionale des
+comptes, réviseur, en ses observations ;
+
+1. Par la décision de renvoi visée ci-dessus, il est fait grief à M. X, qui a assuré
+la gestion, par l’intermédiaire de diverses sociétés, de l’établissement d’hébergement pour
+personnes âgées dépendantes (EHPAD) « Les jardins d’Iroise de Mansle » de 2019 à 2023,
+d’avoir produit des comptes incomplets et inexacts, d’avoir affecté des charges non-éligibles
+aux sections soins et dépendance financées sur fonds publics, et d’avoir procédé au
+versement de dividendes indus. Ces faits sont susceptibles d’être réprimés par les dispositions
+du 1° de l’article L. 131-13 du code des juridictions financières, et par les articles L. 131-9 et
+L. 131-12 du même code.
+
+Sur la justiciabilité des personnes renvoyées devant la Cour des comptes
+
+2. Aux termes du I de l’ancien article L. 312-1 du code des juridictions financières, en vigueur
+jusqu’au 31 décembre 2022 : « I. – Est justiciable de la Cour : (…) c) Tout représentant,
+administrateur ou agent des autres organismes qui sont soumis soit au contrôle de la Cour
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      3 / 25
+
+
+des comptes, soit au contrôle d’une chambre régionale des comptes (…). / Sont également
+justiciables tous ceux qui exercent, en fait, les fonctions des personnes désignées ci-
+dessus. ». Ces dispositions, reprises au 3° de l’article L. 131-1 du même code depuis le
+1er janvier 2023, demeurent inchangées par-delà le transfert de compétence de la Cour de
+discipline budgétaire et financière vers la Cour des comptes.
+
+3. Aux termes de l’article L. 211-7 du même code, les chambres régionales des comptes
+peuvent contrôler « les établissements et services de droit privé à caractère sanitaire, social
+ou médico-social mentionnés à l’article L. 312-1 du code de l’action sociale et des familles […]
+et financés par une collectivité territoriale, un établissement public ou un groupement d’intérêt
+public relevant lui-même de la compétence de la chambre régionale des comptes ou par l’un
+des organismes mentionnés à l’article L. 134-1 du présent code […] ».
+
+4. Il ressort du fichier national des établissements sanitaires et sociaux que l’établissement
+« Les jardins d’Iroise de Mansle », qui compte 73 places d’hébergement, est immatriculé en
+tant      qu’EHPAD,       géré     par     la    SARL        « A »,     devenue      SAS      par
+décision de l’actionnaire unique du 13 avril 2023. Il relève, dès lors, du 6° du I de l’article
+L. 312-1 du code de l’action sociale et des familles et est autorisé et financé conjointement sur
+décision du président du conseil départemental de la Charente et du directeur général de
+l’agence régionale de santé Nouvelle-Aquitaine. Il en découle que les dispositions de l’article
+L. 211-7 lui sont applicables.
+
+5. Tout représentant, administrateur ou agent de l’EHPAD « Les jardins d’Iroise de Mansle »,
+était, dès lors, justiciable de la Cour de discipline budgétaire et financière jusqu’au
+31 décembre 2022, et est justiciable de la Cour des comptes depuis le 1er janvier 2023. Il en
+est de même de toute personne exerçant l’une de ces fonctions par l’intermédiaire d’une ou
+plusieurs sociétés.
+
+6. Du 30 mars 2017 au premier trimestre 2023, M. X était gérant non associé de la
+SARL       « A », gestionnaire  de   l’EHPAD     du     même     nom    et     dont
+l’associé unique était la SAS B, devenue le 29 juin 2022 la SAS C.
+Les      sociétés  B     puis  C   étaient    présidées    par    M. X     jusqu’au
+6 novembre 2024.
+
+7. Par ailleurs, la société D, créée le 5 juillet 2022 et présidée par la SAS
+C, représentée par M. X, s’est vue apporter le 3 octobre 2022 les titres
+de      la       SARL       «A»        par      la     SAS     C.      À  la     date
+d’approbation des comptes de l’exercice 2022, le 23 mars 2023, la gérance de la SARL
+«A»         était      assurée       par      la       société    « D »,  représentée
+par M. X, en tant que président de sa présidente, la SAS C.
+
+8. Enfin,    le  13   avril  2023,  la     SARL     «A»      a    été   transformée en
+SAS, par décision de son associé unique, la SAS D, présidée par la SAS
+C,     elle-même    présidée    par   M. X.      Le    même       jour    la    SAS  D
+a également été nommée pour une durée illimitée présidente de la SAS « A ».
+
+9. Il    en     résulte    que    M. X,    gérant     de    la     SARL      «A»       jusqu’au
+premier trimestre 2023, et parallèlement président de la SAS B renommée C
+en 2022, laquelle a ensuite assuré la présidence de la société D,
+gérante      puis     présidente    de    la    SARL,      devenue       SAS,     « A »,    est
+justiciable de la Cour, en tant que gestionnaire de cette société, puis président de la société
+gérante de cette dernière, dans la mesure où il en a assuré les actes de gestion, notamment
+signé les procès-verbaux de décisions de l’actionnaire unique, durant l’ensemble de la période
+objet des poursuites.
+
+Sur la prescription
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       4 / 25
+
+
+10. Aux termes de l’article L. 142-1-3 du code des juridictions financières : « La Cour des
+comptes ne peut être saisie par le ministère public après l’expiration d’un délai de cinq années
+révolues à compter du jour où a été commis le fait susceptible de constituer une infraction
+[…] L’enregistrement du déféré au ministère public, le réquisitoire introductif ou supplétif,
+l’ordonnance de mise en cause, l’ordonnance de règlement et la décision de renvoi
+interrompent la prescription ».
+
+11. Il en résulte que ne peuvent être poursuivis et sanctionnés dans la présente affaire que les
+faits commis moins de cinq ans avant la date à laquelle a été enregistrée au parquet général
+le déféré de la chambre régionale des comptes Nouvelle-Aquitaine, soit les faits commis
+depuis le 29 novembre 2019.
+
+12. Les faits poursuivis, relatifs à l’arrêté des comptes, à leur adoption ainsi qu’à l’affectation
+de résultats et la distribution de dividendes sont intervenus à compter du 25 mars 2020, date
+de l’approbation des comptes de l’exercice clos le 30 septembre 2019. Par suite, l’action
+publique n’est pas prescrite.
+
+Sur la non-production des comptes de l’EHPAD « Les jardins d’Iroise de Mansle »
+
+En ce qui concerne le droit applicable
+
+S’agissant de l'infraction de non production des comptes
+
+13. Aux termes de l’article L. 131-13 du code des juridictions financières, en vigueur depuis le
+1er janvier 2023 : « Tout justiciable au sens de l’article L. 131-1 est passible de l’amende
+prévue au deuxième alinéa de l’article L. 131-16 lorsqu’il : / 1° Ne produit pas les comptes
+dans les conditions fixées par décret en Conseil d’État ».
+
+14. Si ces dispositions sont entrées en vigueur, sous cette forme, le 1er janvier 2023, les
+mêmes faits entraient dans le champ de l’ancien article L. 313-4 du même code, du fait que
+les règles régissant la production des comptes font partie des règles d’exécution des recettes
+ou des dépenses et de gestion des biens au sens de cet article. Ainsi, l’infraction aujourd’hui
+codifiée au 1° de l’article L. 131-13 n’a pas entendu incriminer des faits qui ne l’auraient pas
+été antérieurement, mais a seulement substitué, s’agissant de la production des comptes, une
+disposition spécifique nouvelle à l’ancien article L. 313-4. Dès lors, les faits antérieurs au
+1er janvier 2023 constitutifs de cette infraction peuvent être poursuivis et sanctionnés.
+
+15. L’article R. 131-2 du même code, dans sa version issue du décret du 22 décembre 2022,
+précise que : « Les comptes des personnes morales soumises au contrôle de la Cour des
+comptes et des chambres régionales et territoriales des comptes autres que ceux [des
+comptables publics] sont produits dans les conditions fixées par les textes applicables à ces
+personnes morales. Ils sont conformes aux principes d’exhaustivité, d’intangibilité et
+d’intégrité ».
+
+16. Il résulte de ces dispositions que l’infraction de non-production des comptes ne vise pas
+seulement la remise matérielle des comptes mais englobe également leur complétude et leur
+exactitude.
+
+S’agissant des obligations de production et de tenue des comptes applicables aux EHPAD
+privés à but lucratif
+
+17. L’établissement « Les jardins d’Iroise de Mansle » est un établissement social et médico-
+social privé à but lucratif, non habilité à l’aide sociale à l’exception d’une seule place
+d’hébergement, accueillant des personnes âgées au sens du 6° du I de l’article L. 312-1 du
+code de l’action sociale et des familles. Il se rattache plus précisément à la catégorie des
+établissements d’accueil pour personnes âgées dépendantes (EHPAD) prévue par le I de
+l’article L. 313-12 du même code, dont les tarifs d’hébergement ne sont pas fixés par le
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                        5 / 25
+
+
+département, mais établis par l’établissement puis encadrés par l’État, et qui relèvent de ses
+articles L. 342-1 à L. 342-6. Conformément à l’article R. 314-1, les dispositions financières du
+chapitre IV du titre Ier du livre III de la partie règlementaire de ce code lui sont applicables. En
+application du IV ter de l’article L. 312-12, dans sa version issue de l’article 58 de la loi du
+28 décembre 2015, les gestionnaires des EHPAD sont tenus de conclure un contrat
+pluriannuel d’objectifs et de moyens à compter du 1er janvier 2017, quoique, s’agissant de
+l’établissement en cause, de tels contrats n’aient pas été conclus sur l’ensemble de la période
+de 2019 à 2022.
+
+18. Aux termes du I de l’article R. 314-6 du code de l’action sociale et des familles : « La
+comptabilité des établissements et services sociaux et médico-sociaux a pour objet la
+description et le contrôle des opérations ainsi que l’information des autorités chargées de la
+gestion ou du contrôle de ces établissements et services. / Elle est organisée en vue de
+permettre : […] 3° La connaissance des opérations réalisées avec les tiers ; 4° La
+détermination des résultats ». Le II de ce même article dispose que : « L’établissement […]
+élabore |…] un tableau faisant apparaître, après répartition analytique des charges, le montant
+des charges d’exploitation de son budget ».
+
+19. Par ailleurs, aux termes de l’article R. 314-5 du même code : « La nomenclature budgétaire
+et comptable est établie par référence au plan comptable général. » Selon ce même article,
+s’agissant des établissements et services gérés par une personne morale de droit privé, la
+liste des comptes obligatoirement ouverts dans le budget et la comptabilité est fixée par arrêté
+du ministre chargé de l’action sociale.
+
+20. Selon l’article R. 314-232 du même code, les établissements sociaux et médicaux-sociaux
+sont tenus de produire un état réalisé des recettes et des dépenses (ERRD), lequel comprend
+un cadre normalisé, un compte d’emploi et un rapport financier et d’activité. Le 2° du I de
+l’article R. 314-232 précise que le compte d’emploi comporte, pour chaque compte de résultat :
+« a) Une annexe relative à l’activité réalisée », dont le modèle est fixé par arrêté ministériel
+« et qui différencie, le cas échéant, les charges couvertes par les différents financeurs ; b) Le
+tableau des effectifs et des rémunérations, qui inclut les charges sociales et fiscales ; c) Le
+tableau de détermination et d’affectation du ou des résultats ; […] ». Quant aux EHPAD,
+l’article R. 314-233 prévoyait, dans sa rédaction en vigueur jusqu’au 1er janvier 2023, que le
+cadre normalisé était remplacé par un ERRD simplifié, comportant un tableau de répartition
+des charges communes et lui aussi conforme au modèle fixé par les ministres en charge de la
+sécurité sociale et des affaires sociales.
+
+21. Le modèle des documents prévu aux articles R. 314-232 et R. 314-233 est fixé par l’arrêté
+ministériel du 27 décembre 2016. D’une part, l’article 9 de ce dernier, dans sa version modifiée
+par l’arrêté ministériel du 18 juin 2018, prévoit que le compte d’emploi est conforme aux
+documents figurant en son annexe 9, en particulier les annexes E2 « Tableau de présentation
+des charges et des produits » pour les EHPAD privés à but lucratif, 9H « Tableau des effectifs,
+des rémunérations et des charges sociales sur rémunérations » et 9 K « Tableau de
+détermination et d’affectation du résultat. D’autre part, l’article 10 de l‘arrêté du 27 décembre
+2016 précise que l’ERRD simplifié prévu par l’article R. 314-233 du même code « doit être
+conforme au modèle figurant à l’annexe 10 ». Ces modèles de documents sont restés en
+vigueur jusqu’à leur abrogation, à compter de l’exercice 2023, par l’article 1er de l’arrêté
+ministériel du 25 novembre 2022.
+
+22. Aucune disposition des articles R. 314-232 et R. 314-233 ne conditionne l’obligation de
+production d’un ERRD à la signature par l’établissement d’un contrat pluriannuel d’objectifs et
+de moyens, le II de l’article R. 314-232 se limitant à préciser les conditions d’application de
+l’obligation aux établissements titulaires d’un tel contrat. Le respect de cette obligation n’est
+pas non plus subordonné à l’exercice effectif, par les autorités de tarification, de leurs
+prérogatives de contrôle des dépenses et de fixation d’office du montant et de l’affectation du
+résultat prévues par les articles R. 314-236 et R. 314-237.
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       6 / 25
+
+
+23. Contrairement à ce que soutient M. X, les dispositions du IV ter de l’article
+L. 313-12 du code de l’action sociale et des familles relatives à l’obligation, pour les
+gestionnaires d’EHPAD, de signature d’un contrat pluriannuel d’objectifs et de moyens avec
+les autorités de tarification et de transmission d’un état prévisionnel des recettes et des
+dépenses (EPRD), sont sans incidence sur le grief exposé par la décision de renvoi, lequel
+vise uniquement des manquements à la production des annexes de l’ERRD. En premier lieu,
+le B du IV ter de l’article L. 313-12 ayant prévu des modalités de révision des propositions de
+résultat par les autorités de tarification dans l’attente de la signature du contrat pluriannuel
+d’objectifs et de moyens, sur la base de l’examen de l’état des prévisions des recettes et des
+dépenses (EPRD), il en résulte que la production de ce document est obligatoire même en
+l’absence d’un tel contrat. En second lieu, l’obligation de production d’un ERRD, seul
+document permettant aux autorités de tarification d’avoir connaissance de l’emploi des fonds
+publics alloués à l’établissement, procède des articles R. 314-232 et suivants, issus du décret
+du 21 décembre 2016, pris notamment pour l’application de l’article L. 313-12 du même code.
+Il en résulte que l’obligation de produire un ERRD découle de celle d’établir un EPRD, mais
+n’est nullement soumise à la signature préalable d’un contrat pluriannuel d’objectifs et de
+moyens.
+
+En ce qui concerne les faits
+
+24. Pour les exercices 2019 à 2022 les comptes de l’EHPAD « Les jardins d’Iroise de Mansle »
+présentent des anomalies affectant à la fois l’exhaustivité et l’exactitude des ERRD transmis
+aux autorités de tarification.
+
+25. D’une part, il n’est pas contesté que plusieurs des documents et annexes, pourtant partie
+intégrante de cet ERRD, ne sont pas renseignés, ou ne le sont que partiellement, pour les
+exercices 2019 à 2022. En premier lieu, le « Tableau de répartition des charges communes »
+intégré à l’annexe 10 de l’arrêté du 27 décembre 2016 en application de l’article R. 314-233
+du code de l’action sociale et des familles, n’a été complété pour aucun de ces exercices. En
+second lieu, l’annexe 9H « Tableau des effectifs, des rémunérations et des charges sociales
+et fiscales » n’est pas totalement renseignée, notamment pour la rubrique « direction-
+administration », laquelle n’est complétée qu’en 2020, et les informations relatives aux charges
+fiscales et sociales, qui ne le sont que partiellement pour l’ensemble des exercices mentionnés
+plus haut. En troisième lieu, l’annexe 9K « Détermination et affectation du résultat », n’a pas
+été renseignée au titre des années 2019, 2020 et 2022 et ne l’a été que partiellement en 2021.
+
+26. D’autre part, pour les mêmes exercices 2019 à 2022, la comparaison entre les fichiers
+comptables de l’établissement et les données figurant dans les ERRD transmis aux autorités
+de tarification fait apparaître plusieurs discordances concernant les produits et les charges
+déclarés. En premier lieu, la comparaison entre les rémunérations mentionnées dans les
+ERRD et celles figurant dans les déclarations sociales nominatives, majorées du taux de
+charges déclaré par l’établissement, fait ressortir des discordances significatives, tant pour la
+section soins que pour la section dépendance. Pour la période de 2019 à 2022, les montants
+déclarés dans les ERRD, au titre de la section soins, excèdent d’un montant cumulé estimé à
+472 231 € les rémunérations du personnel éligible figurant dans les fichiers comptables, tandis
+qu’ils leurs sont inférieurs, d’un total cumulé évalué à 37 404 €, pour la section dépendance.
+En deuxième lieu, les dépenses d’achat liées au soin mentionnées dans les ERRD, au titre de
+ces quatre exercices, excèdent d’un montant évalué à 48 703 € les dépenses enregistrées
+dans la comptabilité de l’EHPAD. En troisième lieu, de 2019 à 2022, le montant des charges
+de fournitures hôtelières apparaissant dans les ERRD présente un écart cumulé estimé à
+6 671 € avec les fichiers d’écritures comptables. En quatrième lieu, des rabais, ristournes et
+rétrocessions octroyés par les fournisseurs sur la période, au titre de la section soins, pour un
+montant estimé de 11 269 €, ont été enregistrés par l’établissement en produits d’activités
+annexes de la société et non en atténuation de charges de la section soins, en contradiction
+avec le principe selon lequel les prestations de service doivent être requalifiées en remises
+lorsqu’elles ne correspondent pas à la fourniture effective d’un service, au sens du I de l’article
+L. 442-1 du code de commerce.
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      7 / 25
+
+
+27. Enfin, sur l’ensemble des exercices 2019 à 2022, les résultats des sections soins et
+dépendance n’ont pas été affectés au compte 115 « Report à nouveau des activités sociales
+et médico-sociales sous gestion contrôlée » du chapitre 11 « report à nouveau » du bilan de
+l’établissement, pourtant prévu par les arrêtés ministériels successifs, à compter du
+23 décembre 2019, relatifs au plan comptable des établissements et services privés sociaux
+et médico-sociaux, pris en application de l’article R. 314-5 du code de l’action sociale et des
+familles et fixant la liste des comptes obligatoirement ouverts par ces établissements.
+
+En ce qui concerne la qualification juridique
+
+28. Il résulte des dispositions rappelées aux points 17 à 22 que, d’une part, les comptes de
+l’EHPAD « Les jardins d’Iroise » doivent intégrer l’ensemble des comptes obligatoirement
+ouverts conformément aux dispositions rappelées au point 19 et que, d’autre part, comme le
+relèvent les points 20 à 22, la production des ERRD transmis aux autorités de tarification est
+partie intégrante de la reddition de ces mêmes comptes pour les EHPAD privés à but lucratif.
+
+29. S’agissant des comptes de l’établissement, le compte 115 du chapitre 11 du plan
+comptable applicable aux EHPAD et arrêté en application de l’article R.314-5 du même code
+aurait dû être ouvert et mouvementé, à hauteur du « Report à nouveau des activités sociales
+et médico-sociales sous gestion contrôlée » constaté. L’absence de toute inscription sur
+l’ensemble des exercices 2020 à 2022 a affecté l’exhaustivité de ces comptes et
+consécutivement leur transparence sur un point substantiel, conditionnant la visibilité pour les
+financeurs publics de l’affectation des résultats de l’EHPAD.
+
+30. S’agissant du contenu des ERRD, il ressort, tout d’abord, des faits mentionnés au point 25
+que le « Tableau de répartition des charges communes » et les informations relatives aux
+résultats, n’ont jamais été produits sur l’ensemble de la période, et que les informations
+relatives au personnel et à son coût ne l’ont été que de manière incomplète. Il apparaît ensuite,
+au vu du point 26, que les données inscrites dans ces mêmes ERRD n’étaient pas conformes
+aux données comptables de l’EHPAD enregistrant les opérations en matière de
+rémunérations, de dépenses d’achat liées aux soins, de fournitures hôtelières et de rabais,
+ristournes et rétrocessions, à hauteur d’un montant global important. Il en découle que les
+informations transmises aux autorités de tarification, en application des articles R. 314-232 et
+R. 314-233 du code de l’action sociale et des familles ont été altérées sur plusieurs points
+substantiels.
+
+31. La circonstance que l’établissement ne disposait pas, de 2019 à 2022, d’un contrat
+pluriannuel d’objectif et de moyens est sans incidence, comme indiqué aux point 22 et 23, sur
+les obligations prévues par les articles R. 314-232 et R. 314.233 du même code, notamment
+de production du « Tableau de répartition des charges communes » et du « Tableau de
+détermination et d’affectation du résultat » conforme au modèle de l’annexe 9K de l’arrêté
+ministériel du 27 décembre 2016 modifié. Quant au défaut de renseignement de l’annexe 9H
+de cet arrêté, ce n’est pas l’absence totale d’informations qui est visée par le ministère public
+mais leur défaut d’exhaustivité, s’agissant notamment de la rubrique « direction-
+administration » pour les exercices 2019, 2021 et 2022. En effet, contrairement à ce que
+soutient M. X, aucune disposition du code de l’action sociale et des familles, y compris
+ses articles R. 314-235 et R. 314-244, ne prévoit de dérogation à l’obligation de production de
+l’ensemble des documents constitutifs de l’ERRD simplifié auquel était soumis l’établissement.
+
+32. S’agissant de l’écart entre les rémunérations déclarées dans les ERRD et les
+rémunérations reconstituées à partir des déclarations sociales nominatives, par l’intégration
+aux ERRD d’un pourcentage des rémunérations de la direction générale et de la direction
+régionale, celle-ci n’est pas justifiée. En tout état de cause, les montants apparaissant dans le
+document, retraçant les temps et coûts de cette mutualisation des achats, affectés à l’EHPAD
+« Les jardins d’Iroise de Mansle », sont sans commune mesure avec les écarts relevés. Pour
+ce qui est des discordances, afférentes aux dépenses d’achat liés aux soins et aux dépenses
+de fournitures hôtelières de la section dépendance, relevées entre les fichiers comptables et
+les montants portés dans les ERRD, l’imputation des écarts à la mutualisation des achats est
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                         8 / 25
+
+
+irrégulière, ainsi que l’exposent les points 47 à 49 et n’est pas démontrée au surplus. En effet,
+même en prenant en compte quatre exercices, les coûts de cette mutualisation exposés dans
+le document annuel auquel renvoie M. X sont très inférieurs, pour leur part
+prétendument imputable à la section soins de l’établissement, au montant de 48 703 € sur la
+période identifié par le ministère public. Enfin, la comptabilisation en produits dans les ERRD
+des rabais, ristournes et rétrocessions consentis par les fournisseurs, et non en diminution des
+charges de la section soins, est irrégulière, dans la mesure où ils ne correspondent pas à un
+service rendu à ces fournisseurs, comme exposé au point 26.
+
+33. Enfin, contrairement à ce que soutient M. X, l’absence d’exercice par l’autorité de
+tarification de ses pouvoirs, prévus par l’article R. 314-236 du code de l’action sociale et des
+familles, de rejet de dépenses et de prise en compte de ce rejet dans la fixation du tarif, tout
+comme l’absence de contrôle diligenté par celle-ci, sont sans effet sur la production des
+comptes dans la mesure où la mise en œuvre de ces prérogatives par cette autorité constitue
+pour celle-ci une faculté et non une obligation. De même, la circonstance que l’EPRD de
+l’établissement n’ait fait l’objet d’aucune observation de cette même autorité et ne présenterait
+pas les mêmes carences que l’ERRD n’emporte aucune conséquence quant à la conformité
+de ce dernier.
+
+34. Au vu des manquements ci-avant relevés, les comptes de la SARL « A »
+ne peuvent être considérés comme complets et exacts. Il en résulte que
+l’infraction définie au 1° de l’article L. 131-13 du code des juridictions financières est constituée
+pour les exercices 2019 à 2022.
+
+En ce qui concerne l’imputation des responsabilités
+
+35. Pour la période à laquelle les comptes des exercices 2019 à 2021 ont été arrêtés, les
+manquements relevés aux points 29 à 32 sont imputables à M. X en qualité de gérant
+de      la   SARL     « A »,     gestionnaire     de    l’EHPAD.      D’une     part,     celui-ci
+disposait, aux termes des dispositions de l’article L. 223-18 du code de commerce, des
+« pouvoirs les plus étendus pour agir en toute circonstance au nom de la société » dans ses
+rapports avec les tiers, d’autre part, l’article L. 223-26 du même code lui conférait
+expressément la responsabilité, qu’il a effectivement exercée, d’établir et d’arrêter les
+comptes. Enfin, aucune disposition du code de l’action sociale et des familles ne vient encadrer
+les pouvoirs des gérants des EHPAD privés pour établir les éléments constitutifs des comptes
+et les transmettre aux autorités de tarification.
+
+36. Quant à l’exercice 2022, M. X était le seul représentant de la société SAS D,
+associée       unique         et     gérante     de      la     SARL      « A »,     en
+tant que président de la société C, comme décrit au point 7. Par ailleurs, selon
+l’article 16 des statuts de la société C, il était investi de tous les pouvoirs pour la
+représenter. Dès lors, la responsabilité des manquements relevés dans les comptes de
+l’exercice 2022 peut lui être imputée, comme exposé au point 5.
+
+Sur l’affectation de charges non éligibles aux sections tarifées
+
+En ce qui concerne le droit applicable
+
+S’agissant de l’infraction de faute grave de gestion
+
+37. Aux termes de l'article L. 131-9 du code des juridictions financières, dans sa rédaction en
+vigueur depuis le 1er janvier 2023 : « Tout justiciable au sens de l'article L. 131-1 qui, par une
+infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des
+biens de l'État, des collectivités, établissements et organismes mentionnés au même article
+L. 131-1, commet une faute grave ayant causé un préjudice financier significatif, est passible
+des sanctions prévues à la section 3. […] Le caractère significatif du préjudice financier est
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                           9 / 25
+
+
+apprécié en tenant compte de son montant au regard du budget de l'entité ou du service
+relevant de la responsabilité du justiciable ».
+
+38. En application du principe de rétroactivité de la loi répressive plus douce, la nouvelle
+définition de l’infraction réprimée par l’article L. 131-9 du code des juridictions financières, qui
+se substitue à celle de l’ancien article L. 313-4 du même code, s'applique à l’ensemble des
+faits, y compris ceux antérieurs au 1er janvier 2023.
+
+S’agissant des règles d’affectation des produits de fonctionnement des sections tarifaires des
+EHPAD
+
+39. Selon l’article L. 314-2 du code de l’action sociale et des familles, le financement du
+fonctionnement des EHPAD est assuré par les produits de trois sections tarifaires distinctes.
+Ces établissements perçoivent, en premier lieu, un « forfait global relatif aux soins », versé par
+la caisse primaire d’assurance (CPAM) ou l’organisme d’assurance maladie compétent, et
+dont le montant « est arrêté annuellement par le directeur général de l’agence régionale de
+santé. », en second lieu, un « forfait global relatif à la dépendance […] fixé par un arrêté du
+président du conseil départemental » et en troisième lieu une rémunération pour les
+prestations d’hébergement qu’ils assurent. Cette rémunération de l’hébergement est assurée,
+soit par des tarifs journaliers fixés par le président du conseil départemental correspondant à
+un « socle de prestations », soit, pour les autres prestations d’hébergement, par des tarifs
+librement acceptés et acquittés par les résidents, lesquels sont établis par les organes
+délibérants de la personne morale gestionnaire de l’établissement.
+
+40. Selon le I de l’article R. 314-166 du même code, les sommes perçues au titre de la part du
+forfait global relatif aux soins ne peuvent être employées qu’à la couverture de catégories de
+charges limitativement énumérées. Il en est de même, selon l’article R. 314-176, des sommes
+perçues au titre de la part du forfait global relatif à la dépendance.
+
+41. Aucune des catégories de dépenses énumérées par les articles R. 314-166 et R. 314-176
+n’intègre la couverture de charges relatives aux frais du siège social de la personne morale
+gestionnaire de l’EHPAD, y compris pour la négociation des achats de fournitures ou de
+matériel médical.
+
+S’agissant de la prise en compte de frais de siège dans les charges supportées par les EHPAD
+
+42. Aux termes du VI de l’article L. 314-7 du code de l’action sociale et des familles : « Les
+budgets des établissements et services sociaux et médicaux-sociaux peuvent prendre en
+compte […] les dépenses relatives au frais du siège social de l’organisme gestionnaire pour la
+part de ces dépenses utiles à la réalisation de leur mission dans des conditions fixées par
+décret en conseil d’État. / En application des articles L. 313-11, L. 313-11-1, L. 313-11-2,
+L. 313-12 et L. 313-12-2, l’autorisation de ces frais de siège social est effectuée dans le cadre
+d’un contrat pluriannuel d’objectifs et de moyens lorsque le périmètre de ce contrat correspond
+à celui des établissements et services gérés par l’organisme gestionnaire ».
+
+43. Les dispositions du VI de l’article L. 314-7 sont précisées par les articles R. 314-87 à
+R. 314-94-2, relatifs aux frais de siège et applicables aux établissements et services gérés par
+des personnes morales de droit privé, par renvoi de l’article R. 314-101 du même code.
+L’article R. 314-87 soumet, pour sa part, l’intégration au budget des établissements d’une
+quote-part des frais du siège social de l’organisme gestionnaire à une autorisation de l’autorité
+de tarification, tandis que l’article R. 314-91 prévoit que l’organisme gestionnaire disposant de
+cette autorisation fait parvenir à l’autorité administrative qui l’a délivrée « le montant et la nature
+des frais de siège dont il sollicite la prise en compte, avant le 31 octobre de l’année qui précède
+l’exercice auquel ceux-ci se rapportent ».
+
+44. Il résulte de l’application combinée du VI de l’article L. 314-7 du code de l’action sociale et
+des familles et des articles R. 314-87 et R. 314-91 du même code que la prise en compte par
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      10 / 25
+
+
+les budgets des EHPAD privés d’une quote-part des frais de siège social de l’organisme
+gestionnaire est soumise à la délivrance d’une autorisation par l’autorité de tarification et à la
+notification préalable à cette autorité du montant et de la nature des frais de siège dont la prise
+en compte est sollicitée. Les dispositions de l’article R. 314-215, cité par M. X, s’en
+tiennent pour leur part à préciser, pour les établissements remplissant ces conditions, les
+modalités de répartition des éventuels frais de siège « entre les différents comptes de résultat
+prévisionnel de l’état des prévisions de recettes et de dépenses », sans emporter pour autant
+l’autorisation d’imputer de telles charges.
+
+En ce qui concerne les faits
+
+45. Il ressort du point 26 que, sur la période de 2019 à 2022, la SARL « A »
+a imputé dans les ERRD des montants de charges excédant ceux enregistrés en comptabilité
+évalués à 538 874 €, tant pour la section soins que pour la section dépendance. Pour la section
+soins le montant concerné est estimé à 532 203 €, dont 472 231 € de charges de rémunération
+de personnels de direction et de fonctions support mutualisées au niveau du groupe et
+48 703 € imputés en achats médicaux, auxquels s’ajoute un montant de 11 269 €
+correspondant à des rabais, ristournes et rétrocessions des fournisseurs, enregistré en
+produits et non en minoration des charges. Quant à la section dépendance, l’excédent des
+charges déclarées dans les ERRD est évalué à 6 671 € au titre des fournitures hôtelières.
+
+46. Il résulte de l’instruction, ainsi que des écritures de M. X, que l’établissement
+n’avait pas conclu de contrat pluriannuel d’objectifs et de moyens avant 2024. Par ailleurs,
+aucune autorisation de prise en compte dans le budget de l’EHPAD d’une quote-part des frais
+de siège de l’organisme gestionnaire n’a été obtenue de l’autorité de tarification.
+
+En ce qui concerne la qualification juridique de l’infraction
+
+S’agissant de la méconnaissance des règles d’exécution des dépenses
+
+47. Ainsi que l’expose le point 40 les sommes perçues par les EHPAD privés au titre du forfait
+global relatif aux soins et du forfait global relatif à la dépendance ne peuvent être employées
+qu’à la couverture des catégories de charges limitativement énumérées par les articles
+R. 314-166 et R. 314-176 du code de l’action sociale et des familles. Il en découle que les
+produits versés, dans le cadre décrit au point 39, par l’organisme payeur d’assurance-maladie
+et le conseil départemental au titre de ces forfaits globaux doivent être employés à couvrir les
+charges qui sont spécifiques à chacun d’eux.
+
+48. Or, les imputations mentionnées au point 45 n’ont pas respecté ce principe de spécialité
+de l’affectation des dépenses aux sections tarifées. S’agissant de la prise en compte par la
+section soins de la rémunération de personnels de direction et de fonctions supports
+mutualisées pour un montant de 472 231 €, cette catégorie de charges n’est aucunement
+mentionnée par l’article R. 314-166. S’agissant ensuite des achats médicaux de la section
+soins et de fournitures hôtelières de la section dépendance, il n’est pas contesté que les
+montants exposés excédaient respectivement de 48 703 € et 6 671 € les montants inscrits en
+comptabilité pour ces acquisitions, ces différentiels étant justifiés selon M. X par
+« l’affectation d’une partie du coût du personnel du siège aux négociations avec les
+fournisseurs ». Enfin, ainsi qu’exposé aux points 26 et 32, en l’absence de justification de
+prestations réalisées au profit des fournisseurs, les rabais, ristournes et rétrocessions obtenus
+de ces derniers à hauteur de 11 269 € auraient dû être inscrits dans les ERRD en atténuation
+de charges de la section soins.
+
+49. En outre, les montants inscrits dans les ERRD de l’EHPAD, au titre de la rémunération de
+personnels de direction et de fonctions supports mutualisés et de l’affectation à l’établissement
+d’une fraction des coûts de négociation des achats à un échelon centralisé, ne sauraient être
+justifiés, dans le cas d’espèce, par l’application de frais de siège. En effet, il ressort du point
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      11 / 25
+
+
+46 que l’établissement ne remplissait pas les conditions exposées aux points 42 à 44 pour
+imputer des frais de siège, en l’absence d’autorisation préalable de l’autorité de tarification.
+
+50. La circonstance que l’absence de signature d’un contrat pluriannuel d’objectifs et de
+moyens avant l’exercice 2024 ne serait pas du fait de l’établissement n’est pas démontrée par
+M. X, lequel cite une instruction du 7 février 2025, postérieure aux faits. En outre, elle
+est sans effet sur l’application à celui-ci des dispositions détaillées aux points 42 à 44, qui ne
+sont pas conditionnées à la signature d’un contrat pluriannuel d’objectifs et de moyens, les
+dispositions du deuxième alinéa du VI de l’article L. 314-7 du code de l’action sociale et des
+familles se bornant à préciser le périmètre applicable aux frais de siège en cas de signature
+d’un tel contrat. Par ailleurs, l’absence d’opposition de l’autorité de tarification aux EPRD, en
+faisant usage des dispositions de l’article R. 314-225 du même code, est sans conséquence
+sur la conformité des dépenses exposées dans l’ERRD à ces règles, dans la mesure où, sur
+la période poursuivie, l’établissement ne disposait pas de l’autorisation exigée par l’article
+R. 314-87.
+
+51. Il résulte de ce qui précède que les règles d’exécution des dépenses des sections soins et
+dépendance des EHPAD, prévues par les articles R. 314-166 et R. 314-176 du code de l’action
+sociale et des familles ont été méconnues.
+
+S’agissant de la gravité de la faute commise
+
+52. Le manquement aux règles d’exécution des dépenses des sections tarifées des EHPAD
+est récurrent, sur l’ensemble des exercices 2019 à 2022, et porte sur un montant global
+important, estimé à 538 874 €, de sorte qu’il ne peut être appréhendé comme une erreur
+ponctuelle.
+
+53. Par ailleurs, il résulte de l’instruction, comme des arguments exposés par M. X
+pour justifier les imputations de charges visées au point 45 que celles-ci ont été effectuées de
+manière organisée, systémique et en toute connaissance de cause. En effet, l’absence de
+contrat pluriannuel d’objectifs et de moyens et surtout d’autorisation ouvrant éventuellement
+droit à la prise en compte d’une quote-part de frais de siège par les sections tarifées soins et
+dépendance était parfaitement identifiés par l’organisme gestionnaire de l’établissement,
+lequel a néanmoins appliqué à celui-ci des règles de répartition des charges définies à l’échelle
+de la société D, ainsi qu’une convention de prestations de services lui
+facturant un montant forfaitaire par lit autorisé. De plus, ainsi qu’il ressort des points 28 à 32,
+les manquements affectant l’exhaustivité des comptes de l’EHPAD, notamment l’absence de
+production du « tableau des charges communes », n’ont pas permis aux autorités de
+tarification d’identifier pleinement l’emploi des ressources attribuées aux sections soins et
+dépendance.
+
+54. Enfin, les manquements de l’établissement concernent des règles fondamentales
+applicables aux sections soins et dépendance, lesquelles sont intégralement financées par
+des ressources publiques, issues respectivement de l’organisme payeur d’assurance maladie
+et du conseil départemental. S’il n’est pas démontré que ces manquements ont affecté la
+satisfaction des résidents de l’EHPAD, l’affectation de charges non éligibles aux sections
+tarifées et l’absence de minoration des coûts supportés par ces dernières ont, en revanche,
+conduit à faire supporter des dépenses indues par des financements publics et à réduire les
+moyens disponibles pour la prise en charge des fournitures et prestations de soins et
+dépendance destinées à ces mêmes résidents.
+
+55. Par leur récurrence, leur caractère délibéré et systémique, ainsi que la nature des fonds
+concernés, les violations des règles d’exécution des dépenses relevées aux points 47 à 49
+sont constitutives d’une faute grave. L’importance de l’enjeu financier contribue en outre à
+qualifier la gravité de la faute, sans que ce critère puisse être confondu avec l’existence d’un
+préjudice résultant de la faute commise.
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      12 / 25
+
+
+S’agissant du préjudice financier significatif
+
+Quant à la nature du préjudice
+
+56. Il ressort des articles R. 314-166 et R. 314-176 du code de l’action sociale et des familles,
+cités au point 40, que les produits perçus au titre des forfaits soin et dépendance présentent
+le caractère de recettes affectées, dans la mesure où elles ne peuvent être employées à la
+couverture de dépenses étrangères à celles réglementairement définies. Sur ce point,
+contrairement à ce que soutient M. X, il n’apparaît pas que « l’affectation d’une partie
+du coût du personnel du siège aux négociations avec les fournisseurs » puisse être assimilée
+aux « prestations de service à caractère médical » mentionnées au 1° du I de l’article
+R. 314-166, dans la mesure où celles-ci ne figurent pas au nombre des dépenses prévues par
+l’arrêté ministériel du 30 mai 2008 visé ci-dessus. De surcroît, les allégations de M. X
+concernant les économies qu’auraient permises ces négociations ne sont ni chiffrées, ni
+justifiées.
+
+57. Ainsi que le soutient M. X, il découle de la méthode de détermination des forfaits
+soins et dépendance, par l’équation tarifaire prévue au 1° de l’article R. 314-159 et définie par
+l’article R. 314-162 du code de l’action sociale et des familles pour la section soins, et celle
+prévue par au 1° de l’article R. 314-172 et définie par l’article R. 314-173 pour la section
+dépendance, que les charges exposées dans l’ERRD sont sans incidence directe sur les
+montants de ces forfaits respectivement supportés par l’organisme payeur d’assurance
+maladie et le conseil départemental.
+
+58. Toutefois, les articles R. 314-166 et R. 314-176 ont pour objet d’affecter les financements
+publics apportés au titre de ces forfaits à la prise en charge des soins et de la dépendance
+des résidents des EHPAD. Ces dispositions, sauf à les considérer comme dépourvues de
+portée contraignante et d’intérêt pratique, ne sauraient permettre que des financements
+publics puissent être employés à d’autres fins, et, par suite, détournés de leur objet.
+
+59. Par ailleurs, aux termes de l’article R. 314-236 du code de l’action sociale et des familles :
+« L’autorité de tarification peut rejeter les dépenses qui sont manifestement étrangères, par
+leur nature ou par leur importance, à celles qui avaient été envisagées lors de la procédure de
+fixation du tarif, et qui ne sont pas justifiées par les nécessités de la gestion normale de
+l’établissement ou du service. L’autorité de tarification tient compte de ce rejet dans la fixation
+du tarif de l’exercice durant lequel est constaté la dépense irrégulière sur un exercice passé,
+ou sur l’exercice qui suit, dans une limite de cinq ans après la réception de l’état réalisé des
+recettes et des dépenses afférent à l’exercice auquel se rattache la dépense. » Il en découle,
+d’une part, que la méthode de calcul des forfaits soins et dépendance décrite au point 57
+n’interdit pas aux autorités de tarification de procéder à des ajustements de leur montant, y
+compris a posteriori, et d’autre part que les intérêts matériels des autorités de tarification
+incluent en tout état de cause la conformité des dépenses financées par les dotations à la
+finalité que leur assigne la réglementation.
+
+60. Dans ces conditions, l’utilisation par l’établissement d’une fraction des fonds publics
+versés au titre des forfaits soins et dépendance pour couvrir des dépenses n’entrant pas dans
+le cadre limitativement autorisé par la réglementation a causé un préjudice financier aux
+contributeurs versant ces recettes, à savoir le département et l’organisme payeur d’assurance
+maladie, dès lors que ces fonds ont été détournés de leur finalité.
+
+61. Certes, s’agissant de la section dépendance, il apparaît, au vu du point 26, que le montant
+des dépenses figurant dans les ERRD est supérieur à celui enregistré dans les fichiers
+comptables de 6 671 € pour les fournitures hôtelières, tandis que celui des rémunérations du
+personnel éligible au forfait dépendance porté dans les ERRD est, pour sa part, inférieur d’un
+total de 37 404 € aux inscriptions comptables. Par suite, il n’en est pas résulté de préjudice
+financier pour le département. En revanche, s’agissant de la section soins, le total des
+dépenses imputées dans les ERRD excédant les montants inscrits dans les fichiers
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                         13 / 25
+
+
+comptables, au titre des exercices clos de 2019 à 2022, est estimé à 532 203 €, ainsi qu’il
+ressort du même point 26, pour l’organisme payeur d’assurance maladie.
+
+62. L’article L. 131-9 du code des juridictions financières conditionne la caractérisation de
+l’infraction qu’il réprime à l’existence d’un préjudice financier significatif. Si le dernier alinéa de
+cet article explicite comment le juge doit apprécier le caractère significatif du préjudice, il ne
+précise pas quelle est la personne lésée. En conséquence, eu égard au silence du texte, et
+dans l’intérêt de l’ordre public financier, il n’y a pas lieu de limiter la prise en compte du
+préjudice causé au seul organisme au sein duquel l’infraction a été commise ou au sein duquel
+son auteur exerce ses fonctions.
+
+63. Dans ces conditions, l’imputation à la section soins de charges n’étant pas au nombre des
+dépenses autorisées par l’article R. 314-166 du code de l’action sociale et des familles a
+entraîné un préjudice pour ses financeurs, la CPAM ou l’organisme d’assurance maladie
+compétent.
+
+Quant au montant du préjudice financier et son caractère significatif
+64. Sans qu’il soit nécessaire d’établir le montant exact du préjudice financier dès lors que ce
+préjudice apparaît certain, son ordre de grandeur doit être évalué avec une précision suffisante
+pour pouvoir ensuite être apprécié au regard des données financières de l’organisme
+concerné.
+
+65. Les manquements constatés aux points 47 à 51 étant intervenus sur chacun des exercices
+2019 à 2022, il convient, pour déterminer le caractère significatif du préjudice financier, de le
+rapporter au total cumulé des produits de la section soins de 2019 à 2022 et non à ceux de la
+seule année 2022. En revanche, le préjudice ne concernant que la seule section soins, il n’est
+pas justifié de retenir l’ensemble des produits de l’établissement.
+
+66. Il ressort des points 45, 48 et 61 que le montant total des charges non éligibles imputées
+à la section soins dans les ERRD de la SARL « A » de 2019 à 2022 est
+estimé à 532 203 €. Au regard des produits de la section soins, évalués à 4,4 M€ sur la période,
+ce préjudice financier est significatif.
+
+67. Il résulte de ce qui précède que l’imputation de charges non-éligibles à la section soins de
+l’EHPAD « Les jardins d’Iroise de Mansle » a causé, par une faute grave, un préjudice financier
+significatif au détriment de l’organisme payeur d’assurance maladie.
+
+En ce qui concerne l’imputation des responsabilités
+
+68. Ainsi que l’expose le point 35, pour la période à laquelle les comptes des exercices 2019
+à     2021     ont      été    arrêtés,  M. X     était   gérant     de    la   SARL      «A»
+et investi à ce titre par le code de commerce des pouvoirs les plus étendus pour agir au nom
+de la société, ainsi que de la responsabilité d’établir et d’arrêter les comptes. Par suite, les
+manquements relevés aux points 47 à 67 lui sont imputables pour ces exercices.
+
+69. Quant à l’exercice 2022, les mêmes manquements lui sont imputables dans la mesure où,
+comme décrit au point 36, il assurait la présidence de la société C, présidente de
+la société D, à la fois gérante et associée unique de la SARL.
+
+70. En sa qualité de gérant, puis de dirigeant de la SAS assurant la gérance, de la société
+«A»       il  lui    revenait      de    veiller   au     respect  des    règles    d’exécution
+des dépenses par cette société et, en particulier, de s’assurer que les fonds publics qui lui
+étaient versés au titre du forfait soins étaient exclusivement employés à des objets conformes
+à la règlementation.
+
+Sur l’affectation irrégulière du résultat ayant permis le versement indu de
+dividendes
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       14 / 25
+
+
+En ce qui concerne les règles d’affectation du résultat applicables aux sections tarifées des
+EHPAD
+
+71. Ainsi que l’expose le point 39, le financement du fonctionnement des EHPAD est assuré
+par trois sections tarifaires distinctes, relatives aux soins, à la dépendance et à l’hébergement,
+les produits des sections soins et dépendance étant apportés, d’une part, par l’organisme
+payeur d’assurance maladie et, d’autre part, par le conseil départemental. Il en résulte que le
+résultat de ces deux sections financées sur fonds publics est déterminé distinctement, ainsi
+que le prévoient l’annexe 9K du compte d’emploi de l’ERRD mentionnée au point 21 et le plan
+comptable des établissements et services privés sociaux et médico-sociaux cité au point 27.
+
+72. Aux termes du 3° de l’article R. 314-234 du code de l’action sociale et des familles,
+applicable aux gestionnaires des établissements sociaux et médico-sociaux : « 3°Les résultats
+du compte de résultat principal et des comptes de résultat annexes sont affectés aux comptes
+de résultat dont ils sont issus ». Dès lors, un excédent constaté au titre des sections faisant
+l’objet d’une tarification doit demeurer affecté à la section qui l’a généré et ne peut être intégré
+au résultat global librement distribuable, constitué du seul résultat de la section hébergement,
+laquelle n’est pas soumise à tarification. Contrairement à ce que soutient M. X, les
+dispositions du deuxième alinéa de l’article R. 314-244 du code de l’action sociale et des
+familles confirment l’application de cette règle à l’ensemble des EHPAD privés à but lucratif,
+ainsi que le corrobore le paragraphe 4.1 de l’annexe III du rapport de mars 2022 de la mission
+commune des inspections générales des finances et des affaires sociales.
+
+73. Par ailleurs, aux termes du 4°du même article R. 314-234, les résultats des comptes de
+résultat des établissements n’ayant pas conclu un contrat pluriannuel d’objectifs et de moyens,
+visés par le 2° du II de l’article R. 234-222 du code de l’action sociale et des familles, « sont
+affectés par l’autorité de tarification dans les conditions prévues aux 1°, 2° et 3° du présent
+article ».
+
+74. Ces règles conduisent à placer la répartition des résultats des sections soins et
+dépendance sous le contrôle de leurs financeurs, y compris dans le cas de l’absence de
+signature d’un contrat pluriannuel d’objectifs et de moyens, en faisant usage du compte 115,
+mentionné au point 27, lequel comporte une subdivision spécifique destinée à recevoir le
+« report à nouveau » du résultat des sections soins et dépendance. Elles sont, de surcroît,
+confortées par l’instruction ministérielle n° DGCS/SD5C/2017/96 du 21 mars 2017, confirmant
+que les restrictions à la liberté d’affectation du résultat des sections soins et dépendance de
+certains EHPAD privés à but lucratif demeurent applicables, y compris aux établissements
+ayant conclu un contrat pluriannuel d’objectifs et de moyens.
+
+75. La seule exception prévue procède de l’article R. 314-235 du code de l’action sociale et
+des familles, lequel vise, en son premier alinéa, les seuls établissements disposant d’un
+contrat pluriannuel d’objectifs et de moyens et prévoyant qu’en pareil cas « Le résultat est
+affecté dans le respect des modalités définies » dans ce contrat et que « Par dérogation aux
+dispositions du 3° de l’article R. 314-234, les contrats mentionnés au premier alinéa peuvent
+prévoir pour les gestionnaires privés une libre affectation des résultats entre les comptes de
+résultat ».
+
+76. Par ailleurs, les dispositions interprétatives de l’instruction du 21 mars 2017 sont
+applicables aux seuls établissements ayant conclu un contrat pluriannuel d’objectifs et de
+moyens, ainsi que l’indiquent son titre et celui de son annexe 1. De plus, ainsi qu’exposé au
+point 40, les articles R. 314-166 et R. 314-176 du code de l’action sociale et des familles
+n’autorisent pas la prise en charge par les sections soins et dépendance de dépenses
+mutualisées, fussent-elles liées à la négociation des achats de matériel médical. À ce titre,
+l’existence dans l’annexe 9H des ERDD, prévue par l’arrêté ministériel du 27 décembre 2016
+visé ci-dessus, pris en application des articles R. 314-232 et R. 314-233 du même code, d’une
+rubrique relative au « personnel extérieur à l’établissement » ne crée aucun droit à imputation
+de charges sur les sections tarifées excédant les limites fixées par les articles R. 314-166 et
+R. 314-176.
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                         15 / 25
+
+
+En ce qui concerne l’infraction de faute grave de gestion
+
+77. Ainsi qu’il a été dit aux points 37 et 38, l'article L. 131-9 du code des juridictions financières,
+applicable à l’ensemble de la période en vertu du principe d’application immédiate de la loi
+répressive plus douce, réprime tout justiciable qui, par une infraction aux règles relatives à
+l'exécution des recettes et des dépenses ou à la gestion des biens des organismes publics,
+commet une faute grave ayant causé un préjudice financier significatif.
+
+S’agissant des faits
+
+Quant aux conséquences du non-respect des règles de production des éléments comptables
+applicables aux EHPAD privés
+78. Ainsi que le relèvent les points 25 et 27, d’une part l’annexe 9K « Détermination et
+affectation du résultat » du compte d’emploi de l’ERRD n’a pas été renseignée par
+l’établissement en 2019, 2020 et 2022 et ne l’a été que partiellement en 2021 et, d’autre part,
+les résultats des sections soins et dépendance ainsi que leur affectation n’ont pas été imputés
+au compte 115.
+
+79. Il en résulte que les autorités de tarification, assurant le financement de ces deux sections
+tarifées n’ont pas disposé de l’exhaustivité des informations qui leur auraient permis d’identifier
+les modalités d’affectation de leurs résultats par la SARL « A ».
+
+Quant à l’incidence sur le résultat de l’établissement de l’imputation de dépenses non éligibles
+aux sections tarifées
+80. Il ressort du point 26 que, de 2019 à 2022, une partie des dépenses imputées aux sections
+soins et dépendance dans les ERRD ont excédé celles imputées dans les fichiers comptables
+de l’établissement. Ainsi que l’indique le point 45 les montants de charges non éligibles
+supportées par ces deux sections sont estimés à 538 874 €. Par ailleurs, comme l’expose
+également le point 26, sur la même période les charges de personnel de la section
+dépendance apparaissant dans les ERRD sont inférieures de 37 404 € à celles inscrites en
+comptabilité.
+
+81. Ces imputations, dont la finalité est détaillée au point 48, ont abouti à majorer les charges
+supportées par les sections soins et dépendance et donc à minorer leur résultat, tout en
+allégeant les charges de la section hébergement, dont le résultat s’est ainsi trouvé amélioré.
+
+82. De ce fait, une fraction du résultat des sections soins et dépendances a été transférée au
+profit de la section hébergement, seul résultat librement distribuable aux actionnaires, ainsi
+qu’indiqué au point 72.
+
+Quant à la distribution de dividendes provenant pour partie des sections tarifées
+83. Il résulte de l’instruction que, pour la totalité de la période de 2019 à 2022, la SARL
+« A » a distribué chaque année à son actionnaire unique, la société
+B,    renommée        C,    de    2019     à    septembre      2022,   puis   la   SAS    D
+à compter d’octobre 2022, comme indiqué aux points 6 et 7, un dividende,
+égal au bénéfice comptable de l’exercice, pour un montant total de 699 673 €. Par ailleurs,
+des distributions identiques avaient été opérées entre 2016 et 2018, confirmant qu’il s’agit
+d’une pratique constante de l’actionnaire unique.
+
+84. Dans la mesure où les dividendes distribués au titre de chacun des exercices étaient égaux
+au bénéfice comptable, ceux-ci ne pouvaient résulter que de l’agrégation du résultat des trois
+sections hébergement, soins et dépendances, le résultat comptable étant égal à la somme
+des résultats de celles-ci. Par suite, ces dividendes ont intégré une quote-part du résultat des
+sections soins et dépendance, soumises à tarification, dès lors que ces dernières étaient
+excédentaires.
+
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       16 / 25
+
+
+85. Dès lors, ainsi que le soutient le ministère public, l’intégralité du résultat de la section
+hébergement a nécessairement abondé le résultat comptable, et par suite les dividendes
+distribués. En conséquence, la contribution des sections soins et dépendance à ces derniers
+se limite à la différence constatée entre le résultat comptable et celui de la section
+hébergement.
+
+Quant au montant des dividendes distribués provenant des sections tarifées avant prise en
+compte des imputations de charges non éligibles aux sections soins et dépendance
+
+86. Le détail du montant total des dividendes distribués de 2019 à 2022, mentionné au point
+83, soit 699 673 €, s’élève à 159 894 € au titre de 2019, 194 606 € au titre de 2020, 262 940 €
+au titre de 2021 et 82 233 € au titre de 2022. Par ailleurs, il ressort des ERRD de
+l’établissement que le solde du résultat des sections soins et dépendances était de 28 768 €
+en 2019, 473 € en 2020, 76 112 € en 2021 et – 35 192 € en 2022.
+
+87. Si le résultat de la section hébergement ne figure pas dans les documents produits par
+l’établissement, notamment les ERRD « simplifiés » prévus jusqu’au 1er janvier 2023 par le 2°
+de l’article R. 314-233 du code de l’action sociale et des familles pour les EHPAD privés, il
+peut être reconstitué par soustraction du solde du résultat des sections soin et dépendance
+aux dividendes distribué, dont le montant à constamment été égal au bénéfice comptable de
+2019 à 2022, comme indiqué au point 83. Le montant du résultat de la section hébergement,
+tel qu’il ressort de ce calcul, s’établit à 131 126 € en 2019, 194 133 € en 2020, 186 828 € en
+2021 et 117 425 € en 2022, soit un montant cumulé de 629 512 €.
+
+88. Si M. X conteste ces montants, en exposant des résultats de la section
+hébergement de 150 572 € en 2019, 210 762 € en 2020, 163 224 € en 2021 et 11 067 € en
+2022, ces résultats allégués ne sont pas étayés ni corroborés par les informations et données
+produites. En premier lieu, les résultats allégués ne sont justifiés par aucun document
+comptable ni aucune donnée relative à l’activité « portage de repas à domicile » qui, selon
+M. X, aurait contribué à procurer des excédents à la section hébergement. En second
+lieu, si ces résultats allégués de la section hébergement sont supérieurs au résultat distribué
+de 16 156 € en 2020, ils lui sont inférieurs de 9 322 € en 2019, de 99 717 € en 2021 et de
+71 165 € en 2022, soit un total cumulé de 164 048 €. En troisième lieu, la prise en compte du
+résultat de la section hébergement allégué par M. X aboutirait à un résultat de
+l’ensemble des trois sections supérieur de 19 446 € au résultat comptable en 2019 et de
+16 628 € en 2020, puis inférieur à celui-ci de 23 605 € en 2021 et de 106 357 € en 2022. Enfin,
+si M. X soutient que les modèles règlementaires des documents produits par
+l’établissement ne distinguent pas les sections tarifaires, il résulte de l’instruction que plusieurs
+des états constitutifs de l’ERRD identifient bien les sections soins et dépendance, au contraire
+de la section hébergement.
+
+89. Il découle de ce qui précède que, pour les exercices 2019 à 2021, le résultat de la section
+hébergement étant inférieur aux dividendes distribués, ces derniers ont été abondés par les
+sections tarifées à hauteur de 28 768 € en 2019, 473 € en 2020 et 76 112 € en 2021 soit un
+montant total de 105 353 €. Quant à l’exercice 2022, le dividende distribué de 82 233 € cité au
+point 86 est inférieur au résultat de la section hébergement mentionné au point 87, soit
+117 425 €. En conséquence et comme précisé au point 85, il y a lieu de considérer que ce
+résultat n’a pas été abondé par les sections tarifées, avant réintégration à la section
+hébergement des charges non éligibles imputées aux sections soins et dépendance dans les
+ERRD.
+
+90. Il en résulte que le montant du résultat distribué entre 2019 et 2022 provenant des sections
+tarifées est évalué à 105 353 € avant prise en compte des imputations aux sections soins et
+dépendance de charges non éligibles, décrites aux points 26, 45 et 80.
+
+
+
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       17 / 25
+
+
+Quant au montant des dividendes distribués provenant des sections tarifées après prise en
+compte des imputations de charges non éligibles aux sections soins et dépendance
+
+91. Ainsi que l’indiquent les points 26 et 45 les charges imputées dans les ERRD au titre de
+la section soins de 2019 à 2022 ont excédé les charges éligibles à hauteur de 532 203 €. Au
+cours de cette même période, le résultat cumulé de la section soins ressortant des ERRD s’est
+élevé à 158 703 €. Par suite, il convient de réintégrer au résultat apparent de la section soins,
+cumulé de 2019 à 2022, les charges non éligibles affectées à cette section, lesquelles
+n’auraient pas dû peser sur celle-ci. Cette réintégration aboutit à porter le résultat de la section
+soins à 690 906 € sur la période. Ce montant résulte de l’addition d’un résultat de 87 689 € en
+2019, de 218 509 € en 2020, de 163 690 € en 2021 et de 221 018 € en 2022.
+
+92. S’agissant de la section dépendance et pour la même période, il ressort du point 26 que
+les charges figurant dans les ERRD sont supérieures de 6 671 € à celles inscrites en
+comptabilité, pour les fournitures hôtelières, mais inférieures à hauteur de 37 404 € pour les
+rémunérations du personnel. Il en découle que le cumul des imputations de charges non
+éligibles à la section dépendance s’est élevé à – 30 715 € de 2019 à 2022. À l’instar de la
+méthode décrite au point précédent, ce montant d’imputations non éligibles doit être réintégré
+au résultat de la section dépendance ressortant des ERRD, lequel s’élève à – 88 542 €. Cette
+opération aboutit à porter le résultat cumulé de la section dépendance sur la période à
+– 119 257 €. Ce total résulte de l’addition d’un résultat de 47 111 € en 2019, de – 43 471 € en
+2020, de – 39 277 € en 2021 et de – 83 620 € en 2022.
+
+93. S’agissant ensuite de la section hébergement, il ressort du point 87 que son résultat
+cumulé apparent s’est élevé à 629 512 € de 2019 à 2022. La reconstitution du résultat réel de
+cette section conduit à soustraire à ce montant les charges non éligibles imputées
+irrégulièrement sur les sections tarifées, soit, comme mentionné plus haut, un montant de
+532 203 € pour la section soins et de – 30 715 € pour la section dépendance. Il en résulte un
+solde de charges à réintégrer à la section hébergement de 501 488 €. Dès lors, le résultat
+cumulé effectif de cette dernière sur la période est ramené de 629 512 € à 128 024 €.
+Ce montant résulte de l’addition d’un résultat positif, après réintégration des charges non
+éligibles, de 25 094 € en 2019, de 19 569 € en 2020, de 138 527 € en 2021 et négatif
+de– 55 166 € en 2022.
+
+94. En conséquence, le résultat cumulé des trois sections tarifaires de l’établissement est
+estimé, après réintégration des charges non éligibles des sections tarifées à la section
+hébergement à 690 906 € pour la section soins, – 119 257 € pour la section dépendance et
+128 024 € pour la section hébergement, soit un total cumulé de 699 673 € entre 2019 et 2022,
+lequel correspond exactement au bénéfice comptable et, par suite, aux dividendes versés,
+ainsi qu’il est indiqué au point 84.
+
+95. Il résulte de ce qui précède que ces dividendes d’un montant de 699 673 € ont été abondés
+par la section hébergement pour un montant évalué à 183 190 € au titre des trois exercices
+2019, 2020 et 2021. En revanche, le résultat de l’exercice 2022 étant négatif à hauteur de
+– 55 166 €, celui-ci n’a pu contribuer au résultat comptable distribué, lequel s’est élevé à
+82 233 €, comme mentionné au point 86. Il en découle que ce montant a été intégralement
+prélevé sur le résultat de la section soins, lequel est estimé pour 2022 à 221 018 €, après
+déduction des charges non éligibles, comme indiqué au point 91. Il en résulte que le montant
+du résultat comptable et, par suite, du dividende versé issu des sections tarifées, s’établit à un
+montant évalué à 516 483 €.
+
+96. Si M. X conteste la méthodologie employée par le ministère public, au motif qu’il
+serait inexact de rapprocher les dividendes distribués des résultats déclarés des sections soins
+et dépendance, il ne produit aucun élément juridique ou comptable au soutien de cette
+contestation. De plus, l’affirmation selon laquelle les dividendes distribuables peuvent être
+supérieurs au résultat comptable de l’exercice du fait de la redistribution de réserves
+antérieurement constituées ne se vérifie pas en l’espèce, au vu des procès-verbaux des
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       18 / 25
+
+
+décisions de l’actionnaire unique de 2019 à 2022, lesquels auraient dû en faire état
+conformément aux statuts de la SARL puis de la SAS « A ».
+
+S’agissant de la qualification juridique de l’infraction
+
+Quant à la méconnaissance des règles d’exécution des dépenses
+97. Il ressort des constats opérés aux points 78 à 96 que la règle d’affectation prévue au 3° de
+l’article R. 314-234 du code de l’action sociale et des familles, rappelée aux points 71 à 74 a
+été méconnue.
+
+98. Le versement d’un dividende par une société à son actionnaire unique constitue une
+dépense définitive, dans la mesure où il conduit à minorer le patrimoine de la société effectuant
+le versement à hauteur de celui-ci. Dès lors, le non-respect d’une règle d’affectation des
+résultats aboutissant au versement d’un dividende constitue un manquement aux règles
+d’exécution des dépenses.
+
+99. En l’espèce, en l’absence de conclusion d’un contrat pluriannuel d’objectifs et de moyens
+pour l’ensemble des exercices 2019 à 2022, l’actionnaire unique de la SARL « A »
+ne pouvait se prévaloir des dispositions de l’article R. 314-235 du code
+de l’action sociale et des familles mentionnées au point 75, lesquelles n’étaient pas applicables
+à la société, pas plus que les mesures d’interprétation résultant de l’instruction du
+21 mars 2017 citée aux points 74 et 76.
+
+100. De même, la libre affectation du résultat prévue par l’article L. 232-12 du code de
+commerce est subordonnée à diverses conditions légales, notamment, s’agissant des
+établissements sociaux et médico-sociaux, à la règle posée par le 3° de l’article R. 314-234
+du code de l’action sociale et des familles, lesquelles relèvent d’un droit spécial qui s’impose
+aux dispositions de droit commun.
+
+101. Au surplus, cette affectation n’a pu être pleinement connue des autorités de tarification,
+dans la mesure où les documents qui leur auraient permis de l’identifier étaient absents ou
+inconnus, ainsi que le relèvent les points 78 et 79. Enfin, indépendamment de cette
+circonstance, le fait que ces autorités n’aient pas fait usage de leur pouvoir de rejet des
+dépenses prévu par l’article R. 314-236 du code de l’action sociale et des familles est sans
+effet sur la caractérisation de l’infraction.
+
+102. Il résulte de ce qui précède qu’en appliquant inexactement les règles d’affectation du
+résultat prévues par le 3° de l’article R. 314-234 du code de l’action sociale et des familles
+l’actionnaire    unique     de      la     SARL     «A»     a      méconnu       une    règle
+d’exécution des dépenses.
+
+Quant à la gravité de la faute commise
+103. La méconnaissance de règles d’affectation du résultat expressément prévues par le
+code de l’action sociale et des familles est grave par elle-même. Le caractère habituel de cette
+pratique, réitérée entre 2019 et 2022, et qui semble avoir préexisté de 2016 à 2018, accroît
+encore la gravité de la faute.
+
+104. Par ailleurs, ainsi que l’indique le point 98, le versement de dividendes pour un montant
+excédant celui qui était règlementairement autorisé a entraîné une minoration définitive du
+patrimoine       de       la      SARL        « A ».       Ce     caractère     définitif  de
+l’appauvrissement de la société participe également de la gravité de la faute.
+
+105. Ensuite, la gravité de la faute procède également de l’origine des fonds concernés,
+lesquels proviennent des sections soins et dépendance, exclusivement abondées par des
+financements publics, ainsi que des motivations de son auteur, lequel a organisé
+l’appropriation de ces fonds et leur reversement intégral aux actionnaires en vue d’augmenter
+les dividendes qu’ils percevaient.
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       19 / 25
+
+
+106. Enfin, sans que ce critère ne puisse être confondu avec l’existence d’un préjudice
+résultant de la faute commise, l’importance de l’enjeu financier, qui représente, sur quatre ans
+pour un EHPAD de 73 lits, un montant évalué à 516 483 € ainsi que le mentionne le point 95,
+contribue à la gravité du manquement.
+
+107. Par leur récurrence, leur impact définitif sur le patrimoine de la SARL, l’origine des fonds
+concernés et les motivations de leur auteur, les violations des règles d’exécution des dépenses
+relevées aux points 78 à 96 sont constitutives d’une faute grave.
+
+Quant à l’existence d’un préjudice financier et son caractère significatif
+108. Ainsi que l’exposent les points 97 à 102, la distribution de dividendes issus des sections
+soumises à tarification constitue un manquement aux règles d’exécution des dépenses
+applicables aux EHPAD privés, ayant entraîné une minoration définitive du patrimoine de la
+SARL      « A ».    Cet     appauvrissement       a      causé     un     préjudice    financier
+au détriment de la société, à hauteur du montant des dividendes versés provenant des
+sections soins et dépendance, soit 516 483 € au vu du point 95.
+
+109. Le préjudice financier étant causé par le reversement irrégulier de dividendes provenant
+des résultats des seules sections soins et dépendance, il convient, pour établir son caractère
+significatif, de le rapporter aux seuls budgets de ces sections, et non à la totalité du budget de
+l’établissement comme le soutient M. X. Les manquements constatés étant intervenus
+sur chacun des exercices 2019 à 2022, il convient de rapporter le préjudice financier au total
+cumulé de ces mêmes exercices, et, non à ceux de la seule année 2022 comme le soutient le
+ministère public.
+
+110. Il ressort des points 91 à 95 que le montant des dividendes, provenant du résultat des
+sections soumises à tarification, versés à l’actionnaire unique de l’EHPAD de 2019 à 2022 est
+évalué à 516 483 €. Au regard des produits des sections soins et dépendance, évalués à près
+de 6 M€ sur la même période, ce préjudice financier est significatif.
+
+111. Il résulte de ce qui précède que le versement irrégulier de dividendes à l’actionnaire
+unique     de     la    SARL        «A»      a      causé,     par    une     faute     grave,    un
+préjudice financier significatif, au sens de l’article L. 131-9 du code des juridictions financières,
+au détriment de cette société.
+
+S’agissant de l’imputation des responsabilités
+
+112. Comme mentionné au point 6, M. X était gérant de la SARL « A »
+et président de la société B, associée unique de la SARL, lors de ses
+décisions des 25 mars 2020, 24 mars 2021 et 23 mars 2022, ayant procédé à l’approbation
+des comptes de la SARL, à l’affectation de son résultat et à la distribution à l’actionnaire unique
+d’un dividende égal à l’intégralité du bénéfice des exercices 2019, 2020 et 2021.
+
+113. Au titre de ses fonctions de gérant les dispositions du code de commerce citées au point
+35 lui conféraient les pouvoirs les plus étendus pour agir au nom de la société et lui confiaient
+la responsabilité d’établir et d’arrêter les comptes des exercices 2019 à 2021. Par ailleurs,
+selon les articles 14 et 15 des statuts de la SARL, il lui revenait, comme président de l’associée
+unique, d’approuver les comptes annuels de l’exercice, d’affecter le résultat et de déterminer
+les modalités de la mise en paiement des dividendes. De surcroît, en application de l’article
+12 de ces statuts « L’associé(e) unique exerce les pouvoirs dévolus à l’assemblée des
+associés. Il ne peut déléguer ses pouvoirs. Ses décisions sont constatées par des procès-
+verbaux signés par lui… ».
+
+114. Quant à l’exercice 2022, il ressort du procès-verbal des décisions de l’associée unique,
+la SAS D depuis le 3 octobre 2022 ainsi qu’indiqué au point 7, qu’à la date
+du 23 mars 2023 cette société exerçait la gérance de la SARL « A ».
+C’est à ce titre qu’elle a approuvé les comptes de 2022, affecté le résultat et procédé à la
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      20 / 25
+
+
+distribution des dividendes de l’exercice. Il ressort du même procès-verbal qu’à cette date M. X
+représentait        la     société       C,        présidente     de      la       SAS        D,
+associée unique de la SARL. Par conséquent, ainsi qu’indiqué au point 36, il était seul
+représentant de l’actionnaire unique de la SARL gérante de l’EHPAD et la responsabilité des
+manquements relevés au titre de l’exercice 2022, tant dans l’établissement et l’arrêté des
+comptes que dans l’affectation des résultats et la distribution des dividendes, peut lui être
+imputée.
+
+115. Il résulte de ce qui précède que M. X a établi puis arrêté, en tant que gérant de
+la SARL, puis comme président de la SAS présidente et gérante de la SARL, les comptes de
+cette dernière intégrant les imputations de charges non éligibles au sections soins et
+dépendance, soumises à tarification puis, dans le cadre de son mandat de président de la
+société actionnaire unique, approuvé ces comptes, l’affectation du résultat et la distribution de
+ce dernier en tant que dividendes. Dès lors, les manquements relevés aux points 97 à 111 au
+titre des exercices 2019 à 2022 lui sont imputables.
+
+En ce qui concerne l’infraction d’octroi d’un avantage injustifié à autrui
+
+S’agissant du droit applicable à l’infraction
+
+116. Aux termes de l’article L. 131-12 du code des juridictions financières, dans sa version
+applicable depuis le 1er janvier 2023 : « Tout justiciable au sens des articles L. 131-1 et
+L. 131-4 qui, dans l’exercice de ses fonctions ou attributions, en méconnaissance de ses
+obligations et par intérêt personnel direct ou indirect, procure à une personne morale, à autrui
+ou à lui-même, un avantage injustifié, pécuniaire ou en nature, est passible des sanctions
+prévues à la section 3 ».
+
+117. En vertu du principe de rétroactivité de la loi répressive plus douce, les faits antérieurs
+au 1er janvier 2023 peuvent être sanctionnés sur la base de l’article L. 131-12 du code des
+juridictions financières, lorsque les conditions prévues par l’ancien article L. 313-6 qu’il
+remplace sont également satisfaites, c’est à dire que l’avantage a été procuré à autrui et qu’il
+a entraîné un préjudice pour le Trésor, la collectivité ou l’organisme intéressé.
+
+S’agissant des faits
+
+Quant à la distribution de dividendes provenant pour partie des sections tarifées
+118. Comme        exposé       aux     points     83     à    95,     la     SARL         « A »,
+exploitante de l’EHPAD, a versé, au titre des exercices 2019 à 2022, à son associée unique
+des dividendes égaux au résultat de l’exercice pour un montant total de 699 673 €, lesquels
+dividendes ont été abondés, sur cette même période, par les sections tarifées soins et
+dépendances pour un montant global de 105 353 €, avant imputation à ces deux sections de
+charges non éligibles, et de 516 483 € après prise en compte de celles-ci. Ces distributions de
+dividendes résultent de décisions de l’actionnaire unique en date des 25 mars 2020, 24 mars
+2021, 23 mars 2022 et 23 mars 2023.
+
+119. Comme indiqué au point 6, l’associé unique de la SARL au cours des exercices 2019 à
+2021 était la société B, renommée C le 29 juin 2022. Au cours de
+l’exercice 2022, ainsi que mentionné au point 7, suite à la création de la SAS D
+le 5 juillet 2022, la totalité titres de la SARL ont été apportés à celle-ci par la SAS C,
+ex B, en octobre 2022.
+
+120. Ainsi que l’expose le point 86, les dividendes versés par la SARL « A »
+à la société B se sont élevés à 159 894 € au titre de 2019, 194 606 €
+au titre de 2020, 262 940 € au titre de 2021. Les dividendes versés par la SARL à D
+au titre de l’exercice 2022 se sont élevés à 82 233 €.
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       21 / 25
+
+
+Quant à la chaîne capitalistique et la position de M. X
+121. La     société  E,   devenue      F   le    2    janvier 2020,  détenait une
+participation de 24,94 % dans la société associée unique de la SARL, la SAS B,
+renommée       C.   Le    capital   de    la    société     E renommée    F   était
+personnellement détenu à hauteur de 99,99 % par M. X.
+
+122. Le montant des dividendes perçus par E puis F au cours des
+exercices 2019 à 2021 est évalué à 6 225 556 €, dont 774 008 € en 2020 et 4 853 287 € en
+2021, le dividende de 598 261 € reçu en 2019 ayant été distribué le 26 mars 2019, en période
+prescrite. Il apparaît que ces dividendes sont majoritairement issus de la société B,
+laquelle a distribué le 15 mars 2020 un dividende de 3 060 000 €, dont un montant estimé à
+763 164 € au bénéfice de F puis, le 24 mars 2021, un dividende de 19 234 555 €,
+dont la part attribuée à cette société est évaluée à 4 797 098 € sur la base du même référentiel,
+à savoir la proportion du capital de B détenue par F.
+
+123. Au cours de cette période, M. X était, comme indiqué au point 6, le gérant de la
+SARL       « A ».    Il    était   parallèlement   président  de      son     associée
+unique,     la    SAS     B,     devenue     C   en     2022.  Enfin,     M. X    était
+actionnaire à hauteur de 99,99 % de la SARL F, ex E, laquelle détenait
+24,94 % du capital de la SAS B devenue C.
+
+124. Les titres de la société C, ex B, détenus par les sociétés F
+et   G (24,94 % du capital chacune)           ont    ensuite été transférés    le
+14 janvier 2022 à la SAS H, créée le 20 décembre 2021 avec pour actionnaires
+les SARL F, et G, chacune à hauteur de 50 %, et renommée I
+le 20 novembre 2024. À compter du 28 février 2022 la part détenue par
+H au capital de la société C a été portée à 59,81 % soit 29,9 %
+pour     chacun       de  ses deux     actionnaires,    F    et  G.     Jusqu’au
+12      février     2025,   I  était    présidée      par    la   société     G,
+représentée par M. Z et avait pour Directrice générale la société F,
+dont M. X était le gérant associé. Depuis le 31 janvier 2025, F est
+présidée par la société J, constituée en janvier 2025, elle-même présidée par
+M. X, seul actionnaire.
+
+125. Quant à l’exercice 2022, au vu des documents fiscaux de la société F, il n’apparaît pas
+que celle-ci ait perçu de dividendes générés au cours de l’année 2021.
+Par ailleurs, il ressort du rapport aux actionnaires présenté lors de l’assemblée générale
+de H du 22 juin 2023 que cette société n'a procédé à aucune distribution de
+dividendes au titre de l’exercice 2022, bien qu’elle ait enregistré des produits financiers de
+participations pour un montant de 2 221 866 €.
+
+S’agissant de la qualification juridique de l’infraction
+
+Quant à la méconnaissance d’une obligation de l’actionnaire
+126. Il résulte des constats opérés aux points 83 et 118 à 120 que, pour chacun des exercices
+de 2019 à 2022, l’actionnaire unique de la SARL « A » a décidé
+de la distribution de la totalité du résultat net de cette société sous forme de dividendes.
+
+127. En premier lieu, comme exposé aux points 97 à 102, les règles d’affectation du résultat
+applicables aux EHPAD, exposées aux points 71 à 74, en particulier le 3° de l’article
+R. 314-234 du code de l’action sociale et des familles, ont été méconnues par la SARL.
+
+128. En second lieu, ainsi que le décrivent les points 80 à 82, les résultats des sections soins
+et dépendance de l’établissement ont été minorés par l’imputation de charges ne figurant pas
+au nombre des dépenses autorisées pour ces sections prévues par les articles R. 314-166 et
+R. 314-176 du code de l’action sociale et des familles. Cette imputation irrégulière a permis de
+réduire, à due concurrence, les dépenses supportées par la section hébergement de l’EHPAD,
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                        22 / 25
+
+
+la seule dont le résultat soit librement distribuable selon le 3° de l’article R. 314-234 du même
+code, comme exposé au point 72.
+
+129. Dès lors, en approuvant les comptes des exercices 2019 à 2022 de la SARL
+« A », puis en attribuant à l’actionnaire unique, la SAS B puis la
+SAS D, l’intégralité de ses résultats sous forme de dividendes, le président
+de ces sociétés successives a méconnu ses obligations.
+
+Quant à l’octroi d’un avantage injustifié à autrui
+130. Le fait d’avoir octroyé irrégulièrement un avantage à autrui ne suffit pas, à lui seul, à
+caractériser l’infraction prévue à l’article L. 131-12 du code des juridictions financières, laquelle
+suppose également d’établir son caractère injustifié, la réunion de ces deux éléments
+cumulatifs étant appréciée par le juge in concreto.
+
+131. Les distributions de dividendes mentionnées aux points 118 à 120, ont été décidées par
+décisions de la SAS B, puis de la SAS D, en tant qu’associée
+unique      de      la     SARL      « A ».      Il    résulte    de   l’instruction     que
+M. X, président de la SAS B puis, ultérieurement, de la société C,
+présidente     de    la SAS       D,   dirigeait    de   fait  cette dernière     entreprise.
+Ces versements de dividendes ont procuré un avantage pécuniaire à ces deux SAS, comme
+le confirment les procès-verbaux des décisions de l’associée unique et les comptes de ces
+sociétés.
+
+132. Par ailleurs, dans la mesure où elles ont été effectuées en contradiction avec les
+dispositions du code de l’action sociale et des familles, ces distributions présentent le
+caractère d’un avantage injustifié. Le montant de cet avantage injustifié est estimé à 516 483 €
+de 2019 à 2022 ainsi que l’expose le point 108.
+
+133. En décidant de ces distributions, M. X, président de la SAS B puis
+de la SAS C, a accordé un avantage injustifié à autrui, en la personne de ces deux
+sociétés. La circonstance qu’il ait été concomitamment gérant de la SARL « A »,
+puis président de la société assurant la gérance, et président des SAS
+successivement associée unique de celle-ci est sans effet sur la qualification du manquement.
+En effet, l’avantage consenti par une personne physique à une personne morale est constitutif
+d’un avantage à autrui, y compris dans le cas où la personne physique dirige cette personne
+morale ou est à l’origine de sa création. En l’espèce tel était bien le cas de M. X ainsi
+qu’exposé aux points 35 et 36.
+
+Quant à l’existence d’un préjudice pour le Trésor, la collectivité ou l’organisme intéressé
+134. Il ressort des points 108 à 111 que le versement à son actionnaire unique de dividendes
+prélevés pour partie sur les sections soins et dépendance a causé un préjudice à la SARL
+« A », lequel est estimé à 516 483 €.
+
+Quant à l’intérêt personnel direct ou indirect
+135. En premier lieu, ainsi que cela est indiqué aux points 6 à 8, M. X était gérant de
+la SARL « A » de 2017 jusqu’au premier trimestre 2023. À ce titre
+il avait la responsabilité d’en établir les comptes, ainsi que cela est rappelé au point 35. Il était
+par      ailleurs,  président      de     la   SAS     C,    présidente     de    la    SAS       D,
+laquelle assurait la gérance de la SARL à la date de l’approbation des comptes 2022 et de
+l’affectation des résultats de cet exercice le 23 mars 2023.
+
+136. Au titre de ses fonctions de président de la SAS B, puis de président de la
+société        C,         elle-même         présidente       de       la       SAS       D,       M. X
+a été à l’origine de l’ensemble des décisions de distributions de dividendes pour les exercices
+2019 à 2022, lesquelles ont participé à améliorer la situation financière des sociétés qu’il
+dirigeait. Par suite, il a agi par intérêt personnel indirect, alors qu’en tant que gérant de la SARL
+« A »,          puis           dirigeant        de        la         société        D        assurant
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      23 / 25
+
+
+la gérance, il lui revenait de veiller aux intérêts patrimoniaux de la SARL, que ces décisions
+ont définitivement appauvrie comme relevé au point 98.
+
+137. En second lieu, il ressort du point 121 que M. X détenait personnellement la
+quasi-totalité du capital de la société E, renommée F en 2020, laquelle
+possédait directement, jusqu’au 14 janvier 2022, 24,94 % des parts de la société B
+devenue C. À cette date, les titres de F ont été apportés à la SAS
+H,       devenue        depuis        I,       dont       F        détient    50 %        du
+capital et dont elle a assuré la direction générale jusqu’au 12 février 2025. M. X a été
+le gérant associé de F jusqu’au 31 janvier 2025, avant que la société J,
+mentionnée au point 124 et dont il est seul actionnaire, ne soit désignée comme présidente.
+
+138. Ainsi que cela est indiqué au point 122, la société F a perçu de la société
+B des dividendes, pour un montant estimé à 763 164 € en 2020 et 4 797 098 € en 2021.Or,
+M. X, en tant que détenteur, à titre personnel, de 99,99 % du capital de F,
+avait un intérêt personnel direct à la distribution, par la SARL « A »,
+de        dividendes        à          B,       devenus        C,       dividendes      ensuite
+redistribués aux actionnaires de cette société, dont F à hauteur de 24,94 %. Les
+déclarations fiscales de M. X pour les années 2019 à 2022 confirment d’ailleurs la
+perception de dividendes pour un montant conséquent chaque année. Dans la mesure où
+toute société dispose de la faculté de mettre en réserve ou d’affecter au report à nouveau tout
+ou partie de ses bénéfices, la circonstance invoquée par M. X que les montants qu’il
+a déclarés ne concordent pas avec les dividendes perçus par F ou le résultat net
+de l’exercice ne saurait établir qu’il n’a pas bénéficié de ces dividendes.
+
+139. Dans ces conditions, l’intérêt personnel de M. X à la distribution des dividendes
+en cause est établi à la fois en tant que dirigeant, en droit ou en fait, des SAS ayant bénéficié
+de la distribution et comme détenteur quasi-exclusif du capital de l’une des sociétés
+actionnaires de celles-ci.
+
+140. Il résulte de ce qui précède que l’infraction réprimée par l’article L. 131-12 du code des
+juridictions financières est constituée.
+
+Sur les circonstances
+
+141. Il résulte de l’instruction, en particulier des pièces relatives à la perception et à la
+répartition de frais de siège, que les manquements observés ne relèvent pas d’une pratique
+spécifique à l’établissement mais d’un dispositif généralisé et systématique de facturation de
+frais de siège aux établissements du groupe contrôlé par la SAS I. En outre,
+l’opacité de cette pratique a été sciemment organisée par l’incomplétude et l’inexactitude
+constante des états retraçant les recettes et dépenses réalisées transmis aux autorités de
+tarification. Enfin, ces violations ont été commises, par un gestionnaire d’EHPAD expérimenté,
+lequel ne pouvait ignorer les règlementations applicables, la société C que
+présidait M. X consolidant les comptes de 67 sociétés en 2024 et exploitant plusieurs
+dizaines d'établissements accueillant des personnes âgées. L’ensemble de ces éléments,
+lesquels caractérisent une atteinte d’une particulière gravité à l’ordre public financier,
+constituent des circonstances aggravantes de responsabilité.
+
+142. M. X soutient, en premier lieu, qu’en raison de la taille du groupe qu’il dirige, il
+n’avait pas nécessairement connaissance des « comptes administratifs de tous les EHPAD
+appartenant au groupe qu’il préside ». Toutefois, les faits poursuivis concernant un
+établissement dont M. X assurait personnellement la gérance jusqu’au premier
+trimestre 2023 puis dont il présidait ensuite la société qui lui a succédé comme gérante de la
+SARL « A », cette circonstance n’est pas établie.
+
+143. M. X se prévaut, en second lieu, du caractère récent de la réforme de la
+tarification des EHPAD et de sa complexité, de même que des échanges permanents avec les
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                       24 / 25
+
+
+autorités de tarification. Toutefois, la date de la réforme mentionnée plus haut, issue de la loi
+du 28 décembre 2015 et entrée en vigueur à compter du 1er janvier 2017, soit près de trois
+ans avant les faits litigieux, laissait le temps nécessaire à un groupe structuré et de taille
+significative pour se l’approprier. Par ailleurs, aucun des éléments produits ne confirme que
+des échanges continus et spécifiques aux pratiques visées par les poursuites, notamment
+l’imputation de frais de siège, auraient été conduits avec les autorités de tarification. Dès lors,
+les allégations de M. X ne peuvent être retenues pour minorer sa responsabilité.
+
+Sur l’amende
+
+144. Il sera fait une juste appréciation de la gravité des faits et des circonstances de l’espèce,
+en infligeant à M. X une amende de 45 000 €.
+
+Sur la publication de l’arrêt
+
+145. Compte tenu de ce qui précède et des circonstances de l’espèce, il y a lieu de publier le
+présent arrêt au Journal officiel de la République française.
+
+
+Par ces motifs,
+
+                                            DÉCIDE :
+
+Article 1er. – M. X est condamné à une amende de quarante-cinq mille euros (45 000 €).
+
+Article 2. – Le présent arrêt sera publié au Journal officiel de la République française.
+
+
+Fait et jugé par M. Emmanuel GLIMET, président de chambre, président de la formation ;
+M. Alain STÉPHAN, conseiller président, président de section, M. Benoît GUÉRIN, conseiller
+maître ; MM. Nicolas SACHOT, Laurent GEORGES et Pierre LISZEWSKI, premiers
+conseillers de chambre régionale des comptes.
+
+En présence de Mme Céline DENIS, greffière de séance.
+
+
+En conséquence, la République française mande et ordonne à tous commissaires de justice,
+sur ce requis, de mettre ledit arrêt à exécution, aux procureurs généraux et aux procureurs
+de la République près les tribunaux judiciaires d’y tenir la main, à tous commandants
+et officiers de la force publique de prêter main-forte lorsqu’ils en seront légalement requis.
+
+
+En foi de quoi, le présent arrêt a été signé par
+
+
+
+
+ Céline DENIS                                       Emmanuel GLIMET
+
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1355                                                                      25 / 25
+
+
+En application des articles R. 142-4-1 à R. 142-4-5 du code des juridictions financières,
+les arrêts prononcés par la Cour des comptes peuvent être frappés d’appel devant
+la Cour d’appel financière dans le délai de deux mois à compter de la notification.
+Pour les personnes domiciliées en Guadeloupe, en Guyane, à la Martinique, à La Réunion, à
+Saint-Barthélemy, à Saint-Martin, à Mayotte, à Saint-Pierre-et-Miquelon, en Polynésie
+française, dans les îles Wallis et Futuna et en Nouvelle-Calédonie, ce délai est augmenté d’un
+mois.
+Pour les personnes domiciliées à l’étranger, le délai d’appel est augmenté de deux mois.
+La révision d’un arrêt peut être demandée après expiration des délais d’appel, et ce dans les
+conditions prévues aux articles R. 142-4-6 et R. 142-4-7 du même code.
+
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+

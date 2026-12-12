@@ -456,42 +456,42 @@
   "title": "Syndicat mixte des Ports du Bassin d’Arcachon (Gironde)",
   "first_seen": "2026-12-01",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/NAA2026-0129.pdf",
-  "file": "2026-12-01_ccomptes_syndicat-mixte-des-ports-du-bassin-d-arcachon-gironde.txt",
+  "file": null,
   "chars": 21030
  },
  "/fr/publications/societe-publique-locale-eaux-de-castres-burlats-tarn": {
   "title": "Société publique locale Eaux de Castres-Burlats (Tarn)",
   "first_seen": "2026-12-01",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/OCR2026-51.pdf",
-  "file": "2026-12-01_ccomptes_societe-publique-locale-eaux-de-castres-burlats-tarn.txt",
+  "file": null,
   "chars": 199328
  },
  "/fr/publications/le-conservatoire-national-superieur-dart-dramatique": {
   "title": "Le Conservatoire national supérieur d’art dramatique",
   "first_seen": "2026-12-01",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/20261130-S2026-1173-Conservatoire-national-superieur-d-art-dramatique.pdf",
-  "file": "2026-12-01_ccomptes_le-conservatoire-national-superieur-d-art-dramatique.txt",
+  "file": null,
   "chars": 448570
  },
  "/fr/publications/commune-de-lile-saint-denis-seine-saint-denis": {
   "title": "Commune de L'Île-Saint-Denis (Seine-Saint-Denis)",
   "first_seen": "2026-12-01",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/IDR2026-39.pdf",
-  "file": "2026-12-01_ccomptes_commune-de-l-ile-saint-denis-seine-saint-denis.txt",
+  "file": null,
   "chars": 223032
  },
  "/fr/publications/office-du-tourisme-du-boulonnais-pas-de-calais": {
   "title": "Office du tourisme du Boulonnais (Pas-de-Calais)",
   "first_seen": "2026-12-01",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/HFR2026-054.pdf",
-  "file": "2026-12-01_ccomptes_office-du-tourisme-du-boulonnais-pas-de-calais.txt",
+  "file": null,
   "chars": 150080
  },
  "/fr/publications/commune-de-mtsamboro-mayotte-2": {
   "title": "Commune de M'Tsamboro (Mayotte)",
   "first_seen": "2026-12-01",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/REA2026023.pdf",
-  "file": "2026-12-01_ccomptes_commune-de-m-tsamboro-mayotte.txt",
+  "file": null,
   "chars": 61238
  },
  "/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": {
@@ -754,5 +754,38 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ARA202659.pdf",
   "file": "2026-12-10_ccomptes_communaute-d-agglomeration-de-moulins-allier.txt",
   "chars": 181251
+ },
+ "/fr/publications/commune-de-chalmoux-saone-et-loire-2": {
+  "title": "Commune de Chalmoux (Saône-et-Loire)",
+  "first_seen": "2026-12-12",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-40.pdf",
+  "file": "2026-12-12_ccomptes_commune-de-chalmoux-saone-et-loire.txt",
+  "chars": 139493
+ },
+ "/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1": {
+  "title": "Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) « Les jardins d’Iroise de Mansle » (Charente)",
+  "first_seen": "2026-12-12",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261211-S2026-1355-arret-EHPAD-Les-jardins-d-Iroise-a-Mansle.pdf",
+  "file": "2026-12-12_ccomptes_etablissement-d-hebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-d.txt",
+  "chars": 97687
+ },
+ "/fr/publications/syndicat-des-energies-et-de-lamenagement-numerique-de-la-haute-savoie-syane-haute": {
+  "title": "Syndicat des énergies et de l’aménagement numérique de la Haute-Savoie (Syane) (Haute-Savoie)",
+  "first_seen": "2026-12-12",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ARA202653.pdf",
+  "file": "2026-12-12_ccomptes_syndicat-des-energies-et-de-l-amenagement-numerique-de-la-haute-savoie-syane-hau.txt",
+  "chars": 238095
+ },
+ "/fr/publications/departement-du-loiret-1": {
+  "title": "Département du Loiret",
+  "first_seen": "2026-12-12",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/CVLR%202026-027%20-%20CD45_ROD2_2026.pdf",
+  "file": "2026-12-12_ccomptes_departement-du-loiret.txt",
+  "chars": 214530
+ },
+ "/fr/publications/commune-de-canala-2e-avis-budgetaire-budget-annexe-de-leau-vote-en-desequilibre": {
+  "title": "Commune de Canala (2e avis budgétaire - budget annexe de l'eau, vote en déséquilibre) (Nouvelle-Calédonie)",
+  "first_seen": "2026-12-12",
+  "pdf": null
  }
 }

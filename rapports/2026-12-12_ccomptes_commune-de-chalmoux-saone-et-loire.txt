@@ -1,0 +1,2551 @@
+TITRE: Commune de Chalmoux (Saône-et-Loire)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-chalmoux-saone-et-loire-2
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-40.pdf
+
+                                                                                          .Click or tap here to enter
+text.
+
+
+
+
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                       COMMUNE DE CHALMOUX
+
+                                   (Département de Saône-et-Loire)
+                                                                               Exercices 2021 et suivants
+
+
+
+
+                                   28-30, rue Pasteur - CS 71199 - 21011 DIJON Cedex
+        bourgognefranchecomte@crtc.ccomptes.fr - Site Internet : http:/www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                        TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 5
+RECOMMANDATIONS ................................................................................................ 8
+     RAPPELS DU DROIT .............................................................................................. 9
+INTRODUCTION ......................................................................................................... 10
+     1 UN FONCTIONNEMENT INSTITUTIONNEL ET ADMINISTRATIF A
+       AMELIORER......................................................................................................... 13
+        1.1 Un fonctionnement lisible des instances .......................................................... 13
+        1.2 Un exercice des compétences respectives du conseil et du maire à
+            clarifier ............................................................................................................. 14
+        1.3 Des ajustements nécessaires en termes de transparence de la gestion et
+            suivi administratif ............................................................................................. 15
+            1.3.1 Une tenue perfectible du registre officiel des actes administratifs : ....... 15
+            1.3.2 Une prise en compte perfectible des situations de conflit d’intérêts ....... 16
+        1.4 Une gestion des ressources humaines appelant à des régularisations .............. 17
+            1.4.1 Une structure démographique vieillissante dont la gestion est
+                  perfectible ................................................................................................ 17
+                1.4.1.1 Des effectifs marqués par un vieillissement des agents titulaires ........................... 17
+                1.4.1.2 Une fonction de secrétaire de mairie à redéfinir ..................................................... 19
+                1.4.1.3 Une gestion des ressources humaines perfectible ................................................... 21
+             1.4.2 Des irrégularités en matière de régime indemnitaire et de temps de
+                   travail ....................................................................................................... 23
+                1.4.2.1 Un CIA versé en l’absence d’entretiens professionnels à compter de 2020 ........... 23
+                1.4.2.2 Une délibération à prendre pour la mise en place de la journée de solidarité
+                        pour l’autonomie des personnes âgées et handicapées ........................................... 24
+     2 UNE SITUATION FINANCIERE SATISFAISANTE MAIS UNE
+       FIABILITE DES COMPTES A RENFORCER .................................................... 25
+        2.1 Une qualité de la gestion budgétaire et comptable gagnant à être
+            améliorée .......................................................................................................... 25
+            2.1.1 Une qualité de l’information financière à compléter .............................. 25
+            2.1.2 Une fiabilité des comptes perfectible ...................................................... 26
+                2.1.2.1 Une absence de comptabilité engagement qui nuit à la fiabilité des restes à
+                        réaliser et au pilotage budgétaire ............................................................................ 26
+                2.1.2.2 Un suivi incomplet du patrimoine .......................................................................... 26
+        2.2 Une capacité d’autofinancement soutenant la politique d’investissement
+            de la commune.................................................................................................. 27
+            2.2.1 Un repli mesuré de l’autofinancement .................................................... 28
+                2.2.1.1 Des produits de gestion, caractérisés par un poids significatif des ressources
+                        d’exploitation, en hausse ........................................................................................ 28
+
+
+
+
+                                                                         3
+                                                                                                                                                         26-068
+                                                                                                               COMMUNE DE CHALMOUX
+
+
+
+                2.2.1.2 Une capacité d’autofinancement préservée malgré des charges de gestion
+                        plus dynamique que les produits ............................................................................ 29
+                2.2.1.3 Un léger repli de la capacité d’autofinancement restant à un niveau très
+                        satisfaisant .............................................................................................................. 30
+             2.2.2 Une politique d’investissement majoritairement autofinancée ............... 31
+                2.2.2.1 Un recours limité à l’emprunt................................................................................. 32
+                2.2.2.2 Un niveau de fonds de roulement et de trésorerie confortable suite au
+                        recours à un emprunt .............................................................................................. 33
+     3 DIVERSES ACTIONS ENGAGEES EN FAVEUR DE L’ATTRACTIVITE
+       DU TERRITOIRE .................................................................................................. 34
+        3.1 Le maintien d’activités commerciales .............................................................. 34
+            3.1.1 Des interventions communales motivées par l’intérêt public local ......... 34
+            3.1.2 Le soutien à l’implantation d’un restaurant dont l’activité peine à
+                  trouver l’équilibre .................................................................................... 35
+            3.1.3 Une information sur les interventions en faveur du maintien d’une
+                  épicerie à améliorer ................................................................................. 36
+        3.2 Les autres dispositifs en faveur de l’attractivité territoriale ............................. 36
+            3.2.1 Les actions en faveur de l’installation sur le territoire communal
+                  encadrées ................................................................................................. 36
+            3.2.2 Une sécurisation des soutiens au tissu associatif à poursuivre................ 37
+     4 DES PROJETS D’ENERGIE RENOUVELABLES A L’INITIATIVE
+       D’ACTEURS PRIVES, PORTEURS DE REVENUS POUR LA
+       COMMUNE ........................................................................................................... 38
+        4.1 Un cadre combinant des règles intercommunales et l’application locale
+            de règles nationales .......................................................................................... 38
+            4.1.1 Une déclinaison fine des ambitions du PCAET en matière d’ENR ........ 39
+            4.1.2 Une démarche intercommunale de partage de la fiscalité liée aux
+                  ENR rejetée par la commune .................................................................. 40
+            4.1.3 Des règles d’urbanisme encadrant l’implantation des installations
+                  d’ENR...................................................................................................... 41
+        4.2 Deux projets photovoltaïques initiés par des acteurs privés............................. 42
+            4.2.1 L’exploitation d’un parc photovoltaïque globalement favorable ............ 42
+                4.2.1.1 Un parc photovoltaïque source de revenus confortables ........................................ 42
+                4.2.1.2 Un cadre contractuel porteur de contraintes et de risques pour la commune ......... 45
+             4.2.2 Un projet d’agrivoltaïsme en cours qui cristallise les oppositions .......... 45
+ANNEXES ...................................................................................................................... 49
+        Annexe n° 1. Liste des sigles ................................................................................. 50
+        Annexe n° 2. La stratégie régionale en matière d’énergie renouvelable ................ 51
+        Annexe n° 3. Extension des réseaux d’assainissement .......................................... 52
+
+
+
+
+                                                                             4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                       SYNTHÈSE
+
+               Une gouvernance des instances globalement conforme, mais qui requiert, sur
+               certains aspects, une plus grande vigilance
+
+       La commune de Chalmoux délivre une information de qualité aux citoyens via
+notamment un site internet régulièrement mis à jour intégrant la liste des délibérations, des
+procès-verbaux détaillés des conseils municipaux, et par un bulletin municipal qui présente des
+informations claires sur les budgets et leur exécution. Les règles de fonctionnement des
+instances sont globalement intégrées.
+       Pour autant, la commune gagnerait à renforcer la transparence de la gouvernance en
+assurant une traçabilité des réunions et des échanges des nombreuses commissions mises en
+place. Elle doit par ailleurs clarifier l’exercice des compétences respectives du conseil
+municipal et du maire en veillant au respect des délégations consenties et en assurant une plus
+grande lisibilité, tout en précisant leur nature, aux décisions prises par le maire par notamment
+un compte-rendu à chaque conseil municipal et la tenue à jour du registre des actes
+administratifs.
+        En matière de prévention des conflits d’intérêt, la prise en compte des situations
+sensibles reste perfectible. En raison de la taille de la commune, les élus peuvent être exposés
+régulièrement à un croisement entre leurs intérêts personnels et ceux de la commune. La charte
+de l’élu local exige que le mandat soit exercé exclusivement dans l’intérêt général.
+Toute interférence entre intérêts publics et privés constitue un conflit d’intérêts au sens de la
+loi. Les élus doivent alors s’abstenir de siéger ou de délibérer, afin de garantir l’impartialité des
+décisions. Si la commune veille généralement au déport des élus concernés, quelques
+manquements avérés ont été constatés, qui doivent amener la commune à une plus grande
+vigilance.
+
+
+               Une gestion des ressources humaines à mieux structurer et à régulariser
+
+         La commune de Chalmoux est confrontée à un absentéisme important des agents
+titulaires à partir de 2022, lié notamment à leur vieillissement, ce qui l’amène à recourir de
+manière croissante à des personnels non titulaires. La centralisation du regroupement
+pédagogique à Chalmoux et l’augmentation des plages horaires du périscolaire en 2021 avaient
+déjà été l’occasion de mobiliser des agents contractuels à temps partiel.
+        L’absence de la secrétaire générale de mairie a conduit la commune à confier la gestion
+des ressources humaines au centre de gestion de Saône-et-Loire, sans qu’une convention
+régissant cette prestation n’ait pu être produite. Avec le recrutement à mi-temps d’une
+remplaçante positionnée sur des missions d’accueil et de gestion des affaires courantes non
+financières, l’organisation des services et le pilotage du personnel reposent désormais
+sur les élus. Or, ces modalités de gestion ne sont pas sans poser de difficultés et ne sont pas en
+adéquation avec les dispositions introduites par la loi du 30 décembre 2023.
+       L’analyse de la gestion des ressources humaines aboutit au constat de mesures à prendre
+pour régulariser d’une part, des éléments de rémunération : adéquation de l’attribution de la
+
+
+
+
+                                                 5
+                                                                                              26-068
+                                                                      COMMUNE DE CHALMOUX
+
+
+
+nouvelle bonification indiciaire (NBI) avec les missions effectivement exercées, en conformité
+avec les textes et le complément indemnitaire annuel (CIA) versé en l’absence d’entretien
+d’évaluation, et d’autre part, le temps de travail en raison de l’absence de délibération relative
+aux modalités de réalisation la journée de solidarité.
+
+
+               Un programme d’investissements rendu possible grâce à la situation
+               financière favorable de la commune, mais une fiabilité des comptes à
+               consolider
+
+        Bien que n’élaborant pas la présentation synthétique des informations financières
+essentielles prévue par l’article L. 1612-35 du code général des collectivités territoriales, la
+commune assure une information complète et détaillée de sa situation financière et budgétaire
+auprès des citoyens, qui doit être améliorée par le renseignement complet et correct des annexes
+aux documents budgétaires.
+         La tenue des comptes doit être consolidée pour une plus grande fiabilité. D’une part, la
+mise en place d’une comptabilité d’engagement est obligatoire pour l’ensemble des communes
+et est indispensable au pilotage par la collectivité de son budget et elle facilitera par ailleurs la
+comptabilisation des restes à réaliser. D’autre part, l’amélioration du suivi du patrimoine,
+résidant dans l’élaboration de l’inventaire du budget annexe assainissement et dans le
+rapprochement entre l’inventaire comptable du budget principal et l’état de l’actif, participera
+au renforcement de la qualité de l’information en donnant une image fidèle du patrimoine
+communal.
+        Sur la période 2021-2025, la situation financière de la commune se caractérise par une
+progression des produits de gestion moindre que l’augmentation des charges, se traduisant par
+un léger repli de la capacité d’autofinancement, laquelle reste néanmoins à un niveau
+satisfaisant, deux fois supérieur à celui des communes de la même strate. La commune a ainsi
+disposé d’un financement propre significatif qui, complété par d’importantes subventions, lui a
+permis de conduire deux opérations majeures d’investissement, la réhabilitation de la salle des
+fêtes et la construction d’une chaufferie bois.
+
+
+               Des mécanismes de soutien en faveur de l’attractivité du territoire variés,
+               appelant plus de transparence
+
+        La situation financière permet à la commune de mener une politique de soutien en faveur
+de l’attractivité de son territoire qui prend plusieurs formes.
+        Les interventions de Chalmoux en matière de développement économique visent à
+maintenir une épicerie de proximité et à construire des locaux pour un restaurant. Ces actions
+sont motivées par un intérêt public local résidant dans l’absence d’offre sur le territoire et par
+la définition d’un intérêt communautaire en matière de politique locale du commerce qui
+accorde une compétence large aux communes. Le maintien du restaurant, qui peine à trouver
+un modèle économique soutenable, est à questionner au regard des difficultés financières
+récurrentes des gestionnaires qui se sont succédés. Les différents soutiens dont bénéficie
+l’épicerie, portée par une association locale, gagneraient à être chiffrés et à faire l’objet d’une
+
+
+
+
+                                                 6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+communication explicite pour améliorer l’information sur les engagements de la collectivité, la
+fréquentation et les services rendus par cet équipement.
+       Les autres leviers mobilisés par la collectivité concernent le secteur de l’habitat, avec le
+versement d’une prime d’installation pour la construction d’une maison individuelle et le
+développement d’une offre locative, avec un parc communal de sept logements. Le tissu
+associatif local est dense et est une clé pour le dynamisme communal. Il bénéficie de soutiens
+financiers et matériels de la part de la commune, qui nécessitent une sécurisation juridique via
+la formalisation systématique de conventions et un chiffrage permettant d’être porté à la
+connaissance du conseil municipal.
+
+
+               Une intervention en faveur du développement des énergies renouvelables, à
+               l’initiative d’acteurs privés, qui nécessite un renforcement de la maitrise
+               juridique et technique de la commune dans ce domaine
+
+        La planification locale en matière d’énergie renouvelable, définie par le plan climat air
+énergie de la communauté de communes Entre Arroux Loire et Somme, est porteur d’une
+stratégie ambitieuse avec une trajectoire énergétique chiffrée et un plan d’actions
+opérationnelles. Cette stratégie territoriale s’inscrit pleinement dans les orientations et objectifs
+régionaux et nationaux.
+        La commune de Chalmoux accueille depuis 2013 une centrale photovoltaïque au sol
+d’une puissance de 10 MWc, installée sur un terrain communal mis à disposition.
+Cette installation génère des revenus significatifs pour la collectivité, qui représentaient près de
+11,4 % des produits de gestion en 2025.
+        Cependant, alors que l’intercommunalité avait engagé en 2019 une démarche de partage
+des recettes fiscales liées à l’exploitation du parc, la commune a donné une suite défavorable à
+la proposition, en s’appuyant sur des informations erronées. La commune, qui ne bénéficie en
+conséquence d’aucun reversement de fiscalité au titre de son parc photovoltaïque, devrait se
+rapprocher de la communauté de communes entre Arroux, Loire et Somme pour requestionner
+la possibilité d’un partage de ces recettes fiscales. Par ailleurs, l’exploitation du parc
+photovoltaïque n’est pas exempte de risques pour la commune qui en maitrise insuffisamment
+les conditions contractuelles (conditions de remise en état du site, responsabilité en cas de
+pollution, etc.)
+        Un second projet d’installation agrivoltaïque d’une puissance 20 MWc, porté par des
+acteurs privés, suscite de vives oppositions locales. Malgré des modifications techniques visant
+à réduire l’emprise foncière et à améliorer les retombées agricoles, le projet a reçu un avis
+défavorable du conseil municipal de Chalmoux, à partir d’une information incomplète, et du
+commissaire enquêteur en raison, entre autres, du non-respect des orientations du schéma de
+cohérence territoriale, de l’impact paysager et de l’incertitude quant au maintien durable de
+l’activité agricole.
+        Face à la complexité des projets de développement d’installation de production
+d’énergie renouvelable, la chambre régionale des comptes invite la commune à renforcer sa
+maîtrise technique et financière dans ce domaine, en s’appuyant davantage sur les partenaires
+tels que l’intercommunalité et le syndicat départemental d’énergie, afin de garantir une prise de
+décision éclairée et transparente.
+
+
+
+
+                                                 7
+                                                                                           26-068
+                                                                    COMMUNE DE CHALMOUX
+
+
+
+                            RECOMMANDATIONS
+
+Recommandation n° 1. : Cesser le versement des NBI sans fondement et, au besoin, prendre
+les arrêtés d’attribution en fonction de la réalité des missions exercées par les agents et de
+l’annexe du décret n° 2006-779 du 3 juillet 2006 portant attribution de la nouvelle bonification
+indiciaire à certains personnels de la fonction publique territoriale.
+
+Recommandation n° 2. : Délibérer, avant le 31 décembre 2026, sur les modalités de mise en
+œuvre de la journée de solidarité instituée par l’article 6 de la loi n° 2004-626 du 30 juin 2004.
+
+Recommandation n° 3. : Mettre en place une comptabilité d’engagement des dépenses
+conformément aux dispositions du CGCT.
+
+Recommandation n° 4. : Fiabiliser l’inventaire du patrimoine de la commune en concertation
+avec le comptable public, en réalisant notamment celui relatif au budget annexe assainissement.
+
+
+
+
+                                                8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                           RAPPELS DU DROIT
+       Rappel du droit n° 1 : Fonder le versement du complément indemnitaire annuel sur
+des entretiens professionnels formalisés par un compte-rendu.
+       Rappel du droit n° 2 : Assurer la complétude et l’exactitude des informations
+portées dans les annexes aux documents budgétaires conformément à l’instruction comptable
+en vigueur.
+
+
+
+
+                                           9
+                                                                                          26-068
+                                                                    COMMUNE DE CHALMOUX
+
+
+
+                                 INTRODUCTION
+
+               Procédure
+
+        Le contrôle de la commune de Chalmoux pour la période 2019-2026 a été inscrit au
+programme de la chambre régionale des comptes de Bourgogne-Franche-Comté par l’arrêté du
+par l’arrêté n° 2026-02 du 13 novembre 2025 relatif au programme des contrôles de la chambre
+pour 2026 et portant organisation et attribution des travaux.
+        L’ordonnatrice en fonction, élue en mars 2026, Mme Isabelle Gonin, a été informée de
+l’engagement de la procédure de contrôle, en application des dispositions des articles
+L. 211-3 et R. 243-1 du code des juridictions financières (CJF), par lettre du président de la
+chambre en date du 17 avril 2026, notifiée le 18 avril 2026. Le précédent ordonnateur,
+élu à l’issue des élections municipales de 2020, M. Christian Renaud, a été informé de
+l’engagement de la procédure de contrôle, en application des dispositions susmentionnées, par
+lettre du président de la chambre en date du 22 avril 2026, notifiée le 28 avril 2026.
+     L’entretien d’ouverture s’est déroulé le 22 avril 2026 par visioconférence avec
+Mme Gonin.
+        Un premier questionnaire a été adressé le 24 avril 2026. Un entretien d’instruction sur
+place a eu lieu le 27 mai 2026 avec le maire en fonction.
+        Des échanges ont eu lieu avec l’ancien maire par communication téléphonique les
+22 avril et 17 juin 2026.
+       La commune a veillé à répondre au mieux aux sollicitations de la chambre durant la
+phase d’instruction. Néanmoins, des carences sont apparues en termes de classement et
+d’archivage des données. Une procédure gagnerait à être définie entre les équipes
+administratives et les élus sur ce point.
+       Les entretiens de clôture se sont déroulés le 15 juillet 2026 avec l’ordonnatrice en
+fonction, en visioconférence et par téléphone le 16 juillet 2026 avec l’ancien ordonnateur.
+      Ont été attraits à la contradiction : la maire en fonction, les deux précédents
+ordonnateurs de la commune, le président de la communauté de communes entre Arroux Loire
+et Somme et le président du centre de gestion de Saône-et-Loire.
+        Les réponses ont été transmises à la chambre le 11 septembre 2026 pour la commune,
+le 7 septembre 2026 pour le centre de gestion 71 et le 29 septembre 2026 pour la communauté
+de communes Entre Arroux Loire et Somme.
+
+
+               Présentation de la commune de Chalmoux
+
+       Chalmoux est une commune de 652 habitants, catégorisée comme rurale à habitat
+dispersé, avec une densité de 16,6 hab./km2. Située dans le département de Saône et Loire,
+hors unité urbaine, elle fait partie de l'aire d'attraction de Bourbon-Lancy, distante de 7,7 km.
+Cette aire regroupe 12 communes, elle est catégorisée dans les aires de moins de
+50 000 habitants. Le territoire communal est principalement composé de terres agricoles
+
+
+
+
+                                               10
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        (près de 90 %) et a abrité une ancienne concession minière dite de Chizeuil (pyrites de fer et de
+        cuivre), exploitée par la société Saint-Gobain jusque dans les années 1960.
+
+
+                                    Carte n° 1 : Situation géographique de la commune
+
+
+
+
+Source : Wikipédia.
+
+
+               La population est stable mais vieillissante avec une part des plus de 60 ans nettement
+        supérieure à l’échelon national, 27 % en 2022, et un tissu économique modeste.
+
+
+                                   Schéma n° 1 : Profil socio-économique de la commune
+
+
+
+
+                      Source : CRC d’après les données de l’Insee.
+
+
+               La commune fait partie de la communauté de communes Entre Arroux Loire et Somme
+        (CCEALS). Outre les compétences obligatoires légales, l’intercommunalité a en charge les
+        actions de lutte contre la précarité énergétique, l’assainissement non collectif, l’action sociale
+
+
+
+
+                                                               11
+                                                                                                26-068
+                                                                        COMMUNE DE CHALMOUX
+
+
+
+d’intérêt communautaire, le contrat de ville, l’animation du conseil intercommunal de sécurité
+et de prévention de la délinquance, le tourisme, la gestion des équipements sportifs, de
+l’enseignement préélémentaire et élémentaire, les actions culturelles, la voirie, la politique du
+logement, l’organisation de la mobilité et l’urbanisme. Chalmoux est également membre du
+Syndicat intercommunal du Charollais, chargé de gérer la fourrière et le refuge pour animaux,
+et du Syndicat intercommunal des eaux des bords de Loire, positionné sur l’alimentation en eau
+potable de ses membres. Elle a aussi adhéré au Syndicat départemental d’énergie de Saône-et-
+Loire, auquel elle a délégué la gestion, en sus des réseaux électriques, des réseaux de gaz, de
+télécom et l’éclairage public. Enfin, son territoire est intégré dans le Pays Charolais-Brionnais,
+pôle d’équilibre territorial et rural. Ainsi, la commune conserve des compétences réduites,
+comme que l’état civil, l’assainissement collectif, la gestion de la restauration scolaire et du
+périscolaire hors congés. Elle fait par ailleurs preuve d’interventionnisme en faveur de
+l’attractivité de son territoire à travers plusieurs canaux.
+         Pour l’exercice de ses compétences, la commune s’appuie, fin 2025, sur une équipe
+restreinte de 13 agents, soit 5,95 équivalents temps plein, composée quasi-exclusivement de
+titulaires, 5,67 ETP, dont un agent relevant de la catégorie B et les autres de la catégorie C.
+Le personnel est positionné sur trois services : le secrétariat de la mairie, les écoles et les
+services techniques.
+
+
+                Présentation de l’enquête sur les soutiens publics apportés aux
+                énergies renouvelables (EnR)
+
+        Le contexte actuel des énergies renouvelables (EnR) en France est marqué par une
+progression indéniable mais insuffisante pour atteindre les objectifs fixés. La part des EnR dans
+la consommation finale brute d’énergie est passée de 12,9 % en 2010 à 22,2 % en 2023, mais
+reste en deçà des cibles nationales et européennes. La Programmation Pluriannuelle de
+l’Énergie (PPE) 3 vise une part de 33 à 35 % d’ici 2030, mais cette progression reste incertaine
+en raison des rythmes de déploiement nécessaires.
+       Les collectivités territoriales jouent un rôle clé dans la planification et le développement
+des EnR. La loi du 10 mars 2023 relative à l’accélération de la production d’énergies
+renouvelables (APER) a instauré une approche ascendante, reposant sur la cartographie par les
+communes de Zones d’accélération des énergies renouvelables (ZAER). Ces zones visent à
+sécuriser et accélérer le déploiement des projets, tout en renforçant leur acceptabilité locale.
+        Le territoire de la commune de Chalmoux accueille un parc photovoltaïque au sol situé
+sur un terrain municipal mis à disposition, pour lequel elle perçoit en continu des recettes
+locatives et bénéficie de recettes fiscales au titre du foncier. Par ailleurs, un projet d’une centrale
+photovoltaïque sur des terres agricoles est en cours.
+        L’instruction a porté sur quatre axes, au titre du contrôle des comptes et de la gestion,
+d’une part, et de l’enquête nationale et régionale sur les soutiens aux énergies renouvelables,
+d’autre part.
+       Le rapport présente ainsi la gouvernance (chapitre 1), la transparence des informations
+budgétaires et la situation financière (chapitre 2), les interventions au titre de l’attractivité de la
+commune (chapitre 3) et enfin les enjeux locaux liés aux ENR (chapitre 4).
+
+
+
+
+                                                  12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1 UN FONCTIONNEMENT INSTITUTIONNEL ET
+  ADMINISTRATIF A AMELIORER
+
+        En matière de gouvernance, la chambre souligne les bonnes pratiques de la commune
+en matière d’informations de citoyens. Néanmoins, l’instruction a montré des axes
+d’amélioration (cf. infra) ainsi que des difficultés en matière de conservation et d’archivage des
+pièces sur la durée des mandats successifs (à titre d’exemple, bail du terrain accueillant le parc
+photovoltaïque en exploitation, plans à jour du réseau d’assainissement, convention signée de
+mise à disposition du terrain et de ses équipements avec le club de foot, convention signée avec
+le centre de gestion pour la paie).
+        En ce début de mandat, l’attention de la commune est attirée sur ce point.
+
+
+
+1.1 Un fonctionnement lisible des instances
+
+        Le conseil municipal de la commune de Chalmoux est composé de 15 conseillers dont
+13 issus de la liste majoritaire au 1er tour des élections de mars 2026. La maire, désignée lors
+de la séance du 20 mars 2026, est assistée dans ses fonctions par quatre adjoints, soit 30 % de
+l’effectif global du conseil municipal1, positionnés sur les finances et affaires générales, les
+bâtiments, les affaires scolaires et le centre communal d’actions sociales (CCAS), et la voirie.
+Lors de cette séance d’installation, la lecture de la charte de l’élu local, prévue à l’article
+L. 2121-7 du code général des collectivités territoriales (CGCT) a été faite.
+       Les taux des indemnités des adjoints votés en 2020 et 2026 par le conseil municipal sont
+conformes au plafond fixé par l’article L. 2123-24 du CGCT. La maire en fonctions bénéficie
+également d’une indemnité à hauteur de 44,3 %, exemptée de vote car au taux maximal2. Sur
+le précédent mandat, le conseil municipal avait voté un taux non maximal pour le maire de
+35 %.
+         Entre 2021 et 2025, le cadencement des réunions du conseil municipal et les délais de
+convocation sont conformes aux obligations réglementaires3. La commune rend compte
+régulièrement de ses réunions par l’intermédiaire de la publication des procès-verbaux sur son
+site internet et dans son bulletin municipal annuel. Le contenu des procès-verbaux est en grande
+partie conforme aux attendus posés par l’article L. 2121-15 du CGCT, à l’exception des
+informations relatives à l’identité des votants et le sens des votes des scrutins publics.4
+Dès lors, la chambre invite la commune à veiller à se conformer aux attendus du code.
+
+
+
+
+        1
+           Article L. 2122-2-1 du CGCT.
+        2
+           L’article L. 2123-23 du CGCT impose une délibération uniquement dans l’hypothèse-où, sur demande
+du maire, l’indemnité de fonction est inférieure au barème réglementaire.
+         3
+           L’article L. 2121-7 du CGCT impose une réunion du conseil municipal au moins une fois par trimestre
+et L. 2541-2.
+         4
+           Cette disposition a été introduite par l’ordonnance n°2021-1310 du 7 octobre 2021.
+
+
+
+
+                                                     13
+                                                                                                              26-068
+                                                                                  COMMUNE DE CHALMOUX
+
+
+
+        Comme l’autorise l’article L. 2131-1 du CGCT5, la commune ne publie pas sur son site
+internet les délibérations et les décisions du maire, dans la mesure où le conseil municipal s’est
+prononcé le 7 juillet 2022 en faveur du mode de publicité par voie d’affichage.
+        En complément des commissions expressément prévues par la réglementation, appels
+d’offre et CCAS, le conseil a institué de nombreuses commissions6, couvrant d’une part son
+champs de compétences : finances, bâtiments, relation avec les association et liaison
+jeunes, etc. et d’autre part, ayant trait au fonctionnement de la commune : communication, suivi
+des agents. Passées de 10 à 14, ces instances ont des missions centrales, jouant ainsi un rôle clé,
+en discutant et préparant les décisions du conseil municipal, et en étant un point d’appui du
+maire et de ses adjoints dans la gestion quotidienne de la commune. La commune a indiqué que
+les réunions des commissions sont organisées sans aucun formalisme, absence de convocations
+et de procès-verbaux. Néanmoins, la chambre relève la présence de quelques informations, pour
+certaines commissions seulement, dans le bulletin municipal édité une fois par an.
+Dans un souci de transparence et de suivi, la chambre invite la commune à assurer la traçabilité
+des réunions et des affaires discutées au sein des différentes commissions en dressant des
+procès-verbaux
+
+
+
+1.2 Un exercice des compétences respectives du conseil et du maire
+    à clarifier
+
+         Le conseil municipal a consenti des délégations au maire dans des domaines prévus par
+l’article L. 2122-22 du CGCT. La chambre relève que le libellé des délégations votées le
+30 mars 2026 est plus précis - indication de la nature des opérations autorisées pour chaque
+domaine - que celui décidé le 10 juillet 2020. Néanmoins, l’absence de fixation de plafonds
+pour certaines matières constitue une irrégularité. Ce dernier point a fait l’objet de remarques
+de la part du contrôle de légalité par la préfecture et a conduit la collectivité à adopter une
+nouvelle délibération le 22 avril 2026 qui fixe une limite à la délégation en matière d’emprunts
+et d’actions en justice.
+        Les comptes-rendus des conseils municipaux entre 2021 et 2025 ne font pas état de
+décisions prises par le maire dans le cadre de cette délégation. La commune n’a été pas été en
+mesure de produire un registre des décisions sur la précédente mandature, ni pu confirmer ou
+infirmer l’absence de décision prise. De plus, à plusieurs reprises, le conseil municipal a
+délibéré dans des domaines délégués au maire tels que la contractualisation de l’assurance
+statutaire, le recours à un emprunt pour le financement des travaux de la salle des fêtes et la
+construction de la chaufferie bois ou le choix d’une entreprise pour des travaux de couverture7.
+Dans le cas où le conseil est amené à se prononcer sur des champs relevant de la compétence
+
+
+         5
+           Cet article laisse, par dérogation, aux communes de moins de 3 500 habitants le choix entre l’affichage,
+la publication papier ou la publication électronique des actes règlementaires et des actes ni réglementaires, ni
+individuels. Ces communes devaient délibérer avant le 1 er juillet 2022 afin de choisir expressément le mode de
+publicité.
+         6
+           Le conseil municipal a institué, en 2026, finances, voirie, bâtiments, affaires scolaires, fleurissement et
+cimetière, liaison jeunes et relations avec les associations, bulletin municipal/site internet/formation numérique,
+suivi des agents techniques, projets et commerces, CCAS.
+         7
+           Conseil municipal d’octobre et janvier 2025.
+
+
+
+
+                                                         14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+déléguée à la maire, ce dernier méconnait la portée des délégations de pouvoirs. En effet,
+lorsque le conseil délègue une partie de ses pouvoirs au maire, il se dessaisit de ses compétences
+dans les matières concernées et ne peut les reprendre, même au cas par cas, sauf à retirer la
+délégation donnée8.
+        Les procès-verbaux sur la période contrôlée font état, de manière variable, de décisions
+prises par le maire, sans jamais préciser si elles relèvent d’un domaine délégué par le conseil
+municipal.
+        La chambre invite la commune à régulariser au plus vite la situation juridique
+et à faire preuve de plus de rigueur dans le respect des champs de compétence respectifs
+du conseil municipal et des délégations de la maire. Elle l’invite également à clarifier les
+informations portées à la connaissance du conseil municipal, en distinguant les décisions prises
+par délégation du conseil municipal, devant dès lors faire l’objet d’un rendu-compte, de celles
+relevant des compétences propres du maire qui, si elles ne sont pas soumises à une obligation
+de rendu compte, doivent néanmoins faire l’objet d’un enregistrement spécifique.
+
+
+
+1.3 Des ajustements nécessaires en termes de transparence de la gestion et
+    suivi administratif
+
+
+1.3.1 Une tenue perfectible du registre officiel des actes administratifs :
+
+        En vertu des articles R. 2121-9, R. 2122-7, R. 2122-7-1 du CGCT, la commune est tenue
+de consigner dans un registre, qui peut être unique, d’une part, l’ensemble des délibérations du
+conseil municipal et des actes du maire, ou de ses adjoints, pris par délégation, ou
+subdélégation, et, d’autre part, des arrêtés du maire ainsi que de ses actes de publication et
+certification.
+        Dans le cadre de l’instruction, la chambre a constaté la présence d’un registre des
+délibérations. En revanche, les décisions et arrêtés du maire, notamment en matière de
+ressources humaines, ne sont pas numérotés. La commune a indiqué qu’un registre des actes
+pris par le maire était tenu mais que l’intégralité des décisions et arrêtés n’y était pas enregistrée.
+        Par ailleurs, comme évoqué ci-dessus, si en début de période les procès-verbaux des
+conseils municipaux font état de manière explicite des décisions prises par le maire, cet aspect
+est par la suite examiné en fin de réunion du conseil dans les points divers, mais pas du tout
+abordé au cours de l’année 2025 et 2026.
+        La maire a accordé une délégation de signature à ses quatre adjoints en matière
+d’urbanisme, instruction et délivrance des autorisations et tous les documents et courriers
+afférents, et en matière de finances, signature des titres, mandats, bordereaux et courriers qui y
+sont relatifs. Il n’existe pas de compte-rendu formalisé ou informel des différentes délégations
+des adjoints au maire. Les agents de la collectivité ne disposent pas de délégation de signature.
+
+
+
+
+        8
+            CE, 2 mars 2011, Commune de Bretignolles-sur-Mer.
+
+
+
+
+                                                    15
+                                                                                                            26-068
+                                                                                 COMMUNE DE CHALMOUX
+
+
+
+       La chambre invite dès lors la commune à assurer une continuité dans les pratiques en
+formalisant l’ensemble des décisions et actes administratifs dans le registre prévu à cet effet.
+Elle rappelle également l’obligation de rendu compte des décisions du maire lors de chaque
+conseil municipal.
+
+
+1.3.2 Une prise en compte perfectible des situations de conflit d’intérêts
+
+        En raison notamment de la taille de la commune, le conseil municipal est régulièrement
+amené à se prononcer sur des sujets ou affaires intéressant un ou plusieurs de ses membres.
+Ainsi, un adjoint au maire et des conseillers municipaux sur la mandature 2020-2026 étaient
+soit présidents d’associations chalmouxoise, soit membres d’un bureau. Par ailleurs,
+la maire actuelle, 1ère adjointe sur le précédent mandat est l’épouse du nouveau président,
+élu en 2025, de l’association en charge de la gestion de l’épicerie. Enfin, l’ancien maire avait
+un lien de parenté avec la présidente de l’association des parents d’élèves du RPI Chalmoux-
+Monts.
+        La charte de l’élu local, codifiée à l’article L. 1111-13 du CGCT9 depuis la loi
+n°2025-1249 du 22 décembre 2025 portant création d’un statut de l’élu local, précise que
+« dans l’exercice de son mandat, l’élu local poursuit le seul intérêt général, à l’exclusion de
+tout intérêt qui lui soit personnel, directement ou indirectement, ou de tout autre intérêt
+particulier ».
+        Toute situation d'interférence entre un intérêt public et des intérêts privés de nature à
+influencer ou à paraître influencer l'exercice indépendant, impartial et objectif d'une fonction
+constitue, au sens de la loi du 11 octobre 2013 relative à la transparence de la vie publique, un
+conflit d’intérêts. Afin de prévenir toute situation de conflit d’intérêts, les élus doivent,
+notamment lorsqu’ils estiment se trouver dans une telle situation, s’abstenir de « siéger ou le
+cas échéant de délibérer ».
+        Selon les procès-verbaux des séances, si la commune a régulièrement veillé à organiser
+le déport des élus intéressés, elle ne l’a pas fait de manière systématique.
+Ainsi, le 27 octobre 2023, le maire a participé aux débats et au vote de travaux d’extension du
+réseau d’assainissement à trois terrains appartenant à sa fille (cf. annexe 2). Le 18 juillet 2025,
+la maire actuelle, alors 1ère adjointe, a pris part aux discussions et au vote du renouvellement de
+la convention de mise à disposition gratuite d’un local ainsi que de la gratuité des fluides à
+l’association Contente et Vous, dont le président est depuis le 26 mai 2025, son époux.
+        Dans la mesure où une telle situation crée, d’une part, un sentiment de partialité
+préjudiciable à la fonction remplie par la personne, et d’autre part, fragilise juridiquement les
+décisions – aux termes de l’article L. 2131-11 du CGCT, les délibérations auxquelles a pris part
+un membre intéressé sont illégales –, la prévention est essentielle. La chambre invite donc la
+commune à une plus grande rigueur dans la gestion des situations de conflit d’intérêts et à
+définir une procédure afin de sécuriser ses délibérations et la situation des élus.
+      En ce qui concerne les questions liées à l’assainissement abordées lors du conseil
+municipal de 2023, la chambre souligne également que la commune ne s’est pas dotée d’un
+
+
+         Les dispositions de la charte de la charte de l’élu local étaient auparavant codifiées à l’article L. 1111-
+         9
+
+1-1 du CGCT.
+
+
+
+
+                                                        16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+cadre juridique fixant les conditions d’extension et de raccordement du réseau
+d’assainissement. Ce règlement est un document obligatoire qui définit, en fonction des
+conditions locales, les missions assurées par la commune ainsi que les obligations respectives
+de l’exploitant, des abonnés, des usagers et des propriétaires. En complément de la mise à jour
+de l’inventaire du budget annexe assainissement (cf. § 2.1.2), la chambre invite également la
+commune à se doter d’un règlement assainissement garantissant l’égalité de traitement entre
+tous les usagers.
+
+
+
+1.4 Une gestion des ressources humaines appelant à des régularisations
+
+        À compter de 2022, la commune a externalisé la gestion des paies auprès du centre
+départemental de gestion de la fonction publique de Saône-et-Loire (CDG71). Cette évolution
+est une réponse à une absence prolongée d’un agent de la commune.
+        Sollicitée, la commune n’a pas été en mesure de communiquer la convention mise à jour
+actant de la prestation de gestion des paies par le CDG71. Dans le cadre de la contradiction, le
+CDG71a transmis le devis signé en 2022 par la commune pour le recours à cette prestation.
+
+
+1.4.1 Une structure démographique vieillissante dont la gestion est perfectible
+
+
+       1.4.1.1 Des effectifs marqués par un vieillissement des agents titulaires
+
+       Sur la période sous revue, les équivalents temps pleins, tout comme les effectifs, ont
+connu une augmentation de 14 % pour les ETPT et 44,4 % pour les effectifs.
+
+
+                   Graphique n° 1 : Évolution des ETPT et effectifs (2021-2025)
+
+                14,00
+
+                12,00
+
+                10,00
+
+                 8,00
+
+                 6,00
+
+                 4,00
+
+                 2,00
+
+                 0,00
+                            2021           2022         2023      2024            2025
+
+                                    ETPT           Effectif     Linéaire (ETPT)
+
+               Source : CRC BFC, à partir des données paie
+
+
+
+
+                                                  17
+                                                                                               26-068
+                                                                          COMMUNE DE CHALMOUX
+
+
+
+           Tableau n° 1 : Répartition des effectifs titulaires et non titulaires (2021-2025)
+
+                                      2021       2022        2023       2024       2025
+               Titulaires
+               B                             1          1           1          1          1
+               C                             5          5           6          6          6
+               Total titulaires              6          6           7          7          7
+               Non titulaires                3          6           6          5          6
+               Total                         9         12       13         12         13
+
+               Source : CRC BFC à partir des données paie.
+
+
+        La commune compte ainsi du personnel administratif, des personnes en charge de
+l’animation et ATSEM, ainsi que des agents relevant de la filière technique. La commune a
+connu deux absences longues entre 2022 et 2025, l’amenant à procéder au remplacement de ces
+agents (filière administrative et technique). L’écart entre les ETPT et les effectifs met en
+évidence un recours important au travail à temps partiel parmi les effectifs de la commune qu’il
+s’agisse des agents titulaires ou des agents non titulaires.
+       La centralisation du regroupement pédagogique à Chalmoux et l’augmentation des
+plages horaires du périscolaire en 2021 ont également été l’occasion de mobiliser des agents
+contractuels à temps partiel.
+        L’absentéisme a évolué sur la période sous revue, avec une nette dégradation en 2022
+et une amélioration en 2023 puis 2024.
+
+
+    Tableau n° 2 : Évolution de l’absentéisme global des titulaires et non titulaires (2021-2023)
+
+                                          Titulaires           Non titulaires
+                    2021                          3,88 %                 3,01 %
+                    2022                         19,22 %                 2,47 %
+                    2023                          6,35 %                 0,00 %
+                    2024                          1,14 %                 0,00 %
+
+                   Source : RSU 2021, 2022, 2023 et 2024
+
+
+        Les données RSU ne distinguent pas le taux d’absentéisme « compressible » (congés de
+maladie ordinaires et accidents du travail), le taux d’absentéisme médical
+(toute absence pour motif médical) et le taux d’absentéisme global (toute absence y compris
+maternité, paternité et autre). Néanmoins, selon les informations recueillies dans le cadre de
+l’instruction, les données transmises permettent d’identifier l’absentéisme comme un
+absentéisme compressible lié à des congés de maladie ordinaire.
+
+
+
+
+                                                  18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Selon les données recueillies par l’observatoire de la performance sociale 2025 pour la
+fonction publique territoire (collectivités de moins de 30 agents)10, le taux d’absentéisme de la
+commune de Chalmoux est supérieur au taux d’absentéisme en maladie ordinaire pour les
+collectivités de moins de 30 agents11 pour ce qui concerne les agents titulaires pour les années
+2022 et 2023. Des situations individuelles ont dégradé l’absentéisme sur ces deux années.
+       Les données mettent en évidence une nette différence entre les agents titulaires et les
+agents non titulaires, explicables par un vieillissement des premiers sur la période sous revue.
+
+
+      Graphique n° 2 : Évolution de l’âge moyen des titulaires et des non titulaires (2021-2025)
+
+                         70
+                         60
+                         50
+                         40
+                         30
+                         20
+                         10
+                         -
+                                   2021         2022              2023       2024       2025
+
+                                                  Moyenne des titulaires
+                                                  Non titulaire
+                                                  Linéaire (Moyenne des titulaires)
+
+                       Source : CRC BFC à partir des données paie
+
+
+        Au regard de ce constat, la chambre invite la commune à se rapprocher du
+CDG71 afin d’anticiper le renouvellement de ses effectifs, de fiabiliser les recrutements et de
+garantir la continuité du fonctionnement de la commune.
+
+
+        1.4.1.2 Une fonction de secrétaire de mairie à redéfinir
+
+        Alors que la commune compte depuis 2022 un effectif supérieur à 10 agents, elle n’a
+pas défini d’organigramme hiérarchique, le management des ressources humaines étant
+directement assuré par l’exécutif en fonction. Or, l’article L.2122-19-1 du CGCT prévoit que,
+pour les communes de moins de 3 500 habitants, le maire nomme un agent aux fonctions de
+secrétaire général de mairie, sauf s’il nomme un agent pour occuper les fonctions de directeur
+
+
+
+        10
+             Étude conduite par le Département Collectivités Locales de Diot-Siaci à partir des absences d’agents
+titulaires CNRACL déclarées dans le cadre des contrats d’assurance statutaire entre 2021 et 2024. Etude réalisée
+en partenariat avec le cabinet de conseil Caracal Stratégies, partenaire de Diot-Siaci dans l’accompagnement des
+CDG dans le management des risques statutaires des collectivités. Les enquêtes « secrétaire de mairie » ont
+déployées par huit CDG FPT auprès des secrétaires généraux de mairie de leurs départements, pour un taux de
+participation de plus de 50 %.
+          11
+             Taux d’absentéisme en maladie ordinaire pour les collectivités de moins de 30 agents : 4,50 % (2021),
+4,60 % (2022) et 4,20 % (2023)
+
+
+
+
+                                                       19
+                                                                                                    26-068
+                                                                           COMMUNE DE CHALMOUX
+
+
+
+général des services. L’article 1 de la loi n° 2023-1380 du 30 décembre 2023 visant à revaloriser
+le métier de secrétaire de mairie prévoit l’entrée en vigueur de cet article au 1er janvier 2028.
+
+
+               Les missions d’un secrétaire général de mairie ou secrétaire de mairie
+Un secrétaire général de mairie (communes de moins de 3 500 habitants) :
+- met en œuvre, sous les directives des élues et élus, les politiques déclinées par l'équipe municipale ;
+- organise les services de la commune ;
+- élabore le budget ;
+- gère les ressources humaines et le patrimoine communal ;
+- sécurise les actes administratifs et juridiques de la collectivité.
+Source : Fiche métier du CNFPT
+
+
+
+        Sur la période sous revue, la commune a reconnu les fonctions de « secrétaire de mairie
+d’une commune de moins de 2 000 habitants » successivement à deux agents,
+par l’attribution d’une nouvelle bonification indiciaire (NBI) de 30 points. Le premier agent,
+relevant de la catégorie B, assurait effectivement les missions d’organisation, d’encadrement
+des services et d’élaboration du budget jusqu’à son arrêt de travail à l’été 2022 (arrêt toujours
+en cours).
+       Depuis juin 2023, un agent de catégorie C, recruté à temps partiel en 2021, assure les
+fonctions de secrétaire de mairie et bénéficie d’une NBI de 30 points à ce titre. La fiche de poste
+élaborée dans le cadre de l’instruction précise que « l’agent a pour mission d’accompagner et
+mettre en œuvre les décisions municipales. Elle assure l’organisation et
+la coordination des services municipaux en faisant le lien entre les différents acteurs (élus ;
+agents, habitants ,…) ». Elle assure :
+  - l’assistance et le conseil aux élus ;
+  - la préparation et le suivi du travail des élus ;
+  - l’accueil physique et téléphonique ;
+  - l’élaboration des documents administratifs ;
+  - pour le personnel : l’élaboration des contrats de travail, la réalisation des déclarations et le
+    suivi du temps de travail des agents ;
+  - le suivi des dossiers liés à l’état civil, au cimetière et à l’urbanisme, ainsi que les affaires
+    scolaires ;
+  - le bon fonctionnement des élections.
+        Bien que le niveau de responsabilité entre les deux agents occupant successivement les
+fonctions diffère, l’exercice des fonctions conduit au versement de la même NBI.
+Par ailleurs, l’ordonnateur en fonction reconnait assurer directement les missions relatives aux
+questions budgétaires et financières, le planning de la gestion des équipements et les relations
+avec les interlocuteurs de la commune, dont la CRC. Cette évolution des missions intervenue
+au cours du mandat 2020-2026 ne permet pas un exercice plein et entier des fonctions et des
+responsabilités de secrétaire de mairie ouvrant droit au versement de la NBI. Par ailleurs, le
+
+
+
+
+                                                      20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+recrutement à mi-temps d’une remplaçante positionnée sur des missions d’accueil et de gestion
+des affaires courantes non financières, conduit à ce que l’organisation des services et le pilotage
+du personnel reposent désormais sur les élus, ce qui n’est pas en adéquation avec les
+dispositions introduites par la loi du 30 décembre 2023 et peut s’avérer contraire au bon
+fonctionnement et à la continuité des services.
+        La chambre invite la commune à définir son besoin en termes de fonctions, de temps de
+travail et d’expertise en matière de secrétariat général de mairie, conformément à la
+règlementation, et au plus tard avant le 31 décembre 2027 comme prévu par la loi. Par la suite,
+il appartient à la commune de veiller à la régularité de la NBI correspondante aux fonctions
+ainsi définies et exercées.
+
+
+           1.4.1.3 Une gestion des ressources humaines perfectible
+
+
+1.4.1.3.1 En matière de mise en œuvre de la nouvelle bonification indiciaire
+
+       La commune a attribué des points de NBI sur la base de différents motifs à six agents.
+Pour trois d’entre eux, les motifs ne suffisent pas à fonder le versement. Ainsi, les agents
+techniques perçoivent une NBI de 10 points en référence au « point 2 de l’annexe du décret
+n° 2006-779 ». Or, le point 2 de l’annexe susmentionnée renvoie à l’ensemble des bonifications
+possibles pour les « fonctions impliquant une technicité particulière ». Pour ces dernières, selon
+les missions exercées (responsable d’équipe mobile en fonction dans au moins un établissement
+public local d’enseignement, distribution itinérante d’ouvrages culturels, etc.) la NBI est
+comprise entre 10 et 25 points. En l’espèce, aucune des missions listées par le décret ne
+correspond aux fonctions exercées par les agents techniques concernés.
+
+
+                                   Tableau n° 3 : Attribution de la NBI
+
+                                          Nb de
+                Date
+  Agent                      Date effet   points     Motif
+                arrêté
+                                          d’indice
+  Bouillot      05/11/2007   01/07/2006       10     Point 2 annexe décret n°2006-779
+                                                     Secrétaire de mairie de communes de moins de 2 000
+  Diot          08/08/2022   02/03/2022       30
+                                                     habitants
+
+  Durant        02/01/2024   01/01/2024       10     Point 2 annexe décret n°2006-779
+
+  Rosetti       05/11/2007   03/07/2006       10     Point 2 annexe décret n°2006-779
+
+  Simonet       05/06/2023   05/06/2023       30     Point 4-36 annexe décret n°2006-779
+
+  Traini        01/05/2019       NC           10     Point 41 annexe décret n°2006-779
+
+ Source : CRC BFC à partir des données paie
+
+
+        La chambre recommande à la commune de cesser les versements infondés et, si
+nécessaire, de prendre des arrêtés reposant sur des fondements réguliers en vue du versement
+de la nouvelle bonification indiciaire.
+
+
+
+
+                                                     21
+                                                                                         26-068
+                                                                  COMMUNE DE CHALMOUX
+
+
+
+ Recommandation n° 1. : Cesser le versement des NBI sans fondement et, au besoin,
+ prendre les arrêtés d’attribution en fonction de la réalité des missions exercées par les
+ agents et de l’annexe du décret n° 2006-779 du 3 juillet 2006 portant attribution de la
+ nouvelle bonification indiciaire à certains personnels de la fonction publique territoriale.
+
+
+1.4.1.3.2 En matière de régime indemnitaire
+
+       La commune de Chalmoux a mis en œuvre le régime indemnitaire fondé sur les
+fonctions, l’engagement et l’expérience professionnelle (RIFSEEP) par délibération adoptée le
+20 mai 2016. Ce régime a été modifié en septembre 2020 et en février 2024. Le RIFSEEP
+comprend une indemnité de fonctions, de sujétions et d'expertise (IFSE) et un complément
+indemnitaire annuel (CIA) tenant compte de l'engagement professionnel.
+           Jusqu’en 2024, quatre groupes de fonction sont identifiés pour la détermination de
+l’IFSE :
+  - Rédacteur territoriaux – groupe 1, direction, responsable d’un ou plusieurs services,
+    secrétariat général de mairie : 2 000 € (plafond annuel) ;
+  - Adjoint administratif – groupe 2, agent d’exécution, agent d’accueil : 1 000 € (plafond
+    annuel) ;
+  - Adjoint technique – groupe 2, agent d’exécution, agent d’entretien : 2 500 € (plafond
+    annuel) ;
+  - ATSEM – groupe 1, ATSEM ayant des responsabilités particulières ou complexes :
+    1 000 € (plafond annuel).
+       À compter de 2024, les quatre groupes de fonction évoluent comme suit :
+  - Rédacteur territoriaux – groupe 1, direction, responsable d’un ou plusieurs services,
+    secrétariat général de mairie : 2 000 € (plafond annuel) ;
+  - Adjoint administratif – groupe 1, secrétariat de mairie, chef d’équipe, gestionnaire
+    comptable, marchés publics, assistant de direction : 1 200 € ;
+  - Adjoint technique – groupe 2, agent d’exécution, agent d’entretien : 2 500 € (plafond
+    annuel) ;
+  - ATSEM – groupe 1, ATSEM ayant des responsabilités particulières ou complexes :
+    1 000 € (plafond annuel).
+        L’écart constaté entre les groupes 2 (en 2020), puis les groupes 1 et 2 (à compter de
+2024) pour les adjoints administratifs et les adjoints techniques n’est pas expliqué par la
+commune autrement que par des situations individuelles. La chambre précise que la mise en
+place du RIFSEEP s’appuie sur une identification puis une cotation des postes. Nonobstant
+cette remarque et celle relative au complément indemnitaire annuel (CIA, cf. infra), le régime
+indemnitaire en vigueur est conforme à la règlementation pour ce qui concerne la part IFSE.
+
+
+1.4.1.3.3 En matière de temps de travail
+
+        Le règlement relatif à l’aménagement et à la réduction du temps de travail a été adopté
+le 14 décembre 2001 pour une mise en œuvre à compter du 1er janvier 2002. Le règlement vise
+
+
+
+
+                                               22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+nommément les agents alors en fonction, et non leur seule fonction. Dans un souci de continuité
+et de lisibilité pour les agents titulaires et non titulaires, la chambre invite à adopter un
+règlement fondé sur les fonctions et les postes, sans référence nominative aux agents les
+occupants12.
+
+
+1.4.2 Des irrégularités en matière de régime indemnitaire et de temps de travail
+
+
+        1.4.2.1 Un CIA versé en l’absence d’entretiens professionnels à compter de 2020
+
+        Les entretiens professionnels sont réalisés par l’ordonnateur en fonction.
+Sur la période 2020 à 2025, seuls deux agents ont été évalués, à leur demande, au titre de l’année
+2025. Pour autant, un complément indemnitaire a été versé aux agents titulaires sur la période
+sous revue, en prorata du temps de présence dans la collectivité.
+
+
+                             Tableau n° 4 : Versement du CIA, 2021 à 2025
+
+                                         2021         2022          2023          2024           2025
+     Nombre d'agents                         5            5             4             6             6
+     Montant                          1 000 €        870 €         800 €        1 117 €       1 200 €
+
+     Source : CRC à partir des arrêtés individuels
+
+
+       Les montants versés correspondent au plafond défini dans les délibérations du
+25 septembre 2020 et du 29 février 2024.
+        Or, comme l’a rappelé le tribunal administratif de Nîmes le 21 février 2023,
+« le complément indemnitaire annuel tenant compte de l'engagement et de la manière de servir
+de l'agent doit faire l'objet d'un examen annuel et être établi au vu du compte rendu de
+l'entretien professionnel conduit par le supérieur hiérarchique qui, sauf circonstances
+particulières, se tient tous les ans. Pour fixer cette part, il doit nécessairement être tenu compte
+du dernier entretien professionnel ».
+        Sur cette base, les montants versés, soit près de 4 987 € doivent être regardés comme
+irrégulièrement versés.
+      La chambre rappelle en conséquence à la commune la nécessité de fonder le versement
+du CIA sur la tenue d’entretiens professionnels formalisés par un compte-rendu.
+
+
+ Rappel du droit n° 1       : Fonder le versement du complément indemnitaire annuel sur
+ des entretiens professionnels formalisés par un compte-rendu.
+
+
+
+        12
+           Ce document pourra également utilement intégrer les éléments relatifs aux autorisations spéciales
+d’absence (décret n°2026-604 du 6 juillet 2026).
+
+
+
+
+                                                     23
+                                                                                            26-068
+                                                                     COMMUNE DE CHALMOUX
+
+
+
+       1.4.2.2 Une délibération à prendre pour la mise en place de la journée de solidarité
+               pour l’autonomie des personnes âgées et handicapées
+
+       L’article 6 de la loi n°2004-626 du 30 juin 2004 a institué une journée de solidarité pour
+l’autonomie des personnes âgées et handicapées, dite « Journée solidarité ». L’article L.621-11
+du code général de la fonction publique précise les conditions de mise en œuvre pour les agents
+publics :
+  - soit le travail d’un jour férié précédemment chômé, autre que le 1er mai ;
+  - soit le travail d’un jour de réduction du temps de travail tel que prévu par les règles en
+    vigueur ;
+  - soit toute autre modalité permettant le travail de sept heures non travaillées, à l’exception
+    des jours de congés annuels.
+        La commune n’a pas pris de délibération précisant les conditions de mise en œuvre de
+la cette journée, restée chômée pour les agents au travers de l’octroi d’un « jour du maire »,
+sans fondement légal. Il résulte de ce choix, le non-respect de la durée annuelle du travail fixée
+à 1 607 heures, les agents travaillant 1 600 heures.
+         La chambre rappelle l’obligation du respect de la durée annuelle du travail définie par
+l’article L.611-2 du code général de la fonction publique, sauf dérogations définies par les textes
+et recommande à la commune de prendre une délibération avant le Lundi de Pentecôte 2027.
+
+
+ Recommandation n° 2. : Délibérer, avant le 31 décembre 2026, sur les modalités de
+ mise en œuvre de la journée de solidarité instituée par l’article 6 de la loi n° 2004-626 du
+ 30 juin 2004.
+
+
+
+
+                                                24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2 UNE SITUATION FINANCIERE SATISFAISANTE MAIS UNE
+  FIABILITE DES COMPTES A RENFORCER
+
+
+2.1 Une qualité de la gestion budgétaire et comptable gagnant à être
+    améliorée
+
+
+2.1.1 Une qualité de l’information financière à compléter
+
+       Afin de renforcer l’information des citoyens et de faciliter la compréhension des
+documents budgétaires, l’article L. 1612-35 du CGCT prévoit, pour les communes de -
+3 500 habitants, « la production d’une présentation brève et synthétique retraçant les
+informations financières essentielles jointes au budget et au compte financier unique » qui doit
+être publiée sur le site internet de la collectivité.
+        Si la commune n’élabore pas de document spécifique, les habitants disposent d’une
+information sur la situation budgétaire et financière de la collectivité via les comptes-rendus,
+complets, détaillés et régulièrement mis en ligne, des conseils municipaux, et par un explicatif
+très clair publié dans le bulletin municipal annuel. Afin d’améliorer l’accès à l’information, la
+commune pourrait envisager de publier un document dédié, reprenant les éléments du bulletin
+municipal, après l’adoption d’une part du budget, et d’autre part, du compte financier unique.
+        La chambre relève par ailleurs plusieurs incomplétudes au sujet du renseignement des
+annexes aux documents budgétaires13. A titre d’exemple, les annexes relatives à l’état du
+personnel et aux emprunts n’ont pas été produites pour le CFU 2025. La ligne de trésorerie
+contractée en avril 2024 n’est pas inscrite dans l’annexe dédiée dans le BP 2026 alors que
+l’emprunt à court terme est inscrit deux fois dans l’annexe prévue. Par ailleurs, les fondements
+des contrats des personnels non titulaires sont erronés depuis 2024 et 2025 car non actualisés
+avec la mise place du code général de la fonction publique. Enfin, la liste des concours attribués
+à des tiers en nature ou en subvention n’a jamais été complétée.
+        La chambre rappelle que les états annexes font partie intégrante du budget et que ce
+dernier ne peut être considéré comme voté en leur absence. L’absence d’une annexe constitue
+un manque d’information de l’assemblée délibérante et est de nature à annuler le budget. La
+chambre recommande dès lors à la commune de s’assurer de la complétude et de l’exactitude
+des informations portées dans les annexes aux documents budgétaires.
+
+
+ Rappel du droit n° 2     : Assurer la complétude et l’exactitude des informations
+ portées dans les annexes aux documents budgétaires conformément à l’instruction
+ comptable en vigueur.
+
+
+
+
+       13
+            L’article L. 1612-35 du CGCT liste les documents devant être jointes au budget et CFU.
+
+
+
+
+                                                      25
+                                                                                             26-068
+                                                                      COMMUNE DE CHALMOUX
+
+
+
+2.1.2 Une fiabilité des comptes perfectible
+
+        La fiabilité des comptes a été examinée au regard des dispositions législatives et
+réglementaires du CGCT, des prescriptions des instructions budgétaires et comptables
+(M14-M57) et du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et
+comptable publique qui met en exergue les principes de régularité, de sincérité et d’image
+fidèle. Différents aspects ont été instruits mais ne sont développés ci-dessous que les points
+soulevant des observations.
+
+
+       2.1.2.1 Une absence de comptabilité engagement qui nuit à la fiabilité des restes à
+               réaliser et au pilotage budgétaire
+
+        Rendue obligatoire par l’article L. 1612-38 du CGCT, la comptabilité d’engagement
+permet de recenser tous les engagements pris sans attendre leur paiement effectif. Sa mise en
+œuvre nécessite une organisation permettant de rapprocher au plus près l’engagement juridique
+de l’engagement comptable préalable ou concomitant. Elle facilite par ailleurs certaines
+opérations de fin d’exercice, telles que la détermination des restes à réaliser. Elle permet surtout
+à la commune de s’assurer de disposer des crédits nécessaires tout au long de l’année. Elle
+constitue donc un outil important pour le pilotage budgétaire de la commune.
+        La commune ne tient pas de comptabilité d’engagement. La chambre lui rappelle ses
+obligations et lui recommande, en liaison avec le conseiller aux décideurs locaux de la DDFIP,
+de mettre en place une telle comptabilité.
+
+
+ Recommandation n° 3. : Mettre en place une comptabilité d’engagement des dépenses
+ conformément aux dispositions du CGCT.
+
+        L’absence de comptabilité d’engagement se traduit nomment par un manque de lisibilité
+dans l’identification des restes à réaliser (RAR).
+        L’article R. 2311-11 du CGCT précise que les RAR de la section d’investissement,
+arrêtés à la clôture de l’exercice, correspondent aux dépenses engagées non mandatées et aux
+recettes certaines n'ayant pas donné lieu à l'émission d'un titre de recettes.
+En section de fonctionnement, ils correspondent aux dépenses engagées à la clôture de
+l'exercice et n'ayant pas donné lieu à service fait et aux recettes certaines. L'état des RAR doit
+être établi au 31 décembre de chaque exercice.
+        L’analyse des RAR enregistrés par la commune aboutit au constat d’une amélioration
+dans la fiabilité des dépenses et recettes inscrites à ce titre. Cependant, en 2025, des dépenses
+inscrites ne constituent pas des engagements pouvant faire l’objet d’une inscription en RAR et
+auraient pu être mandatées en début d’année 2026 pendant la période complémentaire.
+
+
+       2.1.2.2 Un suivi incomplet du patrimoine
+
+        La responsabilité du suivi des immobilisations incombe conjointement à l’ordonnateur,
+qui tient un inventaire des biens et de leur identification, en fonction de leur entrée et sortie du
+
+
+
+                                                26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+patrimoine, et au comptable public, responsable de leur enregistrement et de leur suivi à l’actif
+du bilan. Le registre tenu par l’ordonnateur justifie la réalité physique des biens et leur valeur
+comptable.
+        Ces deux documents doivent correspondre afin de renforcer la fiabilité de l’information
+sur le patrimoine de la collectivité, ainsi que sur sa valorisation. Ils sont susceptibles de diverger
+si l’échange d’informations entre l’ordonnateur et le comptable n’est pas satisfaisant.
+      En l’espèce, l’inventaire des immobilisations du budget principal au 31/12/2025 s’écarte
+de manière importante de l’état de l’actif tenu par le comptable public. La différence de près de
+1,8 M€ en valeur nette représente près de 20 % du montant total de l’actif.
+
+
+       Tableau n° 5 : Ecarts constatés entre l’état de l’actif et l’inventaire au 31 décembre 2025
+
+                    Valeur brute (en euros)                                         Valeur nette (en euros)
+  Etat de l'actif         Inventaire           Différence         Etat de l'actif         Inventaire           Différence
+
+  9 139 452,54          7 126 582,87          2 012 869,67        8 888 300,54           7121857,87           1 766 442,67
+
+Source : CRC à partir de l’inventaire et de l’état de l’actif transmis par la commune.
+
+
+        Les différences entre les deux états tiennent entre autres à des écritures
+d’amortissements non enregistrées, pour un montant de 246 427 €, dans l’inventaire physique
+et à l’absence de tenue d’inventaire pour le budget annexe assainissement, dont la valeur nette
+de l’actif s’élève à 120 090 € fin 2025.
+
+
+ Recommandation n° 4. : Fiabiliser l’inventaire du patrimoine de la commune en
+ concertation avec le comptable public, en réalisant notamment celui relatif au budget
+ annexe assainissement.
+
+
+
+2.2 Une capacité d’autofinancement soutenant la politique
+    d’investissement de la commune
+
+       Le budget principal de la commune de Chalmoux représente l’essentiel des recettes de
+fonctionnement de la commune, 97,2 % des produits de gestion en 2025. En conséquence, la
+présente analyse financière porte exclusivement sur le budget principal de la commune.
+
+
+
+
+                                                             27
+                                                                                                          26-068
+                                                                                 COMMUNE DE CHALMOUX
+
+
+
+             Tableau n° 6 : Dépenses et recettes de fonctionnement par budget en 2025
+
+                                                      Dépenses de                   Recettes de
+          En €
+                                                    fonctionnement                fonctionnement
+          Budget principal                                     499 623                        710 620
+          Budget annexe assainissement                            6 211                          14 563
+          Budget annexe "Commerces"                               3 610                           6 100
+          Budget annexe « Lotissement »                                  0                           0
+          Total                                                509 444                        731 283
+         Source : CRC d’après les comptes de gestion.
+
+
+
+2.2.1 Un repli mesuré de l’autofinancement
+
+        Les finances de la commune se caractérisent par une progression des charges de gestion,
+sur la période contrôlée, plus rapide que celle des produits de gestion, impactant à la baisse la
+capacité d’autofinancement.
+
+
+   Graphique n° 3 : Evolution des produits et charges de gestion et de la CAF brute (2021-2025)
+
+         800 000                                    700 288           694 200           710 620
+                      635 596         670 474
+         700 000
+         600 000                                                                       499 623
+                                      435 232       433 887           461 358
+         500 000      430 283
+
+         400 000
+         300 000
+         200 000
+                      201 262         233 418      264 039            231 531          210 475
+         100 000
+              -
+                       2021            2022          2023              2024            2025
+
+                       Produits de gestion       Charges de gestion             CAF brute
+
+
+         Source : Anafi à partir des comptes de la commune.
+
+
+
+       2.2.1.1 Des produits de gestion, caractérisés par un poids significatif des
+               ressources d’exploitation, en hausse
+
+      Les produits de gestion ont progressé de 11,8 % entre 2021 et 2025. Ils s’établissent à
+710 620 € pour ce dernier exercice.
+
+
+
+
+                                                    28
+  RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                          Tableau n° 7 : Evolution des produits de gestion 2021-2025
+
+                  En €                      2021            2022         2023         2024         2025        Evol. %
+ Produits de gestion                        635 596         670 474       700 288     694 200       710 620      11,8 %
+    dont ressources fiscales propres        281 812         292 614       313 134     322 898       317 139      12,5 %
+    dont ressources d'exploitation          156 286         172 019       169 353     169 067       153 620       -1,7 %
+    dont ressources institutionnelles         91 771        101 539       113 926     103 776       118 442      29,1 %
+    dont fiscalité reversée                 105 727         104 303       103 875      98 459        94 358     -10,8 %
+    dont travaux en régie                                                                            27 060
+
+ Source : Anafi à partir des comptes de gestion.
+
+
+         L’évolution des produits de gestion résulte en grande partie de l’augmentation des
+  ressources institutionnelles, sous l’effet de la hausse de la dotation de solidarité rurale.
+          À taux d’imposition constant sur la période contrôlée, la hausse des recettes de fiscalité
+  directe résulte d’un effet base. La baisse de la fiscalité reversée est principalement le fait de
+  l’évolution du FPIC dont le montant net décroit de près de 94 % pour atteindre 528 € en 2025
+  contre 8 514 € en 2021. La part du fonds départemental des DMTO perçu par la commune a
+  également diminué de près de 17 % entre 2021 et 2025.
+         La commune se caractérise par une part significative, 2nde source de revenus avec une
+  part de 24,4 % des produits de gestion en 2025, des ressources d’exploitation. Celles-ci
+  proviennent d’abord de la redevance perçue au titre de la mise à disposition du foncier sur lequel
+  est implanté un parc photovoltaïque, 79 459 € en 2024, puis d’une seconde redevance liée à la
+  mise à disposition d’une carrière, propriété de la commune, assise sur le tonnage de pierres
+  prélevées dont le montant s’est élevé à 13 021€. Le dernier tiers des recettes est issu de la
+  location des logements et salles communales.
+
+
+           2.2.1.2 Une capacité d’autofinancement préservée malgré des charges de gestion
+                   plus dynamique que les produits
+
+       Les charges de gestion ont progressé de 16 % sur la période sous revue avec une
+  moyenne de 3,8 % pour s’établir à 499 623 € en 2025.
+
+                       Tableau n° 8 : Évolution des charges de gestion entre 2021 et 2025
+                 En €                          2021          2022        2023       2024        2025      Evol. %
+Charges de gestion                            430 283       435 232      433 887    461 358     499 623   16,1 %
+ dont charges à caractère général             171 004       174 135      158 945    185 618     220 866   29,2 %
+ dont charges de personnel                    195 076       197 404      207 633    209 801     213 864       9,6 %
+ dont subventions de fonctionnement                 7 200        4 045     7 300      1 100       1 100   -84,7 %
+ dont autres charges de gestion                    57 003    59 648       60 010     64 840      63 793   11,9 %
+
+  Source : Anafi à partir des comptes de gestion.
+
+
+
+
+                                                            29
+                                                                                                26-068
+                                                                           COMMUNE DE CHALMOUX
+
+
+
+         L’évolution des charges de gestion provient principalement de la hausse des charges
+ générales, 29,2 % sur la période contrôlée avec une moyenne annuelle de 6,6 %.
+ La hausse est nette à partir de 2024 et, en 2025, celles-ci devenant le premier poste de dépenses
+ de la collectivité, soit 44,2 % des charges de gestion, avec un montant de 220 866 €. La
+ progression des charges à caractère général s’explique principalement par la hausse, de près de
+ 49 % entre 2021 et 2025, des achats de matières et fournitures. On constate par ailleurs la hausse
+ du recours aux services extérieurs en lien avec la mise en place du regroupement pédagogique
+ intercommunal sur la commune, recours à un contrat de fournitures de repas pour la restauration
+ scolaire. Les charges d’entretien et de réparation plus importantes en 2025, notamment en
+ matière de voirie et de bâtiments publics, contribuent à cette progression.
+         Les charges de personnel constituent, avec une part de 42,8 %, le 2nd poste de dépenses
+ de la collectivité. Elles enregistrent une progression cohérente au regard des mesures nationales
+ de revalorisation décidées au cours de la période de contrôle.
+         Enfin, s’agissant des charges de gestion, la commune a deux postes principaux de
+ dépenses, les indemnités des élus, montant de 35 463 € en 2025 en progression de 11 % par
+ rapport à 2021, et, la contribution au service d’incendie et de secours, une progression de 156 %
+ sur la période sous revue pour atteindre 22 522 € en 2025.
+
+
+          2.2.1.3 Un léger repli de la capacité d’autofinancement restant à un niveau très
+                  satisfaisant
+
+        Au global, malgré une progression plus rapide des charges de gestion par rapport à celle
+ des produits, la commune de Chalmoux présente un niveau de capacité d’autofinancement
+ (CAF) brute quasi-stable sur la période, qui atteint 29,6 % des produits de gestion en 2025
+ contre 31,7 % en 2021.
+
+
+               Tableau n° 9 : Evolution de la capacité d’autofinancement entre 2021 et 2025
+
+                 en €                    2021            2022       2023         2024         2025
+ Excédent brut de fonctionnement         205 313         235 242     266 401      232 841      210 996
+ + Résultat financier                     - 4 173         - 3 179     - 2 149      - 1 109       - 484
+ + Solde opérations exceptionnelles          122           1 356       - 213        - 201         - 38
+ = CAF brute                             201 262         233 418     264 039      231 531      210 475
+ en % des produits de gestion           31,7 %       34,8 %         37,7 %      33,4 %        29,6 %
+ - Annuité en capital de la dette         28 108          29 102      30 131       25 864       15 874
+ = CAF nette ou disponible               173 155         204 316     233 907      205 667      194 602
+
+Source : comptes de la commune.
+
+
+        La CAF brute, qui représente en moyenne 33,4 % des produits de gestion sur la période
+ sous revue, conserve en 2025 un niveau très satisfaisant, deux fois supérieur à celui des
+ communes de la même strate.
+
+
+
+
+                                                    30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La baisse de la charge de l’annuité d’emprunt sur la période contrôlée, 15 874 € en 2025,
+soit une diminution de près de 44 % par rapport à 2021, permet à la commune de disposer d’un
+financement propre significatif pour contribuer à la prise en charge de ses investissements.
+
+
+2.2.2 Une politique d’investissement majoritairement autofinancée
+
+        Avec une CAF nette qui atteint près de 299 €/hab. en 2025, soit trois fois plus importante
+que celle des communes de la même strate, les ressources propres de la commune ont pu
+contribuer pour moitié au financement de son programme d’investissement. Les dépenses
+d’équipement sont importantes sur la période 2021-2025, près de 2,3 M€ cumulés,
+particulièrement à compter de l’exercice 2024, en lien avec deux principales opérations.
+
+
+       Graphique n° 4 : Profil du financement des investissements cumulés entre 2021 et 2025
+
+3 000 000,00
+
+                                     17 396,71
+2 500 000,00                                                              438 000,00
+
+                                                                          162 777,56
+2 000 000,00                                              65 510,00
+                                                                          175 081,35
+                                                                               -
+                                                                          469 005,64
+1 500 000,00
+                                 2 252 674,32                             251 883,65
+1 000 000,00
+
+
+  500 000,00                                                             1 140 724,52
+
+                129 078,39
+          -
+                                    Dépenses                               Recettes
+
+               CAF brute                                  FCTVA
+               Subventions d'investissement reçues        Attributions de compensation
+               Fonds affectés à l'équipement              Produits de cession
+               Fonds de roulement                         Emprunt
+               Remboursement de la dette                  Dépenses d'équipement
+               Subventions d'équipement versées
+
+
+Source : comptes de la commune.
+
+
+        Le premier projet, acté le 26 novembre 2021, concerne la rénovation complète de la
+salle des fêtes, c’est à dire la mise en accessibilité de la salle, une extension de 32 m2, une
+rénovation de la partie cuisine et une amélioration de la performance énergétique conforme aux
+objectifs d’un appel à projet régional en faveur des bâtiments à basse consommation. D’un coût
+total de 785 432 € HT, l’opération, dont les travaux ont été finalisés en janvier 2025, a bénéficié
+de multiples financements externes, à hauteur de 60,7 %.
+
+
+
+
+                                                     31
+                                                                                                         26-068
+                                                                                   COMMUNE DE CHALMOUX
+
+
+
+        La commune a également réalisé la construction d’une chaufferie bois, actée
+le 17 mars 2023, avec l’appui de l’agence technique départementale. L’opération, dont les
+travaux s’élèvent à 462 088,94 €HT a été financée à hauteur de 72,3 % par des subventions.
+Malgré des services restreint et une situation financière confortable, la commune démontre, à
+travers ces deux opérations d’investissement, sa capacité à mobiliser des ressources pour
+obtenir des financements externes.
+
+
+                 Tableau n° 10 : Plan de financement des opérations d’investissement
+
+                                                               Rénovation             Construction
+                        Montant en €
+                                                              salle des fêtes        chaufferie bois
+         Total des dépenses HT                                       785 432,02            462 088,94
+         Total des dépenses TTC dont                                 942 518,40              536 257,4
+         Total des financements extérieurs dont :                    477 136,00              334 308,4
+         CD 71                                                       108 000,00               30 000,0
+         FEDER (Région)                                              162 420,00              124 381,4
+         Etat (DETR)                                                 200 716,00               95 927,0
+         Sydesl (contrat de chaleur territorial Ademe)                                        84 000,0
+         CCEALS                                                         6 000,00
+         FCTVA                                                       176 271,94              87 967,66
+         Subventions/dépenses HT                                 60,7 %                 72,3 %
+
+       Source : données transmises par la commune.
+
+
+       En complément de l’épargne nette, les dépenses d’investissement sur la période
+contrôlée ont été couvertes principalement par des subventions à hauteur de 20,8 % et par le
+fonds de compensation sur la valeur ajoutée, en proportion de 11,2 %. Malgré l’importance des
+financements externes obtenus et du financement interne disponible, la commune a dû mobiliser
+un nouvel emprunt pour des raisons conjoncturelles.
+
+
+       2.2.2.1 Un recours limité à l’emprunt
+
+        De 2021 à 2025, l’encours de dette est passé de 103 887 € à 441 938 €, avec une
+évolution à la baisse jusqu’en 2024 liée au remboursement du prêt contracté pour l’acquisition
+du terrain d’implantation du parc photovoltaïque. En 2025, la commune a mobilisé un emprunt
+à court terme d’un montant de 438 000 € afin d’honorer les factures des deux opérations
+d’équipement dans l’attente de la perception des subventions versées après réception des
+travaux. En parallèle, elle a contractualisé, début 2024, une ligne de trésorerie non mobilisée.
+       En 2025, la commune présentait un endettement plus important que la moyenne des
+communes de la même strate, avec un montant de 682 €/hab. contre 562 €/hab. au niveau
+national. Cependant, son niveau d’endettement reste soutenable, avec une capacité de
+désendettement de 2,1 années, bien en-deçà du seuil de 12 ans, au-delà duquel la loi considère
+
+
+
+
+                                                         32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ce niveau comme étant critique14. De plus, la commune doit rembourser le prêt à court terme
+d’ici la fin de l’exercice 2026.
+
+
+        2.2.2.2 Un niveau de fonds de roulement et de trésorerie confortable suite au
+                recours à un emprunt
+
+        Le fonds de roulement, qui représente l’excédent des ressources permanentes sur les
+emplois permanents, a atteint 1 017 €/hab. par habitant en 2025 alors qu’il était seulement de
+542 € pour la moyenne de la strate. Après avoir progressé significativement jusqu’en 2023, il a
+été fortement mobilisé en 2024 pour le financement du plan d’investissement. Le recours à un
+emprunt à court terme en 2025 a permis le retour à un niveau confortable, 660 788 €,
+soit 482 jours de charges courantes, légèrement supérieur à celui de début de période,
+586 193 €.
+        Au regard de l’importance du fonds de roulement net global, la trésorerie nette demeure
+très largement positive en augmentant annuellement de 3,9 %, pour atteindre 734 572 € au
+31 décembre 2025, couvrant plus de 536 jours de charges de fonctionnement.
+Ce niveau de trésorerie permet à la collectivité d’honorer ses paiements dans le délai de
+13 jours, en-deçà du délai réglementaire de 30 jours.
+
+
+
+
+        14
+          Article 29 de la loi n°2018-32 du 22 janvier 2018 de programmation des finances publiques pour les
+années 2018 à 2022.
+
+
+
+
+                                                    33
+                                                                                            26-068
+                                                                             COMMUNE DE CHALMOUX
+
+
+
+3 DIVERSES ACTIONS ENGAGEES EN FAVEUR DE
+  L’ATTRACTIVITE DU TERRITOIRE
+
+       La commune met en œuvre une politique de soutiens, selon différents vecteurs et dans
+plusieurs domaines, qui contribue à l’attractivité de son territoire et constitue un levier au
+maintien du nombre d’habitants.
+
+
+
+3.1 Le maintien d’activités commerciales
+
+       Les interventions de la commune en faveur de l’attractivité de son territoire passent
+d’abord par le soutien apporté à un commerce de proximité et la construction de locaux dédiés
+à l’implantation d’une offre de restauration.
+
+
+3.1.1 Des interventions communales motivées par l’intérêt public local
+
+      Ces interventions posent une double question, celle de leur articulation avec les
+compétences de l’intercommunalité, et celles de leur régularité.
+         Selon la jurisprudence constante du Conseil d’État15, les personnes publiques peuvent
+intervenir dans le domaine concurrentiel sous réserve de respecter deux limites : la liberté du
+commerce et de l’industrie, ainsi que le droit de la concurrence. Afin de garantir ce respect,
+pour qu’une intervention soit légale, trois conditions cumulatives doivent être réunies : l’action
+doit s’inscrire dans le champ des compétences légales de la collectivité, qui doit par ailleurs
+justifier d’un intérêt public pouvant résulter notamment de la carence de l’initiative privée, et
+les modalités d’intervention ne doivent pas fausser le libre jeu de la concurrence par rapport
+aux opérateurs privés.
+        Au cas d’espèce, l’existence d’un intérêt public local réside dans l’absence de commerce
+sur le territoire de la commune et une offre située à environ 8 km, à Bourbon-Lancy. Il est
+également motivé par la nécessité d’offrir aux habitants un accès à des produits de première
+nécessité et la possibilité pour les personnes travaillant ou intervenant à Chalmoux de disposer
+d’une offre de restauration sur place.
+       L’article L. 2251-3 du CGCT ouvre par ailleurs la possibilité aux communes de confier
+la responsabilité à une association ou toute autre personne de créer ou gérer un service
+nécessaire à la satisfaction des besoins de la population en milieu rural.
+        Sur la compétence de la commune pour intervenir en matière d’activités commerciales,
+la loi NOTRe16 a confié aux communautés de communes une compétence obligatoire en matière
+de politique locale du commerce et de soutien aux activités commerciales en la soumettant à
+une obligation de définition de l’intérêt communautaire. Dans le cadre cette définition, les
+interventions des communes restent ainsi possibles dans certains domaines relevant de la
+
+       15
+            Notamment l’arrêt Ordre des avocats au Barreau de Paris du 31 mai 2006.
+       16
+            Article L. 5214-16 du CGCT.
+
+
+
+
+                                                      34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+politique locale du commerce telles que les animations des centres villes, la sauvegarde des
+commerces dans le bourg, etc. La communauté de communes entre Arroux Loire et Somme a,
+par délibération du 19 décembre 2018, défini comme intérêt communautaire « la mise en place
+d’une plateforme de vente en ligne et l’élaboration d’une stratégie communautaire pour le
+maintien du tissu artisanal et du petit commerce local », laissant largement cette compétence à
+la main des communes.
+        De plus, en vertu de l’article L. 2251-3 du CGCT, les actions en faveur du dernier
+commerce ou service d’une commune échappent à la compétence intercommunale « politique
+locale du commerce » car relevant d’une mission de service public pour la satisfaction d’un
+intérêt général.
+        Au regard de ces différents éléments, les interventions de la commune de Chalmoux à
+travers la mise à disposition de locaux pour deux commerces peuvent être considérées comme
+régulières.
+
+
+3.1.2 Le soutien à l’implantation d’un restaurant dont l’activité peine à trouver
+      l’équilibre
+
+       Les locaux du restaurant sont une construction ad hoc avec une maison mitoyenne
+prévue au départ pour les gérants du commerce. Cette opération, d’un coût total de 470 624 €HT
+en 2016, a été financée intégralement par des financements propres avec un taux de
+subventionnement à hauteur de 49 % et un reste à charge pour la commune d’environ 242 000 €.
+        Depuis sa mise en service, plusieurs gérants se sont succédés sans qu’un équilibre
+économique ne soit trouvé. Sur la période contrôlée, deux occupants n’ont pas honoré des
+loyers : 4 283 € n’ont pas pu être recouvrés et les recettes de location ont été moindres que sur
+le début de la période d’exploitation en raison de périodes de vacances des locaux. A la suite
+de ces expériences infructueuses, la commune a, sur les conseils de la chambre de commerce et
+d’industrie, adapté les conditions de la mise à disposition via un bail précaire d’un an, de
+manière à sécuriser ses finances. Si le dernier gérant, qui a cessé son activité en mai 2026, n’est
+pas non plus arrivé à pérenniser l’activité, il n’est pas redevable d’arriérés de loyer. Au global,
+sur dix années de fonctionnement, le restaurant a été synonyme de 77 655 € de recettes locatives
+pour la commune qui a cependant dû prendre à sa charge 13 099 € de loyers impayés. La
+commune amortit, par ailleurs, une partie des frais engagés en louant le logement attenant au
+restaurant à des particuliers autres que les gérants.
+        La commune estime que si le restaurant trouve sa clientèle la semaine, avec notamment
+la fréquentation des salariés des entreprises locales, il peine à disposer de la clientèle nécessaire
+à son équilibre le week-end. Consciente des difficultés, elle a entamé la recherche d’un nouveau
+gérant, via la publication d’une annonce dans plusieurs supports, en envisageant de réfléchir à
+une éventuelle reconversion du bâtiment le cas échéant. La chambre partage la nécessité de
+questionner la pertinence du maintien du restaurant au regard de la fragilité de l’équilibre de
+l’activité.
+
+
+
+
+                                                 35
+                                                                                           26-068
+                                                                    COMMUNE DE CHALMOUX
+
+
+
+3.1.3 Une information sur les interventions en faveur du maintien d’une épicerie à
+      améliorer
+
+       L’équipe municipale à l’œuvre au cours de la période 2020-2026 avait pour projet de
+mandat la réouverture d’un commerce alimentaire. Après des échanges avec la commune de
+Gilly-sur-Loire qui a mené un projet similaire, la forme associative a été retenue.
+        L’épicerie multiservices a été inaugurée le 24 juillet 2022, après une ouverture le
+ er
+1 juillet 2022. Elle propose des produits courants et traditionnels, ainsi que des produits locaux
+(viande, fromages, œufs, miel, etc…). Elle organise par ailleurs diverses manifestations et
+comprend un espace détente avec des livres à disposition. Au-delà de l’aspect commercial,
+l’association revendique un maintien du lien social dans les petites communes rurales en offrant
+un lieu de rencontres et de convivialité.
+       L’épicerie est portée par l’association « Contente et vous », déclarée en préfecture le
+3 mai 2021, qui se compose d’une vingtaine de bénévoles dont au moins quatre membres du
+conseil municipal de la mandature 2020-2026. Après avoir été contrainte de se séparer de
+l’employé à temps partiel, le fonctionnement de l’épicerie repose uniquement sur ces bénévoles.
+        Elle est implantée dans le local dit la Contente, propriété de la commune. La mise à
+disposition, autorisée par la délibération du 26 novembre 2021 et renouvelée le 18 juillet 2025,
+est faite à titre gracieux. Le soutien de la commune prend également la forme d’une gratuité
+des fluides votée chaque année par le conseil municipal. De plus, différents travaux ont été
+menés dans les locaux prêtés à l’association dont le changement du chauffage pour un coût de
+7 443€.
+       La commune ne chiffre pas les différents soutiens apportés à l’association et n’assure
+pas dès lors une information complète du conseil municipal sur ce point. Dans un souci de
+transparence, la chambre invite la commune à informer de manière formelle le conseil
+municipal, éventuellement à l’occasion du vote du renouvellement de la gratuité des fluides
+consentie à l’association, du montant des aides accordées par la collectivité et à les mettre en
+regard avec l’activité et la fréquentation de la structure.
+
+
+
+3.2 Les autres dispositifs en faveur de l’attractivité territoriale
+
+
+3.2.1 Les actions en faveur de l’installation sur le territoire communal encadrées
+
+        La commune a instauré, par une délibération du 11 juin 2021, un dispositif incitatif
+d’installation de nouveaux habitants, sous forme d’une prime d’un montant de 5 000 € à la
+construction de maison individuelle constituant une résidence principale. Cette intervention
+s’inscrit également dans une démarche sociale avec un règlement du dispositif, adopté le
+24 septembre 2021, qui conditionne l’octroi de la prime à un plafond de ressources calqué sur
+le barème de l’agence nationale pour l’amélioration de l’habitat et réévalué tous les ans. Le
+bénéfice de la prime oblige par ailleurs le propriétaire à ne pas louer ni aliéner l’immeuble
+pendant au moins cinq ans. Depuis sa mise en place, le dispositif a été très peu mobilisé : trois
+demandes, dont deux ayant reçu une suite favorable au regard des critères de revenus.
+
+
+
+
+                                               36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Pour attirer ou maintenir de la population, la commune s’appuie également sur son
+propre parc de logements, composé de six appartements, principalement de type T3, et d’une
+maison individuelle. Si l’attribution des logements ne fait pas l’objet d’un cadre et d’une
+procédure formalisés, les annonces de vacance font l’objet de mesures de publicité via plusieurs
+vecteurs. La commune indique que les critères retenus pour l’attribution des logements sont les
+ressources et la composition des familles.
+
+
+3.2.2 Une sécurisation des soutiens au tissu associatif à poursuivre
+
+        Le tissu associatif dense joue un rôle clé dans le dynamisme de la commune, concourant
+ainsi à son attractivité. Elle contribue à l’activité des huit associations de son territoire selon
+deux principales modalités.
+        La commune verse des subventions pour lesquelles elle a fixé un cadre selon lequel les
+associations de Chalmoux, en faisant la demande et participant activement à la vie locale, se
+voient octroyer un montant de 300 €. Les associations extérieures à Chalmoux ayant un ancrage
+avec la commune, apport d’aide alimentaire, point d’accueil local ou accueil d’un élève,
+bénéficient par ailleurs de 50 € par an. Le club de foot jouit d’un soutien plus important avec,
+en plus d’une subvention, la prise en charge par le budget communal des dépenses de
+l’électricité du terrain de foot mis à disposition et entretenu gratuitement par la collectivité. Si
+cette mise à disposition a bien fait l’objet d’une convention, la mairie ne dispose pas d’un
+exemplaire signé par les deux parties.
+        La commune met également gratuitement à disposition des associations ses locaux,
+salles communales et des fêtes, afin d’organiser leurs manifestation et réunions. Des garages
+sont également loués pour du stockage à un tarif modique. Des conventions sont régulièrement
+établies en toute fin de période de contrôle mais pour une occupation plus ancienne, celle du
+comité des fêtes, ce document juridique n’est pas établi.
+        La chambre invite de nouveau la commune à objectiver, en les chiffrant, les différents
+soutiens apportés aux associations via notamment le renseignement de l’annexe au compte
+financier unique dédiée (cf. §3.1.3 et 2.1.1). Elle l’invite également à régulariser les mises à
+disposition pour lesquelles une convention n’a pas été formalisée et à veiller à ce que toutes
+fassent désormais l’objet d’un document écrit.
+
+
+
+
+                                                37
+                                                                                               26-068
+                                                                      COMMUNE DE CHALMOUX
+
+
+
+4 DES PROJETS D’ENERGIE RENOUVELABLES A
+  L’INITIATIVE D’ACTEURS PRIVES, PORTEURS DE
+  REVENUS POUR LA COMMUNE
+
+
+4.1 Un cadre combinant des règles intercommunales et l’application locale
+    de règles nationales
+
+        Le développement et l’installation des énergies renouvelables au niveau local
+s’inscrivent dans les orientations arrêtées par les intercommunalités à travers la stratégie
+énergétique définie dans les plans climat air énergie territorial.
+      Les interventions des acteurs locaux en matière d’ENR relèvent d’un cadre
+réglementaire dense et hiérarchisé.
+
+
+        Schéma n° 2 : Le cadre réglementaire de la planification de la transition écologique
+
+
+
+
+          Source : Ademe.
+
+
+        Pour les communes, le document directement prescripteur est le PCAET élaboré par
+l’intercommunalité ainsi que les dispositions en matière d’urbanisme.
+
+
+
+
+                                                38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.1.1 Une déclinaison fine des ambitions du PCAET en matière d’ENR
+
+       Le plan climat air énergie territorial de la communauté de communes Entre Arroux Loire
+et Somme a été adopté en septembre 2023 avec l’appui technique et financier du syndicat
+d’énergie de Saône-et-Loire17.
+        En matière d’énergie renouvelable, les orientations de la communauté de communes
+s’inscrivent pleinement dans les lignes stratégiques définies au niveau régional qui ont inscrit
+au titre du premier axe du SRADDET « Accompagner les transitions », la volonté d’accélérer
+le déploiement des ENR en valorisant les ressources locales.
+        Le plan fixe cinq ambitions stratégiques déclinées dans sept orientations thématiques
+avec à chaque niveau l’identification des ENR de manière dédiée, affirmant la volonté de
+l’intercommunalité d’une connexion entre le développement des énergies renouvelables et les
+ressources locales.
+       Chaque ambition s’appuie sur un plan d’actions détaillées, structuré autour d’axes
+opérationnels.
+
+
+      Tableau n° 11 : Les axes stratégiques et les actions associées du PCAET en matière d’ENR
+
+
+
+
+Source : PCAET de la CCEALS.
+
+
+        L’identification pour chaque action, chacune déclinée en sous-actions, du porteur, des
+partenaires et des moyens associés, confère à la stratégie de l’intercommunalité un caractère
+opérationnel facilitateur pour sa mise en œuvre. La communauté de communes a également
+assorti son plan d’action d’objectifs cibles à savoir la mise en service d’au moins cinq
+
+
+
+         17
+            Le SYDESL a apporté une assistance technique au travers une commande groupée auprès de cabinets
+d’assistance à maîtrise d’ouvrage. Le syndicat a avancé la totalité de la prestation, remboursée à hauteur de 50 %
+par l’EPCI.
+
+
+
+
+                                                       39
+                                                                                           26-068
+                                                                        COMMUNE DE CHALMOUX
+
+
+
+méthaniseurs, la multiplication par 4 de la surface de panneaux photovoltaïques, l’installation
+de dix éoliennes et 2 fois plus de foyers alimentés par la chaleur du bois énergie.
+       Concrètement, la facilitation des projets photovoltaïques prend la forme d’une étude
+d’évaluation du potentiel territorial en parallèle à l’élaboration du plan d’urbanisme
+intercommunal. Le développement de l’éolien et la structuration de la gouvernance
+s’appuieront également sur le cadre qui sera défini par le futur PLUi en cours d’élaboration.
+        Le caractère opérationnel de la stratégie de l’intercommunalité est par ailleurs renforcé
+par la formalisation d’une trajectoire chiffrée en matière de production énergétique.
+
+
+            Tableau n° 12 : Objectifs cibles de la trajectoire énergétique de la CCELAS
+
+                                             2016
+                         En GWh            Année de    2026    2028    2030   2050
+                                           référence
+                  Éolien terrestre                 0     30      35      50    100
+                  Solaire photovoltaïque        14,7    42,7     45      58    100
+                  Biomasse solide               27,3    46,9    50,2     60     60
+                  Solaire thermique              0,2     2,5     2,9      4     10
+                  Biométhane                       0     54      63      90    110
+                  TOTAL                         42,2   176,1   196,1    262    380
+
+                  Source : PCAET de la CCLEAS.
+
+
+       A mi-chemin de la mise en œuvre du plan, la communauté de communes va réaliser un
+premier bilan des actions déployées.
+        Au regard de plusieurs évolutions en matière d’énergie photovoltaïque (multiplication
+de projets permettant d’ores et déjà d’atteindre l’objectif à l’horizon 2030, difficulté de
+raccordement avec la saturation des postes, impacts des centrales sur les paysages et les zones
+humides, déploiement sur des terres agricoles), l’intercommunalité a adopté une attitude de
+précaution et d’attente vis-à-vis des nouveaux projets photovoltaïques. Pour autant, soucieuse
+de poursuivre la dynamique impulsée par le PCAET, elle travaille actuellement sur une
+intervention privilégiée de panneaux photovoltaïques en toitures et ombrières, dans le cadre
+d’une autoconsommation collective concourant à l’indépendance énergétique du territoire. Elle
+envisage par ailleurs, à l’issue du bilan à mi-parcours du plan, de réorienter son plan d’actions.
+Enfin, l’aboutissement du plan local d’urbanisme intercommunal sera pour elle l’occasion de
+fixer un cadre et de disposer d’un outil juridique en matière de projets ENR.
+
+
+4.1.2 Une démarche intercommunale de partage de la fiscalité liée aux ENR rejetée
+      par la commune
+
+       De longue date, la communauté de communes Entre Arroux Loire et Somme
+a adopté une position favorable à ses communes membres en matière d’imposition forfaitaire
+des entreprises de réseaux.
+
+
+
+
+                                                  40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        A la faveur des dispositions de la loi de finances 2019 instaurant une nouvelle règle de
+répartition des IFER des installation éoliennes18, la communauté de communes a proposé, lors
+de sa séance du 26 juin 2019, une répartition libre des IFER en cas d’installations éoliennes et
+photovoltaïques. L’accord local prévoyait d’ouvrir le bénéfice des IFER aux communes
+membres accueillant des installations photovoltaïques à hauteur de 25 %, l’intercommunalité
+conservant le bénéfice des 25 % restant et le delta de 50 % étant attribué, de par la loi, au
+département. Une répartition plus favorable aux communes que les nouvelles dispositions de la
+loi de finances était proposée pour les installations éoliennes avec une part égale à hauteur de
+35 % pour la commune et l’intercommunalité.
+         Lors de sa séance du 23 septembre 2019, le conseil municipal de Chalmoux, en
+méconnaissance des règles de répartition de droit commun et en raison d’une information
+erronée, s’est opposé au projet communautaire de répartition libre des IFER au motif que
+« la commune perçoit actuellement 50 % des IFER » du parc photovoltaïque installé sur son
+territoire depuis 2013. Cependant, la commune ne perçoit pas d’IFER liée au parc
+photovoltaïque installé sur son territoire depuis 2013.
+        A défaut du vote favorable du conseil municipal de Chalmoux, la délibération, pourtant
+adoptée à la majorité qualifiée par le conseil communautaire le 13 novembre 2019,
+n’a pas été mise en œuvre. En effet, une délibération concordante du conseil municipal était
+nécessaire pour l’application du dispositif d’attribution libre de compensation, support de
+reversement de l’IFER. En adoptant cette position, la commune s’est privée d’une recette de
+l’ordre de 20 000 € par an (cf. § 4.2.1.1). Dès lors, la communauté de communes a perçu et
+perçoit 50 % des IFER versées par le propriétaire du parc photovoltaïque (cf. § 4.2.1).
+Seul un parc éolien du territoire intercommunal obéit à la règle de répartition libre de l’IFER
+voté fin 2019.
+        La chambre invite dès lors la commune à se rapprocher de la communauté de
+communes, au regard de la lecture de ces éléments, pour requestionner les versements perçus
+et à venir d’attribution de compensation.
+
+
+4.1.3 Des règles d’urbanisme encadrant l’implantation des installations d’ENR
+
+        En l’absence de document local de planification de l’urbanisme19, la commune de
+Chalmoux est couverte par le règlement national d’urbanisme qui se caractérise par la règle de
+la constructibilité limitée qui liste de manière exhaustive les constructions autorisées 20. Les
+dispositions autorisent « les constructions et installations nécessaires […], à des équipements
+collectifs dès lors qu'elles ne sont pas incompatibles avec l'exercice d'une activité agricole,
+pastorale ou forestière sur le terrain sur lequel elles sont implantées […] 21». Les parcs
+
+
+
+
+         18
+           La loi de finances a instauré, au 1er janvier 2019, une répartition dérogatoire au régime de droit commun
+en cas d’installation d’éolienne. Le montant des IFER est désormais partagé entre le département (50 %), la
+communauté de communes (30%) et la commune d’implantation (20%). Le régime de droit commun consiste en
+une répartition à parts égales entre le département et la communauté de communes.
+        19
+           Un plan local d’urbanisme intercommunal est en cours d’élaboration.
+        20
+           Article L. 111-1-2 du code de l’urbanisme.
+        21
+           L. 111-4 du code de l’urbanisme.
+
+
+
+
+                                                        41
+                                                                                                   26-068
+                                                                          COMMUNE DE CHALMOUX
+
+
+
+photovoltaïques et éoliens peuvent être assimilés à un équipement d’intérêt collectif dès lors
+que l’électricité produite n’est pas destinée à de l’autoconsommation.
+         Les projets d’urbanisme doivent par ailleurs être en accord avec le schéma de cohérence
+territorial du Charolais Brionnais, approuvé le 30 octobre 2014 et modifié le 17 avril 2024, dont
+le document d’orientations et d’objectifs édicte des prescriptions relatives à l’installation des
+éoliennes et des panneaux photovoltaïques. Tout en affirmant la volonté de favoriser un mix
+énergétique largement décarboné à l’échelle Pays, ces prescriptions visent à limiter l’impact
+des installations d’ENR sur la qualité des paysages du Charolais-Brionnais, notamment dans le
+cadre      du    projet     d’inscription     au    patrimoine     mondial       de    l’humanité22.
+En matière de parc photovoltaïque, elle pose une priorité d’installation sur le bâti, les terrains
+artificialisés ou des friches impropres à l’activité agricole, avec une dérogation possible pour
+les sols à faible potentiel agricole, à la condition de ne pas limiter l’activité agricole, de ne pas
+pouvoir être réalisée sur le bâti et de présenter un intérêt de production massif.
+       De plus, en vertu de l’article L 141-5-3 du code de l’énergie, il revient aux communes
+d’identifier des zones d’accélération pour l’implantation d’installations terrestres
+de production d’énergies renouvelables ainsi que de leurs ouvrages connexes sur le territoire.
+La commune de Chalmoux n’est pas inscrite dans la cartographie départementale des zones
+d’accélération des énergies renouvelables, publiée par arrêté du préfet de Saône-et-Loire
+du 12 septembre 2025.
+        Pour conclure, le cadre territorial s’inscrit dans l’objectif d’accroissement de la part des
+énergies décarbonées avec un régime autorisant les implantations des centrales photovoltaïques
+tout en cherchant un équilibre à travers des prescriptions qui vise à garantir la préservation et
+la prise en compte de l’activité agricole et de la qualité paysagère.
+
+
+
+4.2 Deux projets photovoltaïques initiés par des acteurs privés
+
+        Les implantations et projets de parc photovoltaïque sur le territoire de la commune ne
+s’inscrivent pas dans une stratégie définie ou une démarche volontaire conduite par la commune
+de Chalmoux. Cette dernière se positionne en fonction des sollicitations d’opérateurs privés.
+
+
+4.2.1 L’exploitation d’un parc photovoltaïque globalement favorable
+
+
+        4.2.1.1 Un parc photovoltaïque source de revenus confortables
+
+        La commune accueille sur son territoire, depuis 2013, une centrale photovoltaïque au
+sol installée sur une partie d’une parcelle de 86 hectares, qui était en friche depuis plusieurs
+dizaines d’années et présentait des qualités agricoles insatisfaisantes, qualifiées de faible à
+moyenne. Le projet a pu être finalisé grâce à l’action conjointe de la société d'aménagement
+
+
+        22
+           Depuis l’adoption de la modification du SCOT, la candidature du « Charolais-Brionais, bocage de
+l’élevage bovin » au patrimoine mondial de l’UNESCO a dû être abandonnée fin 2024.
+
+
+
+
+                                                   42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+foncier et d'établissement rural (SAFER), qui a préempté le terrain en 2009, et de la commune
+de Chalmoux, qui a acquis la partie de la parcelle sur laquelle la centrale a été construite.
+        Le constructeur du site, une société de projet dans le giron du groupe Engie, fait état
+d’une puissance installée de 10 MWc23 sur une superficie exploitée de 22 ha. La construction
+du site, dont le permis de construire a été délivré le 12 octobre 2010, s’est étalée de juillet 2012
+à août 2013 pour un montant total d’investissement de 16,4 M€. La société met par ailleurs en
+avant une approche soucieuse des enjeux territoriaux à travers le maintien d’une activité
+agricole sur une partie de la parcelle, 58 ha de terres à potentiel agronomique, et
+7 ha laissés à l’état de friche pour favoriser le développement de la biodiversité. Il mentionne
+par ailleurs des actions de sensibilisation aux enjeux énergétiques menées en partenariat avec
+la commune, tels que la visite de la centrale par des scolaires, non mise en œuvre sur la période
+contrôlée.
+
+                                Montage juridique du parc photovoltaïque
+Le parc photovoltaïque a été construit par la société SolaireChalmoux, société de projet en charge de la
+prise à bail du terrain puis de la construction et de l’exploitation du parc.
+Son principal actionnaire était la société SolairDirect, holding créé en 2006, dont l’objet principal est le
+financement, via la prise de participation dans des sociétés de projet, et le développement de parcs
+solaires de grande taille.
+Cette dernière a été rachetée, à hauteur de 95 %, par le groupe Engie en 2015.
+
+
+
+        L’occupation du terrain communal est régie par un bail emphytéotique, signé
+le 30 janvier 2013, d’une durée de 40 ans. Sa redevance, d’un montant initial de 75 000 €, est
+indexée selon une formule classique dont les indices de référence sont le coût horaire du travail
+dans le secteur industriel électrique et l’indice des prix à la production de l’industrie française.
+Cette indexation s’est notamment traduite par une progression de la redevance de 6 % depuis
+2013, avec une hausse de près de 3 % depuis 2022.
+
+                     Tableau n° 13 : Eléments financiers du bail du parc photovoltaïque
+
+                                             2021             2022        2023        2024        2025
+ Redevance                                  76 190,00        76 875,24   79 116,64   79 459,71   79 487,52
+ Surface d'implantation du parc (en ha)         22,00           22,00       22,00       22,00       22,00
+ Puissance (MWc)                                10,00           10,00       10,00       10,00       10,00
+ Redevance/ha                                3 463,18         3 494,33    3 596,21    3 611,81    3 613,07
+ Redevance/MWc                               7 619,00         7 687,52    7 911,66    7 945,97    7 948,75
+ Coef d'indexation                            1,01588           1,025     1,05489     1,05946     1,05983
+
+Source : titre des redevances et site d’Engie Green.
+
+
+
+
+        23
+           Le mégawatt-crête (MWc) mesure la puissance maximale théorique d’une installation solaire dans des
+conditions standardisées.
+
+
+
+
+                                                        43
+                                                                                                           26-068
+                                                                               COMMUNE DE CHALMOUX
+
+
+
+       En plus de la redevance, le parc photovoltaïque génère des recettes de fiscalité locale au
+bénéfice de la commune et de l’intercommunalité.
+
+
+             Tableau n° 14 : Recettes de fiscalité locale générée par le parc photovoltaïque
+
+                                            2021        2022         2023         2024          2025
+ Fiscalité au bénéfice de la commune :
+ Taxe foncière propriété bâtie                1 462        1 513       1 620         1 683         1 711
+ Fiscalité au bénéfice de la CCLEAS:
+ IFER                                        38 500      39 902      41 637        42 502         43 265
+ CFE                                          3 836        3 903       4 022         4 102         4 164
+ CVAE                                         5 532        8 913            Suppression CVAE
+ Taxe foncière propriété bâtie                3 836        3 903
+
+Source : données transmises par la DDFIP.
+
+
+       Pour Chalmoux, la seule recette fiscale perçue est la taxe foncière sur les propriétés
+bâties à laquelle sont assujetties24 les installations techniques (clôture, socles selon leur
+nature…) ainsi que le terrain d’assise du parc photovoltaïque.
+        Pour la CCEALS, intercommunalité en fiscalité professionnelle unique, elles sont de
+deux ordres. D’une part, l’imposition forfaitaire des entreprises de réseau (IFER) est due pour
+toutes les centrales photovoltaïques dont la puissance installée dépasse 100 kW. Son montant
+est calculé en tenant compte de la puissance installée multipliée par le tarif légal en vigueur. Ce
+tarif s’établit à 8,62 € par kilowatt de puissance électrique installée au
+1er janvier 2026 pour les centrales photovoltaïques mises en place avant le 1er janvier 2021.
+D’autre part, la fiscalité économique des installations photovoltaïques réside principalement
+dans la cotisation foncière des entreprises.
+       Dans les EPCI à fiscalité professionnelle unique, le produit de l’IFER est partagé à parts
+égales entre l’EPCI et le département pour les installations mises en service avant le 1er janvier
+2023. Les EPCI ont la possibilité de reverser une partie ou la totalité de l’IFER perçue aux
+communes sur le territoire desquelles sont implantées les installations, en procédant à la
+révision libre des attributions de compensation25. La commune de Chalmoux, ayant émis un
+avis négatif à une proposition de la CCEALS en ce sens (cf. § 4.1.2), ne bénéficie pas d’un tel
+reversement.
+         In fine, malgré l’absence de partage de la part intercommunale des recettes d’IFER, la
+mise à disposition du terrain assure à la commune un revenu confortable, d’autant plus depuis
+la finalisation, en 2025, du remboursement de l’emprunt de 200 K€ contractualisé pour acquérir
+le terrain. En 2025, les recettes générées par le parc photovoltaïque, redevance et fiscalité
+foncière, représentaient près de 11,4 % des produits de gestion de la commune.
+
+
+
+        24
+            Les immobilisations destinées à la production d’électricité, telles que les panneaux d’un parc
+photovoltaïque, sont exonérées de taxe foncière sur le fondement de l’article 1382-12 du code général des impôts.
+        25
+           1 bis du V de l’article 1609 nonies C du code général des impôts.
+
+
+
+
+                                                      44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        4.2.1.2 Un cadre contractuel porteur de contraintes et de risques pour la commune
+
+         A la fin de l’exploitation du parc, l’article 8.4 du bail prévoit la remise en état du site en
+l’état initial, le démantèlement de l’ensemble des ouvrages et équipements à une profondeur
+minimale de 1,5 m et la mise en place de jeunes plantations par la société exploitante. Cette
+disposition n’est que partiellement sécurisante pour la commune car elle apporte peu d’éléments
+sur les modalités de remise en état et ne fait pas expressément état d’éventuelles pollutions du
+site liées à l’exploitation des panneaux ou à un sinistre.
+       Le bail comporte par ailleurs une disposition à l’article 12.16 qui vient limiter la capacité
+de développement de la collectivité, en lui interdisant d’être à l’initiative de l’installation d’un
+autre parc scolaire dans un rayon de 3 km. La commune doit également veiller à ne pas
+construire ou autoriser de constructions à proximité immédiate du parc ayant un impact sur sa
+capacité de production, comme des ouvrages en hauteur réduisant l’ensoleillement des
+panneaux. La commune a cependant indiqué que cet article restrictif n’a pas constitué un frein
+à son développement.
+        Les recettes tirées du parc photovoltaïque contribuent significativement à la situation
+financière confortable de la commune, lui permettant de conduire des projets participant à la
+dynamique de son territoire. Cependant, la méconnaissance des conditions contractuelles,
+l’absence d’exemplaire du bail ou de fond de dossier en mairie, la maitrise partielle d’un
+domaine technique et une vision à court terme, la construction d’équipements au modèle
+économique fragile ou synonymes de nouvelles charges permanentes de fonctionnement,
+constituent des facteurs de risques qui doivent attirer la vigilance de la collectivité.
+
+
+4.2.2 Un projet d’agrivoltaïsme en cours qui cristallise les oppositions
+
+      Un second projet de parc photovoltaïque est en cours sur le territoire de la commune de
+Chalmoux. A la différence du précédant, il concerne uniquement des personnes privées.
+        Le projet, initié à partir de 2019, associe la société Photosol développement et des
+exploitants agricoles. Il consistait en une centrale photovoltaïque composée de 53 500 modules
+sur une emprise totale de 13,3 ha pour une puissance installée projetée est de 30,8 MWc.
+Le terrain d’implantation envisagé est d’une surface totale de 39,91 ha, terres agricoles avec un
+potentiel agronomique relativement faible, dont un peu plus de 5 ha font l’objet d’activités
+céréalières, de fauche et de pâturage par des troupeaux bovins. Au gré de l’avancée du projet,
+des exploitants s’étant retirés, la construction du parc a été finalement portée par deux acteurs
+seulement lors du dépôt de la demande de permis de construire en novembre 2023, dont un
+agriculteur qui envisageait le maintien d'un pâturage ovin au sein du parc.
+        Les avis négatifs de la commission départementale de préservation des espaces naturels,
+agricoles et forestiers (CDPENAF) en février 2024, et du préfet en mars 2024,
+ont obligé la société à revoir des aspects techniques et financiers du projet.
+
+
+
+
+                                                  45
+                                                                                          26-068
+                                                                           COMMUNE DE CHALMOUX
+
+
+
+                               Photo n° 1 : Plan du projet au 7 juin 2024
+
+
+
+
+ Source : dossier de demande de permis de construire soumis à enquête publique.
+
+
+
+
+       Ces avis s’inscrivaient dans le contexte de l’élaboration d’une doctrine d’intervention
+arrêtée conjointement par la chambre d’agriculture de Saône-et-Loire et
+deux syndicats agricoles, qui a été finalisée le 29 septembre 2024.
+
+
+
+
+                                                    46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                  Doctrine en matière des projets agrivoltaïques en Saône-et-Loire
+Dans le contexte du nombre croissant de sollicitations pour l’implantation de parcs photovoltaïques
+sur des terres agricoles, la chambre d’agriculture, la FDSEA 71 et les Jeunes agriculteurs ont coconstruit
+une stratégie en matière d’agrivoltaïsme, avec comme objectifs de favoriser un déploiement perçu
+comme une opportunité économique pour l'agriculture, d’orienter les projets vers un modèle
+agrivoltaïque conçu au bénéfice le plus large possible des territoires et de s’appuyer sur ce
+développement pour stimuler celui des installations photovoltaïques sur les toitures agricoles.
+Cette stratégie s’articule autour de cinq piliers, chacun assorti de prescriptions opérationnelles :
+      ➢ Garantir un accès stable au foncier pour l’exploitant agricole du site : montage contractuel
+        sous forme de bail à ferme soumis au statut du fermage, contrats sans clause de résiliation
+        unilatérale et renouvelable par tacite reconduction, transmission de l’exploitation des terrains
+        soumise aux mêmes règles que le foncier agricole, etc.
+      ➢ Maintenir une activité agricole réaliste et stabiliser le marché du foncier : fixation de plafond
+        de puissance par exploitation (8 MWc si ombrières basses et 12 MWc si ombrières hautes)
+        et exploitation des terrains du parc par un agriculteur actif.
+      ➢ Garantir des retombées pour l’ensemble des territoires : une rémunération partagée
+        agriculteur/exploitant (minimum 1500 €/MWc/an), une contribution annuelle à un fonds
+        collectif pour la transition énergétique des exploitations agricoles.
+      ➢ Garantir une protection financière des propriétaires fonciers : question du coût du
+        démantèlement obligatoire à la charge du propriétaire des terrains d’assiette, obligation de
+        constituer une garantie financière de démantèlement par l’exploitant ;
+      ➢ Minimiser l’impact agronomique des installations agrivoltaïques : prescriptions techniques
+        sur l’agencement des tables selon le type d’installations.
+
+        La société a procédé à une révision de l’ampleur de son projet, formalisée par le dépôt
+d’une note modificative en juin 2024. Le projet soumis à enquête publique porte désormais sur
+la    construction       d’une     centrale     photovoltaïque    au     sol   composée       de
+37 548 modules pour une puissance installée d’environ 20 MWc et une production estimée de
+28 GWh/an. Ces modifications sont induites par une augmentation de l’espace inter-rangées
+(EIR), un rehaussement du point bas des tables, la modification du type de structure et le
+changement d’orientation des modules. L’emprise foncière du parc est réduite à 10 ha.
+Enfin, la prestation d’entretien du foncier versée à l’exploitant a été multipliée par 5 pour
+atteindre 1 500 €/ha/an, plancher préconisé par la chambre d’agriculture. La modification
+significative du projet se traduit sur le plan environnemental par une réduction des impacts sur
+les habitats de prairies et une partie de la faune.
+       Le nouveau projet a emporté un avis favorable, assorti pour certains de prescriptions ou
+mesures complémentaires, de l’ensemble des acteurs publics sollicités26, hormis la CDPENAF
+qui, malgré les modifications, a de nouveau émis un avis défavorable au motif de son impact
+
+
+
+26
+  Enquête publique : projet de centrale photovoltaïque sur la commune de Chalmoux - Consultation préalable du
+public au titre du code de l'environnement - Actualités - Aménagement du territoire, urbanisme, construction,
+habitat - Actions de l'État - Les services de l'État de la Saône-et-Loire.
+
+
+
+
+                                                     47
+                                                                                                         26-068
+                                                                               COMMUNE DE CHALMOUX
+
+
+
+significatif sur l’activité agricole et du caractère irréversible de l’activité agricole maintenue
+sur l’emprise du parc dans la mesure où la hauteur des panneaux ne rend possible que l’élevage
+ovin.
+        Le conseil municipal de Chalmoux a également émis un avis négatif par délibération du
+14 mars 2025, en raison de dépenses supplémentaires pour la commune sans contrepartie
+financière, au niveau de la voirie lors de la construction du parc, de son impact visuel important
+et de la présence d’une colonne principale d’eau traversant les parcelles concernées par ce
+projet. La chambre relève que les informations à disposition du conseil sur les enjeux financiers
+étaient partielles, puisque l’installation du parc aurait généré une nouvelle recette fiscale, dans
+la mesure où les communes perçoivent désormais27 20 % des IFER pour les centrales
+photovoltaïques installées à partir du 1er janvier 2023. Le constat, à travers l’analyse de deux
+projets photovoltaïques du territoire, est celui d’une maitrise partielle d’un domaine technique
+et complexe qui ne permet pas à la commune de disposer d’une information claire et
+transparente pour faire des choix éclairés. La chambre invite dès lors la collectivité à prendre
+appui sur ses partenaires, intercommunalité et syndicat départemental d’énergie entre autres,
+pour les questions en lien avec les énergies renouvelables.
+       Le projet suscite également une vive opposition d’une partie des habitants, notamment
+ceux situés à proximité immédiate du futur parc, qui arguent, entre autres, de son impact sur
+une zone humide et de la destruction d’un pigeonnier datant du 14ème siècle.
+        À l’issue de l’enquête publique, le commissaire, eu égard aux incertitudes et impacts
+identifiés sur le territoire ne contrebalançant pas l’intérêt général du projet, qui participe aux
+objectifs nationaux de développement des ENR, a émis un avis défavorable dans ses
+conclusions en date du 26 juin 2026, à la demande de permis de construire de la centrale
+photovoltaïque. Cette position est motivée par le non-respect des orientations prioritaires du
+SCoT dans la sélection du site et un choix insuffisamment étayé au regard de solutions
+alternatives possibles sur des terrains, dans un rayon de 10 km autour du site retenu, avec un
+potentiel agronomique moindre ou situés dans des zones d’accélération des énergies
+renouvelables. De plus, les conclusions du commissaire enquêteur pointent des incertitudes
+quant au maintien durable d’une activité agricole significative sur le site et l’insertion
+paysagère, notamment à court terme. Enfin, la vive opposition que suscite le projet, notamment
+des habitants en proximité immédiate du parc, est relevée.
+
+
+
+
+27
+  L’article 14 de la loi n° 2022-1499 du 1er décembre 2022 de finances rectificatives pour 2022 prévoit que dans
+un EPCI à fiscalité professionnelle unique (FPU), la répartition de l’IFER relative aux centrales photovoltaïques
+installées à compter du 1er janvier 2023 sera la suivante : 50 % à l’EPCI, 20 % aux communes d’implantation et
+30 % aux départements.
+
+
+
+
+                                                      48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                     ANNEXES
+
+Annexe n° 1. Liste des sigles .......................................................................................... 50
+Annexe n° 2. La stratégie régionale en matière d’énergie renouvelable ......................... 51
+Annexe n° 3. Extension des réseaux d’assainissement ................................................... 52
+
+
+
+
+                                                               49
+                                                                                      26-068
+                                                                 COMMUNE DE CHALMOUX
+
+
+
+                           Annexe n° 1.Liste des sigles
+
+
+
+
+ADEME     Agence de l’environnement et de la maîtrise de l’énergie
+
+ANAH      Agence nationale de l’habitat
+
+APER      Accélération de la production d’énergie renouvelable
+
+CDPENAF   Commission départementale de préservation des espaces naturels, agricoles et forestiers
+
+EIR       Espace inter-rangées
+
+EnR       Energie renouvelable
+
+IFER      Impôt forfaitaire des entreprises de réseaux
+
+kW        Kilowatt
+
+kWh       Kilowatt-heure
+
+MWc       Mégawatt-crête
+
+PCAET     Plan climat-air-énergie territorial
+
+SAFER     Société d'aménagement foncier et d'établissement rural
+
+ZAENR     Zones d’accélération des énergies renouvelables
+
+
+
+
+                                           50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     Annexe n° 2.La stratégie régionale en matière d’énergie renouvelable
+
+
+
+       Schéma n° 3 : Orientations du Sraddet de la région Bourgogne-Franche-Comté
+
+
+
+
+                                          51
+                                                                                              26-068
+                                                                             COMMUNE DE CHALMOUX
+
+
+
+                     Annexe n° 3.Extension des réseaux d’assainissement
+        En matière d’assainissement, l’autorité compétente a l’obligation d’élaborer un zonage
+d’assainissement, document d’urbanisme délimitant les zones relevant de l’assainissement
+collectif sur le territoire et dans lesquelles la collectivité compétente a l’obligation d’assurer la
+collecte des eaux usées domestiques et le stockage, l’épuration et le rejet ou la réutilisation de
+l’ensemble des eaux collectées28. Les communes et les EPCI disposent d'un large pouvoir
+d'appréciation pour délimiter les zones d'assainissement collectif et non collectif en tenant
+compte de la concentration de la population et des activités économiques productrices d'eaux
+usées sur leur territoire, de la charge brute de pollution organique présente dans les eaux usées,
+ainsi que des coûts respectifs des systèmes d'assainissement collectif et non collectif et de leurs
+effets sur l'environnement et la salubrité publique29.
+        Sur le financement des travaux relatifs au réseau public d’assainissement., les
+collectivités compétentes ont la charge de financer l’extension des réseaux dès lors qu’elles
+donnent une suite favorable à la demande d’un particulier en ce sens. Disposant du même large
+pouvoir d’appréciation que pour le zonage, elles ont la possibilité de ne pas faire droit à une
+telle demande. Elles doivent par contre faire droit à une demande de raccordement d’un
+particulier dès lors que l’immeuble concerné est situé en zone d’assainissement collectif.
+       Les travaux de raccordement, comprenant l’ensemble des travaux sur le domaine public
+et ceux sous le terrain de l’immeuble qui doit être raccordé, obéissent à des règles plus
+complexes.
+
+
+        Schéma n° 4 : Schéma de raccordement d’un immeuble à un réseau d’assainissement
+
+
+
+
+            Source : Communauté d’agglomération Royan Atlantique
+
+
+        La partie publique des travaux de raccordement est effectuée par la collectivité
+compétente qui exécute d’office les parties des branchements situées sous la voie publique
+jusqu’au regard le plus proche des limites du domaine public. L’article L. 1331-2 du CSP
+dispose que « Pour les immeubles édifiés postérieurement à la mise en service
+(L. no 2006-1772 du 30 déc. 2006, art. 46) « du réseau public de collecte », la commune peut
+
+
+       28
+            Article L ; 2224-10 du CGCT.
+       29
+            CE, 17/10/201, Association cadre de vie et environnement de Lamorlaye.
+
+
+
+
+                                                      52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+se charger, à la demande des propriétaires, de l'exécution de la partie des branchements située
+sous la voie publique, jusque et y compris le regard le plus proche des limites du domaine
+public. Ces parties de branchements sont incorporées au réseau public, propriété de la commune
+qui en assure désormais l'entretien et en contrôle la conformité. La commune est autorisée à se
+faire rembourser par les propriétaires intéressés tout ou partie des dépenses entraînées par ces
+travaux, diminuées des subventions éventuellement obtenues et majorées de 10 % pour frais
+généraux, suivant des modalités à fixer par délibération du conseil municipal. Concernant les
+travaux de raccordement du domaine privé jusqu’à la partie publique du branchement, il
+appartient au propriétaire de l’immeuble de les réaliser à sa charge exclusive.
+Le zonage s’accompagne d’un règlement du service assainissement, document obligatoire, qui
+définit, en fonction des conditions locales, les missions assurées par ledit service ainsi que les
+obligations respectives de l’exploitant, des abonnés, des usagers et des propriétaires.
+
+
+
+
+                                               53
+                                                                        26-068
+                                                 COMMUNE DE CHALMOUX
+
+
+
+
+   Chambre régionale des comptes Bourgogne-Franche-Comté
+        28-30 rue Pasteur – CS 71199 – 21011 DIJON Cedex
+
+
+             bourgognefranchecomte@crtc.ccomptes.fr
+
+
+Site Internet : http://www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+
+
+
+
+                             54
+
