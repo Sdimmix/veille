@@ -1,0 +1,525 @@
+TITRE: Département de la Gironde (Gironde) (2e avis)
+PAGE: https://www.ccomptes.fr/fr/publications/departement-de-la-gironde-gironde-2e-avis-1
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/NAA2026-0148_0.pdf
+
+Formation plénière
+Séance du 11 décembre 2026
+
+                                          AVIS N° 2026-0148
+
+               Article L. 1612-5 du code général des collectivités territoriales (2ème avis)
+
+        Défaut d’équilibre de la décision modificative n° 1 valant budget supplémentaire 2026
+
+                                      Département de la Gironde
+
+
+              LA CHAMBRE RÉGIONALE DES COMPTES NOUVELLE-AQUITAINE,
+
+
+Vu :
+
+   -   le code général des collectivités territoriales (CGCT), notamment ses articles L. 1612-4,
+       L. 1612-5, L. 1612-7, L. 1612-9, L. 1612-10, L. 1612-14, L. 1612-19, L. 1612-22, L. 3321-1,
+       R. 1612-8 à R. 1612-15 et R. 1612-19 à R. 1612-25 ;
+   -   le code des juridictions financières, notamment ses articles L. 232-1, L. 244-1 et R. 212-11 ;
+   -   le code de la commande publique, notamment ses articles L. 2192-10 à L. 2192-14 et L. 3133-10
+       à L. 3133-13 ;
+   -   les lois et règlements relatifs aux budgets et à la comptabilité des départements, notamment les
+       articles L. 3241-6 à L. 3311-1, L. 3332-3 et R. 3311-2 à D. 3342-13 du CGCT relatifs aux finances
+       du département ;
+   -   le décret n° 2025-1428 du 30 décembre 2025 et l’arrêté interministériel du 30 décembre 2025
+       relatif à l’instruction budgétaire et comptable M57 applicable à compter du 1er janvier 2026 ;
+   -   l’instruction budgétaire et comptable M22 applicable ;
+   -   les avis budgétaires n° 2025-0160 du 14 novembre 2025 et n° 2025-174 du 10 décembre 2025
+       de la chambre régionale des comptes (CRC) pris en application de l’article L. 1612-5 du CGCT
+       sur le déséquilibre du budget supplémentaire 2025 et proposant des mesures de redressement
+       jusqu’en 2028 ;
+   -   la délibération du 13 avril 2026 du département de la Gironde de reprise anticipée des résultats
+       provisoires de l’exercice 2025 ;
+   -   la délibération du 13 avril 2026 du département de la Gironde adoptant le budget primitif 2026 ;
+   -   l’avis budgétaire n° 2026-0046 du 20 mai 2026 de la CRC sur le déséquilibre du budget
+       primitif 2026 et proposant des mesures de redressement jusqu’en 2029 ;
+   -   la délibération du 8 juin 2026 du département de la Gironde approuvant le compte financier
+       unique 2025 ;
+   -   la délibération du 8 juin 2026 du département de la Gironde approuvant le compte
+       administratif 2025 du budget annexe Centre départemental enfance et famille ;
+
+                                                                                                    1/14
+    -   la délibération du 8 juin 2026 du département de la Gironde adoptant un nouveau budget
+        primitif 2026 ;
+    -   l’avis budgétaire n° 2026-0069 du 17 juin 2026 de la CRC sur le déséquilibre du budget
+        primitif 2026 et proposant des mesures de redressement jusqu’en 2029 ;
+    -   l’avis budgétaire n° 2026-0084 du 16 juillet 2026 de la CRC sur le déficit excessif du compte
+        financier unique 2025 et proposant des mesures de redressement jusqu’en 2029 ;
+    -   la délibération du 12 octobre 2026 du département de la Gironde d’affectation définitive des
+        résultats 2025 ;
+    -   la délibération du 12 octobre 2026 du département de la Gironde adoptant une décision
+        modificative n° 1 valant budget supplémentaire 2026 ;
+    -   la lettre du 14 octobre 2026, enregistrée au greffe de la chambre le 15 octobre 2026, de la préfète
+        de Nouvelle-Aquitaine, préfète du département de la Gironde, saisissant la chambre régionale
+        des comptes sur le fondement de l’article L. 1612-5 du CGCT à raison d’un défaut d’équilibre réel
+        de la décision modificative 2026 ;
+    -   l’avis budgétaire n° 2026-0134 du 16 novembre 2026 de la chambre régionale des comptes,
+        portant mesures de redressement de la décision modificative n° 1 valant budget supplémentaire
+        2026, notifié au département de la Gironde le 20 novembre 2026 qui en a accusé réception le
+        même jour ;
+    -   la délibération n° 2026.127.CD du 30 novembre 2026 du département de la Gironde adoptant
+        une nouvelle décision modificative n° 1 valant budget supplémentaire 2026 et l’état annexé
+        distinguant les dépenses 2025 inscrites au sein des dépenses 2026, enregistrés au contrôle de
+        légalité le 1er décembre 2026 ;
+    -   les états d’exécution des dépenses et des recettes au 2 décembre 2026 transmis par le
+        comptable public ;
+    -   l’ensemble des pièces du dossier ;
+    -   le présent rapport d’instruction de M. Yann Guerrier-Rouch ;
+    -   le contre-rapport de Mme Catherine Accary-Bézard ;
+    -   les conclusions du procureur financier.
+
+Après avoir entendu M. Yann Guerrier-Rouch, premier conseiller, en                         son    rapport,   et
+Mme Catherine Accary-Bézard, présidente de section, en son contre-rapport.
+
+Considérant ce qui suit :
+
+
+
+1. SUR L’OBJET DU PRÉSENT AVIS
+
+1   Aux termes de l’article L. 1612-5 du CGCT, « Lorsque le budget d’une collectivité territoriale n’est
+    pas voté en équilibre réel, la chambre régionale des comptes, saisie par le représentant de l’État
+    dans un délai de trente jours à compter de la transmission prévue aux articles L. 2131-1, L. 3131-1
+    et L. 4141-1, le constate et propose à la collectivité territoriale, dans un délai de trente jours à compter
+    de la saisine, les mesures nécessaires au rétablissement de l’équilibre budgétaire et demande à
+    l’organe délibérant une nouvelle délibération.
+    La nouvelle délibération, rectifiant le budget initial, doit intervenir dans un délai d’un mois à partir de
+    la communication des propositions de la chambre régionale des comptes.
+    Si l’organe délibérant ne s’est pas prononcé dans le délai prescrit, ou si la délibération prise ne
+    comporte pas de mesures de redressement jugées suffisantes par la chambre régionale des
+
+                                                Page 2 sur 10
+    comptes, qui se prononce sur ce point dans un délai de quinze jours à partir de la transmission de la
+    nouvelle délibération, le budget est réglé et rendu exécutoire par le représentant de l’État dans le
+    département. Si celui-ci s’écarte des propositions formulées par la chambre régionale des comptes,
+    il assortit sa décision d’une motivation explicite. »
+2   Conformément à l’article L. 1612-4 du CGCT, le budget d’une collectivité territoriale « est en équilibre
+    réel lorsque la section de fonctionnement et la section d’investissement sont respectivement votées
+    en équilibre, les recettes et les dépenses ayant été évaluées de façon sincère, et lorsque le
+    prélèvement sur les recettes de la section de fonctionnement au profit de la section d’investissement,
+    ajouté aux recettes propres de cette section, à l’exclusion du produit des emprunts, et éventuellement
+    aux dotations des comptes d’amortissements et de provisions, fournit des ressources suffisantes
+    pour couvrir le remboursement en capital des annuités d’emprunt à échoir au cours de l’exercice. »
+3   Dans son avis n° 2026-0134 du 16 novembre 2026 rendu au titre de l’article L. 1612-5 du CGCT, la
+    chambre a proposé des mesures de rectification, d’actualisation et de redressement, et demandé au
+    département d’adopter, dans un délai d’un mois, une nouvelle délibération rectifiant la décision
+    modificative n° 1 valant budget supplémentaire 2026.
+4   L’avis de la chambre, délibéré le 16 novembre 2026, a été notifié au département de la Gironde le
+    20 novembre 2026 qui en a accusé réception le même jour.
+5   En application du troisième alinéa de l’article L. 1612-5 du CGCT, le présent avis apprécie si les
+    corrections apportées par le département sont suffisantes, ou bien s’il convient de demander à la
+    préfète d’arrêter la décision modificative n° 1 valant budget supplémentaire 2026.
+6   En application de l’article L. 1612-10 « La transmission du budget de la collectivité territoriale à la
+    chambre régionale des comptes au titre des articles L. 1612-5 et L. 1612-14 a pour effet de
+    suspendre l’exécution de ce budget jusqu’au terme de la procédure ». Cette suspension du pouvoir
+    budgétaire de l’assemblée délibérante empêche également l’ordonnateur d’opérer des virements de
+    crédits entre chapitres au titre de la fongibilité M57, quand bien même l’assemblée délibérante l’y
+    avait autorisé lors de l’adoption du budget primitif.
+7   En cas d’impossibilité de résorber le déficit au cours de l’exercice 2026 en cours, il appartient à la
+    chambre de proposer des mesures de redressement pour les exercices 2027 et ultérieurs.
+
+
+
+2. SUR LE DÉLAI IMPARTI AU DÉPARTEMENT POUR DÉLIBÉRER
+
+8   Le conseil départemental a délibéré le 30 novembre 2026 pour adopter une nouvelle décision
+    modificative n° 1 valant budget supplémentaire 2026. Le délai d’un mois prévu par l’article L. 1612-5
+    du CGCT pour délibérer a ainsi été respecté.
+9   La nouvelle délibération budgétaire du 30 novembre 2026 a été enregistrée au greffe de la chambre
+    régionale des comptes le 2 décembre 2026. Le délai de huit jours prévu à l’article R. 1612-22 du
+    CGCT pour adresser la délibération à la chambre a ainsi été respecté.
+10 En application du troisième alinéa de l’article L. 1612-5 du CGCT, la chambre régionale des comptes
+   doit se prononcer dans un délai de quinze jours à compter de l’enregistrement de la délibération au
+   greffe, qui court en conséquence à compter du 2 décembre 2026.
+11 En délibérant le présent avis le 11 décembre 2026, la chambre régionale des comptes s’est
+   prononcée dans le délai qui lui est imparti.
+
+
+
+
+                                              Page 3 sur 10
+3. SUR LES MESURES PRISES PAR LE DÉPARTEMENT DANS SA NOUVELLE DÉCISION
+   MODIFICATIVE N° 1 VALANT BUDGET SUPPLÉMENTAIRE 2026
+
+
+3.1     Sur les budgets annexes
+
+12 Les nouveaux budgets supplémentaires délibérés le 30 novembre 2026 pour les budgets annexes
+   « Caisse auxiliaire départementale de prêt immobilier », « Centre départemental enfance et famille »,
+   « Direction des transports maritimes », « Laboratoire départemental d’analyse », « Gestion des
+   énergies renouvelables » et « Eaux du Blayais » sont identiques aux budgets supplémentaires
+   délibérés le 12 octobre 2026. Ils n’appellent pas d’observation.
+13 Sur le budget annexe « Domaines Départementaux de Loisirs », la chambre avait demandé
+   l’inscription de 334 174,42 € en recettes de fonctionnement pour équilibrer la section de
+   fonctionnement de ce budget annexe.
+14 Le nouveau budget supplémentaire prévoit cette recette nouvelle par augmentation de la subvention
+   de fonctionnement du budget principal. La section de fonctionnement de ce budget annexe est ainsi
+   présentée en équilibre.
+
+
+3.2     Sur le budget principal
+
+
+3.2.1    Sur la prise en compte des rattachements, RAR et résultat de l’exercice 2025
+
+15 La chambre avait anticipé que les outils du département pourraient ne pas être en capacité de
+   retraiter la présentation des crédits de dépenses inscrits en 2026 pour tenir compte des rectifications
+   des RAR 2025 en section d’investissement, et des rectifications des rattachements 2025 en section
+   de fonctionnement, déjà réclamées par la chambre dans ses trois avis de 2026 (n° 2026-0046 du
+   20 mai 2026, n° 2026-0084 du 16 juillet 2026 et n° 2026-0134 du 16 novembre 2026).
+16 En pareil cas, la chambre avait demandé au département de produire, à l’appui de sa nouvelle
+   délibération sur le budget supplémentaire 2026, un état « ad hoc » délibéré simultanément et annexé
+   à la maquette du nouveau budget supplémentaire 2026, permettant d’isoler clairement les dépenses
+   2025 au sein des dépenses 2026.
+17 Le format de l’état « ad hoc » adopté par le département par délibération du 30 novembre 2026 et
+   enregistré au contrôle de légalité avec la délibération sur le nouveau budget supplémentaire 2026
+   répond pleinement à l’objectif d’une information complète et transparente des conseillers
+   départementaux. Il permet de distinguer les dépenses 2025 des dépenses réellement nouvelles et
+   spécifiques au seul exercice 2026. L’état conforme établi par la chambre figure en Annexe 2.
+
+
+3.2.2    Sur l’investissement
+
+
+         3.2.2.1 Sur les dépenses
+
+18 Les prévisions de dépenses d’investissement du budget principal proposées dans le nouveau budget
+   supplémentaire délibéré le 30 novembre 2026 sont identiques à celles du budget supplémentaire
+   délibéré le 12 octobre 2026.
+
+
+
+
+                                             Page 4 sur 10
+        3.2.2.2 Sur les recettes
+
+19 Les prévisions de recettes d’investissement du budget principal proposées dans le nouveau budget
+   supplémentaire délibéré le 30 novembre 2026 sont identiques à celles du budget supplémentaire
+   délibéré le 12 octobre 2026.
+CHAPITRE 024 « Produits des cessions d’immobilisations »
+
+20 Dans son avis n° 2026-0134, la chambre avait proposé de n’inscrire aucune recette au chapitre 024
+   « Produits des cessions d’immobilisations » en l’absence de justificatifs.
+21 Le département a fourni des justificatifs de cessions d‘actifs pour un montant supérieur à 3,2 M€ à
+   fin novembre 2026, ce qui établit la sincérité de la prévision de recettes de 3 500 000 €, cumul du
+   budget primitif et du nouveau budget supplémentaire pour l’exercice 2026.
+CHAPITRE 16 « Emprunts et dettes assimilées (hors 165, 166, 16449) »
+
+22 Dans son avis n° 2026-0134 du 16 novembre 2026, la chambre a proposé un budget supplémentaire
+   avec une réduction complémentaire des prévisions de recettes d’emprunt pour limiter le montant
+   2026 au strict nécessaire permettant d’équilibrer la section d’investissement.
+23 Dans son nouveau budget supplémentaire 2026 adopté le 30 novembre 2026, le département
+   maintient à l’identique les prévisions d’emprunt du premier budget supplémentaire, soit un montant
+   supérieur de 5 240 740,90 € à la proposition de la chambre pour le budget supplémentaire 2026.
+24 La chambre rappelle que l’emprunt à long terme ne peut être affecté qu’au financement exclusif des
+   dépenses réelles d’investissement patrimonial et d’équipement. Sous cette réserve, cette
+   modification n’appelle pas de contre-proposition de la chambre.
+                                                  *
+
+25 Le résultat prévisionnel pour 2026 de la section d’investissement est un excédent de 8 740 740,90 €.
+
+
+3.2.3   Sur le fonctionnement
+
+26 Le nouveau budget supplémentaire du département prévoit une augmentation des dépenses de
+   7 352 057,48 €, soit une augmentation complémentaire de 1 055 000 € en comparaison du budget
+   supplémentaire proposé par la chambre, portant sur les chapitres 017 et 65 (augmentation) et 011
+   (diminution) justifiées par des actualisations. Ces dépenses complémentaires aggravent le déficit de
+   fonctionnement prévisionnel à fin 2026 et retardent l’échéance du retour à l’équilibre budgétaire.
+27 Ces modifications n’appellent pas de contre-proposition de la chambre.
+                                                  *
+
+28 Les prévisions de recettes de fonctionnement du budget principal proposées dans le nouveau budget
+   supplémentaire délibéré le 30 novembre 2026 sont identiques à celles du budget supplémentaire
+   délibéré le 12 octobre 2026.
+29 Ces prévisions n’appellent pas de contre-proposition de la chambre.
+
+
+
+
+                                            Page 5 sur 10
+   3.3        Sur le résultat prévisionnel de l’exercice 2026
+
+  Budget supplémentaire v2 voté CD33                                                           BP+BS v2 voté CD33
+ Résultats prévisionnels                                         Résultat       Résultats prévisionnels                                           Résultat
+                           Investissement    Fonctionnement                            cumulés
+                                                                                                          Investissement     Fonctionnement
+        cumulés                                                prévisionnel                                                                     prévisionnel
+   Budget principal           8 740 740,90     -9 017 464,47     -276 723,57      Budget principal            8 740 740,90     -128 630 736,51 -119 889 995,61
+             DDL                      0,00       -334 174,42     -334 174,42                DDL               1 012 918,00         -334 174,42      678 743,58
+            CADPI             3 571 658,37              0,00    3 571 658,37               CADPI              5 296 407,74            9 380,52    5 305 788,26
+            CDEF                389 019,79              0,00      389 019,79               CDEF               1 649 930,84                0,00    1 649 930,84
+Budgets                                                                        Budgets
+          Trans Mar                   0,00              0,00            0,00           DirTransMar                    0,00                0,00            0,00
+annexes                                                                        annexes
+         Laboratoire             64 283,00              0,00       64 283,00            Laboratoire              64 283,00                0,00       64 283,00
+             EnR                    287,72         48 599,55       48 887,27                EnR                  35 941,23          516 505,03      552 446,26
+        Eaux Blayais                  0,00              0,00            0,00           Eaux Blayais             141 939,59                0,00      141 939,59
+                           12 765 989,78 € -9 303 039,34 €                                                16 942 161,30 € -128 439 025,38 €
+  Résultats cumulés                                                              Résultats cumulés
+                                   3 462 950,44 €                                                                 -111 496 864,08 €
+
+
+   30 Le résultat prévisionnel du nouveau budget supplémentaire 2026 est un excédent de 3 462 950,44 €
+      et le résultat prévisionnel cumulé pour 2026 est un déficit de 111 496 864,08 €.
+   31 La chambre rappelle que l’excédent prévisionnel d’investissement 2026 du budget principal est
+      intégralement constitué d’une autorisation d’emprunt au-delà des dépenses d’investissement de
+      l’exercice et ne traduit pas une amélioration réelle de la situation patrimoniale du département.
+
+
+
+   4. SUR LES MESURES DE REDRESSEMENT À METTRE EN ŒUVRE AU COURS DES
+      PROCHAINS EXERCICES
+
+   32 Les intérêts moratoires dus par le département sont estimés à 6,5 M€ dans un rapport d’audit datant
+      d’octobre 2025, réalisé conjointement avec la DRFiP. La chambre rappelle la mesure impérative
+      prévue dans ses avis n° 2026-0046 du 20 mai 2026, n° 2026-0069 du 17 juin 2026 et n° 2026-0084
+      du 16 juillet 2026 et n° 2026-0134 du 16 novembre 2026, demandant au département d’ouvrir au
+      budget primitif 2027 les crédits nécessaires au règlement de tous les intérêts moratoires dus de droit.
+   33 La chambre rappelle la mesure impérative prévue dans ses avis n° 2026-0046 du 20 mai 2026,
+      n° 2026-0069 du 17 juin 2026, n° 2026-0084 du 16 juillet 2026 et n° 2026-0134 du
+      16 novembre 2026, de constituer les provisions nécessaires à la couverture de ses risques en
+      matière de contentieux, évalués à 4 M€, et de jours déposés par les agents du département sur les
+      comptes épargne-temps, provision estimée à 8 M€ à fin 2024 à inscrire au chapitre 68 « Dotations
+      aux provisions et dépréciations ».
+   34 Les modifications apportées par le département et les rectifications opérées par la chambre ne
+      conduisent pas à modifier les mesures de redressement proposées pour les exercices suivants et
+      détaillées dans le premier avis du 16 novembre 2026 qui restent en vigueur.
+   35 Ces mesures ne permettent pas d’envisager un retour à l’équilibre budgétaire avant 2029.
+   36 Depuis l’avis n° 2026-0084 du 16 juillet 2026 rendu au titre de l’article L. 1612-14 alinéa 1 du CGCT,
+      le suivi des mesures de redressement utilise le CFU 2025 rectifié par la chambre comme référence.
+   37 Pour l’exercice 2025, les effets des mesures de redressement mises en œuvre par le département
+      au cours de l’exercice 2025 sont appréciés par différence entre le compte financier unique 2025
+      rectifié par la chambre et le compte administratif 2024 rectifié par la chambre, tel qu’il résulte de l’avis
+      sur le budget supplémentaire 2025. Les éventuels rattachements supplémentaires sont isolés afin
+      de mesurer précisément les effets des seules mesures de redressement mises en œuvre par le
+      département.
+   38 Ces effets différenciés des mesures de redressement et les rattachements supplémentaires sont
+      comptabilisés à partir de l’exercice 2025.
+
+
+
+
+                                                                      Page 6 sur 10
+                        Dépenses de fonctionnement du budget principal : effets des mesures de redressement
+                                                        2025                  2026                 2027                2028                2029
+                                                    Réalisé CD33            Prévu CRC           Prévu CRC           Prévu CRC           Prévu CRC
+                                                   Redress. Ratt. Supp   Redress. Ratt. Supp Redress. Ratt. Supp Redress. Ratt. Supp Redress. Ratt. Supp
+
+  Avis CRC sur CFU 2025 (CFU 2025 rectifié CRC)      20,9       92,1        -4,6       92,1    -18,9       24,0    -31,2        5,9    -36,2        6,0
+
+
+  Avis CRC sur BS 2026 (CFU 2025 rectifié CRC)       20,9       92,1        -3,6       92,1    -12,1       18,2    -18,4        -      -17,4        -
+
+
+39 En considération de l’ampleur du déficit cumulé, de la dégradation résultant des rectifications de
+   sincérité et des actualisations, et du rythme de résorption du déficit de fonctionnement, la date du
+   retour à des excédents de la section de fonctionnement du budget principal ne peut être envisagée
+   par la chambre, toutes choses égales par ailleurs, avant la fin de l’exercice 2029.
+40 La chambre pourra adapter les mesures de redressement et rattachements supplémentaires (ou
+   rectifications de sincérité) sur le fondement des prochaines décisions budgétaires et des comptes
+   financiers uniques de chacun des exercices 2026 et ultérieurs, après leur éventuelle rectification par
+   la chambre.
+
+
+
+5. DISPOSITIF
+
+
+                                                  PAR CES MOTIFS,
+
+Article 1 : CONSTATE l’impossibilité de rétablir l’équilibre sur le seul exercice 2026 avec la décision
+            modificative n° 1 valant budget supplémentaire 2026, compte tenu des informations
+            disponibles, des crédits déjà consommés, des dépenses juridiquement engagées et des
+            mesures de redressement proposées par la chambre jusqu’en 2029 ;
+
+Article 2 : DIT qu’il n’y a pas lieu de proposer à la préfète de régler la décision modificative n° 1 valant
+            budget supplémentaire 2026 ;
+
+Article 3 : DÉCLARE close la procédure ouverte au titre de l’article L. 1612-5 du CGCT relative à la
+            décision modificative n° 1 valant budget supplémentaire ;
+
+Article 4 : RAPPELLE que l’emprunt à long terme ne peut être affecté qu’au financement exclusif des
+            dépenses réelles d’investissement patrimonial et d’équipement de l’exercice ;
+
+Article 5 : DEMANDE au département de la Gironde de constituer les provisions nécessaires à la
+           couverture de ses risques en matière de contentieux, et des risques relatifs aux jours déposés
+           sur les comptes épargne temps, évaluées par la chambre à respectivement 4 M€ et 8 M€, et
+           d’inscrire le montant permettant le règlement de tous les intérêts moratoires dus de droit, au
+           budget primitif 2027 du budget principal ;
+
+Article 6 : DIT que le présent avis sera notifié à la préfète de la région Nouvelle-Aquitaine, préfète de la
+            Gironde, au président du conseil départemental de la Gironde et transmis pour information au
+            payeur départemental.
+
+Article 7 : RAPPELLE qu’en application de l’article L. 1612-19 du code général des collectivités
+           territoriales, « les assemblées délibérantes sont tenues informées dès leur plus prochaine
+           réunion des avis formulés par la chambre régionale des comptes et des arrêtés pris par le
+           représentant de l’État » et « sans attendre la réunion de l’assemblée délibérante, les avis
+           formulés par la chambre régionale des comptes […] font l’objet d’une publicité immédiate »,
+           dans les conditions précisées par l’article R. 1612-18 du code général des collectivités
+           territoriales.
+
+
+                                                     Page 7 sur 10
+Annexes : 2 annexes
+
+Fait et délibéré en assemblée plénière à la chambre régionale des comptes Nouvelle-Aquitaine, le onze
+décembre deux-mille-vingt-six.
+
+Présents : M. Vincent Léna, conseiller maître à la Cour des comptes, président de la chambre, président
+de séance ; Mme Catherine Accary-Bézard, présidente de section, contre-rapporteure ; MM. Gérard
+Matamala et David Smialy, premiers conseillers, Mmes Anne Denieul-Lefort et Audrey Pfaff, conseillères ;
+et M. Yann Guerrier-Rouch, premier conseiller, rapporteur.
+
+                                       Le président de séance,
+
+
+
+                                             Vincent Léna
+
+
+
+
+                                             Page 8 sur 10
+                          Annexe 1. Rappel des rectifications de sincérité demandées dans l’avis
+                                              n° 2026-0084 sur le CFU 2025
+
+
+                                                                Section de fonctionnement
+Chap.                           Dépenses                                               Chap.                             Recettes
+ 011 Charges à caractère général                                       -4 386 309,00 € 013 Atténuations de charges
+ 012 Charges de personnel et frais assimilés                                            016 APA
+ 014 Atténuation de produits                                                            017 RSA/Régularisation de RMI
+ 016 APA                                                               -2 285 282,16 € 70 Produits des services, du domaine et ventes…
+ 017 RSA/Régularisation de RMI                                        -48 234 928,98 € 73 Impôts et taxes (sauf le 731)
+  65 Autres charges de gestion courante (sauf 6586)                   -37 191 277,37 € 731 Fiscalité locale
+6586 Frais de fonctionnement des groupes d'élus                                          74 Dotations et participations
+                                                                                         75 Autres produits de gestion courante
+                               Total des dépenses de gestion courante -92 097 797,51 €                                 Total des recettes de gestion courante 0,00 €
+ 66 Charges financières                                                                  76 Produits financiers
+ 67 Charges spécifiques                                                                  77 Produits spécifiques
+ 68 Dotations aux provisions, dépréciations (semi-budgétaires)                           78 Reprises amort., dépréciations, prov. (semi-budgétaires)
+                        Total des dépenses réelles de fonctionnement -92 097 797,51 €                           Total des recettes réelles de fonctionnement 0,00 €
+023 Virement à la section d'investissement
+042 Opérat° ordre transfert entre sections                                              042 Opérat° ordre transfert entre sections
+043 Opérat° ordre intérieur de la section                                               043 Opérat° ordre intérieur de la section
+                       Total des dépenses d'ordre de fonctionnement             0,00 €                         Total des recettes d'ordre de fonctionnement 0,00 €
+                                                               TOTAL -92 097 797,51 €                                 TOTAL                                   0,00 €
+D002 Résultat reporté ou anticipé                                      92 097 797,51 € R002 Résultat reporté ou anticipé
+                   TOTAL des dépenses de fonctionnement cumulées                0,00 €                      TOTAL des recettes de fonctionnement cumulées 0,00 €
+
+                  AUTOFINANCEMENT PREVISIONNEL DEGAGE
+                                                                                  0,00 €
+                 AU PROFIT DE LA SECTION D'INVESTISSEMENT
+
+
+                                                                 Section d'investissement
+Chap.                           Dépenses                                                Chap.                              Recettes
+ 018 RSA                                                                                 018 RSA
+  20 Immobilisations incorporelles (sauf 204) (y compris opérations)    -1 649 475,00 € 13 Subventions d'investissement reçues (sauf le 138)
+ 204 Subventions d'équipement versées (y compris opérations)            -1 414 646,00 € 16 Emprunts et dettes assimilées (hors 165, 166, 16449)
+  21 Immobilisations corporelles (y compris opérations)                   -355 623,00 € 20 Immobilisations incorporelles (hors 204)
+  22 Immobilisations reçues en affectation (y compris opérations)                        204 Subventions d'équipement versées
+  23 Immobilisations en cours (sauf 2324) (y compris opérations)        -8 304 848,00 € 21 Immobilisations corporelles
+                                                                                          22 Immobilisations reçues en affectation
+                                                                                          23 Immobilisations en cours (sauf 2324)
+                                     Total des dépenses d'équipement -11 724 592,00 €                                           Total des recettes d'équipement 0,00 €
+ 10 Dotations, fonds divers et réserves                                                   10 Dot, fonds divers et réserves (sauf 1068)
+                                                                                        1068 Excédent de fonct. capitalisés
+ 13 Subventions d'investissement                                                         138 Autres subv. d'invest non transférables
+ 16 Emprunts et dettes assimilées                                                        16_ Emprunts et dettes assimilées (Comptes 165, 166, 16449)
+ 18 Compte de liaison: affectation (BA, régie)                                            18 Compte de liaison: affectation (BA, régie)
+ 26 Particip. et créances rattachées                                                      26 Particip. et créances rattachées
+ 27 Autres immobilisations financières                                                    27 Autres immobilisations financières
+                                                                                         024 Produits des cessions d'immobilisations
+                                        Total des dépenses financières           0,00 €                                            Total des recettes financières 0,00 €
+45..1 Chapitres d'opé. pour compte de tiers                                             45..2 Chapitre des opé. pour compte de tiers
+                           Total des dépenses réelles d'investissement -11 724 592,00 €                              Total des recettes réelles d'investissement 0,00 €
+                                                                                         021 Virement de la section de fonctionnement
+040 Opérat° ordre transfert entre sections                                               040 Opérat° ordre transfert entre sections
+041 Opérations patrimoniales                                                             041 Opérations patrimoniales
+                          Total des dépenses d'ordre d'investissement            0,00 €                             Total des recettes d'ordre d'investissement 0,00 €
+                                TOTAL                                  -11 724 592,00 €                                 TOTAL                                     0,00 €
+D001 Solde d'exécution négatif reporté ou anticipé                      11 724 592,00 € R001 Solde d'exécution positif reporté ou anticipé
+                       TOTAL des dépenses d'investissement cumulées              0,00 €                         TOTAL des recettes d'investissement cumulées 0,00 €
+
+
+
+
+                                                                       Page 9 sur 10
+              Annexe 2. Crédits ouverts 2026 avec détails des rattachements 2025 et RAR complémentaires 2025 pour le budget principal
+                                                                                                                                   Section de fonctionnement
+
+                                                                               Crédits nouveaux                    Rattachements      TOTAL Crédits                                                                                  Prévisions nouvelles                      Rattachements         TOTAL
+Chap.                                  Dépenses                                                    RAR 2025                                               Chap.                              Recettes                                                       RAR 2025
+                                                                                 2026 dont BS                   complémentaires 2025      2026                                                                                          2026 dont BS                        complémentaires 2025 Prévisions 2026
+011     Charges à caractère général                                                 54 379 804 €      667 777 €           4 386 309 €   59 433 890 €      013     Atténuations de charges                                                     2 572 443 €                                            2 572 443 €
+012     Charges de personnel et frais assimilés                                   319 031 376 €                                     0€    319 031 376 €   016     APA                                                                       82 216 102 €                                            82 216 102 €
+014     Atténuation de produits                                                     60 254 395 €                                    0€     60 254 395 €   017     RSA/Régularisation de RMI                                                 16 292 736 €                                     0€     16 292 736 €
+016     APA                                                                       177 740 699 €           520 €             2 285 282 €   180 026 501 €    70     Produits des services, du domaine et ventes…                               8 987 655 €          5 448 €                    0€      8 993 103 €
+017     RSA/Régularisation de RMI                                                 314 882 043 €                            48 234 929 €   363 116 972 €    73     Impôts et taxes (sauf le 731)                                           631 794 581 €                                      0€    631 794 581 €
+ 65     Autres charges de gestion courante (sauf 6586)                            840 380 890 €      1 309 217 €           37 191 277 €   878 881 384 €   731     Fiscalité locale                                                        821 207 189 €                                      0€    821 207 189 €
+6586    Frais de fonctionnement des groupes d'élus                                    948 768 €                                     0€       948 768 €     74     Dotations et participations                                             272 934 692 €                                      0€    272 934 692 €
+                                                                                                                                                           75     Autres produits de gestion courante                                       43 649 858 €                                     0€     43 649 858 €
+                                    Total des dépenses de gestion courante       1 767 617 975 €     1 977 514 €           92 097 798 € 1 861 693 287 €                                   Total des recettes de gestion courante         1 879 655 257 €          5 448 €                    0 € 1 879 660 705 €
+ 66     Charges financières                                                         33 909 000 €                                    0€     33 909 000 €    76     Produits financiers                                                          484 500 €                                     0€        484 500 €
+ 67     Charges spécifiques                                                          3 344 103 €                                    0€      3 344 103 €    77     Produits spécifiques                                                         940 397 €                                     0€        940 397 €
+ 68     Dotations aux provisions, dépréciations (semi-budgétaires)                    393 766 €                                     0€       393 766 €     78     Reprises amort., dépréciations, prov. (semi-budgétaires)                     175 402 €                                     0€        175 402 €
+                              Total des dépenses réelles de fonctionnement       1 805 264 845 €     1 977 514 €           92 097 798 € 1 899 340 156 €                          Total des recettes réelles de fonctionnement            1 881 255 556 €          5 448 €                    0 € 1 881 261 004 €
+023     Virement à la section d'investissement                                                                                      0€              0€
+042     Opérat° ordre transfert entre sections                                    156 503 305 €                                     0€    156 503 305 €   042     Opérat° ordre transfert entre sections                                  122 874 000 €                                      0€    122 874 000 €
+043     Opérat° ordre intérieur de la section                                                0€                                     0€              0€    043     Opérat° ordre intérieur de la section                                               0€                                     0€              0€
+                           Total des dépenses d'ordre de fonctionnement           156 503 305 €               0€                    0€    156 503 305 €                          Total des recettes d'ordre de fonctionnement             122 874 000 €                0€                    0€    122 874 000 €
+                                                                     TOTAL       1 961 768 150 €     1 977 514 €           92 097 798 € 2 055 843 461 €                                    TOTAL                                         2 004 129 556 €          5 448 €                    0 € 2 004 135 004 €
+D002    Résultat reporté ou anticipé                                                76 922 279 €                                           76 922 279 €   R002    Résultat reporté ou anticipé                                                        0€                                     0€              0€
+                        TOTAL des dépenses de fonctionnement cumulées            2 038 690 429 €     1 977 514 €           92 097 798 € 2 132 765 740 €                                                             2132765741           2 004 129 556 €          5 448 €                    0 € 2 004 135 004 €
+
+
+
+
+                                                                                                                                    Section d'investissement
+
+                                                                               Crédits nouveaux                    RAR complémentaires TOTAL Crédits                                                                                 Prévisions nouvelles                   RAR complémentaires     TOTAL
+Chap.                                  Dépenses                                                    RAR 2025                                               Chap.                              Recettes                                                       RAR 2025
+                                                                                 2026 dont BS                             2025            2026                                                                                          2026 dont BS                               2025         Prévisions 2026
+018     RSA                                                                                   0€                                    0€            0€      018     RSA                                                                        12 502 134 €                                    0€    12 502 134 €
+ 20     Immobilisations incorporelles (sauf 204) (y compris opérations)              8 325 052 €        81 186 €            1 649 475 €    10 055 713 €    13     Subventions d'investissement reçues (sauf le 138)                         56 117 216 €      6 127 301 €                    0€     62 244 517 €
+204     Subventions d'équipement versées (y compris opérations)                     69 278 644 €     7 607 594 €            1 414 646 €    78 300 884 €    16     Emprunts et dettes assimilées (hors 165, 166, 16449)                      64 114 446 €                                     0€     64 114 446 €
+ 21     Immobilisations corporelles (y compris opérations)                           6 013 182 €      339 727 €              355 623 €      6 708 532 €    20     Immobilisations incorporelles (hors 204)                                          72 €                                     0€             72 €
+ 22     Immobilisations reçues en affectation (y compris opérations)                         0€                                     0€              0€    204     Subventions d'équipement versées                                             169 062 €                                     0€        169 062 €
+ 23     Immobilisations en cours (sauf 2324) (y compris opérations)                 45 345 914 €     2 308 971 €            8 304 848 €    55 959 733 €    21     Immobilisations corporelles                                                      927 €                                     0€            927 €
+                                                                                                                                                           22     Immobilisations reçues en affectation                                               0€                                     0€              0€
+                                                                                                                                                           23     Immobilisations en cours (sauf 2324)                                         474 292 €        55 304 €                     0€        529 596 €
+                                           Total des dépenses d'équipement        128 962 791 €     10 337 478 €           11 724 592 €   151 024 861 €                                          Total des recettes d'équipement          133 378 150 €       6 182 605 €                    0€    139 560 755 €
+ 10     Dotations, fonds divers et réserves                                                  0€                                     0€              0€     10     Dot, fonds divers et réserves (sauf 1068)                                 18 813 470 €                                     0€     18 813 470 €
+                                                                                                                                                    0€    1068    Excédent de fonct. capitalisés                                                      0€                                     0€              0€
+ 13     Subventions d'investissement                                                  111 548 €                                     0€       111 548 €    138     Autres subv. d'invest non transférables                                             0€                                     0€              0€
+ 16     Emprunts et dettes assimilées                                             149 394 112 €                                     0€    149 394 112 €   16_     Emprunts et dettes assimilées (Comptes 165, 166, 16449)                   76 311 395 €                                     0€     76 311 395 €
+ 18     Compte de liaison: affectation (BA, régie)                                           0€                                     0€              0€     18     Compte de liaison: affectation (BA, régie)                                          0€                                     0€              0€
+ 26     Particip. et créances rattachées                                              708 300 €                                     0€       708 300 €     26     Particip. et créances rattachées                                                    0€                                     0€              0€
+ 27     Autres immobilisations financières                                               6 000 €                                    0€          6 000 €    27     Autres immobilisations financières                                         2 232 165 €                                     0€      2 232 165 €
+                                                                                                                                                          024     Produits des cessions d'immobilisations                                    3 500 000 €                                     0€      3 500 000 €
+                                              Total des dépenses financières      150 219 960 €               0€                    0€    150 219 960 €                                             Total des recettes financières        100 857 030 €                0€                    0€    100 857 030 €
+45..1   Chapitres d'opé. pour compte de tiers                                         500 900 €                                     0€       500 900 €    45..2   Chapitre des opé. pour compte de tiers                                       600 000 €       137 700 €                     0€        737 700 €
+                                Total des dépenses réelles d'investissement       279 683 651 €     10 337 478 €           11 724 592 €   301 745 721 €                              Total des recettes réelles d'investissement          234 835 181 €       6 320 305 €                    0€    241 155 486 €
+                                                                                                                                                          021     Virement de la section de fonctionnement                                            0€                                     0€              0€
+040     Opérat° ordre transfert entre sections                                    122 874 000 €                                     0€    122 874 000 €   040     Opérat° ordre transfert entre sections                                  156 503 305 €                                      0€    156 503 305 €
+041     Opérations patrimoniales                                                    22 999 000 €                                    0€     22 999 000 €   041     Opérations patrimoniales                                                  22 999 000 €                                     0€     22 999 000 €
+                               Total des dépenses d'ordre d'investissement        145 873 000 €               0€                    0€    145 873 000 €                              Total des recettes d'ordre d'investissement          179 502 305 €                0€                    0€    179 502 305 €
+                                 TOTAL                                            425 556 651 €     10 337 478 €           11 724 592 €   447 618 721 €                                  TOTAL                                            414 337 486 €       6 320 305 €                    0€    420 657 791 €
+D001    Solde d'exécution négatif reporté ou anticipé                                        0€                                     0€              0€    R001    Solde d'exécution positif reporté ou anticipé                             35 701 671 €                                            35 701 671 €
+                          TOTAL des dépenses d'investissement cumulées            425 556 651 €     10 337 478 €           11 724 592 €   447 618 721 €                         TOTAL des recettes d'investissement cumulées              450 039 157 €       6 320 305 €                    0€    456 359 462 €
+
+
+
+
+                                                                                                                                    Page 10 sur 10
+

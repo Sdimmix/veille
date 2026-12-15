@@ -587,28 +587,28 @@
   "title": "Société d’économie mixte Assemblia - Cahier n° 2 - Gouvernance, activités et situation financière (Puy-de-Dôme)",
   "first_seen": "2026-12-04",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/ARA202660.pdf",
-  "file": "2026-12-04_ccomptes_societe-d-economie-mixte-assemblia-cahier-n-2-gouvernance-activites-et-situation.txt",
+  "file": null,
   "chars": 232875
  },
  "/fr/publications/les-organismes-de-gestion-collective-face-aux-enjeux-de-la-revolution-numerique": {
   "title": "Les organismes de gestion collective face aux enjeux de la révolution numérique",
   "first_seen": "2026-12-04",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261203-rapport-annuel-2026-CCOGDA.pdf",
-  "file": "2026-12-04_ccomptes_les-organismes-de-gestion-collective-face-aux-enjeux-de-la-revolution-numerique.txt",
+  "file": null,
   "chars": 558393
  },
  "/fr/publications/commune-daugirein-ariege-0": {
   "title": "Commune d'Augirein (Ariège)",
   "first_seen": "2026-12-04",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/OCA2026-09-026%202%C3%A8me%20avis.pdf",
-  "file": "2026-12-04_ccomptes_commune-d-augirein-ariege.txt",
+  "file": null,
   "chars": 23611
  },
  "/fr/publications/ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-culture": {
   "title": "Ville de Nancy - Le financement et le suivi des Maisons des Jeunes et de la Culture (Meurthe-et-Moselle)",
   "first_seen": "2026-12-04",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202652.pdf",
-  "file": "2026-12-04_ccomptes_ville-de-nancy-le-financement-et-le-suivi-des-maisons-des-jeunes-et-de-la-cultur.txt",
+  "file": null,
   "chars": 164608
  },
  "/fr/publications/le-lycee-paul-gauguin-polynesie-francaise": {
@@ -787,5 +787,31 @@
   "title": "Commune de Canala (2e avis budgétaire - budget annexe de l'eau, vote en déséquilibre) (Nouvelle-Calédonie)",
   "first_seen": "2026-12-12",
   "pdf": null
+ },
+ "/fr/publications/communaute-de-communes-du-pays-de-fontenay-vendee-vendee": {
+  "title": "Communauté de communes du Pays de Fontenay-Vendée (Vendée)",
+  "first_seen": "2026-12-15",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-234%20CC_Pays_Fontenay-Vendee.pdf",
+  "file": "2026-12-15_ccomptes_communaute-de-communes-du-pays-de-fontenay-vendee-vendee.txt",
+  "chars": 199067
+ },
+ "/fr/publications/centre-hospitalier-universitaire-chu-de-nantes-loire-atlantique-3": {
+  "title": "Centre hospitalier universitaire (CHU) de Nantes (Loire-Atlantique)",
+  "first_seen": "2026-12-15",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-237%20CHU%20de%20Nantes.pdf",
+  "file": "2026-12-15_ccomptes_centre-hospitalier-universitaire-chu-de-nantes-loire-atlantique.txt",
+  "chars": 275607
+ },
+ "/fr/publications/communaute-dagglomeration-du-nord-basse-terre-guadeloupe-4": {
+  "title": "Communauté d'agglomération du Nord Basse-Terre (Guadeloupe)",
+  "first_seen": "2026-12-15",
+  "pdf": null
+ },
+ "/fr/publications/departement-de-la-gironde-gironde-2e-avis-1": {
+  "title": "Département de la Gironde (Gironde) (2e avis)",
+  "first_seen": "2026-12-15",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/NAA2026-0148_0.pdf",
+  "file": "2026-12-15_ccomptes_departement-de-la-gironde-gironde-2e-avis.txt",
+  "chars": 49334
  }
 }
