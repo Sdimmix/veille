@@ -1,0 +1,2119 @@
+TITRE: Association Musiques d'aujourd'hui au pays de Lorient (MAPL) (Morbihan)
+PAGE: https://www.ccomptes.fr/fr/publications/association-musiques-daujourdhui-au-pays-de-lorient-mapl-morbihan
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-31.pdf
+
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+                           ET SA RÉPONSE
+
+
+
+
+               ASSOCIATION MUSIQUES
+            D’AUJOURD’HUI AU PAYS DE
+                            LORIENT
+
+                                      (Département du Morbihan)
+                                                                        Exercices 2019 à 2025
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés, a
+                    été délibéré par la chambre le 22 septembre 2026.
+
+                               Chambre régionale des comptes Bretagne
+                                     3, rue Robert d’Arbrissel
+                                     35042 RENNES CEDEX
+                                        ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                                      TABLE DES MATIÈRES
+
+TABLE DES MATIÈRES .............................................................................................. 2
+SYNTHÈSE...................................................................................................................... 4
+RECOMMANDATIONS ................................................................................................ 6
+INTRODUCTION ........................................................................................................... 7
+     1 PRÉSENTATION DE « MUSIQUES D’AUJOURD’HUI AU PAYS DE
+       LORIENT », GESTIONNAIRE DE LA SALLE DE MUSIQUE
+       ACTUELLE DE LORIENT ..................................................................................... 8
+        1.1 La rencontre d’une initiative associative et d’une volonté
+            intercommunale .................................................................................................. 8
+        1.2 L’objet social de l’association ............................................................................ 9
+        1.3 Une association dans la tourmente depuis 2023. ................................................ 9
+     2 LA GOUVERNANCE DE L’ASSOCIATION ..................................................... 11
+        2.1 Les membres de l’association........................................................................... 11
+        2.2 L’assemblée générale ....................................................................................... 11
+        2.3 Le conseil d’administration .............................................................................. 12
+            2.3.1 Les stipulations statutaires ...................................................................... 12
+            2.3.2 La mise en œuvre des stipulations statutaires ......................................... 13
+            2.3.3 La prévention des conflits d’intérêts ....................................................... 13
+        2.4 Le bureau .......................................................................................................... 15
+        2.5 Les délégations accordées au sein de l’association .......................................... 16
+     3 UNE SCENE DE MUSIQUE ACTUELLE GEREE DANS UN CADRE
+       CONVENTIONNEL INADEQUAT ..................................................................... 17
+        3.1 Une labellisation « Scène de musique actuelle » ............................................. 17
+            3.1.1 Les modalités de labellisation ................................................................. 17
+            3.1.2 Une labellisation qui implique la signature d’une convention
+                  pluriannuelle d’objectifs (CPO) .............................................................. 18
+        3.2 La délégation de service public avec Lorient Agglomération pallie
+            l’absence de convention pluriannuelle d’objectifs ........................................... 19
+            3.2.1 Les stipulations principales du contrat .................................................... 19
+            3.2.2 Les modalités de suivi et d’évaluation de la DSP ................................... 20
+        3.3 Le cadre conventionnel incompatible avec l’établissement d’une
+            délégation de service public ............................................................................. 20
+     4 L’ACTIVITE DE L’ASSOCIATION .................................................................... 23
+        4.1 La diffusion de spectacles ................................................................................ 23
+
+
+
+
+                                                                    2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             4.1.1 Une baisse significative des concerts depuis 2022.................................. 23
+             4.1.2 L’origine géographique des groupes ....................................................... 24
+             4.1.3 L’origine et l’âge des spectateurs ............................................................ 25
+             4.1.4 Une tarification contrainte ....................................................................... 25
+             4.1.5 Un résultat par spectateur qui s’améliore. ............................................... 26
+        4.2 Le soutien à la création ..................................................................................... 27
+            4.2.1 L’accès aux studios de répétition et d’enregistrement. ........................... 27
+            4.2.2 L’accompagnement des groupes et les résidences .................................. 28
+        4.3 L’activité artistique et culturelle (EAC) ........................................................... 28
+     5 LES COMPTES ET LA SITUATION FINANCIÈRE .......................................... 30
+        5.1 La situation financière de l’association ............................................................ 30
+            5.1.1 Le compte de résultat .............................................................................. 30
+                5.1.1.1 L’évolution des principaux produits ....................................................................... 32
+                5.1.1.2 L’évolution des principales charges d’exploitation ................................................ 33
+             5.1.2 Le bilan .................................................................................................... 34
+        5.2 Le résultat 2025 et le projet de budget pour 2026 ............................................ 36
+            5.2.1 Le projet de résultat 2025 ........................................................................ 36
+            5.2.2 Le budget prévisionnel 2026 ................................................................... 38
+     6 LES RESSOURCES HUMAINES ........................................................................ 39
+        6.1 Une direction intérimaire pendant trois ans. .................................................... 39
+        6.2 Un climat social tendu ...................................................................................... 40
+        6.3 Une baisse des effectifs de l’association .......................................................... 40
+        6.4 Les contrats de travail et rémunération des salariés en CDI ............................ 41
+        6.5 L’évaluation des salariés .................................................................................. 42
+        6.6 Le temps de travail ........................................................................................... 42
+        6.7 Les frais de déplacement et autres frais............................................................ 43
+ANNEXE ........................................................................................................................ 44
+        Annexe n° 1. Réponse de la Présidente en fonction ............................................... 45
+
+
+
+
+                                                                     3
+                            ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                                      SYNTHÈSE
+
+
+       Des difficultés induites par une activité mal maitrisée en 2022
+        L’association Musiques d’aujourd’hui au pays de Lorient (MAPL) est gestionnaire de
+la salle de musiques actuelles de Lorient, Hydrophone, construite dans l’ancienne base de
+sous-marins. A ce titre, elle organise chaque année une trentaine de concerts, accueille des
+musiciens dans ses studios de répétition et mène des actions de sensibilisation auprès de
+différents publics, en particulier en milieu scolaire.
+        Elle bénéficie depuis 2010 de la labellisation « Scène de musiques actuelles » (SMAC),
+attribuée par le ministère de la culture, au titre de laquelle elle exerce des missions de service
+public dans le champ des musiques actuelles, en matière de diffusion, d’accompagnement
+artistique et d’actions éducatives et culturelles.
+         Après l’ouverture de la salle Hydrophone en 2019 et une activité limitée par la crise
+sanitaire sur la période 2020-2021, l’association a fortement relancé son activité en 2022 avec
+la programmation de 62 concerts. Il en est résulté un important déficit financier. Cette situation,
+outre qu’elle a empêché la finalisation de la convention pluriannuelle d’objectifs qui fait défaut
+depuis de très nombreuses années, a provoqué une grave crise de gouvernance qui s’est soldée
+par la démission de nombreux salariés, dont le directeur et la directrice adjointe. Cette crise a
+rejailli, de manière plus générale, sur le climat social au sein de l’association qui a été
+durablement tendu. Les audits réalisés par les financeurs à la suite de cette crise ont mis en
+évidence la nécessité de revoir le modèle de l’association MAPL et de consolider son
+redressement financier avant d’autoriser le recrutement d’un nouveau directeur.
+
+       Un cadre conventionnel à revoir
+        Depuis 2023, MAPL est engagée dans une nouvelle convention de délégation de service
+public (DSP) avec Lorient agglomération, propriétaire délégant de l’équipement. Si ce contrat
+renvoie pour les missions de service public confiées à MAPL à celles figurant dans le cahier
+des charges de labélisation des SMAC, il confère un rôle prépondérant à l’agglomération par
+rapport aux autres financeurs publics. Parallèlement, l’association n’est pas liée à ses
+partenaires publics par une unique convention pluriannuelle d’objectifs, ainsi qu’il est exigé par
+la réglementation applicables aux structures labellisées, mais des conventions bilatérales.
+        La chambre considère qu’un contrat de DSP conclu par une structure labellisée avec une
+collectivité locale ne peut pas se substituer, ni coexister, avec la convention pluriannuelle
+d’objectifs prévue par l’article 4 du décret n° 2017-432 du 28 mars 2017 relatif aux labels et au
+conventionnement dans les domaines du spectacle vivant. La chambre recommande donc à
+MAPL de conclure dans les meilleurs délais une convention pluriannuelle d’objectifs associant
+l’ensemble de ses partenaires publics et de ne pas renouveler, à son échéance le contrat de DSP
+en cours. Elle devra conclure alors avec Lorient Agglomération une convention d’occupation
+domaniale portant sur la mise à disposition de l’équipement.
+
+
+
+
+                                                4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Une activité en repli jusqu’en 2024 et un rebond en 2025
+        Consécutivement au déficit de l’année 2022, l’association a réduit la diffusion de
+concerts en 2023 et en 2024. En accord avec Lorient Agglomération, elle n’a pas tenté
+d’atteindre les objectifs fixés dans le contrat de délégation de service public, lequel avait été
+conclu fin novembre 2022 avant que le déficit ne soit connu.
+       En 2025, le nombre de spectateurs a dépassé les objectifs chiffrés et le taux de
+remplissage s’est rapproché de l’objectif fixé. La dépense par spectateur a diminué du fait de
+l’amélioration de la fréquentation et de la réduction du cachet des artistes. Pour l’heure, MAPL
+ne dispose pas d’un véritable levier tarifaire dans la mesure où les tarifs sont fixés par Lorient
+Agglomération dans le cadre du contrat de DSP.
+        L’association a renforcé son action de soutien à la création, comme l’atteste la
+fréquentation croissante des studios. Elle a également accompagné davantage de musiciens
+dans une phase de professionnalisation, conformément à ses missions de scènes de musique
+actuelles. En 2023 et 2024, l’activité en matière d’éducation artistique et culturelle a régressé,
+avant de connaître un rebond en 2025. La sensibilisation est principalement menée dans le
+milieu scolaire via des concerts et des ateliers de pratique.
+
+       Un équilibre économique fortement tributaire du financement public
+        La situation financière de l’association apparait assez erratique. Fortement dégradée à
+l’issue de l’exercice 2022 qui a mis en péril la trésorerie de l’association, la situation a été
+rétablie en 2023 et 2024. En 2025, l’association a dégagé un excédent lui permettant de
+reconstituer ses réserves.
+        Cependant, à l’instar des autres SMAC, le modèle économique de MAPL repose sur un
+niveau substantiel de financement public. En 2024, le niveau des subventions publiques de
+l’association représentait 77 % des recettes totales (74 % en 2025 selon les données
+provisoires).
+
+      Une gestion des ressources humaines prudente
+        En lien avec la crise de gouvernance et les tensions sociales qui s’en sont suivies,
+l’association a fortement réduit ses effectifs, en externalisant pour partie les missions de ses
+salariés (administration générale, communication, régie du bâtiment). Ce choix de gestion a
+permis une réduction significative des dépenses de personnel de l’association. Du fait du
+rétablissement de ses comptes, elle envisage de réinternaliser certaines missions. Elle applique
+une politique salariale modérée avec une rémunération proche de minimums conventionnels.
+
+
+
+
+                                                5
+                                        ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                                       RECOMMANDATIONS
+
+Recommandation n° 1. : Définir le cadre d’exercice des délégations de pouvoir et de signature
+dans les statuts ou, le cas échéant, un règlement intérieur. ...................................................... 16
+Recommandation n° 2. : Etablir une convention pluriannuelle d’objectifs, conformément aux
+dispositions de l’article 4 du décret n° 2017-432 du 28 mars 2017 relatif aux labels et au
+conventionnement dans les domaines du spectacle vivant....................................................... 22
+Recommandation n° 3. : A l’expiration du contrat de délégation de service public 2023-2027,
+conclure avec Lorient Agglomération une convention d’occupation domaniale portant sur
+l’Hydrophone. .......................................................................................................................... 22
+
+
+
+
+       Les recommandations et rappels au respect des lois et règlements formulés ci-dessus ne
+sont fondés que sur une partie des observations émises par la chambre. Les destinataires du
+présent rapport sont donc invités à tenir compte des recommandations, mais aussi de
+l’ensemble des observations détaillées par ailleurs dans le corps du rapport et dans son résumé.
+
+
+
+
+                                                                    6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                INTRODUCTION
+
+        La chambre régionale des comptes Bretagne a procédé au contrôle des comptes et de la
+gestion de l’association « Musiques d’aujourd’hui au Pays de Lorient », à compter de
+l’exercice 2019, sur le fondement de l’article L. 211-8 du code des juridictions financières. Ce
+contrôle a été ouvert par lettre du 3 novembre 2025, adressée à la présidente en fonction,
+Mme Kristell Arquetoux.
+       Ses deux prédécesseurs, M. Cédric Orvoën, en fonction jusqu’en juin 2022, et M. Hervé
+Tassin, en fonction entre juin 2022 et décembre 2023, ont été informés par lettre
+du 6 janvier 2026.
+       L’entretien de début de contrôle s’est tenu le 24 novembre 2025 avec Mme Arquetoux.
+       L’entretien de fin de contrôle, prévu par l’article L. 243-1 du code des juridictions
+financières, s’est tenu le 20 mars 2026 avec la présidente en fonction et ses prédécesseurs.
+       La chambre a arrêté ses observations provisoires lors du délibéré du 28 avril 2026.
+       Le rapport d’observations provisoires a été notifié le 30 juin 2026 à Mme Arquetoux,
+MM. Orvoën et Tassin, au directeur des affaires culturels de Bretagne (DRAC) et au président
+de Lorient Agglomération.
+       La réponse de la présidente en fonction de l’association MAPL a été enregistrée au
+greffe de la chambre le 30 juillet 2026. Les réponses du DRAC et du président de Lorient
+Agglomération ont été reçues respectivement les 22 juillet et 21 août 2026. Les deux anciens
+présidents de l’association n’ont pas apporté de réponse.
+       Aucune audition devant la chambre régionale des comptes de Bretagne n’a été sollicitée.
+       La chambre a arrêté ses observations définitives le 22 septembre 2026.
+
+
+
+
+                                               7
+                             ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+1 PRÉSENTATION DE « MUSIQUES D’AUJOURD’HUI AU PAYS
+  DE LORIENT », GESTIONNAIRE DE LA SALLE DE MUSIQUE
+  ACTUELLE DE LORIENT
+
+
+1.1 La rencontre d’une                  initiative     associative      et    d’une      volonté
+    intercommunale
+
+       Créée en 1993, l’association « Musiques d’aujourd’hui au Pays de Lorient » (MAPL) a
+porté pendant 3 ans la préfiguration des studios de répétition et d’enregistrement, sous les halles
+de Merville à Lorient. Elle est ensuite devenue occupante d’une salle de spectacle de 350 places,
+dénommée le Manège, également propriété de la ville.
+        En 2002, Lorient Agglomération a souhaité accompagner cet engagement associatif en
+reconnaissant un intérêt communautaire à la gestion de ces deux équipements, appartenant à la
+commune de Lorient. Dans la foulée, cette collectivité a ensuite délégué à l’association la
+gestion des studios de répétition ainsi que la promotion des musiques actuelles, par le biais d’un
+contrat de délégation de service public d’une durée de 8 ans (2002 à 2009) renouvelé ensuite à
+deux reprises (2010 à 2016, puis 2017 à 2022).
+       En 2013, le conseil communautaire de Lorient Agglomération a validé l’implantation
+d’un nouveau lieu pour musiques actuelles dans le bloc K2 de l’ancienne Base de sous-marins,
+face au sous-marin Flore.
+        Ce nouvel équipement, dénommé Hydrophone a été inauguré en 2019. Il s’étend sur
+environ 2 300 m² et comprend une salle de diffusion de 500 places, un espace café club de 200
+places, quatre studios de répétition, un studio équipé d’une régie et un local de musique assistée
+par ordinateur. Le coût de l’équipement porté par Lorient Agglomération s’est élevé
+à 4,3 M€ HT.
+
+                      Photo n° 1 : Vue de la grande scène et du club
+
+
+
+
+       Source/note : MAPL.
+
+
+
+
+                                                8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Du matériel son et lumière neuf a également été acquis par Lorient-Agglomération pour
+équiper les salles de concert et les studios à hauteur d’1,08 M€ HT.
+       Si une réflexion a été menée pour envisager la création d’une troisième sortie de secours,
+Lorient Agglomération y a renoncé en raison du coût prohibitif des travaux lié à l’épaisseur des
+murs des nefs du bloc K2.
+         Par délibération du 18 octobre 2022, le conseil communautaire a approuvé la conclusion
+avec MAPL, d’un nouveau contrat de DSP couvrant la période 2023-2027 et ayant pour objet
+la gestion et l’animation de l’Hydrophone ainsi que la promotion des musiques actuelles sur le
+territoire de Lorient Agglomération.
+
+
+
+1.2 L’objet social de l’association
+
+       Les statuts actuels de l’association MAPL ont été approuvés le 22 juin 2019.
+        L’association a pour objet de promouvoir, de diffuser, de soutenir et de favoriser la
+création sous toutes ses formes ainsi que, de manière générale, le développement des musiques
+actuelles au Pays de Lorient. Dans ce cadre, elle gère et anime l’Hydrophone, équipement mis
+à sa disposition par Lorient Agglomération dans le cadre d’une délégation de service public.
+       L’article 3 des statuts de 2019 dispose que l’association se donne également pour
+mission d’être un lieu de pratiques d’expérimentations, de recherches, d’échanges, de
+formations, d’informations, de créations, de diffusions et d’innovations culturelles.
+        Son objet social est cohérent avec le cadre de la labellisation des salles de musiques
+actuelles, dont elle bénéficie depuis 2010.
+
+
+
+1.3 Une association dans la tourmente depuis 2023.
+
+        La finalisation du compte de résultat 2022 au printemps 2023 a fait apparaitre un déficit
+de près de 200 000 €, supérieur à 10 % des charges d’exploitation. Aucun dirigeant de
+l’association n’avait été alerté de la dégradation de la situation en cours d’exercice.
+        Ce déficit est né d’une augmentation significative du nombre de concerts organisés (50
+concerts payants et 12 000 spectateurs payants en 2022 contre 28 concerts et 7 637 spectateurs
+payants en 2021). En multipliant le nombre de concerts, l’association a contribué à creuser le
+déficit de son activité de diffusion musicale (cf. tableau n° 3 du 4.1.5). Cette année-là,
+l’association a également rencontré d’autres difficultés telles que la nécessaire relance de
+l’activité après la crise sanitaire, la forte hausse des fluides consécutive à la crise énergétique
+provoquée par la guerre en Ukraine ou encore la disparition progressive des aides
+exceptionnelles liées à la crise sanitaire. Il en est résulté une forte diminution des réserves de
+l’association et de sa trésorerie.
+       La découverte de cette dégradation de la situation financière de l’association a eu
+plusieurs conséquences.
+
+
+
+
+                                                9
+                                ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+         Dans ce contexte, le directeur et la directrice adjointe ont démissionné à l’été 2023. Le
+président de l’association en fonction depuis 2022 a également démissionné en décembre 2023
+et a été remplacé par la vice-présidente.
+       L’association a fortement réduit la programmation du deuxième semestre de
+l’année 2023, à l’instar du festival « Les Indisciplinés »1.
+      Alors qu’elle était en phase de signature, la procédure de renouvellement de la
+convention pluriannuelle d’objectifs, liant l’association avec les financeurs publics, a été
+suspendue.
+        L’association a bénéficié en 2023 de soutiens financiers complémentaires de la part des
+personnes publiques (cf. 5.1.1.1). Parallèlement, Lorient Agglomération a réalisé un audit
+interne sur les finances de l’association tandis que le ministère de la culture a diligenté une
+inspection portant plus globalement sur son fonctionnement (gouvernance, projet artistique et
+culture, situation financière, etc.)2.
+
+
+
+
+1
+  L’association MAPL organise chaque année au mois de novembre un festival de musiques actuelles dans
+l’agglomération de Lorient, en programmant des concerts dans les différentes salles de Lorient Agglomération.
+2
+  Le suivi des préconisations formulées dans le rapport d’inspection est assuré dans le cadre du comité des
+financeurs, qui réunit depuis 2023 l’ensemble des financeurs et l’association, selon une fréquence d’une à trois
+réunions par an.
+
+
+
+
+                                                      10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2 LA GOUVERNANCE DE L’ASSOCIATION
+
+
+2.1 Les membres de l’association
+
+       Les statuts prévoient trois catégories de membres :
+           -   les membres actifs tenus au paiement d’une cotisation annuelle de huit euros ;
+               ce sont principalement des musiciens usagers des studios et des bénévoles qui
+               participent aux événements de la salle ;
+           -   les cinq membres de droit, représentants de Lorient Agglomération ;
+           -   les membres d’honneur, sans voix délibérative (personnes s’étant distinguées par
+               leur action dans le domaine des musiques actuelles ou dans l’activité de
+               l’association).
+       La chambre relève l’existence d’une gouvernance associative ouverte à ses usagers
+(musiciens, bénévoles). En 2024, l’association comptait plus de 600 membres actifs,
+principalement des musiciens adhérents, cinq membres de droit représentant Lorient
+Agglomération et aucun membre d’honneur.
+
+
+
+2.2 L’assemblée générale
+
+       Les statuts prévoient que l’assemblée générale (AG) se réunit au moins une fois par an,
+sur convocation du président.
+       Elle est compétente pour :
+           -   valider les bilans annuels, les rapports moraux, les rapports d’activité et les
+               rapports financiers ;
+           -   valider les affectations comptables légales ;
+           -   élire les administrateurs.
+       Les compétences attribuées par les statuts à l’assemblée générale correspondent à celles
+habituellement confiées à ce type d’assemblée.
+        Durant la période de contrôle, le fonctionnement de l’assemblée générale de
+l’association MAPL a été conforme aux stipulations statutaires. Elle s’est tenue une fois par an.
+Le nombre de participants a évolué de 20 à 67.
+        Cette participation demeure assez faible au regard du nombre de membres actifs de
+l’association.
+
+
+
+
+                                               11
+                           ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                 Tableau n° 1 : Participants aux assemblées générales ordinaires
+
+                    AGO – 29/08/2020                Rapport sur 2019          39
+                    AGO – 29/05/2021                Rapport sur 2020          20
+                    AGO – 09/06/2022                Rapport sur 2021          23
+                    AGO – 28/09/2023                Rapport sur 2022          67
+                    AGO – 13/06/2024                Rapport sur 2023          21
+                    AGO – 01/07/2025                Rapport sur 2024          32
+       Depuis 2023, les procès-verbaux n’indiquent plus les noms des personnes présentes ou
+représentées.
+      La chambre constate que le fonctionnement de l’AG est conforme aux statuts et
+préconise à l’association de compléter à l’avenir les procès-verbaux en mentionnant les
+noms des personnes présentes ou représentées.
+       Elle invite par ailleurs l’association à conduire des actions pour améliorer la
+participation des membres actifs à l’assemblée générale.
+      En réponse aux observations provisoires, la présidente de l’association s’est
+engagée à mettre en œuvre ces deux préconisations.
+
+
+
+2.3 Le conseil d’administration
+
+
+2.3.1 Les stipulations statutaires
+
+       La composition du conseil d’administration est définie comme suit par les statuts :
+           -   dix membres actifs, avec voix délibérative, élus pour des mandats d’une durée
+               de trois ans ;
+           -   cinq membres de droit,             avec voix délibérative, représentant
+               Lorient Agglomération. Ils sont nommés par Lorient Agglomération
+               pour six ans ;
+           -   des membres d’honneur, sans voix délibérative.
+       Le conseil d’administration se réunit au moins quatre fois par an sur convocation du
+président ou sur décision de la majorité des membres du conseil d’administration.
+        Les statuts font du conseil d’administration une instance centrale d’échanges, de
+propositions et de délibérations sur la vie de l’association. A cet effet, ils lui confient des
+fonctions de contrôle et de conseil du bureau et de la direction salariée, d’administration des
+biens et des intérêts de l’association, de souscription des emprunts, d’approbation des comptes
+de l’exercice clos et des conventions conclues par l’association et enfin d’adoption des
+différents règlements intérieurs.
+
+
+
+
+                                               12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.3.2 La mise en œuvre des stipulations statutaires
+
+        En 2021 et 2022, le conseil d’administration ne s’est réuni respectivement que deux et
+trois fois dans l’année, au lieu des quatre fois au moins prévues par les statuts. Il ne compte
+aucun membre d’honneur.
+        Depuis les difficultés rencontrées par l’association en 2023, la participation des
+représentants de Lorient Agglomération aux séances du conseil d’administration a diminué,
+alors que la situation requérait, au contraire, leur présence.
+        Le nombre de membres actifs a varié, passant de 10, prévus par les statuts, à 7 lors du
+conseil d'administration du 13 mai 2025. Le 24 septembre 2025, à l’issue du renouvellement
+triennal et de la démission d’un administrateur, le conseil d’administration comptait neuf
+membres actifs. Pour autant, le quorum prévu par les statuts, de huit membres présents ou
+représentés, a été respecté.
+       Les anciens présidents sont restés membres du conseil d’administration jusqu’à
+l’échéance de leur mandat d’administrateur.
+        Les procès-verbaux du conseil d’administration ne sont pas toujours complets. Ainsi,
+par exemple, l’absence de certains administrateurs n’y est pas systématiquement indiquée. Dans
+sa réponse aux observations provisoires, la présidente de l’association s’est engagée à ce que
+cette information soit mentionnée à l’avenir.
+
+
+2.3.3 La prévention des conflits d’intérêts
+
+        Un dirigeant associatif ou un administrateur se trouve en situation de conflit d’intérêts
+s’il participe à une décision qui lui procure, directement ou indirectement, un avantage. C’est
+le cas s’il participe à une décision lui attribuant ou contribuant à ce qu’il bénéficie d’une
+rémunération ou d’un avantage financier.
+
+       Par délibérations des 24 septembre et 27 novembre 2025, le conseil d’administration a
+décidé de conclure un contrat à durée déterminée de 8 mois (du 1er octobre 2025 au 31 mai
+2026) avec la présidente alors en fonction de l’association, pour la réalisation de missions de
+pilotage et de gestion des ressources humaines, moyennant une rémunération mensuelle nette
+de 1 000 euros3.
+       Toutefois, le 3 février 2026, le bureau de l’association a considéré, « après étude
+approfondie », que « la meilleure solution » était de conclure un contrat de prestation de
+services avec l’association [X] « avec qui [la présidente] collabore régulièrement ». Sur le
+fondement de cette décision prise par le bureau, la vice-présidente de l’association MAPL a
+conclu avec l’association X un contrat « pour une mission d’accompagnement », moyennant
+une rémunération de 16 800 euros HT.
+
+
+
+
+3
+    Respectant le plafond légal de 75 % du SMIC brut applicable aux dirigeants des associations à but non lucratif.
+
+
+
+
+                                                         13
+                             ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+        Il résulte du contradictoire que la présidente alors en fonction de l’association MAPL
+occupait, dans le cadre d’un contrat à durée déterminée d’usage (CDDU), les fonctions de
+directrice de production de l’association X. Au titre de ses fonctions, elle était chargée de la
+coordination et de la production des activités de l’association X. Dans ces conditions, la
+chambre considère qu’elle disposait d’un double intérêt à la conclusion du contrat de prestation
+passé par MAPL avec l’association X : d’une part, en sa qualité de salariée de l’association X
+exerçant des fonctions de direction au sein de cette association, d’autre part, à titre personnel,
+au regard de la rétrocession à son bénéficie d’une partie de la rémunération liée à l’exécution
+de ce contrat.
+        Or, à la lecture du procès-verbal de la réunion du bureau du 3 février 2026, il n’apparaît
+pas que l’intéressée se soit retirée de la séance afin de prévenir la situation de conflit d’intérêts
+dans laquelle elle se trouvait. La chambre relève qu’elle ne s’était pas davantage dispensée de
+participer aux décisions du conseil d’administration des 24 septembre et 27 novembre 2025
+alors même qu’elle était encore plus directement en situation de conflit d’intérêts.
+        Au surplus, le conseil d’administration s’étant prononcé sur un mode et un niveau de
+rémunération, tout changement par rapport au cadre fixé initialement aurait dû, par parallélisme
+des formes, lui être soumis et non pas être décidé par le seul bureau ; ce, d’autant plus, compte
+tenu de la sensibilité du sujet. Le choix opéré par le bureau, pas plus que le contrat conclu avec
+l’association X, ne permettent d’ailleurs de connaître la rémunération dont a, en définitive,
+bénéficié la présidente alors en fonction de MAPL dans le cadre de son activité de salariée au
+sien de l’association X, et au titre de la mission exercée pour son employeur au sein de MAPL.
+        Au-delà de cet épisode qui illustre la situation de conflit d’intérêt dans laquelle peut se
+trouver un administrateur, la chambre relève que les statuts ne comportent aucune stipulation
+sur la situation particulière dans laquelle se trouvent les membres de droit représentant Lorient
+Agglomération, collectivité qui contribue au financement de l’association. La chambre a pu
+constater que ces membres de droit s’abstiennent, en pratique, de participer aux décisions de
+l’assemblée délibérante de Lorient Agglomération qui concernent l’association.
+        Cependant, afin de prévenir les risques de conflit d’intérêts, l’association pourrait
+utilement renforcer les stipulations statutaires en soumettant les administrateurs et les
+dirigeants salariés à une déclaration d’intérêt afin qu’ils puissent mentionner toute
+situation susceptible de créer un conflit d’intérêts.
+       En réponse aux observations provisoires, l’association a indiqué qu’elle va engager
+une révision de ses règles internes (statuts ou règlement intérieur) pour y inclure
+notamment une déclaration d’intérêts applicable aux dirigeants salariés et aux
+administrateurs, une procédure de signalement et d’examen des situations susceptibles de
+faire naitre un conflit d’intérêt et un principe d’abstention de la personne intéressée lors
+des débats et des votes le concernant.
+
+
+
+
+                                                 14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.4 Le bureau
+
+        En vertu des statuts, le bureau est composé a minima d’un président, d’un
+vice-président, d’un trésorier et d’un secrétaire. Il est « mandaté » par le conseil
+d’administration, auquel il rend compte de ses travaux. Il assure le suivi du fonctionnement de
+l’association, prépare les réunions du conseil d’administration et des assemblées générales, suit
+l’application des délibérations. Il élabore le budget prévisionnel et assure son exécution. Il
+arrête les comptes de l’exercice écoulé, soumis à l’approbation du conseil d’administration.
+        De 2019 à 2022, ainsi qu’en 2024, le bureau ne s’est pas réuni au moins dix fois par an,
+contrairement à ce que prévoient les statuts. Aucun procès-verbal du bureau n’a été établi
+en 2021.
+       Trois présidents, dont un démissionnaire pour des raisons de santé, se sont succédé. Si,
+en 2021 et 2025, les membres du bureau ont été renouvelés, les fonctions dirigeantes
+(présidence, secrétariat et trésorerie) ont connu une stabilité. Le bureau compte désormais sept
+membres4.
+        Les difficultés rencontrées par l’association en 2023 ont affecté le fonctionnement du
+bureau et nui aux relations de ses membres avec l’équipe salariée. En effet, après la démission
+du directeur et de la directrice adjointe en 2023, le bureau de l’association a dû pallier l’absence
+d’équipe de direction, malgré la nomination du directeur artistique comme directeur par intérim
+à compter de décembre 20235. De fait, le rôle du bureau a été renforcé à travers l’exercice de
+certaines missions de direction, en particulier la gestion des ressources humaines. Les membres
+du conseil d’administration ont exprimé des réserves quant à la qualité des échanges
+d’informations avec le bureau.
+       Au cours de l'année 2025, le bureau a été assisté par un prestataire extérieur pour mettre
+en place une stratégie de communication visant à renouveler les membres bénévoles du conseil
+d'administration et à recruter de nouveaux administrateurs.
+        Ce prestataire a également servi d’intermédiaire entre l’équipe salariée et la
+gouvernance, notamment dans la gestion des conflits internes. Cependant, l’équipe salariée,
+souhaitant un rapprochement direct avec le bureau, a refusé de collaborer avec ce prestataire,
+conduisant à la fin de sa mission le 30 septembre 2025 ; à la suite de quoi, une réunion
+mensuelle a été organisée entre le bureau et l’équipe salariée. Dans l’attente d’une nouvelle
+direction, la présidente en fonction a continué d’assurer l’essentiel des missions RH, dans des
+conditions non validées par le conseil d’administration (cf. 2.3).
+       Dans sa réponse aux observations provisoires, la président de l’association souligne
+que depuis l’arrivée d’une nouvelle directrice en mai 2026, les conditions normales de
+fonctionnement de la gouvernance ont été rétablies et renforcées avec des réunions du CA
+et du bureau à un rythme conforme aux statuts.
+
+
+
+
+4
+ Une présidente, deux vice-présidents, un trésorier, un vice-trésorier, un secrétaire, un vice-secrétaire.
+5
+  L’avenant au contrat de travail du directeur artistique conclu le 15 décembre 2023 prévoit qu’il exercera les
+fonctions de directeur « jusqu’au recrutement effectif d’une nouvelle direction salariée ».
+
+
+
+
+                                                     15
+                            ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+2.5 Les délégations accordées au sein de l’association
+
+        Les statuts n’encadrent pas les délégations de pouvoir ou de signature susceptibles d’être
+accordées au directeur ou au président, et, plus généralement à tout dirigeant ou salarié de
+l’association. Ce silence des statuts n’est pas comblé par un règlement intérieur, l’association
+n’en disposant pas.
+       Au surplus, les statuts ne définissent pas précisément les compétences du président,
+hormis sa fonction de représentation de l’association « dans tous les actes juridiques… et dans
+toute action judiciaire ».
+        Cette double lacune affecte la régularité des délégations de signature qui ont été
+accordées par la présidente qui ne pouvait déléguer que les pouvoirs qu’elle détient en vertu
+des statuts. Alors que les statuts ne lui confèrent aucun pouvoir en la matière, la présidente a
+accordé au directeur intérimaire une délégation à fin de signature « des documents
+administratifs et comptables relatifs à l’engagement des dépenses de l’association
+jusqu’à 5 000 € ». Il en va de même des délégations accordées pour les contrats de travail à
+durée déterminée n’excédant pas un mois.
+        La chambre recommande à l’association d’intégrer dans ses statuts ou, le cas
+échéant, dans un futur règlement intérieur, le cadre d’exercice des délégations de pouvoir
+et de signature.
+
+
+ Recommandation n° 1. : Définir le cadre d’exercice des délégations de pouvoir et de
+ signature dans les statuts ou, le cas échéant, un règlement intérieur.
+
+          Dans sa réponse aux observations provisoires, la présidente de l’association s’est
+engagée à saisir l’occasion d’une prochaine révision des statuts ou l’adoption d’un règlement
+intérieur, pour que soient mieux définies, d’une part, les compétences respectives du président,
+du bureau, du conseil d’administration et de la direction salariée, d’autre part, les conditions
+d’octroi des délégations de pouvoirs et de signature et, enfin, les règles de traçabilité et
+d’information des instances.
+
+
+
+
+                                               16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3 UNE SCENE DE MUSIQUE ACTUELLE GEREE DANS UN
+  CADRE CONVENTIONNEL INADEQUAT
+
+
+3.1 Une labellisation « Scène de musique actuelle »
+
+       Créé en 1996, le label « Scène de musiques actuelles » (SMAC) a succédé au
+programme « Cafés-musique ». Les structures labellisées ont pour principal objectif de
+favoriser, accompagner et promouvoir la création musicale défendue par des artistes
+professionnels aussi bien qu’amateurs.
+
+                                Le cadre juridique applicable
+L’article 3 de la loi du 7 juillet 2016 relative à la liberté de création dispose que « l’Etat, à
+travers ses services centraux et déconcentrés, les collectivités territoriales et leurs groupements
+ainsi que leurs établissements publics définissent et mettent en œuvre (…) une politique de
+service public construite en concertation avec les acteurs de la création artistique. (…) Dans
+l'exercice de leurs compétences, l'Etat, les collectivités territoriales et leurs groupements ainsi
+que leurs établissements publics veillent au respect de la liberté de programmation artistique ».
+Pour assurer l’équilibre entre mise en œuvre de cette politique de service public et liberté de la
+création, l’article 5 de la même loi prévoit que le ministre de la culture « peut attribuer des
+labels aux structures, (…) qui en font la demande et dont le projet artistique et culturel présente
+un intérêt général pour la création artistique dans les domaines du spectacle vivant ou des arts
+plastiques ».
+Ces labels sont régis par le décret n° 2017-432 du 28 mars 2017 relatif aux labels et au
+conventionnement dans les domaines du spectacle vivant et des arts plastiques. Le label « scène
+de musiques actuelles » (SMAC) est concerné par l’alinéa 11° de l’article 1er de ce décret.
+Ce décret, précisé par l’arrêté du 5 mai 2017 fixant le cahier des charges relatif au label « Scène
+de Musiques Actuelles-SMAC », organise la liberté de création des structures labellisées de
+deux façons : il fait reposer l’attribution du label sur la définition partenariale d’un projet
+artistique et culturel proposé par la structure et il instaure une procédure visant à garantir la
+désignation transparente et l’autonomie d’action du directeur.
+
+
+3.1.1 Les modalités de labellisation
+
+        Les structures souhaitant être labellisées SMAC doivent présenter un projet artistique et
+culturel d’intérêt général dans le champ des musiques actuelles auxquelles peuvent s’articuler
+d’autres disciplines artistiques.
+
+
+
+
+                                                17
+                                ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+        Leurs missions principales s’articulent autour de trois axes majeurs :
+            la création, la production et la diffusion d’œuvres musicales ;
+            le soutien aux pratiques musicales pour les professionnels et les amateurs ;
+            l’action culturelle.
+        À ce titre, elles assurent la diffusion régulière de concerts de musiques actuelles dans
+leur acception la plus large et dans toute leur diversité (rap, musiques électroniques, pop, rock,
+jazz, musiques traditionnelles, musiques du monde etc.).
+        À travers leurs missions de soutien à la création et à l’accompagnement des pratiques
+artistiques, elles accueillent des répétitions, des résidences de création et proposent aux artistes
+des temps de formation et de conseil adaptés à leurs projets.
+       Enfin, les SMAC développent des programmes d’actions culturelles sur leur territoire
+et encouragent la participation des habitants au projet artistique et culturelle de la structure.
+       La région Bretagne compte huit structures bénéficiant du label SMAC : deux SMAC
+dans le Morbihan6, trois dans le Finistère7, deux en Ille-et-Vilaine8 et une dans les
+Cotes-d’Armor9.
+
+
+3.1.2 Une labellisation qui implique la signature d’une convention pluriannuelle
+      d’objectifs (CPO)
+
+        En vertu des dispositions du décret du 28 mars 2017 et de l’arrêté du 5 mai 2017, la
+labellisation entraine l’obligation de signer, pour une durée de quatre ans, une convention
+pluriannuelle d’objectifs entre « la Scène de Musiques Actuelles » et l’État, et, le cas échéant,
+les collectivités territoriales et leurs groupements partenaires.
+        Tout nouveau directeur d’une structure labellisée doit élaborer sa première convention
+dans un délai n’excédant pas six mois après sa prise de fonction. Cette convention a pour objet
+de définir les conditions de mise en œuvre et d’évaluation du projet artistique et culturel sur
+lequel il a été recruté, à travers des objectifs concrets et mesurables.
+        « Un an et au plus tard six mois avant l’échéance de la convention », la direction de la
+structure bénéficiaire du label présente aux partenaires publics une autoévaluation qui prend la
+forme d’un bilan argumenté des actions développées et de la réalisation des objectifs.
+
+
+
+
+6
+  L’Hydrophone à Lorient et l’Echonova à Vannes.
+7
+  La Carène et les Plages magnétiques à Brest, Run ar Puns à Châteaulin.
+8
+  L’Antipode et l’association Trans Musicales à Rennes.
+9
+  Bonjour Minuit à Saint Brieuc.
+
+
+
+
+                                                      18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Si MAPL a bien conclu, le 15 juillet 2010, une CPO avec l’État couvrant la
+période 2010-2012, cette convention n’associait pas les collectivités locales. Par la suite,
+aucune autre CPO n’a été conclue, y compris après l’entrée en vigueur du décret
+du 28 mars 2017 et de l’arrêté du 5 mai 2017 qui la rendaient pourtant obligatoire pour une
+structure labellisée. Depuis 2017, le fonctionnement de MAPL ne respecte donc pas le cadre
+réglementaire applicable au label SMAC. L’association a néanmoins été liée à ses différents
+financeurs publics, notamment l’État, par des conventions bilatérales fixant les engagements de
+chacune des deux parties.
+        L’association a établi un projet de CPO lors du premier semestre 2023, après la
+finalisation de la DSP pour la période 2023-2026. Ce projet présenté lors du conseil
+communautaire de Lorient Agglomération en juin 2023, n’est pas parvenu à son terme, en raison
+des difficultés financières rencontrées par l’association et de la démission du directeur (cf. 1.3).
+
+
+
+3.2 La délégation de service public avec Lorient Agglomération pallie
+    l’absence de convention pluriannuelle d’objectifs
+
+        Dans la continuité des précédents (cf. 1.1), Lorient Agglomération et MAPL ont conclu,
+le 9 décembre 2022, un nouveau contrat de délégation de service public, pour une durée de 5 ans
+courant à compter du 1er janvier 2023.
+
+
+3.2.1 Les stipulations principales du contrat
+
+       Le contrat a pour objet de confier à MAPL la gestion et l’animation d’Hydrophone ainsi
+que la promotion des musiques actuelles sur le territoire de Lorient Agglomération. Ces
+missions correspondent pour parties à celles prévues dans le cahier des charges des SMAC.
+       L’article 16 du contrat de DSP précise que la rémunération de MAPL est tirée des
+produits de sa gestion et de l’exploitation du service ainsi que d’une contribution financière10
+versée par l’autorité concédante.
+        À ce titre, l’association bénéficie des produits de l’exploitation et notamment des
+recettes encaissées sur la base des tarifs arrêtés par le conseil communautaire et des recettes des
+activités annexes (telles que les recettes de bar).
+       MAPL assume l’ensemble des charges afférentes à l’exploitation du service et
+notamment celles liées à l’entretien des biens affectés au service, à leur promotion ainsi que les
+charges de personnel.
+
+
+
+
+10
+  Définie à l’article 21 du contrat à hauteur de 692 498 € en 2023 puis majoré de 2 % par an, à laquelle s’ajoute
+une contribution additionnelle au coût des fluides, dans l’hypothèse d’une hausse de plus de 20 % de l’assiette.
+
+
+
+
+                                                      19
+                             ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+3.2.2 Les modalités de suivi et d’évaluation de la DSP
+
+       L’article 24 détaille les éléments devant figurer dans le rapport annuel du
+concessionnaire, à savoir les données comptables ainsi qu’un compte rendu d’animation
+comprenant les ratios de fonctionnement et de fréquentation d’Hydrophone et de promotion des
+musiques actuelles, au regard des valeurs cibles fixées par l’annexe 12 du contrat.
+       Cette obligation a été formellement mise en œuvre par l’association. Toutefois, celle-ci
+ne se réfère plus désormais aux indicateurs et valeurs cibles du contrat de DSP mais à ceux
+figurant dans le projet avorté de convention pluriannuelle d’objectifs.
+       À titre d’exemple, la grille annexée à la DSP prévoyait un objectif annuel
+de 40 concerts, un nombre de spectateurs payants de 8 600 quand la grille utilisée
+prévoit 10 300 spectateurs, sans mentionner d’objectifs de concerts.
+       De plus, cette démarche d’évaluation s’articule de manière imparfaite avec le contenu
+des rapports d’activité. Ainsi, la grille des indicateurs recense les résidences de création ou de
+préproduction, sans que ces données ne figurent dans les rapports annuels. Il en est de même
+pour certains indicateurs d’éducation artistique et culturelle.
+
+
+
+3.3 Le cadre conventionnel incompatible avec l’établissement d’une
+    délégation de service public
+
+        Dès lors que l’Association MAPL a sollicité et obtenu de l’État le label SMAC, son
+activité est soumise aux dispositions applicables aux labels délivrés par le ministère de la
+Culture.
+        Ce cadre juridique apparaît incompatible avec l’exercice, sur le même champ d’activité,
+d’un service public d’intérêt communautaire dont la gestion serait confiée par Lorient
+Agglomération à l’association, par le biais d’un contrat de DSP11, comme l’a d’ailleurs rappelé
+l’inspection générale du ministère de la culture dans son rapport d’avril 2024.
+        D’une part, le label SMAC est l’« agrément » par l’État d’une démarche culturelle initiée
+par l’opérateur associatif tandis qu’une délégation de service public consiste, pour une
+collectivité, à confier à un opérateur la gestion d’une mission de service public, dans le respect
+des règles de la commande publique.
+       Le rôle joué par Lorient Agglomération dans la genèse de MAPL (cf. 1.1) explique
+probablement le maintien puis le renouvellement d’une DSP alors même que les règles régissant
+depuis 2017 les structures labellisées auraient dû conduire à renoncer à ce cadre contractuel
+devenu inadapté.
+        Depuis l’expiration de la CPO parvenue à échéance en 2013, Lorient Agglomération
+s’est substituée facialement à travers le contrat de DSP, à l’État et aux autres partenaires publics
+pour définir le cahier des charges applicables à la mission artistique et culturelle ainsi que les
+objectifs financiers assignés à MAPL.
+
+
+11
+     Association "Le Channel, scène nationale" (Pas-de-Calais) | Cour des comptes
+
+
+
+                                                20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Ce contrat octroie de fait un rôle prépondérant à Lorient Agglomération alors que la
+réglementation applicable aux structures labelisées organise une supervision partenariale et
+collégiale de la part des financeurs publics
+       Cette anomalie juridique est toutefois quelque peu atténuée au cas d’espèce dans la
+mesure où le cahier des charges de la DSP recoupe celui du label SMAC et qu’aucune clause
+du contrat ne confère à Lorient Agglomération un droit de regard sur l’activité de l’association
+de nature à restreindre sa liberté de programmation.
+        Néanmoins, trois éléments au moins témoignent de l’inadaptation d’un double
+conventionnement (CPO et contrat de DSP). D’une part, il n’appartient pas à un des financeurs
+publics d’une structure labellisée de fixer les tarifs des spectacles. Or, tel est bien le cas en
+l’espèce puisque les tarifs appliqués par MAPL sont fixés par Lorient Agglomération dans le
+cadre du contrat de DSP. D’autre part, s’il n’est pas anormal qu’un financeur public participe
+aux instances décisionnelles d’une structure labellisée, il n’en va pas de même de la
+participation d’un délégant aux instances décisionnelles de son délégataire. Or, tel est le cas en
+l’espèce puisque le conseil d’administration de MAPL comprend cinq membres de droit
+représentant Lorient Agglomération. Enfin, l’attribution d’une DSP implique l’exercice par la
+collectivité délégante d’un contrôle sur l’activité du délégataire alors que, à l’inverse, les
+dispositions applicables aux structures labellisées garantissent au bénéfice des structures
+labellisées une autonomie de programmation.
+       Dans sa réponse, le président de Lorient agglomération a précisé que la collectivité a
+toujours veillé à suivre les propositions tarifaires de son exploitant, que ses représentants au
+sein du CA de l’association se déportent lors du vote en conseil communautaire des
+délibérations portant sur les subventions ou conventions et, enfin, que le contrat de DSP ne
+porte pas atteinte au principe d’autonomie de programmation de MAPL dans la mesure où
+aucune clause ne confère à Lorient Agglomération un droit de regard en la matière.
+        La chambre considère toutefois que les précautions ainsi prises par Lorient
+Agglomération ne sont pas de nature à justifier l’existence d’un double conventionnement. Elle
+invite donc l’association à se rapprocher de son délégant actuel et des autres financeurs pour
+régulariser le cadre dans lequel elle inscrit son action.
+        Le montage contractuel adéquat consisterait, selon la chambre, à articuler une
+convention pluriannuelle d’objectifs, répondant aux exigences fixées par l’article 4 du décret
+du 28 mars 2017, et une convention d’occupation domaniale par laquelle Lorient
+Agglomération mettrait l’équipement Hydrophone à disposition de MAPL dans des conditions
+à définir par les deux parties. Aux termes de l’article 2125-1 du code général de la propriété des
+personnes publiques domaine public « (…) l’autorisation d'occupation ou d'utilisation du
+domaine public peut être délivrée gratuitement aux associations à but non lucratif qui
+concourent à la satisfaction d'un intérêt général ».
+
+
+
+
+                                               21
+                           ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+ Recommandation n° 2. : Etablir une convention pluriannuelle d’objectifs,
+ conformément aux dispositions de l’article 4 du décret n° 2017-432 du 28 mars 2017
+ relatif aux labels et au conventionnement dans les domaines du spectacle vivant.
+
+
+ Recommandation n° 3. : A l’expiration du contrat de délégation de service public
+ 2023-2027, conclure avec Lorient Agglomération une convention d’occupation
+ domaniale portant sur l’Hydrophone.
+
+       En réponse aux observations provisoires, la présidente de l’association et le président
+de Lorient Agglomération ont indiqué que la durée du contrat de DSP sera prolongée d’une
+année par avenant afin d’engager une étude sur le modèle de gestion de ce service public
+(analyse juridique et financière).
+
+
+
+
+                                             22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 L’ACTIVITE DE L’ASSOCIATION
+
+
+4.1 La diffusion de spectacles
+
+
+4.1.1 Une baisse significative des concerts depuis 2022
+
+
+
+Même si elle constitue un cadre juridique inadéquat, la DSP 2023-2027 fixe des objectifs pour
+la diffusion de concerts qui, à défaut de CPO, permettent de porter une appréciation sur
+l’activité de l’association. Le contrat de DSP prévoit :
+- une augmentation régulière de la fréquentation payante (8 600 spectateurs en 2023, 8 700
+spectateurs en 2024, 8 800 spectateurs en 2025) ;
+- une augmentation du taux de places vendues par rapport à la jauge (60 % en 2023, 65 %
+en 2024 et 70 % en 2025) ;
+- la programmation de 40 concerts par an (sans augmentation entre 2023 et 2024) ;
+- la programmation de groupes étrangers dans la limite de 20 % de la programmation totale.
+
+
+
+        Le nombre très important des concerts organisés en 2022 (62 contre 29 en 2019) a placé
+l’association en difficulté financière (cf. 1.3). Dans ces conditions, à compter de 2023, MAPL
+a volontairement réduit le nombre de concerts : 25 concerts ont été diffusés en 2023, 33 en 2024
+et 32 en 2025. Si l’association s’est ainsi écartée de l’objectif de 40 concerts par an fixé dans le
+contrat de DSP, elle l’a fait en concertation avec Lorient Agglomération. Au moment de la
+conclusion de ce contrat en novembre 2022, la collectivité délégante n’avait pas connaissance
+du déficit de l’exercice 2022.
+       Le pourcentage de gratuité en 2022 représentait presque un tiers des spectateurs. Ce
+niveau de gratuité s’explique en partie par l’organisation d’un festival gratuit « Dehors » qui a
+généré 1475 entrées.
+
+
+
+
+                                                23
+                                 ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                         Tableau n° 2 : Evolution du nombre de concerts depuis 2019
+
+                                 2019       2020      2021      2022       2023       2024     2025
+   Nombre concerts payants        26         8           28      50         17         27       27
+   Nombre concerts gratuits        3         0           2       12         8           6        5
+      Nombre concerts             29         8           30      62         25         33       32
+    Fréquentation payante        5 261     1 605      7 637     12 017     6 592      7 718    9 405
+    Fréquentation gratuite       1 408      296       1 206     4 331      1 988      1 696    1 103
+    Fréquentation totale         6 669     1 901      8 843     16 348     8 580      9 414    10 508
+       Jauge théorique          13 148     2 738     11 741     24 967     9 667      13 779   13 720
+        % de la jauge            40 %      58,6 %     65 %      48,1 %    68,2 %      56 %     68,5 %
+          % gratuité            21,1 %     15,6 %    13,6 %     32,4 %    23,2 %      18 %     10,5%
+     Nombre de groupes
+      accueillis                  76         32          94      142        45         25       66
+    Fréquentation festival       5 668                4 749     6 326      1 416      4 344    3 296
+ Source/note : Association MAPL.
+
+
+        Le nombre de spectateurs payants a fortement diminué en 2023, en lien avec la réduction
+du nombre de concerts. En 2023 et 2024, le nombre de spectateurs payants est inférieur à
+l’objectif chiffré défini dans la DSP, mais cet objectif est dépassé en 2025.
+       Le taux de remplissage de la jauge a connu de fortes fluctuations et n’atteint pas, sauf
+en 2023, l’objectif fixé par la DSP.
+
+
+4.1.2 L’origine géographique des groupes
+
+        L’origine géographique des groupes a évolué depuis 2022 avec une part accrue des
+artistes français en 2024. L’association a convergé en 2024 avec l’objectif de 20 % d’artistes
+d’origine étrangère défini dans la DSP.
+
+
+
+
+                                                    24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                        Graphique n° 1 : Origine géographique des groupes
+
+
+
+
+          Source/note : RAD 2024.
+
+
+
+4.1.3 L’origine et l’âge des spectateurs
+
+        Aucune information sur l’origine des spectateurs ou leur âge ne figure dans les rapports
+d’activité.
+        À partir d’une exploitation du logiciel de billetterie, l’association a indiqué à la chambre
+que la moitié des spectateurs ne provient pas de Lorient Agglomération et que la catégorie d’âge
+la plus représentée est celle des 45-59 ans, devant les 35-44 ans.
+       Toutefois, reposant sur un échantillon de 3 200 spectateurs, soit un tiers de la
+fréquentation annuelle, ces données ne sont pas parfaitement fiables.
+       La chambre invite donc l’association à améliorer sa connaissance du profil des
+spectateurs, ce à quoi elle s’est engagée.
+
+
+4.1.4 Une tarification contrainte
+
+        Annexée au contrat de DSP 2023-2027, la grille tarifaire est revue chaque année, par le
+conseil communautaire de Lorient Agglomération, ce qui n’est pas sans poser de difficultés
+s’agissant de l’activité d’une structure labellisée (cf. 3.3).
+
+
+
+
+                                                25
+                                         ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+        Par rapport à la prévision initiale, ces tarifs ont été relevés d’un à cinq euros pour la
+ saison 2026. A titre d’exemple, le tarif le plus élevé a été majoré de 29 à 34 € et la carte
+ d’abonné12 de 12 à 15 €.
+         Les tarifs sont classés selon sept catégories tarifaires. La tarification diffère en fonction
+ de la notoriété des artistes. Sur place les tarifs varient de 11 à 34 €.
+         De manière exceptionnelle et dans la limite de cinq spectacles par an, MAPL est
+ désormais autorisée à vendre des billets à tarif unique, avec un plafond à 70 €. Auparavant elle
+ était seulement autorisée à fixer, pour deux concerts, un tarif maximum de 35 €.
+        Du fait de la revalorisation des tarifs, la recette de billetterie par spectateur payant a
+ progressé de 16 € à 20 € entre 2019 et 2025.
+
+ 4.1.5 Un résultat par spectateur qui s’améliore.
+
+                                    Tableau n° 3 : Calcul du résultat par spectateur
+
+                                  2019          2020          2021           2022          2023          2024          2025
+
+
+Recettes concerts (1)            180 274 €       49 834 €    206 932 €      352 776 €     173 814 €     230 648 €     277 977 €
+dont billetterie                  83 536 €      27 160 €    148 432 €      224 488 €     117 721 €     146 234 €     188 119 €
+dont bar                          48 702 €       10 676 €     56 000 €     109 888 €       56 093 €      70 775 €     83 126 €
+dont subvention affectée
+(Lorient agglomération)           18 000 €                    14 000 €       14 000 €      14 000 €      14 000 €      14 000 €
+dont autres recettes              48 036 €      11 998 €       2 500 €       18 400 €                    13 639 €       6 732 €
+
+
+Dépenses concerts (2)            410 024 €     211 213 €     420 392 €      695 142 €     281 418 €     404 653 €     405 502 €
+dont cachets                    162 241 €        49 763 €   139 897 €      299 964 €       89 992 €     163 873 €    159 814 €
+dont dépenses
+intermittence                     83 312 €      77 946 €    110 320 €      151 268 €       71 606 €      80 727 €      78 041 €
+dont autres dépenses            164 501 €       83 504 €    170 175 €      234 910 €     119 820 €      160 053 €    167 647 €
+
+
+Résultat (3=1-2)                - 229 780 €   - 161 379 €   - 213 460 €    - 342 366 €   - 107 604 €   - 174 005 €   - 127 525 €
+Fréquentation payante (4)            5 261         1 605         7 637        12 017          6 592         7 718         9 405
+Fréquentation gratuite (5)           1 408           296         1 206          4 331         1 988         1 696         1 103
+Fréquentation          totale
+(6=4+5)                              6 669         1 901         8 843        16 348          8 580         9 414       10 508
+Recette     par    spectateur
+(7=1/6)                               27 €           26 €           23 €         22 €          20 €           25 €         27 €
+Dépense par spectateur
+(8=2/6)                               61 €         111 €            48 €         42 €          33 €           43 €         39 €
+Résultat par spectateur
+(9=3/6)                              - 34 €        - 85 €         -24 €          -21 €        - 13 €        - 18 €         -12 €
+ Source : MAPL.
+
+
+
+ 12
+      La carte d’abonné permet de bénéficier d’un tarif réduit de 3 à 6 € par rapport à la tarification en prévente.
+
+
+
+
+                                                               26
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Les recettes des concerts sont significativement inférieures aux dépenses directes
+ supportées par l’association pour leur organisation. La différence s’est toutefois réduite
+ depuis 2023. La subvention de Lorient Agglomération pour le festival « les Indisciplinés » est
+ la seule affectée au financement de la diffusion.
+         La recette par spectateur s’est améliorée en 2025, dans un contexte de hausse des
+ recettes de billetterie.
+            Les dépenses par spectateur payant sont désormais de 39 € contre 111 € en 2020.
+        Le résultat par spectateur reste négatif mais s’améliore sur la période, ce résultat négatif
+ est couvert par les recettes générales de l’association.
+
+
+
+ 4.2 Le soutien à la création
+
+ 4.2.1 L’accès aux studios de répétition et d’enregistrement.
+
+         L’Hydrophone dispose de cinq studios de répétition. La fréquentation de ces studios a
+ fortement progressé depuis 2019, mais ils ne fonctionnent à pleine capacité que depuis 2022 et
+ la fin des restrictions sanitaires.
+         En augmentation constante depuis cette date (pour atteindre plus de 7 800 heures
+ en 2025), les heures d’utilisation dépassent largement la valeur cible de la DSP (2 000 heures).
+ Le taux d’occupation atteint ou dépasse 75 % depuis 2023. L’amplitude horaire a été étendue
+ avec l’ouverture de 14 à 17 h et pendant tout l’été sans interruption.
+        L’association a l’objectif d’atteindre d’ici 2026 une fréquentation de 30 % de femmes
+ parmi les usagers des studios. La proportion ayant été de 18 % en 2024 et 19 % en 2025, il est
+ peu probable que cet objectif soit atteint.
+                                          Tableau n° 4 : Soutien à la création
+
+                                     2019         2020      2021       2022       2023       2024       2025
+Heures d'utilisation des studios     3 200        1 650     1 988      5 158      6 134      7 306      7 814
+Nombre de musiciens                      521       402          327     456        578        610        640
+dont femmes                              77        47           44      83         103        110        121
+dont 15-25 ans                           16        20           38      81         83         74         85
+origine Lorient agglomération        74%          76%        75%       77%        75%        73%        66%
+taux occupation studio               37%          37%        43%       61%        78%        75%        75%
+Studio enregistrement                    56        63                   132        370        490
+Heures utilisateurs MAO13                7,5       30,5         366     998        922       1 005      1 126
+Utilisateurs MAO                          1        11           47      79         84         104        124
+Taux occupation MAO                  0,5%          5%        47%       66%        60%        65%        71%
+Recettes                           14 108 €      6 953 €   6 580 €    18 612 €   23 960 €   32 118 €   32 470 €
+ Source : MAPL.
+
+
+ 13
+      Musique assistée par ordinateur.
+
+
+
+
+                                                           27
+                            ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+        L’Hydrophone met à disposition des musiciens, un studio d’enregistrement et de mixage
+professionnel, accessible dans une logique de soutien à la création locale. De plus en plus utilisé,
+cet outil permet aux artistes d’enregistrer leurs morceaux et de travailler leurs maquettes.
+
+
+4.2.2 L’accompagnement des groupes et les résidences
+
+       MAPL a mis en place plusieurs dispositifs d’accompagnement des musiciens. Le
+nombre d’artistes accompagnés a progressé jusqu’en 2023 et est largement supérieur à l’objectif
+fixé dans la DSP (huit groupes accompagnés en 2023, 10 groupes accompagnés en 2024).
+        Le nombre de jours de résidences de création a progressé dans le contexte de la crise
+sanitaire, du fait de la baisse du nombre de concerts, avant de régresser les années suivantes.
+        Le rapport annuel sur la délégation pour 2024 ne rend pas compte de ce volet de
+l’activité de l’association.
+
+
+                          Tableau n° 5 : Accompagnements et résidence
+
+                                           2019        2020     2021      2022       2023     2024
+  Jours de résidence de création            16          25       43        22         37
+  Nombres d'artistes accompagnés                        22       32        51         60       37
+ Source : MAPL.
+
+
+
+
+4.3 L’activité artistique et culturelle (EAC)
+
+         L’éducation artistique et culturelle est principalement menée en milieu scolaire. Elle
+contribue à la sensibilisation des plus jeunes et permet d’articuler la création originale d’un
+artiste ou d’une équipe artistique soutenu(e) dans sa création avec les axes du volet artistique et
+culturel des projets d’écoles primaires, de collèges ou de lycées.
+        Des actions de sensibilisation sont également menées à l’attention de personnes en
+situation d’insertion (mineurs isolés, bénéficiaires des services d’hébergement). Un atelier
+justice avec la protection judiciaire de la jeunesse et des concerts sont organisés, tout comme
+des ateliers en mixité à destination des jeunes de 18 à 30 ans.
+        L’association mène également des actions de sensibilisation auprès des jeunes, par le
+biais de concerts spécifiques dédiés à des publics. Enfin elle accueille de nombreux groupes
+pour des visites de l’équipement, qu’elle anime à l’année.
+        Le nombre d’actions culturelles a fortement diminué en 2023 et 2024 en lien notamment
+avec le départ de la chargée d’action culturelle, remplacée seulement un an plus tard. L’activité
+a toutefois connu une reprise significative en 2025 des actions d’éducation artistique et
+culturelle, avec 2 663 bénéficiaires contre une moyenne de 1 250 les deux années précédentes.
+
+
+
+
+                                                  28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        De manière générale, les rapports annuels du délégataire ne fournissent pas
+d’informations sur les indicateurs de suivi prévus par la DSP (nombre de projets d’éducation
+artistique et culturelle, nombre d’actions éducatives, nombre de structures socioculturelles
+partenaires sur l’action culturelle).
+
+                            Tableau n° 6 : Educations artistiques et culturelles
+
+                         EAC                             2021     2022      2023      2024     2025
+                                             Concerts spécifiques
+ Nombre de concerts spécifiques                               7        11        5        4        6
+ dont concerts scolaires                                      3         8        1        2        1
+ dont concerts en centre sociaux, prisons                     4         3        4        2        3
+ nombre d'accueil de publics spécifiques                     14        19        3        5        2
+ participants concerts spécifiques                        1 797     2 833      993      516     1060
+                                            Ateliers de pratiques
+ Nombre d'ateliers de pratiques                               9        14        5        7       36
+ nombre ateliers de pratique en temps scolaire                3         6        1        2       20
+ nombre d’ateliers pour les personnes en insertion            2         4        3        2       10
+ nombre d'ateliers en mixité                                  2         3        0        2        6
+ nombre d'ateliers justice                                    2         1        1        1
+ Participants ateliers de pratiques                         230       456      120      353      976
+                                       Nombre de visites de découverte
+ Visites découvertes                                         43        35       17       20       29
+ Participants visites                                       416       576      265      246      458
+
+ Participants restitution en avant concert                           315                          135
+ Total participants en EAC                               2 443     4 180      1 378    1 115    2 663
+     Source : MAPL.
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Les difficultés financières rencontrées par MAPL en 2022 du fait d’une
+sur-programmation » (62 concerts dont 50 payants) l’ont conduit les années suivantes à réduire
+de près de moitié le nombre de concerts organisés (une moyenne de 30 par an entre 2023 à 2025
+dont 24 payants). En 2025, la fréquentation payante (9 405) a progressé tout comme le taux de
+remplissage de la jauge (68,5 %).
+       L’association a renforcé son action de soutien à la création, comme l’atteste la
+fréquentation croissante des studios, majoritairement masculine. Elle a également accompagné
+davantage de musiciens dans une phase de professionnalisations, conformément à ses missions
+de scène de musique actuelles.
+        En 2023 et 2024, l’activité en matière d’éducation artistique et culturelle a régressé
+avant de connaître un net rebond en 2025. La sensibilisation est principalement menée dans le
+milieu scolaire via des concerts et des ateliers de pratique.
+
+
+
+
+                                                    29
+                                  ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+5 LES COMPTES ET LA SITUATION FINANCIÈRE
+
+         Les comptes de l’association font l’objet d’une certification par un commissaire aux
+comptes et d’une publication, conformément aux obligations édictées par le code de commerce
+(article L. 612-4), étant bénéficiaire de subventions supérieures à 153 000 €.
+        L’association n’a produit ni de compte rendu financier tel que requis par la
+réglementation14 , ni bilans des actions et dispositifs en matière de violences et harcèlement
+sexistes et sexuels, pourtant rendus obligatoires par les conventions conclues avec les
+partenaires publics.
+      En réponse aux observations provisoires, la présidente s’est engagée à produire
+systématiquement ces documents à l’avenir.
+
+
+
+5.1 La situation financière de l’association
+
+
+5.1.1 Le compte de résultat
+
+        Entre 2019 et 2024, les produits d’exploitation ont progressé de 11 % et les charges
+d’exploitation ont diminué de 3,3 %. Le résultat est déficitaire en 2019 et 2022 et excédentaire
+les autres années.
+
+
+
+
+14
+   Arrêté du Premier ministre du 11 octobre 2006 portant fixation des modalités de présentation du compte rendu
+financier prévu par l'article 10 de la loi du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec
+les administrations.
+
+
+
+
+                                                         30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                  Tableau n° 7 : Evolution du résultat 2019-2024
+                                  2019            2020             2021          2022          2023            2024
+                                                         Produits d'exploitation
+ Vente de boisson                  48 702 €        10 677 €       56 000 €     109 888 €       56 094 €        70 775 €
+ Billetterie et répétitions       199 415 €        61 199 €     177 114 €      296 176 €      136 949 €       181 069 €
+ Production stockée                           -     5 943 €
+ Subvention
+ d'exploitation                   946 602 €       927 413 €    1 000 367 €     1 038 793 €   1 022 512 €     1 050 464 €
+ Cotisations                        3 890 €         2 876 €        2 094 €         4 133 €       5 097 €         7 314 €
+ Mécénat                                                                          15 000 €      15 000 €         2 000 €
+ reprises /
+ amortissement,
+ dépréciation                                                       28 099 €     33 003 €       63 133 €       32 893 €
+ utilisation fonds dédiés           4 255 €        15 222 €                      40 837 €       10 706 €       26 447 €
+ Autres produits et
+ transferts de charges           26 145 €        17 600 €        9 060 €        634 €              921 €           338 €
+ Produits d'exploitation      1 229 009 €     1 029 044 €   1 272 734 € 1 538 464 €          1 310 411 €     1 371 300 €
+                                                      Charges d'exploitation
+ Achats de marchandises            20 772 €       6 412 €      31 098 €      56 725 €           22 009 €       32 840 €
+ Variation de stocks          -       463 €         381 €   -    2 405 € -    2 226 €            3 588 € -      1 239 €
+ Achats de matières
+ premières                                           365 €
+ Autres achats non
+ stockés et charges
+ externes                         527 752 €       310 150 €        475 776 €    741 360 €     386 952 €       552 850 €
+ Impôts et taxes                   25 542 €        25 543 €         27 539 €     32 425 €      26 296 €        10 895 €
+ Salaires et traitements          469 472 €       462 382 €        480 124 €    565 886 €     506 570 €       359 546 €
+ Charges sociales                 195 813 €       127 043 €        128 197 €    225 446 €     187 283 €       132 824 €
+ Amortissement et
+ provisions                        6 350 €         49 659 €       19 935 €    16 938 €         104 115 €        90 158 €
+ Autres charges                   36 542 €         32 136 €       60 171 €    89 753 €          52 772 €        58 449 €
+ reports en fonds dédiés          15 222 €                        40 837 €    10 708 €          26 447 €        17 640 €
+ Charges d'exploitation        1 297 002 €    1 014 071 €      1 261 272 € 1 737 014 €       1 316 032 €     1 253 963 €
+ Résultat d'exploitation      - 67 993 €         14 973 €         11 461 € - 198 551 €       -   5 621 €       117 337 €
+ Produits financiers                 167 €          154 €            322 €       660 €           1 042 €         3 466 €
+ Charges financières                  19 €                                                          46 €            - €
+ Résultat financier                  148 €            154 €            322 €       660 €           996 €         3 466 €
+ Résultat courant             - 67 845 €           15 127 €         11 783 € - 197 890 €     -   4 625 €       120 803 €
+
+ Produits exceptionnels15           5 384 €           183 €         10 953 €     33 645 €       33 503 €       42 147 €
+ Charges exceptionnelles            8 076 €         6 258 €         13 769 €     31 835 €        3 116 €          871 €
+ Résultat exceptionnel        -     2 692 €   -     6 075 €    -     2 816 €      1 810 €       30 387 €       41 276 €
+
+ Excédent ou déficit   -           70 537 €         9 052 €          8 967 € - 196 080 €        25 763 €      162 079 €
+Source : Comptes MAPL.
+
+
+15
+    Les produits exceptionnels sont principalement constitués par les amortissements des subventions
+d’investissement perçues.
+
+
+
+
+                                                          31
+                                   ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+           5.1.1.1 L’évolution des principaux produits
+
+        Le chiffre d’affaires a fortement fluctué entre 2019 et 2025, du fait des restrictions
+sanitaires qui ont réduit le nombre de concerts en 2020 et 2021.
+
+
+                                  Tableau n° 8 : Évolution du chiffre d’affaires
+
+                                    2019         2020        2021         2022        2023        2024
+        Vente de boissons           48 702 €     10 677 €    56 000 €    109 888 €    56 094 €    70 775 €
+     Billetterie et répétitions    199 415 €     61 199 €   177 114 €    296 176 €   136 949 €   181 069 €
+       Chiffres d'affaires         248 117 €     71 876 €   233 114 €    406 064 €   193 043 €   251 844 €
+         % CA / produits
+           exploitation             20 %          7%          18 %        26 %        15 %        18 %
+Source : Comptes MAPL.
+
+
+        L’année 2022 se singularise par l’augmentation du chiffre d’affaires correspondant à
+l’exploitation en année pleine de l’équipement inauguré en 2019, hors crise sanitaire. Les
+difficultés financières rencontrées par l’association l’ont ensuite conduite à réduire fortement
+sa programmation. Il en est logiquement résulté une baisse des recettes de vente de boissons et
+de billetterie.
+       Parallèlement les subventions perçues ont progressé de 11 % depuis 2019. Elles
+représentent 77 % des produits d’exploitation en 2024, niveau équivalent à 2019. En 2023, la
+DRAC a versé une subvention exceptionnelle de 30 000 € pour compenser les difficultés
+financières, le département a également versé une subvention exceptionnelle de 10 000 €. De
+son côté, Lorient Agglomération a accordé une avance remboursable de 50 000 €.
+        La principale progression concerne la subvention versée par Lorient Agglomération,
+dans le cadre de la DSP (+ 11 % depuis 2019).
+        La DRAC Bretagne finance tant le fonctionnement de l’association que des actions
+spécifiques16.
+       Les subventions versées par la région Bretagne correspondent au financement forfaitaire
+de 60 000 € prévu par les conventions annuelles et à des aides spécifiques pour le financement
+de productions mutualisées.
+
+
+
+
+16
+  En 2024, la DRAC a augmenté son aide au fonctionnement de la SMAC MAPL pour la porter à 150 000 €.
+En 2026, dans un contexte de contrainte budgétaire, cette aide a été diminuée de 7 500 €
+
+
+
+
+                                                       32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                 Tableau n° 9 : Détail des subventions perçues par l’association MAPL
+
+                               2019           2020            2021           2022            2023           2024
+ Lorient agglomération
+          DSP                 635 793 €      649 510 €       662 760 €      678 920 €       692 498 €       704 309 €
+ Lorient agglomération         18 000 €                       14 000 €       15 500 €        14 000 €        14 000 €
+         DRAC                 165 650 €      126 650 €       169 600 €      157 000 €       174 000 €       173 000 €
+        Région                 88 372 €       80 582 €        79 861 €       70 138 €        66 901 €        82 455 €
+     Département               43 480 €       35 000 €        35 000 €       36 717 €        45 000 €        35 000 €
+          CNV                  15 807 €       30 672 €        28 727 €       75 518 €        18 613 €        32 200 €
+        SACEM                  15 300 €        5 000 €         8 000 €        5 000 €        10 000 €         9 500 €
+   Jeunesse et sport                                                                         1 500 €
+         Autres                 4 000 €                        2 419 €
+          Total               946 302 €      927 923 €       997 948 €     1 038 793 €    1 022 512 €     1 050 464 €
+      % produits
+     d’exploitation           77 %            90 %           79 %            68 %            78 %           77 %
+Source : Comptes MAPL.
+
+
+       Les recettes liées au mécénat sont marginales. Elles reposent sur l’adhésion
+d’entreprises à un club entreprise qui permet de disposer de contreparties, d’invitations, de
+rencontres en amont des concerts.
+        Depuis 2021, l’association a repris des provisions sur risques17 et enregistré d’autres
+produits de gestion liés à des aides à l’emploi du cadre du Fonds national pour l'emploi pérenne
+dans le spectacle (FONPEPS).
+
+
+        5.1.1.2 L’évolution des principales charges d’exploitation
+
+        L’activité de MAPL se caractérise par des charges qui ont fluctué pendant la crise
+sanitaire et en fonction des difficultés rencontrées par l’association.
+        Les autres achats et charges externes, ont augmenté de 5 % depuis 2019. En 2024, ils
+constituent le premier poste de dépenses devant les dépenses de personnel.
+
+
+
+
+17
+  Reprise de provisions pour gros travaux en 2024 et reprise de provisions d’indemnité de fin de carrière du fait
+de nombreux départs de salariés en 2024.
+
+
+
+
+                                                      33
+                                   ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                              Tableau n° 10 : Autres achats et charges externes
+
+                              2019        2020       2021          2022         2023          2024       2024/2019
+Autres achats et
+charges externes            527 752 € 310 150 €     475 776 €    741 360 €     386 952 €     552 850 €     4,8%
+dont achats de concerts     160 606 € 36 003 €      131 991 €    296 390 €      89 992 €     163 873 €      2%
+dont EDF GDF                 39 450 € 36 525 €       37 348 €     49 674 €      64 908 €      44 420 €    12,6 %
+dont publications            21 755 € 22 823 €       18 372 €     30 188 €      13 522 €      26 482 €    21,7 %
+dont missions                26 668 € 16 324 €       26 083 €     43 050 €      19 081 €      32 579 €    22,1 %
+dont location matériel       24 007 €   5 363 €      11 993 €     37 371 €       4 493 €      14 994 €   -37,5 %
+dont réception               21 963 € 10 469 €       19 727 €     34 787 €      18 261 €      13 273 €   - 39,6 %
+dont autres services         11 160 € 11 160 €       16 880 €     19 255 €       7 584 €       6 245 €    - 44 %
+Source : Comptes MAPL.
+
+
+        Les achats de concerts ont connu de fortes fluctuations, tout comme les frais de missions
+et de réception, directement liés à l’organisation de concerts.
+       Les charges de personnel constituent le second poste de dépenses (39 % des charges
+d’exploitation), en baisse de 26 % depuis 2019. Ces charges comptabilisent également les
+charges salariales liées au recrutement d’intermittents.
+
+
+                            Tableau n° 11 : Évolution des dépenses de personnel
+
+                            2019        2020        2021         2022         2023          2024     2024/2019
+ Salaires et traitements   469 472 €   462 382 €   480 124 €    565 886 €    506 570 €     359 546 €   -23 %
+ Charges sociales          195 813 €   127 043 €   128 197 €    225 446 €    187 283 €     132 824 €   -32 %
+ Total masse salariale     665 285 €   589 425 €   608 321 €    791 333 €    693 853 €     492 370 €   -26 %
+ Masse salariale /
+ charges d'exploitation     51 %        58 %        48 %         46 %         53 %          39 %
+Source : Comptes MAPL.
+
+
+        Les dotations aux amortissements ont fortement progressé depuis 2019 du fait du
+renouvellement de matériels par l’association. Les provisions pour risques et charges ont été
+inscrites au titre de litiges prudhommaux (pour près de 100 000 €) et de provisions pour gros
+entretien.
+       Les autres charges sont principalement constituées par des droits d’auteurs, fixés par les
+sociétés de gestion des droits d’auteurs suite aux déclarations de diffusion.
+        L’association verse une redevance dans le cadre du contrat de concession avec Lorient
+Agglomération. Le montant de cette redevance s’est élevé à près de 26 000 € en 2024 dont une
+part fixe de 12 000 €.
+
+5.1.2 Le bilan
+
+        Le bilan se caractérise par un actif immobilisé croissant du fait de l’acquisition par
+l’association d’installations techniques et de matériel lumière, son et scénique dans le cadre du
+plan de relance en 2022. Ces acquisitions ont été financées par des subventions d’investissement
+versées par la DRAC, reprises chaque année au compte de résultat.
+
+
+
+
+                                                      34
+  RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Au passif, les fonds propres sont devenus négatifs en 2022 et 2023, du fait du déficit
+  constaté en 2022. Les provisions pour litiges ont été majorées en raison de contentieux
+  prud’homaux. En 2023, Lorient agglomération a versé une avance remboursable de 50 000 €
+  qui constitue l’essentiel des emprunts et dettes financières.
+
+                               Tableau n° 12 : Évolution du bilan entre 2019 et 2024
+
+                                    2019         2020              2021             2022         2023         2024
+                                                                           Actif
+Immobilisations
+incorporelles                              - €     5 000 €           5 521 €          5 335 €      5 149 €      5 000 €
+  Installations techniques,
+      matériel et outillage
+                  industriel          9 529 €      7 345 €           4 211 €       167 042 €    131 279 €     96 514 €
+   Autres immobilisations
+                corporelles          14 020 €     26 229 €          26 013 €        32 244 €     23 958 €     19 082 €
+Total immobilisations
+corporelles                          23 549 €     33 574 €          30 224 €       199 286 €    155 237 €    115 595 €
+Total immobilisations
+financières                           2 500 €      2 518 €           2 518 €         2 518 €      2 518 €      2 518 €
+Total stocks et en cours              3 435 €      8 530 €          10 263 €         4 713 €      1 125 €      2 364 €
+ Créances comptes clients            24 997 €     13 267 €         199 152 €        21 988 €      1 696 €     15 933 €
+           Autres créances           81 283 €     82 363 €          92 576 €        87 245 €      9 336 €     11 957 €
+Total créance                       106 280 €     95 629 €         291 728 €       109 233 €     11 032 €     27 890 €
+Disponibilités                       70 493 €    128 613 €         137 668 €        36 701 €    159 037 €    326 558 €
+Charges constatées
+d'avances                            19 248 €     19 614 €           12 757 €         7 173 €     1 757 €      3 071 €
+Total actif                         225 505 €    293 478 €         490 678 €       364 959 €    335 854 €    482 997 €
+                                                                           Passif
+           Autres réserves           63 913 €      63 913 €          63 913 €        63 913 €     63 913 €     63 913 €
+         Report à nouveau                        - 70 536 €        - 61 484 €      - 52 516 €   -248 596 €   -222 832 €
+                   Résultat      - 70 536 €         9 052 €           8 968 €     -196 080 €      25 764 €    162 078 €
+Total fonds propres             - 6 623 €           2 429 €          11 397 €     -184 683 €    -158 919 €      3 160 €
+Subventions
+d'investissement                                                    35 400 €        146 160 €    115 920 €    85 680 €
+Capitaux propres                -     6 623 €      2 429 €          46 797 €       - 38 523 €   - 42 999 €    88 840 €
+Fonds dédiés sur
+subventions de
+fonctionnement                       15 222 €                       40 837 €        10 708 €     26 447 €     17 640 €
+Provision pour charges               54 295 €     88 549 €          95 937 €        95 937 €    135 970 €    154 977 €
+Emprunts et dettes,
+découverts bancaires                  4 386 €     30 778 €          23 168 €        12 392 €     54 817 €     50 036 €
+Dettes fournisseurs et
+comptes rattachés                    46 649 €     52 411 €         122 714 €        94 181 €     42 649 €     71 641 €
+Dettes fiscales et sociales          82 344 €     87 830 €         112 168 €       145 349 €    105 410 €     70 810 €
+Autres dettes                        21 996 €     18 722 €          44 007 €        41 416 €     10 561 €     29 053 €
+Dettes diverses                     150 989 €    158 963 €         278 889 €       280 946 €    158 620 €    171 504 €
+Produits constatés
+d'avances                             7 233 €     12 759 €           5 050 €         3 500 €      3 000 €
+Total passif                        225 502 €    293 478 €         490 678 €       364 959 €    335 855 €    482 997 €
+    Source : Comptes MAPL.
+
+
+
+
+                                                              35
+                            ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                      Tableau n° 13 : Trésorerie depuis 2019 (au 31 décembre)
+
+                               2019        2020         2021         2022         2023        2024
+  Fonds de roulement           36 845 €    49 887 €    145 308 €   -139 018 €   - 43 487 €   138 343 €
+  Besoin en fonds de
+  roulement                  - 33 645 €   - 78 726 €     7 640 €   -175 718 €   -202 524 €   -188 214 €
+  Trésorerie                   70 490 €    128 613 €   137 668 €     36 701 €    159 037 €    326 558 €
+  En nombre de jours des
+  charges d'exploitation        20           46          40           8            44           95
+ Source : Comptes MAPL.
+
+
+        La trésorerie a fortement diminué en 2022 du fait de la baisse du fonds de roulement
+liée aux difficultés financières rencontrées par l’association. Le besoin en fonds de roulement
+est négatif depuis 2023, l’association ayant plus de dettes que de créances. L’association ayant
+parallèlement reconstitué son fonds de roulement, elle disposait fin 2024 d’une trésorerie
+couvrant un trimestre de charges de fonctionnement.
+
+
+
+5.2 Le résultat 2025 et le projet de budget pour 2026
+
+
+5.2.1 Le projet de résultat 2025
+
+       Les données provisoires font apparaitre une prévision de résultat de 62 000 € pour
+l’année 2025, soit un résultat deux fois intérieur à celui de l’année 2024. En effet, les produits
+d’exploitation (+ 2,7 %) ont progressé de manière moins importante que les charges
+d’exploitation (+ 7,5 %).
+        Les charges d’exploitation ont augmenté sous l’effet de la hausse des autres achats et
+charges externes pour les différentes prestations externalisées, tandis que la masse salariale a
+de nouveau diminué. Surtout, les dotations aux amortissements et provisions se sont accrues en
+raison d’une provision liée à des contentieux prudhommaux (83 000 €).
+        Les produits d’exploitation ont progressé en raison de l’amélioration du chiffre
+d’affaires liée à l’augmentation des recettes de ventes de boissons et de billetterie. Le niveau
+des subventions est resté stable.
+       Le résultat positif permettra de consolider le fonds de roulement de l’association.
+
+
+
+
+                                                  36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                       Tableau n° 14 : Résultat provisoire 2025 et prévisionnel 2026
+
+                                                                               2025
+                                                                             Données          Prévisionnel
+                                                             2024           provisoires          2026
+ Bar                                                           70 775 €            82 595 €           78 418 €
+ Production vendue                                            181 069 €           248 975 €          423 312 €
+ dont billetterie                                             122 051 €           179 629 €          292 604 €
+ dont coorganisation                                           13 269 €             8 409 €           55 347 €
+ dont autres prestations                                       11 699 €            26 149 €           28 100 €
+ dont locations                                                                                       47 264 €
+ Subvention d'exploitation                                   1 050 464 €      1 052 362 €           1 048 465 €
+ Cotisations                                                     7 314 €            5 254 €             2 000 €
+ ressources liées au public                                      2 000 €                                5 000 €
+ reprises / amortissement, dépréciation                        32 893 €                26 €           56 181 €
+ utilisation fonds dédiés                                      26 447 €            17 640 €
+ Autres produits et transferts de charges                           338 €           1 685 €
+ Produits d'exploitation                                     1 371 300 €      1 408 537 €           1 613 376 €
+ Achats de marchandises                                        32 840 €            36 937 €           43 565 €
+ Variation de stocks                                     -       1 239 €             513 €
+ Autres achats non stockés et charges externes                552 850 €           632 938 €          792 839 €
+ dont achats de concert                                       163 873 €           142 732 €          267 800 €
+ Impôts et taxes                                               10 895 €             9 847 €     -     24 041 €
+ Salaires et traitements                                      359 546 €           349 229 €          495 526 €
+ Charges sociales                                             132 824 €           110 418 €          222 624 €
+ Amortissement et provisions                                   90 158 €           123 249 €           45 288 €
+ Autres charges                                                58 449 €            64 437 €           37 299 €
+ reports en fonds dédiés                                       17 640 €            20 700 €
+ Charges d'exploitation                                      1 253 963 €      1 348 268 €           1 613 100 €
+ Résultat d'exploitation                                      117 337 €            60 268 €              276 €
+
+
+ Produits financiers                                             3 466 €            3 799 €             3 500 €
+ Charges financières                                                 - €                                3 774 €
+ Résultat financier                                              3 466 €            3 799 €     -        274 €
+ Résultat courant                                             120 803 €            64 067 €                 2€
+
+
+ Produits exceptionnels                                        42 147 €             7 143 €
+ Charges exceptionnelles                                            871 €           9 304 €
+ Résultat exceptionnel                                         41 276 €       -     2 161 €
+
+
+ Excédent                                                     162 079 €            61 907 €                 2€
+  Source : Comptes MAPL.
+
+
+
+
+                                                    37
+                                 ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+5.2.2 Le budget prévisionnel 2026
+
+        L’association a soumis un budget prévisionnel 2026 à ses financeurs. Ce budget
+s’équilibre en produits et en charges à hauteur de 1,6 M€ (cf. tableau n° 14).
+        Il repose sur une augmentation de l’activité de diffusion avec l’accroissement du nombre
+de concerts (37 concerts) qui générait une augmentation des recettes de billetterie de 62 % par
+rapport à 2025. Un grand nombre de ces concerts s’inscrivent dans le cadre du festival les
+Indisciplinés dans le cadre duquel l’association a recours à des salles d’une jauge supérieure18
+à celle de l’Hydrophone. L’augmentation escomptée des recettes tarifaires serait également liée
+à l’application de tarifs plus importants (35 à 40 €) du fait des têtes d’affiche programmées.
+       Selon l’association, cette augmentation de la programmation devrait parallèlement
+entraîner une augmentation des recettes de coproduction.
+         Le budget prévisionnel prévoit une stabilité des subventions d’exploitation.
+        En dépenses, la progression des charges d’exploitation résulterait principalement de
+l’augmentation de la masse salariale (+ 46 %) du fait du recrutement prévu en cours d’année
+d’une directrice (en mai), d’une administratrice (en juin), d’un régisseur général (en avril) et
+d’un chargé de communication. En lien avec la progression de l’activité, l’association envisage
+par ailleurs de recourir davantage à l’intermittence.
+       Les achats de marchandises augmentent sous l’effet de la croissance de l’activité des
+bars. Les autres achats et charges externes progressent de 43 %, principalement du fait de la
+hausse des dépenses liées aux achats de concerts (+ 87 %).
+       La chambre relève que le projet de budget 2026 repose sur des hypothèses
+optimistes d’augmentation de la fréquentation, liées principalement à la programmation
+du festival les Indisciplinés.
+
+
+
+
+_______________ CONCLUSION SUR LA SITUATION FINANCIÈRE_______________
+
+       La situation financière de l’association apparait fragile. Elle s’est fortement dégradée
+en 2022 dans un contexte d’accroissement de la diffusion, ce qui a mis en péril la trésorerie de
+l’association. La situation est désormais inversée avec des résultats positifs du fait de la baisse
+concomitante des produits et des charges.
+        Si l’association devrait dégager un excédent en 2025, sa situation financière demeure
+fragile. Elle devra donc faire preuve de prudence en 2026, particulièrement en ce qui concerne
+les recrutements envisagés.
+
+
+
+
+18
+  Le festival se déploie dans plusieurs scènes de l’agglomération de Lorient, dont le Quai 9 à Lanester (1500 places
+debout), Les Arcs à Quéven (1600 places debout) ou le théâtre de Lorient (1038 places) qui affichent une jauge
+supérieure à celle de la grande scène d’Hydrophone.
+
+
+
+
+                                                        38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+6 LES RESSOURCES HUMAINES
+
+       Le personnel de l’association MAPL relève de la convention collective nationale des
+entreprises artistiques et culturelles (CCNEAC) du 1er janvier 1984, étendue par arrêté
+du 4 janvier 1994.
+        Un accord local d’entreprise signé le 15 septembre 2021 fixe les conditions de temps de
+travail, de congés, d’évolution salariale, d’attribution de la prime annuelle, de maintien de
+salaire en cas de maladie, de congés exceptionnels et de départ en retraite.
+
+
+
+6.1 Une direction intérimaire pendant trois ans.
+
+        Le recrutement du directeur d’une scène nationale intervient selon un processus encadré
+par l’article 5 du décret du 28 mars 2017, soit :
+        -   un appel public à candidatures, préparé en concertation avec l’État et les
+            collectivités locales et validé par le conseil d’administration ;
+        -   une présélection d’un nombre restreint de candidats, dans le respect du principe
+            d’égal accès des femmes et des hommes, opérée par un comité de sélection
+            comportant notamment des représentants de l’État et des collectivités ;
+        -   l’élaboration par chaque candidat présélectionné d’une note présentant les moyens
+            qu’il entend mettre en œuvre pour la réalisation du projet artistique et culturel de la
+            structure ;
+        -   la soutenance de ce projet devant un jury comportant des représentants de l’État et
+            des collectivités ;
+        -   la validation de la proposition du jury par le conseil d’administration.
+       Sur la période sous revue, Frédéric Carré a été agréé à partir du 1er octobre 2019, jusqu’à
+sa démission en septembre 2023. L’intérim a été assuré par le responsable artistique, chargé de
+la programmation.
+        Le recrutement d’un nouveau directeur a été différé dans l’attente du rapport définitif
+de l’inspection générale du ministère de la culture, lequel a été rendu en octobre 2024.
+        Une phase de recrutement a été initiée lors du premier semestre 2025 mais n’a pas
+abouti, dans un premier temps, en raison de l’infructuosité de la procédure. Elle a ensuite été
+relancée et a été menée à terme le 27 novembre 2025 par la validation par le conseil
+d’administration de MAPL de la proposition du jury.
+        Le ministère de la Culture a donné son agrément à l’association pour la nouvelle
+directrice en janvier 2026, conformément à la proposition du jury réuni le 26 novembre 2025.
+Elle a pris ses fonctions le 4 mai 2026.
+
+
+
+
+                                               39
+                                 ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+6.2 Un climat social tendu
+
+       Après la démission du directeur à l’été 2023, des tensions sont apparues entre les salariés
+eux-mêmes ainsi qu’entre certains salariés et les dirigeants de l’association. Les salariés
+demandaient notamment une clarification des rôles respectifs du conseil d’administration et du
+bureau.
+        Suite au départ du directeur et de la directrice adjointe, le comité social et économique
+(CSE) n’a pas été réuni entre juin et décembre 2023. Fin novembre 2023, les élus du CSE de
+l’association ont saisi l’inspection du travail en lui faisant part d’un dialogue social et de
+conditions de travail dégradés ainsi que de l’absence de consultation du CSE sur la politique
+sociale de l’entreprise. La présidente de l’association nouvellement élue le 13 décembre 2023
+a informé, le 18 décembre suivant, l’inspection du travail de sa volonté de renouer le dialogue
+social à travers une réunion du CSE envisagée dès la première quinzaine du mois
+de janvier 2024.
+        C’est dans ce contexte de tension sociale que l’association a fait appel à un prestataire
+extérieur afin de servir d’intermédiaire entre les salariés et les administrateurs, notamment
+s’agissant des litiges d’ordre individuel. Les missions de ce prestataire portaient, de manière
+plus générale, sur des missions de gestion des ressources humaines19. Le coût de la prestation
+s’est élevé à 44 000 € TTC.
+        Les salariés ont éprouvé des difficultés à collaborer avec le représentant du prestataire,
+ce qui a conduit l’association à résilier le contrat de prestation en septembre 2025.
+         Depuis 2025, le CSE ne se réunit plus, faute de représentants.
+
+
+
+6.3 Une baisse des effectifs de l’association
+
+        L’association présente un taux de renouvellement important de ses effectifs. Le nombre
+de salariés en CDI est passé de 14,3 en 2022 à 8,4 ETPT en 2025. Outre la nouvelle directrice
+recrutée en mai 2026, l’équipe salariée est composée d’un directeur artistique, d’une
+administratrice de production, d’une chargée de production et billetterie, d’une chargée d’action
+culturelle et de trois CDI pour l’accompagnement de la pratique musicale et gestion des studios
+de répétition.
+
+
+
+
+19
+   Les missions portaient sur la coordination des temps de réunion des différentes unités de travail, la négociation
+des prestations de gestion et communication, la coordination et réalisation des entretiens professionnels des
+salariés, la coordination du processus de recrutement de la direction, la réflexion autour de la réorganisation de
+l’association, le suivi et l’analyse des nouvelles méthodes organisationnelles avant l’arrivée d’une nouvelle
+direction, l’accompagnement du pilotage administratif et financier.
+
+
+
+
+                                                        40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       L’association emploie également des intermittents20 dont l’effectif a connu un pic
+en 2022 en raison de l’augmentation du nombre de concerts organisés cette année-là.
+
+
+            Tableau n° 15 : Tableau des effectifs moyens en équivalent temps plein travaillé
+
+           ETPT            2020            2021            2022            2023            2024            2025
+
+            CDI            13,65           14,63           14,29          12,59            9,03             8,4
+
+           CDD             3,58*            0,6           1,95**           2,01            0,61            0,69
+
+           Total           17,23           15,23           16,24           14,6            9,64            9,09
+
+       Intermittents       0,86            1,24              1,47          0,74            0,85            1,23
+
+           * dont deux stagiaires (0,82)
+          ** dont un stagiaire (0,33)
+       Source : association « MAPL ».
+
+
+      La diminution des effectifs résulte de démissions ou de ruptures conventionnelles.
+Depuis 2023, cinq ruptures conventionnelles ont été conclues.
+       Suite au départ de la chargée d’action culturelle en 2023, sa remplaçante a été recrutée
+en 2024.
+        Le recrutement d’un responsable de la communication et d’un directeur technique pour
+le bâtiment est envisagé.
+        Pour compenser les départs intervenus entre 2022 et 2024, l’association a fait appel à
+des prestataires externes et des contrats à durée déterminée courts pour assurer la gestion du
+bâtiment, la comptabilité et la communication. En 2025, l’association a eu recours à une
+prestataire anciennement salariée de l’association, sur les finances et sur les fonctions
+administratives.
+       Les prestations extérieures liées à la communication se sont élevées à 30 000 € HT pour
+l’année 2025. Un poste mutualisé a été mis en place avec la Cité de la voile21 pour le suivi
+technique du bâtiment.
+
+
+
+6.4 Les contrats de travail et rémunération des salariés en CDI
+
+      Le contenu des contrats à durée indéterminée (CDI) est conforme aux stipulations de la
+convention nationale collective pour les entreprises artistiques et culturelles du 1er janvier 1984.
+
+
+20
+   Les intermittents du spectacle sont des artistes ou techniciens qui travaillent pour des entreprises du spectacle
+vivant, dans le cadre de contrats à durée déterminée dit d’usage (CDDU). A ce titre, ils sont rémunérés à l’heure
+ou au cachet pour les répétitions et représentations, en fonction de la nature de leur travail ou de leur profession
+(articles L. 7121-3 à L. 7121-7-1, L. 1242-2 et D. 1242-1 du code du travail).
+21
+   Gérée par la société d’économie mixte Sellor.
+
+
+
+
+                                                        41
+                                 ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+        À l’exception du directeur par intérim et du régisseur des studios de répétition, les
+salariés en CDI perçoivent un salaire équivalent aux salaires bruts minima fixés par la grille de
+rémunération de la convention collective pour les entreprises artistiques et culturelles. Les
+rémunérations du directeur et du régisseur des studios de répétition se situent très légèrement
+au-dessus du minima. L’association applique donc une politique salariale modérée envers ses
+salariés.
+        L’association MAPL ne conduit aucune négociation salariale locale. Les revalorisations
+salariales sont fixées au niveau national, dans le cadre de la CCNEAC. L’accord d’entreprise
+renvoie aux évolutions salariales prévues par la convention collective.
+        L’accord prévoit toutefois le versement d’une prime annuelle, dont le montant est
+déterminé chaque année par le bureau. En 2024, les conditions d’attribution et le montant de
+cette prime ont été fixés par la présidente, en méconnaissance des statuts.
+        Sur cette période, cette prime s’est élevée à 150 € pour chaque salarié permanent. Pour
+les intermittents, le montant de la prime varie entre 50 et 100 € et dépend de la durée de présence
+effective entre le 1er janvier et le 30 novembre de l’année d’attribution.
+       En 2025, sur décision du bureau du 14 octobre 2025, le montant de la prime a été porté
+à 1 000 € par salarié.
+
+
+
+6.5 L’évaluation des salariés
+
+        L’association n’organise pas d’entretiens d’évaluation avec ses salariés. Des entretiens
+professionnels ont été menés jusqu’en 2023 par le directeur par intérim, puis repris par le
+prestataire. Depuis la résiliation du contrat de prestation, aucun entretien d’évaluation n’a été
+tenu, dans l’attente de l’arrivée d’un nouveau directeur.
+
+
+
+6.6 Le temps de travail
+
+       Afin de satisfaire l’accueil du public et d’éviter le recours excessif aux heures
+supplémentaires et au chômage partiel, l’association a mis en place dans le cadre d’un accord
+d’entreprise, un système de « modulation » à destination des salariés en CDI ou en CDD d’une
+durée supérieure à un mois.
+        La durée annuelle du temps de travail est de 1 492 heures22, y compris la journée de
+solidarité, soit 90 heures de moins que la durée fixée par la convention collective23.
+
+
+
+
+22
+   365 jours - 104 jours de repos hebdomadaire - 25 jours de congés payés (calculés sur la base de 5 jours ouvrés
+par semaine) - 11 jours fériés = 225 jours ouvrés / Nombre de semaines travaillées : 225/5 = 45 semaines / Nombre
+d’heures travaillées : 45 x 33 heures = 1 485 heures annuelles, auxquelles il faut ajouter les 7 heures de la journée
+de solidarité.
+23
+   1575 heures hors journée de solidarité, soit 1 582 heures.
+
+
+
+
+                                                        42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La durée hebdomadaire du travail sur la période de référence est fixée à 33 heures et
+donne droit au salaire conventionnel à temps plein. Les heures effectuées au-delà de 33 heures
+chaque semaine sont intégralement compensées au cours de la période de référence par des
+heures non effectuées en deçà de cette même durée.
+       En pratique, l’association ne verse donc pas d’heures supplémentaires à ses salariés. Ces
+derniers bénéficient d’un régime de récupération en fin d’année, constaté à partir d’états
+mensuels de suivi des heures établis par les salariés eux-mêmes sur une base déclarative.
+     La chambre relève une durée du temps de travail mise en place au sein de l’association
+MAPL inférieure de 90 heures à celle prévue par la convention collective applicable.
+
+
+
+6.7 Les frais de déplacement et autres frais
+
+        L’article VIII.1.2 de la convention collective applicable stipule que « le déplacement du
+salarié doit faire l’objet d’un ordre de mission de l’employeur. Cet ordre de mission peut
+prendre différentes formes suivant les circonstances et les usages ». L’établissement d’un ordre
+de mission vaut autorisation de déplacement afin de prémunir de toute contestation des deux
+parties concernées. Sans ordre de mission, l’association risque des contestations de la part des
+salariés ou des tiers, particulièrement en cas de litige sur la nature ou la réalité des déplacements.
+       Durant la période de contrôle, l’association n’a pas respecté ces stipulations, aucun ordre
+de mission n’étant établi pour justifier les déplacements des salariés.
+       Dans ses observations provisoires, la chambre lui avait donc recommandé d’établir des
+ordres de mission conforme à l’article VIII.1.2 de la convention collective. Dans sa réponse, la
+présidente a transmis un modèle d’ordre de mission élaboré par la nouvelle direction, qui sera
+désormais établi pour tout déplacement professionnel effectué à l’initiative de l’employeur.
+        La procédure de remboursement des frais de déplacement mise en place par
+l’association prévoit que l’administratrice générale les rembourse au réel après vérification des
+notes de frais et justificatifs.
+        La chambre a contrôlé un échantillon de notes de frais. Leur montant n’était pas excessif
+et bien justifié par les pièces jointes.
+
+
+
+
+                                                 43
+                        ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+                                      ANNEXE
+
+Annexe n° 1. Réponse de la Présidente en fonction ..................................................... 45
+
+
+
+
+                                               44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Annexe n° 1.Réponse de la Présidente en fonction
+
+
+
+
+                                     45
+ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+              46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+           Réponse aux observations définitives en application de l’article L. 243-5
+                           du code des juridictions financières
+
+      Aucune autre réponse écrite destinée à être jointe au présent rapport n’a été adressée
+                          à la chambre régionale des comptes.
+
+
+
+
+                                           47
+                  ASSOCIATION MUSIQUES D’AUJOURD’HUI AU PAYS DE LORIENT
+
+
+
+
+Aucune entrée de table des matières n'a été trouvée.
+
+
+
+
+                 Chambre régionale des comptes Bretagne
+                       3, rue Robert d’Arbrissel
+                              C.S. 64231
+                          35042 Rennes Cedex
+
+
+
+
+                     www.ccomptes.fr/fr/crc-bretagne
+
+
+
+
+                                    48
+

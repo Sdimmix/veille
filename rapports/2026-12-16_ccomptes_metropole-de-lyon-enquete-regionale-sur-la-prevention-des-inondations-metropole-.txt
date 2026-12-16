@@ -1,0 +1,3089 @@
+TITRE: Métropole de Lyon - Enquête régionale sur la prévention des inondations (Métropole de Lyon)
+PAGE: https://www.ccomptes.fr/fr/publications/metropole-de-lyon-enquete-regionale-sur-la-prevention-des-inondations-metropole-de
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/ARA202664.pdf
+
+    RAPPORT D’OBSERVATIONS DÉFINITIVES
+                        ET SA RÉPONSE
+
+
+
+                                      MÉTROPOLE DE LYON
+      ENQUÊTE RÉGIONALE SUR LA PRÉVENTION
+                          DES INONDATIONS
+
+
+
+                                                                            (Métropole de Lyon)
+                                                                                       Exercices 2019 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                              a été délibéré par la chambre le 10 septembre 2026
+
+
+
+
+ 124-126 boulevard Vivier Merle - CS 23624 - 69503 LYON cedex 03 - T +33 4 72 60 12 12 - auvergnerhonealpes@ccomptes.fr
+                              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+                                 AVANT-PROPOS
+
+       La chambre régionale des comptes Auvergne-Rhône-Alpes a procédé, dans le cadre de
+son programme de travail, au contrôle des comptes et de la gestion de la métropole de Lyon
+pour les exercices 2019 et suivants.
+       Ce contrôle a été réalisé dans le cadre d’une enquête régionale de la chambre régionale
+des comptes sur la prévention des inondations et a donc porté exclusivement sur ce thème.
+        Il a été engagé par lettre du 28 novembre 2025, adressée à M. Bruno Bernard, président
+de la métropole de Lyon du 2 juillet 2020 au 25 mars 2026. L’ouverture du contrôle a également
+été notifiée à M. David Kimelfeld, précédent ordonnateur en fonctions jusqu’en juillet 2020.
+        Le contrôle a été mené sur pièces et sur place. L’entretien préalable à la formulation
+d’observations, prévu à l’article L. 243-1 du code des juridictions financières, a eu lieu le
+12 mars 2026 avec M. Pierre Athanaze, 11ème vice-président à l’environnement, et
+Mme Anne Grosperrin, 14e vice-présidente de la métropole au cycle de l’eau, mandatés à cet
+effet par M. Bernard, puis le 16 mars 2026 avec M. Kimelfeld.
+        Délibéré par la chambre le 29 mai 2026, le rapport d’observations provisoires a été
+notifié, par des courriers du 8 juillet 2026, à Mme Véronique Sarselli, présidente de la métropole
+de Lyon depuis le 26 mars 2026, ainsi qu’à M. Bernard et à M. Kimelfeld, ses prédécesseurs.
+        Après avoir examiné les réponses écrites reçues, la chambre a arrêté les observations
+définitives présentées ci-après, lors de sa séance du 10 septembre 2026.
+
+
+
+
+                                                2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                  TABLE DES MATIÈRES
+
+  SYNTHÈSE ................................................................................................................ 5
+  RECOMMANDATIONS ............................................................................................ 9
+  INTRODUCTION ..................................................................................................... 10
+  1 UN TERRITOIRE À FORTE VULNERABILITÉ FACE AU RISQUE
+    D’INONDATION .................................................................................................. 10
+    1.1 Présentation du territoire .................................................................................. 10
+    1.2 Historique des inondations sur le territoire métropolitain ................................ 12
+    1.3 Un territoire soumis à trois principaux risques d’inondation ........................... 13
+        1.3.1 Les crues des cours d’eau ........................................................................ 13
+        1.3.2 Le ruissellement pluvial .......................................................................... 14
+        1.3.3 Les remontées de nappes ......................................................................... 14
+  2 LE CADRE D’EXERCICE DE LA PRÉVENTION DES INONDATIONS
+    À LA MÉTROPOLE DE LYON ........................................................................... 15
+    2.1 La prise de la compétence en matière de Gemapi au 1er janvier 2018 ............. 15
+    2.2 Une compétence partagée ................................................................................. 16
+    2.3 Les moyens humains ........................................................................................ 19
+  3 LA CONNAISSANCE DU RISQUE INONDATION ET LA
+    PLANIFICATION DES OPÉRATIONS DE PRÉVENTION ............................... 20
+    3.1 Les documents stratégiques de la politique de prévention du risque
+        inondation ......................................................................................................... 21
+    3.2 La stratégie locale des risques d’inondation et les programmes d’actions
+        de prévention des inondations du territoire métropolitain ............................... 22
+        3.2.1 La stratégie inondation des bassins versants de l’aire lyonnaise ............ 22
+        3.2.2 Les programmes d’actions de prévention des inondations du
+              territoire métropolitain ............................................................................ 25
+        3.2.3 Le plan Rhône-Saône .............................................................................. 27
+    3.3 La stratégie cadre pour la Gemapi et le plan d’actions 2023-2027 de la
+        métropole .......................................................................................................... 29
+        3.3.1 Présentation de la stratégie cadre ............................................................ 29
+        3.3.2 L’axe stratégique n° 2, intégrant le risque inondation ............................ 29
+  4 LES ACTIONS DE PRÉVENTION DES INONDATIONS ................................. 31
+    4.1 La prévention des crues des cours d’eau .......................................................... 31
+        4.1.1 Les deux systèmes d’endiguement .......................................................... 31
+        4.1.2 Les dispositifs de surveillance des crues ................................................. 35
+        4.1.3 Les zones d’expansion des crues ............................................................. 36
+        4.1.4 L’acceptabilité sociale des actions de prévention des crues ................... 37
+    4.2 La prévention des inondations par ruissellement et remontée de nappes, à
+        la convergence de plusieurs politiques ............................................................. 37
+        4.2.1 La gestion du ruissellement urbain et agricole ........................................ 37
+
+
+
+
+                                                                3
+                                    LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+        4.2.2 La prévention des remontées de nappes .................................................. 39
+5 LES INONDATIONS DU GIER À GIVORS EN OCTOBRE 2024 : UN
+  ÉPISODE MAJEUR RÉCENT À PRENDRE EN COMPTE POUR MIEUX
+  PRÉVENIR LE RISQUE D’INONDATION ........................................................ 40
+  5.1 L’évènement du 17 octobre 2024 : une crue soudaine d’une violence
+      exceptionnelle ................................................................................................... 41
+  5.2 Mieux prévenir les crues du Gier : des contraintes à surmonter ...................... 43
+6 LE COÛT DE LA PRÉVENTION DES INONDATIONS SUR LE
+  TERRITOIRE POUR LA MÉTROPOLE DE LYON ........................................... 46
+  6.1 La mise en œuvre de la taxe Gemapi ............................................................... 46
+  6.2 La gestion financière et comptable de la compétence ...................................... 47
+  6.3 Les dépenses et les recettes de fonctionnement de gestion des milieux
+      aquatiques et prévention des inondations ......................................................... 48
+      6.3.1 Les dépenses de fonctionnement ............................................................. 48
+      6.3.2 Les recettes de fonctionnement ............................................................... 49
+  6.4 Les dépenses et les recettes d’investissement .................................................. 49
+      6.4.1 Les dépenses d’investissement ................................................................ 49
+      6.4.2 Les recettes d’investissement .................................................................. 51
+  6.5 La programmation pluriannuelle des investissements...................................... 51
+ANNEXES ................................................................................................................ 54
+
+
+
+
+                                                              4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                            SYNTHÈSE
+
+         Depuis le 1er janvier 2018, la Métropole de Lyon est compétente en matière de gestion
+des milieux aquatiques et prévention des inondations (Gemapi) sur son territoire. Elle exerce
+directement cette compétence sur une partie de son territoire et l’a transférée sur le reste de son
+territoire à six syndicats et à un établissement public.
+       Le présent contrôle, couvrant la période 2019-2025, s’inscrit dans le cadre d’une
+enquête de la chambre régionale des comptes Auvergne-Rhône-Alpes sur la prévention des
+inondations, compétence nouvelle confiée aux intercommunalités et à la Métropole de Lyon
+depuis 2018.
+
+              La Métropole de Lyon s’est fortement engagée dans l’exercice de la
+        compétence en matière de Gemapi, notamment pour faire face à un risque
+        important d’inondation
+
+       La Métropole de Lyon fait partie du territoire à risque important d’inondation (TRI) de
+Lyon, qui regroupe 135 communes dans et autour de l’agglomération lyonnaise. Elle est
+soumise à trois risques d’inondation : les crues (crues lentes de la Saône, un peu plus rapides
+du Rhône et très rapides de certains affluents du Rhône), le ruissellement pluvial et les
+remontées de nappes souterraines. Un arrêté préfectoral de 2017 a adopté la stratégie locale des
+risques d’inondation de l’aire métropolitaine lyonnaise, qui s’étend sur cinq départements
+(Rhône, Loire, Isère, Ain, Savoie) et englobe le TRI de Lyon et une partie du TRI de
+Saint-Étienne.
+       La métropole a voté en 2023 une stratégie cadre Gemapi 2023-2027, qui comprend un
+axe sur la prévention des inondations. Elle prévoit de mieux comprendre les phénomènes
+d’inondation, de recenser les ouvrages de protection non encore identifiés et les zones exposées
+et de mener des travaux de protection des populations, à hauteur de 11,2 M€. Elle vise aussi à
+mieux tenir compte du risque d’inondation dans les documents d’urbanisme et à réduire la
+vulnérabilité des bâtiments existants.
+       La métropole est gestionnaire depuis 2018 des deux systèmes d’endiguement classés de
+son territoire : Villeurbanne/Lyon, qui protège 654 000 habitants d’une crue bicentennale et
+Villeurbanne-Saint-Jean/Vaulx-en-Velin, qui protège 82 800 habitants d’une crue trentennale1.
+       Après études, un arrêté préfectoral du 30 septembre 2022 a prescrit des travaux dans un
+délai de cinq ans pour relever le niveau de protection de ce dernier système. Dès 2022, la
+Métropole de Lyon a signé avec l’État et la commune de Vaulx-en-Velin des conventions de
+mise à disposition gratuite des digues, qui ont ensuite permis le dépôt de dossiers d’autorisation
+environnementale et le lancement de travaux, afin de relever le niveau de protection d’une crue
+trentennale à une crue bicentennale.
+
+
+
+
+1
+ Une crue bicentennale correspond à un débit particulièrement élevé, sa probabilité d’apparition sur une année est
+de 1/200. Une crue trentennale correspond à un débit moins élevé, dont la probabilité d’apparition sur une année
+est de 1/30.
+
+
+
+
+                                                        5
+                               LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+        Les travaux sur le système d’endiguement de Villeurbanne-Saint-Jean/Vaulx-en-Velin,
+mal entretenu pendant des années, ont commencé et devraient s’achever en 2028. Leur coût
+prévisionnel s’élève à 17,3 M€ et devrait en principe être financé par la métropole à 30 % et
+par l’État à 70 %. Ces travaux font l’objet d’un important travail de pédagogie en direction des
+habitants.
+
+               Carte n° 1 : Carte et programme des travaux du système d’endiguement
+                             de Vaulx-en-Velin/Villeurbanne Saint-Jean
+
+
+
+
+Source : métropole de Lyon.
+
+       La métropole lutte également contre le ruissellement urbain et agricole, en réglementant
+l’urbanisme dans les zones concernées, en favorisant la désimperméabilisation des sols afin de
+permettre l’infiltration des eaux pluviales, et en gérant 367 bassins de rétention ou d’infiltration,
+dont 14, situés sur un cours d’eau, relèvent de la compétence en matière de Gemapi.
+
+              La métropole a transféré sa compétence en matière de Gemapi à plusieurs
+        syndicats sur une partie de son territoire pour respecter une logique de bassin
+        versant
+
+        Dans les cas où son territoire ne couvrait qu’une partie du bassin versant d’un cours
+d’eau, la Métropole de Lyon a transféré tout ou partie de la compétence en matière de Gemapi
+
+
+
+
+                                                 6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+à sept syndicats et un établissement public territorial préexistant exerçant des compétences en
+la matière sur leur sous-bassin versant respectif.
+       Les programmes d’action de prévention des inondations (PAPI), portés par cinq
+syndicats de rivière et l’établissement public Saône-Doubs, organisent des actions concrètes de
+prévention des inondations (travaux, etc.) et permettent leur financement, notamment par l’État.
+Les PAPI achevés sont ceux portés par le SMBVA2 pour l’Azergues, le SyGR3 pour le Gier, le
+SMAGGA4 pour le Garon et le SAGYRC5 pour l’Yzeron. L’EPTB Saône et Doubs est en phase
+de programme d’études préalables avant de déployer son PAPI 3. Le SMAAVO6, syndicat
+compétent sur l’Ozon, qui est un affluent du Rhône, apparaît moins avancé dans la mise en
+œuvre de son PAPI.
+
+              Les inondations du Gier à Givors en octobre 2024 : un évènement récent
+        appelant un renforcement de la prévention
+
+        La crue du Gier, survenue le 17 octobre 2024 à Givors, constitue un événement majeur
+récent, révélateur de la vulnérabilité du territoire face au risque d’inondation. Le Gier, cours
+d’eau à crues rapides prenant sa source dans le massif du Pilat, se caractérise par des réactions
+hydrologiques très rapides et une forte variabilité de débit, le rendant particulièrement sensible
+aux épisodes pluvieux intenses.
+        Ces caractéristiques naturelles, combinées à une urbanisation importante en aval,
+rendent la gestion du risque complexe. Les crues peuvent survenir brutalement, avec des marges
+d’anticipation limitées et des possibilités d’aménagement restreintes dans les zones exposées.
+       L’événement du 17 octobre 2024 illustre cette vulnérabilité. D’une intensité
+exceptionnelle, supérieure aux crues de 2003 et 2008, il s’est traduit par une montée des eaux
+de près de deux mètres en quelques heures. À Givors, le niveau du Gier a atteint 5,24 mètres,
+avec un débit de 454 m³/s, caractéristique d’une crue centennale.
+        Les conséquences ont été importantes : plusieurs quartiers de Givors ont été inondés,
+touchant environ 500 habitants, 100 commerces et de nombreuses infrastructures. La zone
+commerciale de Givors a été particulièrement affectée, avec des submersions significatives et
+des dégâts matériels importants. L’événement, survenu en dehors des heures de forte affluence,
+aurait pu provoquer une catastrophe humaine en cas de fréquentation élevée.
+       La gestion de crise a mobilisé des moyens conséquents, incluant des renforts
+interdépartementaux. La crue a mis en évidence des fragilités, notamment en matière
+d’évacuation des zones à forte fréquentation.
+        Au-delà des impacts immédiats, les perturbations ont été durables : coupures d’axes
+routiers et ferroviaires majeurs, travaux de reconstruction sur plusieurs mois, gestion de
+volumes importants de déchets et de boues, ainsi que des coûts financiers significatifs pour les
+collectivités.
+
+
+
+2
+  Syndicat mixte du bassin versant de l’Azergues.
+3
+  Syndicat mixte du Gier Rhodanien.
+4
+  Syndicat mixte de mise en valeur, d’aménagement et de gestion du bassin versant du Garon.
+5
+  Syndicat mixte ouvert d’aménagement et de gestion de l’Yzeron, du Ratier et de Charbonnières.
+6
+  Syndicat mixte d’assainissement et d’aménagement de la vallée de l’Ozon.
+
+
+
+
+                                                      7
+                             LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+       Cet épisode souligne la nécessité de poursuivre le renforcement de la surveillance et de
+la prévision du risque. Ce qui implique la mise en œuvre d’aménagements, ainsi qu’une
+évolution des modalités de financement des projets, aujourd’hui insuffisamment adaptées aux
+enjeux économiques et liés aux infrastructures.
+       Le renforcement des dispositifs d’alerte, l’élaboration de plans d’évacuation
+opérationnels, en particulier pour la zone commerciale, et la conduite régulière d’exercices de
+gestion de crise constituent des mesures indispensables. Bien que cette crue n’ait fait aucune
+victime, elle rappelle que des événements extrêmes restent susceptibles de se reproduire. Elle
+impose donc la poursuite des actions déjà engagées, la finalisation du PAPI II et la réalisation
+rapide des travaux envisagés sur le Gier, notamment à Givors.
+
+             D’importants moyens financiers et humains sont mobilisés par la
+       Métropole de Lyon pour exercer sa compétence en matière de Gemapi
+
+        Après avoir oscillé entre 2 et 3 M€ par an entre 2019 et 2023, les dépenses en lien avec
+la compétence ont atteint 4,4 M€ en 2024 et 6,1 M€ en 2025. La taxe Gemapi a été mise en
+place en 2024, au moment où d’importants travaux commençaient, à hauteur de 6 M€, puis a
+été portée à 10 M€ en 2025 et 2026. L’écart conséquent entre la taxe affectée et les dépenses
+financées devrait se réduire de 2026 à 2028 avec les travaux sur les systèmes d’endiguement.
+        Les dépenses de fonctionnement, passées de 1,3 M€ en 2019 à 2,7 M€ en 2025, se
+composent pour l’essentiel de la participation statutaire de la métropole aux syndicats et à
+l’établissement public de bassin (1,5 M€) et de dépenses de personnel (0,9 M€). Le budget
+primitif 2026 prévoit une augmentation de 840 000 € des dépenses de fonctionnement en raison
+de la forte hausse prévue (+708 000 €) de la participation au syndicat mixte du Gier Rhodanien
+pour financer d’importantes études sur le secteur de Givors.
+        Les dépenses d’investissement s’élèvent à 10,4 M€ sur la période 2019-2025. Les
+principales opérations concernent les études et le début des travaux du système d’endiguement
+(3,7 M€), la restauration du ruisseau du Thou (0,9 M€) et les travaux d’aménagement
+hydraulique du ruisseau du Ravin (0,8 M€). Les recettes d’investissement s’élèvent à 1,7 M€
+sur la période.
+       La métropole, qui avait créé dès 1999 une unité ruisseau, a développé rapidement les
+équipes responsables de la compétence en matière de Gemapi, passées de quatre agents en 2020
+à 20 agents en 2025, de façon à mettre en œuvre la stratégie cadre et le plan d’actions
+2023-2027.
+
+
+
+
+                                               8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                         RECOMMANDATIONS
+
+Recommandation n° 1. (performance) : Contribuer, dans le cadre de l’entente entre Saint-
+Étienne métropole et le syndicat mixte du Gier Rhodanien, à déposer et mettre en œuvre le
+nouveau programme d’actions de prévention des inondations (PAPI) Gier II.
+
+
+
+
+                                           9
+                                   LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+                                       INTRODUCTION
+
+        La Métropole de Lyon est une collectivité territoriale à statut particulier7 créée en 2015.
+Elle exerce sur son territoire les compétences précédemment dévolues à la communauté urbaine
+de Lyon et au département du Rhône. Son territoire est composé de 58 communes et compte
+1,4 million d’habitants (Insee 2022). En 2024, les dépenses de la Métropole de Lyon s’élevaient
+à 3,4 Md€ dont 2,6 Md€ de dépenses de fonctionnement8.
+       La Métropole de Lyon fait partie du territoire à risque important d’inondation (TRI) de
+Lyon, qui se situe à la confluence du Rhône et de la Saône, sur une partie des départements du
+Rhône et de l’Ain. Depuis le 1er janvier 2018, elle est compétente en matière de gestion des
+milieux aquatiques et prévention des inondations (Gemapi) sur son territoire. Elle exerce
+directement cette compétence sur une partie de son territoire et l’a transférée sur le reste à six
+syndicats et à un établissement public.
+       Ce rapport décrit les risques d’inondations auxquels est soumis le territoire, présente la
+gestion de la prévention des inondations par la Métropole de Lyon, examine les différents
+documents de planification et la stratégie votée par celle-ci, analyse les actions de prévention
+des inondations mises en place, notamment la reconstruction d’un système d’endiguement,
+présente les conséquences de l’épisode récent d’inondation à Givors et reconstitue le coût de la
+prévention des inondations.
+
+
+
+1 UN TERRITOIRE À FORTE VULNERABILITÉ FACE AU
+  RISQUE D’INONDATION
+
+
+1.1 Présentation du territoire
+
+       La Métropole de Lyon appartient au bassin hydrographique9 Rhône-Méditerranée qui
+s’étend des Vosges aux Pyrénées, sur un territoire d’environ 120 000 km², soit près de 20 % de
+la superficie du territoire national, et comprend 15,8 millions d’habitants.
+        La Métropole de Lyon fait partie du territoire à risque important d’inondation (TRI) de
+Lyon, délimité, en dernier lieu, par arrêté du Préfet coordonnateur du bassin Rhône-
+Méditerranée du 11 décembre 2019. Un territoire à risque important, identifié à l’article L.566-
+5 du code de l’environnement, est une zone géographique identifiée par l’État comme étant
+particulièrement exposée aux inondations avec des enjeux humains, économiques ou
+
+
+
+7
+  Code général des collectivités territoriales, art. L. 3641-1 et suivants. V. CRC Auvergne-Rhône-Alpes, rapp. obs.
+définitives, 21 sept. 2020, Métropole de Lyon (enquête nationale portant sur la mise en place des métropoles).
+8
+  Compte financier unique 2024 – Budget principal – montant des dépenses en opérations réelles.
+9
+  Un bassin hydrographique ou bassin versant est une zone de terrain limitée par des lignes de partage des eaux où
+toutes les eaux de ruissellement convergent vers un même collecteur (rivière, fleuve, lac puis la mer). Il y en a six
+en France métropolitaine.
+
+
+
+
+                                                        10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+environnementaux élevés10. Le TRI imposait11 aux collectivités locales de mettre en place des
+stratégies locales de gestion du risque d’inondation (SLGRI). La SLGRI mise en œuvre sur le
+territoire métropolitain est la stratégie inondation des bassins versants de l’aire lyonnaise : elle
+est animée par la Métropole de Lyon et la Direction départementale des territoires de la
+Préfecture du Rhône.
+        Le TRI de Lyon a été qualifié de TRI de portée nationale12 par arrêté ministériel du 6
+novembre 2012 au regard de l’impact d’une crue du Rhône sur six des territoires qu’il
+traverse13.Il se situe à la confluence du Rhône et de la Saône, à cheval sur les départements du
+Rhône et de l’Ain. Il concerne 135 communes autour de l’agglomération lyonnaise et concentre
+plus d’un million et demi d’habitants. Le TRI de Lyon comprend deux cours d’eau principaux,
+le Rhône et la Saône et certains de leurs affluents respectifs (pour le Rhône : le Garon, l’Yzeron,
+l’Ozon et le Gier ; pour la Saône : le Nizerand, le Morgon, l’Azergues, la Brévenne et la
+Turdine) ainsi que de nombreux ruisseaux. Le Rhône est un fleuve intégralement domanial et
+la Saône, une rivière partiellement domaniale (complètement sur le tronçon de 33 km qui entre
+dans le périmètre de la métropole). Ils relèvent du domaine public fluvial et sont la propriété de
+l’État qui assure leur gestion et leur entretien. Pour le seul territoire de la Métropole de Lyon,
+97 cours d’eau non domaniaux, soit 240 km intra-muros, sont présents et principalement situés
+à l’ouest et au nord-est.
+
+
+
+
+10
+     Cartographie des risques d’inondations du TRI de Lyon disponible sur le site rhone-
+mediterranée.eaufrance.fr et cartes des plans de prévention des risques naturels pour les inondations (PPRNI) du
+Rhône sur le site rhone.gouv.fr.
+11
+   L’adoption d’une stratégie locale de gestion du risque d’inondation n’est plus obligatoire, depuis l’entrée en
+vigueur de la loi du 19 mai 2026 visant à soutenir les collectivités territoriales dans la prévention et la gestion des
+inondations.
+12
+   Sont qualifiés de TRI nationaux, tout ou partie des territoires situés le long de la Loire, du Rhône, du Rhin et de
+la Seine.
+13
+   Lyon ; Vienne ; plaine de Valence ; Montélimar ; Avignon, plaine du Tricastin et basse vallée de la Durance ;
+delta du Rhône.
+
+
+
+
+                                                         11
+                                   LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+ Carte n° 2 : Les cours d’eau et les zones humides recensés sur le territoire de la Métropole de Lyon
+
+
+
+
+Source : Métropole de Lyon.
+
+
+
+1.2 Historique des inondations sur le territoire métropolitain
+
+       Après avoir connu une inondation importante en 1840, la commune de Lyon connaît
+une crue historique en mai 1856, l’une de ses plus grandes catastrophes naturelles14. Des
+dizaines de morts et des milliers de sinistrés sont recensés et les dégâts matériels sont
+considérables. Dès le 24 août 1856, d’importants travaux déclarés d’utilité publique sont
+engagés pour protéger la commune des inondations, notamment : l’aménagement des quais du
+
+
+
+
+14
+  Dans la nuit du 29 au 30 mai 1856, après plusieurs jours de pluies intenses et une forte fonte des neiges dans les
+Alpes, le Rhône connaît une montée exceptionnelle. La digue de la Tête d’Or cède brutalement, libérant une vague
+qui submerge une grande partie de l’est lyonnais. Les quartiers des Brotteaux, de la Guillotière et des Charpennes
+sont particulièrement touchés.
+
+
+
+
+                                                        12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Rhône et de la Saône ; la consolidation, la construction et le rehaussement de digues le long du
+Rhône et de la Saône ; la réalisation de cartes d’endiguement et de cartes hydrauliques.
+        Par la suite, grâce aux aménagements hérités de 1856, les conséquences des crues de la
+Saône et du Rhône ont été plus limitées. Seuls des dégâts matériels, parfois très importants, ont
+été relevés. Les principales crues ont eu lieu en 1910 (inondation des quartiers bas de Lyon :
+Brotteaux, Guillotière, quais de Saône, Vaise, Gerland), en 1944 (quartiers Brotteaux,
+Guillotière, quais, Vieux-Lyon), en 1955 (Brotteaux, Guillotière, Vaise) et en 1980 (Brotteaux,
+Guillotière, centre). Plus récemment, les inondations ont été causées par de fortes pluies
+localisées souvent combinées à des crues modérées du Rhône et/ou de la Saône. Ce fut le cas
+en 2001 (crue de la Saône après des épisodes de fortes pluies dans le nord et l’est de la France
+impactant 8 000 logements dans l’agglomération lyonnaise), en 2003 (pluie intense après un
+été de canicule : inondation du bassin du Rhône, effondrement d’un pont sur le Gier à Givors),
+en 2008 (pluies abondantes, sols saturés : inondation du secteur du Gier, inondation de l’ouest
+lyonnais due à la crue rapide de la Brévenne, affluent de la Saône), en 2011 (crue modérée de
+la Saône et du Rhône entraînant l’inondation des quartiers bas de Lyon, notamment la
+Confluence, le Vieux Lyon, Vaise et certaines zones des quais de Saône, en raison de
+précipitations importantes) ou en 2018 (crue prolongée de la Saône ayant inondé durablement
+les quais et les parkings de Lyon).
+        L’épisode d’inondation récent le plus marquant sur le territoire métropolitain est la crue
+soudaine du Gier le 17 octobre 2024. Cet affluent du Rhône est monté très rapidement, à la suite
+d’un épisode de pluies intenses et orageuses, a inondé le centre-ville et la zone commerciale de
+Givors, provoquant d’importants dégâts matériels, la fermeture de routes (A7, D488) et de la
+ligne ferroviaire entre Lyon et Saint-Étienne (cf. partie 5).
+
+
+1.3 Un territoire soumis à trois principaux risques d’inondation
+
+        La Métropole de Lyon est exposée à des risques d’inondation importants qui sont de
+trois types : les crues des cours d’eau, les ruissellements et les remontées de nappes.
+
+
+1.3.1 Les crues des cours d’eau
+
+       Le territoire métropolitain est exposé à différents types de crues, principalement :
+• des crues lentes de la Saône, souvent alimentées par de fortes précipitations océaniques
+  hivernales bloquées sur les massifs jurassiens et préalpins et parfois accentuées par la fonte
+  des neiges, avec une montée progressive des eaux mais une longue durée d’inondation sur
+  certains territoires (secteurs : Neuville- sur-Saône , Albigny-sur-Saône, Fontaines-sur-Saône,
+  Sathonay-Camp, Couzon-au-Mont-d’Or, Lyon 1er (Presqu’île), Lyon 2e (bords de Saône,
+  surtout Confluence), Lyon 4e (pied de la colline de la Croix-Rousse), Lyon 5e et Lyon 9e
+  (Vaise)) ;
+• des crues un peu plus rapides du Rhône, en hiver en raison de fortes pluies dans les Alpes,
+  éventuellement accentuées par une fonte des neiges et, en automne et au printemps, après des
+  épisodes pluvieux intenses méditerranéens, entraînant des submersions plus localisées mais
+  plus destructrices (territoires exposés : Lyon 2e (presqu’île, quai Saint-Antoine), Lyon 7e
+  (Confluence, rive gauche, Gerland), Lyon 3e (quais du Rhône), Caluire et Cuire (berges),
+
+
+
+
+                                               13
+                                  LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+  Villeurbanne est). Les crues du Rhône précédent les crues de la Saône de cinq jours pour un
+  même évènement ;
+• des crues rapides des affluents du Rhône : l’Yzeron (secteur Oullins, Sainte-Foy-Lès-Lyon,
+  Tassin la Demi-Lune, Francheville), l’Ozon (secteur Corbas, Moins, Solaize) le Garon
+  (secteur Givors, Grigny-sur-Rhône) et le Gier (secteur Givors). Ces crues sont dues à de forts
+  épisodes pluvieux méditerranéens remontant la vallée du Rhône en automne et au printemps
+  ou à des orages intenses localisés l’été. Elles sont difficiles à anticiper, entraînent une montée
+  rapide des eaux, une submersion de courte durée et une décrue rapide. À titre d’exemples,
+  sur la période de contrôle, on peut citer les crues de l’Ozon des 28 et 29 avril 2024 et du
+  17 octobre 2024 (débits de 21 m3/seconde et de 18,3 m3/seconde) ainsi que les crues du Gier
+  et du Garon précitées du 17 octobre 2024 (454 m3/seconde pour le Gier, débit historique
+  également pour le Garon et son affluent, le Mornantet).
+
+
+1.3.2 Le ruissellement pluvial
+
+        Le ruissellement pluvial désigne les inondations dues au fait que l’eau de pluie (intense)
+ne parvient pas à s’infiltrer dans le sol, en raison principalement de l’artificialisation des sols.
+L’urbanisation importante du territoire métropolitain l’expose régulièrement à ce type
+d’inondation, très localisée et rapide. Ce phénomène provoque la saturation et le débordement
+des réseaux d’évacuation des eaux pluviales entraînant une pollution diffuse, les contaminants15
+rejoignant les cours d’eau.
+        Même si tout le territoire métropolitain est concerné et que ce type d’inondation n’est
+pas toujours documenté, on peut citer, à titre d’exemples, les fortes pluies du 23 juin 2021
+(inondations à la suite d’orages violents à Lyon, Villeurbanne, Décines, Meyzieu, Caluire, etc.),
+du 4 juin 2023 (Lyon : fermeture de la station de métro Mermoz Pinel), et l’état de catastrophe
+naturelle reconnu le 23 septembre 2024 pour les inondations par ruissellement et coulées de
+boues associées ayant eu lieu le 28 avril 2024 à Givors et Grigny.
+
+
+1.3.3 Les remontées de nappes
+
+        Les crues des cours d’eau provoquent la saturation en eau des nappes : l’eau s’infiltre
+alors dans les réseaux en sous-sol, le niveau de la nappe souterraine montant jusqu’à parfois
+atteindre ou dépasser la surface du sol. Cela entraîne des inondations de caves, de parkings, de
+métro. Sur le territoire métropolitain, ce phénomène concerne essentiellement la nappe du
+Rhône (secteurs Oullins, Pierre-Bénite, Saint-Fons, Feyzin) et, dans une moindre mesure, la
+nappe de la Saône (secteurs de Neuville s/Saône et Couzon au Mont d’Or).
+       Sur la période récente, le principal phénomène de remontée de nappe phréatique a
+concerné d’autres cours d’eau : secteurs du Gier, de l’Yzeron et du Garon (communes du sud-
+ouest de la métropole : Givors, Grigny, Oullins-Pierre-Bénite, Francheville, Saint-Genis-Laval
+en octobre 2024).
+       En plus de ces trois principaux risques d’inondation, le territoire métropolitain est
+exposé à un risque de submersion en cas de rupture du barrage de Vouglans, situé sur la rivière
+
+
+15
+ Hydrocarbures, microplastiques, déchets urbains en zone urbaine ; pesticides, nitrates et matières organiques en
+milieu rural.
+
+
+
+
+                                                      14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+de l’Ain (affluent du Rhône), dans le Jura. Ce risque bien qu’ayant une probabilité très faible
+de réalisation, aurait de graves conséquences, une vague de six mètres de haut pouvant atteindre
+Lyon en neuf heures. Le dossier départemental sur les risques majeurs de 2025 indique que la
+zone inondable concernerait 400 000 à 500 000 personnes dans le seul département du Rhône.
+Les autres barrages sur le Rhône, d’une taille bien inférieure, portent un risque beaucoup plus
+limité (risques de lâcher d’eau ou manœuvre brutale pour le barrage écluse de Couzon, le
+barrage de Cusset à Villeurbanne, le barrage de Pierre-Bénite, le barrage de Jons).
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        La Métropole de Lyon, qui compte 1,4 million d’habitants, fait partie du territoire à
+risque important d’inondation (TRI) de Lyon, qui concerne 135 communes dans et autour de
+l’agglomération lyonnaise. La métropole est soumise à trois risques d’inondation : les crues
+des cours d’eau (crues lentes de la Saône, un peu plus rapide du Rhône et très rapides de
+certains affluents du Rhône), le ruissellement pluvial et les remontées de nappes souterraines.
+S’y ajoute un risque de submersion en cas de rupture du barrage de Vouglans.
+        La Métropole de Lyon a été régulièrement confrontée à des crues du Rhône et de la
+Saône. Les conséquences de ces crues sont plus modérées depuis les importants aménagements
+réalisés après la crue de 1856, qui avait fait des dizaines de morts et des milliers de sinistrés.
+L’inondation d’ampleur la plus récente est la crue soudaine du Gier, le 17 octobre 2024, qui a
+inondé le centre-ville et la zone commerciale de Givors, provoquant d’importants dégâts
+matériels ainsi que la fermeture de l’autoroute et de la voie ferrée.
+
+
+
+
+2 LE CADRE D’EXERCICE DE LA PRÉVENTION                                                              DES
+  INONDATIONS À LA MÉTROPOLE DE LYON
+
+
+2.1 La prise de la compétence en matière de Gemapi au 1er janvier 2018
+
+                                  La compétence en matière de Gemapi
+
+          La compétence en matière de gestion des milieux aquatiques et prévention des inondations
+      (Gemapi) a été créée par la loi du 27 janvier 2014 de modernisation de l’action publique
+      territoriale et d’affirmation des métropoles (loi MAPTAM), la loi introduisant la possibilité pour
+      les communes et leurs groupements de prendre en charge cette compétence. La loi du 7 août 2015
+      portant nouvelle organisation territoriale de la République (NOTRe) a rendu cette compétence
+      obligatoire et exclusive pour tous les établissements publics de coopération intercommunale à
+      fiscalité propre16 à compter du 1er janvier 2018.
+
+
+
+
+16
+     Communautés de communes, communautés d’agglomérations, communautés urbaines ou métropoles.
+
+
+
+
+                                                     15
+                                      LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+         La compétence en matière de Gemapi englobe quatre des 12 missions figurant à l’article
+      L. 211-7 du Code de l’environnement :
+      • « 1° L’aménagement d’un bassin ou d’une fraction de bassin hydrographique ;
+      • 2° L’entretien et l’aménagement d’un cours d’eau, canal, lac ou plan d’eau, y compris les
+        accès à ce cours d’eau, à ce canal, à ce lac ou à ce plan d’eau ; (…) ;
+      • 5° La défense contre les inondations et contre la mer ; (…) ;
+      • 8° La protection et la restauration des sites, des écosystèmes aquatiques et des zones humides
+        ainsi que des formations boisées riveraines. »
+          Les huit autres missions désignées dans l’article précité ne relèvent pas de la compétence alors
+      que quatre d’entre elles concourent à la prévention des inondations : la maîtrise des eaux pluviales
+      et de ruissellement ou la lutte contre l’érosion des sols (4°), les aménagements hydrauliques
+      concourant à la sécurité civile (9°) ; l’exploitation, l’entretien et l’aménagement d’ouvrages
+      hydrauliques existants (10°), l’animation et la concertation dans les domaines de la prévention du
+      risque d’inondation (12°).
+
+
+
+2.2 Une compétence partagée
+
+       Du fait de sa situation géographique particulière, à la confluence du Rhône et de la
+Saône, le territoire de la Métropole de Lyon s’inscrit dans les bassins versants de ces deux grands
+cours d'eau ainsi que dans ceux de plusieurs de leurs affluents respectifs. Sur les vallées du
+Rhône et de la Saône ainsi que sur les portions de bassins versants affluents les plus importants
+(Azergues, Yzeron, Garon, Gier et Ozan), une gestion territoriale des milieux aquatiques, portée
+par des syndicats créés entre les années 1980 et 2000, préexistait à la création de la nouvelle
+compétence, au 1er janvier 2018.
+        L’action de ces syndicats, parfois déjà dotés de plans de prévention des inondations, a
+incité la métropole à maintenir, là où il existait, un fonctionnement par bassin versant.
+         Si la métropole a dissous les syndicats en charge des cours d’eau dont le bassin versant
+était intégralement situé sur son territoire (comme sur les ruisseaux de la Rize, des Vosges ou
+des Planches), elle a parallèlement transféré tout ou partie de cette compétence à sept syndicats
+et un établissement public préexistants dont le périmètre ne couvre qu’une partie de son
+territoire17. Cette organisation repose sur une logique hydrographique visant à instaurer une
+solidarité entre les territoires situés en amont et ceux situés en aval, en tenant compte
+notamment du nombre d’habitants et du linéaire de cours d’eau sur les territoires.
+        Jusqu’en mars 2026, la Métropole de Lyon adhérait à six syndicats et un établissement
+public territorial exerçant des compétences en matière de Gemapi sur leur sous-bassin versant
+respectif et préexistants au transfert obligatoire de la compétence, au 1er janvier 2018 :
+• le syndicat mixte ouvert d’aménagement et de gestion de l’Yzeron, du Ratier et de
+  Charbonnières (SAGYRC) ;
+• le syndicat mixte de mise en valeur, d’aménagement et de gestion du bassin versant du Garon
+  (SMAGGA) ;
+• le syndicat mixte du Gier Rhodanien (SYGR) ;
+• le syndicat mixte du bassin versant de l’Azergues (SMBVA) ;
+
+
+17
+     Conformément à l’article L. 5211-61 du code général des collectivités territoriales.
+
+
+
+
+                                                          16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+• le syndicat mixte d’assainissement et d’aménagement de la vallée de l’Ozon (SMAAVO) ;
+• le syndicat intercommunal d’aménagement hydraulique de Trévoux et ses environs (SIAH) ;
+• l’établissement public territorial de bassin18 (EPTB) Saône-Doubs, pour la Saône.
+        En mars 2026, la Métropole de Lyon a adhéré à un huitième syndicat : le syndicat mixte
+du bassin versant du ruisseau des Échets (SMBVE)19, situé à Miribel, dans le département de
+l’Ain, et compétent pour gérer l’aval du bassin versant du ruisseau des Échets, affluent de la
+Saône, prenant sa source près du hameau des Échets à Miribel et traversant sept communes de
+la Métropole de Lyon20, avant de se jeter dans la Saône, à Rochetaillée-sur-Saône. Le ruisseau
+des Échets est l’un des cours d’eau les plus pollués en pesticides du bassin-versant
+méditerranéen21.
+
+                           Tableau n° 1 : Participation de la Métropole de Lyon
+                        aux syndicats compétents en matière de Gemapi et à l’EPTB
+                         Nombre Nombre de                 Montant total
+                                               Part élus                                Participation
+                         de sièges sièges élus                 des
+                                                 de la                                      de la           Part
+                         total au   titulaires            participations
+                                               Métropole                                métropole au      métropole
+                          comité       de la             au budget 2026
+                                                de Lyon                                 budget 2026
+                         syndical métropole                du syndicat
+                                     10 mais 60
+     SAGYRC- Yzeron         37        voix sur        55%            999 436 €            850 945 €          85%
+                                      109 voix
+     SMAGGA- Garon          11            2           18%            902 366 €            170 000 €          19%
+        SYGR-Gier           20            3           15%            844 746 €            438 530 €          52%
+ EPTB Saône Doubs           35            1            3%            959 109 €            150 000 €          16%
+     SMBVA- Azergues         9            1           11%               NC                65 000 €            NC
+      SMAAVO-Ozon           12            2           17%            645 750 €            29 898 €            5%
+     SIAH- Grand Rieu       32            2            6%            311 168 €            19 195 €            6%
+ SMBVE- Les Échets          10            2            NC               NC                55 000 €            NC
+                           166            21          13%         4 662 575,99 €        1 778 568,03 €       36%
+          Total                                                  (sans le SMBVA et le                    (sans le SMBVA
+                                                                       SMBVE)                              et le SMBVE)
+Source : sites internet des syndicats et de l’EPTB Saône Doubs, délibérations des collectivités contributrices. Les
+données grisées correspondent à la participation de la métropole prévue à son budget 2026.
+
+
+
+
+18
+   Un établissement public territorial de bassin (EPTB) est un syndicat mixte spécialisé, c’est un groupement de
+collectivités territoriales qui agit à l’échelle d’un bassin versant pour coordonner la gestion de la ressource en eau,
+la préservation des milieux aquatiques et la prévention des inondations.
+19
+   Désignation des deux représentants de la Métropole de Lyon au SMBVE par une délibération du 22 avril 2026.
+20
+   Cailloux-sur-Fontaines, Montanay, Rillieux-la-Pape, Sathonay-Village, Fontaines-Saint-Martin, Fleurieu-sur-
+Saône, Rochetaillée-sur-Saône.
+21
+   118 pesticides différents détectés entre 2014 et 2021, dépassant parfois 100 fois les limites autorisées pour l’eau
+potable, selon l’Agence de l’eau Rhône Méditerranée.
+
+
+
+
+                                                         17
+                                 LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+       Carte n° 3 : Les cours d’eau gérés par la métropole et par les syndicats sur le territoire
+                métropolitain, dans le cadre de la compétence en matière de Gemapi
+
+
+
+                                 (Saône)
+
+                                             (Formans, Marmont, Grand Rieu, affluents Saône)
+
+
+          (Azergues, affluent Saône)
+
+
+                                                                (Les Échets, affluent Saône)
+
+
+
+
+                  (Yzeron, affluent Rhône)
+
+
+
+
+         (Garon, affluent Rhône)
+                                                  (Ozon, affluent Rhône)
+
+
+          (Gier, affluent Rhône)
+
+
+
+Source : Métropole de Lyon, insertion noms des cours d’eau et modification de la légende CRC.
+
+
+
+
+                                                     18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Depuis 2018, la Métropole de Lyon exerce donc elle-même sa compétence en matière
+de Gemapi uniquement sur les cours d’eau dont le bassin versant est intégralement situé sur son
+territoire, tous localisés dans sa partie nord-ouest (cf. supra carte n° 1). Elle gère 97 ruisseaux
+au total.
+        Avant le transfert obligatoire de la compétence, ce sont les syndicats précités qui
+assuraient des missions de prévention des inondations mais également la communauté urbaine
+de Lyon. En effet, au terme d’une procédure contentieuse, la communauté urbaine de Lyon a
+été tenue responsable en 1989 de dommages provoqués par une crue importante du Ravin ayant
+eu lieu en 1973, du fait de sa compétence en urbanisme et en assainissement22. Pour remédier
+à cette situation, la communauté urbaine a construit un barrage sur le ruisseau du Ravin, à
+Rillieux-la-Pape, en 1992. Par la suite, par délibération du 25 mai 1999, le conseil
+communautaire a créé une « unité ruisseaux » chargée de la gestion des milieux aquatiques et
+de la prévention des inondations, composée d’un ingénieur et de deux techniciens de rivière.
+
+
+2.3 Les moyens humains
+
+        De 2020 à mars 2026, la Gemapi a été portée par les deux vice-présidents :
+Mme Anne Grosperrin, vice-présidente chargée du cycle de l’eau et M. Pierre Athanaze, vice-
+président chargé de l’environnement. Par ailleurs, 28 élus métropolitains différents, dont les
+deux vice-présidents, représentent la métropole dans les instances des six syndicats et de
+l’établissement public précités exerçant la compétence.
+         En 2026, 20 agents sont chargés d’exercer des missions en lien avec la compétence,
+19 au sein de la Direction du Cycle de l’eau (DCE) et un à la Direction Environnement,
+écologie, énergie (DEEE). Le nombre d’agents concernés est passé de quatre en 2020, à dix en
+2022, 13 en 2023, 18 en 2024 et 20 en 2025, la progression importante des dernières années
+s’expliquant par la volonté de mettre en place la stratégie cadre et le plan d’actions 2023-2027
+(cf. infra point 3.3). Cette hausse des effectifs a été financée par la mise en place de la taxe
+Gemapi en 2024. S’ajoutent à cet effectif, une quarantaine d’agents de la métropole qui
+participent, en plus de leurs missions habituelles, aux astreintes de surveillance des digues du
+territoire métropolitain.
+
+
+
+
+22
+     Jugement du tribunal administratif de Lyon du 11 décembre 1980, arrêt du Conseil d’État du 14 décembre 1989.
+
+
+
+
+                                                        19
+                              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Conformément à la loi, la Métropole de Lyon exerce la compétence en matière de
+Gemapi (gestion des milieux aquatiques et prévention des inondations) depuis le 1er janvier
+2018. Elle l’exerce directement sur une partie de son territoire et l’a transférée sur le reste de
+son territoire à sept syndicats de rivières et à l’établissement public territorial de bassin Saône-
+Doubs.
+       La métropole, qui avait créé dès 1999 une unité ruisseau, a développé rapidement les
+équipes responsables de la compétence, passées de quatre agents en 2020 à 20 en 2025, de
+façon à mettre en œuvre la stratégie cadre et le plan d’actions 2023-2027. L’ensemble est
+financé depuis 2024 par la taxe Gemapi.
+
+
+
+
+3 LA CONNAISSANCE DU RISQUE INONDATION ET LA
+  PLANIFICATION DES OPÉRATIONS DE PRÉVENTION
+
+        La connaissance du risque d’inondation regroupe l’ensemble des données et des outils
+qui permettent d’analyser, d’anticiper et de gérer les inondations afin d’en limiter les
+conséquences sur la sécurité des personnes, la préservation des biens, le fonctionnement des
+infrastructures et le respect de l’environnement. Le risque inondation résulte de la combinaison
+entre l’aléa (la probabilité de survenue d’une inondation) et la vulnérabilité des enjeux (les
+personnes, les infrastructures et les activités économiques exposées).
+       Depuis la directive européenne n° 2007/60/CE du 23 octobre 2007, dite « directive
+inondation », la gestion du risque inondation en Europe et en France s’organise de manière
+progressive et structurée.
+
+
+
+
+                                                20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.1 Les documents stratégiques de la politique de prévention du risque
+    inondation
+
+        Schéma n° 1 : Les documents stratégiques en matière de prévention des inondations
+
+
+
+
+Source : évaluation préliminaire des risques d’inondation 2024 – Préfète coordonnatrice du bassin Rhône-
+Méditerranée.
+
+        Au niveau européen, la directive inondation de 2007 a pour objectif de réduire les
+conséquences négatives des inondations sur la santé humaine, l’environnement, le patrimoine
+culturel et les activités économiques. Elle impose aux États membres de l’Union européenne
+d’effectuer une évaluation préliminaire des risques d’inondation, de cartographier les zones
+exposées en déterminant des territoires à risque important d’inondation (TRI), ainsi que de
+mettre en place des plans de gestion des risques d’inondation comprenant des objectifs et des
+mesures concrètes et devant être révisés tous les six ans.
+        La stratégie nationale de gestion des risques d’inondation adoptée en 2014 et révisée en
+2022 (période 2022-2027) est coordonnée par le ministère de la transition écologique. Elle fixe
+les grandes orientations à l’échelle de la France et vise trois objectifs : renforcer la sécurité des
+
+
+
+
+                                                  21
+                                   LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+populations, stabiliser le coût des dommages et raccourcir le délai de retour à la normale après
+une inondation.
+         Au niveau des bassins hydrographiques23, la stratégie nationale est déclinée en plans de
+gestion des risques d’inondation adoptés par le préfet coordonnateur de chaque bassin et
+définissant des objectifs et des actions concrètes à mettre en œuvre. Les zones où le risque
+d’inondation est particulièrement élevé, en raison d’un nombre important d’habitants et de forts
+enjeux économiques, sont déterminées par le préfet coordonnateur de chaque bassin comme des
+territoires à risque important d’inondation (TRI). La Métropole de Lyon appartient au TRI de
+Lyon, comme évoqué supra.
+         Au niveau local, des stratégies locales de gestion des risques d’inondation (SLGRI) sont
+mises en œuvre à l’échelle des TRI pour les adapter aux spécificités des territoires. Pour
+financer et organiser des actions concrètes en matière de prévention des inondations (travaux,
+actions de prévention, surveillance des cours d’eau et prévision des crues, prise en compte du
+risque inondation dans l’urbanisme, gestion des ouvrages hydrauliques, etc.), des programmes
+d’action de prévention des inondations (PAPI) sont portés par des intercommunalités ou des
+structures techniques à l’échelle d’un bassin versant : des EPTB (Établissements publics
+territoriaux de bassin), des établissements publics d’aménagement et de gestion de l’eau ou des
+syndicats mixtes de rivière ou de bassin versant. Les PAPI sont portés localement mais
+impliquent toujours plusieurs partenaires :
+• l’État avec la direction régionale de l’environnement, de l’aménagement et du logement pour
+  la validation du programme, son financement et son cadrage ;
+• les régions, les départements et les métropoles, pour le co-financement et les agences de
+  l’eau24 pour le soutien technique et financier.
+
+
+3.2 La stratégie locale des risques d’inondation et les programmes d’actions
+    de prévention des inondations du territoire métropolitain
+
+3.2.1 La stratégie inondation des bassins versants de l’aire lyonnaise
+
+        La stratégie locale des risques d’inondation (SLGRI) de l’aire métropolitaine lyonnaise
+s’étend sur cinq départements (Rhône, Loire, Isère, Ain, Savoie), sept bassins versants,
+30 intercommunalités et plus de 300 communes. Son périmètre englobe le TRI de Lyon et une
+partie du TRI de Saint-Étienne (pour la partie amont du bassin du Gier dans le département de
+la Loire). Elle a été approuvée par arrêté inter-préfectoral du 26 juin 2017. En 2019, la SLGRI
+a été rebaptisée « Stratégie inondation des bassins versants de l’aire lyonnaise ».
+
+
+
+
+23
+    Il existe six bassins : bassin Loire Bretagne (ouest et centre-ouest), bassin Rhône-Méditerranée (sud-est jusqu’à
+la Méditerranée), bassin Seine-Normandie (nord et région parisienne), bassin Adour-Garonne (sud-ouest), bassin
+Rhin-Meuse (est et nord-est), bassin de Corse.
+24
+   Il existe six agences de l’eau : Seine-Normandie (bassin de la Seine dont Paris et une grande partie du nord de
+la France), Loire-Bretagne (le plus grand bassin, à l’ouest, Loire et façade atlantique), Adour-Garonne (sud-ouest),
+Rhône-Méditerranée-Corse (sud-est : Rhône, Méditerranée, Corse), Artois-Picardie (nord : région autour de Lille,
+bassins côtiers) ; Rhin-Meuse (est : Alsace, Lorraine, bassins du Rhin et de la Meuse).
+
+
+
+
+                                                        22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     Carte n° 4 : Le périmètre de la stratégie inondation des bassins versants de l’aire lyonnaise
+
+
+
+
+Source : bilan du cycle 2017-2021 de la SLGRI, www.rhone.gouv.fr
+
+        La stratégie inondation des bassins versants de l’aire lyonnaise s’inscrit dans le cadre
+du Plan de gestion des risques d’inondation Rhône-Méditerranée. Elle a pour objectif
+d’organiser une politique cohérente de prévention des inondations à l’échelle du territoire en
+assurant une gestion globale des bassins versants du Rhône, de la Saône et de leurs affluents,
+dans un territoire très urbanisé où les populations et les activités économiques sont
+particulièrement exposées au risque d’inondation.
+        Sur le plan de la gouvernance, la Métropole de Lyon a un rôle important puisque c’est
+elle qui coanime et qui copilote la stratégie avec l’unité « prévention des risques naturels » de
+la Direction départementale des territoires du Rhône.
+       Cette gestion partagée s’organise autour d’instances de pilotage et de suivi, avec un
+comité de pilotage chargé des orientations stratégiques et des comités techniques propres à la
+mise en œuvre opérationnelle (dits « Réso »). Elle s’appuie aussi sur les structures existantes
+de gestion des bassins versants, principalement des syndicats de rivières, afin d’assurer une
+bonne coordination entre les échelles locales et l’échelle métropolitaine. Enfin, elle repose sur
+un principe essentiel de solidarité entre l’amont et l’aval, indispensable dans la gestion des crues
+du Rhône, de la Saône et de leurs affluents. Sont ainsi mobilisés les territoires situés en amont
+de Lyon parce qu’ils contribuent à limiter les crues dans les zones urbaines en aval :
+• le Rhône amont, qui dispose d’importantes zones d’expansion des crues préservées depuis
+  Napoléon III : marais de Chautagne et plaine de Yenne (en Savoie), marais de Lavours et
+  confluence de l’Ain (dans l’Ain), plaine de Brangues- Le Bouchage (en Isère), Grand Parc
+  Miribel-Jonage (Métropole de Lyon, en limite du département de l’Ain) ;
+
+
+
+
+                                                   23
+                                   LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+• le Val-de-Saône, caractérisé par un relief peu marqué et des champs d’inondation étendus
+  (limite du département de la Saône-et-Loire, départements de l’Ain et du Rhône, Métropole
+  de Lyon).
+        Les objectifs de la stratégie locale des risques d’inondations, pour la période 2017-2021,
+visent à renforcer la cohérence des politiques publiques liées aux inondations, à améliorer la
+coordination et le partage de connaissances entre les différents acteurs et à mettre en œuvre des
+actions sur une échelle territoriale élargie ou nécessitant l’implication de plusieurs partenaires.
+         Les objectifs se traduisent en 14 actions concrètes. Elles visent d’abord à mieux
+organiser la gouvernance, en renforçant la coordination entre les différents acteurs
+institutionnels. Elles cherchent aussi à mieux prendre en compte le risque d’inondation dans les
+projets d’aménagement et les documents d’urbanisme afin de limiter l’exposition des
+populations et des biens. Par ailleurs, des actions sont menées pour mieux connaître les risques
+d’inondation, sécuriser les ouvrages hydrauliques et optimiser les zones d’expansion de crues.
+Enfin, un travail important est fait pour informer et sensibiliser la population afin de développer
+la culture du risque et réduire la vulnérabilité du territoire.
+        Le 1er cycle de la stratégie pour la période 2017-2021 a fait l’objet d’un bilan : 14 actions
+phares ont été programmées, les réunions prévues se sont tenues (six comités d’inondation,
+17 réunions techniques « Réso » , 11 réunions thématiques), 192 documents ont été déposés sur
+une plateforme d’échanges et des outils de communication ont été créés, une cartographie des
+acteurs a été réalisée, quatre PPRNI (Plans de prévention des risques naturels d’inondation) ont
+été approuvés ou révisés et 17,1 M€ ont été investis dans le cadre de PAPI.
+        Depuis 2022 et jusqu’en 2027, un second cycle est animé par la Métropole de Lyon,
+toujours avec l’appui de la direction départementale des territoires du Rhône. La Métropole de
+Lyon met à disposition sa chargée de mission « prévention des risques majeurs » pour organiser
+et animer les instances de la stratégie, en plus de soutenir financièrement le projet. En parallèle
+des comités d’inondation réunissant des élus et les agents impliqués dans la stratégie inondation
+une ou deux fois par an, les comités techniques de la stratégie, les « Réso », réunissent des
+agents des syndicats, des intercommunalités et des services de l’État. Depuis 2025, des cafés
+« Retex » ont également lieu, sous forme de réunions d’une heure en visioconférence menées
+par des intervenants spécialisées autour d’un thème. Enfin, des groupes de travail ont été mis
+en place depuis 2024 : l’un sur la mise en place du volet inondation des plans intercommunaux
+de sauvegarde sur le territoire, l’autre sur la gestion des eaux pluviales et du ruissellement
+agricole. Les cinq sujets prioritaires du second cycle de la stratégie inondation sont la réalisation
+d’un guide sur les eaux pluviales et le ruissellement agricole, l’aide à la mise en place des plans
+intercommunaux de sauvegarde, la connaissance et le classement des systèmes d’endiguement,
+la réalisation d’un groupe de travail avec les aménageurs et les gestionnaires de voirie et de
+réseaux et le partage des expériences en matière de culture du risque25 sur les territoires.
+      La stratégie inondation des bassins versants de l’aire lyonnaise est structurée et
+conforme aux exigences de la directive inondation avec des outils de pilotage et des bilans
+
+
+
+25
+  La culture du risque implique l’appropriation de la question du risque inondation en vue de l’adoption de
+comportements adaptés, avant et après l’inondation, par l’ensemble des acteurs d’un territoire. Elle se traduit par
+des actions de sensibilisation, de pédagogie, d’information visant à acquérir une connaissance du risque, une prise
+de conscience et des comportements pertinents en cas de crise. Il s’agit par exemple de la mise en place de repères
+de crue, d’actions de sensibilisation ou d’exercices de gestion de crise.
+
+
+
+
+                                                       24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+formalisés (périodiques et en fin de cycle). Pourtant, certaines vulnérabilités subsistent sur le
+territoire, notamment sur le Gier (voir partie 5).
+
+
+3.2.2 Les programmes d’actions de prévention des inondations du territoire
+      métropolitain
+
+         La Métropole de Lyon ne porte pas elle-même de programme d’actions de prévention
+des inondations (PAPI) sur son territoire. Ce sont les sept syndicats et l’établissement public
+territorial précités, auxquels elle adhère, qui exercent une compétence en matière de Gemapi
+sur leur sous-bassin respectif et cinq d’entre eux portent leur PAPI. En ce qui concerne le
+Rhône, c’est le plan Rhône Saône qui couvre l’ensemble du fleuve26.
+        Un PAPI est un dispositif créé par l’État en 2002. Il permet aux collectivités territoriales
+ou à leurs groupements de faire financer des actions de prévention par le Fonds de prévention
+des risques naturels majeurs (dit « fonds Barnier »), dans un cadre contractuel avec l’État. Les
+PAPI doivent permettre une gestion globale du risque d’inondation à l’échelle d’un bassin de
+risque cohérent et être compatibles avec les stratégies nationales de gestion des risques
+d’inondation, de bassin (plans de gestion des risques d’inondation), et locales (SLGRI).
+        Les PAPI s’organisent autour de sept axes recouvrant les aspects fondamentaux de la
+prévention du risque inondation : l’amélioration de la connaissance et de la conscience du risque
+(axe 1) ; la surveillance, la prévision des crues et des inondations (axe 2) ; l’alerte et la gestion
+de crise (axe 3) ; la prise en compte du risque inondation dans l’urbanisme (axe 4) ; la réduction
+de la vulnérabilité des biens et des personnes (axe 5) ; la gestion des écoulements (axe 6) et la
+gestion des ouvrages hydrauliques (axe 7).
+        L’élaboration d’un PAPI est toujours précédée d’un programme d’études préalables
+(PEP). Son objectif est de réaliser les études nécessaires pour établir un diagnostic du territoire
+qui permet ensuite de choisir une stratégie et un programme d’actions à mettre en œuvre. Une
+fois le PAPI complet, il est labellisé à l’échelle du bassin hydrographique par le préfet
+coordonnateur de bassin, après avis du comité d’agrément, l’instruction du dossier étant assurée
+par la direction régionale de l’environnement, de l’aménagement et du logement de région. Le
+PAPI complet peut inclure des travaux structurants, en fonction de la stratégie retenue. Une fois
+qu’un PAPI arrive à son terme, un nouveau PAPI est mis en place (ou un nouveau PEP est
+réalisé si la stratégie doit être réajustée en raison de l’évolution des enjeux27).
+        Au 1er janvier 2026, le bassin Rhône-Méditerranée compte 38 PAPI et 19 PEP en
+cours28. Au niveau du territoire de la Métropole de Lyon, quatre PAPI sont achevés (programme
+finalisé, risques caractérisés, financement de travaux) et deux sont encore en phase d’études
+préalables (concertation avec les acteurs, diagnostics de vulnérabilité, financement d’études
+hydrauliques mais pas de travaux réalisés).
+
+
+
+
+26
+   L’absence de Papi n’empêche pas la métropole de bénéficier de financements pour ses investissements. Ainsi,
+les travaux sur le système d’endiguement de Villeurbanne Saint-Jean /Vaulx-en-Velin, estimés à 16 M€ HT,
+devraient être financés à hauteur de 40 % par le plan Rhône-Saône (30 % par le fonds vert et 30 % par la
+métropole).
+27
+   Enjeux : personnes, biens et activités susceptibles d’être affectés par les inondations.
+28
+   Cf. annexe 1 : état d’avancement des PAPI dans le bassin Rhône-Méditerranée au 1er janvier 2026.
+
+
+
+
+                                                     25
+                                 LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+     Tableau n° 2 : Les programmes d’action de prévention des inondations sur le territoire de la
+                                           métropole29
+
+                                                                                               Montant du
+                     Cours       d’eau Commune(s) de la État d’avancement                 du
+Syndicat / EPTB                                                                                programme,
+                     concerné(s)       métropole concernée(s) PAPI
+                                                                                               en M€
+
+SMBVA (Syndicat                                                  PAPI complet : labellisé en
+                     Azergues,          Quincieux, Lissieu,
+mixte du bassin                                                  2019 pour période 2019-
+                     affluent de la     Limonest, Dardilly, la                                    8,81
+versant de                                                       2024, prolongé par avenant
+                     Saône              Tour-de-Salvagny
+l’Azergues)                                                      jusqu’en 2027
+                                                                 PAPI complet, porté par
+                                                                 l’entente Saint-Étienne
+                                                                 métropole / SyGR pour
+                                                                 assurer la cohérence des
+SyGR (Syndicat                                                   actions portées sur le
+                     Gier, affluent du
+mixte du Gier                          Givors                    bassin versant : PAPI           40,12
+                     Rhône
+Rhodanien)                                                       labellisé en 2017, prolongé
+                                                                 jusqu’en décembre 2027-
+                                                                 PAPI GIER II pour 2028-
+                                                                 2033 en cours de montage
+                                                                 (concertation préalable)
+                                        Givors et Grigny-sur-
+SMAGGA (Syndicat
+                                        Rhône (même si le
+mixte de mise en                                                 PAPI complet labellisé en
+                                        Garon ne s’y écoule pas,
+valeur,              Garon, affluent                             2020 prolongé jusqu’en
+                                        Grigny-sur-Rhône, est                                    17,23
+d’aménagement et du Rhône                                        2026, nouveau cycle PAPI
+                                        concernée par son
+de gestion du bassin                                             en préparation
+                                        impact hydraulique en
+versant du Garon)
+                                        aval)
+SAGYRC (Syndicat
+                                       Francheville, Sainte-
+mixte ouvert         Yzeron (affluent
+                                       Foy-lès-Lyon, Oullins- PAPI complet 2013-2019
+d’aménagement et du Rhône), Ratier
+                                       Pierre-Bénite, Tassin-la- prolongé jusqu’en 2023,
+de gestion de        et Charbonnières                                                             2,61
+                                       Demi-Lune, Écully,        puis PEP 2024-2027 validé
+l’Yzeron, du Ratier (affluents de
+                                       Charbonnières-les-        en 2024
+et de                l’Yzeron)
+                                       Bains, La Mulatière
+Charbonnières)
+SMAAVO (Syndicat
+mixte                                                            PEP 2016-2024 validé en
+                     Ozon, affluent du
+d’assainissement et                    Corbas et Solaize         2018, prolongé par avenant       0,56
+                     Rhône
+d’aménagement de                                                 jusqu’en 2026
+la vallée de l’Ozon)
+
+
+
+
+29
+  Le syndicat mixte du bassin versant du ruisseau des Échets (SMBVE) évoqué supra (point 2.2) ne figure pas
+dans le tableau en raison de sa création récente.
+
+
+
+
+                                                    26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                                                              Montant du
+                       Cours       d’eau Commune(s) de la État d’avancement              du
+Syndicat / EPTB                                                                               programme,
+                       concerné(s)       métropole concernée(s) PAPI
+                                                                                              en M€
+
+                                          Lyon (5e et 9e
+                                          notamment), Caluire-et-
+                                          Cuire, Collonges-au-    PEP 2022-2024, validé en
+EPTB                                      Mont-d’Or, Fontaines- 2023, prolongé jusqu’en
+(l’établissement      Saône (et Doubs, sur-Saône, Neuville-sur- 2026, PAPI 3 (Val de
+public territorial de principal affluent Saône et indirectement Saône et côte viticole) en        11
+bassin) Saône et      de la Saône)        concernées : Saint-Cyr- cours de déploiement
+Doubs                                     au-Mont-d’Or, Saint-    (PAPI 1 pour 2004-2013,
+                                          Didier-au-Mont-d’Or, PAPI 2 pour 2015-2020)
+                                          Albigny-sur-Saône et
+                                          Couzon-au-Mont-d’Or
+                      Formans (affluent
+SIAH (Syndicat        de la Saône) et les
+                                                                  Participe aux actions
+intercommunal         affluents de la
+                                                                  (entretien rivières,
+d’aménagement         Saône et du                                                                Non
+                                          Genay                   surveillance locale) mais
+hydraulique de        Formans                                                                  concerné
+                                                                  ne porte pas de PAPI
+Trévoux et ses        (Morbier,
+                                                                  (EPTB Saône et Doubs)
+environs)             Marmont, Grand
+                      Rieu)
+Source : Métropole de Lyon, sites internet des syndicats.
+
+        Les PAPI achevés sont ceux portés par le SMBVA pour l’Azergues, le SyGR pour le
+Gier, le SMAGGA pour le Garon et le SAGYRC pour l’Yzeron.
+       L’EPTB Saône et Doubs est en phase de programme d’études préalables (PEP) avant de
+déployer son PAPI 3.
+        Le SMAAVO, syndicat compétent sur l’Ozon, affluent du Rhône apparaît comme le
+syndicat le moins avancé dans la mise en œuvre de son PAPI à l’échelle du territoire
+métropolitain. Cette situation s’explique toutefois par plusieurs facteurs structurels. Le bassin
+de l’Ozon, bien que de taille modeste, présente une forte complexité hydraulique, caractérisée
+par des crues rapides et une sensibilité marquée au ruissellement urbain. Par ailleurs, le contexte
+fortement urbanisé de l’est lyonnais et la présence d’infrastructures routières importantes
+limitent les possibilités d’aménagement et renforcent les contraintes foncières.
+
+
+3.2.3 Le plan Rhône-Saône
+
+        Le plan Rhône-Saône est un dispositif partenarial associant l’État, le comité de bassin
+Rhône-Méditerranée, deux établissements publics de l’État (Voies Navigables de France et
+l’Agence de l’eau Rhône-Méditerranée-Corse), les régions Occitanie, Provence-Alpes-Côte
+d’Azur, Auvergne-Rhône-Alpes et Bourgogne-Franche-Comté ainsi que deux entreprises :
+CNR (Compagnie Nationale du Rhône) et EDF (Electricité de France). Il est présidé par le
+préfet coordonnateur du bassin Rhône-Méditerranée.
+        La Métropole de Lyon n’est pas un partenaire institutionnel du plan Rhône-Saône mais
+elle joue un rôle important de mise en œuvre opérationnelle à l’échelle de son territoire. Elle
+agit surtout en matière de prévention des inondations, en intégrant le risque inondation dans
+
+
+
+
+                                                       27
+                                 LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+l’aménagement urbain, en participant à la réduction de la vulnérabilité des zones urbanisées, en
+assurant le suivi et l’entretien des systèmes d’endiguement, en coordonnant tous les acteurs du
+bassin et en cofinançant des projets soutenus par le plan Rhône-Saône.
+        Sur la période 2015-2020, le plan Rhône-Saône30, d’un montant total de 555 M€,
+prévoyait de mobiliser 259 M€ dans le cadre de son volet inondations intitulé « protéger les
+riverains du Rhône et de la Saône », soit 223 M€ pour « agir sur l’aléa » (sécuriser les ouvrages
+de protection, préserver les champs d’expansion des crues), 19 M€ pour « réduire la
+vulnérabilité des territoires » (maîtriser le développement urbain, adapter les constructions),
+15 M€ pour « savoir mieux vivre avec le risque » et 2 M€ pour « constituer et consolider les
+maîtrises d’ouvrage » (structurer les collectivités le long de l’axe Rhône-Saône).
+       Sur la période 2021-2027, dans le nouveau contrat de plan interrégional État-Régions
+Rhône-Saône, d’un montant total de 475 M€, la prévention des inondations est le premier volet,
+parmi les sept du contrat. Il s’intitule « favoriser la résilience des territoires et des activités face
+aux inondations », et son budget est de 131,7 M€. Le pilotage de chaque volet est assuré par un
+comité technique thématique interrégional : la Métropole de Lyon est membre de ce comité et
+propose à ce titre des projets à financer par le plan Rhône-Saône. Sur la période de contrôle, le
+financement de trois projets a été validé par le préfet coordonnateur du bassin31 :
+• En 2022, pour des prestations complémentaires dans le cadre de l’étude de danger du
+  système d’endiguement de Vaulx-en-Velin, Villeurbanne Saint-Jean, une subvention de
+  19 322 € HT a été accordée au titre du plan Rhône-Saône, soit 50 % du projet ;
+• En 2023, une subvention de 260 400 € HT pour un projet d’un montant total de 868 000 €
+  HT, soit 30 %, a été accordée pour financer les études de maîtrise d’œuvre relatives aux
+  travaux de protection du système d’endiguement précité ;
+• En 2024, pour des prestations géotechniques de trois études de stabilité d’ouvrages sur les
+  communes de Fleurieu-sur-Saône et Lyon, en lien avec l’inventaire des ouvrages pouvant
+  jouer un rôle de protection contre les inondations, une subvention de 16 500 € TTC
+  représentant 50 % du coût global a été accordée.
+        Sur la période de contrôle, parmi les actions financées par le plan Rhône-Saône, figure
+aussi un projet de médiation artistique sur la culture du risque, porté par l’EPTB Saône et Doubs
+et mené entre 2023 à 2025, dans le cadre du PAPI Val de Saône et côte viticole32, financé à
+hauteur de 30 % par le plan Rhône-Saône, soit 30 000 €33.
+       À partir de 2026, le plan Rhône-Saône devrait permettre de financer les travaux
+importants du système d’endiguement de Villeurbanne Saint-Jean/Vaulx-en-Velin à hauteur de
+40 %, sur un budget prévisionnel de 16 M€.
+
+
+
+
+30
+   Source : Agence de l’eau Rhône Méditerranée Corse.
+31
+   Par des arrêtés préfectoraux des 26 septembre 2022, 7 septembre 2023 et 30 décembre 2024.
+32
+   Projet « qui l’eût crue ? », site EPTB Saône et Doubs.
+33
+   Source : délibération de la commission permanente de la métropole du 22 mai 2023.
+
+
+
+
+                                                     28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.3 La stratégie cadre pour la Gemapi et le plan d’actions 2023-2027 de la
+    métropole
+
+3.3.1 Présentation de la stratégie cadre
+
+         La métropole, qui exerce la compétence en matière de Gemapi depuis le
+ er
+1 janvier 2018, s’est fixée deux grands objectifs : « redonner ou maintenir le bon état des
+milieux aquatiques du territoire et procurer aux métropolitains un niveau de protection adapté
+face aux inondations ». Pour y parvenir, elle a d’abord effectué un important état des lieux du
+territoire en matière de gestion des milieux aquatiques et de prévention des inondations, puis
+élaboré une stratégie cadre avec un plan d’actions pour 2023-2027. La stratégie cadre a été
+votée par le conseil de la métropole le 25 septembre 2023. Elle se répartit en trois axes
+stratégiques (« mettre en place une gestion patrimoniale pérenne des milieux aquatiques et des
+ouvrages Gemapiens ; gérer les risques liés à l’eau dans une approche transversale et
+coordonnée, intégrant risque inondation et autres risques liés à l’eau ; restaurer la qualité
+physique des cours d’eau et leurs milieux annexes ») et un axe transversal (« se doter d’une
+gouvernance en cohérence avec les ambitions »). Ces quatre axes se déclinent en 17 actions
+cadres comprenant 47 actions. Cette stratégie prévoit un budget de 40 M€ sur la période 2023-
+202734, soit 9,9 M€ de dépenses de fonctionnement et 25,6 M€ de dépenses d’investissement
+nouvelles prévues entre 2023 et 2027 venant s’ajouter aux dépenses déjà réalisés dans le cadre
+de la programmation pluriannuelle des investissements (PPI) 2021-2026.
+        Le suivi de la stratégie cadre est réalisé par un comité de pilotage stratégique composé
+des deux vice-présidents chargés du cycle de l’eau et de l’environnement ainsi que des services
+compétents en matière de Gemapi. Il se réunit deux fois par an pour évoquer l’avancée
+technique et financière des projets en cours et à réaliser ainsi que certains sujets stratégiques et
+d’actualité. À titre d’exemple, le 5e comité de pilotage s’est réuni le 7 juillet 2025. D’après les
+services de la métropole, un premier rapport d’activité Gemapi couvrant la période 2023-2025
+était en cours de réalisation en avril 2026 afin d’être soumis au conseil de la métropole.
+
+
+3.3.2 L’axe stratégique n° 2, intégrant le risque inondation
+
+         C’est l’axe stratégique n° 2 de la stratégie cadre intitulé « gérer les risques liés à l’eau
+dans une approche transversale et coordonnée, intégrant risque inondation et autres risques
+liés à l’eau » qui concerne plus particulièrement la prévention du risque inondation.
+       Cet axe vise à mieux gérer les risques liés à l’eau (notamment les inondations) en
+adoptant une approche globale, coordonnée et fondée sur la connaissance, la prévention et
+l’aménagement. Il répond à un enjeu majeur : protéger les populations et les biens tout en
+sécurisant la responsabilité de la métropole, notamment vis-à-vis des ouvrages de protection
+(systèmes d’endiguement, aménagements hydrauliques).
+       La stratégie repose d’abord sur une amélioration de la connaissance des risques.
+L’action 2.1 prévoit ainsi d’identifier et de mieux comprendre les différents phénomènes
+d’inondation (débordement de cours d’eau, ruissellement urbain et agricole, remontées de
+nappes, rejets pluviaux) ainsi que leurs interactions. Elle vise également à recenser les ouvrages
+
+34
+     Cf. annexe n° 2 tableau plan d’actions 2023-2027.
+
+
+
+
+                                                         29
+                              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+de protection non encore identifiés et à localiser précisément les zones exposées. Cette action
+s’inscrit dans le plan 2023-2027 avec trois actions programmées.
+        Ensuite, la métropole engage des travaux concrets de protection des populations à
+travers l’action 2.2. Celle-ci consiste à réaliser ou renforcer des systèmes d’endiguement
+(Villeurbanne/ Saint-Jean et Vaulx-en-Velin) et les aménagements hydrauliques du Ravin
+(Rillieux-la-Pape, Fontaines-sur-Saône, Sathonay) et du ruisseau de la Fée des Eaux à
+Vernaison, après analyse de leur pertinence via des études coûts-bénéfices. Cette action
+représente un investissement majeur de 11,2 M€ TTC sur la période 2023-2027.
+       Par ailleurs, l’action 2.3 vise à préparer l’avenir en améliorant la connaissance des
+enjeux exposés et en réalisant des analyses coûts-bénéfices pour hiérarchiser les futures
+interventions. Elle permettra de définir les actions de la “deuxième vague” du programme
+Gemapi pour la période 2028-2032. Cette action représente un budget de 850 000 € TTC.
+        L’axe stratégique intègre également une dimension forte d’aménagement du territoire.
+L’action 2.4 prévoit d’actualiser et d’harmoniser les zonages liés aux risques dans les
+documents d’urbanisme de la Métropole de Lyon afin d’assurer une meilleure cohérence et une
+prise en compte systématique des enjeux liés à l’eau. Dans la continuité, l’action 2.5
+accompagne les porteurs de projets urbains pour comprendre ces risques dès la conception, à
+travers des actions de formation et de sensibilisation, réalisées en régie.
+         Enfin, l’action 2.6 vise à réduire la vulnérabilité des bâtiments existants face aux
+inondations, en accompagnant financièrement des travaux de protection individuelle (comme
+l’installation de dispositifs anti-inondation). Cette action mobilise un budget de 750 000 € TTC,
+dont 600 000 € d’investissement, réparti sur deux actions.
+         En conclusion, l’axe stratégique n° 2 repose sur une approche globale combinant
+connaissance des risques, investissements structurants (plus de 12,8 M€ engagés), planification
+territoriale et réduction de la vulnérabilité. Il contribue à renforcer la sécurité des habitants du
+territoire tout en intégrant de manière durable les enjeux liés à l’eau dans les projets
+d’aménagement.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La stratégie locale des risques d’inondation de l’aire métropolitaine lyonnaise, qui
+décline la stratégie nationale, dans le cadre de la directive européenne inondation de 2007,
+s’étend sur cinq départements (Rhône, Loire, Isère, Ain, Savoie) et englobe le TRI de Lyon et
+une partie du TRI de Saint-Étienne. La Métropole de Lyon coanime et copilote cette stratégie
+avec la direction départementale des territoires du Rhône.
+       Les programmes d’action de prévention des inondations (PAPI), portés par cinq des
+sept syndicats de rivière et l’établissement public Saône-Doubs, organisent des actions
+concrètes de prévention des inondations (travaux, etc.) et permettent leur financement,
+notamment par l’État. Les PAPI achevés sont ceux portés par le SMBVA pour l’Azergues, le
+SyGR pour le Gier, le SMAGGA pour le Garon et le SAGYRC pour l’Yzeron. L’EPTB Saône et
+Doubs est en phase de programme d’études préalables avant de déployer son PAPI 3. Le
+SMAAVO, syndicat compétent sur l’Ozon, affluent du Rhône, apparaît moins avancé dans la
+mise en œuvre de son PAPI.
+
+
+
+
+                                                30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        L’ensemble du territoire de la métropole est donc couvert par des documents
+stratégiques et opérationnels.
+      Les projets d’investissement portés par la métropole sont eux financés dans le cadre du
+Plan Rhône-Saône, qui concerne l’intégralité de ces deux cours d’eau.
+       La Métropole de Lyon a voté en 2023 une stratégie cadre Gemapi 2023-2027, qui
+comprend un axe sur la prévention des inondations. Elle prévoit de mieux comprendre les
+phénomènes d’inondation, de recenser les ouvrages de protection non encore identifiés et les
+zones exposées et de mener des travaux de protection des populations, à hauteur de 11,2 M€.
+Elle vise aussi à mieux prendre en compte le risque d’inondation dans les documents
+d’urbanisme et à réduire la vulnérabilité des bâtiments existants.
+
+
+
+
+4 LES ACTIONS DE PRÉVENTION DES INONDATIONS
+
+
+4.1 La prévention des crues des cours d’eau
+
+4.1.1 Les deux systèmes d’endiguement
+
+         Un système d’endiguement35se compose d’une ou plusieurs digues ou ouvrages conçus
+pour protéger une zone spécifique contre les inondations, jusqu’à un niveau de protection défini
+(à titre d’exemples, Q10, Q30, Q100, etc.). Une crue centennale (Q100) correspond à un débit
+particulièrement élevé. Sa probabilité d’apparition sur une année est de 1/10036. Une crue
+trentennale (Q30) correspond à un débit moins élevé, dont la probabilité d’apparition sur une
+année est de 1/30. Le système d’endiguement est également classé en fonction du nombre de
+personnes se trouvant dans la zone protégée37 (classe A pour une population protégée supérieure
+à 30 000 personnes, B entre 3 000 et 30 000 ou C pour moins de 3 000 personnes).
+       La loi MAPTAM du 27 janvier 201438 a prévu le transfert obligatoire de la gestion des
+digues aux collectivités ou à leurs groupements porteurs de la compétence en matière de
+Gemapi au 29 janvier 2024, avec une période transitoire de 10 ans.
+       Depuis le 1er janvier 2018, la Métropole de Lyon assure l’entretien et la surveillance de
+deux systèmes d’endiguement classés39, contre les crues du Rhône :
+
+
+35
+   Article R. 562-13 du code de l’environnement.
+36
+   Ainsi, une crue centennale revient en moyenne tous les 100 ans mais ne se produit pas nécessairement tous les
+100 ans. Il n’y a en fait que 2 chances sur 3 d’observer une crue centennale sur une période de 100 ans. De même
+son occurrence une année n’exclut pas sa répétition une ou quelques années plus tard, puisque les phénomènes
+pluvieux n’ont pas de raison d’être liés d’une année à la suivante.
+37
+   Article R. 214-113 du code de l’environnement.
+38
+   Articles 58 et 59, codifiés à l’article L. 566-12-1 du code de l’environnement.
+39
+   Arrêtés n° 2014 B58, 2014 B59 du 2 juin 2014 et n° 2015 B8 à B11 du 2 mars 2015. En ce qui concerne les
+autres ouvrages placés le long des cours d’eau et faisant office de digues, ceux-ci doivent être classés ou non en
+fonction de leur utilité pour la prévention des inondations avant d’être ou non intégrés au patrimoine de la
+métropole. Ce travail est en cours.
+
+
+
+
+                                                       31
+                                  LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+• le système d’endiguement de Villeurbanne/Lyon, protégeant environ 654 000 habitants
+  (classe A), classé en Q200 ;
+• le système d’endiguement de Villeurbanne-Saint-Jean/Vaulx-en-Velin, protégeant environ
+  82 800 habitants (classe A), classé en Q30 actuellement (projet Q200).
+
+                    Carte n° 5 : Les systèmes d’endiguement gérés par la métropole
+
+
+
+
+Source : Métropole de Lyon.
+
+        Dès 202240, la Métropole de Lyon a reçu par voie de convention la mise à disposition
+gratuite des digues pour déposer des dossiers d’autorisation environnementale et lancer des
+travaux : avec la commune de Vaulx-en-Velin pour la digue communale de l’Épi (gérée
+historiquement par la commune et mise à disposition le 10 février 202241), et avec l’État et EDF
+pour les digues domaniales Duclos, Saint-Jean et des Eaux bleues42.
+        Les deux systèmes d’endiguement classés de Villeurbanne/Lyon et Villeurbanne-Saint-
+Jean/Vaulx-en-Velin ont également fait l’objet d’une autorisation environnementale43, par
+arrêtés préfectoraux des 29 et 30 septembre 2022.
+        La digue de l’Epi ayant été neutralisée44, elle n’est plus considérée comme une digue.
+
+
+
+
+40
+   Délibération de la commission permanente de la métropole du 16 mai 2022.
+41
+   Délibération de la commune de Vaulx-en-Velin du 10 février 2022.
+42
+   Convention tripartite avec le SYMALIM pour la digue des Eaux bleues, approuvée par délibération du 29 juin
+2021.
+43
+   Article R.562-14 du Code de l’environnement.
+44
+   Mettre en transparence une digue ou la neutraliser consiste à la rendre hydrauliquement perméable, en créant
+des ouvertures ou passages dans l’ouvrage pour que l’eau puisse circuler librement lors des crues. Cela revient à
+la neutraliser.
+
+
+
+
+                                                      32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             4.1.1.1 Le système d’endiguement de Villeurbanne-Lyon
+
+        Le système d’endiguement de Villeurbanne-Lyon est composé du boulevard
+périphérique Laurent Bonnevay (Est sur 2,3 km en amont et Nord, en aval, sur 2,5 km), de la
+bretelle d’accès au boulevard Laurent Bonnevay et du mur de soutènement de la bretelle d’accès
+au boulevard Stalingrad à Villeurbanne. C’est un remblai routier qui s’étend du pont Raymond
+Poincaré en aval jusqu’au pont de Cusset en amont et protège Villeurbanne, Lyon et Vaulx-en-
+Velin des inondations du Rhône. Propriété de la Métropole de Lyon, l’entretien et la
+maintenance de la voirie et des tunnels du boulevard périphérique sont assurés par une
+entreprise privée, dans le cadre d’un partenariat public privé. Les abords du système
+d’endiguement sont entretenus par les services de la métropole.
+       Une étude de dangers des systèmes d’endiguement réalisée en 2021, par la Métropole
+de Lyon, a permis de montrer qu’il n’y avait pas de risque de rupture de ce système
+d’endiguement même pour une crue extrême de période millénale, grâce à la largeur des
+remblais routiers. Le niveau de protection retenue sur cette digue est celui d’une crue
+bicentennale (Q200).
+
+             4.1.1.2 Le système d’endiguement de Vaulx-en-Velin/Villeurbanne Saint-Jean
+
+       Le système d’endiguement de Vaulx-en-Velin / Villeurbanne Saint-Jean est ancien : les
+premières digues datent de 1879 et ont été progressivement rehaussées jusqu’en 1956. Il a
+ensuite été modifié avec la construction de l’A42 en 1983 et de la rocade Est en 1993, qui
+servent aussi de digues. Long d’environ 14 km, il comprend, en rive gauche, les remblais de
+l’A42 et de la RN346, la digue Louis Duclos, la digue du Fontanil et la digue du lac des Eaux
+Bleues. En rive droite, il comprend la digue Saint-Jean.
+        L’étude de dangers précitée a révélé que le niveau de protection contre les inondations
+n’était pas suffisant pour les communes de Villeurbanne (quartier Saint-Jean), Vaulx-en-Velin
+et Décines-Charpieu. Plusieurs digues ne pouvaient faire face à une crue bicentennale en raison
+notamment d’un mauvais entretien. L’arrêté préfectoral du 30 septembre 2022 précité a enjoint
+à la Métropole de Lyon de mettre en place un dispositif de surveillance des digues, de mettre
+en transparence la digue de l’Epi45 et d’effectuer les travaux de sécurisation de la digue Saint-
+Jean et de la digue des Eaux bleues, dans un délai de cinq ans. L’objectif des travaux est de
+relever le niveau de protection contre les crues du Rhône de Q30 au niveau Q200.
+       En 2022, la Métropole de Lyon a budgété un programme initial de rénovation du
+système d’endiguement de 7 M€. Dès 2023, ce budget a été revu à la hausse : le plan d’actions
+2023-2027 adopté en 2023 (cf. partie 3.3.2 supra) prévoit dans son action 2.2 un budget de
+11,2 M€ incluant principalement les travaux du système d’endiguement de Vaulx-en-
+Velin/Villeurbanne Saint-Jean. Aujourd’hui, le budget total est de 17,3 M€. Il intègre six
+actions au total :
+
+
+
+
+45
+     Idem.
+
+
+
+
+                                               33
+                              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+               Carte n° 6 : Carte et programme des travaux du système d’endiguement
+                             de Vaulx-en-Velin/Villeurbanne Saint-Jean
+
+
+
+
+Source : Métropole de Lyon.
+
+• en 2021-2022, la digue Duclos a fait l’objet d’un déboisement, d’une reprise de remblai, de
+  la création d’un ouvrage en argile plus large côté Rhône ainsi que d’un aménagement végétal,
+  pour un coût total de 204 000 € TTC ;
+• en 2023-2024, la digue de l’Epi a été neutralisée avec la création de quatre ouvertures dans
+  la digue existante. Des haies ont également été plantées. Le coût de l’opération est de
+  282 000 € TTC. Cette digue ne protégeait plus réellement la zone (cf. carte-ci-dessus), et
+  présentait un risque important de rupture soudaine en cas de forte montée des eaux ;
+• depuis 2025, des études et d’importants travaux de renaturation du ruisseau de la Rize ont
+  débuté : remise à ciel ouvert, création d’un nouveau lit sur 1,5 km, dépollution des sédiments,
+  etc. Ils doivent permettre de réduire le risque de débordement ou de submersion en amont
+  des digues en cas de forte pluie ou de crue ;
+• les travaux principaux portent sur la reconstruction de la digue Saint-Jean, avec un décalage
+  de la digue existante, la création d’un déversoir de sécurité et la construction d’une nouvelle
+  digue avec une paroi étanche. La nouvelle digue sera moins haute que la digue actuelle mais
+  elle sera plus stable. Le projet associe une dimension urbaine et paysagère, avec
+  l’aménagement d’une promenade sur la crête de la digue et le long du chemin de halage, ainsi
+  que la création d’une piste cyclable sur la rue du Canal ;
+
+
+
+
+                                               34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+• la rehausse du passage routier sous la rocade, prévue en 2027-2028, consiste à surélever la
+  chaussée actuellement au niveau du sol, en construisant un tertre routier pour retenir l’eau ;
+• le confortement de la digue des Eaux Bleues repose sur la mise en place d’une paroi étanche,
+  une rehausse de 50 cm sur environ 2 km, un décalage de la ligne de défense de la digue et la
+  création d’un déversoir de sécurité au niveau du parking des Saules, à l’entrée sud du Grand
+  Parc Miribel-Jonage (Vaulx-en-Velin). Le projet inclut également un décalage de la ligne de
+  défense vers l’allée des Vernes, permettant de réduire les impacts sur l’environnement ainsi
+  qu’une rehausse d’un mètre par rapport à l’existant de la digue du Fontanil.
+       Entre 2019 et 2025, le coût global pris en charge par la métropole pour les systèmes
+d’endiguement Lyon/Villeurbanne et Vaulx-en-Velin/Villeurbanne Saint-Jean s’élève à plus de
+2,3 M€ TTC, études de dangers, études complémentaires et travaux inclus. Les études d’un
+montant d’1,1 M€ ont été financées par le Fonds européen de développement régional (FEDER)
+pour moitié, à 30 % par le Plan Rhône-Saône et à 20 % par la métropole. La neutralisation de
+la digue de l’Epi (études et travaux) a coûté environ 240 000 € financés à 80 % par le fonds
+d’accélération de la transition écologique dans les territoires (« fonds vert ») et 20 % par la
+métropole. Les travaux les plus importants n’ont pas encore été réalisés (digues Saint-Jean, des
+Eaux bleues et Fontanil ; tertre routier rocade), même si les études ont été faites, et leur montant
+prévisionnel est d’environ 16 M€ avec un financement prévu par l’État, mais non assuré46, à
+hauteur de 70 % (40 % plan Rhône-Saône et 30 % « fonds vert ») et par la métropole pour le
+montant restant, soit au- moins 30 %.
+       En conclusion, les travaux sur le système d’endiguement de Vaulx-en-Velin/
+Villeurbanne Saint-Jean sont bien programmés, avec un coût global identifié et des opérations
+précises par secteur. Leur financement apparaît cohérent à ce stade. La protection contre les
+crues du Rhône dans ce secteur fait donc l’objet d’un programme opérationnel. Si la métropole
+respecte son calendrier de travaux, l’ensemble du système d’endiguement protègera la zone
+en 2028.
+
+
+4.1.2 Les dispositifs de surveillance des crues
+
+        Plusieurs dispositifs permettent de surveiller les crues et d’anticiper les risques :
+• Météo-France publie une vigilance météorologique à l’échelle départementale, qui signale la
+  nature et l’intensité des phénomènes dangereux comme les fortes pluies ou les orages ;
+• Vigicrues47 informe sur l’évolution de la hauteur ou du débit des principaux cours d’eau
+  (Rhône, Saône et Gier) et sur le niveau de vigilance associé. Pour les secteurs non couverts
+  par Vigicrues, des outils complémentaires comme APIC48 (avertissement précipitations
+  intenses ou très intenses à l’échelle des communes) et Vigicrues Flash (détection automatique
+  du risque de crues soudaines, comme celle de Givors) permettent d’informer la population
+  sur les risques de crues ;
+• la Métropole de Lyon assure une surveillance des digues, dans le cadre d’une astreinte mise
+  en place pendant la période la plus sensible aux crues du Rhône, d’octobre à fin avril. En cas
+
+
+46
+   En raison de la baisse du montant national du « fonds vert ».
+47
+   Site vigicrues.gouv.fr : Vigicrues surveille les principaux cours d’eau et donne une information sur le risque
+d’inondation dans les prochaines 24h. Vigicrues flash signale un risque de crue soudaine dans les prochaines
+heures, surtout sur de petits cours d’eau non couverts par Vigicrues classique.
+48
+   Site apic.meteofrance.fr.
+
+
+
+
+                                                      35
+                                  LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+     de dépassement des seuils de vigilance, des alertes automatiques sont transmises par SMS et
+     par courriel au responsable de la surveillance, qui déclenche si nécessaire des patrouilles de
+     contrôle, constituées d’agents de la métropole formés, sur le terrain.
+
+
+4.1.3 Les zones d’expansion des crues
+
+         Les zones d’expansion des crues (ZEC) sont des espaces naturels ou aménagés (champs,
+routes, forêts, zones humides, etc.) volontairement préservés pour absorber temporairement les
+eaux lors d’une crue afin de protéger les zones habitées et les infrastructures en aval, notamment
+l’aire lyonnaise. C’est la loi du 25 mai 1858 promulguée par Napoléon III, à la suite de la crue
+historique de 1856, qui a déclaré certains secteurs du Haut-Rhône comme ZEC et imposé une
+solidarité amont aval. Sur le Rhône, cela concerne la plaine du Bouchage, les marais de
+Chautagne et de Lavours, la plaine de Yenne, la confluence de l’Ain et la plaine de Miribel-
+Jonage. Sur la Saône, c’est le Val de Saône qui protège la métropole en amont.
+       Certains secteurs sont donc temporairement inondés pour protéger des zones plus
+urbanisées situées plus bas. Sur le Rhône, cette solidarité hydraulique amont-aval n’est pas
+accompagnée d’un mécanisme d’indemnisation. À titre d’exemple, la plaine du Bouchage, dans
+le nord de l’Isère, est inondée régulièrement49, en ouvrant les vannes des deux stations de
+relevage qui comprennent six pompes50, pour limiter la crue du Rhône en aval, sans mécanisme
+d’indemnisation.
+        Si le mécanisme de protection n’est pas remis en cause par les élus isérois, ceux-ci
+reprochent à la Métropole de Lyon de ne pas participer au coût de cette protection : entretien
+des réseaux de pompage et des vannes, entretien de la plaine du bouchage (rivières, fossés, etc.),
+acquisition de matériels (système d’alerte, barques, véhicules adaptés, signalétique, etc.),
+réparation des routes, obligation d’urbanisme (comme la surélévation du premier plancher des
+bâtiments publics), compensations financières pour l’impossibilité de développement
+économique (commune du Bouchage inondable à 98 %), indemnisation des agriculteurs pour
+la perte de leur récoltes, les subventions de l’État (fonds Barnier notamment pour les
+investissements) ne permettant pas une prise en charge totale du coût supporté par le syndicat
+intercommunal de défense contre les eaux du Rhône (SIDCEHR) et les communes adhérentes.
+        La Métropole de Lyon ne participe pas à ces indemnisations en raison du principe de
+solidarité amont-aval imposé par la loi de 1858, et non aval-amont. Plus généralement, il
+appartient au législateur, lorsqu’il crée des servitudes ou des solidarités entre territoires, de
+décider s’il les accompagne ou non de mécanismes de compensation financière.
+
+
+
+
+49
+  Décembre 2021 et décembre 2023 sur la période de contrôle.
+50
+  Les vannes et les pompes sont exploitées, surveillées et entretenues par le syndicat intercommunal de défense
+contre les eaux du Haut-Rhône (SIDCERH) regroupant quatre communes iséroises de la plaine du Bouchage.
+
+
+
+
+                                                      36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.1.4 L’acceptabilité sociale des actions de prévention des crues
+
+        Il n’est pas toujours simple de distinguer ce qui protège ou non d’une inondation. Ainsi,
+les routes51 sont rarement identifiées comme des digues, alors même qu’elles peuvent être
+particulièrement efficaces grâce à leur largeur et leur entretien régulier.
+       Au contraire, une digue sous la forme d’un talus protège visiblement des inondations,
+mais peut être fragile, ce qui la rend particulièrement dangereuse. En effet, la rupture soudaine
+d’une digue peut provoquer des inondations meurtrières, contrairement à une lente montée des
+eaux. Dans ces conditions, il est parfois préférable de conforter ou rehausser d’autres digues
+plus robustes et de mettre en transparence (neutraliser) la digue dangereuse par la création de
+brèches, ce qui a été fait par exemple pour la digue de l’Epi à Vaulx-en-Velin (cf. supra).
+        Certaines promenades arborées, comme la digue Saint-Jean à Villeurbanne, ne sont pas
+nécessairement identifiées par tous les riverains comme des digues, ce qui peut susciter une
+forme d’incompréhension lors de leur rénovation. En effet, la rénovation des systèmes
+d’endiguement suppose souvent d’abattre des arbres, qui ont poussé sur les digues non
+entretenues, car le système racinaire des arbres fragilise les digues en permettant l’infiltration
+de l’eau. Les racines des arbres morts, qui créent des cavités, sont particulièrement dangereuses.
+Enfin, la chute d’un arbre en cas de crue peut parfois déstabiliser localement la digue et créer
+une brèche.
+        Un long travail de pédagogie est donc nécessaire pour permettre aux riverains de
+comprendre les mécanismes de prévention des inondations. Il a été mené par la métropole à
+Vaulx-en-Velin avant l’effacement de la digue de l’Epi et à Villeurbanne avant la rénovation
+de la digue Saint-Jean. Il est également mené par le syndicat mixte du Gier Rhodanien à Givors,
+à l’occasion de l’abattage d’arbres destiné à protéger les digues. Des réunions publiques ont
+ainsi été organisées.
+        Même la surveillance des crues peut se heurter au refus de certains habitants de laisser
+accéder à leur propriété les services de la métropole ou des syndicats compétents pour vérifier
+l’état des digues, y compris dans des zones très exposées et très fréquemment inondées comme
+à Givors.
+       Enfin, certaines zones d’expansion des crues situées en amont de Lyon (cf. supra) et
+destinées à protéger la commune peuvent également susciter une forme d’incompréhension des
+exploitants agricoles dont les terres sont concernées.
+
+
+4.2 La prévention des inondations par ruissellement et remontée de nappes,
+    à la convergence de plusieurs politiques
+
+4.2.1 La gestion du ruissellement urbain et agricole
+
+        La Métropole de Lyon mène plusieurs projets structurés pour lutter contre le
+ruissellement pluvial :
+
+
+51
+   Comme le périphérique Laurent Bonnevay à Villeurbanne ou la rocade Est et l’autoroute A42 à Vaulx-en-Velin
+et Décines-Charpieu.
+
+
+
+
+                                                     37
+                                    LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+• un zonage ruissellement a été intégré au Plan local d’urbanisme et de l’habitat (PLU-H)
+  depuis 2019. Il cartographie52 précisément les zones de production des eaux de ruissellement,
+  (zones dans lesquelles tout nouveau projet d’aménagement doit prévoir 100 % d’infiltration
+  des eaux) ; les zones d’écoulement où il est interdit de construire des déblais et des remblais
+  et les secteurs d’accumulation, c’est-à-dire, les points bas du relief où les eaux de
+  ruissellement stagnent naturellement et risquent de former des inondation en cas de fortes
+  pluies (zones avec interdiction d’imperméabilisation supplémentaire, obligation de gestion
+  des eaux avec une infiltration à 100 % et préservation des espaces verts naturels comme
+  bassins de rétention). Les nouvelles règles de gestion des eaux pluviales ont fait l’objet de
+  40 réunions entre 2018 et 2021 avec les services de la métropole (cycle de l’eau, urbanistes,
+  maîtres d’ouvrage), les services d’urbanisme des communes et les professionnels de la
+  construction (promoteurs et aménageurs). La métropole a aussi lancé « Parapluie », un outil
+  gratuit à la disposition des maîtres d’ouvrages privés ou publics pour calculer le
+  dimensionnement des ouvrages de gestion pluviale à mettre en place selon la pluviométrie
+  locale et proposant des solutions techniques. L’enjeu de la métropole est à présent surtout de
+  contrôler le respect des prescriptions d’urbanisme édictées ;
+• le programme « Ville perméable » concerne la désimperméabilisation des sols, c’est-à-dire
+  le remplacement d’un revêtement comme le bitume ou le béton par des matériaux perméables
+  (revêtements poreux, jardins et arbres de pluie53, noues54) pour restaurer l’infiltration
+  naturelle de l’eau dans le sol afin de réduire le ruissellement urbain, recharger les nappes
+  phréatiques et améliorer la biodiversité en milieu urbain. Après une première phase ayant
+  permis de désimperméabiliser 113 ha entre 2017 et 2019, une seconde phase avec un objectif
+  de 400 ha désimperméabilisés entre 2020 et 2026 a été lancée, avec un budget alloué de
+  18 M€ (6 M€ par la Métropole de Lyon, 12 M€ par l’Agence de l’eau Rhône-Méditerranée-
+  Corse). Le Sytral joue également un rôle actif pour mettre en œuvre le projet « Ville
+  perméable » en intégrant la gestion des eaux de pluie dans ses projets de tramway et voirie,
+  par exemple avec des matériaux perméables, des noues ou des dispositifs de
+  rétention-infiltration le long des lignes et des chaussées ;
+• la Métropole de Lyon gère 367 bassins de rétention ou d’infiltration (plus de 150 enterrés,
+  les autres à ciel ouvert) qui s’inscrivent dans une stratégie globale d’assainissement, qui inclut
+  les eaux usées, les eaux pluviales et la compétence en matière de Gemapi. Déployés dès les
+  années 1980 par la communauté urbaine pour accompagner l’urbanisation de l’est lyonnais,
+  ces bassins jouent un rôle clé dans la gestion des eaux pluviales pour limiter les inondations
+  urbaines lors des épisodes orageux intenses et protéger les réseaux d’eaux usées, en stockant
+  temporairement les excédents de ruissellement issus des zones imperméabilisées. Seuls
+  14 bassins relèvent de la compétence, parce qu’ils sont situés sur un cours d’eau, les autres
+  relevant du traitement des eaux usées et pluviales. Les bassins concernés font l’objet de
+  travaux d’entretien courant comme le débroussaillage, l’enlèvement des corps flottants ou le
+  retrait des bois morts. Le plus gros bassin de rétention en lien avec la compétence est celui
+
+
+52
+   Une carte interactive du PLU-H est consultable en ligne sur le site internet de la métropole et sur un site propre :
+Plan Local d’Urbanisme de la Métropole de Lyon.
+53
+   Arbre dont la fosse de plantation a été pensée et dimensionnée en surface (au moins 10m²) et en dépression
+(l’eau de la rue s’écoule vers l’arbre) pour gérer une partie des eaux de ruissellement, favoriser le développement
+de l’arbre et la biodiversité y compris celle du sol.
+54
+   Les noues et les fossés sont des ouvrages de surface permettant le stockage, le transport et/ou l’infiltration des
+eaux pluviales. La noue est large et peu profonde avec des rives à pentes douces alors que le fossé est étroit et
+profond.
+
+
+
+
+                                                         38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  du Ravin à Rillieux-la-Pape et Sathonay : il permet de gérer les crues du ruisseau du Ravin,
+  affluent de la Saône et peut contenir jusqu’à 90 000 m3 d’eaux pluviales. Les bassins de
+  rétention et d’infiltration sont à la convergence des actions de prévention des inondations et
+  de la gestion des eaux pluviales ;
+• dans le cadre des groupes de travail de la stratégie inondation des bassins versants de l’aire
+  lyonnaise animée par la Métropole de Lyon, un groupe de travail « ruissellement » traite
+  particulièrement du ruissellement agricole et permet l’échange de solutions en amont des
+  bassins versants : plantation de haies, cultures adaptées aux sols en pente, création de bandes
+  enherbées et techniques de rétention des eaux sur les parcelles afin de limiter les flux d’eau
+  et de boues vers les zones urbaines sensibles au ruissellement.
+        Le travail sur le PLU-H, le programme « Ville perméable » et les bassins de rétention
+ou d’infiltration sont à la convergence de différentes politiques gérées par la métropole de
+Lyon : Gemapi, urbanisme, gestion des eaux pluviales, assainissement, voirie. Ces stratégies
+illustrent parfaitement l’intérêt pour une métropole de gérer la compétence en matière de
+Gemapi, , lui permettant ainsi d’en tenir compte au sein des différentes politiques publiques
+qu’elle exerce.
+
+
+4.2.2 La prévention des remontées de nappes
+
+         En parallèle des dispositifs de désimperméabilisation précités qui favorisent
+l’infiltration de l’eau et limitent les flux rapides vers les nappes, d’autres moyens de prévention
+des remontées de nappes ont été mis en place sur le territoire de la métropole :
+• la régie « Eau du Grand Lyon » réalise un suivi quotidien des nappes souterraines en
+  maîtrisant et régulant les prélèvements d’eau (eau potable, agriculture, industries). Des
+  piézomètres (petits tubes de mesure) sont installés en plusieurs points du territoire (nappes
+  du Rhône, de la Saône et de l’Est lyonnais) pour suivre la hauteur de la nappe dans le sol ;
+• dans les secteurs les plus exposés aux remontées de nappe, les plans de prévention des risques
+  naturels pour les inondations (PPRNI) concernés (Rhône amont, Lyon-Villeurbanne, Saône)
+  prévoient un zonage spécifique des remontées des nappes et de saturation de réseau. Ce
+  zonage est intégré au plan local d’urbanisme et de l’habitat (PLU-H). Dans les zones
+  répertoriées, les hauteurs de construction et la protection des sous-sols sont encadrées par des
+  règles spécifiques du PLU-H et du PPRNI ;
+• la restauration des petits cours d’eau par la métropole, comme les ruisseaux de la Mouche
+  (Saint-Genis-Laval), des Planches (à Écully), de l’Yzeron (Oullins), de la Rize (à Décines-
+  Charpieu) parmi les projets les plus récents, consiste à rétablir leur lit naturel et à créer des
+  méandres pour leur permettre d’avoir un débit plus lent. Des aménagements hydrauliques
+  (bassins de rétention, micro-barrages) permettent aussi à l’eau de s’écouler plus doucement
+  et d’atténuer les pics de remontée de nappe. Ces actions sont à la convergence des actions de
+  gestion des milieux aquatiques (GEMA) et des actions de prévention des inondations (PI)
+  (cf. infra partie 6.4.1) ;
+• les zones humides créées ou réhabilitées le long des cours d’eau, notamment en bord de Saône
+  ou du Rhône (plan Rhône-Saône), permettent de retenir l’eau en surface et dans le sol et de
+  la relâcher lentement afin d’éviter les pics de crue et limiter les pressions rapides sur les
+  nappes. Elles aident aussi à réguler l’eau entre le cours d’eau et la nappe, ce qui limite les
+  remontées qui inondent les caves ou les sols.
+
+
+
+
+                                                39
+                              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La prévention des crues est assurée par des dispositifs de surveillance des crues
+(Vigicrues, etc.) et des digues en période de crues, par des zones d’expansion des crues en
+amont de la métropole et par des dispositifs d’endiguement.
+        La Métropole de Lyon est gestionnaire des digues classées situées sur son territoire,
+composé du système d’endiguement Villeurbanne/Lyon, qui protège environ 654 000 habitants
+d’une crue bicentennale et du système d’endiguement de Villeurbanne-Saint-Jean/Vaulx-en-
+Velin, qui protège environ 82 800 habitants d’une crue trentennale, ce dernier ayant souffert
+par le passé d’un niveau d’entretien insuffisant.
+       Après études, un arrêté préfectoral du 30 septembre 2022 a prescrit des travaux dans
+un délai de cinq ans afin de relever le niveau de protection du système d’endiguement de
+Villeurbanne-Saint-Jean/Vaulx-en-Velin à un niveau bicentennale. Dès 2022, la Métropole de
+Lyon a signé avec l’État et la commune de Vaulx-en-Velin des conventions de mise à disposition
+gratuite des digues pour déposer des dossiers d’autorisation environnementale et lancer des
+travaux, afin de relever le niveau de protection d’une crue trentennale à une crue bicentennale.
+        Les travaux comprennent la reconstruction de la digue Duclos, la mise en transparence
+de la digue de l’épi, la découverture et la restauration écologique du ruisseau de la Rize, la
+déconstruction-reconstruction de la digue Saint-Jean, la rehausse du passage routier sous la
+rocade Est et la rehausse de la digue du Fontanil. L’ensemble de ces travaux devraient
+s’achever en 2028 et leur coût prévisionnel est de 17,3 M€ avec un financement prévu par
+l’État, mais non assuré, de 70 %. Ces travaux font l’objet d’un important travail de pédagogie
+en direction des habitants.
+       La métropole lutte également contre le ruissellement urbain et agricole, en
+réglementant l’urbanisme dans les zones concernées, en favorisant la désimperméabilisation
+des sols afin de permettre l’infiltration des eaux pluviales et de réduire le ruissellement, et en
+gérant 367 bassins de rétention ou d’infiltration, dont 14 relèvent explicitement de la
+compétence en matière de Gemapi dès lors qu’ils sont situés sur un cours d’eau.
+      Enfin, elle intervient pour prévenir les remontées de nappe, en suivant ces dernières, en
+adaptant les documents d’urbanisme et en restaurant des cours d’eau et zones humides.
+
+
+
+
+5 LES INONDATIONS DU GIER À GIVORS EN OCTOBRE 2024 :
+  UN ÉPISODE MAJEUR RÉCENT À PRENDRE EN COMPTE
+  POUR MIEUX PRÉVENIR LE RISQUE D’INONDATION
+
+        Le Gier prend sa source dans le massif du Pilat, dans la Loire, à plus de 1 300 mètres
+d’altitude, avant de parcourir environ 40 kilomètres jusqu’à sa confluence avec le Rhône, à
+Givors. Il se caractérise par des pentes marquées en amont, des réactions très rapides aux
+épisodes pluvieux et une forte variabilité des débits.
+      Le Gier est particulièrement sensible aux crues rapides. Les épisodes cévenols ou
+orageux intenses peuvent provoquer en quelques heures des montées d’eau brutales, difficiles
+
+
+
+                                               40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+à anticiper. Le bassin versant du Gier présente également des contraintes structurelles
+importantes, liées notamment à son urbanisation importante en aval, à la densité des
+infrastructures et aux possibilités limitées d’aménagement dans les secteurs exposés.
+        Le syndicat mixte du Gier rhodanien (SyGR) assure la compétence de la gestion des
+milieux aquatiques et la prévention des inondations sur la partie rhodanienne du bassin versant
+du Gier (10 communes), Saint-Étienne métropole étant compétente sur la partie ligérienne
+(28 communes). Pour assurer une cohérence des actions sur le périmètre géographique du
+bassin versant du Gier, le SyGR et Saint-Étienne métropole collaborent, depuis 2013, dans le
+cadre d’une entente qui permet de piloter différents outils contractuels, parmi lesquels le
+programme d’actions de prévention des inondations (PAPI), le contrat de rivière « Gier et
+affluents » et le projet de territoire pour la gestion de l’eau. Elle prend la forme d’une entente
+intercommunale conventionnelle, au sens des articles L. 5221-1 et L. 5221-2 du code général
+des collectivités territoriales. Elle comprend trois élus de la métropole et trois élus du SyGR.
+Ils se réunissent plusieurs fois par an avec des techniciens des deux structures afin d’élaborer
+une stratégie cohérente à l’échelle du bassin versant. Les propositions émanant de l’entente sont
+délibérées par les assemblées de Saint-Étienne métropole et du SyGR. Chaque collectivité
+demeure maître d’ouvrage des opérations réalisées sur son propre territoire.
+
+
+5.1 L’évènement du 17 octobre 2024 : une crue soudaine, d’une violence
+    exceptionnelle
+
+        Le 17 octobre 2024, le Gier a connu une crue d’une intensité exceptionnelle, supérieure
+à celles de 2003 et 2008. La montée des eaux a été extrêmement brutale : près de deux mètres
+en quelques heures. À Givors, le pic de crue a été atteint à 15h10 avec une hauteur de
+5,24 mètres, soit un mètre de plus que la crue de 200855. Le débit a atteint 454 m³/s, confirmant
+la nature centennale de l’événement.
+        La commune de Givors a été particulièrement affectée. Plusieurs secteurs ont subi des
+inondations majeures (chemin des Cornets, cité du Garon, centre-ville, zone commerciale,
+infrastructures de transport), avec des hauteurs d’eau atteignant localement entre 1,40 m et
+1,80 m dans les habitations. L’événement a concerné environ 500 habitants, 100 commerces,
+10 entreprises ainsi que deux aires d’accueil des gens du voyage. Environ 200 personnes ont dû
+être hébergées en urgence.
+        La zone commerciale de Givors, située en zone rouge56 dans le PPRNI du Gier, a été
+fortement touchée, avec des submersions comprises entre 0,70 m et 1,40 m et près de
+150 véhicules endommagés. L’inondation s’est produite en début de matinée, un jeudi, en
+présence uniquement des personnels des entreprises mais avant l’arrivée de la clientèle. À un
+moment de plus forte fréquentation, un samedi après-midi par exemple, quand la zone
+commerciale accueille plusieurs milliers de personnes, la crue aurait pu se transformer en
+catastrophe humaine. Cet évènement a mis en évidence l’impossibilité actuelle d’évacuer
+
+
+
+
+55
+  Crue de novembre 2008 : 4,22 m, site vigicrues.gouv.fr.
+56
+  Une zone rouge désigne les secteurs à très haut risque d’inondation, avec des restrictions strictes (interdiction
+de nouveaux bâtiments, aménagements limités).
+
+
+
+
+                                                       41
+                                 LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+rapidement la zone commerciale et la nécessité de renforcer les dispositifs d’information,
+d’alerte et d’évacuation des employés et des visiteurs.
+        La gestion de crise a mobilisé des moyens importants, incluant notamment 50 agents
+spécialisés en interventions nautiques de la protection civile, ce qui représente la totalité des
+personnes spécialisées du département du Rhône. Des renforts issus des services
+départementaux d’incendie et de secours de l’Isère, de la Savoie et de la Haute-Savoie sont
+également intervenus ainsi que 60 à 70 agents de la métropole, des villes de Lyon, Vénissieux,
+Saint-Fons, Corbas et Rive de Gier.
+
+
+                         Photo n° 1 : Parking du centre commercial de Givors
+
+
+
+
+Source : article Le Progrès 17 octobre 2024, photo Maxime Jegat.
+
+
+                       Photo n° 2 : Centre commercial de Givors et autoroute A7
+
+
+
+
+Source : article Le Progrès 17 octobre 2024, photo Maxime Jegat.
+
+
+
+
+                                                    42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       En plus de sa rapidité et de son intensité, l’importance de la crue du Gier du
+17 octobre 2024 est liée à la simultanéité des débordements du Gier, du Garon et plusieurs
+affluents, aggravés par des pluies très intenses.
+        L’autoroute A47 a été coupée pendant deux jours, impactant les trajets domicile-travail
+entre Lyon et Saint-Étienne, les deux principales villes de la Région Auvergne-Rhône-Alpes.
+De nombreuses voies de circulation ont été fermées le 17 octobre et les jours suivants, et
+certaines ont nécessité des interventions et travaux ultérieurs à la suite des glissements de terrain
+ou des affaissements. La route de Rive-de-Gier a été fermée pour des raisons de sécurité et n’a
+rouvert que le 14 février 2025, soit quatre mois après la crue. Une partie de la route s’était
+effondrée sur 30 mètres avec le débordement du Godivert, un affluent du Gier, et les travaux
+de confortement et reconstruction ont coûté 218 000 €. La route de Mornant a totalement rouvert
+le 2 avril 2025, après six mois de circulation alternée.
+        La ligne ferroviaire Lyon-Saint-Étienne, l’une des lignes TER les plus fréquentées de
+France avec une cinquantaine d’allers-retours par jour, a été coupée 12 jours puis a fonctionné
+à vitesse réduite jusqu’au 4 novembre pour reprendre normalement le 19 novembre 2024, au
+bout d’un mois.
+        À la suite de l’événement, un volume d’au minimum 1 000 m³ de boues a été évacué et
+un volume de près de 8 000 m³ de déchets et d’encombrants a été géré par la ville de Givors et
+la Métropole de Lyon. Deux sites d’évacuation ont été mis en place : un premier site sur la route
+de Rive-de-Gier avec 5 000 m³ d’encombrants entreposés, et un second site rue
+Romain-Rolland à Givors avec 3 000 m³ de déchets. Une société a effectué un premier tri sur
+place, puis un second sur sa plateforme du port Édouard-Herriot, avec l’objectif de recycler ce
+qui pouvait l’être plutôt que tout incinérer. Les réseaux d’assainissement ont également été
+touchés par des matériaux, graviers et boues qui s’y sont déposés, nécessitant des opérations de
+nettoyage approfondies.
+        Sur le plan financier, les premières estimations font état d’un coût d’environ 10 M€ pour
+la Métropole de Lyon et de 3 M€ pour la commune de Givors. À ce stade, la métropole a engagé
+plus de 1,3 M€ au titre de ses compétences (voirie, assainissement, gestion des déchets). Elle a
+par ailleurs sollicité en janvier 2025 une dotation de solidarité nationale auprès de l’État, qui
+n’a pas abouti, au regard du poids relatif des dommages rapporté au budget annuel de la
+collectivité.
+
+
+5.2 Mieux prévenir les crues du Gier : des contraintes à surmonter
+
+        Le bassin du Gier présente des caractéristiques qui rendent la gestion du risque
+particulièrement difficile. Les crues du Gier sont rapides, imprévisibles et parfois d’une
+violence extrême.
+        Compte tenu de la configuration du bassin versant du Gier et de la diversité des
+phénomènes pluvieux à l’origine des crues, Saint-Étienne métropole et le SyGR privilégient
+l’aménagement du cours d’eau, notamment la restauration d’un gabarit hydraulique adapté et
+la renaturation des berges. À l’échelle du bassin versant, cette stratégie apparaît plus pertinente
+qu’un recours généralisé aux ouvrages de rétention. Des études réalisées sur le Gier ont en effet
+montré l’inefficacité des ouvrages de rétention ou de ralentissement dynamique sur le Gier, en
+amont de Givors ainsi que sur ses affluents.
+
+
+
+
+                                                 43
+                                   LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+        Les travaux pour limiter les risques d’inondation sont définis en fonction des
+caractéristiques hydrauliques de chaque secteur et sous la maîtrise d’ouvrage de la collectivité
+compétente sur le territoire concerné. Les possibilités de protection en aval sont
+particulièrement contraintes, le bassin versant du Gier y étant urbanisé (compétence du SyGR),
+avec notamment une zone commerciale vulnérable à Givors.
+       Des travaux ont déjà été réalisés par Saint-Étienne métropole sur le bassin versant du
+Gier au titre de la prévention des inondations57. D’autres opérations pour élargir le Gier sont en
+cours ou programmées, notamment à Saint-Romain-en-Gier et à Givors, sous la maîtrise
+d’ouvrage du SyGR.
+       En matière de prévention, un système d’alerte et de prévision (SAPHYRAS) est utilisé
+depuis 2010 à l’échelle de l’agglomération stéphanoise et partagé avec le SyGR dans le cadre
+de l’entente. Ce dispositif s’appuie notamment sur des données météorologiques radar. Bien
+que le système fût opérationnel lors de l’évènement du 17 octobre 2024, les précipitations
+exceptionnelles à Givors et le caractère atypique de la crue n’ont pas permis de l’anticiper. Le
+Gier a en effet débordé en aval, à Givors, sous l’effet de précipitations à proximité immédiate
+de Givors, environ trois heures avant les débordements observés en amont, à Rive-de-Gier.
+        Le 25 novembre 2025, la commune de Givors a organisé un exercice de sécurité civile,
+sous l’autorité de la préfète du Rhône, simulant une crue du Gier associée à des incidents
+industriels. L’exercice a mobilisé les élus, les services municipaux, les sapeurs-pompiers et la
+Préfecture et permis de tester la chaîne de gestion de crise du plan communal de sauvegarde
+(PCS), notamment les dispositifs d’évacuation, de confinement et d’hébergement.
+        Afin de ne pas aggraver l’exposition des personnes et des biens au risque d’inondation
+et pour adapter les règles d’urbanisme aux nouvelles connaissances sur le risque (niveaux d’eau,
+secteurs inondés, écoulements, etc.), une mise à jour du plan de prévention des risques naturels
+prévisibles d’inondation (PPRNPI) du Gier58 devra être envisagée par les services de l’État
+lorsque les travaux seront effectués.
+        La mise en œuvre des projets structurants, comme la restauration du Gier, se heurte à
+des contraintes liées aux modalités actuelles de financement. Pour bénéficier du Fonds Barnier,
+les analyses coût-bénéfice doivent démontrer une rentabilité socio-économique des projets sur
+30 à 50 ans. Or elles se concentrent principalement sur l’habitat. En effet, le coût des dégâts
+dans les entreprises de plus de 20 salariés et sur les infrastructures de transport, incluant les
+routes et les autoroutes, n’est pas pris en compte. Par conséquent, les analyses coût-bénéfice
+montrent que le projet n’est rentable qu’à un horizon dépassant largement 50 ans et pouvant
+aller jusqu’à 100 ans. Des adaptations ou dérogations spécifiques sont donc nécessaires pour
+l’éligibilité aux financements de l’État. Le fait que l’État ne prenne pas en compte le coût des
+dégâts aux infrastructures de transport, dont il supporte pourtant la charge, n’apparaît pas
+adéquat. La coupure prolongée de la voie ferrée et de l’autoroute Lyon-Saint-Étienne mériterait
+également d’être prise en compte dans une analyse coût-bénéfice.
+
+
+
+57
+   Notamment à Saint-Chamond, en 2014, avec la démolition d’un pont faisant obstacle à l’écoulement du Gier et
+la renaturation des berges, ainsi qu’à Rive-de-Gier, entre 2021 et 2024, sur le site de l’ancienne verrerie Duralex
+(où le lit du cours d’eau a été agrandi et ses berges restaurées).
+58
+   PPRNI du Gier approuvé par arrêté préfectoral le 8 novembre 2017, modifié par arrêté préfectoral du 20 juin
+2024 (modifications de documents graphiques, notamment périmètre de la Loire, mais pas de modifications de
+fond).
+
+
+
+
+                                                        44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La stratégie de prévention des inondations, adoptée en 2017 et intégrée au PAPI 2017-
+2027, repose sur les connaissances acquises au cours des études conduites entre 2012 et 2017.
+Elle a été examinée et validée par le comité de rivière du Gier, le comité de bassin Rhône-
+Méditerranée-Corse et la commission mixte inondation59.
+       Le premier programme d’actions de prévention des inondations (PAPI) ayant été
+prolongé jusqu’à fin décembre 2027, le futur PAPI Gier II, porté par l’entente Saint-Étienne
+métropole/SyGR devrait couvrir la période 2028-2033. Il n’a pas encore été validé par les
+services de l’État, en raison notamment de l’analyse coût-bénéfice décrite supra. Il doit
+prolonger la stratégie engagée dans le cadre du premier PAPI.
+        Le nouveau programme doit intégrer des opérations de restauration et d’aménagement
+du Gier, notamment l’élargissement du lit dans certains secteurs et le renforcement ou la
+restauration des berges jusqu’à la confluence avec le Rhône, selon un calendrier pouvant
+s’étendre sur une quinzaine d’années. Le montant provisoire de cette seule opération de
+restauration du Gier à Givors est de 70 M€. Au cours des dix dernières années, environ 44 M€
+ont déjà été consacrés à une première phase de travaux, dans le cadre du PAPI actuel.
+       La chambre recommande à la Métropole de Lyon, en tant que membre du syndicat60, de
+contribuer avec le SyGR à un plan opérationnel pour prévenir le risque Gier.
+         Dans ce contexte, il demeure pertinent de continuer à renforcer la surveillance et la
+prévision des crues, d’améliorer la diffusion de l’alerte auprès des communes, des entreprises
+et des commerces, et d’anticiper la montée des eaux grâce à des capteurs situés en amont et en
+aval. Il convient également de veiller à la mise à jour des plans communaux de sauvegarde et à
+la réalisation régulière d’exercices de gestion de crise, ainsi qu’à l’actualisation du plan
+intercommunal de sauvegarde de la métropole, validé fin 2025. Enfin, des protocoles et des
+exercices d’évacuation de la zone commerciale de Givors devraient être réalisés, en identifiant
+des voies d’évacuation alternatives et des zones de refuge, et des personnes référentes devraient
+être désignées dans les établissements accueillant du public.
+       La crue du 17 octobre 2024, qualifiée de centennale, montre que des événements
+extrêmes peuvent produire des dommages majeurs en quelques minutes et se répéter. Même si
+aucune victime n’est à déplorer, cet épisode confirme la nécessité de poursuivre les actions déjà
+engagées et la réalisation rapide des travaux sur le Gier, notamment à Givors.
+
+
+
+
+59
+   La Commission mixte inondation créée en 2011 est un organisme associant l’État, les collectivités territoriales
+et la société civile, chargé de piloter et financer des programmes de prévention des inondations.
+60
+   Avec la création de la compétence Gemapi en 2018, la métropole s’est substituée à la commune de Givors au
+sein du SyGR.
+
+
+
+
+                                                       45
+                              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+ Recommandation n° 1. (performance) : Contribuer, dans le cadre de l’entente entre
+ Saint-Étienne métropole et le syndicat mixte du Gier Rhodanien, à déposer et mettre en
+ œuvre le nouveau programme d’actions de prévention des inondations (PAPI) Gier II.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        La récente crue du Gier à Givors a mis en évidence la grande vulnérabilité du territoire
+face à un risque d’inondation rapide et intense. Ses conséquences matérielles et financières ont
+également révélé les limites des dispositifs actuels de prévention et de gestion de crise.
+        Cet épisode confirme la nécessité de poursuivre le renforcement de la surveillance et de
+la prévision des crues, d’améliorer les dispositifs d’alerte et de mieux organiser l’évacuation
+des secteurs exposés, notamment de la zone commerciale. Il souligne également l’urgence de
+réaliser de nouveaux travaux d’aménagement du Gier, comprenant notamment la restauration
+d’un gabarit hydraulique adapté et la renaturation des berges.
+       Cette crue rappelle que des évènements extrêmes peuvent se reproduire. Elle impose
+donc de poursuivre les actions déjà engagées et d’accélérer la réalisation des travaux
+nécessaires sur le Gier, en particulier à Givors.
+
+
+
+
+6 LE COÛT DE LA PRÉVENTION DES INONDATIONS SUR LE
+  TERRITOIRE POUR LA MÉTROPOLE DE LYON
+
+
+6.1 La mise en œuvre de la taxe Gemapi
+
+         La taxe Gemapi a été créée par la loi MAPTAM du 27 janvier 2014, puis codifiée à
+l’article 1530 bis du code général des impôts. Son instauration, facultative, doit être décidée par
+l’assemblée délibérante avant le 15 avril de l’année N pour une application en N+1.
+L’assemblée vote un produit fiscal qui sert de base au taux de la taxe, dans la limite du montant
+annuel prévisionnel des charges de fonctionnement et d’investissement liées à l’exercice de la
+compétence, sans pouvoir excéder 40 € par habitant. La taxe est ensuite recouvrée par
+l’administration fiscale auprès des contribuables, personnes physiques ou morales, propriétaires
+de biens fonciers.
+        Le conseil de la métropole a instauré la taxe Gemapi par délibération du
+25 septembre 2023. Selon les services de la métropole, ce calendrier s’explique par le temps
+nécessaire à l’élaboration de la stratégie cadre et du programme d’actions 2023-2027
+(cf. point 3.3) réalisée entre 2019 et 2023 (étude en 2019-2020 puis assistance à maîtrise
+d’ouvrage en 2021-2023) ainsi que la transformation des statuts des syndicats exerçant des
+compétences en la matière.
+       Le conseil de la Métropole de Lyon a fixé le produit de cette taxe à 6 M€ pour 2024 par
+délibération du 29 janvier 2024, à 10 M€ pour 2025, par délibération du 17 mars 2025 et à
+10 M€ également pour 2026, par délibération du 15 décembre 2025.
+
+
+
+
+                                                46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        L’augmentation de son produit s’explique par les besoins de financement pour les
+études, les travaux et les actions de prévention des inondations en lien avec la stratégie cadre
+pour la Gemapi et le programmes d’actions, notamment les travaux du système d’endiguement
+de Vaulx-en-Velin/Villeurbanne Saint-Jean. Rapportée à la population dite DGF, la taxe
+représentait 4,10 € par habitant en 2024, 6,78 € en 2025 et 6,90 € en 2026, soit un montant bien
+inférieur au seuil maximal de 40 €.
+
+
+6.2 La gestion financière et comptable de la compétence
+
+        Les dépenses et les recettes relatives à la compétence en matière de Gemapi de la
+métropole ont toujours été supportées par le budget principal de la métropole mais leur suivi
+s’est amélioré depuis 2024, avec la mise en place de la taxe du même nom.
+        De 2019 à 2023, les recettes et les dépenses de fonctionnement, hors masse salariale,
+étaient suivies dans une opération spécifique « Gemapi ». En investissement, les dépenses et
+les recettes relatives à la compétence étaient identifiées mais restaient intégrées au suivi général
+du budget principal.
+       Depuis 2024, une comptabilité analytique permet une vision plus complète des coûts de
+la Gemapi. La masse salariale des agents concernés est désormais incluse dans les dépenses de
+fonctionnement et les opérations d’investissement sont aussi suivies plus précisément.
+        La taxe Gemapi est une recette de fonctionnement au sens comptable mais elle est
+affectée au financement de la compétence qui inclut à la fois des dépenses de fonctionnement
+et d’investissement.
+
+            Tableau n° 3 : Recettes et dépenses Gemapi de la Métropole de Lyon, 2019-2025
+    En milliers d’€       2019       2020      2021        2022       2023       2024        2025
+ Dépenses de
+                           1 265     1 438       1 516      1 687     1 863       2 394       2 722
+fonctionnement (A)
+
+ dont participation aux
+                           1 076     1 186       1 133      1 178     1 378       1 380       1 462
+syndicats
+
+ dont charges de
+                            188        252         360        450       485         718        927
+personnel
+
+ Dépenses
+                           1 818     1 645         520        279       873       1 962       3 363
+d’investissement (B)
+
+ dont dépenses
+d’investissement
+                             17        383         281         27       379       1 034       2 251
+systèmes
+d’endiguement
+
+ dont autres dépenses
+                           1 801     1 262         239        252       494         928       1 112
+d’investissement
+
+
+ Total dépenses (A+B)      3 083     3 083       2 036      1 966      2 737       4 356      6 085
+
+
+ Taxe Gemapi (C)                 -      -             -        -         -        6 005      10 000
+
+
+
+
+                                                 47
+                                     LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+    En milliers d’€         2019            2020             2021            2022               2023             2024           2025
+ Recettes de
+                                83             -                141                 72             94               90            142
+fonctionnement (D)
+
+ Recettes
+                               123            151                   54              71            214              420            633
+d’investissement (E)
+ Total recettes
+                               206            151               195                143             308            6 515         10 774
+(C+D+E)
+Recettes - dépenses     -     2 877     -    2 933       -    1 841      -      1 824       -     2 429           2 158          4 690
+
+Source : grands livres métropole.
+
+       En 2024 et en 2025, seulement 73 % et 61 % de la taxe Gemapi a été utilisé pour financer
+des dépenses de fonctionnement et d’investissement dans le cadre de la compétence. L’écart
+conséquent entre le produit de la taxe et les dépenses financées devrait se réduire de 2026 à
+2028 avec les travaux sur les systèmes d’endiguement. Il appartiendra à la métropole d’adapter
+le montant du produit de la taxe au niveau attendu des dépenses.
+
+
+6.3 Les dépenses et les recettes de fonctionnement de gestion des milieux
+    aquatiques et prévention des inondations
+
+6.3.1 Les dépenses de fonctionnement
+
+        La principale dépense de fonctionnent est l’adhésion de la métropole aux syndicats et à
+l’EPTB Saône-Doubs, auxquels elle a transféré la compétence en matière de Gemapi sur une
+partie de son territoire.
+
+        Tableau n° 4 : Participation de la métropole aux syndicats en charge de la compétence
+    Participation de la
+                                                                                                                               Budget
+ métropole au syndicat, en      2019         2020            2021        2022            2023       2024           2025
+                                                                                                                                2026
+       milliers d’€
+SAGYRC- Yzeron                        818          824         782           791           831            852           852       875
+SMAGGA- Garon                          78          147         141           143           151            159           163       170
+SYGR-Gier                             115          115         116           117           116            149           216       924
+EPTB Saône Doubs                       30           57          55           81             81            123           119       150
+SMBVA- Azergues                        24           24          27           27             58             61             63       65
+SMAAVO-Ozon                            12           19          12           18             19             16             29       40
+SIAH- Grand Rieu                                                                           121             19             20       21
+Futur syndicat Les Échets                                                                                                          55
+Total                               1 076     1 186           1 133      1 178            1 378          1 380      1 462       2 300
+Source : métropole (grands livres 2019-2025, budget 2026).
+
+        Sur la période 2019-2025, la contribution de la métropole aux syndicats (cf. supra
+point 2.2) s’élève en moyenne à 1,26 M€. Elle est en augmentation depuis 2023. Le budget
+2026 prévoit une contribution de 2,3 M€ aux syndicats, soit une augmentation de plus de 57 %
+par rapport à 2025.
+
+
+
+
+                                                              48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le principal syndicat bénéficiaire est le syndicat mixte d’aménagement et de gestion de
+l’Yzeron, du Ratier et du Charbonnières (SAGYRC) à l’ouest lyonnais : le bassin de l’Yzeron
+est un petit bassin complexe, très urbanisé en aval (sols peu perméables) avec de fortes pentes.
+D’importants travaux d’aménagement des cours d’eau ont été réalisés entre 2012 et 2022 pour
+prévenir les inondations.
+       Le budget 2026 augmente fortement la contribution de la métropole au syndicat du Gier.
+Elle passe de 216 229 € à 924 000 € pour prendre en compte les gros projets faisant suite aux
+inondations d’octobre 2024.
+        Les charges de personnel constituent le deuxième poste de dépenses de fonctionnement
+de la Métropole de Lyon en matière de Gemapi. Elles ont fortement augmenté, passant de
+188 203 € en 2019 à 926 775 € en 2025. Cette hausse s’accentue depuis 2024, en raison de la
+mise en œuvre de la stratégie cadre, notamment du démarrage d’importants investissements, et
+de l’instauration de la taxe Gemapi, qui ont permis de renforcer les équipes, avec un effectif
+passant de quatre agents en 2020 à 20 en 2025 (cf. point 2.3 supra).
+
+
+6.3.2 Les recettes de fonctionnement
+
+       Outre la taxe Gemapi évoquée au point 6.1, les recettes de fonctionnement proviennent
+des subventions de l’Agence de l’Eau Rhône Méditerranée Corse, destinées au financement des
+travaux d’amélioration de qualité des cours d’eau, au titre de la compétence en matière de
+gestion des milieux aquatiques, plus que de la prévention des inondations.
+       En 2023 et 2025, ces financements sont complétés par des recettes liées à l’entretien des
+digues : 12 750 € au titre du « Fonds vert » et 19 322,37 € dans le cadre du Plan Rhône-Saône
+en 2023, ainsi que 19 665 € attribués par le « Fonds vert » en 2025.
+
+
+6.4 Les dépenses et les recettes d’investissement
+
+6.4.1 Les dépenses d’investissement
+
+        Entre 2019 et 2025, la Métropole de Lyon a engagé 10,45 M€ pour réaliser des
+opérations d’investissement dont un tiers en 2025, soit 3,36 M€, dont 2,1 M€ pour les travaux
+sur les systèmes d’endiguement de Vaulx-en-Velin/Villeurbanne Saint-Jean.
+
+  Tableau n° 5 : Les opérations d’investissement Gemapi réalisées par la métropole, en milliers d’€
+
+         Description opération           2019    2020      2021    2022       2023   2024   2025   Total
+
+                   Total dépenses « gema » (gestion des milieux aquatiques)                         4 234
+FONTAINES SAINT MARTIN PAE
+                                       853         688        14        4                           1 559
+VALLON DES VOSGES
+CURIS AU MONT D’OR RUISSEAU DU
+                                       392         477        15        3                            886
+THOU
+SAINT GENIS LAVAL CONTRAT
+                                         21          4        59                                      84
+RIVIERE
+METROPOLE PROGRAMME DE
+RESTAURATION RHONE A MIRIBEL                                           12                             12
+JONAGE
+
+
+
+
+                                                   49
+                                  LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+          Description opération            2019     2020      2021      2022     2023       2024    2025    Total
+
+RUISSEAU DE LA MOUCHE - PHASE 2                                                              296     272      568
+RUISSEAUX CANALISES SOUS
+DOMAINE PUBLIC (ECHETS,
+                                                                                                      49       49
+ROCHECARDON) REHABILITATION ET
+GROSSES REPARATIONS
+VOLET 2 - RHONE AMONT - AXE 4 -
+                                                                                             493     129      621
+AMENAGEMENT DE LA RIZE
+ETUDES PREALABLES TRAVAUX
+                                                                                              68      89      157
+Gemapi POST 2026
+RESTAURATION DU RUISSEAU DES
+                                                                                             165     133      298
+PLANCHES ET SES AFFLUENTS
+                           Total dépenses « pi » (prévention des inondations)                                2 475
+SAC-RAVIN AMENAGEMENTS
+                                             535        93         46       77          7     34      12      805
+HYDRAULIQUES
+PATRIMOINE OUVRAGES
+PREVENTION INONDATIONS ET PLAN                                    105      126                                231
+DE GESTION RUISSEAUX 2021
+PATRIMOINE OUVRAGES
+PREVENTION INONDATIONS ET PLAN                                              30     487        12              529
+DE GESTION RUISSEAUX 2022
+PATRIMOINE OUVRAGES
+PREVENTION INONDATIONS ET PLAN                                                               347     401      748
+DE GESTION RUISSEAUX 2024
+PATRIMOINE OUVRAGES
+PREVENTION INONDATIONS ET PLAN                                                                       124      124
+DE GESTION RUISSEAUX 2025
+RATTRAPAGE PLAN DE GESTION ET
+                                                                                               6      32       38
+PETITS TRAVAUX DE RESTAURATION
+                  Total dépenses études digues (prévention des inondations)                                 3 736
+METRO DIGUES ETUDES DES
+DANGERS SYSTEMES
+                                         17        383      281       27           365       541    2 122    3 736
+D’ENDIGUEMENT DE VAULX EN
+VELIN ET VILLEURBANNE
+Total                                 1 818      1 645      520      279           859      1 962   3 363   10 446
+Source : Métropole de Lyon.
+
+       Les principales opérations d’investissement réalisées entre 2019 et 2025, en matière de
+prévention des inondations ont concerné :
+• les études et le début des travaux du système d’endiguement précité pour 3,7 M€ entre 2019
+  et 2025 ;
+• la restauration du ruisseau du Vallon des Vosges à Fontaines-Saint-Martin pour 1,6 M€ entre
+  2019 et 2022 ;
+• la restauration du ruisseau du Thou sur l’amont de la commune de Curis-au-Mont-d’Or
+  (renaturation du ruisseau et réalisation d’un champ d’expansion de crue pour éviter les
+  inondations) pour 886 428 € (2019-2020 principalement) ;
+• les travaux de l’aménagement hydraulique du Ravin à Rillieux-la-Pape et Sathonay
+  (précités) pour 804 549 € entre 2019 et 2025 : redimensionnement d’un ouvrage de rétention
+  des eaux pluviales, aménagement du lit du Ravin pour canaliser et ralentir les écoulements
+  (notamment par débusage) et travaux de stabilisation des berges.
+
+
+
+
+                                                      50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+6.4.2 Les recettes d’investissement
+
+                        Tableau n° 6 : Les recettes d’investissement, en milliers d’€
+                                                                                                  Total
+    Subvention                Objet            2019   2020   2021   2022    2023    2024   2025   2019
+                                                                                                  2025
+Agence de l’Eau      Renaturation ruisseaux
+Rhône-               (Vosges, Thou,
+                                               123    150    53      66      87     300    167    945
+Méditerranée-        Mouche, Rize,
+Corse                Rochecardon, Trouillat)
+                     Travaux système
+Europe (FEDER)                                                                      120    100    220
+                     d’endiguement
+                     Travaux système
+                                                                             49            114    163
+                     d’endiguement
+État (Fonds vert)    Restauration Mouche                                                    9      9
+                     Travaux milieux
+                                                                                           148    148
+                     aquatiques
+                     Travaux système
+Plan Rhône-Saône                                                             78             94    173
+                     d’endiguement
+                     Restauration canal de
+Subvention EDF                                                       5                             5
+                     Miribel
+Autres subventions                                     1      1                                    2
+
+Total                                          123    151    54      71     214     420    633    1 665
+Source : grands livres métropole.
+
+       Sur la période de contrôle, outre les investissements financés en partie par la taxe
+Gemapi en 2024 et 2025, les recettes d’investissement sont principalement constituées des
+subventions perçues par la métropole pour la mise en œuvre de ses actions au titre de la
+compétence. Sur la période 2019-2025, la métropole a ainsi perçu 1,67 M€ de subventions,
+provenant en majorité de l’Agence de l’Eau Rhône-Méditerranée Corse, pour financer
+principalement des travaux de renaturation des cours d’eau.
+         En ce qui concerne le volet prévention des inondations, les principaux financements
+proviennent du plan Rhône-Saône et de l’État, via le Fonds vert, pour les études et travaux
+relatifs aux systèmes d’endiguement. Le montant de ces recettes paraît faible à ce jour mais les
+principaux travaux sont à venir et seront financés pour partie par le plan Rhône Saône.
+
+
+6.5 La programmation pluriannuelle des investissements
+
+       Dans la programmation pluriannuelle des investissements (PPI) 2015-2020 de la
+Métropole de Lyon, votée le 6 juillet 2015, sur un total de 3,5 Md€, 421,5 M€ concernaient le
+cycle de l’eau (eau potable, assainissement, eaux pluviales et protection des milieux aquatiques
+et de la ressource en eau). Parmi eux, les actions Gemapi représentaient 7,2 M€
+d’investissements, soit 0,02 % du total de la PPI.
+
+
+
+
+                                                       51
+                                 LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+               Tableau n° 7 : Les actions Gemapi dans la PPI 2015-2020, en milliers d’€
+                                      Libellé projet                                  PPI 2015-2020
+Total projets gestion des milieux aquatiques (« gema »)                                      3 936
+FONTAINES SAINT MARTIN PAE VALLON DES VOSGES                                                 2 100
+CUR-RUISSEAU DU THOU                                                                         1 006
+SGL- CONTRAT DE RIVIERE LA MOUCHE                                                             220
+METRO EPL BRECHE ET DELTA AMENAGEMENT ET CHAMP CAPTANT                                        610
+Total projets prévention des inondations (« pi »)                                            3 321
+RAVIN AMÉNAGEMENTS HYDRAULIQUES                                                              3 321
+Total Gemapi                                                                                 7 257
+Source : Métropole de Lyon.
+
+       La PPI 2021-2026, votée par le conseil de la métropole le 25 janvier 2021, s’élevait à
+3,6 Md€ au total et prévoyait une enveloppe de 270 M€ pour le cycle de l’eau, dont 22,2 M€
+pour les opérations Gemapi, soit 0,06 % du total.
+
+               Tableau n° 8 : Les actions Gemapi dans la PPI 2021-2026, en milliers d’€
+                                       Libellé projet                                     PPI 2021-2026
+Total projets prévision des inondations (PI)                                                 14 607
+RAVIN AMENAGEMENTS HYDRAULIQUES                                                               875
+METRO DIGUES ETUDES DES DANGERS                                                              10 005
+PATRIMOINE OUVRAGES PREVENTION INONDATIONS ET PLAN DE GESTION
+                                                                                              231
+RUISSEAUX 2021
+PATRIMOINE OUVRAGES PREVENTION INONDATIONS ET PLAN DE GESTION
+                                                                                              745
+RUISSEAUX 2022
+PATRIMOINE OUVRAGES PREVENTION INONDATIONS ET PLAN DE GESTION
+                                                                                              955
+RUISSEAUX 2024
+PATRIMOINE OUVRAGES PREVENTION INONDATIONS ET PLAN DE GESTION
+                                                                                              577
+RUISSEAUX 2025
+PATRIMOINE OUVRAGES PREVENTION INONDATIONS ET PLAN DE GESTION
+                                                                                              700
+RUISSEAUX 2026
+
+RATTRAPAGE PLAN DE GESTION ET PETITS TRAVAUX DE RESTAURATION                                  519
+
+Total projets gestion des milieux aquatiques (GEMA)                                           7 594
+SGL RUISSEAU DE LA MOUCHE - PHASE 2                                                            813
+
+RUISSEAUX CANALISES SOUS DOMAINE PUBLIC (ECHETS, ROCHECARDON…) :                              2 350
+REHABILITATION ET GROSSES REPARATIONS DES GALERIES
+VOLET 2 - RHONE AMONT - AXE 4 - AMENAGEMENT DE LA RIZE                                        750
+REDUCTION DE LA VULNERABILITE AU RISQUE INONDATION                                             50
+ETUDES PREALABLES TRAVAUX Gemapi POST 2026                                                    623
+RESTAURATION DU RUISSEAU DES PLANCHES ET SES AFFLUENTS                                       3 008
+Total Gemapi                                                                                 22 201
+Source : Métropole de Lyon.
+
+
+
+
+                                                        52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Le vote de la PPI 2015-2020 de la métropole a été effectué avant l’exercice de la
+compétence par la métropole (1er janvier 2018) et le vote de la PPI 2021-2026 a eu lieu avant
+le vote de la stratégie cadre Gemapi et de son plan d’actions 2023-2027. Ce décalage, qui
+s’explique par le faible poids des dépenses concernées dans le budget de la métropole, n’a pas
+permis de traduire pleinement la stratégie cadre dans la PPI métropolitaine.
+      Le vote de la stratégie cadre de la Gemapi et du plan d’actions 2023-2027, en septembre
+2023 (cf.3.3), a permis à la métropole d’engager 25,6 M€ de dépenses d’investissement
+supplémentaires entre 2023 et 2027.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La taxe Gemapi a été mise en place en 2024, une fois la stratégie 2023-2027 votée et au
+moment où d’importants travaux commençaient. Son produit, qui s’élevait à 6 M€ en 2024, a
+été porté à 10 M€ en 2025 et 2026. Il représente 6,8 € par habitant en 2025, loin du plafond
+légal de 40 € par habitant.
+        Depuis 2024, une comptabilité analytique au sein du budget principal permet de suivre
+les dépenses et recettes Gemapi. Après avoir oscillé entre 2 et 3 M€ par an entre 2019 et 2023,
+les dépenses concernées ont atteint 4,4 M€ en 2024 et 6,1 M€ en 2025. L’écart conséquent entre
+la taxe affectée et les dépenses financées devrait se réduire de 2026 à 2028 avec les travaux
+sur les systèmes d’endiguement.
+        Les dépenses de fonctionnement, passées de 1,3 M€ en 2019 à 2,7 M€ en 2025, se
+composent pour l’essentiel de la participation statutaire de la métropole aux syndicats et à
+l’établissement public de bassin (1,5 M€) et de dépenses de personnel (0,9 M€). Le budget
+primitif 2026 prévoit une augmentation de 840 000 € des dépenses de fonctionnement en raison
+de la forte hausse prévue (+708 000 €) de la participation au syndicat mixte du Gier Rhodanien
+pour financer d’importantes études sur le secteur de Givors.
+        Les dépenses d’investissement s’élèvent à 10,4 M€ sur la période 2019-2025. Les
+principales opérations concernent les études et le début des travaux du système d’endiguement
+(3,7 M€), la restauration du ruisseau du Thou (0,9 M€) et les travaux d’aménagement
+hydraulique du ruisseau du Ravin (0,8 M€). Les recettes d’investissement s’élèvent à 1,7 M€
+sur la période.
+
+
+
+
+                                              53
+                                        LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+                                                     ANNEXES
+
+Annexe n° 1. État d’avancement des PAPI dans le bassin Rhône-Méditerranée au
+            1er juillet 2025 ............................................................................................ 55
+Annexe n° 2. Le plan d’actions 2023-2027 de la stratégie cadre pour la Gemapi
+            de la Métropole........................................................................................... 56
+
+
+
+
+                                                                54
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                       Annexe n° 1.État d’avancement des PAPI
+                    dans le bassin Rhône-Méditerranée au 1er juillet 2025
+
+Tableau n° 9 : L’état d’avancement des PAPI dans le bassin Rhône-Méditerranée au 1er janvier 2026
+
+
+
+
+Source : document direction régionale de l’environnement, de l’aménagement et du logement sur site
+rhone-mediterranee.eaufrance.fr
+
+
+
+
+                                               55
+                               LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+             Annexe n° 2. Le plan d’actions 2023-2027 de la stratégie cadre
+                              pour la Gemapi de la métropole
+
+ Tableau n° 10 : Le plan d’actions 2023-2027 de la stratégie cadre pour la Gemapi de la métropole
+                                                                       Dépenses
+                                                                                 Dépenses
+ Axes et                                                                  de
+                                                                                 d’investiss  Total
+actions du                                                            fonctionne
+              Descriptif de l’action              Objectif                         ement     dépenses
+   plan                                                                  ment
+                                                                                  prévues    prévues
+d’actions                                                              prévues
+                                                                                   (en €)
+                                                                        (en €)
+Axe stratégique n° 1 : Mettre en place une gestion patrimoniale pérenne des milieux aquatiques et
+des ouvrages « Gemapiens »
+                                          Lutter contre les espèces
+                                          exotiques envahissantes,
+                                         limiter les inondations et
+               Mettre en place une         améliorer les conditions
+             stratégie et des plans de  générales des écoulements,
+Action 1.1 gestion pluriannuels sur les améliorer la qualité de l’eau 900 000 4 600 000 5 500 000
+                différents milieux       et limiter les phénomènes
+              aquatiques et humides         de pollution dus aux
+                                        ruissellements, protéger les
+                                          milieux aquatiques et les
+                                                écosystèmes
+
+              Finaliser l’inventaire,
+            caractériser vis-à-vis de
+             l’intérêt métropolitain,     Améliorer la connaissance
+Action 1.2                                                                    - 500 000        500 000
+           diagnostiquer les ouvrages           patrimoniale
+           « Gemapiens » et élaborer
+            une stratégie de gestion
+
+
+                                      Délimiter et créer un zonage
+                                      intégratif des espaces de bon
+           Se doter d’outils fonciers
+                                       fonctionnement des milieux
+            et règlementaires pour
+Action 1.3                                aquatiques, intégrer les  150 000       50 000       200 000
+           développer des espaces à
+                                         enjeux du cycle de l’eau
+            enjeux "cycle de l’eau"
+                                      dans la politique foncière de
+                                               la métropole
+
+ Axe stratégique n° 2 : Gérer les risques liés à l’eau dans une approche transversale et coordonnée,
+                      intégrant risques inondation et autres risques liés à l’eau
+             Parfaire la connaissance
+                  des risques par
+                                           Recenser les ouvrages
+             débordement de cours
+                                             de protection non
+              d’eau, ruissellement
+Action 2.1                                 répertoriés, identifier            -            -             -
+               agricole et urbain,
+                                            les secteurs soumis
+              remontées de nappe,
+                                              aux inondations
+           rejets pluviaux (…) et leurs
+             interactions respectives
+
+
+
+
+                                                   56
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                                      Dépenses
+                                                                                Dépenses
+ Axes et                                                                 de
+                                                                                d’investiss  Total
+actions du                                                           fonctionne
+               Descriptif de l’action            Objectif                         ement     dépenses
+   plan                                                                 ment
+                                                                                 prévues    prévues
+d’actions                                                             prévues
+                                                                                  (en €)
+                                                                       (en €)
+                                           Protéger les populations
+                                                locales : systèmes
+                                               d’endiguement de
+                                             Villeurbanne/St-Jean/
+              Engager et poursuivre
+                                                  Vaulx-en-Velin
+              les aménagements de
+                                                  (Villeurbanne,
+           protection des personnes
+                                           Vaulx-en-Velin, Décines-
+            et des biens dans le cadre
+                                                    Charpieu);
+Action 2.2      de l’intérêt général,                                            - 11,2 M€    11,2 M€
+                                         aménagement hydraulique
+           dont la pertinence aura été
+                                                     du Ravin
+            mise en évidence par une
+                                         (Rillieux-la-Pape, Fontaines-
+              analyse du type coûts-
+                                                    sur-Saône,
+                      bénéfices
+                                          Sathonay-Camp, Sathonay-
+                                                     Village) ;
+                                         Ruisseau de la Fée des Eaux
+                                                   (Vernaison)
+           Améliorer la connaissance
+             des enjeux exposés aux
+                risques inondation
+                                              Réaliser des actions
+               et conduire les études
+                                               de réduction de la
+               coûts-bénéfices pour
+Action 2.3                                     vulnérabilité suite               - 850 000   850 000
+           prioriser les futures actions
+                                              à des analyses coûts-
+            de la « deuxième vague »
+                                                     bénéfices
+               pour préparer le plan
+             d’actions Gemapi 2028-
+                        2032
+             Actualiser et harmoniser
+              les différents zonages
+                                              Mettre en cohérence
+                dans les documents                                       Action
+                                              les zonages pour une
+Action 2.4         d’urbanisme                                         réalisée en                      -
+                                          meilleure prise en compte
+           et accompagner les pétition                                    régie
+                                               des enjeux de l’eau
+              naires dans la mise en
+                     application
+                     Poursuivre
+                l’accompagnement
+                                                                         Action
+             des projets urbains pour       Accompagner et former
+Action 2.5                                                             réalisée en                      -
+              une meilleure prise en         les porteurs de projets
+                                                                          régie
+            compte des risques liés à
+                        l’eau
+
+
+
+                                          Réduire la vulnérabilité
+             Accompagner des travaux
+Action 2.6                                   face aux risques        150 000     600 000     750 000
+             de protection individuelle
+                                               d’inondation
+              des bâtiments existants
+
+
+
+
+                                                   57
+                               LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+                                                                       Dépenses
+                                                                                 Dépenses
+ Axes et                                                                  de
+                                                                                 d’investiss  Total
+actions du                                                            fonctionne
+              Descriptif de l’action             Objectif                          ement     dépenses
+   plan                                                                  ment
+                                                                                  prévues    prévues
+d’actions                                                              prévues
+                                                                                   (en €)
+                                                                        (en €)
+Axe stratégique n° 3 : Restaurer, autant que possible aux vues de leur inscription urbaine, la qualité
+                         physique des cours d’eau et de leurs milieux annexes
+               Réaliser des actions
+                                          Restaurer la continuité
+                  emblématiques
+                                         écologique / trame bleue,
+Action 3.1 de restauration physique                                          - 6 500 000 6 500 000
+                                       restaurer le linéaire morpho-
+             des cours d’eau et zones
+                                                écologique
+                    humides
+              Préparer et lancer les
+             études opérationnelles
+                                         Préparer le plan d’actions
+Action 3.2 de restauration « deuxième                                          - 800 000       800 000
+                                            Gemapi 2028-2032
+             vague » pour préparer
+           le prochain plan d’actions
+                                       Réactualiser et mettre en
+                                          œuvre le programme
+             Finaliser et mettre en    de restauration du Rhône
+Action 3.3 œuvre le plan de gestion      de Miribel, en veillant        - 500 000      500 000
+            sédimentaire du Rhône           à la préservation
+                                         de la ressource en eau
+                                        potable de la métropole
+          Axe transversal : Se doter d’une gouvernance en cohérence avec les ambitions
+
+               Mettre en place une
+              instance politique au
+           niveau métropolitain pour
+                                       Intégrer les enjeux de l’eau  Action
+           acter les décisions propres
+Action 4.1                              en transversalité dans les réalisée en             -             -
+           à la compétence dans une
+                                       autres politiques publiques    régie
+            logique cycle de l’eau et
+             avec une vision globale
+                 sur le territoire
+
+             Renforcer les liens et
+                 formaliser les
+            modalités de partenariat
+                 avec les autres     Avoir une solidarité amont-
+Action 4.2 acteurs « Gemapiens » et   aval (cotisations dans les 8 000 000                 - 8 000 000
+               gestionnaires de              syndicats)
+             milieux aquatiques au
+               niveau technique
+                  et politique
+
+               Mettre en place des
+                                                                        Action
+            instances d’information à     Ancrer les projets aux
+Action 4.3                                                            réalisée en          -             -
+           l’échelle de chaque projet,         territoires
+                                                                         régie
+              adaptée à leur ampleur
+
+
+
+
+                                                  58
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                                      Dépenses
+                                                                                Dépenses
+ Axes et                                                                 de
+                                                                                d’investiss  Total
+actions du                                                           fonctionne
+               Descriptif de l’action            Objectif                         ement     dépenses
+   plan                                                                 ment
+                                                                                 prévues    prévues
+d’actions                                                             prévues
+                                                                                  (en €)
+                                                                       (en €)
+
+                  Déployer une
+           communication adaptée sur Acculturer les populations
+Action 4.4                                                      10 000                  - 10 000
+             les enjeux des milieux    aux enjeux de l’eau
+             aquatiques, multicible
+
+                                          Capitaliser et analyser
+           Se doter d’indicateurs pour
+                                         les données pour rendre
+Action 4.5     évaluer la politique                                  650 000            - 650 000
+                                         compte de l’efficacité du
+             métropolitaine Gemapi
+                                               plan d’action
+Total dépenses prévues                                               9,86 M€   25,6M€     35,46 M€
+Source : Métropole de Lyon.
+
+
+
+
+                                                  59
+              LA MÉTROPOLE DE LYON- LA PRÉVENTION DES INONDATIONS
+
+
+
+
+     Chambre régionale des comptes Auvergne-Rhône-Alpes
+124-126 boulevard Vivier Merle - CS 23624 69503 LYON Cedex 03
+
+
+              auvergnerhonealpes@crtc.ccomptes.fr
+
+             www.ccomptes.fr/fr/crc-auvergne-rhone-alpes
+
+
+
+
+      Chambre régionale des comptes Auvergne-Rhône-Alpes
+                124-126 boulevard Vivier Merle
+                           CS 23624
+                    69503 LYON Cedex 03
+
+               auvergnerhonealpes@crtc.ccomptes.fr
+
+        https://www.ccomptes.fr/fr/crc-auvergne-rhone-alpes
+
+
+
+                              60
+
