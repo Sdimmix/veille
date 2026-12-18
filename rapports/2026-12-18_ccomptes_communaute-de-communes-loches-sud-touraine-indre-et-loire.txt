@@ -1,0 +1,1704 @@
+TITRE: Communauté de communes Loches Sud Touraine (Indre-et-Loire)
+PAGE: https://www.ccomptes.fr/fr/publications/communaute-de-communes-loches-sud-touraine-indre-et-loire-0
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/CC_LOCHES_SUD_TOURAINE_EQ_PROG_LIFE_ROD2_2026.pdf
+
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        COMMUNAUTÉ DE COMMUNES
+            LOCHES SUD TOURAINE
+ ENQUÊTE RELATIVE À « LA MOBILISATION ET
+AUX ACTIONS DU PROGRAMME EUROPÉEN LIFE
+                            EN FRANCE »
+
+                                       (Département d’Indre-et-Loire)
+
+                                                                              Exercices 2021 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                     a été délibéré par la chambre le 2 octobre 2026.
+
+
+
+
+            15, rue d'Escures ◼ 45000 ORLÉANS ◼ T +33 2 38 78 96 00 ◼ centrevaldeloire@crtc.ccomptes.fr
+                                                 www.ccomptes.fr
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                                      TABLE DES MATIÈRES
+
+INTRODUCTION ........................................................................................................... 7
+     1 UN PROJET LIFE INTEGRÉ DANS LA STRATÉGIE
+       ENVIRONNEMENTALE DU TERRITOIRE ........................................................ 9
+       1.1 Le projet « LIFE LETsGO4Climate » porté par la région Centre-Val de
+           Loire en partenariat avec seize territoires et les acteurs du secteur de
+           l’énergie .............................................................................................................. 9
+       1.2 L’intégration précoce du projet LIFE dans la stratégie environnementale
+           territoriale ......................................................................................................... 13
+           1.2.1 Une expérimentation pré-LIFE réussie mais sans plus-value
+                  ultérieure.................................................................................................. 13
+           1.2.2 Un projet LIFE intégré dans le volet démarche citoyenne du
+                  PCAET .................................................................................................... 13
+       1.3 Une gouvernance resserrée et évolutive ........................................................... 15
+           1.3.1 Une organisation administrative et technique revue à la suite de
+                 l’expérimentation pré-LIFE..................................................................... 15
+           1.3.2 Une gouvernance régionale efficace avec des partenaires impliqués ..... 17
+     2 DES RÈGLES DE FINANCEMENT EUROPÉEN CONTRAIGNANTES
+       POUR UNE CONTRIBUTION MODESTE ......................................................... 18
+       2.1 Des règles de financement maîtrisées, mais un formalisme jugé excessif
+           pour la valorisation du temps passé .................................................................. 18
+       2.2 Des dépenses représentant moins de la moitié de l’enveloppe allouée ............ 19
+     3 UNE MISE EN ŒUVRE OPÉRATIONNELLE ÉCOURTÉE ............................. 21
+       3.1 Un calendrier de mise en œuvre respecté mais écourté.................................... 21
+       3.2 Des actions du projet à l’audience limitée........................................................ 21
+           3.2.1 Des actions de formation et de sensibilisation appréciées ...................... 21
+           3.2.2 Un spectacle suivi mais sans effet d’engagement ................................... 22
+           3.2.3 Un taux de participation limité pour les ateliers ..................................... 22
+           3.2.4 L’échec du recrutement des facilitateurs chargés d’animer les
+                 « conversations carbone » ....................................................................... 24
+     4 UN SUIVI INSUFFISANT DES COLLECTIFS CITOYENS ET DE LA
+       PRODUCTION D’ÉNERGIE RENOUVELABLE ............................................... 26
+       4.1 Des collectifs citoyens inactifs mais de nouvelles formes de participation
+           à l’étude ............................................................................................................ 26
+           4.1.1 Des collectifs citoyens « sobriété » qui disparaissent ou se
+                  transforment ............................................................................................ 26
+           4.1.2 Un collectif citoyen « énergie renouvelable » rendu inactif suite à
+                  une réglementation restrictive concernant le photovoltaïque au sol ....... 26
+           4.1.3 Un suivi d’anciens collectifs actifs mais une absence de projets
+                  éoliens effectifs ....................................................................................... 27
+
+
+
+
+                                                                     3
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             4.1.4 De nouvelles formes de mobilisation citoyenne recherchées par les
+                   élus .......................................................................................................... 28
+        4.2 Un suivi imparfait de l’ensemble des acteurs présents sur le territoire ............ 29
+        4.3 Un suivi insuffisant de la production d’énergie renouvelable et des
+            projets en cours ................................................................................................. 30
+ANNEXES ...................................................................................................................... 34
+        Annexe n° 1. Procédure .......................................................................................... 35
+        Annexe n° 2. Projets présents sur le territoire intercommunal en 2022 ................. 36
+        Annexe n° 3. Liste des abréviations ....................................................................... 37
+
+
+
+
+                                                                     4
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                                      SYNTHÈSE
+
+
+ L’essentiel
+ La chambre régionale des comptes Centre-Val de Loire a contrôlé la communauté de
+ communes Loches Sud Touraine dans le cadre d’une enquête inter-juridictions relative à la
+ mobilisation et aux actions du programme européen LIFE (l’instrument financier pour
+ l’environnement) en France.
+ Cette intercommunalité a participé dès 2019, en tant que territoire pilote, au projet régional
+ « LIFE_LET’sGO4Climate », qui vise à accroître la production locale d’énergie
+ renouvelable et à promouvoir la sobriété par la mise en place de collectifs citoyens.
+ L’engagement des élus et des citoyens s’est révélé inégal et n’a pas eu l’effet d’entraînement
+ attendu sur la création de « collectifs citoyens », qui n’ont pas prospéré.
+
+
+
+               Une coordination de la mise en œuvre du projet européen
+               « LIFE_LETsGO4Climate » sur seize territoires par la région
+               Centre-Val de Loire
+
+        Doté de 5,43 milliards d’euros pour la période 2021-2027, le programme LIFE est
+l’unique instrument financier de l’Union européenne spécifiquement dédié à l’environnement
+et au climat.
+         Entre 2021 et 2025, à la suite de l’appel à projet européen LIFE 2019, la région Centre-
+Val de Loire a coordonné la mise en œuvre du projet « LIFE_LETsGO4Climate » sur seize
+territoires, projet doté de 4,5 millions d’euros, dont 2,5 millions d’euros de fonds européens.
+        Ce dernier visait à augmenter la production locale d’énergie renouvelable et à diminuer
+la consommation énergétique collective et individuelle. Il se décomposait en plusieurs phases,
+allant de la formation et la sensibilisation des territoires à l’accompagnement des « collectifs
+citoyens » porteurs de projets de production d’énergie renouvelable ou de sobriété énergétique.
+
+
+               Une pré-expérimentation du projet européen LIFE intégrée dans la
+               stratégie environnementale du territoire
+
+        La communauté de communes Loches Sud Touraine fait partie des six territoires pilotes
+du premier lot. Elle avait déjà pris part à une expérimentation qui lui a permis de contribuer à
+l’élaboration d’outils d’appropriation citoyenne et d’intégrer les objectifs quantitatifs et
+qualitatifs du projet LIFE dans ses documents stratégiques territoriaux, dont son plan climat air
+énergie territorial (PCAET).
+
+
+
+
+                                               5
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Des règles de financement jugées exigeantes par la collectivité pour
+               un cofinancement européen limité
+
+       Le suivi administratif et financier du projet s’est avéré complexe, en particulier pour
+l’imputation du temps passé, malgré l’appui méthodologique de la région et sa maîtrise des
+règles de gestion des fonds européens. Les dépenses ont représenté moins de la moitié de
+l’enveloppe allouée, soit 26 806 € dont 55 % de subvention européenne.
+
+
+               Une mise en œuvre opérationnelle qui n’a pas mobilisé durablement
+               les élus et les citoyens
+
+       L’expérience acquise avant le lancement du projet n’a pas eu l’effet levier escompté.
+Les résultats de la mise en œuvre du projet « LIFE_LETsGO4Climate » sont globalement
+décevants, loin des attentes en matière de mobilisation des participants, notamment pour les
+animations « conversations carbone ». Trois « collectifs citoyens » ont été créés, mais ils n’ont
+pas prospéré.
+       Le suivi de ces collectifs et des objectifs quantitatifs de production d’énergie
+renouvelable sur le territoire a été complexe, malgré la création d’un service commun de
+l’énergie à destination des communes.
+        Néanmoins, de nouvelles formes de mobilisation citoyenne ont pu s’inscrire dans des
+projets publics structurants pour le territoire.
+       La chambre n’a pas émis de recommandation à l’issue de son contrôle.
+
+
+
+
+                                               6
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                                     INTRODUCTION
+
+        Une formation commune à la deuxième chambre de la Cour des comptes et aux
+chambres régionales des comptes Centre-Val de Loire, Grand Est, Nouvelle-Aquitaine et Pays
+de la Loire a été créée par l’arrêté n° 25- 608 du 21 novembre 2025, modifié par l’arrêté
+n° 26- 099 du 24 mars 2026. Elle a pour mission de réaliser une enquête sur la mobilisation et
+les actions du programme européen LIFE (l’instrument financier pour l’environnement) en
+France, dans le cadre de la préparation du rapport public annuel de 2027.
+       Le contrôle des comptes et de la gestion de la communauté de communes Loches Sud
+Touraine à compter de l’exercice 2021 a été inscrit au programme 2026 de la chambre régionale
+des comptes Centre-Val de Loire, par l’arrêté n° 2025-10 du 21 novembre 2025 et sur le
+fondement des articles L. 211-3 et L. 211-4 du code des juridictions financières (CJF).
+        L’ensemble des étapes de la procédure est récapitulé en annexe n° 1.
+
+
+                 Présentation du territoire intercommunal
+
+       La communauté de communes Loches Sud Touraine1, qui est l’intercommunalité la plus
+vaste d’Indre-et-Loire, regroupe 67 communes et compte 50 822 habitants, une population en
+baisse. Seules deux communes membres, dont Loches (ville centre de 6 234 habitants),
+comptent plus de 3 000 habitants.
+         Situé à la frontière des départements de la Vienne, de l’Indre et du Loir-et-Cher, le
+territoire de la communauté de communes Loches Sud Touraine se distingue par son patrimoine
+historique et touristique ainsi que par une situation socio-économique fragile. Le taux de
+pauvreté (13 %) est proche de celui de la région (13,5 %). La médiane du revenu disponible
+s’établit à 21 870 €, soit un montant inférieur au niveau régional (22 780 €). Par ailleurs, seuls
+44 % des ménages fiscaux sont imposés.
+         L'intercommunalité compte 1 835 entreprises2 employant 13 597 salariés. Le secteur
+tertiaire concentre 67 % des emplois locaux et le secteur industriel 15,1 %3.
+
+
+
+
+   1
+     Entre 2011 et 2022 la population a baissé (-3,42 %) et 37 % de la population a plus de 60 ans contre 29,9 %
+   de la population régionale. En 2022, 72,8 % des ménages sont propriétaires de leur logement contre 64,1 % de
+   la population à l’échelle régionale.
+   2
+     Etablissements employeurs à fin 2024, INSEE. La localisation des principales zones d’activités n’est pas
+   disponible sur le site internet de l’EPCI.
+   3
+     Observatoire des territoires.
+
+
+
+
+                                                      7
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                              Carte n° 1 : Carte du territoire intercommunal
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du service public des cartes et données du territoire-
+cartes.gouv.fr
+
+
+        Le schéma de cohérence territoriale (SCoT)4 met en évidence des carences majeures en
+matière de sobriété sur le périmètre intercommunal. Les émissions de gaz à effet de serre
+dépassent les moyennes régionales et nationales. Le territoire affiche une forte dépendance
+énergétique et une consommation élevée d’énergie. Trois faiblesses structurelles sont
+identifiées : le niveau élevé de la facture énergétique, l’ampleur de la précarité énergétique dans
+le parc de logements et la dépendance à l’égard de la voiture individuelle.
+
+
+
+
+   4
+     La communauté de communes Loches Sud Touraine ne dispose pas de plan local d’urbanisme intercommunal
+   (PLUi) mais a élaboré un schéma de cohérence territorial (SCoT) en 2021 qui couvre l’ensemble du territoire
+   communautaire.
+
+
+
+
+                                                       8
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+                     Schéma n° 1 : Présentation du territoire naturel en 2021
+
+
+
+
+          Source : CRC Centre-Val de Loire, d’après les données du SCoT Loches Sud Touraine5
+
+
+       Le SCoT vise à valoriser l’environnement naturel en anticipant les changements
+climatiques, notamment par le soutien aux filières économiques stratégiques que sont la
+production d’énergies locales et renouvelables, telles que le bois-énergie (89 %), et la
+méthanisation. Ces objectifs doivent rester compatibles avec ceux de maîtrise des
+consommations d’espaces agricoles et naturels, qui couvrent près de la totalité du territoire.
+
+
+
+
+1 UN PROJET LIFE INTEGRÉ DANS LA STRATÉGIE
+  ENVIRONNEMENTALE DU TERRITOIRE
+
+
+1.1 Le projet « LIFE LETsGO4Climate » porté par la région Centre-Val de
+    Loire en partenariat avec seize territoires et les acteurs du secteur de
+    l’énergie
+
+        Le programme LIFE constitue le seul instrument financier de l’Union européenne
+spécifiquement dédié à l’environnement et au climat. Depuis son engagement en 1992, il a
+contribué au développement des politiques environnementales européennes, notamment dans
+les domaines de la biodiversité, de l’adaptation au changement climatique, de l’énergie propre
+
+
+
+  5
+    Ces pourcentages sont à actualiser puisqu’en 2024 le photovoltaïque représente 19 % de l’énergie
+  renouvelable produite et la bioénergie thermique 65 %.
+
+
+
+
+                                                  9
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+et de l’économie circulaire. En France, ce programme est piloté au niveau national par le
+ministère chargé de la transition écologique6.
+       Dans le cadre du programme européen LIFE, le projet LIFE « Let’sGO4Climate » visait
+principalement à promouvoir une action régionale et locale menée par les territoires et les
+citoyens « pour accélérer la production d’énergie renouvelable et les changements
+comportementaux liés à la consommation d’énergie ». En effet, les initiatives européennes et
+nationales s’étant révélées insuffisantes pour réduire les émissions de gaz à effet de serre (GES)
+du secteur énergétique en Europe. En outre, les initiatives locales ont fait face à des obstacles
+techniques, organisationnels, juridiques et financiers.
+        Contrairement à la plupart des actions LIFE, ce projet relevait de l’action climatique
+(GIC) et non de la protection environnementale à proprement parler, soit 0,95 milliard d’euros
+pour cet axe sur un total de 5,4 milliards d’euros pour les années 2021-2027. Ses objectifs
+étaient en cohérence avec ceux du schéma régional d'aménagement, de développement durable
+et d'égalité des territoires (le SRADDET) de la région Centre-Val de Loire7 arrêté en 2018,
+notamment l’implication citoyenne dans les politiques publiques (objectif n° 1) et une
+modification en profondeur de nos modes de production et de consommation d'énergies
+(objectif n° 16).
+         En 2019, la région Centre-Val de Loire et l’agence de la transition écologique
+(ADEME)8 ont conduit une expérimentation intitulée « Réunissons ensemble la TE » sur deux
+territoires volontaires, dont la communauté de communes Loches Sud Touraine, afin d’élaborer
+une méthodologie « clé en main » de démarche citoyenne. Parallèlement, les directives
+européennes promouvant le déploiement de « communautés d’énergies renouvelables » et de
+« communauté énergétiques citoyennes » ont été transposées dans le droit français.
+
+
+
+
+   6
+     Les résultats obtenus sont contrastés : si la France occupe la troisième place en montants et en nombre de
+   projets financés depuis 2014, elle demeure en retrait par rapport aux États membres les plus performants,
+   notamment l’Italie et l’Espagne.
+   7
+     L’article L. 1111-9 du code général des collectivités territoriales (CGCT) confie un rôle de chef de file à la
+   région dans le domaine de l’aménagement du territoire, du climat, de l’énergie et de la protection de la
+   biodiversité.
+   8
+     Agence de la transition écologique (ou agence de l’environnement et de la maîtrise de l’énergie), experte sur
+   la thématique de l’énergie et du climat.
+
+
+
+
+                                                       10
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+                   Schéma n° 2 : Démarche partenariale « LIFE LETsGO4Climate »
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de la communication « LIFE Let’sGo4Climate »
+
+
+       En 2020, s’appuyant sur le succès de cette expérimentation, la région Centre-Val de
+Loire a répondu à l’appel à projets européen « LIFE20 Climate Governance and Information
+(GIC)/FR/OO1820 LIFE_LETsGO4CLIMATE » relevant du sous-programme « actions pour
+le climat » du programme LIFE 2014-2020. Elle entendait développer, dans un premier temps,
+une méthodologie « d’appropriation citoyenne de la transition énergétique » en tant que
+coordinatrice de douze structures partenaires, dont la communauté de communes de Loches
+Sud Touraine9 parmi les six territoires pilotes (lot 1)10.
+
+
+
+
+   9
+    Signé par le président de la communauté de communes Loches sud Touraine le 1er octobre 2020.
+   10
+     ADEME, Rescoop.eu, Energie partagée association, ENEDIS, GRDF, communauté d’agglomération de
+   Blois Agglopolys, communauté d’agglomération Bourges Plus, communauté de communes Loches Sud
+   Touraine, pôle d’équilibre territorial et rural (PETR) Pays Loire Beauce, pôle d’équilibre territorial et rural
+   (PETR) Gâtinais Montargois, Métropole de Tours.
+
+
+
+
+                                                       11
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Carte n° 2 : Localisation des territoires participant au projet « LIFE LETsGO4Climate »
+
+
+
+
+*CC : communauté de communes/CA : communauté d’agglomération/PETR : pôle d’équilibre territorial et rural
+** Les lots 2 et 3 ont fait l’objet d’un appel à manifestation d’intérêt (AMI)
+Source : CRC Centre-Val de Loire d’après les données de la région
+
+
+       En 2021, ce projet a été engagé pour une durée de quatre ans avec un budget total de
+4,5 M€, dont 2,5 M€ de fonds européens. L’accord de partenariat prévoyait que la région, en
+qualité de bénéficiaire coordinateur, supportait seule la responsabilité administrative et
+financière du projet devant la Commission européenne. Le bureau de la communauté de
+communes Loches Sud Touraine a approuvé à l’unanimité ce projet en tant que bénéficiaire
+associé du premier lot, ce qui lui permettait d’obtenir un financement majoré.
+        En 2023, à la suite d’un appel à manifestation d’intérêt, six nouveaux territoires ont
+participé au projet (lot 2) 11. Quatre autres territoires les ont rejoints en 2024 (lot 3) 12.
+         En 2025, le projet « LIFE_LET’sGO4Climate », dénommé « LIFE » dans la suite du
+rapport, a fait l’objet d’une évaluation globale des seize territoires engagés en trois vagues sur
+le territoire de la région Centre-Val de Loire.
+
+
+   11
+      Communauté de communes Champagne Boischauts, communauté d’agglomération Châteauroux métropole,
+   syndicat mixte du Pays Vendômois, pôle d’équilibre territorial et rural (PETR) Beauce Gâtinais en Pithiverais,
+   communauté de communes Touraine-Est Vallées, communauté de communes Écueillé - Valençay.
+   12
+      Communauté de communes Touraine Vallée de l’Indre, communauté de communes Éguzon Argenton Vallée
+   de la Creuse, communauté de communes Touraine Ouest Val de Loire, communauté de communes Val-de-
+   Cher-Controis.
+
+
+
+
+                                                        12
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+1.2 L’intégration précoce du projet LIFE dans la stratégie
+    environnementale territoriale
+
+
+1.2.1 Une expérimentation pré-LIFE réussie mais sans plus-value ultérieure
+
+         La communauté de communes Loches Sud Touraine a participé en 2019, aux côtés du
+pôle d’équilibre territorial et rural (PETR) Gâtinais-Montargois, à une expérimentation
+préliminaire visant à l’appropriation citoyenne de la transition énergétique. Le choix du sud de
+l’Indre-et Loire par la région s’explique notamment par deux facteurs : il s’agit d’un espace
+rural étendu, couvrant environ 30 % de la superficie du département, et caractérisé par une
+faible densité ; en outre, ce territoire était en cours d’élaboration de son plan climat-air-énergie
+territorial (PCAET)13.
+        Un panel d’une soixantaine de citoyens a été constitué sur la base du volontariat. Quatre
+ateliers14ont été organisés entre septembre et novembre 2019. Ils ont permis aux participants de
+s’approprier la notion de transition énergétique, d’identifier collectivement les moteurs et les
+freins à l’échelle locale et constituer des groupes de travail thématiques (production d’énergie,
+mobilités, circuits courts, réhabilitation thermique et communication).
+        Cette expérimentation avait entraîné, après les ateliers, la constitution d’un groupe
+dynamique de production d’énergies renouvelables, dénommé « les transitionneurs ». En
+revanche, le premier atelier a suscité de vives critiques et l’incompréhension d’une majorité de
+participants qui ne comprenaient pas l’intérêt de cette démarche après l’élaboration du PCAET,
+ne voyant pas ce qui les distinguait.
+        La communauté de communes considère qu’elle s’est mobilisée utilement en amont du
+projet, à titre de territoire d’expérimentation. Toutefois, elle n’a pas relevé de plus-value
+spécifique lors de la mise en œuvre du projet LIFE. Cette expérimentation a au contraire
+alimenté une certaine confusion et un sentiment de redondance entre le projet LIFE et les
+actions prévues par le PCAET.
+
+
+1.2.2 Un projet LIFE intégré dans le volet démarche citoyenne du PCAET
+
+         Le projet « LIFE_LET’sGO4Climate » s’est inscrit dans le plan climat-air-énergie
+territorial (PCAET) de la communauté de communes, au titre du volet « démarche citoyenne ».
+Il vise à sensibiliser et à associer les habitants à la transition énergétique.
+        La présentation du projet en bureau communautaire, le 27 janvier 2022, a mis en
+parallèle les objectifs du projet « LIFE_LET’sGO4Climate » et ceux du PCAET. Ces derniers
+sont à la fois quantitatifs (accroître la production d’énergie renouvelable et réduire la
+
+
+   13
+      La collectivité a précisé que la mobilisation des acteurs pendant les deux années de co-construction du
+   PCAET, puis l’apport complémentaire de l’expérimentation à la transition a permis de configurer des outils
+   pour la mobilisation des acteurs, de constituer une base solide de partenaires volontaires et soucieux de
+   s’engager dans des actions concrètes qui ne se résument pas uniquement au pilier de la production d’énergie
+   renouvelable mais bien à l’ensemble des problématiques de transition énergétique.
+   14
+      Un cinquième atelier a été réalisé en visio-conférence.
+
+
+
+
+                                                     13
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+consommation d’énergie fossile à l’horizon 2050) et qualitatifs (associer les citoyens,
+individuellement ou collectivement).
+       Cette présentation a également rappelé les cibles quantitatives du PCAET relatives au
+développement des énergies renouvelables et à la réduction des consommations pour les
+horizons 2030 et 2050, ainsi que deux actions spécifiques :
+            •    action 7 : développer l’utilisation des énergies renouvelables (EnR) dans les
+                 bâtiments, en encourageant les projets solaires citoyens et les coopératives
+                 solaires en autoconsommation, tout en tenant compte des enjeux paysagers ;
+            •    action 23 : produire une électricité locale, en promouvant l’autoconsommation
+                 individuelle ou partagée.
+        En outre, l’action 6 vise à sensibiliser les élèves et l’ensemble du personnel, de la
+maternelle au lycée, aux enjeux climatiques et à la sobriété énergétique, afin de les inciter à
+mettre en œuvre des programmes d’économies d’énergie. Cette mesure devait s’appuyer sur le
+projet LIFE, notamment par un défi « ecol’énergie » prévu par la communauté de communes.
+Toutefois, cette action de sensibilisation n’a pas été réalisée.
+         Le bilan du PCAET concernant la mobilisation citoyenne est jugé décevant, même si
+l’installation d’un nouveau conseil de développement et la mise en œuvre du projet
+« LIFE_LETsGO4Climate » ont accru l’engagement citoyen et territorial dans la transition
+énergétique15.
+        En effet, le bilan constate que « si certaines initiatives citoyennes ou associatives
+apportent des dynamiques intéressantes, elles restent à la marge du PCAET et peinent à
+s’articuler avec les politiques publiques ».
+        La méthodologie du projet LIFE visait à favoriser l’émergence de collectifs citoyens
+afin de répondre à l’objectif final d’accélérer la production d’énergies renouvelables et de
+promouvoir la sobriété énergétique. La mobilisation citoyenne constitue ainsi l’un des moyens
+permettant d’atteindre les cibles quantitatives définies dans des documents stratégiques plus
+larges. Dans ce cadre, l’implication citoyenne représente un enjeu qualitatif face aux objectifs
+quantitatifs ambitieux en matière d’autonomie énergétique16, tels que ceux repris dans le contrat
+pour la réussite de la transition écologique (CRTE) et le contrat d’objectifs territorial énergies
+renouvelables (COT EnR) 17.
+
+
+
+
+   15
+      « Cette mobilisation citoyenne a aussi été particulièrement recherchée en matière de transition énergétique
+   et climatique, dans le cadre du projet « LIFE_LETsGO4Climate », avec une importante séquence de
+   communication et l’organisation d’ateliers citoyens.
+   16
+      Le site de la communauté de communes relaie également les dispositifs de soutien de la dynamique citoyenne
+   notamment le dispositif 1€ citoyen = 1€ région pour les projets EnR (aides aux études et à l’investissement) ou
+   A vos ID, pour les projets sobriété (aides aux études et à l’investissement).
+   17
+      Une convention a été signée en février 2021, avec un effet rétroactif au 1er mars 2020, pour une durée de
+   trois ans (pouvant être prolongée d’une année) avec des objectifs précis à atteindre : dix projets EnR
+   opérationnels dont trois hors bois pour une production de 4 050 MWh/an.
+
+
+
+
+                                                       14
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+1.3 Une gouvernance resserrée et évolutive
+
+
+1.3.1 Une organisation administrative et technique revue à la suite de
+      l’expérimentation pré-LIFE
+
+       En 2020, l’équipe administrative prévue par la communauté de communes pour sa
+candidature en tant qu’associée à la mise en œuvre du projet LIFE était constituée du directeur
+général adjoint coopération territoriale18 ayant la charge de l’énergie et du climat ainsi que du
+chargé de mission transition énergétique.
+        En 202119, afin de prendre en compte les ambitions de la communauté de communes en
+matière d’énergie et de climat, une nouvelle organisation a été engagée. Elle s’est traduite par
+la création d’un pôle énergie-climat 20 rattaché à la direction de l’aménagement, devenue
+direction aménagement-énergie-climat, laquelle inclut la mission LIFE.
+
+
+             Organigramme n° 1 : Pôle Énergie Climat de la direction de l’aménagement
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de la commission énergie-climat du 14 juin 2021
+
+
+
+
+   18
+      En 2021, départ du DGA coopération territoriale et réaménagement de ses services.
+   19
+      Présenté en commission du 14 juin 2021.
+   20
+      En 2026, le pôle énergie-climat emploie trois postes à temps plein.
+
+
+
+
+                                                     15
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         L’équipe opérationnelle était complète avant le lancement du projet LIFE en juillet 2021
+avec :
+    -    une chargée de mission transition énergétique : responsable de la mise en œuvre de
+         l’ensemble des actions du projet et de son évaluation ;
+    -    un directeur et chef du pôle énergie-climat : garant des ressources et du respect des
+         procédures, chargé de la communication et de l’élaboration des rapports financiers.
+        Aucun recrutement supplémentaire n’est prévu21. Les heures effectuées par le
+responsable du pôle énergie-climat et par la chargée de mission transition énergétique seront
+valorisées.
+        La chargée de mission a quitté la collectivité pour rejoindre l’équipe régionale en charge
+du projet. Le chef de pôle, qui suivait le dossier dès son origine, a repris l’ensemble des
+attributions et assuré la poursuite des missions (évaluation, réplicabilité, etc.). Selon la
+communauté de communes, cette mutation n’a eu aucune incidence sur le projet, les actions
+concrètes menées sur le territoire étant limitées. Par ailleurs, une directrice générale adjointe à
+l’aménagement, au climat et à l’énergie a été recrutée en 2023 pour superviser les dossiers.
+       Toutefois, la chargée de mission avait initialement été recrutée pour assurer le suivi et
+l’animation du PCAET. L’évaluation à mi-parcours du plan a ainsi été reportée en 2025, alors
+que celui-ci devait s’achever en 2026. Ce retard a lui-même affecté le suivi du projet
+« LIFE_LET’sGO4Climate », dont les objectifs étaient liés à ceux du PCAET pour le
+développement des énergies renouvelables.
+       Par ailleurs, la communauté de communes Loches Sud Touraine est présidée par le
+même titulaire depuis 201722. Le portage politique du projet par les vice-présidents a toutefois
+évolué lors du renouvellement des exécutifs intercommunaux en 2020 et 202623.
+        Du 15 juillet 2021 au 30 septembre 2025, la vice-présidente chargée de l’énergie et du
+climat24, a assuré le portage et le pilotage stratégique du projet, conformément à sa lettre de
+mission LIFE. Elle a régulièrement informé le bureau et la commission énergie-climat des
+différentes étapes du projet25.
+        Cependant, la mobilisation des élus au sein du dispositif LIFE s’est révélée limitée. Leur
+présence aux ateliers est restée marginale (moins de 10 %) et aucun « facilitateur » n’a pas pu
+être formé, alors que quatorze élus étaient censés participer à cette démarche (cf. infra).
+        En revanche, le conseil de développement, composé de 53 membres bénévoles issus de
+la société civile, a contribué à la mobilisation citoyenne dans le cadre du projet LIFE grâce à
+une importante séquence de communication et à l’organisation d’ateliers citoyens.
+
+
+
+
+   21
+      Bureau communautaire du 1er juillet 2021.
+   22
+      Également maire de Ferrière-Larçon (245 habitants).
+   23
+      Sur la période 2021-2026, le conseil communautaire est composé de 93 élus représentant les 67 communes.
+   Le bureau composé de 18 membres (1 président, 14 vice-présidents et 3 conseillers délégués).
+   24
+      Maire de la Chapelle-Blanche-Saint-Martin.
+   25
+      Exemple de la présentation à la commission Energie-Climat du 21 avril, 14 juin ou 29 novembre 2021 ou au
+   bureau du 27 janvier 2022.
+
+
+
+
+                                                     16
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+1.3.2 Une gouvernance régionale efficace avec des partenaires impliqués
+
+       Le dispositif LIFE a pu se déployer rapidement et efficacement sur le territoire grâce à
+des modalités d’animation déjà testées par l’intercommunalité et des partenaires mis à
+disposition par la région. La région a déployé une importante ingénierie dédiée.
+        En effet, chaque temps fort a été animé par l’équipe de coordination du projet LIFE,
+composée d’agents de la région, et des principaux partenaires : l’ADEME, ENEDIS26, GRDF27
+et Energie Partagée28. Cette équipe a contribué à accroître les compétences de tous les
+participants et à renforcer leurs liens avec les acteurs locaux. Selon la communauté de
+communes, cette interconnaissance entre acteurs régionaux et territoriaux a favorisé des
+logiques de coopération et permis de constituer un réseau de contacts mobilisable dans d’autres
+démarches territoriales.
+       La région, qui assure la coordination, a suivi régulièrement le projet par le biais des
+instances de pilotage, des points d’avancement périodiques et divers comités techniques
+auxquels la communauté de communes était conviée.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      Le projet « LIFE_LET’sGO4Climate » visait à accroître la production locale d'énergies
+renouvelables et à réduire la consommation énergétique, tant collective qu’individuelle, en
+encourageant l'émergence de collectifs citoyens porteurs de projets répondant à ces objectifs.
+       En 2019, la communauté de communes a largement contribué à l’élaboration des outils
+d’appropriation citoyenne qui ont précédé le projet LIFE. Les objectifs quantitatifs et
+qualitatifs du projet ont été inclus dans les différents documents stratégiques territoriaux dont
+le PCAET sans toutefois susciter de mobilisation particulière des élus en faveur de ce dispositif
+de participation citoyenne.
+
+
+
+
+   26
+      Gestionnaire du réseau de distribution d’électricité (ex-ERDF).
+   27
+      Gaz Réseau Distribution France, principal gestionnaire du réseau de distribution de gaz naturel en France.
+   28
+      Pilote des actions d’ingénierie et de développement d’outils à destination des collectivités, de sensibilisation
+   aux communautés d’énergie et de réplicabilité.
+
+
+
+
+                                                         17
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2 DES RÈGLES DE FINANCEMENT EUROPÉEN
+  CONTRAIGNANTES POUR UNE CONTRIBUTION MODESTE
+
+
+2.1 Des règles de financement maîtrisées, mais un formalisme jugé excessif
+    pour la valorisation du temps passé
+
+         En 2019, la communauté de communes a pris part à une expérimentation en vue de
+préparer le projet LIFE, laquelle s’était déroulée sans financement dédié pour les territoires
+pilotes.
+        En 2021, l’accord de partenariat et le plan de financement liés au projet européen LIFE
+ont prévu de déduire le temps de travail de la chargée de mission, déjà financé par les fonds de
+liaison entre actions de développement de l’économie rurale (LEADER). Conformément au
+principe de non-cumul des aides européennes, un plan de financement spécifique a donc été
+établi pour cette fonction.
+        La communauté de communes n’a participé à aucun autre projet dans le cadre du
+programme LIFE et ne mène pas de veille spécifique29. Toutefois, les services communautaires
+sont habitués à gérer des fonds européens. Ainsi, la plupart des dispositifs qui concernent
+l’environnement et le climat sont financés par ces fonds, comme par exemple le site Natura
+2000 Champeigne Tourangelle, le plan de mobilité simplifiée, l’aménagement du pôle
+écoconstruction30, le conseil en énergie partagé ou l’étude de gisement biomasse et déchets pour
+la valorisation par méthanisation ou pyrogazeification31.
+        Ces financements européens sont importants. Le programme LEADER se poursuit entre
+2023 et 2027, représentant 774 000 € sur cinq ans. Les cinq comités de programmation,
+composés de représentants des secteurs public et privé, ont notamment retenu huit opérations
+pour un montant de 250 618 €, dont les actions de coopération entre acteurs de la filière bois32
+et des actions de sensibilisation à la préservation de la biodiversité.
+        À l’inverse, le volet action climatique (GIC) du programme LIFE ne finançait pas des
+actions de protection environnementale à proprement parler. Il visait à renforcer les capacités
+des acteurs locaux, l’ingénierie et l’animation territoriale, dans une logique de gouvernance et
+de diffusion des politiques climatiques. Le montant alloué aux territoires du lot 1 restait donc
+modeste comparé à celui des autres fonds européens ou au budget prévisionnel « énergie-
+
+
+  29
+     L’identification des occasions repose plutôt sur une veille thématique et sur les informations recueillies via
+  les réseaux et partenaires, sans ciblage particulier du programme LIFE.
+  30
+      Le caractère démonstrateur du lieu est toujours d’actualité puisqu’il fait l’objet de visites régulières,
+  notamment avec des structures telles que le CAUE (du 37 et du 41) ou l’ATU, et des mises en contact via
+  Envirobat Centre. Cette visite s’inscrit bien souvent dans un circuit avec 2 autres bâtiments utilisant des agro-
+  matériaux locaux (à Chédigny et Chanceaux-Près-Loches).
+  31
+     Ce même programme a également soutenu l’étude hydrogène. Toutefois, l‘EPCI s’est retiré en 2025 du projet
+  Hy’Touraine au motif qu’il ne se développe pas dans les perspectives initiales d’un projet ferroviaire autour de
+  l’hydrogène.
+  32
+     Le groupe d’action locale (GAL) Loches Sud Touraine est en contact avec d’autres territoires français
+  (Mayenne, Sarthe et Vosges) et allemand pour réfléchir à des outils communs de valorisation de la ressource
+  bois (rapport d’activité 2025).
+
+
+
+
+                                                       18
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+climat » de l’intercommunalité33. En 202234, le budget prévisionnel atteignait 256 920 €35 avec
+102 000 € de personnel (chef de pôle et chargé de mission) et les premières dépenses LIFE
+(alimentation, communication).
+        Afin de faciliter le suivi administratif et financier du projet, la direction des finances de
+l’intercommunalité a mis en place un code analytique spécifique, constituant la référence
+unique pour l’ensemble des opérations. Le responsable du pôle énergie-climat, chargé de ce
+suivi, a bénéficié d’une formation dispensée par un prestataire sélectionné par la région, portant
+notamment sur le suivi financier et les justificatifs exigés par le projet LIFE. Selon lui, cette
+formation ne présentait aucune difficulté particulière.
+        En revanche, le responsable du pôle déplore un formalisme excessif pour la valorisation
+du temps passé par les différents intervenants sur le projet. Cette dimension ressources
+humaines a rendu le suivi beaucoup plus complexe et chronophage que pour d’autres fonds. Il
+estime avoir consacré davantage de temps au suivi administratif qu’à l’accompagnement du
+projet LIFE.
+
+
+
+2.2 Des dépenses représentant moins de la moitié de l’enveloppe allouée
+
+        Le plan de financement initial prévoyait 56 046,60 € de dépenses, couvertes à hauteur
+de 30 825,63 € (55 %) par une subvention européenne. Celle-ci était principalement affectée à
+la valorisation des ressources humaines (45 100 €)36, à l’organisation des buffets de clôture des
+quatre ateliers (6 000 €), à des frais généraux (3 666,60 €) et à des frais de déplacement
+(1 280 €).
+       Les dépenses réelles37, en attente du versement du solde par la Commission européenne,
+s’élèvent à 26 805,60 €, pour 14 743,08 € de recettes européennes, le reste (12 077,59 €) étant
+financé sur fonds propres.
+
+
+
+
+   33
+      Commission énergie climat du 21 avril 2021.
+   34
+      Présentation en commission le 30 mars 2022.
+   35
+      Avec 146 248 € de recettes attendues.
+   36
+      Élu et chargé de mission affectés au suivi du projet et directeur du service énergie.
+   37
+      Demande de subvention datée et signée du 11 mars 2026.
+
+
+
+
+                                                        19
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                        Tableau n° 1 : Plan de financement du projet LIFE (en €)
+
+                  Dépenses                                              Recettes
+
+ Frais de personnel             22 275,46   Région - financement européen LIFE (55 %)             14 743,08
+
+ Frais de buffet, boisson        1 788,10   dont acompte 202138                                   12 330,00
+
+ Frais de déplacement              988,40   solde en attente                                        2 413,08
+
+ Frais généraux                  1 753,64   Auto-financement (45 %)                               12 062,52
+
+ Total                          26 805,60    Total                                                26 805,60
+
+Source : CRC Centre-Val de Loire, d’après les données « Financial reporting statement » pour la communauté
+de communes Loches Sud Touraine
+
+
+        Les écarts entre les prévisions et la réalisation s’expliquent principalement par des temps
+de travail différents de ceux prévus. Certaines actions ou prestations n’ont pas été menées,
+comme le défi citoyen. D’autres ont nécessité moins de temps que prévu, notamment
+l’accompagnement des collectifs, en raison d’un nombre de participants aux ateliers ou de
+projets effectivement inférieurs à la cible. À l’inverse, un dépassement est intervenu sur
+certaines tâches, en particulier le suivi administratif et financier, dont le temps passé n’avait fait
+l’objet d’aucune évaluation.
+        Les coûts de personnel avaient été estimés sur la base de coûts journaliers forfaitaires.
+Lors de l’exécution, le calcul reposait sur un coût horaire réel par agent, obtenu en rapportant
+le coût annuel au nombre d’heures effectivement travaillées pour la collectivité. Le volume total
+de travail s’est élevé à 829 heures, dont 475 heures pour la chargée de mission.
+        Cette méthode s’est avérée peu adaptée aux élus dont le coût journalier avait été
+forfaitisé à 500 €, car ils ne disposent ni d’un temps de travail normé ni d’un suivi horaire. Or, la
+Commission européenne imposait l’application d’un volume forfaitaire de 1 720 heures
+annuelles, conduisant à une sous-valorisation du coût journalier, estimé à environ 91 €.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       La communauté de communes estime avoir consacré un temps excessif au suivi
+administratif et financier du projet LIFE, alors même qu’elle disposait déjà d’une expertise en
+matière de gestion d’autres fonds européens.
+        Si sa participation au lot 1 lui permettait de valoriser ses dépenses de personnel, les
+écarts entre les prévisions forfaitaires et des calculs au coût horaire inadaptés ont réduit de
+moitié la subvention européenne allouée.
+
+
+
+
+   38
+     Fonds européens : titre 2719 de 2021 correspondant au préfinancement pour les ateliers citoyens du projet
+   LIFE.
+
+
+
+
+                                                     20
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+3 UNE MISE EN ŒUVRE OPÉRATIONNELLE ÉCOURTÉE
+
+
+3.1 Un calendrier de mise en œuvre respecté mais écourté
+
+         Schéma n° 3 : Les trois grandes étapes de la méthode « LIFE_LET’sGO4 Climate »
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du rapport d’évaluation final du projet
+« LIFE_LET’sGO4Climate » de décembre 2025
+
+
+       Le projet LIFE a été mis en œuvre sur le territoire intercommunal conformément à sa
+conception initiale à l’exception de quelques ajustements décidés au niveau régional,
+notamment le report du démarrage à fin 2021 et la prolongation par avenant
+jusqu’au 31 décembre 2025.
+        Le calendrier de mise en œuvre par la communauté de communes n’a pas fait l’objet de
+mise à jour au-delà des ateliers citoyens de 2022. En effet, l’étape « conversation carbone » n’a
+pas été mise en œuvre, les défis citoyens ont été annulés et le faible nombre de collectifs créés
+ne justifiait pas une planification détaillée de leur accompagnement.
+        Pour le chef de pôle énergie climat, le temps restant a été consacré « hors territoire » au
+suivi, à l’évaluation, à la capitalisation et à la réplication, en cohérence avec le rythme du projet
+global.
+
+
+
+3.2 Des actions du projet à l’audience limitée
+
+       Après une première phase de diagnostic, la phase 2 du projet consistait à toucher le
+grand public en trois étapes : un spectacle ; quatre ateliers citoyens et des animations
+« conversations carbone ».
+
+
+3.2.1 Des actions de formation et de sensibilisation appréciées
+
+        Le site de la communauté de communes rappelle qu’en 2022, la région Centre-Val de
+Loire, l’ADEME, le réseau énergie partagée, ENEDIS et GRDF ont transmis un socle minimum
+de connaissances sur la transition énergétique à une quarantaine de participants.
+
+
+
+
+                                                 21
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Cette formation, proposée aux élus et agents de la communauté de communes ainsi
+qu’aux associations du territoire sud Touraine, visait à former des relais d’opinion chargés
+d’inviter une centaine de citoyens du territoire à s’investir dans des projets de production
+d’énergie renouvelable ou de sobriété énergétique.
+        En tant que territoire pilote du lot 1, la communauté de communes n’avait pas vocation
+à bénéficier d’outils « clés en main ». Elle devait participer activement à leur élaboration, leur
+co-construction, leur expérimentation et leur amélioration continue, en vue de leur déploiement
+sur les lots suivants (2 et 3) puis de leur intégration au kit final de réplicabilité du projet.
+       Le projet LIFE a été considéré comme une occasion d’animer le PCAET de la
+communauté de communes. Dans ce contexte, 29 acteurs-relais ont reçu une formation aux
+enjeux de la transition énergétique, tandis que quatre agents et un élu se sont formés aux
+méthodes d’animation en intelligence collective.
+
+
+3.2.2 Un spectacle suivi mais sans effet d’engagement
+
+       Dans le cadre du projet LIFE, un spectacle « le cabaret des métamorphoses » invitait à
+explorer la relation du citoyen au changement, à l’adaptation et à la prise de conscience.
+        La communication relative à cette représentation, engagée dix jours avant le spectacle
+(kit de communication envoyé aux mairies, affichages, réseaux sociaux, etc.) a produit les effets
+escomptés. L’avant-première, tenue le 14 septembre 2022 à Loches, a réuni 177 spectateurs,
+dépassant ainsi l’objectif initial de 150 personnes.
+        En revanche, cette action de sensibilisation n’a pas eu l’effet d’entraînement attendu sur
+les inscriptions aux ateliers.
+
+
+3.2.3 Un taux de participation limité pour les ateliers
+
+       La communauté de communes souhaitait mobiliser une centaine de volontaires prêts à
+s’engager pour « produire ensemble nos énergies renouvelables ou « diminuer nos
+consommations d’énergies ». À la suite de la pré expérimentation, le projet LIFE a en effet
+intégré à l’objectif de production d’énergies renouvelables celui de la sobriété, jugé plus
+accessible, afin d’accroître la mobilisation des acteurs.
+        Or, la communauté de communes avait déjà expérimenté des ateliers citoyens en 2019.
+Elle n’a pas constaté d’effet d’entraînement pour ceux proposés en 2022, dont les inscrits étaient
+différents et légèrement moins nombreux. Comme le souligne le rapport d’évaluation, les
+participants ont souvent été recrutés dans le réseau personnel des agents et des élus impliqués
+dans la démarche LIFE, notamment les membres du conseil de développement.
+       Les ateliers se sont donc déroulés dans de bonnes conditions mais avec seulement
+52 inscriptions et un quatrième atelier qui n’a réuni que 30 participants.
+
+
+
+
+                                               22
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+                                Tableau n° 2 : Calendrier des ateliers citoyens
+
+ Étapes                                                                               Date de réalisation
+
+ 1er atelier citoyen « Notre territoire » à Ligueil (18h/21)                                    6 octobre 2022
+
+ 2e atelier citoyen « Du constat à l’action » à Preuilly-sur-Claise (18h/21h)                10 novembre 2022
+
+ 3e atelier citoyen « La transition concrètement » à Tauxigny-Saint-Bauld
+                                                                                             26 novembre 2022
+ incluant une visite d’installation (8h30/12h20)
+
+ 4e atelier citoyen « Notre transition » à Descartes (18h/20h)                               15 décembre 2022
+
+Source : CRC Centre-Val de Loire, d’après les données du site https://www.life-letsgo4climate.eu/participez-a-la-
+transition-de-votre-territoire//
+
+
+       Les quatre ateliers des six territoires pilotes ont fait l’objet d’une évaluation spécifique.
+Les constats sont globalement comparables pour ces six territoires, à l’exception du territoire
+lochois qui se distingue par la part la plus faible de participants et une surreprésentation
+masculine.
+
+
+               Profil des participants sur le territoire de Loches Sud Touraine39
+        •   48 personnes ont participé à au moins un atelier40.
+        •   Atelier n° 2 : « du constat à l’action » : le plus fréquenté avec près de 40 présents41
+        •   65 % sont des hommes.
+        •   Près de la moitié sont des retraités. Les ouvriers ainsi que les artisans, commerçants
+            et chefs d’entreprise sont sous représentés.
+        •   Plus et 40 % ont 50 à 64 ans et près de 35 % ont 65 ans et plus.
+        •   Moins de 10 % sont des élus.
+        •   60 % ont rejoint le groupe sur la sobriété énergétique, 40 % celui sur la production
+            d’énergie renouvelable.
+        •   65 % estiment que leur compréhension des enjeux liés à l’énergie a augmenté, tout
+            comme leur volonté d’agir individuellement et collectivement pour la transition
+            énergétique.
+        •   60 % expriment la volonté de s’investir dans un groupe suite aux ateliers.
+
+       Les participants ont salué la qualité de l’organisation et des apprentissages dispensés
+lors des ateliers, ainsi que les échanges, les rencontres et la convivialité qui y ont régné. En
+
+
+
+
+   39
+      Évaluation des quatre ateliers sur six territoires de la région Centre-Val de Loire d’octobre 2022 à
+   janvier 2023.
+   40
+      Sur un objectif de 100 participants par territoire.
+   41
+      Contrairement aux cinq autres territoires où le premier atelier a eu le plus de succès.
+
+
+
+
+                                                         23
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+revanche, ils ont relevé un manque de clarté concernant les objectifs de ces sessions et exprimé
+des réserves quant à la capacité à constituer des groupes porteurs de projets.
+         Ces ateliers ont été mis en avant sur le site « LIFE_LETsGO4Climate » en images et en
+vidéo.
+         Près des deux tiers des participants ont manifesté leur volonté de s’investir dans un
+groupe à la suite des ateliers. Le rapport final d’évaluation du projet
+« LIFE_LET’sGO4Climate » de décembre 2025 indique que trois collectifs ont été créés sur le
+territoire de Loches Sud Touraine, mais ils n’y ont pas prospéré.
+
+
+3.2.4 L’échec du recrutement des facilitateurs chargés d’animer les « conversations
+      carbone »
+
+         La dernière étape de sensibilisation du public consistait à organiser des ateliers
+participatifs, dénommés « conversations carbone », animés par un binôme appelés
+« facilitateurs ».
+
+
+                                    Les « conversations carbone »
+Animation : un binôme de facilitateurs permet « d’offrir une attention accrue au groupe, de
+partager les responsabilités et d’apporter des compétences complémentaires ».
+Objectif : faire le lien entre crise climatique et expériences personnelles et déployer ses propres
+actions pour réduire son empreinte carbone.
+Approche : intégration des dimensions psychologiques et émotionnelles du changement de
+comportement. « Les participants s’interrogent sur leurs valeurs personnelles, leurs motivations
+et les obstacles qui gênent leur progression ».
+Outil support : le livret et le manuel d’activités qui donnent des informations générales et des
+exercices pour identifier les éléments de son mode de vies émettant du carbone.
+
+Source : CRC Centre-Val de Loire, d’après les données du site https://www.institut-negawatt.com/dynamiser-vos-
+pratiques-dans-vos-modes-de-vie
+
+
+       La communauté de communes entendait constituer vingt binômes, mais aucun candidat
+n’a répondu à l’appel parmi les habitants, les élus ou les agents.
+
+
+
+
+                                                     24
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+          Schéma n° 4 : Projet de recrutement des facilitateurs entre janvier et février 2022
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de présentation à la réunion du bureau communautaire
+du 27 janvier 2022
+* liste en cours de définition
+
+
+        Le rapport final d’évaluation du projet « LIFE_LET’sGO4Climate » de décembre 2025
+a relevé que le premier obstacle tenait au manque de temps nécessaire pour suivre, à la fois, la
+formation en journée (trois jours, une journée de lancement) et l’animation des cycles (six
+séances de deux heures). Le deuxième obstacle résidait dans la difficulté à constituer des
+binômes en proximité géographique sur un territoire très étendu.
+       Ainsi, malgré le maintien d’une formation à Loches pour un seul binôme local, aucun
+cycle n’a pu être mené sur le territoire.
+       Ce résultat se révèle particulièrement faible au regard du nombre total de facilitateurs
+formés (150 au total) et de participants (510) aux cycles « conversation carbone ».
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      L’exécution opérationnelle du projet a respecté le calendrier prévu, mais s’est achevée
+prématurément en l’absence de candidat pour animer les « conversations carbone ».
+        Trois collectifs citoyens ont toutefois été constitués sans pour autant se développer.
+
+
+
+
+                                                   25
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 UN SUIVI INSUFFISANT DES COLLECTIFS CITOYENS ET
+  DE LA PRODUCTION D’ÉNERGIE RENOUVELABLE
+
+
+4.1 Des collectifs citoyens inactifs mais de nouvelles formes de
+    participation à l’étude
+
+       Le projet LIFE a favorisé l’émergence de deux types de collectifs citoyens, aux
+contraintes et aux objectifs distincts. Les collectifs « sobriété » ont investi des domaines variés
+(alimentation, logement, mobilité, etc.) afin de réduire les consommations. Les collectifs
+« énergies renouvelables » avaient initialement pour vocation de couvrir l’ensemble des sources
+d’énergie (éolien, géothermie, photovoltaïque) afin d’accélérer la production d’énergie
+renouvelable sur les territoires concernés. Ce deuxième type de collectif s’est développé avec
+plus de difficulté, se cantonnant à la seule thématique du photovoltaïque.
+
+
+4.1.1 Des collectifs citoyens « sobriété » qui disparaissent ou se transforment
+
+        Le rapport d’évaluation du projet LIFE ne définit pas précisément la notion de « collectif
+citoyen », mais en propose une interprétation large. Il considère comme tels tous les groupes de
+participants ayant échangé sur une thématique lors du dernier atelier et manifestant l’intention
+de poursuivre leur collaboration. Sur les 66 collectifs au total à l’échelle régionale ainsi
+recensés, plus d’un quart est inactif au moment de l’évaluation, les abandons intervenant
+généralement au cours de la première année. À titre d’illustration, le projet de production
+alimentaire locale et partagée à Loches, qui ne disposait pas de projet développé, a été
+comptabilisé puis considéré comme inactif.
+        Par ailleurs, les collectifs nouvellement crées rejoignent souvent une association locale
+existante. Ainsi, le deuxième collectif sobriété du territoire, axé sur les déchets et l’économie
+circulaire, s’est intégré au tiers-lieu Sud-Touraine. Un partenariat a également été engagé avec
+une ressourcerie locale (association La Pie recyclerie) mais n’a pas donné lieu à des activités
+pérennes.
+        La communauté de communes n’a donc pas eu besoin d’apporter un soutien particulier
+à ces deux premiers collectifs sobriété.
+
+
+4.1.2 Un collectif citoyen « énergie renouvelable » rendu inactif suite à une
+      réglementation restrictive concernant le photovoltaïque au sol
+
+        À l’issue des ateliers, un collectif de production d’énergies renouvelables s’était
+constitué pour porter un projet photovoltaïque à Genillé, mais il a rapidement perdu sa
+dynamique collective. Le propriétaire foncier a cherché à relancer l’initiative sous forme d’une
+« grappe de petits projets photovoltaïques au sol » avec la commune, dans le cadre des zones
+d’accélération de production d’EnR issue de la loi relative à l'accélération de la production
+d'énergies renouvelables (APER) du 10 mars 2023.
+
+
+
+
+                                                26
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+       Les élus se sont en effet mobilisés pour définir des zones d’implantation de projets
+photovoltaïques au sol sur leur commune. Soixante-deux communes ont ainsi identifié des
+zones d’accélération du développement de la production d’énergies renouvelables42.
+        Le bilan du PCAET souligne que la loi relative à l’accélération de la production
+d’énergies renouvelables de 2023 (dite loi APER) a marqué une étape décisive, grâce à la
+mobilisation des communes soutenue par les services de la communauté de communes durant
+toute la procédure. Certaines municipalités ont engagé des démarches de concertation citoyenne
+locale pour associer les habitants et accroître l’acceptabilité des projets.
+      D’ailleurs, le conseil communautaire a régulièrement émis des avis favorables sur des
+demandes d’implantation et d’exploitation de parcs photovoltaïques au sol.
+        Toutefois une règlementation restrictive a fortement limité ces possibilités
+d’implantation. En effet, en 2025, la publication du document cadre de la chambre d’agriculture
+d’Indre-et-Loire relatif au photovoltaïque au sol sur les terrain naturels, agricoles et forestiers
+a interdit l’utilisation des fonciers envisagés par le collectif ainsi que, plus généralement, par
+les maires ayant défini des zones d’accélération.
+       Les élus regrettent que ce document cadre restreigne les possibilités d’implantation à 33
+hectares sans tenir compte des « délaissés » qu’ils avaient pris la peine d’identifier. Le président
+considère que certains terrains sont pourtant propices à ce type d’installation, comme le montre
+la production photovoltaïque actuelle sur d’anciennes carrières de kaolin à Paulmy.
+     Le président estime que ce document cadre a interrompu la dynamique engagée par les
+communes en faveur du développement des énergies renouvelables.
+
+
+4.1.3 Un suivi d’anciens collectifs actifs mais une absence de projets éoliens effectifs
+
+        Le rapport final d’évaluation du projet « LIFE_LET’sGO4Climate » a recensé les
+collectifs existant avant la mise en œuvre du projet LIFE sur les territoires. En 2022,
+l’intercommunalité comptait ainsi deux collectifs énergies renouvelables et huit collectifs
+sobriété, pour un total de 122.
+        À la suite de la pré-expérimentation LIFE, le collectif Nouvelles Énergies Sud Touraine
+(NEST) a été créé pour promouvoir l’éolien. Soutenu par plusieurs élus engagés dans la
+transition énergétique, ce collectif entendait engager une souscription citoyenne pour chaque
+projet éolien sur le territoire.
+       D’ailleurs, le site internet de l’Union européenne met en avant, par erreur, un projet à
+Loches impliquant des élus-citoyens à l’origine d’un parc éolien. Or, aucun projet éolien n’a
+été réalisé sur le territoire intercommunal en l’absence d’obtention d’une autorisation
+préfectorale, notamment pour des motifs environnementaux43.
+
+
+
+
+   42
+      Le conseil communautaire a débattu en décembre 2023 sur la cohérence avec le projet de territoire des zones
+   d’accélération identifiées par les communes pour le développement de production d’énergie renouvelables.
+   43
+      Le Conseil d’État, dans sa décision du 27 décembre 2022, a confirmé l’annulation de l'arrêté de la préfète
+   d'Indre-et-Loire du 6 janvier 2020 autorisant la société Ferme éolienne du Bois Bodin à exploiter une
+   installation de production d'électricité utilisant l'énergie mécanique du vent sur le territoire des communes de
+
+
+
+
+                                                       27
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Par ailleurs, le conseil communautaire a régulièrement émis des avis défavorables sur
+des demandes d’implantation et d’exploitation de parcs éoliens. Ces projets ont constitué une
+source majeure de désaccords entre les élus des communes environnantes concernées, en raison
+de leurs conséquences environnementales, notamment visuelles.
+        Le constat initial de la pré-expérimentation44 relatif à la difficulté de faire émerger des
+collectifs citoyens dans le domaine des énergies renouvelables, demeure. Malgré l’implication
+de plusieurs maires, aucun projet éolien n’a pu franchir les obstacles techniques, juridiques et
+financiers qui s’attachent à ce type de projet.
+
+
+4.1.4 De nouvelles formes de mobilisation citoyenne recherchées par les élus
+
+       Bien que les trois collectifs créés n’aient pas prospéré sur le territoire, le rapport final
+d’évaluation du projet « LIFE_LET’sGO4Climate » constate que « les élus sont dorénavant
+plus enclins à associer les citoyens aux actions ».
+         La communauté de communes ne cherche pas particulièrement à suivre et à faciliter les
+initiatives citoyennes45; elle entend plutôt obtenir l’adhésion et la participation des citoyens aux
+politiques qu’elle conduit.
+       Par exemple, la communauté de communes a engagé un diagnostic pour l’élaboration
+d’un nouveau schéma directeur cyclable. Cette démarche vise à inciter les habitants à privilégier
+le vélo à la voiture pour les trajets courts, en sécurisant les parcours et en améliorant
+l’accessibilité des infrastructures46.
+        Le président de la communauté de communes s’interroge plus largement sur la
+définition du « collectif citoyen » et sur le niveau d’implication que peut revêtir la participation
+citoyenne à des projets communaux ou intercommunaux (consultation, participation à l’étude
+de faisabilité, actionnariat, autoconsommation collective, co-développement, etc.).
+La communauté de communes reconnait l’intérêt d’associer les citoyens, notamment les
+riverains, aux projets intercommunaux qui ont des conséquences sur l’environnement.
+        Dans ce contexte, elle considère le choix du mode de participation citoyenne comme
+faisant partie des cahiers des charges et des critères d’attribution de ses futurs projets
+d’investissement. Cela sera notamment le cas pour un projet majeur, en partenariat avec la
+société d’économie mixte (SEM) EneR CVL47, de production d’énergie verte (photovoltaïque
+et biométhane) sur le centre d’enfouissement technique de Chanceaux-près-Loches. Le
+potentiel est de huit GW/h par an soit la consommation de 3 700 habitants.
+
+
+
+
+   Vou et de La Chapelle-Blanche-Saint-Martin afin de préserver la population de cigognes noires nicheuses à
+   proximité immédiate du site d'implantation.
+   44
+      « Cela a permis de constater qu’un des points primordiaux au passage à l’acte se situe au niveau de
+   l’accompagnement des acteurs en termes d’ingénierie de projets, de partage d’outils, technique, juridique,
+   financiers… » selon la convention de partenariat.
+   45
+      La communauté de communes ne recense par les collectifs citoyens. Le PCAET prévoyait comme indicateur
+   de suivi : le nombre de création de projets citoyens collectifs mais les données sont considérées comme
+   indisponibles au moment du bilan en 2025.
+   46
+      Budget de 40 000 € (20 % financé par l’EPCI, le reste par la région et l’ADEME).
+   47
+      Créée en 2012 par le syndicat intercommunal d’énergie d’Indre et Loire.
+
+
+
+
+                                                    28
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+      La chambre invite la communauté de communes à généraliser la participation citoyenne
+à ce type de projets, en définir les différentes modalités possibles et en assurer la
+communication.
+
+
+
+4.2 Un suivi imparfait de l’ensemble des acteurs présents sur le territoire
+
+         La première phase du projet LIFE a consisté à établir un diagnostic territorial recensant
+les initiatives publiques et privés (associations, sociétés par actions simplifiées…) existantes
+relatives à la sobriété ou de production d’énergie renouvelable sur le périmètre intercommunal
+(cf. annexe n° 2). Dans ce cadre, deux collectifs dédiés aux énergies renouvelables et huit
+collectifs consacrés à la sobriété ont également été identifiés sur ce territoire.
+        Par ailleurs, le premier atelier de la démarche LIFE avait permis aux participants
+d’identifier des acteurs très variés de la transition énergétique sur leur territoire. Il s’agit
+notamment de centrales solaires au sol et sur bâtiment, de magasins de producteurs, d’une
+épicerie, d’un site Emmaüs, d’une association pour le maintien d’une agriculture paysanne
+(AMAP), d’un système de géothermie pour une résidence pour personnes âgées, de la pie
+recyclerie de Montrésor, d’un jardin partagé, d’une aire de covoiturage, de la déchetterie de
+Loches ainsi que du projet zéro déchet Genillé. Ces projets ont été mis en ligne sur une
+cartographie des initiatives des douze territoires LIFE, ouverte à tous, mais elle n’a pas été
+amendée.
+       De son côté, la communauté de communes met en avant, sur son site internet et dans
+son rapport d’activité48, certaines initiatives telles que la fromagerie de Neuilly-le-Brignon49 ou
+encore une maison en paille, bois et terre.
+         Toutefois, ces informations éparses et incomplètes ne permettent pas de dresser un
+tableau clair de l’écosystème des initiatives de sobriété ou de production d’énergie renouvelable
+sur le territoire.
+        Or, l’évaluation du projet LIFE a mis en évidence l’intérêt de la mise en relation des
+citoyens mobilisés entre eux ou avec des associations existantes. Une grande majorité de
+participants aux ateliers LIFE ont indiqué que « le réseautage et la mise en lumière » des
+associations ou collectifs déjà implantés sur le territoire constituaient un apport majeur.
+        La chambre invite donc la communauté de communes à actualiser et renseigner
+régulièrement la carte pour préserver son caractère opérationnel.
+
+
+
+
+   48
+     Enjeux de relocalisation alimentaire : 100 adhérents au réseau « La Charrette » en 2025.
+   49
+     Toiture avec panneaux photovoltaïques, deux unités de méthanisation, deux chaudières à plaquettes de bois
+   déchiqueté.
+
+
+
+
+                                                     29
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.3 Un suivi insuffisant de la production d’énergie renouvelable et des
+    projets en cours
+
+        Le projet « LIFE LET’SGO4Climate » visait une production globale de 541 GWh
+d’énergie renouvelable à l’issue de sa mise en œuvre. Le rapport final d’évaluation du projet
+LIFE indique que cet objectif était largement surestimé, car il intégrait des projets « très
+capitalistiques comme l’éolien, la géothermie et la biomasse, peu accessibles pour des citoyens
+novices en énergie citoyenne ». La prévision d’évaluation pour 2027, fixée à 1 852 MWh/an
+(soit 8,2 GWh en 2030) et intégrant uniquement la ressource photovoltaïque, dont le projet de
+Genillé, s’éloigne sensiblement des objectifs initiaux.
+         Le diagnostic de territoire Loches Sud Touraine réalisé en préambule du projet LIFE
+rappelle les objectifs quantitatifs de production d’énergie renouvelables à 2030 et 2050 sur le
+territoire intercommunal.
+       Par ailleurs, la région entend atteindre l'autosuffisance énergétique d'ici 2050, en
+produisant localement l'intégralité de ses besoins en énergies renouvelables et de récupération50.
+       En matière de production, en 2024, la communauté de communes Loches Sud Touraine
+contribue faiblement à la production régionale, avec une part d’énergies renouvelables
+représentant 2 % du total régional (soit environ 15 % de la consommation intercommunale),
+principalement issue de la bioénergie thermique.
+       De plus, comme pour le département d’Indre-et-Loire, le territoire intercommunal ne
+produit pas d’énergie renouvelable d’origine éolienne, alors que la production régionale est de
+3 310 GWh. Cependant, ramené au nombre d’habitants, sa production globale d’énergie est
+bien supérieure à celle du département.
+
+
+                       Tableau n° 3 : Production annuelle d’énergie renouvelable
+
+                                                                                            Population INSEE
+ Territoire                          kWh/habitant 2019          kWh/habitant 2024*
+                                                                                                  2022
+
+ Indre-et-Loire                                        2 234                      2 516                  616 326
+
+ CC Loches Sud Touraine                                3 682                      4 447                   50 822
+
+ Région Centre-Val de Loire                            3 920                      4 610                2 581 597
+
+Source : CRC Centre-Val de Loire, d’après les données du site odace.ligair.fr
+Base population INSEE 2022 – retraitement CRC Centre-Val de Loire
+
+
+
+
+   50
+     Les énergies renouvelables et de récupération (EnR&R) sont des ressources considérées comme inépuisables
+   à l'échelle humaine, telles que le solaire, l'éolien, l'hydraulique, la biomasse et la géothermie, et valorisent
+   la chaleur perdue des procédés industriels ou des eaux usées, réduisant ainsi les émissions de CO₂.
+
+
+
+
+                                                       30
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+       De 2019 à 2024, la production d’énergie renouvelable par habitant sur le territoire
+communautaire a augmenté plus rapidement (+21 %) qu’au niveau départemental (+13 %) et
+régional (+18 %)51.
+       En 2024, cette production d’énergie renouvelable atteignait 226 GWh52 pour une
+production cible de 290 GWh en 203053, ce qui constitue un résultat encourageant54.
+En revanche, les objectifs rappelés par le diagnostic intercommunal (835 GWh/an) sont
+ambitieux pour 2050 et plus élevés que dans le PCAET (638 GWh) dont le bilan est assez
+sévère55.
+       Par ailleurs, le PCAET détermine les objectifs de production d’énergies renouvelables
+en pourcentage de la consommation finale, ce qui implique de prendre en compte la réduction
+des consommations d’énergie.
+         Ainsi, en matière de consommation, la consommation annuelle d’énergie par habitant
+du territoire intercommunal est supérieure à cette du département et de la région, comme
+l’atteste le bilan du SCoT précité.
+
+
+                        Tableau n° 4 : Consommation annuelle « toutes énergies »
+
+                                                                                              Population INSEE
+ Territoire                             kWh/habitant 2019*         kWh/habitant 2022*
+                                                                                                    2022
+
+ Indre-et-Loire                                          24 039                    21 958                  616 326
+
+ CC Loches Sud Touraine                                  31 131                    29 771                   50 822
+
+ Région Centre-Val de Loire                              27 487                    25 335                2 581 597
+
+Source : CRC Centre-Val de Loire, d’après les données du site odace.ligair.fr
+*Base population INSEE 2016 pour kWh/habitant 2019 et INSEE 2022 pour kWh/habitant.2022 – retraitement
+CRC Centre-Val de Loire
+
+
+         Entre 2019 et 2024, la consommation d’énergies renouvelables par habitant sur le
+territoire communautaire a diminué de 4 % soit un recul moins marqué qu’au niveau
+départemental (-9 %) et régional (-8 %). Cette baisse s’est produite alors que la population du
+territoire communautaire reculait de 2 %, contrairement à celle des deux autres territoires.
+
+
+
+
+   51
+      La population de la communauté de communes Sud Loches Touraine (50 822 habitants) représente 1,97 %
+   de la population de la région Centre-Val de Loire (2 581 597 habitants).
+   52
+      Sur un total départemental de 1 551 GWh et régional de 11 903 GWh.
+   53
+      Pages 143, 180 et 230 du PCAET – présentation de janvier 2020.
+   54
+      Concernant les bâtiments, le rapport indique que le projet européen LIFE constitue un point de départ pour
+   dynamiser cette transition vers une meilleure efficacité énergétique et le développement des énergies
+   renouvelables.
+   55
+      Le bilan du PCAET indique que la première source d’énergie du territoire (bio-énergie thermique) ne connaît
+   pas de dynamique. Il constate ensuite que les filières du photovoltaïque et du biométhane sont en croissance
+   rapide mais modère le constat en indiquant que « les initiatives de production citoyenne d’énergie solaire sont
+   encore en phase de sensibilisation, ce qui souligne la nécessité d’un soutien renforcé à leur concrétisation », en
+   faisant expressément référence aux objectifs du projet européen LIFE.
+
+
+
+
+                                                        31
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Par ailleurs, le président considère les objectifs du PCAET irréalisables en matière de
+rénovation des logements (soit 600 par an pour une capacité de 50 par an dans le cadre d’une
+opération programmée de l’habitat). Concernant le bâti, la communauté de communes porte
+plusieurs actions, notamment pour accompagner l’efficacité énergétique des logements, rendre
+les bâtiments tertiaires performants et développer l’utilisation des énergies renouvelables.
+       Malgré ces retards, la consommation est passée de 1 685 GWh en 2018 à 1 513 GWh
+en 2022, un niveau qui demeure proche de la trajectoire réglementaire à court terme
+(1 357 GWh en 2030).
+
+
+                    Graphique n° 1 : Évolution de la consommation d’énergie finale
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du bilan du PCAET
+
+
+       Comme pour la production d’énergies renouvelables, les objectifs de réduction des
+consommations demeurent ambitieux à moyen terme, avec une cible inférieure à 1 000 GWh
+en 2050.
+        Dans ce cadre, un service commun énergie56 a été créée en 2025 pour accompagner les
+communes dans la gestion de leurs bâtiments publics. Le pôle énergie-climat de
+l’intercommunalité les accompagne dans la réalisation de leurs projets énergétiques ainsi que
+dans le développement des énergies renouvelables. Ce service commun regroupe la
+communauté de communes et 23 communes de son territoire, soit un suivi de 14,3 GWh de
+consommation énergétique, ce qui reste modeste par rapport aux enjeux précités. Son
+développement permettrait de créer une dynamique collective post-LIFE en faveur du
+développement des énergies renouvelables.
+
+
+
+
+   56
+     Avec le soutien du programme national Action des collectivités territoriales pour l’efficacité énergétique
+   (ACTEE).
+
+
+
+
+                                                     32
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+        Ces données quantitatives proviennent de la plateforme ODACE 57, qui met à la
+disposition du public et des collectivités des informations transversales relatives à l’air, au
+climat et à l’énergie pour chaque commune et chaque établissement public de coopération
+intercommunale (EPCI), incluant la répartition de la consommation d’énergie par secteur
+d’activité.
+        Toutefois, le site internet de la communauté de communes, son rapport d’activité 202558
+ainsi que le bilan du PCAET59 ne rendent pas clairement compte de l’état d’avancement de la
+production d’énergies renouvelables et de la réduction des consommations énergétiques.
+       La chambre invite donc la communauté de communes à publier sur son site internet, de
+manière pédagogique, l’état d’avancement des objectifs LIFE/PCAET relatifs à la transition
+énergétique, afin d’en faciliter l’appropriation par les élus et les citoyens.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        La communauté de communes n’a pas assuré le suivi des trois collectifs citoyens crées
+à la suite des ateliers, ceux-ci ayant rapidement été dissous. En revanche, le bilan du projet
+LIFE démontre qu’il est primordial de mettre en relation des citoyens mobilisés entre eux ou
+avec des associations existantes, afin de maintenir une dynamique. Or, la communauté de
+communes ne recense ni n’assure le suivi des acteurs de la transition énergétique sur son
+territoire.
+       De même, elle ne communique pas sur la production d’énergie renouvelable ou la
+baisse des consommations du territoire, alors que les données sont plutôt favorables.
+
+
+
+
+  57
+     ODACE : Open data -climat-énergie (diffusion des données transversales air-climat-énergie en région
+  Centre-Val de Loire).
+  58
+     Le rapport d’activité 2025 indique comme bilan une baisse de 25,5 % des émissions de gaz à effet de serre
+  entre 2015 et 2020 (non actualisé).
+  59
+     Le bilan PCAET choisit des calculs complexes à partir d’un pourcentage de la consommation finale
+  (soit 10 % en 2020 pour un objectif de 19 % en 2030). Dans ce cadre, le bilan du PCAET reconnait que la
+  « trajectoire locale accuse un retard notable par rapport à la dynamique nationale » dont la part en EnR
+  dépassait déjà 19 % en 2020.
+
+
+
+
+                                                    33
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                      ANNEXES
+
+Annexe n° 1. Procédure ................................................................................................... 35
+Annexe n° 2. Projets présents sur le territoire intercommunal en 2022 .......................... 36
+Annexe n° 3. Liste des abréviations ................................................................................ 37
+
+
+
+
+                                                                34
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                               Annexe n° 1. Procédure
+
+
+
+
+                                                                   Dates de réception
+Objet                      Dates                Destinataire         des réponses
+                                                                      éventuelles
+
+Envoi de la lettre      9 février 2026
+                                         M. Gérard Hénault,
+d’ouverture de             reçue le
+                                         ordonnateur en fonction
+contrôle               11 février 2026
+
+Entretien de fin de
+                         6 mai 2026      M. Gérard Hénault
+contrôle
+
+Délibéré de la
+                        9 juin 2026
+chambre
+
+Envoi du rapport
+                        3 juillet 2026
+d’observations                          M. Gérard Hénault             Sans réponse
+                      reçu le même jour
+provisoires (ROP)
+
+Délibéré de la
+                       2 octobre 2026
+chambre
+
+Envoi du rapport
+                        9 octobre 2026
+d’observations                          M. Gérard Hénault             Sans réponse
+                      reçu le même jour
+définitives (ROD1)
+
+
+
+
+                                           35
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     Annexe n° 2.Projets présents sur le territoire intercommunal en 2022
+
+
+
+
+                                     36
+                            COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                        Annexe n° 3. Liste des abréviations
+
+ Sigle                                              Libellé
+
+ AMAP       Association pour le maintien d'une agriculture paysanne
+
+ AMI        Appel à manifestation d’intérêt
+            Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et
+ CEREMA
+            l'aménagement
+ CRST       Contrat régional de solidarité territoriale
+
+ CRTE       Contrat territorial de relance et de transition écologique
+
+ CUMA       Coopérative d’utilisation de matériel agricole
+
+ EnR        Énergie renouvelable
+
+ EnRR       Énergie renouvelable et de récupération
+
+ FEADER     Fonds européen agricole pour le développement rural
+
+ FEDER      Fonds européen de développement régional
+
+ GAL        Groupe d’action locale
+
+ LEADER     Liaison entre actions de développement de l’économie rurale
+
+ PAAT       Projet agricole et alimentaire territorial
+
+ PADD       Projet d’aménagement et de développement durables
+
+ PCAET      Plan climat air énergie territorial
+
+ PLUI       Plan local d’urbanisme intercommunal
+
+ PETR       Pôle d’équilibre territorial et rural
+
+ PLPDMA     Programme local de prévention des déchets ménagers et assimilés
+
+ SCoT       Schéma de cohérence territorial
+
+ SPV        Société de projet (Special Purpose Vehicle)
+
+            Schéma régional d'aménagement, de développement durable et d'égalité des
+ SRADDET
+            territoires
+
+
+
+
+                                            37
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Chambre régionale des comptes Centre-Val de Loire
+                                15 rue d’Escures
+                                  45000 Orléans
+                               Tél. : 02 38 78 96 00
+                         centrevaldeloire@crtc.ccomptes.f
+                 https://www.ccomptes.fr:fr:crc-centre-val-de-loire
+
+
+
+                                       38
+

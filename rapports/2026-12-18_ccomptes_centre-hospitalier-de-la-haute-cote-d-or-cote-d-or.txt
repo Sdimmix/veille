@@ -1,0 +1,2692 @@
+TITRE: Centre hospitalier de la Haute Côte-d'Or (Côte-d'Or)
+PAGE: https://www.ccomptes.fr/fr/publications/centre-hospitalier-de-la-haute-cote-dor-cote-dor
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-48.pdf
+
+    RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            CENTRE HOSPITALIER DE LA
+                    HAUTE COTE-D’OR
+
+                                    (Département de la Côte-d’Or)
+                                                                     Exercices 2019 et suivants
+
+
+
+
+                           28-30, rue Pasteur - CS 71199 - 21011 DIJON Cedex
+bourgognefranchecomte@crtc.ccomptes.fr - Site Internet : http:/www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+                                           CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+                                AVANT-PROPOS
+
+       Le présent rapport d’observations définitives, une fois délibéré, est adressé aux
+représentants légaux des collectivités ou organismes contrôlés afin qu’ils apportent, s’ils le
+souhaitent, une réponse qui a vocation à l’accompagner lorsqu’il sera rendu public. C’est un
+document confidentiel réservé aux seuls destinataires, qui conserve un caractère confidentiel
+jusqu’à l’achèvement de la procédure contradictoire. Sa divulgation est donc interdite,
+conformément à l’article L. 241-4 du code des juridictions financières.
+
+
+
+
+                                              II
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                                            TABLE DES MATIÈRES
+
+
+SYNTHÈSE...................................................................................................................... 5
+INTRODUCTION ........................................................................................................... 8
+     1 UNE SITUATION PATRIMONIALE HETEROGENE ET NON
+       ADAPTEE AU CHANGEMENT CLIMATIQUE ................................................ 20
+        1.1 Un patrimoine immobilier vétuste et présentant de grands enjeux
+            immobiliers....................................................................................................... 21
+            1.1.1 L’hôpital de Montbard : un site enclavé et une situation
+                  patrimoniale complexe ............................................................................ 22
+            1.1.2 Le site de Châtillon-sur-Seine : un centre hospitalier et un EHPAD
+                  à rénover .................................................................................................. 24
+            1.1.3 Le site d’Alise-Sainte-Reine : un bâtiment très vétuste et inadapté
+                  aux besoins des résidents et usagers ........................................................ 25
+            1.1.4 Le site de Vitteaux : un EHPAD à rénover ............................................. 27
+            1.1.5 Le site de Saulieu : un site très ancien et peu fonctionnel....................... 27
+        1.2 L’exemple de la canicule de juin 2026 : des mesures de protection des
+            patients et résidents les plus vulnérables qui ne constituent pas une
+            réponse pérenne ................................................................................................ 28
+        1.3 Un ambitieux projet de réhabilitation complète du patrimoine et un
+            schéma directeur immobilier en cours d’élaboration ....................................... 30
+            1.3.1 De fortes attentes en termes de confort pour les établissements
+                  médicaux-sociaux .................................................................................... 30
+            1.3.2 De la réhabilitation des bâtiments existants à des constructions
+                  neuves, une pluralité de scénarii ............................................................ 31
+            1.3.3 Mais un coût estimé important et au financement à sécuriser................. 33
+     2 UNE SITUATION FINANCIERE SATISFAISANTE MAIS
+       INSUFFISANTE POUR SOUTENIR LES INVESTISSEMENTS A VENIR
+       SANS COFINANCEMENTS ACQUIS ................................................................ 35
+        2.1 Des comptes fiables .......................................................................................... 35
+        2.2 Une situation financière améliorée grâce à la mise en place d’un plan de
+            redressement en 2017 aux effets visibles sur la période sous revue ................ 36
+            2.2.1 Une croissance des produits et des charges ............................................. 37
+                2.2.1.1 Une hausse globale des produits de gestion due à la hausse des dotations et
+                        forfaits versés par l’assurance maladie ................................................................... 37
+                2.2.1.2 Une progression des charges de gestion due à des causes exogènes ...................... 39
+             2.2.2 Des résultats de gestion en nette amélioration et une capacité
+                   d’autofinancement confortable ................................................................ 42
+             2.2.3 Un endettement maîtrisé.......................................................................... 43
+             2.2.4 Un équilibre financier satisfaisant ........................................................... 45
+        2.3 Une croissance des investissements ................................................................. 45
+
+
+
+
+                                                                     3
+                                                                CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+        2.4 Une soutenabilité du projet global de réhabilitation qui dépendra de
+            l’accompagnement financier des partenaires institutionnels et de la
+            capacité de l’établissement à maintenir les emplois ou à embaucher .............. 46
+ANNEXES ...................................................................................................................... 50
+        Annexe n° 1. Nombre de lits et places par site 2019-2025 ................................... 51
+        Annexe n° 2. Etat d’avancement PMS – progression des projets par filière ......... 53
+        Annexe n° 3. Caractéristiques de la dette à fin 2025 ............................................. 54
+        Annexe n° 4. Glossaire .......................................................................................... 55
+
+
+
+
+                                                                   4
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                                          SYNTHÈSE
+
+       La chambre régionale des comptes Bourgogne-Franche-Comté a procédé, pour les
+exercices 2019 et suivants au contrôle des comptes et de la gestion du centre hospitalier de la
+Haute Côte-d’Or, dans le cadre d’une enquête conjointe entre la cour des comptes et les
+chambres régionales des comptes sur l’adaptation de l’immobilier hospitalier au changement
+climatique.
+        Le centre hospitalier de la Haute Côte-d’Or (CH HCO) est un établissement de santé
+accueillant en majorité des personnes âgées et des personnes en situation de handicap, qui
+dispose d’une offre de soins en médecine (hors chirurgie et obstétrique), en imagerie médicale
+et laboratoire. Il est composé des cinq sites suivants :
+         Trois hôpitaux de proximité :
+       - Châtillon-sur-Seine (urgences, consultations avancées, pharmacie, imagerie médicale
+dont un scanner, médecine polyvalente, SMUR, soins médicaux et de réadaptation polyvalents
+(SMR), centre périnatal de proximité, établissement d’hébergement pour personnes âgées
+dépendantes EHPAD) ;
+       - Montbard (médecine polyvalente, consultations avancées, médecine gériatrique, court
+séjour gériatrique, SMR polyvalent, SMR gériatrique, SMR cardiologique, unité de soins
+longue durée (USLD), imagerie médicale, EHPAD) ;
+      - Saulieu (médecine polyvalente, consultations avancées, SMR polyvalent, imagerie
+médicale, services de soins infirmiers à domicile (SSIAD), EHPAD).
+         Deux établissements médico-sociaux :
+     - Vitteaux (établissement d’accueil médicalisé1, maison d’accueil spécialisé, EHPAD,
+SSIAD et le centre de ressource territorial2 - CTR) ;
+         - Alise Sainte-Reine (établissement d’accueil médicalisé, SSIAD, EHPAD).
+        La palette des services médico-sociaux est large, allant de l’hébergement permanent et
+temporaire à des spécialités. Une offre de consultations médicales étoffées est proposée, répartie
+sur les trois hôpitaux de proximité à laquelle se rajoutent deux unités mobiles : une équipe
+mobile de soins palliatifs et une unité mobile gériatrique. Une unité d’accompagnement et de
+répit propose sur rendez-vous des visites à domicile (plateforme de soutien des binômes
+aidants/aidés dont le conjoint est atteint d’une maladie neuro-évolutive).
+        Dans le cadre du « Ségur de la Santé », visant à identifier les pistes de modernisation et
+d’accélération de la transformation du système de santé français, le CH HCO a acté une
+transformation et une diversification de son offre médico-sociale afin de s’adapter aux besoins
+de la population de son territoire. Il s’agit pour l’établissement de devenir un pôle
+gérontologique dans le nord à l’échelle du département. En effet, le nord du département qui
+
+
+         1
+           Structure de soins et d’accompagnement pour les personnes handicapées. Les EAM incluent les foyers
+d’accueil médicalisé (FAM) et tout autre établissement relevant de l’assurance maladie et de l’aide sociale
+départementale.
+         2
+           Les centres de ressources territoriaux proposent des solutions d’accompagnement permettant aux
+personnes âgées de vieillir chez elle le plus longtemps possible.
+
+
+
+
+                                                     5
+                                               CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+comprend l’Auxois-Morvan et le Châtillonnais est un territoire rural, peu dense et à la
+population vieillissante. La population âgée entre 60 et 80 ans ou plus est majoritaire sur le
+territoire et représente en moyenne 30 % de la population des établissements publics de
+coopération intercommunale du Nord Côte-d’Or.
+        Cette transformation et cette diversification de l’offre médico-sociale passent également
+par l’amélioration de son bâti afin de garantir la qualité de l’accueil des patients et résidents. Le
+projet de transformation a été lancé en 2023 par un premier rapport portant sur l’état du
+patrimoine du CH HCO et a débouché sur la formalisation d’un projet de réhabilitation
+complète des sites.
+
+               Un patrimoine immobilier vétuste et vulnérable aux aléas climatiques qui fait
+               l’objet d’un ambitieux projet de réhabilitation dont la viabilité financière reste
+               à sécuriser
+
+        Le Centre hospitalier de la Haute Côte-d’Or (CH HCO) fait face à un défi majeur
+concernant l’adaptation de son patrimoine immobilier aux enjeux du changement climatique.
+Si l’établissement dispose d’une cartographie fine des risques naturels et technologiques pour
+chacun de ses cinq sites, son parc immobilier, caractérisé par une hétérogénéité marquée et une
+vétusté avancée, s’avère peu résilient face aux aléas climatiques croissants tels que les
+inondations, les canicules ou les tempêtes.
+        L’état des lieux révèle une dégradation significative du patrimoine sur la période
+récente. Le taux de vétusté consolidé est passé de 67,21 % en 2019 à 76,22 % fin 2025. Cette
+obsolescence se traduit par des lacunes importantes en matière de performance énergétique, de
+confort thermique et de conformité réglementaire. Les incidents récents illustrent cette
+vulnérabilité : l’inondation du site de Montbard en 2024 a interrompu pendant vingt mois l’offre
+de balnéothérapie, tandis que la grêle a endommagé les toitures du site de Vitteaux la même
+année. Par ailleurs, les mesures mises en œuvre lors de la canicule de juin 2026, bien
+qu’efficaces pour protéger les usagers dans l’immédiat (création de locaux refuges, adaptation
+des protocoles), restent ponctuelles et ne constituent pas une réponse structurelle pérenne.
+         Ce patrimoine étant très hétérogène, chaque site présente des fragilités critiques. À
+Montbard, le bâtiment B, situé en zone inondable, souffre d’une isolation inefficace et de
+désaffectations partielles. À Châtillon-sur-Seine, l’EHPAD « La Douix » présente des
+infiltrations majeures et une précarité énergétique due à une chaufferie vétuste. Le site
+d’Alise-Sainte-Reine, contraint par son statut patrimonial (façades et toitures des bâtiments
+anciens, bâtiment des bains et de la grange, chapelle, pharmacie et sacristie classés monuments
+historiques), affiche des problèmes d’humidité et une accessibilité réduite, entraînant une baisse
+de sa capacité d’accueil. Enfin, les sites de Vitteaux et Saulieu combinent des structures récentes
+avec des bâtiments anciens peu fonctionnels, nécessitant des travaux lourds pour répondre aux
+standards actuels.
+        Pour répondre à ces défis, le CH HCO a engagé, suite à un audit patrimonial, un
+ambitieux projet de transformation de l’offre médico-sociale et sanitaire. Ce schéma directeur,
+dont les études débutent en 2026 sur le site de Saulieu, prévoit un investissement global estimé
+à 100 millions d’euros sur dix ans. Il inclut des scénarios allant de la réhabilitation lourde à la
+construction neuve, en intégrant impérativement les exigences de la réglementation RE2020 et
+les objectifs d’adaptation au climat (isolation performante, gestion de la chaleur estivale,
+
+
+
+
+                                                 6
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+sobriété énergétique). L’objectif est également d’améliorer le confort des résidents (chambres
+individuelles, salles d’eau privatives) et d’augmenter la capacité globale d’hébergement.
+        Cependant, la viabilité financière de ce programme à 100 M€ reste incertaine et à ce
+stade, l’Agence régionale de santé (ARS) n’a retenu que le projet de Saulieu pour 25,8 M€.
+        En effet, le plan de financement repose sur un niveau de subventions élevé (environ 57
+% du coût hors taxes), qui semble difficilement atteignable. Face à ces enjeux de restructuration
+et d’adaptation bâtimentaire, l’établissement devra prioriser ses projets, étaler les
+investissements sur une durée supérieure à dix ans afin de sécuriser son équilibre financier et
+préserver la continuité du service public. Il pourra également s’appuyer sur les excédents
+capitalisés pour garantir la solvabilité du projet.
+
+               Une situation financière stabilisée, un endettement maîtrisé mais une
+               capacité d’autofinancement insuffisante pour financer le projet de
+               réhabilitation
+
+        La situation financière du CH HCO s’est significativement améliorée depuis la mise en
+œuvre d’un plan de redressement en 2017, passant d’un déficit structurel à un résultat net
+excédentaire et durable depuis 2020. Cette stabilisation repose sur une maîtrise rigoureuse des
+charges, notamment par la rationalisation des effectifs et l’optimisation du codage de la
+tarification à l’activité, ainsi que sur une croissance des produits de gestion portée par les
+dotations allouées spécifiquement par l’Assurance maladie aux hôpitaux de proximité.
+        Les indicateurs financiers consolidés attestent d’une structure solide : le fonds de
+roulement est devenu positif (34,3 M€ fin 2025), la trésorerie est confortable (près de 30 M€)
+et l’endettement reste maîtrisé avec des ratios bien inférieurs aux seuils réglementaires. La
+capacité d’autofinancement (CAF) brute, qui s’établit à 10,2 % en 2025, démontre une aptitude
+théorique à investir et à rembourser la dette. Cependant, cette performance globale masque des
+disparités budgétaires importantes, les budgets annexes médico-sociaux (EHPAD, MAS)
+restant déficitaires et dépendants du résultat du budget principal qui équilibre le compte de
+résultat global.
+        Malgré cette santé financière apparente, la capacité d’autofinancement de
+l’établissement s’avère insuffisante pour soutenir le projet ambitieux de réhabilitation complète
+de son patrimoine immobilier. Le premier projet global de financement pluriannuel (PGFP)
+formalisé par l’établissement a été rejeté par l’ARS en raison du niveau jugé excessif des
+subventions attendues (plus de 60 % du coût total) et de la persistance des déficits des
+établissements médico-sociaux du centre hospitalier.
+        Pour rendre viable ce programme d’investissement, essentiel à l’adaptation du parc
+immobilier vétuste aux normes actuelles et au changement climatique, le CH HCO devra
+sécuriser le niveau de financement de ses partenaires institutionnels (ARS, Conseil
+départemental) et envisager une extension de la durée de réalisation du programme au-delà de
+dix ans. Par ailleurs, la soutenabilité projet de restructuration immobilière reposera également
+sur la capacité de l’établissement à mobiliser des ressources complémentaires, en réalisant, par
+exemple la cession de certains de ses biens immobiliers désaffectés.
+
+
+
+
+                                               7
+                                               CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+                                 INTRODUCTION
+
+        Le centre hospitalier de la Haute Côte d’Or (CH HCO) a été créé le 1er janvier 2015 par
+l’Agence régionale de santé (ARS) Bourgogne-Franche-Comté par fusion du centre hospitalier
+Auxois-Morvan (sites d’Alise Sainte-Reine, Saulieu et Vitteaux) et du centre hospitalier
+intercommunal de Châtillon-Montbard. Les sites de Châtillon-sur-Seine, Montbard et Saulieu
+sont des hôpitaux de proximité ; les sites d’Alise-Sainte-Reine et de Vitteaux sont des
+établissements médico-sociaux.
+       Madame Sévena RELLAND est la directrice et ordonnatrice en fonction depuis le
+23 octobre 2023 et le siège du CH de la Haute Côte-d’Or est situé à Vitteaux.
+      Il existe une direction commune avec le CH de Semur-en-Auxois et l’EHPAD de
+Moutiers Saint-Jean. Par ailleurs, depuis le 23 octobre 2023, la directrice assure l’intérim de
+l’EHPAD de Laignes.
+        Situé dans le centre de la Côte-d’Or, il présente la particularité d’être sur un territoire
+rural et peu attractif pour les praticiens hospitaliers. Le siège du CH HCO est situé à Vitteaux,
+à 33 km de Montbard et à 50 km de Dijon. Entre le centre hospitalier de Semur-en-Auxois et
+les trois hôpitaux de proximité, les temps de trajet sont de 20 minutes pour se rendre à
+Montbard ; 45 minutes pour se rendre à Châtillon-sur-Seine et 25 minutes pour Saulieu. Entre
+le CHU de Dijon et les trois hôpitaux de proximité, le temps de trajet est de 1h15 depuis
+Montbard ; 1h20 depuis Châtillon-sur-Seine et 1h depuis Saulieu.
+
+
+                 Carte n° 1 : Les sites du centre hospitalier de la Haute Côte-d’Or
+
+
+
+
+                        Source : Centre hospitalier de la Haute Côte-d’Or
+
+
+       Depuis le 1er juillet 2016, le CH HCO fait partie du groupement hospitalier de territoire
+21-52 dont l’établissement support est le CHU de Dijon. C’est dans ce cadre que le CH HCO
+
+
+
+
+                                                  8
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+porte la filière gériatrique et dispose de différentes unités concourant au maintien à domicile. Il
+s’agit d’une filière complète avec les établissements d’hébergement pour personnes âgées
+dépendantes (EHPAD), une filière handicap, de soins à domicile, de service de médecine
+polyvalentes, de soins médicaux et de réadaptation (SMR), et d’un plateau technique.
+         Dans le cadre de la direction commune avec le centre hospitalier de Semur-en-Auxois,
+plateau technique du nord Côte-d’Or, il entretient des liens étroits avec ce dernier, notamment
+sur la filière obstétrique.
+       L’offre de consultations médicales du CH HCO est étoffée et est répartie sur les trois
+hôpitaux de proximité.
+
+
+ Carte n° 2 : L’offre sanitaire et médico-sociale des hôpitaux du Nord Côte-d’Or au 1er juillet 2025
+
+
+
+
+         Source : CH HCO – rapport EPRD 2026
+
+
+
+
+                                                 9
+                                                           CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+                   Une activité en évolution avec le développement de l’ambulatoire
+
+        Le CH HCO propose des unités d’hospitalisations à temps plein et à temps partiel en
+plus d’avoir une activité ambulatoire. Sur la période, l’activité a diminué principalement en
+raison de la baisse du capacitaire et du développement de l’ambulatoire :
+
+
+                                 Tableau n° 1 : Evolution de l’activité 2019/2025
+
+                                                                          2019                       2025
+                                                              Données        Capacitaire   Données      Capacitaire
+                                                           MCO
+ Médecine Hospitalisation Complète - Nombre de séjours
+ (RUM)                                                           3 170                      1 953
+                                                                                 107                        84
+ Médecine Hospitalisation Complète - Nombre de
+ journées                                                        28 254                    19 514
+ Surveillance continue - Nombre de séjours (RUM)                  428                        320
+                                                                                  5                         5
+ Surveillance continue - Nombre de journées                      2 215                      2 052
+ Unité d'Hospitalisation Courte Durée - Nombre de
+ séjours (RUM)                                                   1 532                      1 473
+                                                                                  3                         3
+ Unité d'Hospitalisation Courte Durée - Nombre de
+ journées                                                         236                        282
+ Total Hospitalisation Complète - Nombre de séjours
+ (RUM)                                                           5 130           115        3 746           92
+ Total Hospitalisation Complète - Nombre de journées             30 705                    21 848
+ Nombre de séjours Hospitalisation Partielle                      297             4          435            6
+                                                           SMR
+ Nombre de séjours (RUM) Hospitalisation Complète                1 369                      1 241
+                                                                                 124                        106
+ Nombre de journées Hospitalisation Complète                     40 136                    34 361
+ Nombre de séjours Hospitalisation Partielle                     1 950            8         3 492           13
+                                       ACTIVITES SPECIFIQUES - SANITAIRE
+ Urgences - Nombre de passages                                   11 679                    12 110
+ SMUR - Nombre de sorties                                         245                        270
+ IVG - Nombre de séjours (RUM)                                    23                         37
+ Centre Périnatal de Proximité - File active                     1 302                      2 177
+ Centre Périnatal de Proximité - Nombre de consultations         3 887                      5 079
+ Permanence d'Accès aux Soins de Santé (PASS) - File
+                                                                                             197
+ active
+ Education Thérapeutique du Patient (ETP) - File active                                      54
+ Consultations Mémoire - File active                                                         503
+ Equipe Mobile de Gériatrie (EMG) - Nombre de
+                                                                  266                        254
+ sollicitations
+ Equipe Mobile de Soins Palliatif (EMSP) - Nombre
+                                                                 5 972                      6 052
+ d'interventions
+
+
+
+
+                                                            10
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                                                                            2019                   2025
+                                                IMAGERIE MEDICALE
+ Scanner - Nombre d'actes                                          4 790                  4 706
+ Radiologie - Nombre d'actes                                      13 564                 11 426
+ Echographie - Nombre d'actes                                      3 528                  1 886
+ Ostéodensitométrie - Nombre d'actes                                                      206
+ Mammographie - Nombre d'actes                                     1 223                  813
+                                                            USLD
+ Nombre de journées                                                 472            30    10 097           30
+                                                            EHPAD
+ Nombre de journées Hébergement Permanent                         233 324          635   200 333          596
+ Nombre de journées Hébergement Temporaire                          674            13     2 810           13
+ Nombre de journées d'Accueil De Jour                              2 579           14     1 988           14
+                                                            SSIAD
+ Nombre de journées                                               22 032           65    30 770           88
+                                                            EAM
+ Nombre de journées                                               32 635           91    32 519           91
+                                                            MAS
+ Nombre de journées                                               14 169           40    13 979           40
+                                           ACTIVITES SPECIFIQUES - ESMS
+ Equipe Spécialisée Alzheimer (ESA) - File active                   134            20     133             20
+ Pôle d'Activité et de Soins Adaptés (PASA) - File active           77             28      65             28
+ PlateForme de Répit (PFR) - File active                            35                    193
+ Centre de Ressource Territorial (CRT) - File active                                      466
+
+Source : CH HCO.
+
+
+        L’activité de l’USLD a commencé en novembre 2019, d’où un écart important. A titre
+de comparaison, en 2024, le nombre de journées était de 9 798. L’activité de l’imagerie
+médicale a diminué sur la période suite à d’importantes difficultés en ressources humaines.
+L’ensemble des sites rencontre des difficultés de recrutement de manipulateurs
+d’électroradiologie médicale. Le centre hospitalier a recouru à des solutions palliatives,
+notamment la télé-interprétation et le fonctionnement de l’imagerie médicale sur trois à quatre
+jours par semaine.
+       En 2024, l’établissement a mis en œuvre son projet médico-soignant (PMS) pour la
+période 2024-2028. Ce projet est commun au centre hospitalier de Semur-en-Auxois et à celui
+
+
+
+
+                                                             11
+                                                      CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+de la Haute Côte-d’Or, et s’inscrit dans la stratégie territoriale du GHT21-523, les deux
+établissements faisant partie du GHT dont l’établissement support est le CHU de Dijon.
+       Le PMS du CH HCO a été pensé dans un contexte géographique et démographique
+propre à la Haute Côte-d’Or afin de définir une stratégie pour les établissements concernés
+déclinée en sept filières.
+
+
+                  Une capacité d’accueil en légère baisse
+
+        Sur la période sous revue, la capacité totale d’accueil a diminué de 3,10 % soit -34 lits
+et places (1 130 lits et places en 2019 contre 1 096 lits et places en 2025).
+        Cette baisse est due à la fermeture de 57 lits et places sur la partie sanitaire à Montbard
+et Châtillon-sur-Seine (en médecine – hospitalisation complète) et la partie hébergement (Alise-
+Sainte-Reine et Vitteaux). Néanmoins, le nombre de lits à domicile a progressé, passant de 85
+en 2019 à 108 à fin 2025.
+
+
+                           Graphique n° 1 : Evolution des capacités au CH HCO
+
+             1200
+
+             1000
+
+              800
+
+              600
+
+              400
+
+              200
+
+                 0
+                       2019          2020      2021        2022        2023       2024        2025
+
+                         Sanitaire          Hébergement           Domicile        Capacités totales
+
+           Source : CRC à partir des données du CH HCO.
+
+
+
+                  Un territoire rural, peu dense et une population vieillissante
+
+       La Haute Côte-d’Or comprend le territoire de l’Auxois-Morvan et du Châtillonnais. Elle
+est constituée majoritairement de territoires ruraux qui forment un ensemble de petites
+communes. Les villes principales sont Montbard, Saulieu, Venarey-les-Laumes et
+
+
+          3
+            Stratégie territoriale du GHT21-52 : coordonner une offre de soins graduée et commune (urgences,
+gériatrie, cardiologie, psychiatrie), lutter contre les déserts médicaux et pallier les contraintes de la démographie
+médicale, déployer des projets régionaux d’accompagnement et de parcours patients.
+
+
+
+
+                                                          12
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+Châtillon-sur-Seine (entre 2 000 et 6 000 habitants). Elle est composée de cinq communautés
+de communes4 :
+- Pays Montbardois (9 981 habitants ; 31 % de la population est âgée de 65 à 80 ans ou plus) ;
+- Pays du Châtillonnais (19 538 habitants ; 29 % de la population est âgée de 65 à
+80 ans ou plus) ;
+- Pays d’Alésia et de la Seine (5 172 habitants ; 28 % de la population est âgée de 65 à 80 ans
+ou plus) ;
+- Communauté de communes de Saulieu-Morvan (7 337 habitants ; 32 % de la population est
+âgée de 65 à 80 ans ou plus) ;
+- Communauté de communes des Terres d’Auxois (15 456 habitants ; 28 % de la population est
+âgée de 65 à 80 ans ou plus).
+      Le territoire est desservi par l’autoroute A6 et la voie ferrée. Par le train, Dijon est à 35
+minutes de Montbard et par la route, à 1h20 de Châtillon-sur-Seine.
+       La population du territoire est estimée à 170 000 habitants : étant compris les
+départements limitrophes de l’Yonne, la Nièvre, l’Aube et de la Haute-Marne.
+
+
+
+
+         4
+             Source : INSEE.
+
+
+
+
+                                                13
+                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+   Carte n° 3 : Espaces urbains et ruraux en Côte-d’Or – Organisation territoriale de l’emploi et
+                répartition de la population sur la zone d’activité (Insee et Inra, 2022)
+
+
+
+
+Source : PMS 2024-2028
+
+
+        La population âgée représente une part importante de la population de la zone
+d’attractivité avec une espérance de vie inférieure à celle de la moyenne nationale. S’y ajoute
+un taux de pauvreté supérieur à celui de la région Bourgogne-Franche-Comté ainsi qu’à celui
+du département.
+
+
+
+
+                                                14
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+ Graphique n° 2 : Taux de pauvreté, répartition de la population et espérance de vie (Insee, 2022 et
+                                              2023)
+
+
+
+
+Source : PMS 2024-2028
+
+
+ Carte n° 4 : Part des personnes âgées dans les EPCI de Bourgogne-Franche-Comté (Insee et Inra
+                                               2022)
+
+
+
+
+Source : PMS 2024-2028
+
+
+
+                    Une offre de soins équilibrée sur le territoire mais tributaire des
+                    contraintes démographiques des professions de santé
+
+        L’offre de soins publique est bien répartie sur le territoire, et elle est étoffée. A l’inverse,
+l’offre de soins libérale est assez préoccupante. Le territoire est classé en zone d’interventions
+prioritaires pour l’installation. La densité médiale est de 156 médecins pour 100 000 habitants
+(ensemble des médecins) soit nettement inférieure aux densités départementale (418) et
+nationale (347)5.
+
+
+         5
+             Source : Professionnels de santé au 1ᵉʳ janvier 2025 | Insee.
+
+
+
+
+                                                           15
+                                               CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+          Graphique n° 3 : Démographie médicale au sein des établissements du CH HCO
+
+
+
+
+                  Source : PMS 2024-2028
+
+
+       Néanmoins, grâce aux coopérations avec le GHT 21-52, du temps médical est mis à
+disposition par le CHU et le centre hospitalier de Semur-en-Auxois ; il est assuré par sept
+médecins pour les disciplines suivantes : anesthésie – réanimation, angiologie, chirurgie et
+oncologie gynécologique, hématologie, endocrinologie et département d’information médicale
+(DIM).
+       Enfin, la démographie paramédicale présente une situation assez similaire à celle du
+personnel médical, même si l’institut de formation en soins infirmiers (IFSI) de Semur-en-
+Auxois et l’institut de formation d’aides-soignants (IFAS) constituent un vivier de recrutement.
+
+
+               Une certification et un projet médico-soignant récents
+
+        En juin 2023, le CH HCO a été certifié par la Haute Autorité de Santé (HAS). Les scores
+atteints pour les trois indicateurs de qualité et de sécurité des soins sont satisfaisants : patient
+98 % ; équipe de soins 91 % et établissement 86 %.
+       Des filières ont été construites à partir du maillage territorial afin d’aller vers le patient.
+Les axes principaux retenus dans le PMS sont les suivants :
+- « consolider les acquis du plateau technique du CH de Semur-en-Auxois ;
+- poursuivre le développement des trois hôpitaux de proximité ;
+- renforcer la prise en charge sanitaire et médico-sociale des fragilités des personnes âgées ;
+- poursuivre le développement de la filière psychiatrie-santé-mentale ;
+- garantir la prise en charge 24h/24 grâce aux structures mobiles d’urgence et de réanimation
+(SMUR) et des services d’accueil d’urgence (SAU) de Semur-en-Auxois et de Châtillon-sur-
+Seine ».
+       Le PMS comprend sept filières et deux axes transversaux :
+
+
+
+
+                                                 16
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+         Tableau n° 2 : Filières déclinées dans le projet médico-social – présentation générale
+
+            Filières                                    CH-HCO et CH de Semur-en-Auxois
+                                - Renforcement de la maternité en proposant des prises en charge de proximité ;
+                                - Développer et organiser la pédiatrie au CH de Semur
+    Filière Femme-Mère-         - Partenaires : médecins et professionnels libéraux, PMI, CPP, CPTS, CHU, réseau
+    Enfant (FME)                périnatal…
+                                - Articulation avec les SMR ;
+                                - Prise en compte des situations de handicap.
+                                - Déploiement d’une équipe mobile et gériatrie (EMG) et une hotline sur tout le territoire
+                                (numéro et courriel unique pour avis gériatrique spécialisé 7j/7) et téléconsultation et
+    Filière gériatrie           téléexpertise ;
+                                - Spécialiser l’accompagnement des personnes âgées.
+                                - Services d’accueil d’urgences (SAU) : parcours patient pour des admissions directes ;
+                                - Articulation des pratiques de prise en charge et protocoles entre les deux SAU : fluidité
+                                dans les échanges, harmonisation des pratiques, plan de formation commun, mise en
+    Filière Urgences et         place d’une revue des situations problématiques.
+    soins critiques
+                                - Articulation des SAU et leur environnement extérieur : réduire les tensions sur les lits
+                                disponibles et l’engorgement des services d’urgences
+
+
+                                - Création d’une unité d’évaluation et de remédiation cognitive afin d’apporter une
+    Filière psychiatrie et      réponse aux troubles du neurodéveloppement ;
+    santé mentale               Création d’un centre médico-psychologique (CMP) pour adolescents ;
+                                Création d’une équipe mobile psychiatrique adulte (EM2PA).
+                                - Développer la chirurgie ambulatoire, améliorer le circuit et le post-opératoire ;
+    Filière chirurgie
+                                - Création d’une filière ortho-gériatrique
+                                - Créer un hôpital de jour SMR et développer un HDJ de médecine sur les sites de
+                                Châtillon-sur-Seine et Saulieu
+    Filière médecine
+                                - Améliorer l’organisation des sorties d’hospitalisation ;
+                                - Faciliter et prioriser l’accès aux avis et consultations dans le Nord Côte-d’Or.
+                                - Définir l’organisation cible de la pharmacie et la décliner par établissement ;
+    Filière plateaux
+                                - Développer l’activité externe du laboratoire ;
+    médicaux-techniques
+                                - Définir l’accès à l’imagerie sur l’ensemble des sites.
+                                - Plan de mobilité durable (réduction des coûts des déplacements entre sites, réduction
+    Axe transversal Filière     des émissions de gaz à effet de serre et des polluants atmosphériques…) ;
+    Responsabilité              - Plan de sobriété énergétique ;
+    Sociétale des
+    Entreprises (RSE)           - Chasse au gaspillage, réduction et valorisation des déchets ;
+                                - Vers une alimentation plus durable.
+                                - Axe fédérer/collaborer (améliorer la politique de recrutement, d’accueil et
+                                d’intégration…)
+    Axe transversal
+                                - Axe collectif au travail (favoriser l’accueil des étudiants, lancer un dynamique par le
+    Attractivité/fidélisation
+                                sport…)
+                                - Axe qualité de vie au travail.
+
+   Source : CRC à partir du PMS 2024-2028.
+
+
+        Après une première année de mise en œuvre, un état d’avancement a été réalisé. Il
+présente la progression des projets par filière. Sur les 26 projets recensés dans les 7 filières,
+seuls trois n’ont connu aucune progression. La progression des 23 autres oscillent entre 10 et
+100 %.
+
+
+
+                                                             17
+                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+               Une gouvernance au fonctionnement régulier
+
+        En tant qu’établissement public de santé, le CH HCO est régi dans son organisation par
+les dispositions des articles L. 6141-1 et R. 6141-10 et suivants du code de la santé publique
+(CSP). Ces articles prévoient que les collectivités territoriales participent à la gouvernance des
+établissements publics de santé, que ces derniers disposent d’un conseil de surveillance et qu’ils
+sont dirigés par un directeur assisté d’un directoire.
+       Sur la période sous revue, le conseil de surveillance s’est régulièrement réuni et a
+délibéré sur les sujets qui lui sont dévolus. Les procès-verbaux sont conformes au dispositif
+réglementaire et n’appellent pas d’observation.
+        Concernant le directoire, il approuve le projet médical et prépare le projet
+d’établissement, conseille le directeur dans la gestion et la conduite de l’établissement. Il veille
+également à la cohérence des projets de pôles avec le projet médical et d’établissement.
+       Sa composition respecte les dispositions réglementaires ; les ordres du jour et les relevés
+de conclusions sont conformes aux dispositions réglementaires et n’appellent pas
+d’observation.
+       Enfin, les autres instances de gouvernance de l’établissement prévues par la
+réglementation sont régulièrement constituées et leur fonctionnement n’appelle pas
+d’observation.
+
+
+               Un effectif global qui diminue mais un personnel médical renforcé
+
+       L’effectif a diminué sur la période sous revue passant de 1 194 en 2019 à 1 134 en 2025.
+Le personnel non médical a diminué de 6,3 % passant de 1 129 à 1 058. A l’inverse, le personnel
+médical (hors interne) est passé de 64 en 2019 à 73 en 2025, soit +14,1 %.
+        Le CH HCO rencontre des difficultés de recrutement dues au manque d’attractivité de
+son territoire. Aussi, la diminution de l’effectif est-elle due à une augmentation des postes
+vacants. Par ailleurs, le CH HCO étant situé à 50 km de Dijon, les diplômés se tournent
+naturellement vers la zone urbaine avec une offre de service plus étoffée (logement, transport,
+services publics municipaux : crèches…).
+
+
+               Procédure
+
+       Le contrôle des comptes et de la gestion du centre hospitalier de la Haute Côte-d’Or sur
+les exercices 2019 et suivants a été inscrit au programme de travaux de la chambre régionale
+des comptes Bourgogne-Franche-Comté par arrêté du président n°2026-02 du
+13 novembre 2025, modifié par arrêté du 21 mai 2026.
+        La chambre régionale des comptes a procédé, dans le cadre de son programme annuel
+de travail, au contrôle des comptes et de la gestion du centre hospitalier de la Haute Côte-d’Or,
+à partir de 2019.
+      Ce contrôle a été ouvert par lettres adressées à Madame Sévena RELLAND,
+ordonnatrice en fonctions, le 10 mars 2026, qui en a accusé réception le 11 mars 2026, et à
+
+
+
+
+                                                18
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+Messieurs Marc LE CLANCHE et Thierry BOURGET, anciens ordonnateurs en fonctions, le
+10 mars 2026, qui en ont accusé réception respectivement les 11 mars et 2 avril 2026.
+       L’entretien d’ouverture de contrôle s’est tenu le 1er avril 2026 en présence de
+l’ordonnatrice en fonctions Mme Sévena RELLAND et des membres de l’équipe encadrante.
+        L’entretien d’ouverture de contrôle avec M. Marc LE CLANCHE s’est tenu le
+8 avril 2026 et avec M. Thierry BOURGET le 20 avril 2026.
+        L’entretien de fin de contrôle s’est tenu avec Mme Sévena RELLAND le 17 juin 2026
+et des membres de l’équipe encadrante.
+        L’entretien de fin de contrôle avec M. Marc LE CLANCHE s’est tenu le 1er juillet 2026
+et avec M. Thierry BOURGET le 2 juillet 2026.
+       Lors de sa séance du 18 août 2026, la chambre a arrêté ses observations provisoires,
+transmises dans leur intégralité à Madame Sévena RELLAND et Messieurs
+Marc LE CLANCHE et Thierry BOURGET.
+       Au regard de l’ensemble des réponses reçues, la chambre, au cours de sa séance du
+6 octobre 2026, a arrêté les observations définitives présentées ci-après.
+
+
+
+
+                                             19
+                                                        CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+1 UNE SITUATION PATRIMONIALE HETEROGENE ET NON
+  ADAPTEE AU CHANGEMENT CLIMATIQUE
+
+       Le centre hospitalier de la Haute Côte-d’Or a une connaissance assez fine des risques
+naturels et technologiques sur son territoire. Pour chacun de ses sites, l’établissement dispose
+d’un rapport Géorisques réalisé en partenariat entre le Ministère de la Transition écologique et
+de la Cohésion des territoires, et le Bureau des Recherches Géologiques et Minières (BRGM)6.
+
+
+                                Tableau n° 3 : Cartographie des risques par site
+
+                                       Châtillon-       Châtillon-
+                                                                                                       Alise-Sainte-
+                     Montbard          sur-Seine        sur-Seine            Saulieu    Vitteaux
+                                                                                                           Reine
+                                         (HP)           (EHPAD)
+                                               Risques naturels identifiés
+                                      Pas de risque
+  Inondation           Existant                           Existant
+                                         connu
+  Remontée de                         Pas de risque                                                    Pas de risque
+                       Inconnu                            Inconnu            Inconnu     Inconnu
+  nappe                                  connu                                                            connu
+  Séisme               Faible            Faible           Faible             Faible       Faible          Faible
+  Mouvements
+                       Inconnu          Inconnu           Inconnu                        Inconnu         Inconnu
+  de terrain
+  Retrait
+                                      Pas de risque                    Pas de risque
+  gonflement des       Modéré                             Modéré                         Modéré           Faible
+                                         connu                            connu
+  argiles
+  Radon                Faible            Faible           Faible           Important      Faible          Faible
+                                                  Risques technologiques
+  Installations
+  industrielles       Concerné       Non concerné      Non concerné
+  classées (ICPE)
+  Canalisations
+  de transport de
+                      Concerné       Non concerné        Concerné                                       Concerné
+  matières
+  dangereuses
+  Pollution des                                                                        Pas de risque
+                      Concerné         Concerné          Concerné          Concerné
+  sols                                                                                    connu
+  Rupture de
+                                                                                         Inconnu
+  barrage
+
+ Source : CRC à partir des rapports Géorisques par site
+
+
+       Si ces rapports dressent une liste des risques par site, ces derniers ne sont pas toujours
+dus au changement climatique qui nécessiterait une adaptation de l’immobilier hospitalier.
+Cependant, des liens peuvent être établis, le changement climatique désignant des changements
+
+
+          6
+            Le BRGM est « l’établissement public de référence dans les applications des sciences de la Terre pour
+gérer les ressources et les risques du sol et du sous-sol dans une perspective de développement durable ». Source :
+Service géologique national | BRGM.
+
+
+
+
+                                                          20
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+de climat (variations de températures à long terme) attribués directement ou indirectement à
+l’activité humaine.
+       En effet, il est admis que les risques naturels sont accrus en raison des changements
+climatiques. C’est notamment le cas pour le radon7 qui est un gaz naturel présent dans les sols
+et qui se libère davantage dans l’atmosphère et dans les bâtiments, sous l’effet de
+l’augmentation des températures qui accélère la fonte du pergélisol8.
+       De même, il existe un lien entre les inondations et le changement climatique9 ; la hausse
+des températures se traduit par une hausse des pluies diluviennes et de remontées de nappes
+phréatiques. Concernant les mouvements de terrain et le retrait-gonflement d’argile (sols
+argileux qui se rétractent en période de sécheresse et gonflent en cas de fortes pluies), ils sont
+également accrus, le facteur déclenchant étant un apport en eau en plus de facteurs de
+prédisposition (géologie, pente...). Ces deux derniers risques engendrent des dégâts
+considérables sur le bâti.
+       Les risques naturels identifiés peuvent avoir une incidence directe sur les sites du
+CH HCO et occasionner de nombreux inconforts pour les usagers/résidents/personnel jusqu’à
+avoir des répercussions sur l’offre de soins.
+         Deux événements majeurs se sont produits sur la période sous revue, en 2024 :
+l’inondation sur le site de Montbard et la tempête de grêle sur le site de Vitteaux. Les autres
+sinistres n’ont pas de lien direct avec les changements climatiques (choc de véhicules,
+infiltrations, dégâts des eaux ou encore vandalisme).
+       Concernant le site de Montbard, suite à la crue de la Brenne, les installations techniques
+de la balnéothérapie ont été endommagées et durant 20 mois, l’offre de soins a été fortement
+dégradée. Sur le site de Vitteaux, de nombreux dégâts ont été constatés sur la toiture, les enduits,
+les volets et sur les véhicules présents stationnés sur le site le jour du sinistre (véhicules du
+personnel/visiteurs et ceux appartenant à l’établissement).
+
+
+
+1.1 Un patrimoine immobilier vétuste et présentant de grands enjeux
+    immobiliers
+
+        En 2022, un audit patrimonial a été réalisé, suivi en 2023 d’un rapport relatif à la
+transformation et la diversification de l’offre médico-sociale publique en Haute Côte-d’Or.
+A partir de ces travaux, un projet de transformation de l’offre sanitaire et médico-social a été
+présenté en 2025. Il s’agit d’une restructuration d’ampleur, qui devrait aboutir à l’élaboration
+d’un schéma directeur immobilier et d’un plan pluriannuel d’investissement.
+       Il ressort de l’audit que le patrimoine immobilier du CH HCO est très hétérogène et
+vétuste dans son ensemble. Les bâtiments sont anciens et n’offrent plus les standards attendus
+
+
+
+
+         7
+         Qu'est-ce que le radon ? Ce gaz dangereux que l'on trouve dans les habitations. IQAir | IQAir France.
+         8
+         Pergélisol : sol gelé en permanence sur une grande profondeur.
+       9
+         Inondation : à quoi s’attendre et comment s’adapter ? | Centre de ressources pour l’adaptation au
+changement climatique.
+
+
+
+
+                                                     21
+                                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+    en matière d’hébergement, de confort, de performance énergétique et de conformité
+    réglementaire.
+            Parmi les fragilités identifiées, l’audit cite des lacunes sur la performance thermique,
+    l’obsolescence des équipements techniques, des incompatibilités entre l’organisation spatiale
+    et les exigences de la prise en charge des bénéficiaires de l’activité.
+          Au 31 décembre 2025, le taux de vétusté consolidé était de 76,22 % pour l’ensemble du
+    bâtiment principal du CH HCO contre 67,21 % en 2019.
+
+
+                               Tableau n° 4 : Taux de vétusté des bâtiments par site (en %)
+
+                       Bâtiment principal      EHPAD                SSIAD            USLD                 EAM                 MAS
+                        2019       2025     2019     2025      2019     2025     2019     2025     2019         2025   2019         2025
+Site de Montbard        63,05%    74,27%    43,26%   57,81%                      43,78%   55,65%
+Site de Châtillon-
+                         67,7%    75,52%    56,84%   75,41%
+sur-Seine
+Site de Saulieu         67,77%    76,18%    56,32%   80,50%   84,73%    87,68%
+Site d'Alise-Sainte-                                           100,00
+                        98,35%    98,55%    86,68%   95,97%             65,48%                     87,09%   94,87%
+Reine                                                              %
+Site de Vitteaux        68,08%    79,89%    33,65%   59,84%                                        45,93%   59,25%     26,04%   49,66%
+
+Total CH HCO
+                        67,21%    76,22%    60,48%   72,62%   84,94%    87,14%   43,78%   55,65%   72,11%   76,71%     26,04%   49,66%
+bâtiments
+
+    Source : Taux de vétusté CH HCO.
+
+
+
+    1.1.1 L’hôpital de Montbard : un site enclavé et une situation patrimoniale complexe
+
+            L’hôpital de proximité de Montbard accueille un service de médecine polyvalente et
+    gériatrique, les SMR (soins médicaux et de réadaptation) polyvalent, cardiologie et gériatrique,
+    un service d’imagerie médicale et un EHPAD. Le nombre de lits et places a diminué sur la
+    période, passant de 211 en 2019 à 198 lits et places à fin 2025. Les services les plus touchés par
+    cette baisse sont la médecine polyvalente (-5 lits et places), la médecine gériatrique en
+    hospitalisation complète (-9 lits et places) et le SMR cardiovasculaire (-7 lits et places).
+            Trois bâtiments composent le site, dont deux de part et d’autre d’une voie publique, et
+    qui sont reliés par une passerelle. Ayant connu de nombreuses évolutions dont la fermeture de
+    plusieurs services (urgences, médecine, chirurgie et maternité), les locaux sont peu fonctionnels
+    et une partie est désaffectée (fermeture de deux étages).
+
+
+
+
+                                                               22
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                           Photo n° 1 : Hôpital de proximité de Montbard
+
+
+
+
+                             Source : crédit photo France 3 Bourgogne-Franche-Comté
+
+
+         La communication entre les bâtiments n’est pas très aisée et un des bâtiments
+(bâtiment B) présente une vétusté avancée (huisseries, sols, isolation thermique inefficace,
+infiltration) en plus d’être en bordure de la Brenne (cf. inondations de 2024). Au 4 ème étage de
+ce bâtiment, 28 lits d’EHDAP sont installés dont 6 chambres individuelles avec une salle d’eau
+partagée et 11 chambres doubles avec un cabinet de toilette.
+       Le bâtiment B présente un niveau de confort moindre pour les résidents par rapport aux
+deux autres où les chambres sont plus conformes.
+        Sur le plan énergétique, les bâtiments sont chauffés par trois chaudières au gaz.
+La consommation d’énergie est assez élevée et suite à la crise énergétique de 2022, le coût de
+l’énergie a fortement progressé. A partir de 2024, le coût de l’énergie a commencé à diminuer
+en raison d’une baisse de la consommation. Selon l’établissement, cette diminution s’explique
+par les aléas climatiques. En effet, sauf pour quelques sites, il n’y a pas de travaux relatifs à
+l’énergie (isolation) ou d’investissement (pompe à chaleur).
+
+
+              Graphique n° 4 : Consommation et coût de l’énergie site de Montbard
+
+                 3500000                                                 450 000,00 €
+                 3000000                                                 400 000,00 €
+                                                                         350 000,00 €
+                 2500000
+                                                                         300 000,00 €
+                 2000000                                                 250 000,00 €
+                 1500000                                                 200 000,00 €
+                                                                         150 000,00 €
+                 1000000
+                                                                         100 000,00 €
+                  500000                                                 50 000,00 €
+                       0                                                  0,00 €
+                             2020       2021   2022    2023       2024
+
+                             Consommation élec (kWh)    Consommation gaz (kWh)
+                             Coût élec (€)              Coût gaz (€)
+
+              Source : CRC à partir des données CH HCO – données 2019 et 2025 non communiquées
+
+
+
+
+                                                  23
+                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+       La situation patrimoniale du site du Montbard peut être qualifiée de complexe en raison
+des locaux désaffectés au sein de l’établissement, du manque de fonctionnalité, de sa vétusté
+avancée en plus d’être sujet à des inondations pour le bâtiment B.
+
+
+                               Schéma n° 1 : Plan site de Montbard
+
+
+
+
+                          Source : CH HCO
+
+
+
+1.1.2 Le site de Châtillon-sur-Seine : un centre hospitalier et un EHPAD à rénover
+
+       Le site de Châtillon-sur-Seine regroupe deux sites : Sordel où se trouve l’hôpital de
+proximité et La Douix où se trouve l’EHPAD. La capacité totale est de 226 lits et places à fin
+2025, dont 140 pour l’EHPAD.
+        D’une surface de 10 896 m², le site Sordel a été construit en 1981 et accueille des
+activités exclusivement sanitaires (médecine, urgences, imagerie médicale, centre périnatal de
+proximité…). Plusieurs zones de ce bâtiment sont aujourd’hui désaffectées : l’ancien bloc
+opératoire, le service de réanimation et le laboratoire.
+         L’EHPAD date de 1990. Il s’agit d’un bâtiment d’une superficie de 6 113 m² et de deux
+étages à proximité immédiate du cours d’eau de La Douix, qui accueille uniquement des
+activités médico-sociales. Le site est vétuste, la toiture est en assez mauvais état (nombreuses
+infiltrations dues à une toiture végétalisée). Le bâtiment est très mal isolé, les températures sont
+froides l’hiver et chaudes l’été. Les huisseries sont vétustes et aucune d’elles ne dispose de
+films ou rideaux protecteurs. Si une isolation devait être faite, elle ne serait possible que par
+l’intérieur et aurait pour conséquence une réduction du nombre de places disponibles.
+        Concernant le confort, les sanitaires ne sont pas adaptés car non accessibles aux
+résidents en fauteuil ou en déambulateur. De même, l’existence de pentes dans les douches
+provoque des écoulements d’eau dans les chambres. Enfin, en raison de la proximité du cours
+d’eau, le sous-sol du bâtiment où se situe la chaufferie a déjà été inondé.
+       Pour les deux sites, la chaufferie fonctionne au gaz mais de nombreux
+dysfonctionnements ont conduit à un arrêt temporaire. Les installations étant très vétustes, une
+chaudière de secours a été réservée durant la période hivernale afin de prévenir tout risque de
+
+
+
+                                                24
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+chauffage et d’eau chaude sanitaire. Plusieurs sites du CH HCO sont concernés et c’est à la
+suite d’une panne importante sur le site d’Alise Sainte-Reine en mars 2025 que ce dispositif a
+été déployé.
+        En 2026, la garantie d’approvisionnement en électricité n’étant plus assurée,
+l’établissement a lancé les travaux de remplacement du Tableau Général Basse Tension (TGBT)
+sur le site Sordel.
+
+
+                 Graphique n° 5 : Consommation et coût de l’énergie site de Châtillon
+
+          3 000 000                                                                         900 000,00 €
+                                                                                            800 000,00 €
+          2 500 000
+                                                                                            700 000,00 €
+          2 000 000                                                                         600 000,00 €
+                                                                                            500 000,00 €
+          1 500 000
+                                                                                            400 000,00 €
+          1 000 000                                                                         300 000,00 €
+                                                                                            200 000,00 €
+           500 000
+                                                                                            100 000,00 €
+                 0                                                                           0,00 €
+                         2020          2021             2022          2023        2024
+
+                      Consomation élec Sordel (kWh)                 Consomation élec La Douix (kWh)
+                      Consomation gaz Sordel (kWh)                  Consomation gaz La Douix (kWh)
+                      Coût cumulé gaz et élec 2 sites
+
+         Source : CRC à partir des données CH HCO – données 2019 et 2025 non communiquées
+
+
+
+1.1.3 Le site d’Alise-Sainte-Reine : un bâtiment très vétuste et inadapté aux besoins
+      des résidents et usagers
+
+      Composé de six bâtiments, seuls deux construits respectivement en 1976 et 1995 sont
+occupés. Les autres bâtiments sont inoccupés et sont dans un état de dégradation avancée.
+        Par ailleurs, étant bâtie sur un terrain en pente, une partie des bâtiments occupés est
+semi-enterrée et présente des problèmes d’humidité, notamment des remontées capillaires et
+des infiltrations. Les huisseries, les sols et le chauffage au gaz sont vétustes. De même, le réseau
+d’eau chaude sanitaire est obsolète. Aucune rénovation importante de ce site n’a été réalisée sur
+la période sous revue.
+       Le nombre de lits et places a diminué sur la période passant de 221 en 2019 à 191 en
+2025 (-30 places en hébergement permanent).
+        Outre la vétusté des locaux, les bâtiments sont peu fonctionnels et peu confortables. Le
+bâtiment de 1976 n’est pas satisfaisant : manque d’espaces, chambres doubles en grand nombre,
+sanitaires sommaires (absence de douches individuelles). Le bâtiment de 1995 est
+moyennement satisfaisant avec un nombre important de chambres doubles, des sanitaires non
+adaptés, des douches communes.
+
+
+
+
+                                                               25
+                                                 CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+        L’EAM est situé entre deux niveaux de l’EHPAD. Les voies d’accès aux bâtiments sont
+étroites et ne permettent pas systématiquement à deux véhicules de se croiser, ce qui constitue
+une contrainte d’accessibilité pour les différents usagers du site.
+        Le site d’Alise Sainte-Reine ne répond plus aux besoins réglementaires et sécuritaires
+d’un établissement médico-social en raison de son architecture, de son caractère patrimonial
+qui rend complexe une sécurisation du site sans accord de l’Architecte des Bâtiments de France
+(ABF). En effet, la partie inoccupée du site abrite une chapelle, une apothicairerie et une
+bibliothèque. Sont conservés une collection de faïence, de flacons contenant des produits de
+l’ancienne pharmacopée, de vêtements sacerdotaux classés et un fonds de plus de 2 000
+ouvrages ainsi que dix tableaux du martyre de Sainte Reine.
+
+
+                              Photo n° 2 : Site d’Alise Sainte-Reine
+
+
+
+
+                    Source : Audit patrimonial
+
+
+
+
+                                                  26
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+1.1.4 Le site de Vitteaux : un EHPAD à rénover
+
+       Le site de Vitteaux est composé de cinq bâtiments dont trois accueillent les résidents.
+Un premier construit en 1990 « Bâtiment Gaston Vincent » qui accueille l’EHPAD, l’Orangerie
+extension du bâtiment Gaston Vincent construite en 2000 et le bâtiment EAM/MAS construit
+en 2010. Les deux autres bâtiments sont très anciens : Sainte-Anne (entre 1657 et 1912) et
+l’Ancien couvent (1748). Ces deux derniers n’accueillent aucune activité sanitaire et/ou
+médico-sociale.
+       La capacité totale est de 245 lits et places dont 214 pour l’EHPAD (accueil de jour,
+hébergement temporaire et permanent) et 66 pour le EAM et la MAS.
+        Le bâtiment EAM/MAS est récent, bien conçu et répond aux besoins des résidents.
+De même, celui de l’Orangerie est jugé satisfaisant suite à des travaux d’adaptation et de
+transformation des locaux.
+        Le bâtiment Gaston Vincent qui accueille la partie EHPAD est vétuste. Les installations
+sanitaires sont sommaires, comportant uniquement des toilettes et lavabos. Cependant, il existe
+quelques salles d’eau avec douche mais elles sont peu nombreuses. Enfin, les huisseries sont
+vétustes rendant l’isolation peu efficace.
+         Une chaudière à biomasse alimente l’ensemble de l’établissement.
+        Comme évoqué supra, un orage de grêle en 2024 a endommagé les bâtiments de
+l’EHPAD et du EAM/MAS. De nombreux impacts ont été constatés sur les toitures, les murs
+et les huisseries.
+
+
+1.1.5 Le site de Saulieu : un site très ancien et peu fonctionnel
+
+       Le site de Saulieu est composé de quatre bâtiments : le bâtiment Sainte-Catherine datant
+de 1748 et le bâtiment Geoffroy Jacques de 1979. Ces deux bâtiments constituent l’hôpital de
+proximité. Quant à l’EHPAD, il est réparti sur deux sites : le bâtiment Dr Lavault bâti en 1781
+et « Les trois sources » construit en 1989.
+        Fin 2025, le nombre de lits et places était de 193 lits et places dont 89 pour l’EHPAD.
+C’est le seul site du CH HCO où le nombre de lits et places a augmenté (158 lits et places dont
+66 pour l’EHPAD en 2019).
+        La situation des bâtiments est peu satisfaisante, avec de nombreuses chambres doubles
+et des douches communes. Les locaux sont vétustes et peu fonctionnels. Aucune rénovation
+significative n’a été réalisée sur ce site. Un projet de rénovation avait été lancé en 2017 mais il
+n’a pas été poursuivi malgré le dépôt d’un permis de construire.
+      En 2026, le site de Saulieu est le seul à avoir été retenu pour une réhabilitation du secteur
+médico-social à hauteur de 25,8 M€ (cf. supra).
+
+
+
+
+                                                27
+                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+1.2 L’exemple de la canicule de juin 2026 : des mesures de protection des
+    patients et résidents les plus vulnérables qui ne constituent pas une
+    réponse pérenne
+
+       Afin de protéger les patients, résidents et le personnel des différents sites, le CH HCO a
+mis en œuvre une série de mesures durant l’épisode caniculaire de juin 2026 :
+       - le renfort de personnel en fonction des besoins notamment pour assurer l’hydratation ;
+        - l’adaptation des protocoles médicaux et prescriptions médicales notamment sur les
+diurétiques et la diminution de la durée du jeûne à 2h pour les patients attendus dans les blocs
+opératoires ;
+       - la mise en place d’équipements de protection individuelle (EPI) spécifiques et de
+matériel supplémentaire (brumisateurs, vêtements en coton, ventilateurs, climatiseur
+mobile…) ;
+        - l’installation de locaux « refuges » (lieux climatisés) sur les différents sites et qui
+s’adressent au personnel, aux patients et aux résidents ainsi qu’à des personnes extérieures sur
+demande. Sur le site de Châtillon, l’ancienne pharmacie du self est climatisée et accueille le
+personnel et les résidents. A Montbard, des salles de réunion climatisées accueillent les
+résidents et patients. La réponse de l’établissement consiste à changer de destination les lieux
+et salles climatisés ;
+      - la protection des équipements et matériels sensibles (imagerie, chambres froides,
+groupes électrogènes de secours). Certains sont vétustes, d’autres plus récents.
+       Des relevés de températures ont été réalisés :
+
+
+
+
+       Source : CH HCO.
+
+
+        Les mesures prises lors de cet épisode caniculaire ont répondu à l’urgence de la
+situation : protéger les plus vulnérables, notamment les personnes âgées, ou encore changer la
+destination des locaux pour en faire des espaces de refuge. Pour faire face aux fortes chaleurs,
+le centre hospitalier s’est appuyé sur son plan de gestion des tensions hospitalières et des
+situations sanitaires exceptionnelles (PGTHSSE), dont la dernière mise à jour datait de mai
+2026. Dans ce plan, les risques et menaces cités supra sont détaillés comme suit :
+       Le PGTHSSE comprend un dispositif ORSAN – Organisation de la réponse au système
+de santé – qui est un dispositif de planification de la conduite de crise. Il est constitué de cinq
+plans opérationnels dont le plan EPI-CLIM qui a pour objet la gestion des tensions dans l’offre
+de soins en situation d’épidémie et de phénomène climatique (canicule, grand froid). La
+conduite à tenir y est détaillée ci-dessous :
+
+
+
+
+                                                28
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                  Tableau n° 5 : Extrait Volet EPI-CLIM – mission du CH HCO
+
+
+
+
+Source : PGTHSSE du CH HCO.
+
+
+        Néanmoins, la chambre relève que l’établissement ne dispose pas encore d’un plan bleu
+prévu à l’article L. 311-8 du code de l’action sociale et des familles et obligatoire depuis la
+canicule de 2003 (article D. 312-160 du même code). Le plan bleu est un plan global de gestion
+des risques des établissements médico-sociaux pour faire face à tout type de crises et de
+situations sanitaires exceptionnelles (SSE) susceptibles de les toucher (épidémies, catastrophes
+naturelles…). Afin de se mettre en conformité avec la réglementation, l’élaboration du plan
+bleu a été engagée à l’été 2026. Pour ce faire, l’établissement est accompagné par un prestataire
+de service. La restitution des travaux est prévue pour la fin de l’année 2026 pour les sites de
+Saulieu, Alise Sainte-Reine, Montbard et Châtillon-sur-Seine. Pour le site de Vitteaux, le
+lancement de l’élaboration du plan est prévu en fin d’année 2026.
+
+
+
+
+                                               29
+                                                   CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+       Chaque EHPAD doit disposer de son plan en fonction de son exposition aux risques,
+qui permet de mettre en œuvre rapidement les mesures indispensables au fonctionnement
+habituel de la structure. A ce titre, il doit10 :
+      - identifier les risques susceptibles d’affecter l’établissement et anticiper les
+conséquences sur le fonctionnement et la prise en charge des résidents ;
+       - prévoir les dispositions pour adapter au mieux son organisation et garantir la prise en
+charge des résidents ;
+       - améliorer la réactivité en cas d’alerte ;
+        - assurer la meilleure prise en charge possible des résidents, préserver leur sécurité en
+cas de crise et veiller au maintien de leurs droits dans toutes les situations.
+        L’établissement a indiqué que le plan bleu est en cours d’écriture pour l’ensemble des
+EHPAD. Suite aux différents épisodes caniculaires de l’été 2026, la chambre invite
+l’établissement à produire ce plan dès 2027, rappelant qu’il est obligatoire depuis 2003.
+
+
+
+1.3 Un ambitieux projet de réhabilitation complète du patrimoine et un
+    schéma directeur immobilier en cours d’élaboration
+
+
+1.3.1 De fortes attentes en termes de confort pour les établissements médicaux-
+      sociaux
+
+        L’audit patrimonial propose divers scénarii de réhabilitation des sites du centre
+hospitalier. L’adaptabilité des bâtiments aux changements climatiques est prise en compte dans
+le projet pour le bâti et le recours aux énergies renouvelables.
+       Il s’agit d’un projet de modernisation de l’offre médico-sociale sur les cinq sites.
+L’objectif est d’améliorer l’accueil et la prise en charge des personnes âgées et en situation de
+handicap, de renforcer le maillage territorial et de proposer des solutions d’accueil répondant
+aux besoins.
+       Ce programme immobilier comprend la rénovation et la reconstruction d’EHPAD et
+d’unités spécialisées. La dépense totale est estimée à 100 M€ sur 10 ans avec un démarrage des
+études par le site de Saulieu en 2026.
+        Selon les sites, entre trois à six hypothèses ont été formulées allant de la réhabilitation
+de l’existant jusqu’à la construction neuve.
+       Dans son projet, l’établissement souhaite apporter une réponse au manque de confort
+des EHPAD souligné supra. Les attentes concernent les bâtiments, l’emplacement et le
+capacitaire « projeté ».
+       Pour les bâtiments, l’objectif est de disposer de chambres et salles d’eau individuelles,
+d’espaces collectifs, d’espaces extérieurs. Pour répondre au changement climatique, les
+
+
+       10
+            Guide-Plan-bleu-en-Ehpad-.pdf – publication du 22 décembre 2022.
+
+
+
+
+                                                     30
+             26-073
+             RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+             bâtiments devront garantir une étanchéité à l’air, à l’eau, une isolation performante en toute
+             saison. Concernant leur localisation, ils devront être à proximité des activités sanitaires et être
+             faciles d’accès par le réseau routier et/ou ferré.
+                    D’ici fin 2026, l’établissement prévoit le lancement du programme de rénovation du site
+             de Saulieu pour un montant de 25,8 M€ uniquement pour le secteur médico-social (le projet
+             global étant de 42 M€ comprenant le secteur sanitaire) conformément à la décision favorable
+             de l’ARS.
+
+
+             1.3.2 De la réhabilitation des bâtiments existants à des constructions neuves,
+                   une pluralité de scénarii
+
+                     L’établissement a été accompagné par la société SETEC11, dans le cadre du
+             rapport Chappuis portant majoritairement sur le secteur médico-social, puis par la société
+             A2MO12 à compter de 2026 ainsi que SOHO Architecture13, agence multi-secteurs ayant une
+             expertise dans le domaine de la santé.
+                      Par site, sont proposées jusqu’à trois hypothèses :
+
+
+                    Tableau n° 6 : Tableau synthétique du projet de transformation du secteur médico-social
+
+                 Hypothèse 1 – rafraichissement et           Hypothèse 2 – démolition et             Hypothèse 3 – extension
+   Sites                                                                                                                              Avantages / inconvénients
+                         restructuration                        construction neuve                           neuve
+                Bâtiment J, E et F :                     Bâtiment B : démolition et                Bâtiment J, E et F :             Augmentation capacitaire
+                - transformation de chambres doubles     construction bâtiment neuf                - rafraichissement tous les      189 à 219 places
+                en chambres simples                                                                niveaux ;                        (dont +34 lits EHPAD)
+                - réorganisation espaces communs et
+                salles de soins                                                                    - rénovation sanitaire mise en
+Montbard                                                                                           conformité PMR
+                Bâtiment E et F :
+                - regroupement des unités d'EHPAD                                                  - rénovation salles de bain
+                                                                                                   communes
+                                                                                                   - construction extension
+                Restructuration Bâtiment La Douix        Démolition et construction neuve                                           Stabilisation du capacitaire
+                - rafraichissement de tous les niveaux   - démolition et extension neuve ailes                                      EHPAD
+Châtillon-      - transformation des chambres            Sud-ouest et est                                                           Nuisances liées aux opérations
+sur-Seine       doubles en chambres simples                                                                                         de démolition
+                - mise en conformité salles d'eau
+
+                Bâtiment Gaston Vincent :                Bâtiment Gaston Vincent :                 Bâtiment EAM / MAS :             Les opérations de démolition
+                - transformation des chambres            - transformation des chambres             - intervention confort           génèreront des nuisances
+                doubles en chambres simples ;            doubles en chambres simples ;             été/hiver ;                      importantes (bruit,
+                - rénovation des salles de bain,         - rénovation des salles de bain,          - création de deux extensions    déplacements de lits..)
+Vitteaux        intégration de douches                   intégration de douches                                                     Capacitaire EHPAD en baisse
+                                                                                                   totalisant 65 places EAM
+                - réorganisation des espaces communs     - réorganisation des espaces communs      Augmentation du capacitaire      en raison des transformations
+                et rafraichissement de tous les          et rafraichissement de tous les niveaux   +65 places EAM -18 places        Augmentation des places EAM
+                niveaux                                                                            EHPAD
+
+
+
+                      11
+                        SETEC spécialiste dans l’assistance aux maîtres d’ouvrage publics et privés dans le management de
+             grands projets. Dans le secteur de la santé, le groupe réalise des schémas directeur immobilier (SDI), construction,
+             extension et rénovation d’établissement de santé…
+                     12
+                        A2MO : le groupe dispose d’une expérience dans le domaine de la santé et médico-social : construction
+             du nouvel hôpital CHRU de Nancy, reconstruction de l’hôpital du groupe hospitalier Littoral Atlantique ou encore
+             AMO, construction du centre gérontologique du Roussillon.
+                     13
+                        SOHO Architecture : construction EHPAD et SMR Montfermeil, construction EHPAD et résidence
+             autonomie de Valdahon.
+
+
+
+
+                                                                                31
+                                                                       CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+              Hypothèse 1 – rafraichissement et          Hypothèse 2 – démolition et      Hypothèse 3 – extension
+   Sites                                                                                                                  Avantages / inconvénients
+                      restructuration                       construction neuve                    neuve
+             Bâtiment EAM / MAS :
+             - intervention de confort été/hiver ;
+             - création de deux extensions
+             totalisant 20 places
+             - Stabilisation du capacitaire global
+             +20 places EAM - 18 places EHPAD
+
+
+             Morvan - Geoffroy Jacques :                                                Si construction neuve,          Si la construction est retenue,
+             - transformation des chambres                                              abandon du site les 3 sources   création de 90 places d'EHPAD
+             doubles en chambres simples                                                Surface 5 200 m² ; 90 lits,     et regroupement des unités
+             - ré novation des salles de bain,                                          bâtiment sur 3 niveaux et       d'EHPAD au sein d'un seul
+             intégration de douches                                                     emprise au sol 1 800 m²         bâtiment
+             Morvan construction neuve :
+Saulieu      - création d'un projet de 90 chambres
+             d'EHPAD
+             Bâtiment 3 sources rafraichissement
+             des chambres EHPAD
+             Augmentation du capacitaire +71
+             places et + 46 lits EHPAD
+
+
+             Bâtiment 1976 :                         -Transfert EAM vers Vitteaux (65                                   Transfert de places EAM vers
+             - transformation des chambres           places)                                                            Vitteaux permet de rééquilibrer
+             doubles en chambres simples             - création d'un nouvel EHPAD,                                      l'offre sur le site
+             - rénovation des salles de bains,       foncier à trouver                                                  Mais le site n'est pas adapté à
+             intégration de douches,                                                                                    l'activité médico-sociale
+              - réorganisation des espaces
+             communs et rafraichissement de tous
+             les niveaux
+             Bâtiment 1995 :
+             - rénovation des salles de bain,
+             intégration de douches ;
+             - transfert de 20 places EAM vers
+             Vitteaux
+             - réorganisation du EAM en RDC
+Alise-       OU
+Sainte-      Bâtiment 1976 :
+Reine        - transformation des chambres
+             doubles en chambres simples
+             - rénovation des salles de bains,
+             intégration de douches,
+              - réorganisation des espaces
+             communs et rafraichissement de tous
+             les niveaux
+             - transfert de 40 places EAM
+             Bâtiment 1995 :
+             - rénovation des salles de bain,
+             intégration de douches ;
+             - transfert de 25 places EAM vers
+             Vitteaux
+             - réorganisation du EAM en RDC
+
+
+
+Source : Audit patrimonial phase 2 : réflexion sur la répartition des entités par bâtiments et par site dernière version en
+date du14 septembre 2022.
+
+
+                   Les objectifs de ce plan de transformation/réhabilitation des bâtiments sont les suivants :
+           la réduction des déperditions énergétiques l’hiver, la réduction des surchauffes lors des périodes
+           estivales (dès le printemps), l’utilisation de l’énergie de la ventilation et de l’air vicié pour
+           chauffer l’air neuf (inverse en été), la réduction de l’utilisation d’énergies pour le chauffage et
+           le rafraichissement et l’augmentation du confort thermique.
+
+
+
+
+                                                                          32
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+       Outre les transformations de chambre, l’intégration de salles de bain ainsi que la
+rénovation de sanitaires, les travaux de rafraichissement, un volet adaptation au changement
+climatique sont prévus :
+         - l’isolation thermique des parois extérieures (si possible) ;
+         - l’installation de centrales de traitement d’air (CTA) ;
+         - la reprise des menuiseries ;
+         - l’installation de brise-soleil ou de volets roulants sur l’ensemble des vitrages ;
+         - l’installation d’éclairages économes en énergie,
+       - un complément de chauffage (autre que le fioul et/ou gaz) notamment par la création
+de chaufferies en biomasse.
+        Pour les hypothèses de constructions nouvelles, les préconisations de la RE2020 sont
+prises en compte. Mise en œuvre en 2020, la RE2020 est la réglementation énergétique et
+environnementale de l’ensemble des constructions neuves. Trois objectifs sont poursuivis : un
+objectif de sobriété énergétique, une diminution de l’impact carbone et une garantie de confort
+en cas de forte chaleur.
+        Le projet tel que présenté comporte un volet bâtimentaire avec les préoccupations
+relatives au changement climatique.
+        Par ailleurs, lors de l’instruction, la chambre a relevé qu’une étude de faisabilité en
+matière de performance énergétique était en cours pour la création d’une centrale
+photovoltaïque sur le site du centre hospitalier de Châtillon-sur-Seine (installation de panneaux
+solaires sur les toitures et les autres surfaces disponibles notamment les zones de
+stationnement). La synthèse et la restitution finale de cette étude sont en cours d’élaboration.
+      L’objectif est de parvenir à l’autoconsommation après une phase de diminution des
+consommations.
+
+
+1.3.3 Mais un coût estimé important et au financement à sécuriser
+
+         Le projet global est estimé à 100 M€ environ répartis comme suit :
+
+
+                Tableau n° 7 : Chiffrage au 9 juin 2026 pour le secteur médico-social
+
+                   En € HT                                              2019
+
+                   Montbard                                                27 000 000
+                   Châtillon-sur-Seine                                     27 000 000
+                   Vitteaux                                                    6 000 000
+                   Alise-Sainte-Reine                                      13 000 000
+                   Saulieu                                                 25 850 000
+                   Total                                                   98 850 000
+
+                  Source : Chiffrage CH HCO – présentation projet de transformation de l’offre du CH HCO
+
+
+
+
+                                                   33
+                                             CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+       Concernant les cofinancements, l’établissement envisage l’utilisation de fonds propres
+à hauteur de 8,8 M€, un recours à l’emprunt pour 34,1 M€, le solde étant financé par des
+subventions. Le niveau de cofinancement envisagé, soit environ 57 % du coût HT du projet,
+semble très élevé.
+       Lors de la présentation du premier PGFP 2026 à l’ARS, dans lequel figurait le projet
+global à 100 M€, cette dernière n’a pas accepté ledit projet jugeant que si la trajectoire
+financière de l’établissement semble être favorable (évolution prudente des recettes et évolution
+maîtrisée des dépenses), les hypothèses de financement sur lesquelles repose la réalisation du
+projet manquent de réalisme.
+         En effet, les prévisions de subventions atteignent des niveaux élevés (dont la moitié
+sollicitée auprès de l’ARS). S’y ajoute une probable mobilisation d’un emprunt en 2027 et 2028
+de 26,7 M€ à minima pour abonder le fonds de roulement nécessaire au financement du projet.
+L’ARS a donc donné son accord pour le site de Saulieu sachant que 2 M€ ont été accordés pour
+ce projet (le Conseil départemental s’étant engagé sur un montant identique). La réalisation des
+autres projets se ferait, à ce stade, sur une période plus longue et sous réserve de disposer des
+financements nécessaires.
+
+
+
+
+                                               34
+   26-073
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+   2 UNE SITUATION FINANCIERE SATISFAISANTE MAIS
+     INSUFFISANTE POUR SOUTENIR LES INVESTISSEMENTS A
+     VENIR SANS COFINANCEMENTS ACQUIS
+
+           Le CH HCO dispose d’un compte de résultat principal (CRP) et de six comptes de
+   résultats annexes (CRA) pour un montant cumulé de 108 M€ de produits en 2025 couvrant les
+   activités sanitaires et médico-sociales. Le CRP représente 50,6 % des produits cumulés en
+   2025.
+
+
+
+   2.1 Des comptes fiables
+
+           La chambre a procédé au contrôle de la fiabilité des comptes qui appelle les observations
+   suivantes. Dans son précédent contrôle, la chambre avait formulé des observations sur les
+   rattachements des produits, sur les provisions réglementées, sur les durées d’amortissement et
+   sur la sincérité des inscriptions budgétaires.
+           La chambre ne formule pas d’observation sur le respect de l’annualité (rattachements
+   des dépenses, des recettes titrées sur la journée complémentaire), le transfert des
+   immobilisations en cours, les amortissements et les provisions, et la variation des stocks. Elle
+   relève cependant que les comptes d’attente ne sont pas apurés au 31 décembre de l’exercice.
+          Les comptes 471 et 472 correspondent aux recettes encaissées sans émission de titres et
+   aux dépenses payées sans mandatement préalable.
+
+
+                        Tableau n° 8 : Etat des comptes d’attente au 31 décembre (en euros)
+
+                                    2019        2020        2021        2022        2023        2024       2025
+ 471 – recettes à régulariser        76 276    1 297 680   1 303 552    528 328    1 248 064   1 126 200   65 837
+ 472 – dépenses à régulariser              0     34 527         1 688          0           0           0          0
+
+Source : comptes financiers 2019-2025
+
+
+          Le contrôle des comptes d’attente a pour objectif de s’assurer que les charges et les
+   produits exécutés sont comptabilisés donc pris en compte dans le résultat de l’année. Au
+   31 décembre, ces comptes doivent être totalement apurés (c’est-à-dire à zéro).
+           La chambre relève qu’entre 2020 et 2024, des recettes n’ont pas été comptabilisées, ce
+   qui a eu une incidence sur les résultats des exercices, ces derniers ayant été minorés. A l’inverse,
+   toutes les charges ont été comptabilisées.
+
+
+
+
+                                                           35
+                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+2.2 Une situation financière améliorée grâce à la mise en place d’un plan de
+    redressement en 2017 aux effets visibles sur la période sous revue
+
+       Avant la période sous revue, la situation financière du CH HCO était particulièrement
+dégradée. Les comptes annuels présentaient régulièrement des déficits significatifs sur
+l’ensemble des budgets. A fin 2017, les résultats cumulés font apparaître un déficit de 5,34 M€
+avant de diminuer à partir de 2018.
+       La situation financière s’est améliorée, dès 2020 suite à la mise en œuvre d’un plan de
+redressement, et les résultats consolidés sont devenus excédentaires.
+
+
+                 Graphique n° 6 : Evolution des résultats nets consolidés 2019/2025
+
+            2 500 000
+            2 000 000
+            1 500 000
+            1 000 000
+             500 000
+                   0
+                        2019      2020     2021         2022   2023    2024     2025
+            -500 000
+           -1 000 000
+           -1 500 000
+           -2 000 000
+           -2 500 000
+           -3 000 000
+         Source : CRC à partir des données ANAFI
+
+
+       Ces résultats ont été obtenus par :
+        - l’amélioration des recettes en renforçant la qualité du codage de la tarification à
+l’activité ;
+       - la rationalisation des fonctions logistiques ;
+        - des actions sur la masse salariale (non-remplacement ciblé et gestion plus fine des
+effectifs) ;
+       - la réorganisation de l’imagerie médicale en lien avec le GHT ;
+       - la réorganisation de l’offre de soins.
+       Toutefois, il convient de relever que si l’exécution a permis de dégager des résultats
+excédentaires, ces derniers ont diminué jusqu’en 2024 atteignant leur plus bas niveau (0,2 M€)
+avant de progresser à nouveau en 2025 (1,4 M€). En effet, les CRA des EHPAD et de la MAS
+sont déficitaires sur la période et c’est le résultat excédentaire du budget principal qui permet
+de maintenir un résultat cumulé positif.
+
+
+
+
+                                                   36
+       26-073
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                                Tableau n° 9 : Evolution des résultats nets par budget (en euros)
+
+                                     2019             2020          2021           2022            2023            2024           2025
+       Budget principal               -5 57 930     2 296 606   1 914 902         1 949 482       3 775 571       2 721 616      2 767 996
+       Budget USLD                     388 650       370 952       -176 837         -83 668       -135 735        -292 018       -156 491
+       Budget EHPAD
+                                     -1 574 609     -773 936       -136 246    -1 133 049        -1 592 898      -1 211 950      -929 065
+       Châtillon - Montbard
+       Budget EHPAD Alise
+                                      -600 011        -72 915       77 013         127 640       -1 868 157      -1 308 026      -460 143
+       – Saulieu et Vitteaux
+       Budget SSIAD                    -30 581       200 486        89 752          94 354          -30 101         -16 435         6 411
+       Budget EAM                     -136 851        -95 223       -46 588        243 243         395 177         534 308        183 236
+       Budget MAS                      -84 476        -24 782        -4 465       -196 334        -292 949        -264 195         -18 930
+       Budget DNA                      -13 998           311               0               0               0               0              0
+       Résultat net cumulé           -2 609 804     1 901 498   1 717531          1 001 667        250 907         163 299       1 393 014
+
+       Source : Rapports et comptes financiers 2019-2025 CH HCO.
+
+
+
+       2.2.1 Une croissance des produits et des charges
+
+
+                 2.2.1.1 Une hausse globale des produits de gestion due à la hausse des dotations et
+                         forfaits versés par l’assurance maladie
+
+                 Tous budgets confondus, les produits ont cru de manière significative passant de
+                 84,8 M€ en 2019 à 109,03 M€ en 2025, soit une augmentation de 24,2 M€ (+28,5 %).
+
+
+                           Tableau n° 10 : Evolution des produits cumulés 2019-2025 (en euros)
+
+                                         2019            2020           2021              2022            2023            2024           2025
+Total produits                        84 821 498      94 255 488     95 792 778     100 993 332     101 380 080     102 386 970     109 030 897
+Part budget principal                 44 405 865      48 858 972     47 959 557      51 403 123      52 815 782      52 288 839       55 480 766
+Part EHPAD                            29 542 139      32 652 174     35 287 102      35 857 446      34 716 749      36 107 645       38 601 698
+Part budget EM - MAS                    8 344 538      9 006 862      8 787 931       9 783 802       9 918 202       9 944 719       10 441 157
+Dont titre 1 - Produits versés par
+                                      63 939 521      73 395 632     74 221 405      77 039 023      81 438 259      83 613 883       88 343 855
+l'assurance maladie (cumul)
+Dont titre 2 - Autres produits de
+                                        4 828 627      4 494 787      4 731 983       4 178 751       4 100 702       4 037 890        3 824 592
+l'activité hospitalière (cumul)
+Dont titre 3 - Autres produit
+                                      16 053 350      16 365 069     16 839 390     19 775 558      15 841 119      14 735 197       16 862 449
+(cumul)
+Poids titre 1                           75,4%           77,9%          77,5%           76,3%           80,3%           81,7%             80,2%
+Poids titre 2                            5,7%           5,3%            5,6%              4,9%            4,8%            4,8%           4,8%
+Poids titre 3                           18,9%           19,3%          19,9%           23,3%           18,7%           17,4%             20,7%
+
+Source : CRC à partir des comptes financiers et des données ANAFI.
+
+
+
+
+                                                                      37
+                                                         CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+           Cette croissance est principalement attribuée aux produits versés par l’assurance
+   maladie. A fin 2025, ces derniers constituent 80,2 % du total des produits et proviennent de la
+   tarification des activités médicales, des dotations et forfaits pris en charge par l’assurance
+   maladie.
+          Première source de financement du centre hospitalier, les dotations et forfaits
+   représentent 78,5% en moyenne des produits (78,1 % du titre 1). En effet, le CH HCO bénéficie
+   du dispositif de financement des hôpitaux de proximité qui présente l’avantage d’être moins
+   dépendant de la tarification à l’activité, d’autant plus que l’offre de soins est concentrée sur les
+   consultations médecine et spécialités, l’imagerie médicale (sites de Montbard, Châtillon et
+   Saulieu) et sur les activités médico-sociales (USLD, SSIAD, EHPAD, EAM et MAS).
+
+                               Hôpitaux de proximité : modalités de financement
+   Les hôpitaux de proximité bénéficient de modalités de financement dérogatoires qui reposent sur
+   deux piliers :
+   - une dotation forfaitaire garantie (le cas échéant, avec un complément de financement) ;
+   - une dotation de responsabilité territoriale.
+
+   La dotation forfaitaire est fixée par l’ARS et « correspond à une fraction de la moyenne des recettes
+   perçues par l’établissement au cours des deux années précédant l’année civile considérée afférentes
+   à la part des frais d’hospitalisation prise en charge par les régimes obligatoires d’assurance maladie
+   au titre des soins (à l’exception de l’activité d’hospitalisation à domicile HAD) » (article 1 du décret
+   n°2022-168 du 11 février 2022 relatif au financement des hôpitaux de proximité).
+   Le montant de la dotation garantie est fixé pour une durée de trois ans, assortie d’une révision sous
+   certaines conditions. Un complément de financement peut être alloué. Il est calculé à partir des tarifs
+   nationaux des prestations, lorsque le montant issu des activités afférentes à la part des frais
+   d’hospitalisation prise en charge par les régimes d’assurance maladie, est supérieur au montant de
+   la dotation forfaitaire.
+
+   La dotation de responsabilité territoriale est destinée au financement des missions des hôpitaux de
+   proximité, l’indemnité versée aux praticiens libéraux, de différentes charges (mise en place et
+   fonctionnement des consultations de spécialistes, maintien ou développement de plateau technique
+   d’imagerie ou de biologie…). Son montant est également fixé pour une durée de
+   trois ans.
+
+         Le budget principal et les budgets annexes EHPAD, EAM et MAS représentaient
+   94,7 % des produits issus des dotations et forfaits à fin 2025 :
+
+
+                               Tableau n° 11 : Les principales dotations et les forfaits
+
+           En €                  2019         2020         2021         2022         2023         2024         2025
+ Total dotations et forfaits
+ y compris FIR BP et BA        36 291 641   44 782 799   44 846 253   46 850 193   50 014 037   62 570 030   66 427 855
+ EHPAD, EAM et MAS
+
+Source : CRC à partir des données ANAFI
+
+
+
+
+                                                           38
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+         Le fonds d’intervention régionale (FIR) est destiné à financer des actions et
+expérimentations validées par l’ARS en faveur de la performance, qualité, coordination ou
+encore la sécurité sanitaire. Il a permis de financer sur la période les équipes mobiles de soins
+palliatifs, les équipes mobiles de gériatrie, les consultations mémoires ou encore l’éducation
+thérapeutique du patient (diabète de type 2, patients à risque cardiovasculaire).
+       Les produits issus de la tarification des activités médicales (budgets principal et
+EHPAD, il n’y a pas de perception de produits de tarification sur les autres budgets) ont
+progressé de 4,9 % sur la période et représentent 15,8 % du total des produits. Cette hausse
+s’explique par un meilleur encodage des dossiers, une prise en charge de patients plus lourds et
+une hausse des tarifs.
+        Concernant les budgets EHPAD et MAS, la chambre relève une réduction des déficits
+à fin 2025 due à la croissance des produits de gestion (+30,8 % pour les EHPAD et 25,1 % pour
+la MAS) notamment les dotations et forfaits (+58,9 %). Les charges de gestion ont également
+progressé mais dans une moindre proportion (+26,1 % pour les EHPAD et 20 % pour la
+MAS/EAM).
+       Les produits liés à la tarification ont également progressé, passant de 14,4 M€ en 2019
+à 15,2 M€ en 2025, soit +5,7 % grâce à des évolutions tarifaires.
+
+
+ Tableau n° 12 : Exemple évolution tarifs hébergement moyens au 1er janvier Alise-Sainte-Reine –
+                                       Saulieu et Vitteaux
+
+                                                            Chambre   Chambre   Moins de
+                           En €               Tarif moyen
+                                                             simple    double    60 ans
+           Tarifs retenus au 01/01/2023           62,94      63,53     60,50     79,59
+           Tarifs retenus au 01/01/2024           66,72      67,34     64,14     84,19
+           Tarifs retenus au 01/01/2025           67,38      68,01     67,79     87,46
+
+          Source : CRC rapport annuel d’activité 2025
+
+
+       Enfin, les autres produits concernent principalement des remboursements par les
+budgets annexes au budget principal (11,6 M€ à fin 2025 y compris mise à disposition de
+personnel), les produits financiers et exceptionnels (dont cessions immobilières). Ils n’appellent
+pas d’observation.
+
+
+         2.2.1.2 Une progression des charges de gestion due à des causes exogènes
+
+         Les charges suivent la même évolution que les produits. Elles ont progressé de 23,1 %
+sur la période.
+
+
+
+
+                                                    39
+                                                                 CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+                                Graphique n° 7 : Evolution des charges budget cumulé
+
+                120 000 000
+
+                100 000 000
+
+                 80 000 000
+
+                 60 000 000
+
+                 40 000 000
+
+                 20 000 000
+
+                           0
+                            2019           2020        2021           2022         2023        2024         2025
+
+                                           Titre 1 - Charges de personnel
+                                           Titre 2 - Charges à caractère médical
+                                           Titre 3 - Charges à caractère hôtelier et général
+                                           Titre 4 - Autres charges
+
+               Source : CRC à partir des données ANAFI
+
+
+           Tableau n° 13 : Evolution des charges budget principal, EHPAD, EAM et MAS (en euros)
+
+                                    2019            2020           2021            2022          2023          2024            2025
+                                                           Budget principal
+Titre 1 - Charges de
+                                   30 852 358     29 869 999    30 506 205     31 051 097      30 787 271    31 331 170      31 688 220
+personnel
+Titre 2 - Charges à caractère
+                                    3 871 073      4 386 293     4 388 507      4 419 195       4 081 557     4 164 462       3 992 807
+médical
+Titre 3 - Charges à caractère
+                                    6 943 558      7 564 578     7 408 782      8 056 846       8 482 056     8 765 816       8 748 696
+hôtelier et général
+Titre 4 - Autres charges            3 296 806      4 741 497     3 741 161      5 926 504       5 689 327     5 305 775       8 283 047
+                   Total BP        44 963 795     46 562 366    46 044 655     49 453 641      49 040 211    49 567 223      52 712 770
+                                                                EHPAD
+Titre 1 - Charges de
+                                   18 122 340     19 559 025    21 375 633     22 643 030      23 828 675    24 636 084      24 919 044
+personnel
+Titre 2 – Charges
+d’exploitation courante et à        2 933 150      3 585 865     3 699 792      3 335 015       3 790 931     3 762 665       3 681 616
+caractère médical
+Titre 3 – Charges afférentes
+                                   10 661 269     10 354 135    10 270 909     10 884 809      10 558 198    10 228 872      11 390 245
+à la structure
+             Total EHPAD           31 716 759     33 499 026    35 346 334     36 862 854      38 177 805    38 627 620      39 990 905
+                                                               EAM/MAS
+Titre 1 - Charges de
+                                    5 060 038      5 391 742     5 095 740      6 016 169       6 481 051     6 520 646       6 375 665
+personnel
+Titre 2 – Charges
+d’exploitation courante et à         625 353        779 665        862 425         834 297       894 520           786 303     781 625
+caractère médical
+
+
+
+
+                                                                   40
+     26-073
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                                   2019          2020           2021            2022            2023           2024           2025
+ Titre 3 – Charges afférentes
+                                  2 880 473     2 955 460      2 880 819       2 886 428       2 440 404      2 367 657      3 119 561
+ à la structure
+           Total EAM/MAS          8 565 864     9 126 867      8 838 984       9 736 893       9 815 974      9 674 606     10 276 851
+ Rappel total dépenses
+                                 87 407 763    92 353 413     94 075 247      99 991 665     101 129 173    102 223 670    107 637 883
+ cumulées
+
+Source : CRC à partir des données ANAFI
+
+              Premier poste de dépenses, les charges de personnel ont progressé de 20,9 % sur la
+     période suite à la mise en place des mesures SEGUR de la santé, de la revalorisation des grilles
+     indiciaires, de la majoration des heures supplémentaires pour pallier l’absentéisme COVID, du
+     dégel du point d’indice à compter de juillet 2022, du passage en catégorie B des aides-soignants
+     en 2021, du reclassement des préparateurs en pharmacie et des techniciens supérieurs
+     hospitaliers et des nouveaux statuts médicaux. S’y rajoute l’augmentation des taux de
+     cotisations sociales, notamment ceux de la CNRACL. L’évolution des effectifs a neutralisé, en
+     partie, la hausse des charges due aux évolutions citées.
+
+                                Tableau n° 14 : Evolution de l’effectif en ETP et physique
+
+                                   2019           2020           2021            2022           2023           2024          2025
+                                                          Effectif en ETP
+  Personnel non médical            1 117,61      1 060,22       1 041,68        1 003,14         1 015,9       1 012,69      1 006,76
+  Personnel médical                   39,63         38,81          35,89           34,08           36,49         40,34         38,26
+     dont internes                        1          0,83             1,66          2,52            2,48           3,74          2,22
+         Total effectif ETP        1 157,24      1 099,03       1 077,57        1 037,22        1 052,39       1 053,03      1 045,02
+                                                          Effectif physique
+  Personnel non médical               1 129         1 119          1 076           1 037           1 056         1 056         1 058
+  Personnel médical                       65             66             67              61             66             73             76
+    dont internes                         1                             4               1              3              3              3
+    Total effectif physique           1 194         1 185          1 143           1 098           1 122         1 129         1 134
+
+ Source : Données CH HCO
+
+
+            Les charges à caractère hôtelier et général ont progressé de 21,3 % passant de 17,2 M€
+     en 2019 à 20,8 M€ en 2025. Cette progression s’explique par la hausse de divers postes de
+     charges : les assurances multirisques, la maintenance informatique, la blanchisserie, les
+     produits alimentaires, les médicaux ainsi que l’entretien des locaux. L’augmentation de ces
+     charges concerne uniquement les budgets annexes.
+             Relèvent des charges à caractère médical, les locations, l’entretien et les réparations de
+     matériel médical, les achats de produits pharmaceutiques. Sur la période, ce poste de charges
+     est resté stable +0,9 % tous budgets confondus.
+            Enfin, dans les autres charges sont comptabilisées les dotations aux amortissements et
+     aux provisions, les charges exceptionnelles et les charges financières.
+
+
+
+
+                                                                 41
+                                                       CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+  2.2.2 Des résultats de gestion en                        nette    amélioration        et   une     capacité
+        d’autofinancement confortable
+
+           Les soldes intermédiaires de gestion se sont améliorés sur la période
+
+
+                          Tableau n° 15 : Evolution des soldes intermédiaires de gestion
+
+         En €                  2019         2020        2021         2022        2023         2024        2025
+
+Excédent brut
+                                824 870    5 483 755   4 245 101   3 628 784    4 284 654    5 436 814   8 804 394
+d'exploitation
+
+Résultat d'exploitation       -1 535 326   2 160 171   1 005 671   -1 573 524   -889 927      617 135     999 160
+
+
+Résultat financier              -731 036   -673 931     -546 819    -521 148    -502 782     -453 105    -351 489
+
+
+Résultat exceptionnel           -343 442    415 258    1 258 679   3 096 340    1 643 616        -731     745 343
+
+
+Résultat net                  -2 609 804   1 901 498   1 717 531   1 001 667     250 907      163 299    1 393 014
+
+
+  Source : CRC à partir des comptes de gestion
+
+
+          Les dotations aux amortissements sont passées de 5,3 M€ en 2019 à 11,1 M€ dont
+  6,25 M€ de dotations aux provisions notamment pour risque lié aux charges sociales en 2025,
+  ce qui a eu une incidence sur le résultat d’exploitation. Cependant, cette progression s’explique
+  par le niveau des investissements à partir de 2021 et de leur amortissement au prorata temporis
+  dès la mise en service des biens.
+          En l’absence de produits financiers, le résultat financier est déficitaire ; toutefois il s’agit
+  des intérêts de la dette. Enfin, le résultat exceptionnel est excédentaire (à l’exception de 2018
+  et 2024). Cet excédent provient principalement de produits sur exercices antérieurs (recettes ou
+  produits qui auraient dû être comptabilisés dans les résultats d’exercices antérieurs mais qui ne
+  l’ont pas été).
+          Le CH HCO a dégagé un autofinancement positif pour la période. Le cumul de la
+  capacité d’autofinancement (CAF) brute consolidée entre 2019 et 2025 s’est élevé à 49,7 M€,
+  qui a permis de couvrir nettement les remboursements en capital de la dette consolidés (12,2 M€
+  soit 24,5% de la CAF brute consolidée).
+
+
+
+
+                                                        42
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                Tableau n° 16 : Evolution de la capacité d’autofinancement (budget consolidé)
+
+              25 000 000
+
+
+              20 000 000
+
+
+              15 000 000
+
+
+              10 000 000
+
+
+               5 000 000
+
+
+                      0
+                       2019          2020         2021          2022         2023         2024   2025
+
+                              Capacité d'autofinancement brut   Annuité de la dette en capital
+                              Capacité d'autofinancement net
+
+         Source : CRC à partir des comptes financiers
+
+
+        Après couverture du capital de la dette, la CAF nette consolidée s’est élevée à 37,5 M€
+sur la période, ce qui participe à l’autofinancement des investissements et contribue à renforcer
+le fonds de roulement qui est passé de -2,5 M€ en 2019 à 34,3 M€ en 2025, soit 132 jours de
+charges courantes.
+       Parmi les indicateurs financiers utilisés par les centres hospitaliers, le taux de CAF brute
+permet d’apprécier la capacité de l’établissement à rembourser sa dette et à investir. Celui du
+CH HCO à fin 2025 s’élève à 10,2 %, sachant qu’il est généralement admis que le taux de CAF
+d’un centre hospitalier est satisfaisant à partir de 6 %.
+        La chambre conclut que la structure financière de l’établissement est solide. Cependant,
+les budgets annexes des EHPAD demeurent déficitaires malgré une amélioration sur la période.
+Le CH HCO devra mettre en œuvre des leviers de retour à l’équilibre de ses budgets EHPAD
+afin de préserver son équilibre budgétaire et renforcer sa capacité d’autofinancement. Parmi ces
+leviers, une diversification de l’offre14 est envisageable notamment les soins infirmiers à
+domicile, une augmentation du nombre de places en unité d’hébergement pour personnes
+handicapées vieillissantes (PHV) ou unité psychiatrique de la personne âgée (UPPA) ».et une
+révision tarifaire bien qu’en 2024, les tarifs aient progressé.
+
+
+2.2.3 Un endettement maîtrisé
+
+        Sous la période sous revue, l’établissement a contracté deux emprunts pour un montant
+total de 7 M€ (3 M€ en 2019 et 4 M€ en 2022).
+        Le budget principal, celui des EHPAD, EAM et MAS concentrent la quasi-totalité de la
+dette de l’établissement. Le CH HCO ne détient aucun emprunt à risque. A fin 2025, l’encours
+
+         14
+              Audit EY – restitution octobre 2024.
+
+
+
+
+                                                                43
+                                                          CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+ de la dette s’élevait à 12,9 M€. Les charges financières ont diminué sur la période (- 47,1%),
+ plusieurs prêts étant arrivés à échéance. La dette est très sécurisée, seuls deux emprunts sont à
+ taux variables indexés sur le Livret A auquel s’ajoute une marge.
+
+
+                              Graphique n° 8 : Répartition par type de taux en 2025
+
+
+
+                                                       12%
+
+
+
+
+                                                              88%
+
+
+
+                                                Taux fixe     Taux variable
+
+                     Source : CRC à partir de l’état de la dette.
+
+
+      Au regard des critères d’endettement définis à l’article D. 6145-70 du CSP, la dette du
+ CH HCO apparaît satisfaisante. Elle respecte les seuils fixés par le CSP, s’agissant :
+         - du ratio d’indépendance financière qui mesure le poids de la dette sur l’ensemble des
+ ressources stables de l’établissement. Un taux supérieur à 50 % est considéré comme élevé par
+ les établissements bancaires, qui pourraient refuser d’accorder des prêts, ce qui constituerait
+ une contrainte pour le financement des investissements ;
+         - du taux d’endettement, qui rapporte l’encours de la dette aux produits d’exploitation
+ et permet d’apprécier la capacité de l’établissement à rembourser sa dette. Au-delà de 30 %,
+ l’endettement est jugé excessif ;
+         - de la durée apparente de la dette qui mesure la capacité de l’établissement à apurer sa
+ dette en rapportant l’encours de la dette sur la CAF. Elle s’exprime en nombre d’années et ne
+ doit pas excéder une durée de 10 ans.
+
+                  Tableau n° 17 : Les ratios d’endettement (à partir des données consolidées)
+
+                         2019         2020         2021            2022        2023     2024     2025       Seuil
+Taux
+d’indépendance         42,9 %       40,1 %       38,6 %           33,0 %      28,2 %   24,6 %   19,3 %      50 %
+financière
+
+Taux
+                       27,2 %       21,5 %       23,6 %           20,1 %      18,1 %   16,0 %   13,3 %      30 %
+d’endettement
+
+Durée apparente
+de la dette (en         9,7         2,3          2,8              2,3         2,2      2,2      1,2      10 ans
+année)
+Source : Rapports financiers
+
+
+
+
+                                                             44
+   26-073
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+   2.2.4 Un équilibre financier satisfaisant
+
+          Tout au long de la période, le fonds de roulement net global (FRNG) a augmenté,
+   passant de -2,5 M€ en 2019 à 34,3 € en 2025, alimenté principalement par les amortissements
+   (+11,8 M€ sur la période), les subventions d’investissement (+2,9 M€), l’affectation des
+   excédents à l’investissement (+2,8 M€), les apports (+2,03 M€) et surtout une nette
+   amélioration du cycle d’exploitation.
+           Concernant l’exploitation courante, le besoin en fonds de roulement (BFR) a évolué
+   passant de 2,2 M€ en 2019 à 4,4 M€ en 2025. Ainsi, pour financer son exploitation,
+   l’établissement fait l’avance sur sa trésorerie. Cependant, à l’exception de l’exercice 2019, la
+   trésorerie a été suffisante et, depuis 2021, elle atteint des niveaux très confortables.
+
+
+                          Tableau n° 18 : Evolution du FRNG et du BFR 2019/2025
+
+                        2019          2020          2021          2022         2023         2024         2025
+ Fonds de roulement
+                       -2 512 861    3 871 752    12 111 314    16 475 314   20 407 288   23 528 258   34 284 212
+ net global (FRNG)
+  dont FRI            18 346 898    19 996 225    25 484 531    26 030 465   27 133 501   27 054 194   30 303 399
+  dont FRE            -20 859 759   -16 124 473   -13 373 217   -9 555 151   -6 726 213   -3 525 936    3 980 813
+ Besoin en fonds de
+                       2 178 103     3 689 665     3 138 163     3 334 265    3 796 859    4 932 913    4 381 179
+ roulement (BFR)
+ Trésorerie nette      -4 690 964      182 087     8 973 151    13 141 048   16 610 429   18 595 345   29 903 033
+ Liquidités            1 638 534     4 268 416    12 842 823    15 959 250   20 181 557   22 953 572   32 366 361
+
+Source : CRC à partir des données ANAFI
+
+
+
+
+   2.3 Une croissance des investissements
+
+          Sur la période sous revue, le CH HCO a réalisé 11,1 M€ d’investissement dont 9,9 M€
+   entre 2021 et 2025. Les principaux investissements réalisés sont les suivants :
+          - en 2021 : acquisition de véhicules (0,32 M€) ; rénovation système incendie
+   (0,24 M€) ; acquisition de mobilier (0,18 M€) ; divers travaux (câblage, huisseries, chaudière,
+   climatisation, ascenseurs 0,52 M€) ;
+           - en 2022 : acquisition divers matériels (0,27 M€) ; matériel médical (0,52 M€) ;
+   logiciels et brevets (0,70 M€) ; matériel informatique (0,17 M€) ;
+          - en 2023 : divers travaux chaufferie et chaudière, travaux de câblage, remplacement de
+   climatiseurs et volets roulants, acquisition de divers matériels (informatique, bureau,
+   biomédical, soins, cuisine)
+          - en 2024 : acquisition de matériel biomédical (0,17 M€) ; informatique (0,59 M€ dont
+   0,28 M€ de renouvellement infrastructure téléphonique) ; divers travaux (menuiseries, sécurité,
+   peinture pour 0,72M€) ;
+
+
+
+
+                                                         45
+                                            CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+       - en 2025 : divers travaux pour 0,34 M€ (sols, sanitaires, peinture, réfection de
+chambres…) ; travaux électricité pour 0,24 M€ ; acquisition de matériel biomédical (0,32 M€) ;
+de matériel informatique (0,16 M€).
+       La situation financière du CH HCO s’est globalement améliorée sur la période et cette
+nette amélioration se traduit dans les principaux indicateurs financiers. Le fonds de roulement,
+en particulier, est positif. Le CH HCO dispose de marges de manœuvre financières et d’un
+niveau de liquidités confortable, ce qui lui permet de projeter son programme d’investissement.
+
+
+
+2.4 Une soutenabilité du projet global de réhabilitation qui dépendra de
+    l’accompagnement financier des partenaires institutionnels et de la
+    capacité de l’établissement à maintenir les emplois ou à embaucher
+
+        Le CH HCO prévoit une réhabilitation complète de ses sites (cf. 1.3). Estimé à 100 M€,
+le projet serait financé par les excédents affectés à l’investissement (21,9 M€ à fin 2025), des
+subventions d’investissement et l’emprunt.
+        Dans son plan global de financement pluriannuel revu (PGFP), seul le projet de Saulieu
+a été retenu :
+
+
+                  Tableau n° 19 : Evolution du projet immobilier médico-social
+
+
+
+
+Source : PGFP 2026-2035 V2
+
+
+       Le premier PGFP présenté à l’ARS n’a pas été accepté en dépit d’une trajectoire
+financière favorable (évolution prudente des recettes et maîtrise des dépenses). En effet, l’ARS
+souligne les résultats déficitaires des EHPAD, ce qui maintiendrait le résultat global autour de
+1 M€. Par ailleurs, le niveau de subventions attendues (64,4 M€) dont 32,2 M€ de l’ARS
+apparaît très élevé.
+
+
+
+                                              46
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+       La chambre relève que l’autofinancement prévu dans le premier PGFP ne peut être de
+8,8 M€ mais de 1,4 M€ pour parvenir au coût total du projet à 100 M€. Le niveau
+d’autofinancement dans la première proposition ne couvrait que 1,4 % du coût du projet contre
+32,2 M€ dans la seconde version du PGFP (site de Saulieu).
+
+
+                    Projet de travaux sur le médico-social du site de Saulieu
+Le projet validé consiste en la démolition des bâtiments Saint-Nicolas et Lavault, la réhabilitation
+du bâtiment Geoffroy Jacques et la création d’une extension.
+Sera construit un nouveau bâtiment sur les parcelles des bâtiments détruits pour accueillir la totalité
+des lits d’EHPAD. Concernant la réhabilitation, elle portera sur le volet sanitaire : la transformation
+des chambres doubles en chambres simples, la mise en accessibilité PMR, la rénovation des
+chambres simples existantes, les sanitaires etc.
+Une extension neuve viendra compléter ce bâtiment afin d’atteindre l’objectif capacitaire, soit 166
+lits et places.
+Le coût estimé de l’opération est de 25,85 M€ HT pour la réalisation des travaux suivants :
+destruction, construction, restructuration et rafraichissement, provisions pour mise en conformité
+réglementaire énergétique et pour travaux de gros entretien renouvellement (GER) des équipements
+techniques. En revanche, l’estimation ne comprend pas les coûts liés au désamiantage, du transfert
+des usagers et des équipements mobiliers.
+En termes de calendrier, cette opération serait réalisée en trois phases. Une première à partir de
+2027 pour la programmation, le choix du maître d’œuvre, le lancement des études et la consultation
+des entreprises, le démarrage de la réhabilitation et l’extension à partir de 2028.
+La démolition serait réalisée en 2030 et les travaux à partir de 2029 par la construction du nouveau
+bâtiment. A l’issue de cette phase, le déménagement des lits se fera vers le nouveau bâtiment.
+
+
+
+        Si le projet de Saulieu est le seul à figurer dans le PGFP, la réhabilitation du site de
+Vitteaux pourrait être également retenue en 2027 pour un coût estimé à 12,9 M€ en juin 2026
+(restructuration lourde, rénovation thermique).
+       Pour rendre soutenable son projet global de réhabilitation (cinq sites), le CH HCO devra
+trouver un équilibre entre le recours à l’emprunt, les cofinancements et l’apport en fonds
+propres. Un accompagnement financier plus important des partenaires institutionnels, des
+cessions immobilières pour augmenter ses fonds et un rallongement de la durée de son
+programme d’investissement de cinq ans pourraient rendre le projet plus viable.
+       Concernant les cessions immobilières, dans le cas de figure où les constructions neuves
+seront retenues, les bâtiments existants seront vendus. Les sites d’Alise-Sainte-Reine et La
+Douix pourraient être cédés afin que la recette contribue au financement des constructions.
+       En l’absence de cession, la démolition demeure une option afin de ne pas supporter les
+coûts engendrés par des bâtiments désaffectés (sécurisation, gardiennage…).
+       Ces conditions de soutenabilité financière du projet semblent être retenues par l’ARS
+qui partage la nécessité d’engager « une réorganisation d’envergure de l’offre d’hébergement
+pour les personnes âgées sur le territoire afin d’améliorer durablement leurs conditions
+d’accueil de prise en charge ». L’ARS estime le montant global des travaux à 107 M€ TDC
+
+
+
+                                                  47
+                                                     CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+(toutes dépenses confondues – frais annexes, taxes, TVA) et invite à la plus grande prudence
+financière.
+       Outre le volet financement du projet, l’établissement devra veiller à la soutenabilité en
+termes de personnel. Certes, le projet global prévoit une diminution des lits et places mais la
+population âgée de plus de 75 ans progresse (bien que le nord Côte-d’Or soit en déprise
+démographique) et les besoins sont croissants.
+        La population de la Côte-d’Or croît légèrement (+2,4 % entre 2012 et 2023 selon les
+chiffres de l’INSEE en date du 6 août 2026) mais la part des personnes âgées de 65 ans et plus
+a augmenté (+28,1 %) alors que celle inférieure à 65 ans a diminué (-3,1 %%). Par ailleurs, la
+population entre 30 et 59 ans diminue alors que celle de 15 à 29 ans demeure stable.
+
+
+              Graphique n° 9 : Evolution de la population du département de la Côte-d’Or
+
+              600 000
+
+              500 000
+
+              400 000
+
+              300 000
+
+              200 000
+
+              100 000
+
+                    0
+                                  2012                      2017                   2023
+
+                          Population Côte d'Or       dont 65 à 79 ans       dont 80 ans et plus
+
+            Source : CRC à partir des données INSEE.
+
+
+       Les besoins de la population âgée de 75 ans et plus seront croissants dans les années à
+venir et des recrutements complémentaires seraient à envisager. Or, un des défis des centres
+hospitaliers et médico-sociaux en zone rurale est le recrutement et la fidélisation du personnel
+médical et paramédical sachant que le dynamisme est concentré sur l’aire urbaine de Dijon.
+        Selon le nouveau pacte social pour la Côte-d’Or 2025-209 – volet autonomie,15 les
+politiques de l’autonomie concernent plus de 60 000 personnes, soit 12 % de la population du
+département. Il existe une forte disparité entre les territoires urbains et ruraux, la métropole de
+Dijon abritant plus de la moitié de la population, alors que l’ouest et le nord du département se
+caractérisent par des territoires ruraux. Si la démographie est encore dynamique, depuis 2020
+les décès sont supérieurs aux naissances et l’évolution du solde naturel repose sur le solde
+migratoire. Les personnes âgées sont de plus en plus nombreuses, la métropole dijonnaise
+faisant exception (pôle universitaire et attractivité de l’emploi). La part de la population âgée
+de 65 ans ou plus augmenterait de 6 points en 2018 et 2040 selon l’INSEE. Toutefois, toujours
+
+
+       15
+            Pacte social - volet autonomie | Département de la Côte-d’Or.
+
+
+
+
+                                                       48
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+selon l’INSEE, la population âgée de 75 ans représenterait 16 % de la population en 2040 contre
+10 % en 2018.
+       Le département de la Côte-d’Or compte 98 maisons de retraite dont 74 EHPAD pour
+une capacité d’accueil de 6 951 places16. Le taux d’équipement en places d’hébergement pour
+personnes âgées de 75 ans et plus est de 139 (places pour 1 000 personnes de 75 ans et plus), la
+moyenne nationale étant de 145 (132 France entière) et de 143 pour la région Bourgogne-
+Franche-Comté (chiffres clés INSEE au 31 décembre 2022 parus le 6 février 202517).
+        Le taux d’équipement de la Côte-d’Or est légèrement inférieur à celui de la moyenne
+nationale et régionale, l’évolution du projet devra tenir compte de ces projections de population
+et de la nécessité de créer des lits et places supplémentaires.
+
+
+
+
+         16
+            Sources : Côte-d'Or (21) : liste des 74 établissements d'hébergement pour personnes âgées dépendantes
+(EHPAD)| Pour les personnes âgées et EHPAD & Maisons de retraite Côte-d'Or (21) : 85 établissements-
+Sanitaire-social.
+         17
+            Source : Capacité d'accueil des personnes âgées selon la catégorie d'établissement au 31 décembre 2022
+| Insee.
+
+
+
+
+                                                       49
+                                                              CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+                                                      ANNEXES
+
+Annexe n° 1. Nombre de lits et places par site 2019-2025 ............................................ 51
+Annexe n° 2. Etat d’avancement PMS – progression des projets par filière .................. 53
+Annexe n° 3. Caractéristiques de la dette à fin 2025 ...................................................... 54
+Annexe n° 4. Glossaire ................................................................................................... 55
+
+
+
+
+                                                                50
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                  Annexe n° 1. Nombre de lits et places par site 2019-2025
+          [
+    Lits et places installés   2019       2020        2021       2022       2023       2024       2025
+Châtillon-sur-Seine              231        231         231        231        231        225        223
+Sanitaire                         87         87          87         87         87         81         79
+  Médecine HC                     52         52          52         52         52         46         42
+  Médecine HDJ                        2          2           2          2          2          2          2
+  UHCD                                3          3           3          3          3          3          3
+  SMR polyvalent HC               20         20          20         20         20         20         20
+  SMR polyvalent HDJ                  0          0           0          0          0          0          2
+  EVC EPR                         10         10          10         10         10         10         10
+Hébergement                      144        144         144        144        144        144        144
+  EHPAD HP                       137        137         137        137        137        137        137
+  EHPAD HT                            3          3           3          3          3          3          3
+  EHPAD ADJ                           4          4           4          4          4          4          4
+Montbard                         221        221         198        198        198        198        199
+Sanitaire                         97         97          74         74         74         74         75
+  Médecine Polyvalente HC         12         12          12         12         12             7          7
+  Médecine Gériatrique HC         23         23              5          5          5      12         12
+  Médecine Gériatrique HDJ            2          2           2          2          2          2          2
+  SMR Cardiovasculaire HC         14         14          14         16         16             7          7
+  SMR Cardiovasculaire HDJ            6          6           6          4          4          6          6
+  SMR Gériatrique HC              38         38          33         33         33         38         30
+  SMR Gériatrique HDJ                 2          2           2          2          2          2          2
+  SMR Polyvalent HC                   0          0           0          0          0          0          8
+  SMR Polyvalent HDJ                  0          0           0          0          0          0          1
+Hébergement                      124        124         124        124        124        124        124
+  USLD (01/11/2019)               30         30          30         30         30         30         30
+  EHPAD HP (01/11/2019)           87         87          87         87         87         87         87
+  EHPAD HT                            3          3           3          3          3          3          3
+  EHPAD ADJ                           4          4           4          4          4          4          4
+Saulieu                          162        164         187        187        187        190        187
+Sanitaire                         67         69          69         69         69         69         60
+  Médecine HC                     25         25          25         25         25         25         25
+  Médecine HDJ                        0          2           2          2          2          2          2
+  SMR Gériatrique HC              42         42          42         42         42         42         30
+  SMR Gériatrique HDJ                 0          0           0          0          0          0          1
+  SMR Polyvalent HC                   0          0           0          0          0          0          1
+
+
+
+
+                                                 51
+                                                CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+   Lits et places installés   2019       2020         2021       2022       2023       2024       2025
+  SMR Polyvalent HDJ                 0          0            0          0          0          0          1
+Hébergement                      70         70           93         93         93         93         93
+  EHPAD HP                       61         61           85         85         85         85         85
+  Dont PASA                      14         14           14         14         14         14         14
+  EHPAD HT                           3          3            2          2          2          2          2
+  EHPAD ADJ*                         6          6            6          6          6          6          6
+  Domicile                       25         25           25         25         25         28         34
+  SSIAD                          25         25           25         25         25         28         34
+  ESA                                0          0            0          0          0          0          0
+Alise-Sainte-Reine              258        258          252        238        238        241        248
+Hébergement                     225        225          219        205        205        205        205
+  EHPAD HP                      152        152          146        132        132        132        132
+  Dont PASA                      14         14           14         14         14         14         14
+  EHPAD HT                           2          2            2          2          2          2          2
+  EHPAD ADJ*                         6          6            6          6          6          6          6
+  EAM                            65         65           65         65         65         65         65
+Domicile                         33         33           33         33         33         36         43
+  SSIAD                          23         23           23         23         23         26         33
+  ESA                            10         10           10         10         10         10         10
+Vitteaux                        270        270          257        257        257        258        261
+Hébergement                     243        243          230        230        230        230        230
+  EHPAD HP                      168        168          155        155        155        155        155
+  Dont UHR                       12         12           12         12         12         12         12
+  EHPAD HT                           3          3            3          3          3          3          3
+  EHPAD ADJ*                         6          6            6          6          6          6          6
+  EAM                            26         26           26         26         26         26         26
+  MAS                            40         40           40         40         40         40         40
+Domicile                         27         27           27         27         27         28         31
+  SSIAD                          17         17           17         17         17         18         21
+  ESA                            10         10           10         10         10         10         10
+TOTAL                          1 130      1 132        1 113      1 099      1 099      1 100      1 106
+
+Source : CH HCO.]
+
+
+
+
+                                                 52
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+    Annexe n° 2.Etat d’avancement PMS – progression des projets par filière
+         [A
+
+
+
+
+              Source : CH HCO – Etat d’avancement du PMS
+
+
+         ]
+
+
+
+
+                                                 53
+                                                     CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+                        Annexe n° 3.Caractéristiques de la dette à fin 2025
+          [
+                       Date échéance       Capital           Capital                                    Profil
+     Contrat                                                                         Taux
+                          du prêt          initial          restant dû                               amortissement
+                         25/02/2037           4 111 456        2 081 133       Taux fixe à 3.67 %      Progressif
+                                                                             (Livret A(Préfixé) +
+                                                                                                         Capital
+                         25/01/2035           3 000 000        1 850 000       0.3)-Floor 0 sur
+                                                                                                        constant
+                                                                              Livret A(Préfixé)
+                         25/02/2036           1 081 527          504 353       Taux fixe à 3.59 %      Progressif
+                         25/02/2036           4 812 258        2 244 121       Taux fixe à 3.59 %      Progressif
+Caisse d’Epargne
+                         25/02/2038           2 171 000        1 180 339       Taux fixe à 3.72 %      Progressif
+                                                                                                         Capital
+                         25/04/2025           1 643 333                  0   Taux fixe à 2.985 %
+                                                                                                        constant
+                         25/02/2036           1 822 292          849 797       Taux fixe à 3.59 %      Progressif
+                                                                                                         Capital
+                         25/04/2037           4 000 000        3 066 667       Taux fixe à 0.82 %
+                                                                                                        constant
+                         01/02/2027           1 265 000          220 700       Taux fixe à 4.51 %      Progressif
+                                                                                                         Capital
+                         01/09/2025            890 280                         Taux fixe à 3.09 %
+Caisse des Dépôts                                                                                       constant
+et consignations
+                                                                             (Livret A(Préfixé) +
+                                                                                                         Capital
+                         01/11/2030            466 667           233 333     1)-Floor 0 sur Livret
+                                                                                                        constant
+                                                                                  A(Préfixé)
+                                                                                  Taux fixe à            Capital
+                         03/01/2025           2 000 000                  0
+                                                                                3.670277895 %           constant
+Crédit Agricole
+                                                                                                         Capital
+                         03/01/2025           2 188 990                  0   Taux fixe à 3.995 %
+                                                                                                        constant
+                                                                                                         Capital
+                         01/03/2029            725 657           138 729       Taux fixe à 4.97 %
+                                                                                                        constant
+Dexia CLF
+                                                                                                         Capital
+                         01/05/2026           2 286 735           57 168       Taux fixe à 7.25 %
+                                                                                                        constant
+Crédit foncier de                                                                                        Capital
+                         19/12/2028            750 000           150 000       Taux fixe à 3.63 %
+France                                                                                                  constant
+Total prêts établissements bancaires        33 215 196        12 576 340
+                                                                                                         Capital
+                         01/12/2029            381 526            76 305        Taux fixe à 0 %
+                                                                                                        constant
+Caisse
+d’assurance                                                                                              Capital
+                         31/10/2029           1 354 403          270 881        Taux fixe à 0 %
+retraite et de la                                                                                       constant
+santé au travail
+                                                                                                         Capital
+                         31/10/2025             41 126                   0      Taux fixe à 0 %
+                                                                                                        constant
+    Total prêts autres organismes             1 777 055          347 186
+               Total prêts                  34 992 251        12 923 526
+
+Source : CRC à partir des contrats de prêts et des tableaux d’amortissement]
+
+
+
+
+                                                      54
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+                                         Annexe n° 4. Glossaire
+
+
+         ARS : Agence régionale de santé
+         BFR : Besoin en fonds de roulement
+         CAF : Capacité d’autofinancement
+         CH HCO : Centre hospitalier de la Haute Côte-d’Or
+         CHU : Centre hospitalier universitaire
+         CMP : Centre médico-psychologique
+         CPP : Centre périnatal de proximité
+         CPTS : Communautés professionnelles territoriales de santé
+         CRA : Compte de résultat annexe
+         CRP : Compte de résultat principal
+         CSP : Code de la santé publique
+         CTR : Centre de ressources territorial18
+         DIM : Département d’information médicale
+         EAM : Etablissement d’accueil médicalisé
+         EHPAD : Etablissement d’hébergement pour personnes âgées dépendantes
+         EMG : Equipe mobile et gériatrie
+         EM2PA : Equipe mobile psychiatrie adulte
+         EPI : Equipement de protection individuelle
+         ETP : Equivalent temps plein travaillé
+         FAM : Foyer d’accueil médicalisé
+         FIR : Fonds d’intervention régional
+         FRNG : Fonds de roulement net global
+         GHT : Groupement hospitalier de territoire
+         HAS : Haute autorité de santé
+         HDJ : Hôpital de jour
+         HPROX : Hôpital de proximité
+         IFAS : Institut de formation d’aides-soignants
+
+
+         18
+            Créés en 2022, ils permettent de favoriser le maintien à domicile des personnes âgées le plus longtemps
+possible par la mise en place d’un accompagnement renforcé et mieux coordonné à domicile ; de faciliter la
+mutualisation des ressources d’un territoire au service des acteurs impliqués dans l’accompagnement des
+personnes âgées ». Centre de ressources territorial pour les personnes âgées | solidarites.gouv.fr | Ministère du
+Travail et des Solidarités
+
+
+
+
+                                                       55
+                                      CENTRE HOSPITALIER DE LA HAUTE COTE-D’OR
+
+
+
+
+IFSI : Institut de formation en soins infirmiers
+MAS : Maison d’accueil spécialisé
+ORSAN : Organisation de la réponse au système de santé
+PGFP : Projet global de financement pluriannuel
+PGTHSSE : Plan de gestion des tensions hospitalières et des situations sanitaires
+exceptionnelles
+PHV : Personne handicapée vieillissante
+PMS : Projet médico soignant
+SAU : Service d’accueil d’urgence
+SMR : Soins médicaux et de réadaptation
+SMUR : Structure mobile d’urgence et de réanimation
+SSE : Situation sanitaire exceptionnelle
+SSIAD : Services de soins infirmiers à domicile
+UHR : Unité d’hébergement renforcé
+UPPA : Unité psychiatrique de la personne âgée
+USLD : Unité de soins longue durée
+UVP : Unité de vie protégée
+]
+
+
+
+
+                                        56
+26-073
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            Chambre régionale des comptes Bourgogne-Franche-Comté
+
+                 28-30 rue Pasteur – CS 71199 – 21011 DIJON Cedex
+
+                      bourgognefranchecomte@crtc.ccomptes.fr
+
+         Site Internet : http://www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+
+
+
+
+                                          57
+

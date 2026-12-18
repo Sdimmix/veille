@@ -1,0 +1,1929 @@
+TITRE: Communauté de communes Touraine-Est Vallées (Indre-et-Loire)
+PAGE: https://www.ccomptes.fr/fr/publications/communaute-de-communes-touraine-est-vallees-indre-et-loire-0
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/CC_TOURAINE_EST_VALLEES_ROD2_2026_0.pdf
+
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+                            ET SA RÉPONSE
+
+
+
+
+        COMMUNAUTÉ DE COMMUNES
+            TOURAINE-EST VALLÉES
+ ENQUÊTE RELATIVE À « LA MOBILISATION ET
+AUX ACTIONS DU PROGRAMME EUROPÉEN LIFE
+                            EN FRANCE »
+
+                                        (Département d’Indre-et-Loire)
+
+                                                                              Exercices 2021 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                     a été délibéré par la chambre le 2 octobre 2026.
+
+
+
+
+            15, rue d'Escures ◼ 45000 ORLÉANS ◼ T +33 2 38 78 96 00 ◼ centrevaldeloire@crtc.ccomptes.fr
+                                                 www.ccomptes.fr
+                             COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                             LIFE EN FRANCE »
+
+
+                                       TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 5
+INTRODUCTION ........................................................................................................... 7
+     1 DES OBJECTIFS COMMUNS ENTRE LE PROJET
+       « LIFE_LETSGO4CLIMATE » ET LE PLAN CLIMAT AIR ÉNERGIE
+       TERRITORIAL ........................................................................................................ 9
+        1.1 Une stratégie et une dynamique partagées ......................................................... 9
+            1.1.1 Un projet « LIFE_LETsGO4Climate » porté par la région Centre-
+                  Val de Loire ............................................................................................... 9
+            1.1.2 Un programme « LIFE_LETsGO4Climate » pour renforcer la
+                  stratégie du plan climat air énergie territorial (PCAET) de
+                  l’intercommunalité .................................................................................. 11
+        1.2 Des objectifs quantitatifs ambitieux en matière de production d’énergie
+            renouvelable et de réduction des consommations énergétiques ....................... 13
+            1.2.1 Une contribution actuelle modeste aux objectifs énergétiques
+                  régionaux ................................................................................................. 13
+            1.2.2 Une contribution à la réduction des gaz à effet de serre et à la
+                  protection de l’atmosphère ...................................................................... 15
+        1.3 Une gouvernance resserrée et stable ................................................................ 16
+        1.4 Une dimension partenariale du projet organisée efficacement par la
+            région ................................................................................................................ 17
+            1.4.1 Des partenaires régionaux impliqués dans la durée ................................ 17
+            1.4.2 Des habitants interrogés préfèrent le solaire sur toiture et la
+                  géothermie ............................................................................................... 18
+     2 UNE CONTRIBUTION FINANCIÈRE EUROPÉNNE MODESTE, DONT
+       LA GESTION PAR LA RÉGION EST JUGÉE EFFICACE ................................ 19
+        2.1 Une région facilitatrice face à des règles de financement européen
+            exigeantes ......................................................................................................... 19
+        2.2 Un appui technique et financier porté par la région sans financement des
+            frais de personnel de l’intercommunalité ......................................................... 20
+     3 UNE MISE EN ŒUVRE OPÉRATIONNELLE RÉUSSIE .................................. 22
+        3.1 Une organisation régionale « clef en main » qui a permis un avancement
+            opérationnel conforme au calendrier ................................................................ 22
+            3.1.1 Un bilan positif du soutien régional ........................................................ 22
+            3.1.2 Un calendrier prévisionnel tenu .............................................................. 23
+        3.2 Des actions de sensibilisation pertinentes ........................................................ 23
+            3.2.1 Des formations complémentaires pour les agents ................................... 23
+            3.2.2 Un spectacle de sensibilisation boudé par le public ................................ 24
+            3.2.3 Un taux de participation aux ateliers inférieur aux prévisions ................ 24
+            3.2.4 Une pratique ancienne et efficace des « conversations carbone » .......... 26
+
+
+
+
+                                                                      3
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     4 UNE POURSUITE DE LA DYNAMIQUE ENGAGÉE PAR LE PROJET
+       « LIFE_LET’GO4CLIMATE » ............................................................................... 28
+        4.1 Une création de deux collectifs citoyens sobriété actifs................................... 28
+            4.1.1 Une mise en place d’un collectif citoyen sobriété consommation .......... 28
+            4.1.2 Un développement partenarial du collectif citoyen sobriété
+                  mobilité « l’école, j’y vais à vélo » ......................................................... 29
+        4.2 Une création de collectif citoyen énergies renouvelables s’étendant à
+            l’ensemble du territoire .................................................................................... 31
+        4.3 Des initiatives citoyennes en faveur du développement durable à faire
+            connaitre et à soutenir dans la durée ................................................................ 32
+            4.3.1 Des initiatives citoyennes à valoriser pour maintenir une
+                  dynamique publique et privée sur l’ensemble du territoire ..................... 32
+            4.3.2 Un besoin de suivi et de soutien public dans la durée pour les
+                  porteurs de projet citoyen ........................................................................ 34
+ANNEXES ...................................................................................................................... 36
+        Annexe n° 1. Procédure .......................................................................................... 37
+        Annexe n° 2. Comparaison de la production et de la consommation annuelle
+           d’électricité EnR ............................................................................................... 38
+        Annexe n° 3. Calendrier des réalisations des actions du projet LIFE sur le
+           territoire ............................................................................................................ 39
+        Annexe n° 4. Liste des attentes des citoyens vis-à-vis des collectivités
+           engagées ........................................................................................................... 40
+        Annexe n° 5. Liste des abréviations ....................................................................... 41
+        Annexe n° 6. Réponse ............................................................................................ 42
+
+
+
+
+                                                                     4
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                                      SYNTHÈSE
+
+
+L’essentiel
+La chambre régionale des comptes Centre-Val de Loire a contrôlé la communauté de communes
+Touraine-Est Vallées dans le cadre d’une enquête inter-juridictions relative à la mobilisation et
+aux actions du programme européen LIFE (l’instrument financier pour l’environnement)
+en France.
+La communauté de communes a participé au volet régional du projet LIFE, destiné à développer
+les énergies renouvelables et réduire la consommation énergétique. Intégré au plan climat air
+énergie territorial (PCAET), ce programme a favorisé les initiatives locales, avec des groupes
+de citoyens engagés, malgré des obstacles techniques et financiers. Une implication plus forte
+de l’intercommunalité est toutefois nécessaire pour promouvoir et accompagner les projets afin
+qu’ils se concrétisent.
+
+
+
+               Une coordination de la mise en œuvre du projet européen
+               « LIFE_LETsGO4Climate » sur seize territoires par la région
+               Centre-Val de Loire
+
+        Doté de 5,43 milliards d’euros pour la période 2021-2027, le programme LIFE est
+l’unique instrument financier de l’Union européenne spécifiquement dédié à l’environnement
+et au climat.
+         Entre 2021 et 2025, à la suite de l’appel à projet européen LIFE 2019, la région Centre-
+Val de Loire a coordonné la mise en œuvre du projet « LIFE_LETsGO4Climate » sur seize
+territoires, projet doté de 4,5 millions d’euros, dont 2,5 millions d’euros de fonds européens.
+        Ce dernier visait à augmenter la production locale d’énergies renouvelables et à
+diminuer la consommation énergétique collective et individuelle. Il se décomposait en plusieurs
+phases, allant de la formation et la sensibilisation des territoires à l’accompagnement de
+« collectifs citoyens » porteurs de projets de production d’énergie renouvelable ou de sobriété
+énergétique.
+
+
+               Le territoire intercommunal a intégré le programme LIFE dans sa
+               stratégie climat air énergie pour en accélérer la dynamique
+
+        Piloté dès 2022 de façon resserrée, le projet « LIFE_LETsGO4Climate » s’est intégré
+naturellement dans les objectifs du plan climat, contribuant à en accélérer les actions. La
+communauté de communes a toutefois pris l’engagement d’atteindre des objectifs ambitieux de
+production locale d’énergie renouvelable, visant 221 GWh en 2050, contre 55 GWh en 2022.
+
+
+
+
+                                               5
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Une subvention régionale modeste mais un appui technique
+               important a permis l’émergence de « collectifs citoyens » actifs
+
+       Les dépenses prises en charge par le projet « LIFE_LETsGO4Climate » se sont limitées
+aux frais de restauration et de déplacement (7 019 €), tandis que les principales dépenses
+concernaient la participation du chargé de mission, financée par l’intercommunalité (14 735 €).
+       L'emploi de fonds européens implique systématiquement un contrôle administratif et
+financier complexe, engendrant une incertitude quant au montant définitif de la subvention
+espérée. Néanmoins, l'ingénierie fournie par la région a permis de simplifier la gestion
+financière du programme européen LIFE pour la communauté de communes.
+
+
+               Une structuration de collectifs citoyens actifs, nécessitant une
+               meilleure visibilité et un meilleur accompagnement pour l’avenir
+
+        La communauté de communes Touraine-Est Vallées a pu aisément appliquer le projet
+« LIFE_LETsGO4Climate » grâce aux outils clefs en main fournis par la région. Sa maîtrise de
+la méthode « conversations carbone », utilisée dès 2018, avait déjà entrainé des actions
+collectives en faveur du changement climatique.
+        Le projet a donc joué un rôle d’accélérateur pour des associations déjà engagées dans la
+promotion de la sobriété, leur permettant de développer de nouveaux projets dans la durée. Par
+ailleurs, deux nouveaux « collectifs de citoyens » ont proposé des projets de production
+d’énergies renouvelables sur ce territoire jusqu’alors non desservi.
+        Le collectif « énergies renouvelables » a rencontré des obstacles techniques, juridiques
+et financiers pour faire émerger des projets photovoltaïques.
+        Pour garantir la pérennité des actions entreprises, l’intercommunalité doit assurer un
+suivi et un soutien durables à ces initiatives citoyennes.
+       La chambre n’a pas émis de recommandation à l’issue de son contrôle.
+
+
+
+
+                                               6
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                                  INTRODUCTION
+
+        Une formation commune à la deuxième chambre de la Cour des comptes et aux
+chambres régionales des comptes Centre-Val de Loire, Grand Est, Nouvelle-Aquitaine et Pays
+de la Loire a été créée par l’arrêté n° 25- 608 du 21 novembre 2025, modifié par l’arrêté
+n° 26- 099 du 24 mars 2026. Elle a pour mission de réaliser une enquête sur la mobilisation et
+les actions du programme européen LIFE (l’instrument financier pour l’environnement) en
+France, dans le cadre de la préparation du rapport public annuel de 2027.
+       Le contrôle des comptes et de la gestion de la communauté de communes Touraine-Est
+Vallées à compter de l’exercice 2021 a été inscrit au programme 2026 de la chambre régionale
+des comptes Centre-Val de Loire, par l’arrêté n° 2025-10 du 21 novembre 2025 et sur le
+fondement des articles L. 211-3 et L. 211-4 du code des juridictions financières (CJF).
+       L’ensemble des étapes de la procédure est récapitulé en annexe n° 1.
+
+
+               Présentation du territoire
+
+        La communauté de communes Touraine-Est Vallées est située en zone périurbaine, à
+l’est de l’agglomération tourangelle. Elle regroupe dix communes depuis 20171 pour une
+population totale de 41 162 habitants, avec une densité de population qui a augmenté entre 2011
+et 2022, atteignant 198,2 habitants par kilomètre carré. En effet, la population, plutôt jeune2, a
+augmenté de de 9,4 % sur la même période.
+        Le territoire intercommunal est traversé par la Loire, offrant un cadre environnemental
+classé au patrimoine mondial par l’Organisation des Nations unies pour l'éducation, la science
+et la culture (UNESCO). Les bourgs ruraux sont principalement concentrés au nord tandis que
+Montlouis-sur-Loire, ville centre de 11 356 habitants et siège la communauté de communes,
+forme une ceinture urbaine au sud de la Loire, avec la Ville-aux-Dames notamment.
+        La communauté de communes bénéficie d'une situation socio-économique globalement
+positive. Le taux de pauvreté, s'élevant à 7 %, est inférieur à celui de la région (13,5 %). De
+plus, la médiane du revenu disponible de l'intercommunalité atteint 24 950 €, comparé à
+22 780 €. Par ailleurs, 61,2 % des ménages fiscaux sont soumis à l'impôt, contre 52,5 % au
+niveau régional.
+
+
+
+
+   1
+      La communauté de communes a été créée le 22 décembre 2016 par un arrêté préfectoral prenant effet
+   au 1er janvier 2017.
+   2
+     27,7 % de la population a plus de 60 ans contre 30 % de la population régionale.
+
+
+
+
+                                                  7
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                Carte n° 1 : Le territoire intercommunal
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du site internet de la commune de Montlouis-sur-Loire
+
+
+        L'intercommunalité compte 17 zones d’activités, accueillant 4 960 entreprises et
+employant 10 650 salariés. Le secteur tertiaire domine l'emploi local (57,2 % des postes). Par
+ailleurs, 12 900 salariés travaillent en dehors du territoire intercommunal, en raison de la
+proximité avec la métropole de Tours. Les deux territoires collaborent d'ailleurs dans le cadre
+du nouveau périmètre du plan de protection de l’atmosphère (PPA II) de l’agglomération
+tourangelle, adopté en janvier 2024.
+       En 2025, l’établissement public de coopération                        intercommunale        emploie
+193 « équivalent temps plein » pour un budget de 27,3 M€.
+
+
+
+
+                                                     8
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+1 DES OBJECTIFS COMMUNS ENTRE LE PROJET
+  « LIFE_LETsGO4Climate » ET LE PLAN CLIMAT AIR
+  ÉNERGIE TERRITORIAL
+
+
+1.1 Une stratégie et une dynamique partagées
+
+
+1.1.1 Un projet « LIFE_LETsGO4Climate » porté par la région Centre-Val de Loire
+
+        Le programme LIFE représente le seul outil financier de l'Union européenne
+spécifiquement consacré à l'environnement et au climat. Depuis son lancement en 1992, il a
+soutenu le développement des politiques environnementales européennes, en particulier dans
+les domaines de la biodiversité, de l'adaptation au changement climatique, de l'énergie propre
+et de l'économie circulaire. En France, ce programme est piloté au niveau national par le
+ministère chargé de la transition écologique3.
+       Ce programme est doté de 5,4 Md€ pour le cadre financier pluriannuel
+2021-2027 dont 0,95 Md€ pour l’axe « atténuation du changement climatique et adaptation »
+auquel se rattache, parmi de nombreux autres projets, le projet « LIFE_LETsGO4Climate ».
+      Dans ce cadre, la région Centre-Val de Loire a été choisie pour mener le projet LIFE
+local Energy transition strategies going for climate change, rebaptisé « LIFE,
+LETsGO4Climate ».
+        Ce projet, initié en juillet 2021, s'étend sur une durée de quatre ans avec un budget total
+de 4,5 M€, dont 2,5 M€ proviennent de fonds européens. Il avait pour objectif d'accroître la
+production locale d'énergies renouvelables et de réduire la consommation énergétique
+collective et individuelle, en encourageant l'émergence de collectifs citoyens porteurs de projets
+de production d'énergies renouvelables ou de sobriété énergétique.
+        Ces objectifs sont d’ailleurs en cohérence avec ceux du schéma régional
+d'aménagement, de développement durable et d'égalité des territoires (SRADDET) dont
+l’implication citoyenne dans les politiques publiques (objectif n° 1) et une modification en
+profondeur des modes de production et de consommation d'énergies (objectif n° 16).
+        La région Centre-Val de Loire a initialement pris part à ce projet aux côtés de douze
+structures partenaires, dont six territoires pilotes (lot 1). Après des appels à manifestation
+d'intérêt, six nouveaux territoires ont intégré le projet à partir de 2023 (lot 2), suivis par quatre
+autres territoires en 2024 (lot 3). Le projet a ainsi été mis en œuvre en trois phases ou « vagues »
+sur seize territoires couvrant cinq départements de la région.
+
+
+
+
+   3
+    Les résultats obtenus sont contrastés : si la France occupe la troisième place en montants et en nombre de
+   projets financés depuis 2014, elle demeure en retrait par rapport aux États membres les plus performants,
+   notamment l’Italie et l’Espagne.
+
+
+
+
+                                                      9
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                  Schéma n° 1 : Démarche partenariale « LIFE LETsGO4Climate »
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du PowerPoint présenté en commission environnement et
+déchets ménagers de la communauté de communes Touraine-Est Vallées du 1er mars 2023 puis du 12 mars 2025
+(bilan)
+
+
+        La communauté de communes Touraine-Est Vallées constitue un territoire péri-urbain
+du deuxième lot4, adjacent à celui de la métropole de Tours (lot 1) avec laquelle elle partage un
+objectif commun de protection de l’atmosphère.
+
+
+
+
+   4
+     Communauté de communes Champagne Boischauts, communauté de communes Écueillé - Valençay,
+   syndicat mixte du Pays Vendômois, communauté d’agglomération Châteauroux Métropole et pôle d’équilibre
+   territorial et rural (PETR) Beauce Gâtinais en Pithiverais.
+
+
+
+
+                                                    10
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+       Carte n° 2 : Localisation des territoires participant au projet « LIFE_LETsGO4 Climate »
+
+
+
+
+*CC : communauté de communes/CA : communauté d’agglomération/PETR : pôle d’équilibre territorial et rural
+** Les lots 2 et 3 ont fait l’objet d’un appel à manifestation d’intérêt (AMI)
+Source : CRC Centre-Val de Loire d’après les données de la région
+
+
+
+1.1.2 Un programme « LIFE_LETsGO4Climate » pour renforcer la stratégie du
+      plan climat air énergie territorial (PCAET) de l’intercommunalité
+
+        La communauté de communes Touraine-Est Vallées a pris part à l’appel à manifestation
+d’intérêt (AMI) du dispositif « LIFE_LETsGO4Climate »5 dans le cadre de son plan climat air
+énergie territorial (PCAET).
+        En effet, la communauté de communes Touraine-Est Vallées met en œuvre un plan
+prenant en compte l’ensemble des enjeux liés au climat, à l’air et à l’énergie, ainsi que les
+objectifs associés : réduire les émissions de gaz à effet de serre, s’adapter au changement
+climatique, réduire la consommation énergétique, améliorer la qualité de l’air et promouvoir les
+énergies renouvelables.
+
+
+
+
+         5
+             La collectivité ne participe pas à d’autres projets dans le cadre du programme LIFE 2021/2027.
+
+
+
+
+                                                         11
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         L’intercommunalité a présenté dans son dossier de candidature les raisons pour
+lesquelles elle souhaitait participer à l'appel à manifestations d'intérêt du dispositif
+« LIFE_LETsGO4Climate », notamment relancer la dynamique de son plan climat. Ce plan
+inclut, d'une part, des actions similaires6 en matière de sensibilisation des habitants aux enjeux
+de la transition écologique et énergétique et, d'autre part, la possibilité de développer des modes
+de production d'énergies renouvelables à grande échelle grâce à une ingénierie spécialisée.
+
+
+            Schéma n° 2 : Objectifs principaux de la démarche « LIFE_LETsGO4Climate »
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du PowerPoint présenté en commission environnement et
+déchets ménagers du 1er mars 2023
+
+
+        Dès 2018, la communauté de communes avait effectivement engagé plusieurs actions
+dans le cadre de son PCAET grâce à des fonds européens de liaison entre actions de
+développement de l’économie rurale (LEADER). Entre 2018 et 2020, elle a organisé des
+« conversations carbone » comprenant trois cycles d’accompagnement impliquant environ une
+vingtaine de personnes, suivies par des conférences sur le climat. En 2019, elle a également mis
+en place une thermographie aérienne des bâtiments pour identifier les déperditions de chaleur
+des toitures, ainsi qu’un cadastre solaire permettant d’évaluer le potentiel d’ensoleillement des
+toitures7.
+       Les objectifs de ce dispositif LIFE concordent également avec ceux du projet agricole
+et alimentaire du territoire (PAAT), du programme local de prévention des déchets ménagers
+
+
+
+
+   6
+     Action n° 2 : sensibiliser les habitants aux usages les moins émetteurs de gaz à effet de serre ; action n° 5 :
+   rénover le bâti public et en diminuer l’impact carbone ; action n° 16 : encourager les entreprises dans leurs
+   initiatives responsables ; action n° 19 : soutien au développement des nouvelles énergies.
+   7
+     Ce cadastre solaire n'est plus opérationnel.
+
+
+
+
+                                                        12
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+et assimilés (PLPDMA) et du schéma directeur des voies et itinéraires cyclables de la
+communauté de communes.
+       Ainsi, cette dernière observe que le projet « LIFE_LETsGO4Climate » a engendré une
+dynamique profitant au plan climat, en accélérant ou en renforçant la mise en œuvre des actions8
+prévues par les différents schémas et plans territoriaux.
+
+
+
+1.2 Des objectifs quantitatifs ambitieux en matière de production
+    d’énergie renouvelable et de réduction des consommations
+    énergétiques
+
+
+1.2.1 Une contribution actuelle modeste aux objectifs énergétiques régionaux
+
+       La région entend atteindre l'autosuffisance énergétique d'ici 2050, en produisant
+localement l'intégralité de ses besoins en énergies renouvelables et de récupération9.
+       Cependant, en 2021, la communauté de communes Touraine-Est Vallées ne contribue
+que marginalement à cette production régionale, avec moins de 1 % d'électricité renouvelable,
+principalement issue du photovoltaïque10 (cf. Annexe n° 2).
+         En 2022, selon le diagnostic territorial, uniquement 7 % des besoins énergétiques du
+territoire intercommunal étaient satisfaits par des sources renouvelables. En 2024, la production
+annuelle d'énergie renouvelable sur ce territoire s'élève à environ 77 GWh11 pour un objectif du
+PCAET fixé à 105 GWh.
+       D’ailleurs, la contribution de la communauté de communes rapportée au nombre
+d’habitants est nettement inférieure à la moyenne départementale et régionale.
+
+
+
+
+   8
+     En matière de sobriété, la communauté de communes Touraine-Est Vallées, par le biais de son PCAET, avait
+   également mis en place en 2020 le dispositif " Rézo Pouce " sur son territoire.
+   9
+     Production totale de 49,8 TWh en 2050 dont 5,7 TWh de solaire photovoltaïque au lieu de 0,2 TWh en 2014.
+   10
+      La population de la communauté de communes Touraine-Est Vallées (41 162 habitants) représente 1,6 % de
+   la population de la région Centre-Val de Loire (2 587 031 habitants).
+   11
+      Gigawattheure (quantité d’énergie) selon la base de données ODACE alors que le diagnostic de territoire
+   indique 55 GWh en 2022.
+
+
+
+
+                                                    13
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                       Tableau n° 1 : Production annuelle d’énergie renouvelable
+
+
+                                                                                         Population INSEE
+ Territoire                        kWh/habitant 2019        kWh/habitant 2024*
+                                                                                               2022
+
+
+ Indre-et-Loire                                     2 234                       2 516              616 326
+
+ CC Touraine-Est Vallées                            1 973                       1 871               41 162
+
+ Région Centre-Val de Loire                         3 920                       4 610             2 581 597
+
+Source : CRC Centre-Val de Loire, d’après les données du site odace.ligair.fr
+*Base population INSEE 2022 – retraitement CRC Centre-Val de Loire
+
+
+        Les filières d'énergies renouvelables sont peu développées sur l'ensemble du territoire.
+Cependant, le rapport de synthèse du diagnostic territorial révèle un potentiel en matière de
+solaire photovoltaïque, de biogaz et de géothermie. En revanche, il n'existe pas de potentiel
+éolien.
+       La communauté de communes dispose ainsi d'une marge de progression significative
+pour développer les énergies renouvelables sur son territoire. Elle s'est fixé un objectif
+ambitieux de 239 GWh pour 2050.
+       Par contre, la consommation annuelle d’énergie, dont 67 % d’énergies fossiles, est
+évaluée à 752 GWh en 2022, ce qui est proche des objectifs de réduction des consommations
+d’énergies du PCAET (749 GWh).
+
+
+          Schéma n° 3 : Consommation annuelle d’énergie de la communauté de communes
+                                     Touraine-Est Vallées
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de la synthèse du diagnostic territorial
+
+
+        D’ailleurs, la consommation annuelle par habitant est inférieure à celle du département
+et de la région.
+
+
+
+
+                                                      14
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                      Tableau n° 2 : Consommation annuelle « toutes énergies »
+
+                                                              kWh/habitant       Population INSEE
+ Territoire                          kWh/habitant 2019*
+                                                                2022*                  2022
+
+ Indre-et-Loire                                    24 039               21 958               616 326
+
+ CC Touraine-Est Vallées                           21 066               18 269                41 162
+
+ Région Centre-Val de Loire                        27 487               25 335             2 581 597
+
+Source : CRC Centre-Val de Loire, d’après les données du site odace.ligair.fr
+*Base population INSEE 2016 pour kWh/habitant 2019 et INSEE 2022 pour kWh/habitant 2022 – retraitement
+CRC Centre-Val de Loire
+
+
+        Par ailleurs, le SRADDET prévoit que les moyens de production d'énergies
+renouvelables seront détenus au minimum à 15 % (participation au capital) par des citoyens,
+collectivités territoriales et acteurs économiques locaux à l'horizon 2030. Le programme LIFE
+a conduit à une sensibilisation accrue des élus au photovoltaïque et a permis d'accélérer des
+projets sur plusieurs communes du territoire intercommunal
+        L'objectif qualitatif principal du projet « LIFE_LETsGO4Climate », qui consiste à faire
+émerger des projets d'énergie renouvelable portés par des citoyens, devra être fortement soutenu
+par les collectivités locales si celles-ci souhaitent atteindre les objectifs quantitatifs ambitieux
+du PCAET.
+        Par contre, les données annuelles de production d’énergie renouvelable sur le territoire
+ne sont pas connues ou ne sont pas actualisées. La chambre encourage l'intercommunalité à
+communiquer sur la production annuelle d'énergie renouvelable de son territoire, afin que les
+habitants et les élus puissent évaluer les progrès réalisés et les efforts nécessaires pour atteindre
+les objectifs fixés pour 2050.
+
+
+1.2.2 Une contribution à la réduction des gaz à effet de serre et à la protection de
+      l’atmosphère
+
+        Depuis 2024, le territoire de la communauté de communes est inclus dans le périmètre
+du nouveau plan de protection de l’atmosphère (PPA III) de l’agglomération tourangelle, visant
+l’horizon 2030.
+       Ce plan est conforme aux orientations du schéma régional climat air énergie (SRCAE)
+du SRADDET de la région Centre-Val de Loire, qui prévoit une réduction de 50 % des
+émissions globales de gaz à effet de serre (GES) entre 2014 et 2030 (85 % d'ici 2050). L'action
+mobilité n° 5 du troisième plan de protection de l'atmosphère vise à diminuer la pollution
+atmosphérique, notamment par la structuration d’un réseau vélo pour limiter l'utilisation des
+véhicules thermiques12.
+
+
+
+   12
+      La communauté de communes Touraine-Est Vallées s’est engagé à un recrutement sur les mobilités
+   alternatives (dont mi-temps sur la partie vélo) avec la collecte d’indicateurs de suivis annuels.
+
+
+
+
+                                                 15
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       À l'échelle intercommunale, le plan climat prévoit globalement une diminution des
+émissions de GES de 75 % d'ici 2030. En effet, le transport routier est le plus grand
+consommateur d'énergie sur le territoire et le secteur le plus émetteur de gaz à effet de serre.
+
+
+
+1.3 Une gouvernance resserrée et stable
+
+       En 2022, l'assemblée délibérante de la communauté de communes Touraine-Est Vallées
+a adopté à l'unanimité l'engagement dans le programme régional « LIFE_LETsGO4Climate »,
+présenté par la vice-présidente chargée de la transition écologique et de la prévention des
+risques.
+        La délibération du 30 juin 2022 n'évoque pas la question du mode de gouvernance. Elle
+précise, d'une part, que la région apporte un soutien technique et financier et, d'autre part, que
+« la montée en compétence collective sur les enjeux énergétiques » se fera en collaboration avec
+le groupe de travail interne à la communauté de communes concernant les énergies
+renouvelables et les enjeux du PCAET.
+       En revanche, le dossier de candidature indique que le portage politique du dispositif sera
+assuré par le président de Touraine-Est Vallées13 et la vice-présidente déléguée à la transition
+écologique et à la prévention des risques14. Un comité de pilotage, composé d'élus de la
+commission « transition écologique et gestion des déchets », devait suivre l’avancement de la
+démarche. Dans la pratique, ce comité n’a pas été mis en œuvre pour ne pas alourdir la démarche
+LIFE, mais les élus ont été régulièrement informés de l’avancée du projet, notamment en
+commission environnement et déchets ménagers.
+        La vice-présidente en charge de la transition écologique et de la prévention des risques
+a effectivement été l’élue référente sur ce projet. Le dossier de candidature précisait qu’elle
+avait été formée aux enjeux de la transition15, notamment en participant à un parcours
+d’accompagnement « territoire pilotes pour la transition » 16. Elle a également été déléguée en
+charge du projet agricole et alimentaire territorial.
+         L’équipe projet autour du dispositif était composée, outre la vice-présidente, d’un chef
+de projet également expérimenté. En effet, le chef de projet prévu dès 2022 pour animer le
+dispositif « LIFE_LETsGO4Climate » était le chargé de mission du plan climat de la
+communauté de communes. Il disposait déjà d’une expérience de dix ans dans les thématiques
+environnementales (prévention des déchets, plan climat, projet agricole et alimentaire
+territorial), qui lui avait permis de travailler avec de nombreux acteurs publics et privés.
+       Ce chef de projet était par ailleurs encadré par le responsable du service environnement
+et le directeur des services techniques, de l'environnement et du patrimoine. À plusieurs
+
+
+
+
+   13
+      Également maire de Montlouis-sur-Loire.
+   14
+       Maire de Reugny et vice-présidente de la communauté de communes Touraine-Est Vallées jusqu’en
+   mars 2026.
+   15
+      En 2016 signature du premier Pacte de Transition d’Indre-et-Loire avec le Collectif « Transition Brenne »
+   en tant que maire de Reugny.
+   16
+      Territoires Pilotes (saison 1) - Fabrique des Transitions.
+
+
+
+
+                                                     16
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+reprises, le second agent du service environnement a participé à la coanimation de plusieurs
+temps forts du dispositif en soutien au chef de projet.
+       Ainsi, la stabilité et la continuité de l’équipe chargée de la mise en œuvre du projet
+« LIFE_LETsGO4Climate », notamment du chargé de mission, ont permis d’assurer le suivi et
+l’évaluation fine du programme mis en œuvre par la communauté de communes.
+       De plus, le chargé de mission LIFE, initialement prévu à l’origine pour 2023 et 2024, a
+prolongé la dynamique en 2025 et 2026 à travers des temps d’échanges et de réflexion.
+
+
+
+1.4 Une dimension partenariale du projet organisée efficacement par la
+    région
+
+
+1.4.1 Des partenaires régionaux impliqués dans la durée
+
+      Le dispositif LIFE a pu se déployer rapidement et efficacement sur le territoire grâce à
+des modalités d’animation « clef en main » et des partenaires mis à disposition par la région.
+        En effet, chaque temps fort a été animé par l’équipe de coordination du projet
+« LIFE_LETsGO4Climate » composée d’agents de la région, de l’Agence de l'environnement
+et de la maîtrise de l'énergie (ADEME), d’Enedis17, de GRDF18 et d’Énergie partagée19 qui ont
+renforcé leurs liens avec les acteurs locaux.
+       L’ADEME a plus spécifiquement assuré le suivi des facilitateurs20. Les conseils donnés
+pour conduire des animations « conversations carbone » ont été formalisés sous la forme d’un
+guide. Elle a proposé aux facilitatrices et aux facilitateurs de participer à deux groupes de travail
+au premier trimestre 2026. Ces groupes avaient pour objectif de déterminer la feuille de route
+annuelle et les modalités d'action visant à soutenir la dynamique des « conversations carbone ».
+        L’association « Énergie partagée » possède une expertise reconnue pour accompagner
+les collectifs citoyens dans le domaine des énergies renouvelables. Elle a été un interlocuteur
+privilégié pour des habitants de la communauté de communes Touraine-Est Vallées, intéressés
+par ces énergies, qu'elle a soutenus lorsqu'ils se sont constitués en association.
+        Les chargés de mission ont également animé des cafés en visioconférence sur différents
+sujets, qu’ils ont filmés pour les mettre à disposition sous forme de webinaires ou de retours
+d’expériences sur le site LIFE.
+         Le déploiement sur divers territoires de la région a favorisé une dynamique collective
+et a encouragé des échanges entre les différents responsables de projets 21. Ainsi, les cinq
+territoires d'Indre-et-Loire impliqués dans le projet « LIFE_LETsGO4Climate » ont élaboré une
+
+
+   17
+      Gestionnaire du réseau de distribution d’électricité (ex-ERDF).
+   18
+      Gaz Réseau Distribution France, principal gestionnaire du réseau de distribution de gaz naturel en France.
+   19
+      Association qui sensibilise à l’énergie citoyenne et fédère les acteurs et les porteurs de projet à l’échelle
+   nationale et régionale.
+   20
+      Formés pour devenir facilitateur de « conversations carbone ».
+   21
+      Rendez-vous mensuels en comité technique (« CTPRO » ou « COTECH ») composés des référents et des
+   chargés de mission.
+
+
+
+
+                                                       17
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+enquête commune pour identifier les besoins des collectifs citoyens du département . Cette
+dynamique régionale se poursuit avec une rencontre organisée par la région et la coalition
+sobriété et climat le 27 mars 2026, afin de partager des témoignages22 et des retours
+d'expérience, notamment pour comprendre les obstacles à la mobilisation citoyenne.
+
+
+1.4.2 Des habitants interrogés préfèrent le solaire sur toiture et la géothermie
+
+        Pour mesurer la perception des habitants en matière de sobriété énergétique et
+d’énergies renouvelables, une enquête en ligne LIFE diffusée début 2023 a permis de recueillir
+l’avis de 15623 répondants. Ces résultats présentés aux membres de la commission
+environnement et déchets ménagers montrent une préférence pour la géothermie et le solaire
+sur toiture et une défiance en matière de solaire au sol.
+        Ces préférences sont compatibles avec les principaux potentiels sur le territoire que sont
+le solaire photovoltaïque et la géothermie. Par contre le chauffage au bois et la méthanisation
+sont des sources d’énergies plus controversées, alors que la chaleur renouvelable représente
+l’essentiel de la production actuelle du territoire (51 GWh/an en 2022 sur un total de 55 GW)
+avec un potentiel important de biomasse24 et de biogaz sur le territoire.
+        En effet, les demandes de plusieurs porteurs de projets (méthanisation25 et agro-
+photovoltaïque) ont conduit les élus à se prononcer sur ces sources d’énergies renouvelables
+dans le plan local d’urbanisme intercommunal (PLUi), en conformité avec le plan climat et la
+loi du 10 mars 2023 relative à l’accélération de la production d’énergies renouvelables.
+
+
+               Graphique n° 1 : Potentiel de production des différentes sources d’énergie
+                                     sur l’ensemble du territoire
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de la synthèse du diagnostic territorial et extrait du
+document présenté en commission environnement et déchets ménagers du 27 septembre 2023
+
+
+
+
+   22
+      Notamment le retour d’expérience du chef de projet LIFE de la communauté de communes.
+   23
+      Du fait de leur effectif inférieur à 1 000 (par convention, la valeur minimale pour considérer un échantillon
+   comme représentatif), ces réponses ne peuvent être considérées comme représentatives et devront être
+   interrogées et confirmées sur le temps long.
+   24
+      La biomasse désigne l’ensemble des matières organiques d’origine végétale (résidus agricoles, bois, déchets
+   verts et alimentaires) ou animale (lisiers, fumiers) utilisées pour produire de l’énergie. Le biogaz est issu de la
+   fermentation de ces déchets organiques selon le procédé de méthanisation.
+   25
+      Ce procédé génère, à partir de déchets (industrie agroalimentaire, agricoles, ménagers…) du biométhane, un
+   gaz renouvelable et peu carboné. Il peut être injecté dans le réseau de gaz, et a alors les mêmes usages que le
+   gaz classique (injection). Le biogaz peut également être utilisé pour produire de l’électricité (cogénération).
+
+
+
+
+                                                         18
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Le programme européen LIFE a consolidé la stratégie et la dynamique du plan climat
+air énergie territorial existant, pour lequel la communauté de communes avait déjà mené des
+actions similaires.
+       Des élus et agents expérimentés ont assuré la gouvernance du projet, dont la mise en
+œuvre a été facilitée par la région, porteuse du dispositif LIFE, et ses partenaires spécialisés.
+       La communauté de communes a pris l'engagement d'atteindre des objectifs quantitatifs
+ambitieux en matière de production d'énergies renouvelables et de sobriété énergétique à
+moyen terme, qui contrastent avec les objectifs qualitatifs de développement de collectifs
+citoyens.
+
+
+
+
+2 UNE CONTRIBUTION FINANCIÈRE EUROPÉNNE
+  MODESTE, DONT LA GESTION PAR LA RÉGION EST
+  JUGÉE EFFICACE
+
+
+2.1 Une région facilitatrice face à des règles de financement européen
+    exigeantes
+
+        Le projet « LIFE_LETsGO4Climate » déployé sur le territoire Centre-Val de Loire à
+partir de juillet 2021 a fait l’objet d’une évaluation globale en décembre 2025 sans analyse
+financière26. Il souligne que la région a rencontré des difficultés récurrentes dans l’exercice du
+suivi administratif et financier.
+        Cependant, la communauté de communes Touraine-Est Vallées estime que ces
+difficultés ont été significativement réduites par la région grâce à la mise en place d’une équipe
+projet consacrée au suivi administratif et financier. Le plafond des dépenses éligibles était
+correctement « calibré », avec une prise en charge des dépenses jugée « garantie ».
+        L’intercommunalité déplore uniquement que la validation des pièces justificatives ait
+été effectuée en deux étapes. En effet, malgré l'envoi des pièces en mars 2024, une nouvelle
+vérification de leur complétude a été demandée plus d'un an après (septembre 2025).
+       Cette évaluation globalement favorable du rôle de facilitateur de la région contraste avec
+la méfiance des élus envers les financements européens. En effet, la communauté de communes
+considère que l'ingénierie requise pour gérer la complexité des fonds européens exclut la plupart
+des communes, sans pouvoir déterminer si cette complexité est imputable au système européen
+lui-même ou à sa mise en œuvre dans l'organisation administrative française.
+
+
+
+   26
+        Les données financières disponibles dataient de juin 2024.
+
+
+
+
+                                                         19
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       L’intercommunalité elle-même reconnaît ne pas pouvoir assumer le financement des
+ressources humaines (un ETP) pour repérer les opportunités de financements notamment
+européens mobilisables. L’information est apportée souvent tardivement des différents
+partenaires (ADEME, région Centre-Val de Loire, Agence française pour la biodiversité,
+Établissement public Loire, etc.) lorsque la collectivité sollicite un soutien technique.
+       De plus, malgré l’ingénierie apportée par les partenaires spécialisés, les élus qui
+s’engagent dans des projets complexes en matière d’énergie renouvelable comme la
+géothermie, considèrent qu’il existe toujours un « risque de ne pas pouvoir récupérer la
+subvention » en raison des techniques complexes de justification détaillée des dépenses, propres
+à l’Union européenne27.
+
+
+
+2.2 Un appui technique et financier porté par la région sans financement
+    des frais de personnel de l’intercommunalité
+
+        Les ressources fournies par la région pour le dispositif LIFE sont à la fois techniques et
+financières. La délibération intercommunale du 30 juin 2022 détaille cet accompagnement, qui
+permet de mettre en œuvre en même temps les actions du plan climat communautaire. Elle
+inclut principalement l’expertise de la région et de ses différents partenaires tout au long du
+programme. Le coût de ces moyens humains mis à disposition des territoires n’est pas évalué.
+        La commission européenne participe à hauteur de 55 % au budget du programme, dont
+la région est le principal bénéficiaire avec 1,9 M€28. La subvention régionale, cofinancée par
+l'Union européenne, est accordée à la communauté de communes Touraine-Est Vallées pour un
+montant limité à 8 333 €, identiques pour tous les bénéficiaires du lot 2.
+        L’intercommunalité a engagé un total de 7 019 €, dont un acompte de 50 % en avril
+2023 (4 166,50 €). Le solde a été versé en novembre 2025 (2 853,21 €), après la nouvelle
+validation des pièces transmises. La région a notamment procédé à la vérification et à la
+validation des tableaux comparatifs d'offres pour les frais de déplacement et les frais de
+restauration éligibles.
+        Contrairement aux territoires du lot 1, la communauté de communes n’a pas pu
+bénéficier d’une contribution aux frais de personnel29, mais a évalué le temps consacré au projet
+par le chef de projet à 14 735 €.
+       En comparaison, le rapport d’activité 2023 du groupement indique que le service
+environnement représente 330 276 € de dépenses sur un total de 13,6 M€ de charges de
+gestion30.
+
+
+   27
+      Des difficultés de mise en concurrence en raison d’offres insuffisantes sur le territoire, prestataires de petites
+   tailles (parfois des artisans) n’ayant pas la capacité de modifier leurs devis et factures pour intégrer les mentions
+   obligatoires, etc.
+   28
+      Les deux autres bénéficiaires importants sont l’ADEME (1,019 M€) et Energie Partagée (0,685 M€).
+   29
+      L’annexe n° 3 de l’accord de partenariat avec la région CVDL du 3 novembre 2022 prévoit le plan de
+   financement de la subvention.
+   30
+      Avec une capacité d’autofinancement nette représentant environ 15 % de ses produits de gestion, la
+   communauté de communes Touraine-Est Vallées dispose de marges de manœuvre financières. Son
+   financement propre disponible dépasse ses dépenses d'investissement en 2023 et 2024.
+
+
+
+
+                                                         20
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                     Tableau n° 3 : Financement du projet « LIFE_LETsGO4Climate »
+
+ Nature de la dépense                                  Coût                        Financeurs
+
+ Dépense de personnel pour 2023 et 2024                            Communauté de communes Touraine-Est
+                                                       14 735 €
+ (20 % ETP du chef de projet)                                      Vallées
+
+ Frais de déplacement (séminaire d'intégration,
+                                                                   Région Centre-Val de Loire via
+ journée immersion « conversations carbone »               290 €
+                                                                   financement « LIFE_LETsGO4Climate »
+ formation Intelligence collective)
+
+                                                                   Région Centre-Val de Loire via
+ Frais de restauration                                  5 953 €
+                                                                   financement « LIFE_LETsGO4Climate »
+
+                                                                   Région Centre-Val de Loire via
+ Location de salle                                         776 €
+                                                                   financement « LIFE_LETsGO4Climate »
+
+ Total                                                 21 754 €
+
+Source : CRC Centre-Val de Loire, d’après les données de la communauté de communes Touraine-Est Vallées
+
+
+        Les frais de restauration concernent la prestation d'un buffet collectif offert en
+conclusion des ateliers citoyens ou des sessions de formation. Ce moment convivial de
+restauration a favorisé les rencontres entre les participants et les échanges informels, permettant
+de prendre connaissance des dynamiques en cours ou en projet.
+        La majorité des salles nécessaires à l'organisation des ateliers citoyens et des temps forts
+ont été mises à disposition gratuitement par les communes de la communauté de communes.
+Toutefois, pour deux événements, des frais de location ont dû être engagés, notamment pour la
+formation relative au dispositif des « conversations carbone », qui nécessitait une configuration
+spécifique.
+       Alors que l'accord de partenariat initial fixait une échéance au 30 juin 2025, la région
+Centre-Val de Loire a proposé un avenant31 pour prolonger la date de fin de l'accord au
+31 décembre 2025, permettant ainsi d'intégrer les dépenses jusqu'au 31 octobre 2025.
+La communauté de communes Touraine-Est Vallées n'a cependant pas ajouté de dépenses, la
+mise en œuvre du dispositif LIFE étant déjà achevée.
+        La prise en charge financière du projet « LIFE_LETsGO4Climate », à hauteur de
+7 000 €, semble modeste au regard des engagements de sobriété énergétique et de
+développement des énergies renouvelables pris. L'ingénierie générale financière et technique
+déployée a toutefois eu un effet levier sur le territoire, accélérant la sensibilisation des élus et
+des citoyens au développement des énergies renouvelables.
+       Bien qu'aucun bilan financier n'ait été communiqué, le rapport régional estime le coût
+de création d'un collectif à 17 000 €, ramené à 10 000 € par collectif en supprimant les actions
+ne concourant pas directement à leur création (diagnostics de territoire, etc.). Le territoire
+
+
+   31
+        Délibération approuvée par la communauté de communes le 12 février 2026.
+
+
+
+
+                                                      21
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+intercommunal a ainsi pu atteindre l'objectif principal de faire émerger plusieurs collectifs
+citoyens actifs à moindre coût.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      La communauté de communes n’a pas rencontré de difficultés de suivi concernant ses
+dépenses liées au projet « LIFE_LETsGO4Climate ».
+       La subvention régionale co-financée par l’union européenne apparaît modeste,
+notamment parce qu’elle ne prend pas en compte les frais de personnel. L’intercommunalité
+estime cependant avoir bénéficié d’un appui technique et financier efficace de la région.
+Ce soutien a permis de faire émerger à moindre coût des projets en lien avec la sobriété ou le
+développement des énergies renouvelables.
+
+
+
+
+3 UNE MISE EN ŒUVRE OPÉRATIONNELLE RÉUSSIE
+
+
+3.1 Une organisation régionale « clef en main » qui a permis un
+    avancement opérationnel conforme au calendrier
+
+
+3.1.1 Un bilan positif du soutien régional
+
+        Le projet « LIFE_LETsGO4Climate » déployé sur le territoire Centre-Val de Loire à
+partir de juillet 2021 a fait l’objet d’une évaluation globale en décembre 2025. Les indicateurs
+de résultat du projet, quantifiés, permettent d’évaluer la réussite du projet au regard des objectifs
+assignés, en comparant les territoires concernés.
+        La communauté de communes Touraine-Est Vallées dresse un bilan très positif de la
+mise en œuvre du dispositif LIFE. Elle a profité de l’ingénierie de conception et d’animation
+fournie par la région Centre-Val de Loire pour les quatre ateliers citoyens, la journée de
+sensibilisation et la soirée spectacle. Ce spectacle de sensibilisation a notamment été organisé
+et préfinancé par la région.
+        Elle a également apprécié les supports de communication pré-établis et personnalisables
+pour la communication grand public, tels que les modèles de courrier, ainsi que les conseils et
+méthodes de recrutement de potentiels participants incluant les modes de recrutement, les
+médias et les supports à privilégier. De plus, elle a apprécié l’accompagnement technique
+personnalisé pour les requêtes émanant des collectifs citoyens.
+        La collectivité a pu identifier les points forts et les points faibles du programme sans
+relever de difficultés significatives. Elle estime avoir bénéficié d’une approche « pré-réfléchie
+et clé en main rodée, efficace et de qualité » pour le déploiement du dispositif sur son territoire.
+
+
+
+
+                                                 22
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+        Si elle observe une implication plus importante du chef de projet que prévu initialement,
+elle reconnaît que le gain de temps a été notable en comparaison avec une prestation similaire
+réalisée en interne (temps de construction, recrutement des acteurs relais, animations effectives
+des temps forts, etc.).
+
+
+3.1.2 Un calendrier prévisionnel tenu
+
+       Le calendrier prévisionnel a été respecté, conformément aux étapes définies par la
+région Centre-Val de Loire : la journée de sensibilisation, le spectacle, les quatre ateliers et la
+formation des facilitateurs, préalable à l'organisation des réunions « conversations carbone ».
+
+
+                       Schéma n° 4 : Frise d’avancement du programme LIFE
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données du point d’avancement du programme LIFE présenté en
+commission environnement et déchets ménagers du 29 novembre 2023
+
+
+       Un cinquième atelier citoyen a été ajouté à l’initiative de la collectivité, afin de
+poursuivre la dynamique initiée (cf. annexe n° 3).
+
+
+
+3.2 Des actions de sensibilisation pertinentes
+
+
+3.2.1 Des formations complémentaires pour les agents
+
+        Le projet « LIFE_LETsGO4Climate » a débuté par des formations axées sur la transition
+énergétique (TE) et l’intelligence collective (IC). Il a débuté par une journée de sensibilisation,
+organisée le 21 mars 2023, à laquelle ont été invités les services de la collectivité ainsi que les
+acteurs relais des territoires, y compris les élus communautaires et communaux.
+        Le rapport final d’évaluation du projet « LIFE_LETsGO4Climate » de décembre 2025
+révèle que les élus ont globalement jugé la formation trop généraliste. Ils auraient préféré une
+formation plus opérationnelle pour les assister dans le recrutement des citoyens pour les ateliers
+et les « conversations carbone ». Peu d’élus du territoire y ont pris part. Ils ont notamment
+privilégié leur présence à l’inauguration d’une installation photovoltaïque sur un bâtiment
+public à Azay-sur-Cher.
+
+
+
+
+                                                   23
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       En revanche, les formations à l’intelligence collective ont été appréciées par les chargées
+de mission, qui ont pu accroître leurs compétences pour ensuite co-animer des ateliers.
+        En complément de ce dispositif, la collectivité a conçu et mis en œuvre une action de
+sensibilisation à destination de ses agents32, incluant la participation obligatoire à une session
+intitulée « Fresque du climat ».
+
+
+3.2.2 Un spectacle de sensibilisation boudé par le public
+
+        Le spectacle a été le premier événement grand public organisé sur le territoire pour
+informer les habitants des enjeux de la transition énergétique. La communauté de communes
+Touraine-Est Vallées a déploré le choix de la date, en semaine (21 septembre 2023), au moment
+de la rentrée scolaire, ainsi que l'horaire (20 h), qui ont restreint le nombre de spectateurs, en
+particulier le public familial.
+       Par conséquent, le spectacle n'a pas favorisé l'inscription dans les ateliers prévus par le
+dispositif LIFE.
+
+
+3.2.3 Un taux de participation aux ateliers inférieur aux prévisions
+
+       Les ateliers visaient à éclairer les citoyens sur les enjeux de la transition énergétique et
+à les soutenir dans la formation de collectifs citoyens porteurs de projets visant soit la
+production d'énergies renouvelables, soit la sobriété énergétique. Au total, quatre ateliers ont
+été organisés :
+    •     atelier 1 – Notre territoire : prise de conscience de la problématique énergétique ;
+    •     atelier 2 – Du constat à l’action : les citoyens analysent leur territoire et proposent des
+          actions à mettre en œuvre (deux groupes : sobriété énergétique et production d’énergie
+          renouvelable) ;
+    •     atelier 3 – La transition concrètement : les citoyens rencontrent d’autres collectifs et
+          échangent entre pairs notamment autour de visites sur site (méthaniseur) ;
+    •     atelier 4 – Notre transition : les citoyens formalisent un projet et s’organisent en collectifs.
+        Un rapport d’évaluation portant sur les ateliers menés dans le cadre de la communauté
+de communes Touraine-Est Vallées permet de définir le profil sociogéographique des
+participants, d'analyser l’évolution de la participation au fil du cycle d’ateliers, d'évaluer le
+niveau de satisfaction des participants et de mesurer l'évolution de la compréhension des enjeux
+et de l’appropriation citoyenne de la transition énergétique.
+        Les cadres et les professions intermédiaires sont deux fois plus nombreux dans les
+ateliers que dans la population de Touraine-Est Vallées. Contrairement aux autres territoires,
+les deux tranches d'âge les plus représentées sont les 50-64 ans (36 %) et les 35-49 ans (30 %).
+
+
+
+
+   32
+        Présentation de la démarche en commission environnement et déchets ménagers du 29 novembre 2023.
+
+
+
+
+                                                     24
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+
+
+                Profil des participants sur le territoire Touraine-Est Vallées33
+    •   50 personnes ont participé au moins à un atelier34.
+    •   12 % ont participé à l’ensemble des ateliers.
+    •   64 % ne sont pas allés au bout du cycle.
+    •   L’atelier n° 2 est le plus fréquenté avec 35 présents35.
+    •   56 % sont des cadres et professions intellectuelles supérieures et intermédiaires.
+    •   27 % sont des retraités.
+    •   36 % ont 50-64 ans et 30 % entre 35 et 49 ans (2 % moins de 25 ans).
+    •   7 % sont des élus (participation la plus faible du lot 2).
+    •   42 % habitent Montlouis-sur-Loire mais tout le territoire est représenté.
+
+
+        Le nombre total de participants (104) est légèrement inférieur à la moyenne des six
+collectivités du groupe 2. La communauté de communes de Touraine-Est Vallées a réussi à
+mobiliser 50 personnes sur l’ensemble du cycle. La fréquence de participation a diminué, avec
+une perte de sept personnes entre le premier et le quatrième atelier, et peu de participants ont
+assisté à l’ensemble des ateliers.
+        Les participants ayant assisté à plusieurs ateliers ont mentionné comme principales
+sources de motivation les instants de réflexion et de construction collective, les échanges avec
+les autres participants et l'atmosphère des ateliers. Le cycle d’ateliers a permis à 82 % des
+participants d'acquérir de nouvelles connaissances sur la transition énergétique. Après ce cycle,
+88 % des participants ont exprimé un désir accru d'agir individuellement pour la transition
+énergétique, et 10 % d'agir collectivement. À l'issue de ce cycle, 69 % des participants sont
+certains de s'engager dans un collectif, tandis que 31 % envisagent cette possibilité.
+        En 2024, dans la continuité, la communauté de communes a organisé un atelier
+supplémentaire afin de consolider des projets d’action portés par des citoyens engagés, avec la
+participation d’une quinzaine de personnes. À l'issue de cet atelier, trois groupes de travail ont
+poursuivi le développement de leurs initiatives :
+            -   production d’énergie renouvelable (EnR) ;
+            -   sobriété et mobilité, avec le lancement du défi « À l’école à vélo » ;
+            -   sobriété et consommation, avec l’organisation d’une donnerie à Montlouis-sur-
+                Loire.
+
+
+
+
+   33
+      Évaluation des ateliers du lot 2 sur six collectivités de la région Centre-Val de Loire d’octobre à
+   décembre 2023.
+   34
+      Sur un objectif de 100 participants par territoire.
+   35
+       Sur l’ensemble des territoires, la participation la plus forte s’est portée sur l’atelier n° 2 de 31 à
+   40 participants.
+
+
+
+
+                                                    25
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                         Tableau n° 4 : Intentions d’actions à la fin du cycle des ateliers
+
+
+ N° groupe                   Type                   Nom du groupe             Objectifs/ambition du groupe
+
+                                                                           Réflexion autour de la création de
+                  Production d’énergie/EnR
+ 1                                                                         projets collectifs de production
+                  (secteur Montlouis/Loire)
+                                                                           d’énergie renouvelable
+
+                                                                           Réflexion autour de la création de
+                  Production d’énergie/EnR
+ 2                                                                         projets collectifs de production
+                  (secteur Monnaie/Reugny)
+                                                                           d’énergie renouvelable
+
+ 3                Sobriété : mobilité         Défi École j’y vais à vélo   Déployer l’événement sur le territoire
+
+                                              Donnerie de Montlouis-sur-   Dupliquer sur Montlouis un troc
+ 4                Sobriété : consommation
+                                              Loire                        événementiel
+
+                                                                           Création d’une AMAP36 à
+ 5                Sobriété : alimentation
+                                                                           Montlouis-sur-Loire
+
+Source : CRC Centre-Val de Loire, d’après les données du rapport des évaluations des ateliers au 26 juin 2024
+Note : pas de bilan pour le groupe 2 et 4
+
+
+       Le bilan des ateliers s’est concrétisé avec la formation de cinq collectifs citoyens qui
+ont continué à développer leur projet au-delà de la phase initiale.
+
+
+3.2.4 Une pratique ancienne et efficace des « conversations carbone »
+
+       La méthode des « conversations carbone » s'appuie sur la dynamique des groupes de
+discussion, où les échanges sur les thématiques environnementales favorisent une prise de
+conscience plus approfondie et un engagement plus qualitatif et durable. Elle requiert
+préalablement la formation de binômes de facilitateurs, chargés d'organiser et d'animer les
+cycles de réunions.
+
+
+
+
+     36
+          Association pour le maintien d'une agriculture paysanne.
+
+
+
+
+                                                          26
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+
+
+                                Les « conversations carbone »
+ Animation : un binôme de facilitateurs permet « d’offrir une attention accrue au groupe, de
+ partager les responsabilités et d’apporter des compétences complémentaires ».
+ Objectif : faire le lien entre crise climatique et expériences personnelles et déployer ses
+ propres actions pour réduire son empreinte carbone.
+ Approche : intégration des dimensions psychologiques et émotionnelles du changement de
+ comportement. « Les participants s’interrogent sur leurs valeurs personnelles, leurs
+ motivations et les obstacles qui gênent leur progression ».
+ Outil support : le livret et le manuel d’activités qui donnent des informations générales et des
+ exercices pour identifier les éléments de son mode de vies émettant du carbone.
+Source : CRC Centre-Val de Loire, d’après les données du site https://www.institut-negawatt.com/dynamiser-vos-
+pratiques-dans-vos-modes-de-vie
+
+
+        La communauté de communes Touraine-Est Vallées se distingue par sa performance
+dans le domaine des « conversations carbone ». Le rapport indique que le principal obstacle au
+recrutement des facilitateurs pour la mise en œuvre de ces conversations a été l'insuffisance de
+temps nécessaire pour suivre, à la fois la formation (trois jours, dont une journée de lancement),
+et l'animation des cycles (six séances de deux heures chacune).
+        Ces contraintes n'ont pas empêché la communauté de communes Touraine-Est Vallées
+de former un nombre significatif de facilitateurs, à savoir douze, alors que la moyenne sur les
+autres territoires est de neuf. Par la suite, le territoire de la communauté de communes a
+regroupé 28 participants aux « conversations carbone », ce qui représente environ un tiers des
+participants des territoires du lot 237.
+        Ce succès s'explique par l'expérience préalable de la communauté de communes en
+matière de méthodologie des « conversations carbone », acquise avant le lancement du projet
+« LIFE_LETsGO4Climate ». Dès 2018, le chargé de mission de la communauté de communes
+Touraine-Est Vallées avait été formé en tant que « facilitateur » à l’animation de ce type
+d’ateliers dans le cadre d’une action du PCAET38. Après cette formation, il avait animé trois
+cycles d’accompagnement impliquant environ une trentaine de personnes. Ces participants ont
+créé plusieurs groupes de citoyens ainsi que deux associations œuvrant dans le domaine de la
+sobriété. Cette dynamique territoriale s’est poursuivie par l’organisation de sept conférences
+climat sur différentes communes du territoire, en partenariat avec l’association « La P’tite
+Brosse », entre le 15 octobre 2020 et le 9 novembre 2023.
+       En 2024, certains des premiers participants sont devenus facilitateurs et ont animé
+plusieurs cycles de « conversations carbone » dans le cadre du projet LIFE. Ce dernier a
+engendré une nouvelle dynamique qui a permis la mise en place d’actions citoyennes
+supplémentaires pour les associations.
+
+
+   37
+      Au total l’organisation de 75 cycles carbones a permis de sensibiliser 510 participants dont plus de 60 %
+   pour les collectivités du lot 1 et 22 % pour le lot 2.
+   38
+      En 2018, la communauté de communes a candidaté au côté de l’ALEC37 (Agence Locale de l’énergie et du
+   Climat d’Indre-et-Loire actuellement remplacée par l’ADIL 37) pour être formée à la méthode des
+   “conversations carbone” et pouvoir ensuite animer des groupes de sensibilisation sur son territoire.
+
+
+
+
+                                                     27
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Le projet « LIFE_LETsGO4Climate » a été mené dans les délais prévus, impliquant des
+citoyens déjà sensibilisés par des initiatives antérieures.
+         Bien que le nombre de participants aux ateliers et aux « conversations carbone » ait été
+limité, leur engagement a permis la formation de cinq collectifs citoyens.
+
+
+
+
+4 UNE POURSUITE DE LA DYNAMIQUE ENGAGÉE PAR LE
+  PROJET « LIFE_LET’GO4Climate »
+
+
+4.1 Une création de deux collectifs citoyens sobriété actifs
+
+
+4.1.1 Une mise en place d’un collectif citoyen sobriété consommation
+
+        Avant le projet « LIFE_LETsGO4Climate », des collectifs dédiés à la sobriété étaient
+déjà présents sur le territoire. Le rapport final d’évaluation du projet
+« LIFE_LETsGO4Climate » de décembre 2025 met en lumière la création d'un nouveau
+collectif, axé sur la sobriété en matière de consommation, qui envisage d'étendre à Montlouis
+un « troc événementiel » déjà établi dans le nord du territoire. Ce nouveau collectif « Donnerie
+Montlouis » orchestre et anime deux événements annuels « donneries » (fournitures scolaires
+et célébrations de Noël).
+       D'après le rapport d'évaluation39, cette initiative illustre le succès d'une démarche
+adaptée aux ressources restreintes de ses deux membres qui se sont inspirés de modèles
+existants. Ce collectif a ainsi instauré, depuis trois ans, des ressourceries éphémères qui
+entraînent le moins de contraintes possible.
+        En pratique, le collectif s'appuie sur les lieux de vie de la commune, tels que les écoles,
+le collège et le centre social « La Passerelle », avec le soutien logistique de la mairie et de
+l'association locale « La P’tite Brosse ». En effet, le soutien logistique d'une association se
+révèle essentiel, notamment pour bénéficier de l'aide d'une collectivité locale et s'inscrire dans
+la durée.
+
+
+
+
+   39
+     Le nouveau collectif « Donnerie de Montlouis » est considéré comme un projet particulièrement avancé, en
+   phase de consolidation et d'élargissement.
+
+
+
+
+                                                    28
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                              Photo n° 1 : Bilan du projet sobriété consommation
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de l’extrait du bilan LIFE présenté en commission
+environnement et déchets ménagers du 12 mars 2025
+
+
+
+4.1.2 Un développement partenarial du collectif citoyen sobriété mobilité « l’école,
+      j’y vais à vélo »
+
+        Les ateliers ont permis la création d’un autre collectif dédié à la sobriété qui porte le
+projet « L’école, j’y vais à vélo ».
+        Ce projet est mis en valeur sur le site www.life-letsgo4climate.eu, qui présente des
+vidéos et des diaporamas de retours d’expérience réussis, notamment le 5 juin 2025 pour le
+projet « L’école, j’y vais à vélo ». Entre mai et juin 2025, plus de 2 300 élèves, issus de 25 écoles
+de Touraine (syndicat des mobilités de Touraine et communauté de communes Touraine-Est
+Vallées), se sont rendus à l’école à vélo.
+        En effet, ce projet transcende le cadre intercommunal. Le défi « l’école j’y vais à vélo »,
+engagé par un résident de Monnaie en 2023 sur le périmètre de la communauté de communes
+Touraine-Est Vallées, a évolué vers un collectif citoyen soutenu par l'association locale « la
+P’tite Brosse ». Cette dernière est une antenne de l’association le « Collectif Cycliste 37 », actif
+dans l'agglomération tourangelle voisine.
+        Sur le territoire communautaire, cette participation a connu une croissance rapide,
+passant de deux à six écoles et de 153 à 636 participants entre 2023 et 2024. En 2025, le nombre
+de participants a atteint 1 090, issus de neuf écoles réparties sur quatre communes40. Près de la
+moitié des élèves de ces écoles ont pris part à ce défi41.
+
+
+   40
+        Monnaie, Montlouis-sur-Loire, Reugny et Véretz.
+   41
+        Venu à vélo, passager d’un vélo ou venu en trottinette/draisienne.
+
+
+
+
+                                                         29
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La vitalité de l'initiative « l’école j’y vais à vélo » découle en premier lieu de
+l'engagement du groupe de citoyens, soutenu par l’association le « Collectif Cycliste 37 ».
+Ce projet, proposé sous forme de défi chaque printemps, requiert ensuite l'appui et la
+participation des établissements scolaires, des familles, des associations de parents d'élèves
+(APE), des municipalités et des structures intercommunales.
+        Grâce à cet élan collectif, le projet ne perd pas de sa vigueur. Ainsi, entre 2023 et 2025,
+les premières écoles concernées de Monnaie voient leur taux de participation augmenter,
+passant de 26 % à 32 % pour l'école primaire et de 47 % à 50 % pour l'école maternelle.
+En 2026, cette dynamique s'accentue avec onze établissements concernés dans ces mêmes
+communes et un potentiel de 2 100 élèves issus du territoire communautaire. Un projet
+d'accompagnement collectif des enfants à vélo nécessitera l'appel à de nombreux bénévoles
+pour encadrer les enfants, ce qui renforce l'aspect fédérateur du projet. Grâce à cet élan collectif
+le projet ne s’essouffle pas.
+       Ce projet, parallèlement, implique les élus, notamment pour sécuriser la circulation aux
+abords des écoles. Ainsi, à Véretz, après avoir mis en place des aménagements provisoires, la
+commune a demandé l'accompagnement du Cerema42 pour l'aider à élaborer et à mettre en
+œuvre un projet d'aménagement de territoire concernant la mobilité décarbonée.
+        La communauté de communes s’est également impliquée en offrant des harnais
+réfléchissants aux élèves. Elle envisage également de tirer les enseignements de ce défi pour
+actualiser ses actions en faveur de l’aménagement de pistes cyclables prévues dans son schéma
+directeur des voies et itinéraires cyclables. En décembre 2023, la communauté de communes
+Touraine-Est Vallées a également été lauréate de l’appel à programme territoires cyclables du
+gouvernement qui lui permet de bénéficier d’un accompagnement financier de l’État pour
+déployer leurs programmes d’aménagements.
+        Cette dynamique touche l’ensemble des communes du territoire, qui participent à des
+animations mobilité notamment le dispositif « savoir rouler à vélo »43 ou des ateliers
+participatifs de réparation vélo, même si elles ne participent pas au défi vélo.
+        En 2026, la dynamique des animations vélos se poursuit avec des cycles de formation
+« remise en selle » pour inciter les foyers à utiliser le vélo au quotidien de manière sécurisée44.
+Les associations locales issues de collectifs citoyens, telles que la P’tite Brosse, Transition
+Brenne ou Véretz nature positive, sont associées au projet afin d'atteindre les potentiels
+participants aux cycles. La communauté de communes Touraine-Est Vallées financera deux
+cycles pour deux communes (doublonnage nord-sud du territoire) pour un montant de 4 200 €.
+
+
+
+
+   42
+      Le Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement réalise des
+   diagnostics, propose et valorise des données et contribue à la mise en œuvre opérationnelle des projets pour
+   des collectivités notamment des solutions de mobilité décarbonés adaptées aux besoins locaux.
+   43
+      Le Savoir Rouler à Vélo permet aux enfants de CM2 de bénéficier des apprentissages nécessaires à une réelle
+   autonomie à vélo pour l’entrée au collège. La généralisation du dispositif permet aux jeunes entrants au collège
+   de maîtriser la pratique du vélo de manière autonome dans les conditions réelles de circulation.
+   44
+      Des études du Cerema et de l’ADEME démontrent que beaucoup de foyers possèdent un vélo, mais ne
+   l’utilisent pas au quotidien car le vélo reste souvent perçu comme un loisir, ou jugé trop peu sécurisé.
+   Le baromètre cyclable de la FUB révèle aussi un sentiment d’insécurité en vélo pour les non-pratiquants.
+
+
+
+
+                                                       30
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+4.2 Une création de collectif citoyen énergies renouvelables s’étendant à
+    l’ensemble du territoire
+
+        Le rapport final d’évaluation du projet « LIFE_LETsGO4Climate » de décembre 2025 met
+en avant que l'un des atouts majeurs du projet réside dans la création rapide de collectifs (66 au total
+à l’échelle régionale), facilitée par l'engagement soutenu des collectivités, en particulier dans le
+domaine des énergies renouvelables (EnR) sur des territoires non encore couverts.
+       Ainsi, la communauté de communes Touraine-Est Vallées compte désormais deux
+nouveaux collectifs EnR, « Association Montlouis » et « Reugny », visant à établir des sites de
+production d'énergie renouvelable sur deux zones géographiques du territoire intercommunal.
+        À l'époque de l'évaluation en mars 2025, les projets en étaient encore au stade de
+l'incubation. Toutefois le premier collectif du secteur de Montlouis s’est structuré le
+13 décembre 2024 en une association « Citoyenne en Touraine-Est Vallées pour l'Énergie
+Renouvelable et Solidaire » (ACTEVERS), couvrant l’ensemble du territoire intercommunal
+incluant deux projets en cours en 2025.
+       L’association soutient deux projets. Le premier consiste à installer des panneaux solaires
+sur le toit de la coopérative d’utilisation de matériel agricole (CUMA) du Chenin, un
+regroupement de viticulteurs établi à Husseau, sur la commune de Montlouis-sur-Loire.
+       Le second envisageait l’implantation d’une ombrière45 photovoltaïque sur un bâtiment
+dédié au stockage et de vente de légumes biologiques, exploité par l’exploitation agricole à
+responsabilité limitée (EARL) le biotope, également à Montlouis-sur-Loire.
+
+
+        Schéma n° 5 : Présentation du collectif citoyen EnR du secteur de Montlouis (ACTEVERS)
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de l’extrait du bilan LIFE présenté en commission
+environnement et déchets ménagers du 12 mars 2025
+
+
+   45
+        Structure horizontale ou oblique destinée à fournir de l’ombre et protéger des espaces extérieurs.
+
+
+
+
+                                                          31
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Néanmoins, aucun des deux projets n’a abouti.
+         Le partenariat citoyen visant à installer une toiture photovoltaïque sur le toit d'une
+CUMA de vignerons n'a pas prospéré, malgré le soutien technique, juridique et financier
+apporté par l'association partenaire « Énergie partagée ». Les raisons de cet échec sont
+multiples, mais elles sont principalement liées à des problèmes d'équilibre budgétaire
+consécutifs à la diminution du prix de rachat de l'électricité46. En effet, les viticulteurs,
+confrontés à des aléas climatiques et consommant peu d'électricité, visaient principalement un
+bénéfice financier grâce à la location de leur toiture et un tarif avantageux pour l'achat de
+l'électricité produite.
+       Le deuxième projet impliquait une entreprise maraîchère située à proximité de la
+CUMA, dont les besoins électriques étaient compatibles avec une autoconsommation au
+moment de la production de cette énergie. Un projet de hangar ouvert pour accueillir un marché
+a été envisagé, mais il a rencontré des obstacles juridiques, l’EARL le Biotope n’étant pas
+propriétaire du terrain.
+       Face à ce contexte défavorable, l'autre collectif citoyen dédié aux énergies renouvelables
+du secteur Monnaie/Reugny47 se mobilise autour de l'énergie citoyenne en privilégiant le
+soutien aux projets individuels en autoconsommation. En effet, depuis 2025, la réglementation
+favorise ce type d'investissement pour les installations de moins de 9 kWc48.
+        Malgré ces difficultés, l’association « ACTEVERS » propose des réunions pour
+échanger, proposer et concevoir des projets chaque deuxième lundi du mois. Dans cette
+dynamique de partage d’expériences, une soirée d’échanges et de retours d’expérience autour
+de l’autoconsommation49 d’électricité solaire a été organisée le 30 mars 2026, réunissant plus
+de 20 personnes.
+
+
+
+4.3 Des initiatives citoyennes en faveur du développement durable à faire
+    connaitre et à soutenir dans la durée
+
+
+4.3.1 Des initiatives citoyennes à valoriser pour maintenir une dynamique publique
+      et privée sur l’ensemble du territoire
+
+        L’intercommunalité observe une dynamique locale qui s'est intensifiée, marquée par une
+meilleure visibilité des citoyens et des associations en faveur de l’environnement50, une
+incitation à l’appropriation citoyenne des projets et une structuration plus solide sous forme
+associative. En effet, la mise en œuvre du projet « LIFE_LETsGO4Climate » a permis de
+
+
+   46
+      Depuis 2018, les tarifs de rachat ont connu une baisse trimestrielle moyenne de 1,2 %.
+   47
+      Certains membres ont rejoint l’association ACTEVERS.
+   48
+       Un arrêté publié au Journal officiel du 9 septembre 2025 fixe les critères applicables à la livraison et à
+   l'installation, dans les logements, des équipements de production d'électricité utilisant l'énergie radiative du
+   soleil, d'une puissance installée inférieure ou égale à 9 kilowatts-crête.
+   49
+      L’autoconsommation consiste à consommer tout ou une partie de l’énergie qu’on produit.
+   50
+       La communauté de communes valorise les collectifs citoyens sur son site et dans son magazine
+   communautaire.
+
+
+
+
+                                                       32
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+renforcer des collectifs existants, de créer des synergies (interconnexion des réseaux) ou a
+grandement contribué à la création de nouveaux collectifs citoyens actifs, porteurs d’actions sur
+l’ensemble du territoire. La création d’une donnerie sud Loire, s’inspirant d’une donnerie
+préexistante au nord du territoire, a notamment participé à renforcer les liens entre ces deux
+parties du territoire.
+        La communauté de communes considère avoir renforcé sa crédibilité dans le domaine
+de la transition écologique et énergétique. Aujourd'hui, la connaissance de ce réseau et
+l'expertise acquise en matière de mobilisation et d'animation favorisent la mise en œuvre de ses
+actions pour la progression de ces divers plans ou schémas (alimentation, cyclable).
+        Des citoyens actifs sont consultés par l’intercommunalité pour donner leur avis. Dans
+ce contexte, la communauté de communes pourrait avoir intérêt à faire appel à ce type de
+citoyens ou des collectifs expérimentés pour l’assister dans la création d’une ressourcerie, en
+relation avec le projet de nouvelle déchetterie51.
+        Les citoyens désirant s'engager, que ce soit à titre individuel ou collectif, doivent
+pouvoir accéder à la connaissance de l'écosystème des initiatives citoyennes. Le site internet du
+projet « LIFE_LETsGO4Climate » présente une cartographie des initiatives des 12 territoires.
+
+
+                            Carte n° 3 : Carte des initiatives sur le territoire
+
+
+
+
+Source : CRC Centre-Val de Loire, d’après les données de la cartographie des initiatives des 12 territoires
+« LIFE_LETsGO4Climate »
+
+
+   51
+      Projet de déchetterie /matériauthèque puis recyclerie dont l’étude de faisabilité est en cours selon la
+   présentation en commission déchets ménagers du 12 mars 2025 p. 16.
+
+
+
+
+                                                    33
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Cette carte identifie 18 initiatives, parmi lesquelles des projets de géothermie ou de
+photovoltaïque ainsi que des projets alimentaires (jardins partagées, association pour le
+maintien d’une agriculture paysanne (AMAP), magasin Biolinet…), publics et privés.
+        Cependant, la carte des initiatives citoyennes du site du projet
+« LIFE_LETsGO4Climate » n'est pas complète, ne fournit pas de coordonnées de contact 52 et
+n'est pas diffusée sur le site de la communauté de communes. En effet, cette carte en ligne avait
+été établie à partir des informations recueillies par les participants lors des ateliers. Or, ce site,
+« ouvert à tous et accessible », n'a pas été mis à jour ou complété puisqu'il n'a pas été utilisé ni
+mis en avant par les territoires engagés dans la démarche LIFE.
+        Pour préserver l'élan impulsé par le projet « LIFE_LETsGO4Climate », il est essentiel
+de mettre en valeur les bonnes pratiques des collectifs citoyens et de faciliter l'identification des
+acteurs clés de l'écosystème engagé en faveur de l'environnement.
+       La chambre invite la communauté de communes à renseigner régulièrement cette carte
+pour lui préserver son caractère opérationnel.
+       Selon l’ordonnateur, les actions engagées par les collectifs citoyens seront désormais
+référencées sur le site internet de l’intercommunalité.
+
+
+4.3.2 Un besoin de suivi et de soutien public dans la durée pour les porteurs de
+      projet citoyen
+
+        Les citoyens impliqués dans des collectifs ont été consultés sur leurs attentes envers les
+collectivités de leur territoire. Ils expriment le souhait de préserver un lien avec
+l'intercommunalité, ainsi que de bénéficier d'un accompagnement méthodologique et technique
+(cf. annexe n°4).
+        Ce lien est actuellement assuré par le chargé de mission plan climat, qui était également
+le chef de projet « LIFE_LETsGO4Climate ». Il reste en contact avec les différents porteurs
+d’action pour s’informer sur l’avancement des projets et les difficultés rencontrées. Il n’a
+cependant pas mis en place un suivi spécifique post programme pour évaluer la pérennité des
+projets.
+        L’intercommunalité invite les collectifs citoyens à se structurer en association ou à
+intégrer une association existante afin de pouvoir leur offrir un appui logistique et financier.
+Les manifestations éco-responsables bénéficient du soutien de la communauté de communes
+Touraine-Est Vallées, qui propose des animations de stands sur ses domaines de compétence
+(gestion des déchets, mobilité et transition écologique) ainsi qu'un appui logistique
+(organisation, prêt de matériel)53.
+       De plus, les collectifs citoyens ont pu s'appuyer sur l'expertise technique du partenaire
+régional « Énergie partagée » lors de la mise en œuvre du projet « LIFE_LETsGO4Climate ».
+Cette assistance technique s'est révélée essentielle pour les projets liés aux énergies
+
+
+
+   52
+      Certaines mentions sont trop vagues comme le point « géothermie » sans autres précisions sur le territoire à
+   La Ville-aux-Dames.
+   53
+      Voir formulaire de demande de soutien sur le site internet de la communauté de communes.
+
+
+
+
+                                                       34
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+renouvelables. Cependant, ces temps supplémentaires ne sont plus couverts par le projet54 et
+l'intercommunalité ne possède pas en interne les compétences d'ingénierie nécessaires pour
+accompagner les collectifs citoyens.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Des collectifs citoyens déjà existants se sont étendus, dupliqués ou transformés en
+établissant des connexions entre les parties nord et sud du territoire intercommunal, et même
+au-delà. La dynamique doit être soutenue par une meilleure visibilité de cet écosystème,
+impliqué dans des actions de sobriété ou de promotion des énergies renouvelables.
+        Les collectifs citoyens axés sur les énergies renouvelables ont cependant des difficultés
+à concrétiser leurs projets. Un soutien de la collectivité est donc essentiel pour les associer à
+des projets publics qui contribueront à la production locale d'énergies renouvelables attendue
+d'ici 2050.
+
+
+
+
+   54
+     Le soutien consiste à visionner des webinaires de formation ou de retour d’expériences que l’on trouve
+   dans le programme d’accompagnement 2025 du site www.life-letsgo4climate.eu/frise-programme-
+   daccompagnement-2024-2025 ou le kit de réplicabilité.
+
+
+
+
+                                                   35
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                       ANNEXES
+
+Annexe n° 1. Procédure ................................................................................................... 37
+Annexe n° 2. Comparaison de la production et de la consommation annuelle
+            d’électricité EnR ......................................................................................... 38
+Annexe n° 3. Calendrier des réalisations des actions du projet LIFE sur le
+            territoire ...................................................................................................... 39
+Annexe n° 4. Liste des attentes des citoyens vis-à-vis des collectivités engagées.......... 40
+Annexe n° 5. Liste des abréviations ................................................................................ 41
+Annexe n° 6. Réponse ..................................................................................................... 42
+
+
+
+
+                                                                  36
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                                       Annexe n° 1. Procédure
+
+
+         Le tableau ci-dessous retrace les différentes étapes de la procédure telles qu’elles ont été définies
+par le code des juridictions financières (articles L. 243-1 à L. 243-6) :
+
+
+
+                                                                                       Dates de réception
+Objet                           Dates                     Destinataire
+                                                                                         des réponses
+
+
+Envoi de la lettre         9 février 2026
+                                                M. Vincent Morette,
+d’ouverture de                 reçue le
+                                                ordonnateur en fonction
+contrôle                   11 février 2026
+
+
+Entretien de fin de
+                             7 avril 2026       M. Vincent Morette
+contrôle
+
+
+
+Délibéré de la
+                             9 juin 2026
+chambre
+
+
+Envoi du rapport            3 juillet 2026
+d’observations                  reçu le         M. Vincent Morette                       31 juillet 2026
+provisoires (ROP)           10 juillet 2026
+
+
+Délibéré de la
+                           2 octobre 2026
+chambre
+
+
+Envoi du rapport            9 octobre 2026
+d’observations                  reçu le         M. Vincent Morette                     19 novembre 2026
+définitives (ROD1)         14 octobre 2026
+
+
+
+
+                                                     37
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   Annexe n° 2. Comparaison de la production et de la consommation annuelle
+                                 d’électricité EnR
+
+
+
+
+Source : support ENEDIS pour le projet « LIFE_LETsGO4Climate »
+
+
+
+
+                                                 38
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+          Annexe n° 3. Calendrier des réalisations des actions du projet LIFE
+                                      sur le territoire
+
+ Étapes                                                                             Date de réalisation
+
+ Journée d’acculturation des services, des élus et des acteurs clés du territoire      21 mars 2023
+
+ Spectacle “Le Cabaret des métamorphoses”                                           21 septembre 2023
+
+ Lancement de la campagne de recrutement des ateliers citoyens                       Septembre 2023
+
+ 1er atelier citoyen                                                                 19 octobre 2023
+
+ 2e atelier citoyen                                                                 23 novembre 2023
+
+ 3e atelier citoyen                                                                 16 décembre 2023
+
+ 4e atelier citoyen                                                                   18 janvier 2024
+
+ 5e atelier citoyen                                                                    24 mars 2024
+
+ Rencontre de lancement – « conversations carbone »                                 8 décembre 2023
+
+ Lancement de la campagne de recrutement des « conversations carbone »                 Janvier 2024
+
+ 1re vague de sessions des « conversations carbone »                                   Février 2024
+
+ 2e vague de sessions des « conversations carbone »                                    Début 2025
+
+Source : communauté de communes Touraine-Est Vallées
+
+
+
+
+                                                      39
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+  Annexe n° 4. Liste des attentes des citoyens vis-à-vis des collectivités engagées
+
+
+
+
+Source : extrait du bilan LIFE présenté en commission environnement et déchets ménagers du 12 mars 2025
+
+
+
+
+                                                    40
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+                          Annexe n° 5. Liste des abréviations
+
+
+
+ Sigle                                              Libellé
+
+ AMAP       Association pour le maintien d'une agriculture paysanne
+
+ AMI        Appel à manifestation d’intérêt
+            Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et
+ CEREMA
+            l'aménagement
+ CUMA       Coopérative d’utilisation de matériel agricole
+
+ EnR        Énergie renouvelable
+
+ EnRR       Énergie renouvelable et de récupération
+
+ FEADER     Fonds européen agricole pour le développement rural
+
+ FEDER      Fonds européen de développement régional
+
+ GAL        Groupe d’action locale
+
+ LEADER     Liaison entre actions de développement de l’économie rurale
+
+ PAAT       Projet agricole et alimentaire territorial
+
+ PADD       Projet d’aménagement et de développement durables
+
+ PCAET      Plan climat air énergie territorial
+
+ PETR       Pôle d’équilibre territorial et rural
+
+ PLUI       Plan local d’urbanisme intercommunal
+
+ PLPDMA     Programme local de prévention des déchets ménagers et assimilés
+
+ SPV        Société de projet (Special Purpose Vehicle)
+
+            Schéma régional d'aménagement, de développement durable et d'égalité des
+ SRADDET
+            territoires
+
+
+
+
+                                            41
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                           Annexe n° 6. Réponse
+
+
+
+
+                                     42
+                            COMMUNAUTÉ DE COMMUNES TOURAINE-EST VALLÉES
+ENQUÊTE RELATIVE À « LA MOBILISATION ET AUX ACTIONS DU PROGRAMME EUROPÉEN
+                                                            LIFE EN FRANCE »
+
+
+
+
+               Chambre régionale des comptes Centre-Val de Loire
+                                 15 rue d’Escures
+                                   45000 Orléans
+                                Tél. : 02 38 78 96 00
+                          centrevaldeloire@crtc.ccomptes.f
+                  https://www.ccomptes.fr:fr:crc-centre-val-de-loire
+
+
+
+                                        43
+

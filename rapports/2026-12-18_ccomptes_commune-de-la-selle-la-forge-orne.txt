@@ -1,0 +1,2035 @@
+TITRE: Commune de La Selle-la-Forge (Orne)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-la-selle-la-forge-orne
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/NDR2026-31.pdf
+
+      RAPPORT D’OBSERVATIONS DÉFINITIVES
+                          ET SA RÉPONSE
+
+
+
+                                           COMMUNE DE
+                                      LA SELLE-LA-FORGE
+
+                                                                                        (Orne)
+                                                                 Exercices 2021 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                  a été délibéré par la chambre le 22 septembre 2026.
+
+
+
+
+                  21, rue Bouquet - CS 11110, 76174 ROUEN Cedex - Tél. 02 35 07 92 00
+                                                                              COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                                TABLE DES MATIÈRES
+
+TABLE DES MATIÈRES .......................................................................................... 2
+SYNTHÈSE ................................................................................................................ 3
+RECOMMANDATIONS ............................................................................................ 4
+INTRODUCTION ....................................................................................................... 5
+1 PRÉSENTATION DE LA COMMUNE, DU CONSEIL MUNICIPAL ET
+  DE SES AGENTS .................................................................................................... 5
+  1.1 La Selle-la-Forge, une commune de la ceinture urbaine de Flers ...................... 5
+  1.2 Le fonctionnement du conseil municipal et les délégations des adjoints ........... 6
+  1.3 Une bonne gestion des agents de la commune qui pourrait s’améliorer
+      par quelques modifications ................................................................................. 8
+  1.4 Le temps de travail et les heures supplémentaires, les astreintes : des
+      délibérations à toiletter ..................................................................................... 10
+2 UNE SITUATION FINANCIÈRE ENCORE ÉQUILIBRÉE MAIS
+  FRAGILISÉE ......................................................................................................... 11
+  2.1 Sans comptabilité d’engagement, la commune se prive de comptes
+      fiables et d’un suivi budgétaire efficace ........................................................... 11
+  2.2 Les finances communales : une trajectoire contrainte fragilisée par une
+      épargne en recul................................................................................................ 12
+      2.2.1 Des recettes augmentant à peine plus rapidement que l’inflation
+            pour des dépenses dynamiques ............................................................... 13
+      2.2.2 La capacité d’autofinancement en diminution ........................................ 14
+      2.2.3 Un premier choc lié à la restauration scolaire gonfle les dépenses
+            dès 2022................................................................................................... 15
+      2.2.4 Un second choc en 2024 ne permet plus de couvrir les frais
+            financiers ................................................................................................. 18
+      2.2.5 Des ressources à la progression modérée ................................................ 18
+      2.2.6 Des marges de manœuvre qui s’étiolent ................................................. 18
+  2.3 Le financement et les déterminants des opérations d’équipement ................... 19
+      2.3.1 Des investissements menés sans perspective pluriannuelle .................... 19
+      2.3.2 Une fonction achat à coordonner ............................................................ 20
+      2.3.3 Des opérations finalisées grâce à l’emprunt ............................................ 22
+3 L’ASSOCIATION SPORTIVE ET LA COMMUNE : UNE RELATION À
+  CADRER ................................................................................................................ 25
+ANNEXES ................................................................................................................ 30
+Annexe n° 1. Les comparaisons ................................................................................ 31
+Annexe n° 2. Les dépenses ........................................................................................ 32
+Annexe n° 3. Les recettes .......................................................................................... 34
+Annexe n° 4. La cantine et la garderie ...................................................................... 36
+Annexe n° 5. Les effectifs ......................................................................................... 37
+Annexe n° 6. Glossaire .............................................................................................. 38
+
+
+
+
+                                                              2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                   SYNTHÈSE
+La Selle-la-Forge est une commune du Bocage Ornais située dans la ceinture urbaine de Flers.
+La chambre régionale des comptes Normandie a contrôlé ses comptes sur la période des
+années 2021 et suivantes.
+D’une population de 1 390 habitants, La Selle-la-Forge est confrontée à la baisse et au
+vieillissement démographiques (36 % des habitants ont plus de 60 ans). Cette évolution se
+traduit par la fermeture d’une classe de l’école en 2026.
+La trajectoire financière se traduit durant la période examinée par une politique volontariste
+avec notamment la réalisation de 2,1 M€ d’investissements. Cependant, compte tenu d’un effet
+ciseau entre les recettes et les dépenses de fonctionnement, un tiers de ce montant a été financé
+par l’emprunt, laissant en 2026 la commune avec des marges de manœuvre qui s’étiolent.
+Le fonctionnement des activités municipales est contraint.
+D’un côté les recettes de fonctionnement ne permettent plus de couvrir la charge de
+remboursement de la dette en 2024 et de l’autre les dépenses s’accélèrent.
+Les dépenses, de 748 101 € en 2025, ont augmenté en moyenne annuelle de 7 % par an pendant
+que les recettes, de 845 605 € en 2025, n’augmentaient que de 4 %.
+À titre d’exemple, la cantine et la garderie sont des compétences reprises en 2022 à une
+association en difficulté financière. Le repas revient à la commune à 15 € en 2025 pour une
+participation demandée aux familles de 4 € ou 4,50 €. Leur gestion laisse chaque année une
+charge nette de 82 000 € à la commune. Autre exemple, les concours apportés à l’association
+sportive pèsent chaque année pour 76 000 € sur le budget communal.
+Les efforts entrepris en 2025 pour contracter les dépenses de fonctionnement devront se
+matérialiser par une nouvelle organisation alliant une comptabilité d’engagement, des règles
+d’achat public partagées et plus globalement une remise à plat des dépenses en regard de la
+politique que le conseil municipal souhaite mener. La commune a indiqué souhaiter mettre en
+place la nouvelle organisation préconisée par la chambre.
+Enfin, la commune devra donner un cadre juridique et financier aux relations avec l’association
+sportive qui bénéficie de l’usage exclusif des installations sportives communales appartenant
+au domaine public.
+L’absence actuelle de convention d’utilisation n’est pas sans risque, pour la commune et la
+maire, s’agissant de responsabilités liées à l’utilisation des installations.
+Pour l’entretien des terrains, soit l’équivalent d’un temps plein d’agent communal par an, il
+conviendrait de signer une convention d’objectifs et de moyens qui inclurait l’ensemble des
+avantages en nature et la subvention en euros dont bénéficie l’association. Cette convention
+devra déterminer les conditions liées à l’attribution des subventions, accorder à la commune un
+droit de regard sur les activités proposées par l’association et en fixer les modalités.
+Suite aux observations provisoires de la chambre, la commune a engagé un processus de
+signature de ces deux conventions avec l’association, processus que la chambre l’invite à
+finaliser.
+
+
+
+
+                                               3
+                                                                                          COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                                          RECOMMANDATIONS
+
+
+
+Les recommandations de régularité :
+
+
+                                   : Mettre en place une comptabilité d’engagement,
+conformément à l’article L. 2342-2 du code général des collectivités territoriales. ................ 12
+
+                                     : Conformément à l’article 142 de la loi n° 2020-1525,
+appliquer strictement les seuils de la commande publique. ..................................................... 22
+
+                                     : Régulariser les aides directes et indirectes consenties par
+la commune à l’association sportive de La Selle-la-Forge par l’établissement d’une convention
+conformément à l’article 10 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des
+citoyens dans leurs relations avec les administrations. ............................................................ 29
+
+                                                         : Régulariser sans délai le statut du Club house bâti sur le
+domaine communal par l’établissement d’une autorisation d’occupation temporaire se
+conformant aux articles L. 1311-5 à L. 1311-8 du code général des collectivités territoriales. ..
+.................................................................................................................................................. 29
+
+
+
+
+Les recommandations de performance :
+
+
+Recommandation performance n° 1 : Réexaminer le modèle économique de la confection
+des repas afin de dégager des sources d’économies et préserver la capacité d’autofinancement
+de la commune. ........................................................................................................................ 17
+
+Recommandation performance n° 2 : Définir les besoins d’achats pour mettre en œuvre les
+procédures de commande publique adaptées, les sécuriser et tirer profit de la concurrence. .. 22
+
+
+
+
+                                                                         4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      INTRODUCTION
+
+La chambre régionale des comptes Normandie a inscrit à son programme le contrôle de la
+commune de La Selle-la-Forge à partir de l’exercice 2021.
+Par lettre du 29 mai 2026, la présidente de la chambre a informé la maire,
+Mme Sylvie Thieulent.
+L’entretien de fin de contrôle a eu lieu le 7 juillet 2026 avec la maire.
+Lors de sa séance du 20 juillet 2026, la chambre a arrêté ses observations provisoires.
+Elles ont été notifiées à la maire, qui y a répondu par courrier reçu le 15 septembre 2026.
+Trois extraits ont été adressés à des tiers mis en cause.
+Après avoir entendu le rapporteur et examiné la réponse reçue, la chambre a arrêté ses
+observations définitives au cours de sa séance du 22 septembre 2026.
+
+
+
+
+1 PRÉSENTATION DE LA COMMUNE,                                                         DU        CONSEIL
+  MUNICIPAL ET DE SES AGENTS
+
+
+1.1 La Selle-la-Forge, une commune de la ceinture urbaine de Flers
+
+La Selle-la-Forge est une commune qui compte 1 390 habitants1, située dans la ceinture
+urbaine2 de Flers, équidistante de Caen et Alençon. Cette population a perdu 76 habitants depuis
+2017, année où la population était la plus nombreuse. La commune fait face à un vieillissement
+de sa population qui peut être mesuré par l’indice de jeunesse3 : plus l’indice est inférieur à 1,
+plus il signale la prépondérance du nombre de personnes âgées : il s’élève à 0,69 en 20224 soit
+10 % de moins qu’en 2016. La tranche des 70 à 89 ans est la seule à être plus nombreuse qu’en
+2016 (et dans une moindre mesure celle des 50 à 59 ans avec 19 habitants de plus).
+Cette baisse démographique et le vieillissement emportent des conséquences pour l’école
+communale5 : la fermeture d’une classe en 2026, après la réouverture d’une classe en 2025,
+mais aussi des conséquences économiques et sanitaires avec 36 % de la population âgée de plus
+de 60 ans, un tiers de la population retraitée et 45 % des ménages sans enfants.
+
+
+1
+  Insee, population municipale 2026, millésime 2023.
+2
+  Les communes classées comme intermédiaires dans la grille de densité peuvent être classées en trois catégories
+selon leur degré de densité mais aussi leur proximité à un centre urbain. Les ceintures urbaines correspondent aux
+communes classées comme moins denses mais proches d’un centre urbain.
+3
+  Indice de jeunesse = - 20 ans / + 60 ans.
+4
+  Orne, 0,63, Normandie 0,82 et France 0,88 en 2021.
+5
+  L'école proposait trois classes pour 73 élèves à la rentrée 2025, dont 24 élèves en maternelle, et 49 élèves en
+primaire. Le nombre d’élèves est en déclin depuis 2010 passant de 143 à 73 en 2025.
+
+
+
+
+                                                        5
+                                                                          COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+Ses 591 ménages fiscaux disposent d’un revenu médian de 25 650 €, supérieur à celui de
+Flers Agglo (23 940 €).
+Elle est membre de la communauté d’agglomération de Flers Agglo, qui regroupe
+53 782 habitants et 42 communes. Un délégué de la commune y siège.
+
+
+                                            Carte n° 1 : La Selle-la-Forge
+
+
+
+
+                                 Source : BD TOPO®, produite par l'IGN
+
+
+
+
+1.2 Le fonctionnement du conseil municipal et les délégations des adjoints
+
+En 2026, les 15 conseillers ont élu en leur sein à l’unanimité Mme Sylvie Thieulent, maire des
+sellois. Mme la maire occupe ces fonctions depuis juin 2016. La charte de l’élu local6 a été lue
+immédiatement après l’élection de la maire.
+Mme Thieulent dispose de deux mandats : conseillère départementale depuis le 1er juillet 2021
+(membre de la Commission des affaires sociales et de l'habitat) et vice-président à Flers Agglo,
+où elle bénéficie d’une délégation de fonctions et de signature en tant que 3ème vice-présidente
+déléguée à la petite enfance, à la jeunesse et à l’enseignement supérieur.
+Le conseil municipal détermine le nombre d’adjoints au maire7 sans que ce nombre puisse
+excéder 30 % de l’effectif légal du conseil municipal, soit quatre adjoints.
+Le conseil municipal compte quatre adjoints jusque 2026, puis trois adjoints après les élections
+de 2026. L’enveloppe indemnitaire globale mensuelle de 5 804,88 € est respectée. Le montant
+des indemnités des élus n’appelle pas d’observation.
+
+
+
+
+6
+    Article L. 1111-1 à 14 du code général des collectivités territoriales.
+7
+    Article L. 2122-2 du CGCT.
+
+
+
+
+                                                            6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Par ailleurs, chaque année, les communes établissent un état présentant l'ensemble des
+indemnités de toute nature, libellées en euros8, dont bénéficient les élus siégeant au conseil
+municipal, au titre de tout mandat et de toutes fonctions exercées en leur sein, au sein de tout
+syndicat ou dans une autre collectivité territoriale.
+Le conseil municipal a délibéré le 20 mars 2026 pour établir cet état, mais celui-ci porte
+uniquement sur les indemnités communales, alors que la loi exige de distinguer les
+rémunérations allouées par la commune des rémunérations allouées par d’autres collectivités
+territoriales au titre de tout mandat. La chambre demande à la commune de se conformer à cette
+obligation.
+En outre, l’article L. 2122-18 du code général des collectivités territoriales (CGCT) dispose que
+« le maire est seul chargé de l'administration, mais il peut, sous sa surveillance et sa
+responsabilité, déléguer par arrêté une partie de ses fonctions à un ou plusieurs de ses adjoints
+et à des membres du conseil municipal ».
+Les délégations aux trois adjoints du mandat de 2026 ont été accordées par arrêtés du
+23 mars 2026. Ces délégations de fonction et de signatures n’étaient pas conformes aux textes,
+mais à la faveur du contrôle de la chambre, la commune les a modifiées, en août 2026,
+conformément à la réglementation.
+Enfin, la chambre observe que la commune délibère chaque année pour permettre l’inscription
+des élus à des formations liées à l’exercice de leur mandat et prévoit une charge au budget
+primitif.
+La chambre souligne également que les élus locaux peuvent s’inscrire, dès la première année
+de leur mandat 9, à des modules de formations accessibles en ligne et leur permettant d’acquérir
+les connaissances essentielles à l’exercice de leur mandat.
+
+         Les commissions communales
+
+Plusieurs commissions peuvent être formées par le conseil municipal afin de définir les
+orientations politiques de chaque secteur et avoir une vue transverse de la vie municipale.
+Durant le mandat 2020, six commissions ont été actives10 : Appel d’offres,
+Loisirs/sports/tourisme, Finances/personnel, Voirie/bâtiment, Affaires scolaires-restaurant et
+Cimetière.
+Le conseil municipal n’avait toutefois pas pris de délibération fixant le nom des membres de
+chaque commission.
+
+
+
+
+8
+  Article L. 2123-24-1-1 du CGCT.
+9
+  Suite à l’ordonnance n° 2021-45 du 20 janvier 2021, portant réforme de la formation des élus locaux, le droit
+individuel à la formation (DIF) permet à l’ensemble des élus d’acquérir chaque année des droits à formation
+comptabilisés dorénavant en €. Les formations éligibles à ce DIF peuvent concerner l’exécution du mandat comme
+la réinsertion professionnelle. L’élu est libre d’en disposer. Le DIF est financé par des cotisations prélevées sur les
+indemnités de fonction des élus, et les collectivités territoriales ne participent donc pas à son financement. Intégré
+à la plateforme « Mon Compte Formation », « Mon Compte Élu » permet à tous les élus (municipaux,
+intercommunaux, départementaux, régionaux) de gérer en ligne, de manière autonome et sécurisée, leurs droits à
+la formation liés à leur mandat.
+10
+   Délibération du 5 octobre 2020 mentionnant les séances des 26 mai et 8 septembre 2020.
+
+
+
+
+                                                          7
+                                                                      COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+Suite aux observations provisoires qui soulignaient cette irrégularité, le conseil municipal a
+délibéré le 14 septembre 2026 pour nommer les élus composant les différentes commissions et
+prévoir que chaque commission élise, en son sein, son vice-président.
+Contrairement à ce qui est prévu au règlement intérieur, aucun relevé de conclusion (y compris
+appel d’offres) n’avait été établi.
+La chambre recommande l’établissement de compte-rendu écrits des réunions de commissions,
+ce à quoi la maire s’est engagée dans sa réponse.
+
+         Règlement intérieur
+
+Dans les communes de 1 000 habitants et plus, le conseil municipal établit son règlement
+intérieur dans les six mois qui suivent son installation11.
+Le règlement intérieur voté en 2020 a été reconduit, sans modification, pour le mandat 2026.
+Par délibération du 14 juin 2022, la commune a choisi de faire publicité des actes par affichage
+dans les vitrines situées à proximité de la mairie12. Cette disposition est en effet proposée aux
+communes de moins de 3 500 habitants ne disposant pas d’un site internet13. Le règlement
+intérieur de la commune confirme cette disposition.
+
+
+
+1.3 Une bonne gestion des agents de la commune qui pourrait s’améliorer
+    par quelques modifications
+
+De 2021 à 2025, les effectifs en « équivalents temps plein travaillé » ont évolué de 8,06 à 9,48.
+En 2023, des difficultés de recrutement et un surcroît de travail au secrétariat de la mairie, ont
+obligé le recours à l’embauche successive de trois contractuels en contrat à durée limitée.
+Désormais cet effectif est uniquement constitué de titulaires, majoritairement dans la filière
+technique (6,30 agents), une ATSEM14 et 2,18 agents dans la filière administrative.
+Les charges de personnel s’élèvent à 425 321 € (2025), une progression de 35 % par rapport à
+202115. La rémunération principale a progressé de 16 % de 2022 à 2025 tandis que le régime
+indemnitaire croissait de 40 %.
+Un organigramme du personnel structure l’organisation de la commune sous la responsabilité
+de la maire, assistée de la secrétaire générale qui encadre l’ensemble des services.
+
+
+
+
+11
+   Article L. 2121-8 du CGCT.
+12
+   Article L. 2131-1 du CGCT.
+13
+   La commune dispose d’un abonnement à « Panneau Pocket » depuis 2021, une plate-forme web accessible via
+une adresse mail et permettant de diffuser des messages d’information publics.
+14
+   Agent territorial spécialisé des écoles maternelles.
+15
+   Des facteurs exogènes expliquant la hausse de la masse salariale :
+    2023 : hausse du point d’indice de la fonction publique : + 1,5 % au 1er juillet et autres mesures salariales ;
+    2022 : revalorisation salariale pour certains secrétaires de mairie et agents de catégorie C et hausse du point
+      d’indice de la fonction publique : + 3,5 % au 1er juillet, mise en place d’une dotation de soutien au sein du
+      bloc communal pour accompagner les hausses de prix et la revalorisation des salaires.
+
+
+
+
+                                                         8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+La fiche de poste constitue un élément obligatoire du dossier administratif de l’agent, elle est
+créée pour le poste ou l’emploi et affectée à un agent et non créée pour un agent. Elles ont été
+produites pour chaque poste et n’appellent pas d’observation.
+Les lignes directrices de gestion (LDG) applicables de 2021 à 2026 ont été rédigées et adoptées
+le 18 décembre 2020. Elles prévoient, notamment, un inventaire des équipements de protection
+individuelle, la prévention des risques psycho-sociaux, un plan de formation et la production
+d’un rapport social unique. Un bilan de ces actions pourra servir de base pour la rédaction des
+prochaines LDG.
+La délibération du 11 juillet 2022 instaure le régime tenant compte des fonctions, des sujétions,
+de l'expertise et de l'engagement professionnel (RIFSEEP)16. Les groupes de fonction ont été
+déterminés en fonction de la catégorie (A, B ou C) et des cadres d’emploi, puis des fonctions
+exercées. Ces groupes permettent d’attribuer l’indemnité de fonctions, de sujétions et
+d’expertise (IFSE) et du complément indemnitaire annuel (CIA) selon le niveau d’encadrement,
+de technicité ou de sujétions exercé.
+Des arrêtés individuels appuient le paiement mensuel de l’IFSE, mais un complément d’IFSE
+est versé en décembre par un arrêté distinct au paiement mensuel (son montant correspond à un
+13eme mois de rémunération cumulant le montant du CIA et une tranche d’IFSE à concurrence
+du 13eme mois).
+La maire indique que cette pratique permet de répondre à l’attente des agents de bénéficier d’un
+« bonus » en décembre.
+Ces versements respectent le montant annuel maximum voté par la collectivité, mais le fait de
+cumuler un versement mensuel, et un versement annuel d’IFSE n’est pas prévu dans la
+délibération.
+La chambre demande à la commune de mettre en adéquation la délibération et les pratiques
+pour le versement de l’IFSE, et pour que ce versement s’exécute en toute transparence pour le
+comptable public et les agents. Dans sa réponse aux observations provisoires, la maire s’y est
+engagée.
+Cette même délibération ne précise pas les montants en euros du CIA, indiquant uniquement
+« montant maximum autorisé ». Les montants versés demeurent toutefois inférieurs aux
+montants portés dans les arrêtés ministériels des différents grades. Le fait d’indiquer le montant
+montre aux agents leur marge de progrès sur l’atteinte du CIA et peut constituer un levier de
+management. La chambre demande à la commune de compléter sa délibération des montants
+de CIA maximum versés, ce à quoi la maire s’est engagée en réponse aux observations
+provisoires.
+La chambre prend note de ces engagements de la part de la maire, et relève positivement la
+complétude et la qualité des documents de cadrage juridique de gestion des ressources humaines
+et souligne l’effort de recrutement de titulaires par la commune.
+
+
+
+
+16
+     Conformément au décret n° 2014-513 et arrêtés des 20 mai 2014, 19 mars 2015, 28 avril 2015 et 27 août 2015.
+
+
+
+
+                                                        9
+                                                                        COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+1.4 Le temps de travail et les heures supplémentaires, les astreintes : des
+    délibérations à toiletter
+
+La durée du temps de travail dans la fonction publique territoriale est fixée à 1 600 heures
+annuelles, majorées de sept heures au titre de la solidarité pour l’autonomie des personnes âgées
+et des personnes handicapées, soit 1 607 heures17.
+Dans la commune, la réduction du temps de travail a bien été actée par une délibération du
+3 janvier 2002 mais n’a pas été complétée par la journée de solidarité. Cette durée légale du
+temps de travail doit être délibérée au conseil municipal.
+Une délibération du 14 décembre 2020 autorise le paiement d’heures complémentaires et
+supplémentaires, sans viser de texte ou un plafond de nombre d’heures, uniquement aux
+stagiaires ou titulaires. Trois agents contractuels ont perçu des heures complémentaires, il
+conviendrait donc de compléter la délibération.
+Les astreintes sont encadrées par une délibération du 14 décembre 2020 qui les autorise pour
+les agents de la filière technique, sans préciser la liste des emplois concernés. La commune
+organise des astreintes sur la semaine complète à tour de rôle pour un montant de 9 117 € en
+2025. La délibération doit être modifiée pour y inclure la liste des emplois.
+La chambre demande à la commune de revoir ces trois délibérations afin de les mettre en
+conformité avec les textes.
+Dans sa réponse aux observations provisoires, la maire s’y est engagée, ce dont la chambre
+prend note.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+La commune de La Selle-la-Forge, avec ses 1 390 habitants fait face à une baisse de la
+démographie et un vieillissement de sa population.
+Les trois adjoints au maire, en 2026, bénéficient de délégations dont les contours ont été
+redéfinis et précisés, sur certains points, à la faveur du contrôle de la chambre.
+Les 9,8 agents employés par la commune bénéficient d’un RIFSEEP qui devra être toiletté par
+délibération. Certaines délibérations doivent être complétées et la chambre a pris note de
+l’engagement de la commune de mettre ces actes en conformité avec les textes.
+Globalement, la chambre souligne la qualité des documents de cadrage juridique de gestion
+des ressources humaines.
+
+
+
+
+17
+     Loi n° 2001-2 3 janvier 2001, loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique (art. 47).
+
+
+
+
+                                                          10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2 UNE SITUATION FINANCIÈRE ENCORE ÉQUILIBRÉE MAIS
+  FRAGILISÉE
+
+
+2.1 Sans comptabilité d’engagement, la commune se prive de comptes
+    fiables et d’un suivi budgétaire efficace
+
+Le compte financier unique ne contient pas les annexes dont la production échoit à
+l’ordonnateur. La liste des annexes visée à l'article L. 1612-35 et R. 1612-58 du CGCT prévoit
+notamment « Une présentation brève et synthétique retraçant les informations financières
+essentielles est jointe au budget primitif et au compte financier unique afin de permettre aux
+citoyens d'en saisir les enjeux ».
+Le budget primitif de 2026 n’a pas été assorti de cette présentation brève. La maire s’est engagée
+à la présenter pour le prochain budget primitif de 2027, ce dont la chambre prend note.
+Obligation énoncée à l’article L. 2342-2 du CGCT, la tenue d’une comptabilité d’engagement
+permet de donner une image fidèle des comptes de la commune.
+Tous les engagements souscrits sont recensés sans attendre leur dénouement effectif, ce qui
+nécessite une organisation pour rapprocher au plus près l’engagement juridique18 de
+l’engagement comptable19.
+Dans les faits, la commune ne tient pas de comptabilité d’engagement. Le bon de livraison
+matérialise le service fait et l’achat n’est engagé qu’au moment de la facturation. Il en ressort
+que le suivi budgétaire n’inclut que ce qui est payé, laissant de côté les bons de commandes non
+livrées.
+Par exemple, les commandes de denrées alimentaires de la cantine sont passées sur une liasse
+autocopiante manuscrite directement par l’agent en charge de la restauration. De plus, ces bons
+de commande n’indiquent pas le nom du fournisseur ou le prix des produits commandés.
+Aux termes de l’article R. 2311-11 du CGCT, les restes à réaliser (RAR), déterminés par la
+comptabilité d’engagement, correspondent, en investissement, aux dépenses engagées non
+mandatées de l’exercice N.
+Faute de comptabilité d’engagement, les montants des RAR dans les comptes de la commune
+ne correspondent pas à l’exécution budgétaire effective.
+Les RAR inscrits uniquement en dépenses d’investissement sont justifiés par un état détaillé
+des « dépenses engagées » non mandatées établi au 31 décembre de l’année N : ces « dépenses
+engagées » sont en réalité les montants votés au budget primitif.
+
+
+
+
+18
+   Acte par lequel la commune créée ou constate à son encontre une obligation de laquelle résultera une charge
+financière : par exemple un contrat, un marché, une convention, un acte de vente, une délibération…cet acte est
+saisi pour son montant total dans la comptabilité d’engagement, mais peut faire l’objet de plusieurs mandatements.
+19
+   L’engagement comptable consiste à réserver dans les écritures de la comptabilité d’engagement les crédits
+nécessaires et assurer leur disponibilité au moment de la dépense. C’est au moment de l’engagement comptable
+que la disponibilité des crédits est contrôlée.
+
+
+
+
+                                                       11
+                                                                  COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+Cette pratique erronée consiste à inscrire la différence entre les crédits ouverts au budget
+primitif et les mandats émis. Cela revient à reporter automatiquement l’année suivante les
+crédits d’investissement non consommés, sans lien avec les engagements juridiques et
+comptables. Cela ne permet pas d’avoir une vue sincère, au sens comptable du terme, sur les
+comptes de la commune.
+Cette pratique peut être illustrée avec le compte 2152 qui a reporté 87 909 € de RAR sur le
+budget de 2025. Le budget primitif de 2024 a voté une opération d’équipement de sécurisation
+du village de La Halouzière pour 230 400 €. En fin d’année, déduction faite des 154 990 €
+mandatés, 97 919,50 € ont abondé les RAR. Or, un marché a été notifié pour 141 088 € pour
+cette opération. Si l’on déduit de cet engagement les montants déjà mandatés20, il ne resterait
+que 2 362 € à inscrire en RAR et non 97 919,50 €.
+La chambre rappelle que la comptabilité d’engagement permettrait à la commune une gestion
+plus rigoureuse de ses dépenses et un pilotage plus précis de son budget. Elle doit permettre à
+la commune de connaître à tout moment et pour chaque ligne de son budget, les crédits ouverts
+par le conseil municipal, les montants engagés par le maire et le « disponible après
+engagement », le montant mandaté, le disponible après mandatement.
+Dans sa réponse aux observations provisoires, la maire a indiqué souhaiter engager une
+réflexion pour répondre à cette recommandation.
+La chambre en prend note et attire l’attention de la commune sur la nécessité de mettre en place
+une comptabilité d’engagement, préalable à la fiabilité du suivi budgétaire de la commune, et à
+la comptabilisation des restes à réaliser.
+
+
+                                   : Mettre en place une comptabilité d’engagement,
+conformément à l’article L. 2342-2 du code général des collectivités territoriales.
+
+
+
+2.2 Les finances communales : une trajectoire contrainte fragilisée par une
+    épargne en recul
+
+La situation financière de la commune de La Selle-la-Forge repose sur quatre fragilités :
+        l’évolution de ses dépenses de fonctionnement21 ;
+        l’érosion de sa capacité d’autofinancement (CAF) brute ;
+        un besoin élevé de financement de ses investissements ;
+        la part grandissante de l’emprunt dans le financement de ses opérations d’équipement.
+
+
+
+
+20
+  En ne tenant compte que des mandats objets du marché 2024-01-01 sécurisation du carrefour de La Halouzière.
+21
+  Pour correspondre au vocabulaire des documents budgétaires de la commune, la dénomination « recettes et
+dépenses réelles de fonctionnement » est privilégiée à « charges et produits de gestion ».
+
+
+
+
+                                                     12
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                               Tableau n° 1 : L’équilibre financier de La Selle-la-Forge
+                                                        (en €)
+
+                                                                                                           Variation
+                                                                                                                       Variation
+                                                    2021       2022       2023       2024        2025      annuelle
+                                                                                                                        simple
+                                                                                                           moyenne
+Ressources fiscales propres nettes                 440 135    422 087    459 450    480 948     493 238        2,9 %     12,1 %
++ Fiscalité reversée                                43 825     87 238     85 288     75 412       70 611     12,7 %      61,1 %
+= Fiscalité totale (nette)                         483 960    509 324    544 739    556 360     563 850        3,9 %     16,5 %
++ Ressources d'exploitation                         26 342     44 576     48 941     51 837       51 207     18,1 %      94,4 %
++ Ressources institutionnelles                     201 037    213 150    235 507    218 846     229 834        3,4 %     14,3 %
+= Produits de gestion (A)                          711 340    767 051    829 187    827 043     844 891        4,4 %     18,8 %
+Charges à caractère général                        161 369    196 250    226 478    261 017     224 919        8,7 %     39,4 %
++ Charges de personnel                             314 009    379 283    403 032    434 486     425 321        7,9 %     35,4 %
++ Subventions de fonctionnement                     16 144     17 779     19 005     19 923       20 435       6,1 %     26,6 %
++ Autres charges de gestion                         64 330     63 616     64 970     64 569       64 497       0,1 %      0,3 %
+= Charges de gestion (B)                           555 852    656 927    713 485    779 995     735 171        7,2 %     32,3 %
+Excédent brut de fonctionnement (A - B)            155 488    110 124    115 702     47 048     109 719      - 8,3 %   - 29,4 %
++/- Résultat financier                              - 5 336    - 4 328    - 6 476    - 8 780    - 12 922     24,7 %    142,2 %
++/- Titres et mandats annulés sur ex. antérieurs        680        241          0        - 13        121   - 35,1 %    - 82,2 %
+= CAF brute                                        150 832    106 037    109 226     38 255       96 919   - 10,5 %    - 35,7 %
+En % des produits de gestion                        21,2 %     13,8 %     13,2 %       4,6 %      11,5 %
+
+   Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+
+   2.2.1 Des recettes augmentant à peine plus rapidement que l’inflation pour des
+         dépenses dynamiques
+
+   Avec 844 891 € de recettes et 735 171 € de dépenses en 2025, la chambre observe tout d’abord
+   que les dépenses augmentent plus rapidement que les recettes : 7 % contre 4 % en moyenne
+   annuelle.
+   Comparées aux 15 % d’inflation globale constatés de 2021 à 2025, les recettes ont progressé à
+   peine un peu plus vite que l’inflation (+ 19 %) alors que les dépenses ont été très dynamiques
+   (+ 32 %).
+   Comparé à 22 communes ornaises de même taille22, la chambre constate en 2025, un niveau de
+   recettes faible par rapport au niveau de dépenses. La commune de La Selle-la-Forge est la 13ème
+   pour le niveau de ses dépenses mais seulement la 17ème pour le niveau de ses recettes. Les
+   marges financières de la commune sont donc relativement plus tendues que dans les communes
+   de taille comparable.
+
+
+
+
+   22
+        Voir en annexe le détail des 22 communes de 1 102 à 1 622 habitants.
+
+
+
+
+                                                              13
+                                                                         COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                 Graphique n° 1 : Les dépenses et recettes de fonctionnement en 2025 par habitant
+                                                      (en €)
+
+Dépenses réelles de fonctionnement                              Recettes réelles de fonctionnement
+
+1000                                                              1200
+ 900
+ 800                                                              1000
+ 700
+                            515                                    800
+ 600
+                                                                                   592
+ 500                                                               600
+ 400
+ 300                                                               400
+ 200
+ 100                                                               200
+   0      ST SULPICE SUR RISLE                                       0
+                       CEAUCE                                                             CEAUCE
+                                                                            ST SULPICE SUR RISLE
+                  BOISCHAMPRE
+                        CHANU                                                   MAGNY LE DESERT
+              MAGNY LE DESERT                                                     LE MERLERAULT
+                                                                                    BOISCHAMPRE
+                LE MERLERAULT
+                        LONRAI
+                                                                               LA SELLE LA FORGE
+                                                                                           LONRAI
+               LONLAY L ABBAYE                                                  PASSAIS VILLAGES
+                                                                                             AUBE
+              PASSAIS VILLAGES
+             LA SELLE LA FORGE                                                          MORTREE
+                          AUBE                                                     BRETONCELLES
+                                                                            ST PIERRE DU REGARD
+                      MORTREE
+          ST PIERRE DU REGARD                                                            BRIOUZE
+                                                                                           CHANU
+        ST DENIS SUR SARTHON                                                                 TRUN
+                                                                            BELFORET EN PERCHE
+                 BRETONCELLES
+          BELFORET EN PERCHE                                              ST DENIS SUR SARTHON
+                     BERD HUIS                                                   LONLAY L ABBAYE
+                                                                                       BERD HUIS
+                            RAI
+                       BRIOUZE                                                                 RAI
+       LA FERRIERE AUX ETANGS                                            LA FERRIERE AUX ETANGS
+                                                                                         BELLEME
+                          TRUN
+                       BELLEME
+
+
+
+       Source : chambre régionale des comptes d’après les comptes exécutés des différentes communes en 2025
+
+
+
+       2.2.2 La capacité d’autofinancement en diminution
+
+       L’excédent brut de fonctionnement, soit la différence entre les recettes et les dépenses, a chuté
+       de 30 % depuis 2021.
+       Nette des frais financiers, en augmentation de 142 % du fait de l’augmentation de l’encours de
+       dette, la CAF brute diminue de près de 36 % pour s’établir à 96 918 € en 2025.
+       En 2021, elle représentait 21 % des produits de gestion et ne pèse plus que 11 % de ces derniers
+       en 2025.
+       La reprise de la restauration scolaire pour l’année scolaire 2021-2022 et alourdissement des
+       charges en 2024 sont les principales raisons des deux cassures de la CAF observées dans
+       l’histogramme ci-après.
+
+
+
+
+                                                           14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Graphique n° 2 : Les charges et produits de gestion conduisant à une atrophie de la CAF brute
+                                                          (en €)
+
+                           900 000                                                                         150 000
+                           800 000                                                                         135 000
+
+                           700 000                                                                         120 000
+                                                                                                           105 000
+
+
+
+
+     Produits et charges
+                           600 000
+                                                                                                           90 000
+
+
+                                                                                                                     CAF b rute
+                           500 000
+                                                                                                           75 000
+                           400 000
+                                                                                                           60 000
+                           300 000
+                                                                                                           45 000
+                           200 000                                                                         30 000
+                           100 000                                                                         15 000
+                                0                                                                          0
+                                          2021              2022   2023            2024        2025
+                                     = Produits de gestion (A)      = Charges de gestion (B)          = CAF brute
+
+Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+
+2.2.3 Un premier choc lié à la restauration scolaire gonfle les dépenses dès 2022
+
+Par délibération du 1er juin 2021, la commune a repris la gestion du restaurant scolaire confiée
+jusqu’à cette date à l’association du restaurant scolaire de La Selle-la-Forge qui ne parvenait
+plus à équilibrer son activité, entre la baisse du nombre de repas servis et le manque de
+bénévoles, et assurait les services de cantine et garderie. En effet, de 2017 à 2020, l’école avait
+perdu 23 élèves, soit 25 % de son effectif.
+Une nouvelle organisation avec trois agents et un approvisionnement communal a permis
+d’assurer, dès la rentrée de septembre 2021, le déjeuner des élèves de l’école primaire
+des « Écureuils ».
+Le suivi analytique que l’association assurait n’a toutefois pas été repris par la commune.
+Les charges de personnel ont bondi de 24 % en 2022 pour assurer le service de cantine et
+périscolaire dans de bonnes conditions, générant un coût net pour la commune qu’elle n’a pas
+chiffré lors de la création de ce service.
+L’agente chargée dorénavant de la confection des repas a suivi les formations relatives aux
+règles d’hygiène alimentaire, aux approvisionnements des denrées, aux base théoriques de la
+cuisine en restauration collective.
+Un récent contrôle des services sécurité sanitaire des aliments de mai 202523 a conclu à un
+niveau satisfaisant avec six non-conformités24 auxquelles la maire s’est engagée à apporter les
+mesures correctives par courrier du 13 juin 2025.
+
+
+
+23
+  Publié sur le site Alim’confiance.
+24
+  -Les six non-conformités étaient les suivantes :
+- Défaut de traçabilité des produits livrés par le boucher ;
+
+
+
+
+                                                                      15
+                                                                      COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+La cantine a confectionné et servi 6 681 repas en 2025, un service en régression de 2,7 % depuis
+sa création, alors que l’école a gagné 10 élèves de 2021 à 202425. La cantine a servi en moyenne
+en 2025, 46 repas par jour26.
+Les tarifs pour les usagers sont demeurés identiques pour la période.
+Sans appliquer l’évolution de l’indice des prix à la consommation27 sur les tarifs, la commune
+s’est privée d’une recette totale de 12 946 € de 2022 à 2025.
+La somme des charges directes et indirectes liées à la restauration représente 105 092 € en 2025
+comprenant :
+    les denrées alimentaires, qui ont subi une augmentation de 35 % depuis 2022 ;
+    les fluides (eau, électricité et gaz) ;
+    les charges de personnel (54 % du total) ;
+    les frais de fonctionnement (13 732 €).
+Le repas coûte donc 15,73 € soit un surcoût communal par repas par rapport au tarif de 11,10 €
+en 2025.
+À titre de comparaison, « selon une enquête de l’AMF auprès d’un panel de communes (environ
+10 %) et d’intercommunalités, le coût moyen de production d’un repas s’élevait à 8,49 €
+en septembre 2023 ; il est probablement voisin de 10 € aujourd’hui28 ».
+
+
+                    Tableau n° 2 : Coût de revient de la production d’un repas en 2025
+                                                 (en €)
+
+                                                                                  Par repas servi
+                      2025                               Total
+                                                                            (Nombre de repas servis : 6 681)
+ Dépenses de fonctionnement de la cantine                        105 092                               15,73
+ Recettes (tarif)                                                 30 962                                4,63
+ Résultat (recettes – dépenses) = coût net                       - 74 130                             - 11,10
+
+Source : bordereau de la cantine (nombre de repas et recettes), charges issues du grand livre, répartition des
+charges de personnel fournie par la commune
+
+
+La commune a également choisi de reprendre l’activité de garderie assurée jusqu’en 2021 par
+l’association précitée.
+
+
+
+
+- Présence de mauvaises odeurs d’égout dans les locaux ;
+- Absence d’un plan de lutte contre les nuisibles ;
+- Absence de contrôle à réception des matières premières ;
+- Défaut de maîtrise des conditions et des températures de conservation des denrées alimentaires ;
+- Risques de contaminations croisées microbiologiques des denrées.
+25
+    Le nombre d’élèves scolarisés à l’école des Écureuils est passé de 63 à 73 en 2024 puis 64 en 2025
+(prévision 2026 de 63 élèves).
+26
+   Sur la base de 36 semaines de temps scolaire, à raison de 4 jours par semaine.
+27
+   Taux de l’indice des prix à la consommation : 5,2 % en 2022, 4,9 % en 2023, 2 % en 2024 et 0,9 % en 2025.
+28
+   La tarification des services publics locaux, rapport public thématique, Cour des comptes, avril 2026.
+
+
+
+
+                                                       16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Ce service est réparti entre trois agents le matin et le soir, soit quatre heures de garderie
+quotidiennes en deux plages. Le nombre de plages facturées a évolué de 2 903 à 3 827, soit
+32 % de plus en 2025 par rapport à 2022 ce qui atteste du succès du service.
+Cependant, les charges de personnel représentent 3,32 € par plage pour une facturation à
+l’usager à 1 €, en 2025.
+Le coût net est donc de 2,32 € pour la commune, soit un déficit de 8 868 € en 2025.
+Au total le surcoût des prestations de cantine et de garderie a représenté un coût total net de
+82 998 € en 2025 : à chaque repas, la commune a pris en charge 11,10 € et à chaque plage de
+garderie, 2,32 €. À titre de comparaison ce montant correspond presque à la CAF brute de 2025
+ou 20 % de la taxe foncière communale.
+La chambre recommande à la commune de mener une réflexion globale sur le mode de gestion
+de la cantine, envisager a minima l’application du taux d’inflation sur le tarif usager et
+communiquer sur l’effort financier consenti aux bénéficiaires.
+
+
+Recommandation performance n°1             : Réexaminer le modèle économique de la
+confection des repas afin de dégager des sources d’économies et préserver la capacité
+d’autofinancement de la commune.
+
+À titre d’information, la chambre relève que Flers Agglo dispose d’un projet alimentaire
+territorial depuis 2021 dont la première phase a consisté à rassembler les acteurs de l’agriculture
+et de l’alimentation.
+Le second volet décline les objectifs suivants :
+
+
+
+
+Flers Agglo s’attache à organiser des animations en 2026 sur tout le territoire de
+l’agglomération. La Selle-la-Forge ne semble pas bénéficier de ces prestations.
+Le GIP29 « Cuisine du Bocage » apparaît également comme un acteur important de la
+restauration collective. Il produit et livre les repas pour l’hôpital et les écoles de la commune
+de Flers (2 200 repas quotidiens30).
+La chambre encourage la commune à développer des contacts avec ces structures.
+
+
+
+
+29
+   Groupement d’intérêt public.
+30
+   Article ouest France //www.ouest-france.fr/normandie/flers-61100/flers-des-repas-de-qualite-pour-les-eleves-
+et-les-patients-5f0f3d08-c49a-11eb-af98-b67009695b18.
+
+
+
+
+                                                     17
+                                                                             COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+   2.2.4 Un second choc en 2024 ne permet plus de couvrir les frais financiers
+
+   Des dépenses de voirie, sur la route de Fumeçon, et d’entretien pour la rénovation des vestiaires
+   pour un total de 35 000 € en 2024 ont alourdi les charges de fonctionnement.
+   De fait, la CAF brute ne pouvait plus couvrir l’annuité en capital des emprunts et la CAF nette
+   est devenue négative cette année-là.
+
+
+   2.2.5 Des ressources à la progression modérée
+
+   Les recettes réelles de fonctionnement ont progressé de + 4,4 % en moyenne annuelle entre
+   2021 et 2025, pour s’établir à 0,8 M€ en 2025. Elles sont tirées du produit de la fiscalité pour
+   58 % et des ressources institutionnelles à hauteur de 27 %.
+   La commune a fait le choix de conserver les mêmes taux d’imposition durant la période de
+   contrôle. Cela peut se comprendre, le principal produit, la taxe foncière sur les propriétés bâties
+   reposant sur un taux de 42,91 %, est supérieur au taux moyen des communes de sa strate de
+   35,43 %.
+   Toutefois, le montant en euros du produit fiscal demeure inférieur à celui de sa strate
+   (368 €/hab. contre 393 €/hab.) du fait de bases moins importantes.
+
+
+                                          Tableau n° 3 : Les données de la fiscalité
+                                                   Taux votés            Bases par habitant        Produits   Produits par habitant
+                    2024                             (en %)                    (en €)               (en €)           (en €)
+                                              Commune      Strate       Commune      Strate        Commune Commune         Strate
+Taxe d’habitation                                  14,09        14,13         37         215          5 152            5        30
+Taxe foncière sur les propriétés bâties            42,91        35,43       859         1 110       395 000         368        393
+Taxe foncière sur les propriétés non bâties        21,35        43,97         37              75     11 038         272        329
+
+   Source : fiche sur la fiscalité des communes (DGFIP)
+
+
+   La dotation globale de fonctionnement représente la principale ressource institutionnelle avec
+   196 567 € en 2025.
+   L’attribution de compensation d’un montant de 18 994 € est stable.
+   Enfin, le filet de sécurité inflation alloué en 2023 par le budget de l’État n’a pas été reconduit
+   en 2024, laissant un manque à gagner de 24 000 €31.
+
+
+   2.2.6 Des marges de manœuvre qui s’étiolent
+
+   Le taux de rigidité des charges de structure permet d’apprécier les marges de manœuvre
+   budgétaires dont dispose la commune. Il est déterminé par la somme des dépenses de personnel,
+
+
+   31
+        Comptes 74838, 748388, 7484, 74888.
+
+
+
+
+                                                                18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+des contingents et participations obligatoires, ainsi que des charges d’intérêts, rapportée aux
+produits réels de fonctionnement. Un ratio élevé (supérieur à 50 %) traduit un poids trop
+important des charges incompressibles.
+Le taux de rigidité de la commune a progressé durant la période car les recettes stagnent quand
+les dépenses de structure s’envolent de 31 % de 2021 à 2025. Le détail du calcul est présenté
+en annexe. Comparé à l’échantillon des communes de taille similaire de l’Orne,
+La Selle-la-Forge a le taux le plus élevé en 2024 (voir graphique).
+
+   Graphique n° 3 : Taux de rigidité des charges de structure comparé aux 22 communes ornaises
+                                               (2024)
+                60%                                                                      54%
+                50%
+                40%
+                30%
+                20%
+                10%
+                 0%
+
+
+
+
+Source : comparaison des comptes des communes de population similaire de l’Orne (1 115 à 1 577 habitants)
+
+
+
+
+2.3 Le financement et les déterminants des opérations d’équipement
+
+
+2.3.1 Des investissements menés sans perspective pluriannuelle
+
+L’état de l’actif s’élève à 7,4 M€ de valeur nette, dont 26 % sont antérieurs à 1996. La commune
+ne dispose pas d’inventaire physique dématérialisé mais enregistre les fiches des biens dans un
+registre papier. Les numéros d’inventaire de ces fiches sont identiques avec ceux de l’état de
+l’actif du comptable public.
+Ne disposant pas de plan pluriannuel d’investissement, la liste des équipements envisagés en
+début de mandat est revue chaque année, en fonction des financements disponibles ou des
+priorités (par exemple, un arrêté municipal interdisait l’usage du chauffage de l’église
+diagnostiqué trop dangereux et a conduit à changer la chaudière).
+Durant les cinq années, 2,1 M€ d’investissements ont été réalisés. Ce sont majoritairement des
+opérations liées à l’entretien et au renouvellement des biens.
+
+
+
+
+                                                    19
+                                                                       COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+Elles se répartissent comme suit :
+
+
+               Graphique n° 4 : La répartition des opérations d’équipement de 2021 à 2025
+                                                 (en %)
+
+
+
+
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés de la commune
+La voirie pèse chaque année sur le budget communal, à l’instar de la situation en France où,
+parmi les 1,1 million de km de voirie, les communes de moins de 3 500 habitants représentent
+0,5 million de km32. Parmi les 32 km de voirie sur le territoire communal de
+La Selle-la-Forge33, 60 % est entretenu par la commune, le reste par le département.
+La communauté d’agglomération de Flers Agglo n’exerce pas de compétence dans ce domaine.
+Les dépenses de voirie abondent les deux sections, même si les dépenses d’investissement sont
+majoritaires. De 2021 à 2025, ce sont 0,56 M€ qui ont été dépensés pour la voirie34.
+Plus généralement, la transition écologique n’a pas été un moteur pour la réalisation de
+nouveaux investissements.
+La chambre considère que la commune pourrait s’engager dans cette démarche et solliciter les
+conseils et aides financières. Par exemple, la nouvelle pompe à chaleur installée à la mairie ou
+l’éclairage public installés en 2024 auraient pu y être éligibles.
+Néanmoins, selon la maire, les éclairages du stade ont bénéficié en 2026 d’une aide du fonds
+d’aide au football amateur de la part de la Ligue de football de Normandie, deux ans après la
+fin des travaux.
+
+
+2.3.2 Une fonction achat à coordonner
+
+La ventilation de la commande publique par catégorie montre une part importante des
+opérations de travaux qui représentent 68 % de achats.
+
+
+                  Tableau n° 4 : La ventilation de la commande publique par catégorie
+                                                  (en €)
+
+ Marché de                            2021             2022             2023             2024        2025
+ Fournitures                            110 600          218 257          180 515          159 173     168 711
+ Services                                46 231           41 250           60 092           95 453      49 570
+ Travaux                                328 271          370 024          283 751          500 622     459 253
+ Total général                          485 102          629 531          524 357          755 248     677 535
+
+
+
+
+32
+   Bulletin d’information statistique (BIS) n° 192, direction générale des collectivités locales.
+33
+   Source : macarte.ign.fr.
+34
+   Comptes : 2151, 2152, 60633 et 615231 de 2021 à 2025.
+
+
+
+
+                                                         20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés de la commune
+La commune n’a pas recours à l’UGAP qui ne fait pas partie de ses fournisseurs.
+Les immobilisations acquises hors marché représentent 56 % des achats en moyenne sur les
+quatre exercices, le reste des achats étant couvert par sept marchés. Parmi ces marchés,
+deux d’entre eux sont liés à l’obligation d’accessibilité des espaces publics35.
+
+
+               Tableau n° 5 : Ventilation des achats par modalité d’achat d’investissement
+                                                  (en €)
+
+Nature de l’achat                           N° du marché       2021      2022       2023       2024      Total général
+Hors-marchés                                                  203 664   292 007    168 867    269 556         934 094
+Accès PMR de la mairie                        20210101        121 884    38 287                               160 171
+Aménagement extérieur de la mairie            20210102         37 898                                          37 898
+Voirie de lotissement du Domaine              20220101                   99 280     44 512                    143 792
+Accès PMR de l’église                          2023-01                             120 114     29 207         149 322
+Sécurisation du carrefour de
+                                              20240101                                        148 173         148 173
+La Halouzière
+Aménagements paysagers                        20240102                                          5 326            5 326
+Ouvrage hydraulique ruisseau du Vivier        20240201                                         75 169          75 169
+
+Source : dossier de marché, balance des comptes exécutés de la commune
+
+
+Les règles de mise en concurrence pour les achats supérieurs au seuil de 100 000 € HT, en
+vigueur depuis le 7 décembre 2020 n’ont pas été respectées pour deux opérations.
+Pour la première, la commune a réalisé une consultation pour des travaux d’éclairage des
+terrains d’entraînement et de football communaux, sous la forme de demande de devis à
+trois entreprises. Elle a choisi l’entreprise la mieux-disante, dont l’offre était inférieure au seuil
+précité et ne l’obligeait donc pas à mettre en œuvre une procédure de mise en concurrence.
+Les deux autres offres étaient inférieures de 33 et 54 % à l’offre retenue.
+En raison de prestations supplémentaires, le montant total des travaux a dépassé le seuil des
+100 000 € HT, pour un total de 124 794,60 € TTC36.
+La chambre estime que l’analyse incorrecte par la commune de ses besoins et des offres ont
+abouti au non-respect des règles de la commande publique.
+La seconde concerne des travaux de voirie au village des Champs pour un montant de
+149 050,32 € TTC37 facturés en 2024 et 2025, sans mise en concurrence.
+La procédure d’achat de ces deux opérations est irrégulière car elle n’a fait l’objet ni d’une
+publicité ni d’une mise en concurrence adaptées au montant des prestations.
+Pour les autres achats sans procédure, malgré la dispense de procédure,
+l’article R. 2122-8 alinéa 2 du code de la commande publique (CCP) dispose que « l’acheteur
+veille à choisir une offre pertinente, à faire une bonne utilisation des deniers publics et à ne
+
+35
+   La loi du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes
+handicapées visait une accessibilité totale des personnes handicapées aux espaces publics.
+36
+   58 750,92 + 59 651,28 + 6 392,40 = 124 794,60 € TTC soit 103 995,50 € HT.
+37
+   63 585,11 + 1 790 +83 675,21 = 149 050,32 € TTC soit 135 104,45 € HT.
+
+
+
+
+                                                         21
+                                                                       COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+pas contracter systématiquement avec un même opérateur économique lorsqu’il existe une
+pluralité d’offres susceptibles de répondre au besoin ». La commune ne respecte pas dans tous
+les cas cette obligation.
+Dans sa réponse, la commune s’est engagée à formaliser ses procédures d’achat pour sécuriser
+juridiquement sa commande publique, ce dont la chambre prend note.
+L’article L. 2196-2 du CCP modifié par le décret n° 2022-767, précise que les acheteurs publics
+sont tenus de publier les données essentielles des marchés publics.
+Cette publication peut être automatisée par le profil acheteur (ou tout autre moyen technique
+présentant des fonctionnalités identiques à celles exigées par l'arrêté du 22 mars 2019) dans les
+deux mois à compter de la notification du marché et/ou deux mois à compter de la modification
+du contrat.
+La commune ne publie pas ces données. La chambre lui demande de les publier, même en cas
+de marchés délégués, et prend note de l’engagement de la maire à y procéder.
+
+
+                                      : Conformément à l’article 142 de la loi n° 2020-1525,
+appliquer strictement les seuils de la commande publique.
+
+
+
+
+Recommandation performance n°2         : Définir les besoins d’achats pour mettre en
+œuvre les procédures de commande publique adaptées, les sécuriser et tirer profit de la
+concurrence.
+
+
+2.3.3 Des opérations finalisées grâce à l’emprunt
+
+Le financement des investissements38 a reposé pour un tiers sur les emprunts, pour 27 % sur
+l’autofinancement (27 %) et sur des subventions (DETR, fonds d’équipement départementaux),
+la taxe d’aménagement et le FCTVA.
+
+
+                          Tableau n° 6 : Le financement des opérations d’équipement
+                                                    (en €)
+
+                                                                                                          Var
+                                                      2021      2022      2023       2024      2025     annuelle
+                                                                                                        moyenne
+ = CAF nette ou disponible (C)                        104 609    68 086    63 450   - 11 893   56 401     - 148 %
+Taxe d'aménagement                                      3 552     2 068      751      3 161     2 888       -4%
+ + Fonds de compensation de la TVA (FCTVA)             22 477    55 775    57 615    52 454    83 958       33 %
+
+
+
+
+38
+   1385-Autres subventions des Groupements de collectivités et collectivités à statut particulier 1323-Subventions
+des départements 13251-Subventions du GFP de rattachement 13461-Dotation d'équipements des territoires ruraux
+(DETR) 13462-Dotation de soutien à l’investissement local (DSIL).
+
+
+
+
+                                                       22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ + Subventions d'investissement reçues                                 -     35 864       6 961       1 438     170 128
+ + Fonds affectés à l'équipement                                       -     63 447      33 241      91 233      68 289
+ + Produits de cession                                           85 000         550            -           -        585    Total 5 ans
+= Recettes d'inv. hors emprunt (D)                              111 030     157 704      98 568     148 287     325 848       841 436
+= Financement propre disponible (C+D)                           215 639     225 790     162 018     136 394     382 249     1 122 090
+ - Dépenses d'équipement                                        350 171     425 325     324 288     511 816     512 951     2 124 551
+ +/- Dons, subventions et prises de participation en nature,           -           -           -           -        271           271
+reçus ou donnés
+ +/- Variation autres dettes et cautionnements                         -         60            -        285            -          345
+= Besoin (-) ou capacité (+) de financement                    - 134 532   - 199 595   - 162 270   - 375 707   - 130 973   - 1 003 077
+Nouveaux emprunts de l'année (y compris pénalités de            200 000            -    200 000     150 000     150 000       700 000
+réaménagement)
+Mobilisation (-) ou reconstitution (+) du fonds de roulement     65 468    - 199 595     37 730    - 225 707     19 027      - 303 077
+net global
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés de la commune
+Peu de dotations sont venues accompagner ces investissements.
+Certaines dotations comme la DETR ou la DSIL souffrent de délais de traitement au-delà d’un
+an créant des décalages de trésorerie pénalisant la commune. Le paiement du FCTVA demeure
+annuel, malgré l’automatisation de son traitement. C’est ainsi qu’en 2025, la commune a
+bénéficié de 170 000 € des subventions pour des opérations terminées depuis un an.
+Les deux graphiques ci-après comparent les dépenses d’opérations d’équipement et les recettes
+de subventions d’investissement reçues de l’échantillon des communes de l’Orne de taille
+proche de La Selle-la-Forge.
+Ils témoignent de la politique volontariste de réalisation d’investissements structurants, malgré
+l’attribution de subventions moindre par rapport aux autres communes.
+
+       Graphique n° 5 : Moyenne 2021-2025 par habitant des opérations d’équipement réalisées
+                                             (en €)
+
+                           800
+                           700
+                           600
+                           500
+                           400
+                                                                                       289
+                           300
+                           200
+                           100
+                              0
+                                               LE MERLERAULT
+                                         ST SULPICE SUR RISLE
+                                             MAGNY LE DESERT
+                                                     MORTREE
+                                                         AUBE
+                                                BOISCHAMPRE
+                                                       LONRAI
+                                                   BERD HUIS
+                                     LA FERRIERE AUX ETANGS
+                                        BELFORET EN PERCHE
+                                                      CEAUCE
+                                                           RAI
+                                               BRETONCELLES
+                                        ST PIERRE DU REGARD
+                                                         TRUN
+                                             PASSAIS VILLAGES
+                                           LA SELLE-LA-FORGE
+                                                     BELLEME
+                                                       CHANU
+                                                      BRIOUZE
+                                             LONLAY L ABBAYE
+                                      ST DENIS SUR SARTHON
+
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés des différentes communes
+
+
+
+
+                                                                  23
+                                                                  COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+              Graphique n° 6 : Moyenne 2021-2025 par habitant des subventions reçues
+                                             (en €)
+                      250
+
+                      200
+
+                      150
+
+                      100
+
+                       50                                       29,7
+
+                        0
+                                    MAGNY-LE-DESERT
+                                            MORTREE
+                                              CEAUCE
+                                        BOISCHAMPRE
+                                   MERLERAULT-LE-PIN
+                             SAINT-SULPICE-SUR-RISLE
+                                                   RAI
+                                    PASSAIS-VILLAGES
+                             SAINT-PIERRE-DU-REGARD
+                                                 AUBE
+                                     LONLAY-L'ABBAYE
+                                             BELLEME
+                                 BELFORET-EN-PERCHE
+                                   LA SELLE-LA-FORGE
+                                               LONRAI
+                                           BERD'HUIS
+                                                 TRUN
+                                       BRETONCELLES
+                            FERRIERE-AUX-ETANGS - LA
+                                               CHANU
+                                             BRIOUZE
+                            SAINT-DENIS-SUR-SARTHON
+
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés des différentes communes
+Pour financer ses investissements, la commune a souscrit quatre emprunts, 700 000 € sur
+cinq ans, soit un encours de 598 387 € fin 2025 avec une capacité de désendettement de 6 ans.
+La progression de l’encours de 119 % durant la période, malgré deux emprunts arrivés à
+échéance en 2024 et 2025, devra être un point de vigilance pour la gestion communale.
+Les emprunts souscrits récemment engagent la commune jusqu’en 2038.
+
+
+                                    Tableau n° 7 : La capacité de désendettement
+
+                                                         2021          2022        2023       2024      2025
+                                                                                   En €
+   Annuité en capital de la dette                        46 223    37 951          45 776     50 148    40 518
+    + Nouveaux emprunts                                200 000                0   200 000    150 000   150 000
+   Encours de dette du BP au 31 décembre               273 124    235 114         389 338    488 905   598 387
+                                                                                  En année
+   Capacité de désendettement (dette/CAF brute)             1,8          2,2          3,6       12,8       6,2
+
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés de la commune
+Le fonds de roulement est un indicateur des disponibilités de la commune pour financer son
+activité : il a perdu 50 % de sa valeur sur la période, puisqu’il a été employé pour l’auto
+financement des investissements ce qui indique l’engagement de la commune pour financer ses
+équipements.
+
+
+
+
+                                                    24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                             Tableau n° 8 : La trésorerie
+
+ Au 31 décembre en €                                          2021        2022      2023       2024       2025
+                                                                                    En €
+ Fonds de roulement net global                               729 363 529 768 567 498 341 791 360 818
+ - Besoin en fonds de roulement global                       - 39 549    10 350     13 408        8 970     8 020
+ =Trésorerie nette                                           768 912 519 418 554 090 332 821 352 798
+                                                                    En nombre de jours de charges courantes
+                                                                  500,1    286,7     280,9      154,0      172,1
+Source : chambre régionale des comptes Normandie d’après les comptes exécutés de la commune
+Alors qu’il était négatif en 2021, le besoin en fonds de roulement reste peu élevé avec 8 020 €
+en 2025 et pèse peu sur le fonds de roulement.
+Il s’en suit une trésorerie nette de 172 jours en 2025, soit un niveau favorable.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+La commune rencontre des tensions financières car elle est soumise à une hausse des dépenses
+de fonctionnement plus rapide que ses recettes réduisant sa capacité d’autofinancement et
+obérant son autofinancement des futures opérations d’investissement.
+Les demandes de subventions d’investissement n’ont pas été nombreuses et leur versement
+décalé dans le temps.
+Son seuil démographique l’exempte de certaines obligations, comme les amortissements,
+les débats d’orientation budgétaire.
+Néanmoins il est indispensable pour les services communaux de gérer plus efficacement le
+budget par la mise en œuvre d’une comptabilité d’engagement.
+
+
+3 L’ASSOCIATION SPORTIVE ET LA COMMUNE : UNE
+  RELATION À CADRER
+
+Fondée en 1947, l’association sportive de La Selle-la-Forge propose uniquement l’activité
+football et compte, en 2025, 238 licenciés dont 41 habitants de la commune. Elle anime une
+école de football et ses équipes évoluent en compétition, aussi bien les séniors que les jeunes
+(U13 à U19) et en plateau pour les plus jeunes (U7 à U11)39.
+L’importance de cette association dans l’animation de la commune a amené à mesurer le poids
+de cette association dans les finances de la commune de La Selle-la-Forge.
+
+
+
+
+39
+     Source : site de la fédération française de football.
+
+
+
+
+                                                             25
+                                                                   COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+           Un patrimoine associatif abrité dans l’inventaire communal
+
+Historiquement des investissements communaux ont permis d’aménager le stade de football :
+470 411 € depuis 1996 (dont 222 634 € dans les vestiaires et 141 493 € dans l’éclairage).
+
+           Les mises à disposition des installations
+
+L’association est la seule structure à utiliser le stade et les installations communales.
+La commune met à disposition à titre gratuit, aux termes des articles 2.2 et 8.1 de la convention
+conclue avec l’association le 27 septembre 2021, l’ensemble des installations détaillées
+comme suit :
+
+
+                 Tableau n° 9 : Liste des biens de la commune mis à disposition de l’association
+
+                   Installation                    Surface (m²)                   Capacité d’accueil
+
+     4 terrains de football
+     1 banquette d’entraînement
+     1 bâtiment vestiaires-tribunes                                  166                      135 en tribunes
+     1 bâtiment vestiaires                                           136                                  30
+     1 guichet                                                         2
+
+Source : convention du 27 septembre 2021
+
+
+Cette convention dont l’article 7 prévoit une durée annuelle et une reconduction expresse n’a
+pas été renouvelée.
+Il n’existe donc plus aucun encadrement juridique à la mise à disposition de ces installations
+sportives ce qui n’est pas sans risque pour la commune et la maire au regard de toute survenance
+de désordre ou accident dans le stade.
+Suite aux observations provisoires de la chambre, la signature d’un projet de convention de
+mise à disposition a été approuvée par le conseil municipal le 14 septembre 2026. La chambre
+invite la commune à finaliser la démarche.
+
+           La mise à disposition de personnel formalisée pour l’entraînement
+
+Un agent communal est mis à disposition de l’association le mercredi après-midi durant les
+périodes scolaires pour des activités d’entraîneur des licenciés. Une convention de mise à
+disposition de ce personnel communal a été signée le 16 avril 2021 afin de régulariser une mise
+à disposition de fait depuis la fin des années 8040. Cette convention a pris fin en mars 2025 avec
+le départ de l’intéressé en retraite.
+Les articles L. 512-8 et L. 512-15 du code général de la fonction publique territoriale prévoient
+que la mise à disposition d’un agent public doit donner lieu à remboursement.
+Cependant, cette convention ne prévoyait pas de remboursement.
+
+
+
+40
+     Délibération du 12 avril 2021.
+
+
+
+
+                                                       26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le coût de l’entretien du stade
+
+Le poids de l’association dans le fonctionnement communal s’élève à 76 044 € en 2025, soit
+320 € par licencié ou 1 855 € par licencié habitant la commune.
+
+
+             Tableau n° 10 : Détail du calcul pour la commune du coût en euros et nature
+
+                                               2021           2022     2023      2024       2025       2026
+ Subvention communale annuelle                  5 000          5 000    5 000     6 500      6 500      6 500
+ Subvention exceptionnelle                                                875                             500
+ Subventions totales                             5 000         5 000    5 875     6 500      6 500      7 000
+ Mise à disposition de personnel communal                                                   41 617
+ Électricité                                                                                13 657
+ Eau                                                            NC                           2 407
+ Autres fournitures                                                                         11 862
+ Total des charges de fonctionnement                                                        69 544
+ Charges d'investissement                        3 580        10 001    1 530   121 990      6 584
+ Charges totales communales                                                                 76 044
+ Nombre de licenciés                              281           267      289        303        238
+ dont effectif communal                            48            45       49         52         41
+ Coût par licencié                                                                             320
+ Coût par résident de la commune                                                             1 855
+Source : chambre régionale des comptes d’après les comptes exécutés de la commune, les délibérations de la
+commune, les données de l’association (licenciés) et les données communales sur le personnel
+
+
+Les charges de personnel représentent 60 % de ce total. L’entretien des terrains, réalisé par des
+agents communaux, représente l’équivalent d’un équivalent temps plein annuel (trois agents
+interviennent une journée par semaine en été et deux agents en hiver).
+Il s’y ajoute les charges d’eau, d’électricité et autres fournitures et travaux.
+Ces coûts sont des concours en nature dont bénéficie l’association et se cumulent aux
+subventions en deniers attribuées par le conseil municipal.
+
+        Un montant supérieur à 23 000 € : l’obligation du conventionnement
+
+L'obligation de conclure une convention d’objectifs et de moyens entre l’association et la
+commune41 s'applique car les subventions en aide financière et en nature atteignent un montant
+annuel supérieur à 23 000 € annuels.
+Cette convention doit fixer l’objet de la subvention, son montant, les modalités de versement,
+les conditions d’utilisation, les modalités de contrôle et d’évaluation par la commune.
+Ce dernier point peut s’exécuter par la production d’indicateurs de résultats, rapports d’activité
+ou un droit de regard de la commune42.
+
+
+41
+   Loi du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations et décret
+n° 2001-495 du 6 juin 2001 pris pour l’application de l’article 10 de cette loi.
+42
+   Article L. 1611-4 du CGCT.
+
+
+
+
+                                                         27
+                                                                   COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+Suite aux observations provisoires de la chambre, la signature d’un projet de convention
+d’objectifs et de moyens a été approuvée par le conseil municipal le 14 septembre 2026.
+La chambre invite la commune à finaliser la démarche.
+
+        Le calcul d’une redevance
+
+Si le maire est l’autorité compétente pour décider des conditions d’utilisation des locaux
+communaux par les associations, le conseil municipal, de son côté, peut décider
+d’une contribution financière demandée à l’association utilisatrice pour l’utilisation du
+domaine public communal.
+En effet, l’article L. 2125-1 du Code général de la propriété des personnes publiques affirme le
+principe que toute occupation du domaine public donne lieu au paiement d’une redevance.
+L’article L. 2144-3 prévoit que le conseil municipal fixe, « en tant que de besoin, la
+contribution due à raison de cette utilisation ». Selon les communes, cette contribution peut
+prendre la forme d’une redevance modeste, d’un tarif horaire symbolique, ou d’une gratuité
+sous conditions.
+
+        Le club house
+
+L’association a construit à ses frais un club house sur le terrain municipal du stade (domaine
+public43). Le permis de construire a été demandé par le maire et accordé par lui en 1998.
+Une convention de 1999 accorde à l’association « la jouissance exclusive et particulière
+pendant sa vie durant. L’association en étant propriétaire exclusive, se réserve le droit de
+revendre lesdits locaux si besoin est ».
+Cette convention constitue de fait une autorisation d’occupation temporaire (AOT) du domaine
+public communal. Elle n’est pas revêtue de la griffe de la Préfecture et n’a donc pas été
+présentée au contrôle de légalité. Aucune pièce n’a été fournie à la chambre attestant de la
+présentation de cette convention au conseil municipal et à l’assemblée générale de l’association.
+Aux termes des statuts de l’association, sa durée est illimitée. Il en résulte que la jouissance des
+locaux mentionnée dans la convention aurait une durée illimitée. Or l’application de
+l’article L. 1311-5 du CGCT dispose que la convention fixe la durée, sans pouvoir excéder
+soixante-dix ans.
+Cette même convention autorise l’association à revendre lesdits locaux si besoin est. Cette
+formulation est imprécise.
+La chambre rappelle qu’aux termes des dispositions des articles L. 1311-6 et L. 1311-7 du
+CGCT, à l’issue du titre d’occupation, les constructions sont démolies ou suivent ce qui est
+prévu dans l’AOT.
+De plus, la construction étant sise sur le domaine public, par définition inaliénable, la
+« revente » de ce local est proscrite. L’association pourrait être autorisée à démonter le local
+pour avoir un autre usage des matériaux ailleurs. Ou bien la commune seule peut donner son
+
+
+
+43
+   Depuis l'arrêt Ville de Toulouse (CE 13 juillet 1961, Lebon p. 513 ; AJDA 1961 p. 467, chron. J.-M. Galabert
+et Michel Gentot), les équipements sportifs communaux sont considérés comme appartenant au domaine public
+communal.
+
+
+
+
+                                                      28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+accord pour le transfert du bénéfice de l’autorisation d’occupation temporaire du domaine
+public à une autre entité.
+Enfin, la convention prévoit que la commune prend en charge l’assurance relative à ces locaux
+dans son contrat global d’assurance des bâtiments communaux. Le contrat d’assurances pour
+l’exercice 2025 ne couvre pas le club house dans les bâtiments assurés. La commune doit aussi
+s’assurer que l’association dispose d’une attestation d’assurance conformément à
+l’article L. 321-1 du code du sport, ce qui est prévu dans le projet de convention approuvé par
+le conseil municipal le 14 septembre 2026.
+En application des pouvoirs de police générale que confie l'article L. 2212-2 du CGCT au maire,
+il peut interdire l'utilisation de l'équipement tant au titre de la sécurité publique, lorsque
+l'équipement ne remplit pas les normes de sécurité nécessaires pour la pratique ou l'événement
+envisagé, qu'au titre de ses pouvoirs de police si la mise à disposition est susceptible de causer
+des troubles à la tranquillité publique tels que des attroupements ou des nuisances sonores.
+Par exemple, lors de la fête de la musique organisée par l’association le 21 juin 2026 à 20h, au
+sein des installations sportives, aucune autorisation n’a été demandée à la maire.
+La chambre recommande à la commune de finaliser les démarches engagées le
+14 septembre 2026 en vue de signer une convention d’autorisation d’occupation temporaire et
+une convention d’objectifs et de moyens, le tout en conformité avec les textes précités.
+
+
+                                      : Régulariser les aides directes et indirectes consenties
+par la commune à l’association sportive de La Selle-la-Forge par l’établissement d’une
+convention conformément à l’article 10 de la loi n° 2000-321 du 12 avril 2000 relative aux
+droits des citoyens dans leurs relations avec les administrations.
+
+
+
+
+                                  : Régulariser sans délai le statut du Club house bâti
+sur le domaine communal par l’établissement d’une autorisation d’occupation temporaire
+se conformant aux articles L. 1311-5 à L. 1311-8 du code général des collectivités
+territoriales.
+
+
+
+
+                                               29
+                                                                                 COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                                                      ANNEXES
+
+
+Annexe n° 1. Les comparaisons ...................................................................................... 31
+Annexe n° 2. Les dépenses .............................................................................................. 32
+Annexe n° 3. Les recettes ................................................................................................ 34
+Annexe n° 4. La cantine et la garderie ............................................................................ 36
+Annexe n° 5. Les effectifs ............................................................................................... 37
+Annexe n° 6. Glossaire .................................................................................................... 38
+
+
+
+
+                                                                 30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                           Annexe n° 1. Les comparaisons
+
+
+Le panel des 22 communes en 2025 utilisé pour les histogrammes comparant la commune de
+La Selle-la-Forge à un échantillon de communes ornaises de démographie proche
+ SIRET                      Libellé de l'organisme                    Population
+ 21610008100019             AUBE                                                   1 297
+ 20006407900011             BELFORET-EN-PERCHE                                     1 525
+ 21610038800018             BELLEME                                                1 472
+ 21610043800011             BERD HUIS                                              1 114
+ 20004975700012             BOISCHAMPRE                                            1 209
+ 21610061000015             BRETONCELLES                                           1 481
+ 21610063600010             BRIOUZE                                                1 545
+ 21610075000019             CEAUCE                                                 1 184
+ 21610093300011             CHANU                                                  1 275
+ 21610163400014             LA FERRIERE-AUX-ETANGS                                 1 552
+ 21610466100014             LA SELLE-LA-FORGE                                      1 428
+ 93316270300013             LE MERLERAULT                                          1 488
+ 21610232700014             LONLAY-L’ABBAYE                                        1 145
+ 21610234300011             LONRAI                                                 1 119
+ 21610243400018             MAGNY LE DESERT                                        1 419
+ 20008292300018             MORTREE                                                1 148
+ 20006002800012             PASSAIS VILLAGES                                       1 175
+ 21610342400018             RAI                                                    1 457
+ 21610382000017             SAINT-DENIS-SUR-SARTHON                                1 102
+ 21610447100018             SAINT-PIERRE-DU-REGARD                                 1 365
+ 21610456200014             SAINT-SULPICE-SUR-RISLE                                1 622
+ 21610494300016             TRUN                                                   1 244
+
+
+
+
+                                             31
+                                                                            COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                                            Annexe n° 2. Les dépenses
+
+
+  Les charges à caractère général
+                                                                                                     Variation
+                                                                                                                     Variation
+En €                                                 2021          2022       2023       2024        annuelle
+                                                                                                                      simple
+                                                                                                     moyenne
+Achats autres que les terrains à aménager            96 311       137 701    144 500    147 741             15,3 %      53,4 %
++ Locations et charges de copropriétés                1 156           214      1 205      1 154              0,0 %      - 0,1 %
++ Entretien et réparations                           37 826        32 724     50 653     85 334             31,2 %     125,6 %
++ Assurances et frais bancaires                       8 605         8 526      9 641     10 428              6,6 %      21,2 %
++ Autres services extérieurs                          6 111         3 612      3 011      3 014         - 21,0 %      - 50,7 %
++ Honoraires, études et recherches                    1 756           367       733       1 507          - 5,0 %      - 14,2 %
++ Publicité, publications et relations publiques      1 527         4 107      7 836      4 866             47,1 %     218,6 %
++ Transports collectifs et de biens                     296           988      1 224       384               9,1 %      29,7 %
++ Déplacements et missions                              151           441       146            94       - 14,6 %      - 37,7 %
++ Frais postaux et télécommunications                 5 552         6 187      5 579      5 939              2,3 %       7,0 %
++ Impôts et taxes (sauf sur personnel)                1 719         1 384      1 225       408          - 38,1 %      - 76,3 %
+= Charges à caractère général                       161 369       196 250    226 478    261 017             17,4 %      61,8 %
+
+  Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+  La rigidité des dépenses structurelles
+
+                                                                                                                Variation
+Libellé du compte                                   2021          2022       2023       2024         2025
+                                                                                                                 simple
+
+Dépenses de personnel nettes                       307 615       370 473    396 793    427 939      418 640          36 %
+Autre personnel extérieur                            1 815         3 545       157
+Cotisations versées au FNAL                           199           211        228        244          230
+Cotisations au CNFPT                                 4 381         5 054      5 854      6 304        6 451
+Autres contributions                                 6 028         3 034      2 964      2 906        2 856
+Autres contributions obligatoires                    2 016         1 498      1 292
+Intérêts réglés à l’échéance                         5 341         4 333      6 482      8 789       12 930
+Sous-total du numérateur                           319 382       372 574    397 429    429 273      418 640          31 %
+Recettes totales nettes                            770 265       797 065    827 052    829 193      845 813
+Produits des cessions d’immobilisations             85 000          550                                585
+Diff. sur réalisations (-) reprises au compte                      2 418                               208
+de résultat
+Sous-total du dénominateur                         855 265       800 033    827 052    829 193      846 606          -1%
+Total                                                37 %          47 %       48 %       52 %          49%
+
+  Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+
+
+                                                            32
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Les dépenses de personnel
+
+                                                                                                                             Évolution
+                                                                                                                 Évolution
+En €                                                  2021        2022          2023       2024       2025                   annuelle
+                                                                                                                  simple
+                                                                                                                             moyenne
+
+
+Rémunération principale                               194 504         197 136   209 648    239 261    228 231         17 %         4%
++ Régime indemnitaire y compris IHTS                         -         30 040    36 037     39 833     42 120
++ Autres indemnités                                          -          4 462     3 351      2 987      3 287
+= Rémunérations du personnel titulaire (a)            194 504         231 638   249 036    282 081    273 638         41 %         9%
+Rémunérations et indemnités (dont HS)                  13 271          16 790    15 453      6 898       202
++ Autres indemnités                                          -              -      578        632            5
+= Rémunérations du personnel non titulaire (c)         13 271          16 790    16 031      7 530       208        - 98 %      - 65 %
+= Rémunérations du personnel hors AC (a + b +c + d)   207 774         248 428   265 067    289 612    273 845
+- Atténuations de charges                               5 801            835       146        667            -
+= Rémunérations du personnel                          201 973         247 593   264 920    288 945    273 845         36 %         8%
++ Charges sociales                                    105 522         122 855   131 873    138 994    144 795         37 %         8%
++ Impôts et taxes sur rémunérations                     4 580           5 265     6 082      6 547      6 681         46 %        10 %
++ Autres charges de personnel                            120              25           -          -          -
+= Charges de personnel interne                        312 194         375 738   402 875    434 486    425 321         36 %         8%
++ Charges de personnel externe                          1 815           3 545      157            -          -
+= Charges totales de personnel                        314 009         379 283   403 032    434 486    425 321        35 %         8%
+
+        Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+
+
+                                                                 33
+                                                                                                   COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                                                           Annexe n° 3. Les recettes
+
+
+
+
+            Les ressources fiscales propres nettes de reversements (*)
+                                                                                                                                            Variation
+                                                                                                                                                          Variation
+En €                                                                      2021        2022           2023           2024         2025       annuelle
+                                                                                                                                                           simple
+                                                                                                                                            moyenne
+Impôts locaux nets des restitutions                                       351 076     362 383       398 561        413 533      423 138            5%          21 %
++ Impôts et taxes liés aux activités de services (*)                        4 173       3 655         2 089            2 861       2 165         - 15 %       - 48 %
++ Taxes liées à l’urbanisation et l’environnement (*)                      54 621      56 049        58 800         64 554       67 935            6%          24 %
++ Publicité foncière et droits d’enregistrement (dont DMTO) (*)            30 265              -            -              -            -       - 100 %      - 100 %
+= Ressources fiscales propres (nettes des restitutions)                   440 135     422 087       459 450        480 948      493 238            3%          12 %
+Fiscalité reversée
+Attribution de compensation brute (perçue)                                 18 994      18 994        18 994         18 994       18 994            0%           0%
++ Fonds de péréquation (FPIC) et de solidarité (*)                         24 831      25 172        22 622         21 940       20 545           -5%         - 17 %
++ Fonds départemental des DMTO                                                   -     43 072        43 673         34 478       31 073
+= Totalité de fiscalité reversée par l’intermédiaire d’un fonds            24 831      68 244        66 295         56 418       51 618           20 %        108 %
+= Fiscalité reversée                                                       43 825      87 238        85 288         75 412       70 611           13 %         61 %
+
+            Source : chambre régionale des comptes Normandie d’après les comptes exécutés de la commune
+
+
+
+
+            Les ressources d’exploitation
+                                                                                                                           Variation annuelle    Variation
+          En €                                                    2021      2022      2023         2024         2025           moyenne            simple
+
+            Domaine et récoltes                                   5 493     4 303      7 515        5 065        7 299               - 2,7 %       - 7,8 %
+           + Travaux, études et prestations de services           9 043    31 254     30 932       31 973       35 805                52,3 %      253,6 %
+           + Remboursement de frais                                541           92      20           15           18               - 69,7 %      - 97,2 %
+          = Ventes diverses, produits des services et         15 078       35 649     38 467       37 052       43 122                34,9 %      145,7 %
+          du domainelocatifs
+           + Revenus  (a)     et redevances                       8 792     7 813      8 867        5 577        7 899              - 14,1 %      - 36,6 %
+           + Subventions et autres produits                       2 473     1 115      1 607        9 207         187                 55,0 %      272,3 %
+          = Autres produits de gestion courante (b)           11 265        8 928     10 474       14 785        8 085                  9,5 %      31,2 %
+          = Ressources d’exploitation (a + b)                 26 342       44 576     48 941       51 837       51 207                25,3 %       96,8 %
+
+            Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+
+
+                                                                                 34
+            RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            Les ressources institutionnelles
+                                                                                                                      Variation
+                                                                                                                      annuelle    Variation
+En €                                                           2021        2022       2023      2024       2025                    simple
+                                                                                                                      moyenne
+
+Dotation Globale de Fonctionnement                             160 333     166 194    168 019   167 788    169 567        1%          5%
+   Dont dotation forfaitaire                                    97 392      97 928     95 259    92 826     90 930       -1%         -6%
+   Dont dotation d’aménagement                                  62 941      68 266     72 760    74 962     78 637        5%         24 %
+Autres dotations                                                      0           0      293       293        293
+FCTVA                                                            1 213       2 259      1 544     1 818      8 718       14 %        49 %
+Participations                                                        0      3 122      1 120      450        566
+Autres attributions et participations                           39 491      41 575     64 531    48 498     50 690        7%         22 %
+  Dont péréquation et compensation autre que DCRTP              38 903      38 035     46 811    48 498     50 354        7%         24 %
+   Dont autres                                                    588        3 540     17 720          0          0
+= Ressources institutionnelles (dotations et participations)   201 037     213 150    235 507   218 846    229 834        2%          8%
+
+            Source : chambre régionale des comptes d’après les comptes exécutés de la commune
+
+
+
+
+                                                                      35
+                                                                                                COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                                             Annexe n° 4. La cantine et la garderie
+        Le prix unitaire communal pondéré de l’indice des prix à la consommation (IPC) annuel pour
+        la cantine et la garderie
+          En €                                       Prix unitaire communal                   2022            2023              2024            2025
+          Taux de l’IPC                                                                         0,05               0,05            0,02            0,01
+          Adultes (a)                                                            4,80           5,05               5,30            5,40            5,45
+          Garderie (g)                                                           1,00           1,05               1,10            1,13            1,14
+          Repas régulier enfant (Rre)                                            4,00           4,21               4,41            4,50            4,54
+          Repas exceptionnel enfant (Ree)                                        4,50           4,73               4,97            5,07            5,11
+
+        Source : IPC (Insee), prix unitaire communal d’après les délibérations
+
+
+        Les nombres de repas servis, le prix unitaire modulé de l’IPC, les recettes si le taux
+        d’inflation avait été appliqué44
+
+En €                    2022        2022      2022      2023           2023         2023        2024          2024        2024         2025       2025    2025
+
+                        a           Rre      Ree       a               Rre         Ree         a             Rre          Ree      a             Rre      Ree
+
+Nombre de repas              470     6 284     110          416          6 260          119          496      6 154         136         501       6 030     150
+
+Recettes : prix avec        2 373   26 443     521         2 204       27 633           591        2 680     27 708         689        2 731     27 394     767
+inflation * nb repas
+
+
+
+        Garderie : nombre de plages45 facturées, montant des charges, restes à charge communal
+          Coût total de la garderie                                               2022               2023             2024                2025
+          TOTAL nombre de plages                                   T                2 903                  3 415           3 632               3 827
+          Recettes (1 € la plage)                                  A                2 903                  3 415           3 632               3 827
+          Dépenses personnel (4 h/jour en €)                       B                                                                          12 695
+          Recettes – Dépenses (€)                                  A-B                                                                     - 8 868
+          Calcul pour une plage
+          Recette unitaire d'une plage                             A/T                                                                          1,00
+          - Coût unitaire d'une plage                              B/T                                                                          3,32
+             = Reste à charge pour la commune                                                                                                   2,32
+
+
+
+
+        44
+             Adultes (a) – Garderie (g) - Repas régulier enfant (Rre) - Repas exceptionnel enfant (Ree).
+        45
+             La journée comprend une plage de 2 h le matin et une plage de 2 h le soir.
+
+
+
+
+                                                                             36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     Annexe n° 5. Les effectifs
+
+
+Effectifs en ETPT sur la base des bulletins de paye
+ Statut                              2021           2022            2023         2024      2025
+                                            NON_TITULAIRE
+                                          0,26
+ C                                        1,37           1,12           0,23        0,49      0,09
+                                                 STAGIAIRE
+ A                                                                      1,00        1,00
+ C                                        1,86           1,42           0,82        1,22      0,98
+                                                 TITULAIRE
+ A                                                                                  1,00      1,00
+ B                                        1,00           1,00           1,00
+ C                                        4,50           5,66           7,08        7,33      7,49
+ Total général                            8,06           9,20           9,11        9,71      9,48
+Source : chambre régionale des comptes Normandie d’après les bulletins de paye
+
+
+
+
+                                                    37
+                                                   COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+                           Annexe n° 6. Glossaire
+
+
+
+Acronyme   Signification
+
+AOT        Autorisation d’occupation du territoire
+
+ATSEM      Agent territorial spécialisé des écoles maternelles
+
+CAF        Capacité d’autofinancement
+
+CCP        Code de la commande publique
+
+CGCT       Code général des collectivités territoriales
+
+CIA        Complément indemnitaire annuel
+
+DETR       Dotation d’équipement des territoires ruraux
+
+DSIL       Dotation de soutien à l’investissement local
+
+ETPT       Équivalent temps plein travaillé
+
+FCTVA      Fonds de compensation de la taxe sur la valeur ajoutée
+
+GIP        Groupement d’intérêt public
+
+IFSE       Indemnité de fonctions, de sujétions et d’expertise
+
+LDG        Lignes directrices de gestion
+
+RAR        Restes à réaliser
+
+           Régime tenant compte des fonctions, des sujétions, de l'expertise et de
+RIFSEEP
+           l'engagement professionnel
+
+UGAP       Union des groupements d’achats publics
+
+
+
+
+                                       38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             RÉPONSE(*) DE MADAME SYLVIE THIEULENT,
+          MAIRE DE LA COMMUNE DE LA SELLE-LA-FORGE
+
+
+
+
+(*) Cette réponse jointe au rapport engage la seule responsabilité de son auteur,
+conformément aux dispositions de l’article L. 243-5 du code des juridictions financières.
+
+
+
+
+                                           39
+COMMUNE DE LA SELLE-LA-FORGE
+« La société a le droit de demander compte à tout agent public de son administration »
+             Article 15 de la Déclaration des Droits de l’Homme et du Citoyen
+
+
+
+
+                    Chambre régionale des comptes Normandie
+                                 21 rue Bouquet
+                                    CS 11110
+                             76174 ROUEN Cedex
+                               Tél. 02 35 07 92 00
+                          www.ccomptes.fr/fr/crc-normandie
+

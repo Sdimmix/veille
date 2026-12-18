@@ -841,5 +841,94 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-31.pdf",
   "file": "2026-12-16_ccomptes_association-musiques-d-aujourd-hui-au-pays-de-lorient-mapl-morbihan.txt",
   "chars": 115656
+ },
+ "/fr/publications/centre-hospitalier-de-lavaur-tarn-2": {
+  "title": "Centre hospitalier de Lavaur (Tarn)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/OCR2026-52.pdf",
+  "file": "2026-12-18_ccomptes_centre-hospitalier-de-lavaur-tarn.txt",
+  "chars": 197546
+ },
+ "/fr/publications/lindemnisation-des-intermittents-du-spectacle": {
+  "title": "L'indemnisation des intermittents du spectacle",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261218-Indemnisation-des-intermittents-du-spectacle.pdf",
+  "file": "2026-12-18_ccomptes_l-indemnisation-des-intermittents-du-spectacle.txt",
+  "chars": 408197
+ },
+ "/fr/publications/centre-hospitalier-de-la-haute-cote-dor-cote-dor": {
+  "title": "Centre hospitalier de la Haute Côte-d'Or (Côte-d'Or)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-48.pdf",
+  "file": "2026-12-18_ccomptes_centre-hospitalier-de-la-haute-cote-d-or-cote-d-or.txt",
+  "chars": 145259
+ },
+ "/fr/publications/commune-de-massangis-yonne": {
+  "title": "Commune de Massangis (Yonne)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-41.pdf",
+  "file": "2026-12-18_ccomptes_commune-de-massangis-yonne.txt",
+  "chars": 103331
+ },
+ "/fr/publications/communaute-de-communes-touraine-est-vallees-indre-et-loire-0": {
+  "title": "Communauté de communes Touraine-Est Vallées (Indre-et-Loire)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/CC_TOURAINE_EST_VALLEES_ROD2_2026_0.pdf",
+  "file": "2026-12-18_ccomptes_communaute-de-communes-touraine-est-vallees-indre-et-loire.txt",
+  "chars": 96164
+ },
+ "/fr/publications/dijon-metropole-cote-dor-1": {
+  "title": "Dijon Métropole (Côte-d'Or)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-33.pdf",
+  "file": "2026-12-18_ccomptes_dijon-metropole-cote-d-or.txt",
+  "chars": 303204
+ },
+ "/fr/publications/communaute-de-communes-loches-sud-touraine-indre-et-loire-0": {
+  "title": "Communauté de communes Loches Sud Touraine (Indre-et-Loire)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/CC_LOCHES_SUD_TOURAINE_EQ_PROG_LIFE_ROD2_2026.pdf",
+  "file": "2026-12-18_ccomptes_communaute-de-communes-loches-sud-touraine-indre-et-loire.txt",
+  "chars": 85415
+ },
+ "/fr/publications/region-pays-de-la-loire-le-projet-reverseau-coordonne-par-la-region-dans-le-cadre-du": {
+  "title": "Région Pays de la Loire - Le projet REVERS’EAU coordonné par la région dans le cadre du programme européen LIFE",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-231%20Region%20PDL%20Fonds%20LIFE.pdf",
+  "file": "2026-12-18_ccomptes_region-pays-de-la-loire-le-projet-revers-eau-coordonne-par-la-region-dans-le-cad.txt",
+  "chars": 123262
+ },
+ "/fr/publications/region-des-pays-de-la-loire-la-gestion-des-fonds-europeens-par-la-region": {
+  "title": "Région des Pays de la Loire – La gestion des fonds européens par la Région",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-236%20R%C3%A9gion%20Pays%20de%20Loire-Fonds%20Europ%C3%A9ens.pdf",
+  "file": "2026-12-18_ccomptes_region-des-pays-de-la-loire-la-gestion-des-fonds-europeens-par-la-region.txt",
+  "chars": 232404
+ },
+ "/fr/publications/region-pays-de-la-loire-laction-menee-pour-soutenir-le-developpement-des-energies": {
+  "title": "Région Pays de la Loire – L'action menée pour soutenir le développement des énergies photovoltaïque et éolienne terrestre",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-235%20R%C3%A9gion%20PDL%20EQ%20EnR.pdf",
+  "file": "2026-12-18_ccomptes_region-pays-de-la-loire-l-action-menee-pour-soutenir-le-developpement-des-energi.txt",
+  "chars": 258432
+ },
+ "/fr/publications/region-guadeloupe-lapport-des-fonds-europeens-dans-le-secteur-du-tourisme": {
+  "title": "Région Guadeloupe : \"L'apport des fonds européens dans le secteur du tourisme\"",
+  "first_seen": "2026-12-18",
+  "pdf": null
+ },
+ "/fr/publications/syndicat-mixte-les-eaux-de-beaufort-smeb-ille-et-vilaine": {
+  "title": "Syndicat mixte Les Eaux de Beaufort (SMEB) (Ille-et-Vilaine)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-30.pdf",
+  "file": "2026-12-18_ccomptes_syndicat-mixte-les-eaux-de-beaufort-smeb-ille-et-vilaine.txt",
+  "chars": 148129
+ },
+ "/fr/publications/commune-de-la-selle-la-forge-orne": {
+  "title": "Commune de La Selle-la-Forge (Orne)",
+  "first_seen": "2026-12-18",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/NDR2026-31.pdf",
+  "file": "2026-12-18_ccomptes_commune-de-la-selle-la-forge-orne.txt",
+  "chars": 110612
  }
 }

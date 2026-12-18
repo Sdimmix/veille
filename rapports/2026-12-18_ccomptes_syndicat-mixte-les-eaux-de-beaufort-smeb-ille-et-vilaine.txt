@@ -1,0 +1,2502 @@
+TITRE: Syndicat mixte Les Eaux de Beaufort (SMEB) (Ille-et-Vilaine)
+PAGE: https://www.ccomptes.fr/fr/publications/syndicat-mixte-les-eaux-de-beaufort-smeb-ille-et-vilaine
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-30.pdf
+
+      RAPPORT D’OBSERVATIONS DÉFINITIVES
+                          ET SA RÉPONSE
+
+
+
+
+                             SYNDICAT MIXTE
+                       LES EAUX DE BEAUFORT
+                              (Département d’Ille-et-Vilaine)
+                                                              Exercices 2020 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                  a été délibéré par la chambre le 8 septembre 2026.
+
+                              Chambre régionale des comptes Bretagne
+                                    3, rue Robert d’Arbrissel
+                                    35042 RENNES CEDEX
+                                                                                                            SYNDICAT MIXTE
+                                                                                                      LES EAUX DE BEAUFORT
+
+
+
+                                            TABLE DES MATIÈRES
+
+
+SYNTHÈSE...................................................................................................................... 4
+RECOMMANDATIONS ................................................................................................ 6
+INTRODUCTION ........................................................................................................... 7
+     1 LA STRUCTURE SYNDICALE............................................................................. 8
+        1.1 La création du syndicat mixte et son objet ......................................................... 8
+        1.2 Le fonctionnement institutionnel........................................................................ 9
+            1.2.1 Le comité syndical .................................................................................... 9
+            1.2.2 Le bureau et la présidence ....................................................................... 10
+            1.2.3 Les délégations ........................................................................................ 10
+            1.2.4 La prévention des conflits d’intérêts ....................................................... 11
+        1.3 Les ressources humaines .................................................................................. 12
+        1.4 L’information des usagers et des citoyens ....................................................... 12
+     2 LA FIABILITÉ DES COMPTES .......................................................................... 14
+        2.1 Le suivi du patrimoine ...................................................................................... 14
+            2.1.1 Inventaire et état de l’actif ....................................................................... 14
+            2.1.2 L’intégration des travaux achevés ........................................................... 14
+        2.2 Le suivi comptable ........................................................................................... 15
+            2.2.1 La comptabilité d’engagement ................................................................ 15
+            2.2.2 Les restes à réaliser ................................................................................. 15
+            2.2.3 Le rattachement des charges et des produits ........................................... 16
+     3 LES PROCÉDURES BUDGÉTAIRES ................................................................. 18
+        3.1 Les orientations budgétaires ............................................................................. 18
+        3.2 La qualité des prévisions budgétaires ............................................................... 19
+        3.3 L’information budgétaire ................................................................................. 20
+     4 LA GESTION DU SERVICE ................................................................................ 21
+        4.1 L’approvisionnement du SMEB en eau potable............................................... 21
+        4.2 Le réseau de distribution .................................................................................. 22
+            4.2.1 La consistance du réseau ......................................................................... 22
+            4.2.2 Le renouvellement du réseau et les investissements consentis ............... 23
+        4.3 Les indicateurs de performance du service ...................................................... 25
+            4.3.1 La qualité des rapports annuels ............................................................... 25
+            4.3.2 La qualité du service ............................................................................... 26
+            4.3.3 La recherche de fuites et la réduction des pertes ..................................... 28
+            4.3.4 Le rendement du réseau........................................................................... 29
+            4.3.5 La diminution des consommations finales .............................................. 29
+        4.4 La délégation de la gestion du service public de l’alimentation en eau
+            potable .............................................................................................................. 31
+            4.4.1 Les contrats antérieurs à 2024 ................................................................. 31
+
+
+
+                                                                     2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             4.4.2 La délégation de service public 2024-2030............................................. 32
+                4.4.2.1 Le cadre général et les objectifs ............................................................................. 32
+                4.4.2.2 Le suivi par le syndicat ........................................................................................... 34
+     5 LA SITUATION FINANCIÈRE ........................................................................... 35
+        5.1 Les produits de gestion ..................................................................................... 35
+        5.2 Les charges de gestion ...................................................................................... 36
+        5.3 Les résultats de l’exploitation et l’épargne brute dégagée ............................... 37
+        5.4 Le financement des investissements................................................................. 38
+        5.5 L’endettement ................................................................................................... 38
+        5.6 La situation bilancielle et la trésorerie ............................................................. 39
+        5.7 Les choix économiques, financiers et tarifaires ............................................... 40
+ANNEXES ...................................................................................................................... 44
+        Annexe n° 1. Programme d’investissement présenté dans le rapport sur les
+           orientations budgétaires 2025 ........................................................................... 45
+        Annexe n° 2. Données financières ......................................................................... 46
+        Annexe n° 3. Réponse de l’ordonnateur................................................................. 50
+
+
+
+
+                                                                          3
+                                                                               SYNDICAT MIXTE
+                                                                         LES EAUX DE BEAUFORT
+
+
+
+                                        SYNTHÈSE
+
+        Le syndicat mixte Les Eaux de Beaufort (SMEB) a été créé par arrêté préfectoral
+du 4 juin 2020, par transformation du syndicat intercommunal des Eaux de Beaufort. Il est
+constitué de trois intercommunalités, représentant une partie de leurs communes membres :
+17 sur 19 pour la communauté de communes (CC) du Pays de Dol et de la Baie du Mont Saint-
+Michel, 17 sur 18 pour la communauté d’agglomération du Pays de Saint-Malo, une pour la
+CC Bretagne Romantique.
+        Le SMEB est compétent pour l’alimentation publique en eau potable de près de
+64 000 habitants. Il achète l’intégralité de l’eau qu’il distribue, d’un volume d’environ 3,2 Mm3
+par an, au syndicat Eau du Pays de Saint-Malo, disposant ainsi d’une maîtrise limitée sur la
+disponibilité de la ressource et son prix.
+        Le syndicat a choisi de recourir à la délégation de service public (DSP) pour la gestion
+quotidienne de la distribution de l’eau potable, la maintenance du réseau, la facturation et le
+recouvrement et les relations avec les usagers.
+
+               Un fonctionnement satisfaisant, à compléter sur la présentation des
+               données et le respect des obligations de publication
+
+         Bénéficiant d’une gouvernance satisfaisante, avec une implication réelle et équilibrée
+des élus du territoire, et d’une structure administrative et technique récemment renforcée, le
+SMEB doit veiller à respecter ses obligations de publication des procès-verbaux et décisions
+institutionnelles, et des informations budgétaires, financières et d’activité.
+         La tenue d’une comptabilité d’engagement exhaustive doit notamment permettre un
+meilleur suivi des dépenses engagées sur chaque opération d’investissement et des crédits
+disponibles restant à engager, contribuant ainsi à fiabiliser les restes à réaliser et à améliorer les
+taux d’exécution budgétaire. L’application de la procédure de rattachement des charges et des
+produits à l’exercice, qui doit être plus complète, en sera elle-même facilitée. La mise en place
+de la télérelève est l’occasion d’une amélioration sur ces points en ce qui concerne les factures
+d’eau.
+        Les rapports d’orientation budgétaire doivent être mis à jour et complétés pour répondre
+complètement aux prescriptions légales et réglementaires et la programmation pluriannuelle
+des investissements doit être glissante et actualisée annuellement. Les orientations comme les
+prévisions budgétaires témoignent par ailleurs d’une prudence excessive dans les hypothèses et
+projections financières, destinée à préserver des réserves de précaution pour l’avenir.
+        Le syndicat doit en outre obtenir l’amélioration des rapports remis par son délégataire
+par la suppression des scories et incohérences de données et une plus grande permanence des
+méthodes.
+
+
+
+
+                                                  4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Un réseau renouvelé et un service de qualité, que le syndicat cherche
+               à rendre encore davantage performants
+
+        Le réseau de distribution a bénéficié d’un fort renouvellement opéré depuis les années
+2010 et présente un âge moyen faible, de 36 ans, ce qui permet désormais de concentrer les
+efforts sur les économies d’eau, à travers notamment un plan stratégique de résilience
+comprenant des actions de sensibilisation et de préparation aux sécheresses par des exercices
+de réductions de débit temporaires, ciblées et accompagnées.
+        Les différents indicateurs, en valeur absolue comme en comparaison des moyennes des
+autres niveaux territoriaux, montrent une performance très satisfaisante du service : bonne
+connaissance du réseau, qualité de l’eau conforme, continuité du service, pertes réduites grâce
+à des efforts continus de recherche de fuites, rendement proche de 90 %.
+        La DSP 2024-2030 est ambitieuse, tant sur la diminution des fuites et pertes et les
+objectifs de rendement, que sur la sobriété de consommation, mais aussi dans ses hypothèses
+d’évolution des charges. Elle comprend des dispositions avantageuses pour le syndicat dans le
+système d’intéressement et de pénalités mis en place, et l’architecture financière.
+
+               Une situation financière favorable et une trésorerie très importante et
+               improductive, qui doivent conduire à modifier les orientations de la
+               politique tarifaire et à formaliser une stratégie globale
+
+        La situation financière du syndicat est bonne. Les recettes d’exploitation, progressent
+et l’évolution des charges de gestion est maîtrisée. Il en résulte une épargne brute très
+significative, proche de 1,5 M€ et des deux tiers des produits en année de croisière.
+        La structure de financement des investissements s’appuie sur ce niveau élevé
+d’autofinancement dégagé, mais aussi sur la mobilisation de montants de subventions
+intéressants. Dans ces conditions, son recours récent à l’emprunt apparaît prématuré.
+        Résultant de ses interventions passées pour récupérer auprès du délégataire les fonds
+de travaux non réalisés et des pénalités, la trésorerie du SMEB s’élevait en effet à 3 M€ avant
+le nouvel emprunt et à près de 8 M€ à la fin 2024, soit plus de 8 ans de charges courantes.
+         Dans ce contexte de structure d’exploitation financièrement saine et de niveau
+pléthorique d’une trésorerie non rémunérée, le syndicat doit solliciter davantage cette dernière
+et faire évoluer ses tarifs de manière plus modérée et plus progressive dans le temps. Si le
+syndicat a su utiliser pertinemment ses réserves accumulées pour renouveler fortement son
+réseau et en faire profiter partiellement ses usagers dans les années 2010, le rythme et l’ampleur
+de la remontée actuelle des tarifs ne paraissent pas forcément justifiés. L’exploitation des
+données de la télérelève en 2026 doit plutôt être l’occasion de mieux adapter la politique
+tarifaire en réfléchissant à une part de progressivité, pour accompagner une compression de la
+consommation. Avec un pilotage du niveau de la trésorerie, cette politique doit s’inscrire dans
+une stratégie financière globale.
+
+
+
+
+                                                5
+                                                                                                               SYNDICAT MIXTE
+                                                                                                         LES EAUX DE BEAUFORT
+
+
+
+                                         RECOMMANDATIONS
+
+       Sur le fondement des observations du rapport, la chambre formule les recommandations
+et rappels au respect des lois et règlements suivants :
+
+
+Recommandation n° 1. Mettre à jour dès 2026 le site internet du syndicat, afin notamment d’y
+intégrer les documents requis par le code général des collectivités territoriales : rapports,
+procès-verbaux, délibérations, budgets, comptes et présentations financières. ....................... 13
+Recommandation n° 2. Tenir une comptabilité d’engagement exhaustive, conformément à
+l’instruction budgétaire et comptable M4 (titre 3, chapitre 6, § 2 et 3). .................................. 15
+Recommandation n° 3. Établir un rapport d’orientations budgétaires répondant complètement
+aux exigences fixées par les articles L. 2312-1 et D. 2312-3 du CGCT, en incluant notamment
+un programme d’investissement réellement pluriannuel et glissant et un plan de financement
+détaillé. ..................................................................................................................................... 19
+Recommandation n° 4. Formaliser une stratégie budgétaire et financière intégrant un pilotage
+du niveau de la trésorerie, une politique tarifaire modérée, et une programmation des
+investissements davantage pluriannuelle. ................................................................................ 43
+
+
+       Les recommandations et rappels au respect des lois et règlements formulés ci-dessus ne
+sont fondés que sur une partie des observations émises par la chambre. Les destinataires du
+présent rapport sont donc invités à tenir compte des recommandations, mais aussi de
+l’ensemble des observations détaillées par ailleurs dans le corps du rapport et dans sa synthèse.
+
+
+
+
+                                                                        6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 INTRODUCTION
+
+
+
+         La chambre régionale des comptes Bretagne a procédé, dans le cadre de son programme
+de travail, au contrôle des comptes et à l’examen de la gestion du syndicat mixte Les Eaux de
+Beaufort à compter de l’exercice 2020. Ce contrôle a été ouvert par lettre adressée
+le 22 juillet 2025 au président en fonction depuis l’origine, M. Jean-Francis Richeux.
+         Le syndicat a été créé par arrêté préfectoral du 4 juin 2020 et a succédé au syndicat
+intercommunal des Eaux de Beaufort. Les données recueillies prennent parfois en compte les
+années précédentes, dans un objectif de comparaison et de perception des évolutions, qui sont
+de long terme dans un service public de l’eau ; pour des raisons de lisibilité, les éléments
+financiers, contractuels ou d’activité retracent l’ensemble de l’exercice 2020, les deux syndicats
+s’étant succédé.
+        L’entretien d’ouverture du contrôle prévu par les normes professionnelles s’est tenu le
+27 août 2025. L’entretien de fin de contrôle prévu par l’article L. 243-1 du code des juridictions
+financières a eu lieu le 5 novembre 2025 avec les mêmes interlocuteurs.
+        Lors de sa séance du 27 janvier 2026, la chambre a arrêté ses observations provisoires.
+Celles-ci ont été notifiées au président le 6 juillet 2026. Celui-ci y a apporté une réponse par
+courrier du 31 juillet 2026, enregistré au greffe de la chambre le même jour. Par ailleurs, des
+extraits ont été adressés à des tiers concernés.
+       Lors de sa séance du 8 septembre 2026, la chambre a arrêté ses observations définitives.
+
+
+
+
+                                                7
+                                                                                         SYNDICAT MIXTE
+                                                                                   LES EAUX DE BEAUFORT
+
+
+
+1 LA STRUCTURE SYNDICALE
+
+
+1.1 La création du syndicat mixte et son objet
+
+         Par arrêté du 4 juin 2020, le préfet d’Ille-et-Vilaine a autorisé la modification des statuts
+du syndicat intercommunal des Eaux de Beaufort, ainsi transformé en syndicat mixte Les Eaux
+de Beaufort (SMEB), créé pour une durée illimitée1. Celui-ci est constitué de trois
+établissements publics de coopération intercommunale (EPCI), à fiscalité propre, représentant
+un total de 35 communes :
+         -   la communauté de communes (CC) du Pays de Dol et de la Baie du Mont Saint-
+             Michel, en représentation-substitution de 17 de ses 19 communes membres2 ;
+         -   la communauté d’agglomération (CA) du Pays de Saint-Malo, dite Saint-Malo
+             Agglomération, en représentation-substitution de 17 de ses 18 communes
+             membres3 ;
+         -   la communauté de communes Bretagne Romantique en représentation-substitution
+             de la commune nouvelle de Mesnil-Roc’h4 pour le territoire historique de l’ancienne
+             commune de Tressé.
+
+
+             Carte n° 1 : Périmètre géographique du syndicat mixte Les Eaux de Beaufort
+
+
+
+
+                       Source : SMEB.
+
+
+
+
+1
+  Syndicat mixte fermé.
+2
+  Sougeal et Vieux-Viel, au sud-est du territoire, dépendant du bassin du Couesnon.
+3
+  Saint-Malo gère en régie la distribution d’eau potable sur son territoire. Les communes sont en effet compétentes
+en matière de distribution d’eau en vertu de l’article L. 2224-7-1 du code général des collectivités territoriales
+(CGCT) et peuvent exploiter directement ce service sur la base de l’article L. 2221-1 du CGCT. Le transfert
+obligatoire de la compétence eau aux intercommunalités, prévu par la loi NOTRé de 2015 à l’échéance du
+1er janvier 2020 (ensuite reportée au 1er janvier 2026), a été abrogé par la loi n° 2025-327 du 11 avril 2025 visant
+à assouplir la gestion des compétences eau et assainissement.
+4
+  Commune issue de la fusion des communes de Lanhélin, Saint-Pierre-de-Plesguen et Tressé, le 1er janvier 2019.
+
+
+
+
+                                                         8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Le syndicat, dont le siège est situé à Dol-de-Bretagne, est compétent pour l’alimentation
+publique en eau potable auprès des habitants de son territoire, soit 63 838 habitants
+au 31 décembre 2024, hors saison estivale. Il assure ce service pour le compte des collectivités
+membres qui lui ont transféré cette compétence. Il intervient en qualité de maître d’ouvrage
+pour tous les investissements nécessaires à la bonne exécution et au bon fonctionnement du
+service d’eau potable dont la responsabilité lui incombe. Il peut également exercer au profit de
+tiers, par conventions, des missions d’appui technique, administratif ou financier relatives à la
+maîtrise d’ouvrage ou à l’administration générale des services, dont la représentation auprès
+des tiers.
+        Le syndicat intercommunal, prédécesseur du syndicat mixte, avait délégué la
+production de l’eau potable, le 1er juillet 2014, au syndicat Eau du Pays de Saint-Malo (EPSM),
+et mis les biens correspondants à sa disposition. Le SMEB détient aujourd’hui 6 des 18 sièges
+du comité syndical d’EPSM.
+
+
+
+1.2 Le fonctionnement institutionnel
+
+        Les statuts du SMEB, très peu détaillés sur la vie sociale du syndicat, sont complétés
+par un règlement intérieur, adopté par délibération n° 2020-20 du comité syndical dans sa
+séance du 30 septembre 2020.
+
+
+1.2.1 Le comité syndical
+
+        L’article 9 des statuts prévoit que chaque EPCI membre désigne au sein du comité
+syndical, organe délibérant, autant de délégués titulaires et suppléants que de communes
+représentées, parmi les conseillers communautaires ou municipaux. La chambre constate une
+composition conforme aux règles.
+        De 2020 à 2023, le comité syndical s’est réuni entre quatre et cinq fois par an. Pour
+l’année 2024 il ne s’est réuni que trois fois (20 mars, 5 juin, 4 décembre) mais considère avoir
+organisé quatre réunions. En effet, la séance du 20 mars a été scindée en deux parties, donnant
+lieu à deux procès-verbaux distincts, une illégalité ayant été commise à cette occasion, en
+chaînant le débat d’orientation budgétaire et le vote du budget (cf. 3.1).
+        Or, si l’article L. 5211-11 du CGCT autorise une exception à la règle imposant une
+réunion de l’organe délibérant au moins une fois par trimestre pour les syndicats formés en vue
+d’un seul service d’intérêt intercommunal, elle ne joue pas en l’espèce, car l’article 1er du
+règlement intérieur du SMEB prévoit bien une réunion par trimestre. La chambre constate que
+le SMEB ne l’a pas respecté en 2024.
+        Le comité syndical se réunit dans une commune différente à chaque séance, dans une
+logique de proximité, de sensibilisation et de mobilisation de tous les élus. En revanche, le
+règlement intérieur ne prévoit pas la possibilité de réunions en visio-conférence, ce qui pourrait
+être opportun.
+
+
+
+
+                                                9
+                                                                             SYNDICAT MIXTE
+                                                                       LES EAUX DE BEAUFORT
+
+
+
+        Par ailleurs, le règlement intérieur, en son article 6, prévoit que les délégués suppléants
+participent au vote en remplacement d’un délégué titulaire absent relevant du même EPCI. En
+toute cohérence, cette dernière condition devrait être incluse dans la disposition permettant
+qu’un titulaire donne pouvoir à un autre titulaire en cas d’empêchement des suppléants. Dans
+sa réponse aux observations provisoires, le syndicat a indiqué que le règlement intérieur en
+cours de rédaction tiendra compte de ces éléments.
+       Le quorum a toujours été atteint à l’ouverture et à l’occasion de chaque vote et le
+syndicat s’assure bien du respect de la règle.
+         L’analyse des participations et représentations au comité syndical révèle une vie
+institutionnelle assez dynamique avec un taux moyen de participation, sur l’ensemble de la
+période, de 76,13 %, ce qui est significatif.
+
+
+1.2.2 Le bureau et la présidence
+
+         Les statuts prévoient que le président est élu par le comité selon la législation en
+vigueur. Il prépare et exécute les délibérations du comité, est l’ordonnateur des dépenses et
+prescrit l’exécution des recettes du syndicat, et le représente en justice.
+        Jusqu’en septembre 2024, les vice-présidents étaient au nombre de six. Au moment du
+contrôle, le bureau était composé d’un président, de cinq vice-présidents et de trois autres
+membres pour équilibrer la représentation géographique, selon le souhait du comité syndical
+exprimé dans sa séance du 26 août 2020. Le nombre de vice-présidents a constamment été
+conforme à l’article L. 5211-10 du CGCT.
+        Le bureau se réunit deux fois par mois en moyenne. La commission de contrôle
+financier de la délégation de service public (DSP), prévue à l’article R. 2222-3 du CGCT, est
+de composition identique à celle du bureau.
+        Selon l’article 4 du règlement intérieur, le bureau examine les affaires courantes et
+prépare les décisions du comité syndical, ce qu’il a fait notamment en vue de la nouvelle DSP,
+en préparant l’appel à concurrence, et en analysant et négociant les offres.
+        La chambre constate la composition et le fonctionnement réguliers du bureau,
+ainsi que le respect des règles relatives aux indemnités des élus.
+
+
+1.2.3 Les délégations
+
+       En application de l’article L. 5211-10 du CGCT, le comité syndical a pu,
+ponctuellement, donner délégation au bureau, notamment dans sa séance du 2 mars 2022 pour
+conclure un emprunt destiné au financement des investissements, pour un montant maximal
+de 6 M€.
+        Par délibération n° 2020-17 du 26 août 2020, le comité syndical a donné au président
+une délégation assortie d’une autorisation de signature pour ester en justice, prendre toute
+décision concernant les marchés publics d’un montant inférieur à 40 000 € HT, ainsi que ceux
+passés selon une procédure adaptée, et solliciter tout organisme financeur pour l’attribution de
+subvention.
+
+
+
+
+                                                10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Il est bien rendu compte de la mise en œuvre de la délégation du président à chaque
+comité syndical, comme des délégations ponctuelles reçues par le bureau.
+        Par ailleurs, au titre de l’article L. 5211-9 du CGCT, le président est seul chargé de
+l’administration, mais peut déléguer par arrêté, sous sa surveillance et sa responsabilité,
+l’exercice d’une partie de ses fonctions aux vice-présidents. Il peut également donner délégation
+de signature à la directrice, y compris dans le cadre des attributions confiées par le comité.
+        Par arrêté du 10 septembre 2020, le premier vice-président a reçu une délégation de
+fonctions et, en cas d’absence du président, de signature, en matière comptable et financière.
+Par arrêtés du même jour, les autres vice-présidents ont reçu délégation de fonctions (mais pas
+de signature, contrairement à l’intitulé des arrêtés) dans les autres matières5.
+         L’article 11 des statuts règle les cas de « carence du président, pour quelque cause que
+ce soit », en prévoyant que son remplacement est assuré par le premier vice-président, lui-même
+suppléé, « en cas de carence », par les autres vice-présidents dans l’ordre du tableau. Les termes
+d’absence, vacance ou empêchement seraient ici plus appropriés que celui de carence.
+       Enfin, la directrice a reçu délégation de signature du président pour les formalités
+concernant la gestion administrative, budgétaire, financière et du personnel.
+         La chambre relève l’architecture maîtrisée des délégations, conformes à la
+législation, assez limitées et dont il est correctement rendu compte.
+
+
+1.2.4 La prévention des conflits d’intérêts
+
+        Contrairement à ce qu’impose l’article L. 5211-6 du CGCT, la charte de l’élu local n’a
+pas été présentée aux élus lors des réunions initiales du comité syndical en août 2020 ; elle l’a
+en revanche bien été en mai 2026, après le renouvellement des instances à la suite des élections.
+Cette charte6 énonce notamment les obligations en matière de prévention des conflits d’intérêts,
+définis par la loi n° 2013-907 du 11 octobre 2013 relative à la transparence de la vie publique
+(modifiée par la loi n° 2025-1249 du 22 décembre 2025) comme « toute situation d’interférence
+entre un intérêt public et un intérêt privé qui est de nature à influencer ou paraître influencer
+l’exercice indépendant, impartial et objectif d’une fonction ».
+         De plus, le règlement intérieur du comité syndical ne contient aucune disposition
+relative à la prévention des conflits d’intérêts. Un déontologue des élus a néanmoins été désigné
+et des déports ponctuels lors des votes sont pratiqués. Il n’existe toutefois pas de recensement
+systématique des situations professionnelles et personnelles pouvant engendrer un risque.
+
+
+
+
+5
+  Espaces verts, biodiversité et bas carbone, suivi de Beaufort/Mireloup ; administration générale, ressources
+humaines ; gestion du patrimoine, schéma directeur, suivi de Landal ; délégation de service public ; travaux.
+6
+  Désormais statut de l’élu local, aux article L. 1111-13 et 14 du CGCT.
+
+
+
+
+                                                     11
+                                                                                     SYNDICAT MIXTE
+                                                                               LES EAUX DE BEAUFORT
+
+
+
+        En gestion, des actions positives sont mises en œuvre et il n’a pas été détecté de
+difficulté particulière. Le syndicat gagnerait néanmoins, dans une optique de prévention
+des conflits d’intérêts, au regard de l’importance de la commande publique et pour
+sécuriser ses décisions, à compléter son règlement intérieur. Il pourrait ainsi y formaliser
+les pratiques existantes (recours au déontologue, déports), en détailler les modalités (dès
+les travaux préparatoires jusqu’au vote), et inclure la déclaration à l’exécutif de tout
+intérêt susceptible d’interférer avec les fonctions exercées. Dans sa réponse aux
+observations provisoires, le syndicat a indiqué que le règlement intérieur en cours de
+rédaction tiendra compte de ces éléments.
+
+
+
+1.3 Les ressources humaines
+
+         Le fonctionnement administratif et technique du syndicat est assuré par une directrice,
+ingénieure territoriale principale, et depuis septembre 2022 par une chargée de mission de
+catégorie B, exerçant notamment les tâches de communication, et une agente de catégorie C,
+chargée principalement du secrétariat administratif et technique, même si une polyvalence par
+paire a été instaurée.
+        Ces recrutements récents ont permis de lancer le plan stratégique de résilience de la
+consommation 2024-2030 (avec l’appui, depuis novembre 2024, d’un intérimaire embauché
+hors vacances scolaires) et de développer les missions de communication et de sensibilisation,
+de contrôle du délégataire, d’organisation et de suivi des travaux.
+         Les différents aspects de la gestion du personnel n’appellent pas de remarque.
+
+
+
+1.4 L’information des usagers et des citoyens
+
+        L’information diffusée par le syndicat demanderait en revanche à être notablement
+renforcée. Si les affichages sont bien réalisés au siège et si celui-ci reste disponible pour
+répondre à toute demande, l’accès par internet reste le moyen privilégié d’information étant
+donné la taille du territoire syndical.
+        Or, les informations du site internet du syndicat sont pour la plupart anciennes et
+non actualisées. Elles concernent d’ailleurs très majoritairement l’ancien syndicat
+intercommunal et non le syndicat mixte. Surtout, elles comportent des omissions auxquelles le
+syndicat devra remédier, notamment pour respecter la réglementation, en y incluant :
+        -   les rapports d’activité, d’autant que le syndicat en établit un riche et détaillé,
+            complété depuis 2023 d’un rapport d’activité spécifique à la communication ;
+        -   les rapports sur le prix et la qualité du service (RPQS)7 ;
+
+
+
+
+7
+ Articles D. 2224-1 et D. 2224-5 du CGCT : l’exécutif doit présenter à l’organe délibérant « un rapport annuel
+sur le prix et la qualité du service public d’eau potable destiné notamment à l’information des usagers ».
+
+
+
+
+                                                     12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          -   les procès-verbaux des réunions et les rapports et délibérations du comité syndical8,
+              ainsi que « les actes réglementaires et les décisions ne présentant ni un caractère
+              réglementaire, ni un caractère individuel »9 ;
+          -   les informations budgétaires et financières requises par la législation10 : budgets et
+              comptes, assortis de données synthétiques sur la situation financière et de la liste des
+              délégations de service public (DSP), ainsi qu’une « présentation brève et
+              synthétique retraçant les informations financières essentielles (…) afin de permettre
+              aux citoyens d’en saisir les enjeux ». Le CGCT impose explicitement une mise en
+              ligne sur le site internet de cette présentation, du rapport sur les orientations
+              budgétaires, et des notes explicatives de synthèse annexées au budget primitif et au
+              compte administratif.
+
+
+    Recommandation n° 1. Mettre à jour dès 2026 le site internet du syndicat, afin
+    notamment d’y intégrer les documents requis par le code général des collectivités
+    territoriales : rapports, procès-verbaux, délibérations, budgets, comptes et présentations
+    financières.
+
+       En réponse aux observations provisoires de la chambre, le syndicat indique avoir conclu
+un marché avec une société chargée d’une refonte complète du site internet d’ici la fin de
+l’année 2026, incluant la mise à disposition des documents manquants.
+
+
+
+
+8
+  Articles L. 2121-15 et L. 2121-25 du CGCT.
+9
+  Article L. 2131-1 du CGCT, applicable aux syndicats mixtes en vertu de l’article L. 5721-4 du CGCT.
+10
+   Article L. 5722-1 du CGCT renvoyant aux dispositions de l’article L. 2313-1 du CGCT.
+
+
+
+
+                                                     13
+                                                                                   SYNDICAT MIXTE
+                                                                             LES EAUX DE BEAUFORT
+
+
+
+2 LA FIABILITÉ DES COMPTES
+
+
+2.1 Le suivi du patrimoine
+
+
+2.1.1 Inventaire et état de l’actif
+
+        L’ordonnateur est chargé du recensement des biens et de leur identification et tient un
+inventaire pour en justifier la réalité physique. De son côté, le comptable public est tenu de
+produire un état de l’actif à l’appui des comptes. Ces documents doivent être concordants et
+présenter une image fidèle de la composition et de l’évolution du patrimoine.
+        En l’espèce, il n’y a pas de concordance entre l’inventaire et l’état de l’actif.
+
+
+                     Tableau n° 1 : Différence entre inventaire et état de l’actif
+
+                       En euros             Valeur brute              Valeur nette
+                  État de l’actif         121 461 736,34             83 385 373,44
+                  Inventaire              107 149 713,12             54 788 511,92
+                  Différence               14 312 023,22             28 526 861,52
+             Source : CRC Bretagne à partir des comptes et documents fournis par le syndicat.
+
+
+         La principale différence concerne les immobilisations affectées, concédées, affermées
+ou mises à disposition, que le syndicat ne comptabilise pas dans son inventaire, de même que
+des titres et participations et des immobilisations en cours (installations, matériel et outillage
+techniques).
+        La chambre demande au syndicat de poursuivre, en lien avec le comptable, le
+travail de régularisation de cette situation afin de présenter une image fidèle de son
+patrimoine.
+
+
+2.1.2 L’intégration des travaux achevés
+
+         Lorsque les immobilisations sont achevées, les dépenses correspondantes, portées
+initialement au compte 231 « immobilisations en cours », sont virées au compte 21
+« immobilisations corporelles » par opération d’ordre non budgétaire.
+        En principe, le rapport des immobilisations en cours sur les dépenses d’équipement de
+l’année ne doit être que ponctuellement supérieur à un, ce qui n’a pas été le cas pour le syndicat
+jusqu’en 2023. Ce ratio était un peu supérieur (jusqu’à deux ans), mais est redevenu inférieur
+en 2024.
+
+
+
+
+                                                   14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La chambre constate un rythme désormais correct d’intégration des travaux
+achevés aux comptes d’immobilisations corporelles et invite le syndicat à poursuivre en
+ce sens, pour permettre le cas échéant de déclencher au plus tôt l’amortissement des
+immobilisations.
+
+
+
+2.2 Le suivi comptable
+
+
+2.2.1 La comptabilité d’engagement
+
+         L’ordonnateur doit tenir une comptabilité des engagements de dépenses, en
+fonctionnement comme en investissement, conformément à l’article L. 2342-2 du CGCT. Elle
+permet la réservation des crédits budgétaires, et la prise en compte des dépenses dont la
+réalisation n’a pas encore été constatée par un service fait ou donné lieu à mandatement ; elle
+constitue également un outil permettant de mieux gérer la consommation des crédits votés et
+contrôler l’exécution du budget.
+        En l’espèce, le syndicat ne procède que partiellement à l’engagement des dépenses en
+sections d’investissement et de fonctionnement.
+       En section d’investissement, l’analyse du fichier des mandats et titres fourni par le
+syndicat indique que seules quelques opérations font l’objet d’un engagement. En effet,
+pour 2024, sur les 6,74 M€ mandatés pour paiement, seulement 3,36 M€ avaient été engagés.
+        En section de fonctionnement, si, entre 2020 et 2022, les engagements étaient
+quasiment inexistants, sauf à la marge pour diverses fournitures (entre 1 600 et 2 300 €),
+depuis 2023, leur niveau a progressé, pour atteindre 31 000 € en 2023 et presque 44 000 €
+en 2024, à la suite du renforcement des effectifs de la structure.
+       Cette régularisation doit être poursuivie, et permettra notamment un meilleur
+suivi des dépenses engagées sur chaque opération d’investissement et des crédits
+disponibles restant à engager.
+
+
+ Recommandation n° 2. Tenir       une     comptabilité   d’engagement         exhaustive,
+ conformément à l’instruction budgétaire et comptable M4 (titre 3, chapitre 6, § 2 et 3).
+
+
+2.2.2 Les restes à réaliser
+
+        L’article R. 2311-11 du CGCT précise que les restes à réaliser (RAR) de la section
+d’investissement, arrêtés à la clôture de l’exercice, correspondent aux dépenses engagées non
+mandatées et aux recettes certaines n’ayant pas donné lieu à l’émission d’un titre de recettes.
+       Sur toute la période en contrôle, le syndicat a comptabilisé des RAR. Ils appellent
+quelques observations.
+
+
+
+
+                                              15
+                                                                            SYNDICAT MIXTE
+                                                                      LES EAUX DE BEAUFORT
+
+
+
+      Un montant de 20 000 € sur le compte 1318 « Autre subvention d’investissement » est
+comptabilisé chaque année, sans plus de justification.
+        Sur l’exercice 2024, le détail fourni présente un montant de 580 000 € sur le
+compte 2315 « Installations, matériel et outillage techniques » pour cinq opérations différentes,
+dont la principale (« opération 70 ») concerne la télérelève (près de 449 000 €). Cependant,
+l’analyse des mandatements de l’année pour ces différentes opérations n’a pas permis de
+vérifier l’exactitude de ces RAR, certains étant dépourvus de numéros d’engagement
+comptable. Il est probable que certains RAR soient en fait des reports de crédits, en particulier
+pour le marché à bons de commande.
+       La chambre constate les nombreuses absences de justificatifs, pourtant
+réglementairement requis, d’une part importante des RAR. Elle demande donc au
+syndicat d’établir des états des restes à réaliser complets, fondés et fidèles aux
+recensements de la comptabilité d’engagement.
+        En réponse aux observations provisoires de la chambre, le syndicat indique qu’il va
+élaborer un règlement financier d’ici la fin de l’année 2026 et envisage la mise en place d’une
+gestion en autorisations de programme et crédits de paiement (AP/CP) en 2027.
+         La chambre relève, au sein du programme d’investissements du syndicat, une
+alternance entre grosses opérations ponctuelles, interventions unitairement réduites mais
+répétitives et étendues, et investissements moins techniques budgétairement limités. La
+procédure d’AP/CP, si elle évite les restes à réaliser en calant les paiements sur l'avancement
+réel des travaux, reste complexe en gestion, et n’est pas nécessairement adaptée pour l’ensemble
+de ces dépenses. En dehors de ce cadre, la fiabilisation des restes à réaliser restera nécessaire.
+
+
+2.2.3 Le rattachement des charges et des produits
+
+         En vertu des principes budgétaire et comptable d’annualité et d’indépendance, le
+rattachement des charges et produits de fonctionnement intègre dans le résultat de l’exercice
+toutes les opérations qui s’y rapportent. Lorsqu’au 31 décembre une dépense a donné lieu à la
+constatation du service fait, mais n’a pas fait l’objet d’un mandat de paiement, ou qu’une recette
+correspondant à un droit acquis n’a pas fait l’objet d’un titre de recette, elles doivent être
+rattachées à l’exercice concerné. Le rattachement permet de connaître les charges et produits
+annuels réels d’une structure et de déterminer un résultat complet.
+        Sur la période en contrôle, le syndicat n’a pratiqué aucun rattachement des charges et
+produits. Il indique qu’avec le renforcement des effectifs, à partir de 2023, les procédures de
+rattachement ont fait l’objet d’une « activation ». À l’appui des comptes 2023 et 2024,
+l’ordonnateur a cependant fourni des certificats administratifs précisant « qu’il n’y a aucune
+charge ou produit d’un montant significatif justifiant le rattachement à l’exercice précédent ».
+        Si effectivement, en dépenses, les montants sont généralement faibles, ils ne sont
+néanmoins pas nuls et, sur le compte 6287 « remboursement de frais » par exemple, les charges
+payées portent sur les exercices antérieurs, à 74 % en 2023 et même à 100 % en 2021, 2022
+et 2024.
+
+
+
+
+                                               16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Sur l’ensemble des exercices, sur le compte 70121 « contre-valeur taxe sur les
+consommations d’eau », les redevances au titre du 4ème trimestre de l’année N sont perçues au
+1er trimestre de l’année N+1 (sur la base de relevés de compteurs effectués en début
+d’année N+1, avec des ajustements par rapport aux consommations estimées et des délais de
+transmission importants), sans pour autant être rattachées à l’exercice précédent. En moyenne,
+cela représente un glissement d’un tiers des produits de gestion de chaque exercice.
+        Il en est de même au compte 70128 « autres taxes et impôts » pour la surtaxe perçue
+puis reversée au syndicat mixte de gestion pour l’approvisionnement en eau potable de l’Ille-
+et-Vilaine (SMG Eau 35), avec une absence de rattachement en recette, et parallèlement en
+dépense au compte 6378, lors du reversement au SMG Eau 3511.
+        De surcroît, la collecte et le reversement de ces redevances12 devraient être imputés sur
+un compte de tiers et non sur des comptes de charges et produits du SMEB (classes 6 et 7), pour
+ne pas affecter indûment le niveau du résultat, en plus ou moins selon le sens du décalage de
+sommes qui ne sont pas rattachées. De plus, le décalage constaté entre l’encaissement et le
+reversement, même s’il est constant, complique le contrôle de leur équilibre en l’absence de
+rattachement.
+        La difficulté de gestion des redevances facturées et perçues par le délégataire et
+reversées au syndicat est réelle. Toutefois, avec la mise en place, en 2025, de la télérelève
+automatique des consommations aux 30 et 31 décembre et une transmission plus rapide de
+données fiables au syndicat dès la mi-janvier, ce dernier devrait désormais être en mesure
+d’effectuer un rattachement exhaustif des recettes.
+         Les montants non rattachés sont peu significatifs en dépenses et en recettes et
+présentent un caractère équivalent et récurrent d’une année sur l’autre. La fiabilité du
+résultat n’en est donc pas significativement affectée. Cependant, au regard des évolutions
+tarifaires possibles à l’avenir décidées par des acteurs différents, de la multiplicité des
+facteurs affectant l’évolution des volumes d’eau vendus et donc des recettes, de leur
+impact sur les relations financières avec le délégataire (rémunération, pénalités,
+intéressement…), la chambre invite le syndicat à appliquer la procédure de rattachement
+de manière plus exhaustive en dépenses et, dès que la télérelève sera en place, en recettes.
+La mise en place d’une comptabilité d’engagement complète contribuera également à
+fiabiliser les rattachements.
+        Par ailleurs, la chambre demande au SMEB d’utiliser des comptes de tiers pour
+la collecte et le reversement des redevances, afin de neutraliser leur effet sur le niveau de
+son résultat et de rendre son compte de résultat plus lisible.
+
+
+
+
+11
+   En conséquence du contrôle de la chambre sur le SMG Eau 35, à partir de 2025, la surtaxe perçue irrégulièrement
+par ce dernier est incluse dans la part consommation de la facture des usagers, encaissée par le SMEB, qui reverse
+une contribution au SMG. Celle-ci est destinée au fonds de concours départemental par lequel ce dernier
+subventionne des travaux réalisés sous la maîtrise d’ouvrage de ses membres (intercommunalités ou syndicats).
+12
+   Le problème ne se pose plus, en revanche, pour les surtaxes du SMG Eau 35, à partir de l’exercice 2025.
+
+
+
+
+                                                       17
+                                                                                          SYNDICAT MIXTE
+                                                                                    LES EAUX DE BEAUFORT
+
+
+
+3 LES PROCÉDURES BUDGÉTAIRES
+
+
+3.1 Les orientations budgétaires
+
+       Conformément à l’article L. 2312-1 du CGCT, l’ordonnateur a présenté dans les délais
+un rapport sur les orientations budgétaires du syndicat (ROB) donnant lieu à un débat, sauf en
+2024.
+         En effet, cette année-là, le débat d’orientation budgétaire (DOB) et le vote du budget
+ont eu lieu le même jour, lors de deux séances consécutives du comité syndical. Or, si le DOB
+doit se tenir dans un délai légal maximum de deux mois avant le vote du budget, selon la
+jurisprudence, un temps suffisant entre les deux doit en outre être respecté afin que
+l’ordonnateur puisse en tenir compte lors de l’élaboration du budget. Il a ainsi été jugé13 que la
+tenue du débat le jour même du vote justifie l’annulation de la délibération budgétaire.
+        Par ailleurs, le ROB du SMEB ne présente pas l’ensemble des informations financières
+obligatoires prévues aux articles L. 2312-1 et D. 2312-3 du CGCT, aux fins d’arbitrage des élus
+et d’information des citoyens. Le ROB doit être circonstancié en présentant notamment « les
+engagements pluriannuels envisagés ainsi que la structure et la gestion de la dette ». La
+programmation des investissements doit comporter une prévision des dépenses et des recettes.
+Les hypothèses d’évolutions des dépenses et des recettes, en fonctionnement comme en
+investissement, retenues pour construire le projet de budget doivent être précisées, notamment
+en matière de fiscalité, de tarification, de concours financiers et de subventions.
+        D’une année sur l’autre, de nombreux développements des ROB sont identiques, sans
+que les données chiffrées et les références calendaires ou temporelles soient toujours mises à
+jour.
+        Certaines hypothèses sont délicates à établir, le syndicat ne maîtrisant pas le prix de
+l’eau achetée, ni la proportion des subventions de l’agence de l’eau sur des projets particuliers.
+         Cependant, le syndicat dispose d’éléments, puisqu’il établit une projection budgétaire
+détaillée sur 5 ans, ou pour certains éléments sur la durée de la DSP, qu’il construit une
+programmation des investissements triennale et qu’il projette des niveaux de prix et
+d’endettement. Or, suivant les années, ces éléments ne figurent pas tous dans le ROB. Surtout,
+au-delà de comporter des scories14, la présentation de la programmation des investissements
+n’est pas glissante : ainsi, le DOB 2025 porte sur le programme 2024-2026 (tout en annonçant
+une période 2024-2030), alors qu’il est par ailleurs plutôt complet (cf. tableau en annexe 1).
+
+
+
+
+13
+   TA de Versailles du 16 mars 2001 (M. Lafon c/ commune de Lisses). De même, la réponse ministérielle à la
+question écrite n° 12715 publiée au Journal Officiel du Sénat du 25 mars 2010 (page 736) précise qu’« il ressort
+donc, tant des dispositions légales que jurisprudentielles, que le DOB doit être organisé à l’intérieur du délai
+légal, sans que sa tenue n’intervienne pour autant à une échéance trop proche du BP, et en tout état de cause pas
+le jour même du vote du BP ».
+14
+   Ainsi, le total des recettes semble en réalité limité à celles extérieures (même si les montants ne correspondent
+pas exactement) ; le calendrier détaillé des recettes extérieures attendues n’apparaît pas clairement ; un sous-total
+(réduction des consommations) ne comprend que l’autofinancement.
+
+
+
+
+                                                        18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La chambre constate que le ROB ne répond que partiellement aux prescriptions
+des articles L. 2312-1 et D. 2312-3 du CGCT, car les informations qu’il contient ne sont
+pas toutes à jour ou sont clairement insuffisantes, notamment en termes de prospective
+financière pluriannuelle, d’actualisation du programme d’investissement et de répartition
+de son financement entre autofinancement, endettement et subventionnement.
+
+
+ Recommandation n° 3. Établir un rapport d’orientations budgétaires répondant
+ complètement aux exigences fixées par les articles L. 2312-1 et D. 2312-3 du CGCT, en
+ incluant notamment un programme d’investissement réellement pluriannuel et glissant et
+ un plan de financement détaillé.
+
+       En réponse aux observations provisoires de la chambre, le syndicat indique que le ROB
+2027 tiendra compte des remarques de la chambre et des dispositions en vigueur du CGCT.
+
+
+
+3.2 La qualité des prévisions budgétaires
+
+         Le syndicat est tenu d’adopter un budget annuel en équilibre, ce qui implique qu’il
+procède à une estimation sincère des dépenses et des recettes (en investissement comme en
+fonctionnement) et assure un pilotage de leur exécution en cours d’année. Les taux d’exécution
+budgétaire permettent de jauger la sincérité des prévisions. Évalués sur la base des mandats et
+titres réellement émis au cours de l’exercice, ils n’apparaissent pas toujours satisfaisants en ce
+qui concerne le SMEB.
+
+
+                 Tableau n° 2 : Taux d’exécution du budget (restes à réaliser compris)
+
+                                                     2020     2021      2022       2023     2024
+Dépenses réelles de fonctionnement                   78,5 %    80,9 %    85,3 %    86,9 %    75,0 %
+Recettes réelles de fonctionnement                  108,3 %   105,8 %    95,3 %    97,0 %   122,5 %
+Dépenses réelles d’investissement                    66,6 %    66,5 %    57,1 %    50,1 %    57,1 %
+Recettes réelles d’investissement                    52,8 %   100,0 %   101,4 %   364,7 %    82,6 %
+Source : CRC Bretagne, à partir des comptes administratifs.
+
+
+        En dépenses réelles de fonctionnement, les réalisations sont assez éloignées de ce qui
+est attendu (entre 95 et 100 %), puisqu’au mieux elles approchent de 87 % en 2023. Cette
+surestimation peut être la conséquence de difficultés ponctuelles à bien prévoir. Celles-ci ont
+pu être liées à une structure administrative encore insuffisante jusqu’en 2022 : ainsi, les
+comptes 64 et 66 (personnel et charges financières, éminemment prévisibles sur la base des
+données de paye et des tableaux d’amortissement des emprunts) présentent des taux d’exécution
+nettement améliorés en 2023 et 2024. Elles peuvent également tenir à des décisions remises en
+cause ou ne trouvant pas une concrétisation selon le calendrier envisagé. Cette situation
+témoigne en revanche d’une prudence excessive sur les comptes 60, 61 et 62 (achats, services
+extérieurs), dont les prévisions doivent être mieux ajustées.
+
+
+
+
+                                                     19
+                                                                                   SYNDICAT MIXTE
+                                                                             LES EAUX DE BEAUFORT
+
+
+
+        Les recettes de fonctionnement ont eu tendance à être sous-estimées sur la période en
+contrôle, au-delà de ce qui est attendu (entre 100 et 105 %), sauf en 2022 et 2023 où elles sont
+au contraire surestimées, ce qui peut être plus problématique. Cette situation est essentiellement
+due à une surestimation, systématique depuis 2021, des recettes liées aux ventes d’eau. La
+volonté stratégique de modérer la consommation et les difficultés à prévoir les évolutions
+démographiques ou les installations ou départs de gros consommateurs expliquent ces
+décalages.
+       Les taux de réalisation en dépenses d’investissement apparaissent moyens et en
+diminution, notamment en 2023. Des contraintes multiples pèsent certes sur les travaux relevant
+du syndicat et sur leur pilotage, mais les taux pourraient être améliorés, dès lors que le
+programme de la DSP 2024-2030 est désormais bien défini.
+        En recettes d’investissement, ces taux sont globalement élevés depuis 2021, sauf en
+2023 en raison d’une subvention d’un niveau imprévu de l’agence de l’eau pour les différents
+projets de réduction de la consommation, en particulier la mise en place de la télérelève.
+        La chambre relève des prévisions budgétaires que le syndicat doit améliorer. Elles
+restent en partie marquées par une prudence excessive et pourraient être améliorées en
+dépenses de fonctionnement et d’investissement, maintenant que la structure
+administrative et les perspectives de travaux sont stabilisées.
+
+
+
+3.3 L’information budgétaire
+
+        Les budgets primitifs et les comptes administratifs doivent comporter des annexes
+obligatoires, conformément à l’article L. 2313-1-1 du CGCT et à l’instruction budgétaire et
+comptable M4. L’absence d’une annexe constitue un manque d’information de l’organe
+délibérant, qui peut être de nature à justifier l’annulation d’un budget15.
+       En l’espèce, celles sur la dette et ses caractéristiques sont correctement renseignées,
+mais d’autres manquent sur l’ensemble des exercices, en particulier :
+           -   l’état de ventilation des dépenses et des recettes ;
+           -   le détail des opérations pour le compte de tiers ;
+           -   l’état du personnel (sauf en 2023) ;
+           -   la liste des organismes dans lesquels un engagement financier a été pris (DSP).
+        La chambre invite le syndicat à renseigner l’ensemble des annexes obligatoires
+dans ses documents budgétaires, afin de permettre une complète information des élus et
+des citoyens sur la situation du syndicat.
+
+
+
+
+15
+     TA de Versailles, 13 décembre 1994, SAN de Saint-Quentin-en-Yvelines.
+
+
+
+
+                                                       20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 LA GESTION DU SERVICE
+
+
+4.1 L’approvisionnement du SMEB en eau potable
+
+       La totalité des achats d’eau se font auprès d’Eau du pays de Saint-Malo (EPSM), l’un
+des neuf syndicats de production d’Ille-et-Vilaine. Celui-ci dispose de trois usines de
+production (Bois-Joli à Pleurtuit, et sur le territoire du SMEB, Landal à La Boussac, et Beaufort-
+Mireloup à Plerguer). EPSM procède également à des achats auprès du syndicat mixte
+Arguenon-Penthièvre, dans les Côtes-d’Armor, pour moins de 10 % de sa production. Celle-ci
+dépasse 8 Mm3, dont un peu plus de 1 Mm3 en provenance de l’Arguenon, près de 3,5 Mm3 en
+provenance de la rive gauche de la Rance et environ 3 Mm3 en provenance de la rive droite.
+         L’EPSM dispose de seulement 500 000 m3 de réserves. Ses performances sont déjà
+satisfaisantes et il a peu à attendre d’économies sur la production et la livraison de l’eau16. Pour
+accroître la ressource, peu de solutions aisées existent, et elles sont coûteuses : réutilisation des
+eaux usées traitées, prélèvements dans la Rance (déjà sollicitée pour le bassin rennais),
+importations supplémentaires depuis le pays de Dinan, rehaussement des barrages,
+désalinisation.
+         Comme ailleurs en Bretagne, mais tout particulièrement sur son territoire, EPSM (et
+par voie de conséquence le SMEB) dépend des eaux de surface (jusqu’à 10 mètres) pour
+l’approvisionnement et est donc fortement exposé aux périodes de sécheresse, y compris en
+hiver si les pluies d’automne sont faibles et rechargent insuffisamment les cours d’eau asséchés
+en été. Le déficit d’eau sur l’ensemble du pays de Saint-Malo à l’échéance 2050 est estimé à
+4 Mm3 par an.
+        EPSM fournit de l’eau au SMEB, mais aussi aux communes de Saint-Malo, Dinard,
+Saint-Lunaire et au syndicat de la Rive Gauche de la Rance. Le SMEB et la commune de Saint-
+Malo, pour des quantités à peu près équivalentes, représentent les 3/4 des volumes d’eau mis à
+disposition par EPSM.
+        Le SMEB a conclu des conventions avec EPSM (qui est présidé par le même élu) pour
+la fourniture d’eau, applicables au 1er janvier 2024 pour une durée de deux ans. L’une est
+spécifique au SMEB pour la vente directe d’eau. L’autre, commune à la Régie malouine de
+l’eau et au SMEB, règle la question de l’eau fournie par EPSM à l’un des signataires, mais
+transitant par le circuit de l’autre.
+        Ces conventions prévoient, en leur article 11, les tarifs 2024 (montants revenant à
+EPSM et à son délégataire) mais, pour la part EPSM les années suivantes, se contentent
+d’indiquer qu’elle est fixée annuellement par une délibération de son comité syndical. Le SMEB
+dépend ainsi des décisions d’EPSM et de l’augmentation des coûts de traitement et de
+production de ce dernier. La part délégataire est actualisée en fonction des modalités de révision
+fixées dans le contrat de délégation, ce qui est au moins anticipable pour le SMEB.
+
+
+
+
+16
+     Son rendement se situe entre 98 et 99 % et son indice linéaire de pertes était de 3,38 m3/jour/km en 2023.
+
+
+
+
+                                                          21
+                                                                                         SYNDICAT MIXTE
+                                                                                   LES EAUX DE BEAUFORT
+
+
+
+      Par ailleurs, dans ces conventions, aucun élément ne permet de valoriser les efforts du
+SMEB en matière d’économies d’eau (réduction des pertes, sobriété accrue dans la
+consommation, rendement), qui allègent la demande pesant sur EPSM.
+         La chambre observe la dépendance du syndicat à EPSM pour son
+approvisionnement en eau, ainsi que la faible maîtrise de la disponibilité et des coûts de
+celle-ci. Elle invite le SMEB à réfléchir avec EPSM à la conclusion d’une convention
+pluriannuelle, par exemple quinquennale, afin d’assurer une visibilité minimale sur la
+production et les tarifs et, ainsi, un meilleur pilotage.
+        En réponse aux observations provisoires de la chambre, le syndicat indique que les
+autres distributeurs et lui-même « travailleront une prochaine convention avec EPSM ».
+
+
+
+4.2 Le réseau de distribution
+
+
+4.2.1 La consistance du réseau
+
+       Selon le rapport du délégataire, le syndicat comptait 1 269 km de canalisations et
+251 km de branchements (35 813 branchements) au 31 décembre 202417. Le syndicat possède
+également 20 réservoirs, d’une capacité totale de 10 200 m3.
+        L’indice de connaissance et de gestion patrimoniale18 était de 118/120 en 2019 et 2020,
+puis de 120 depuis 202119. Un suivi exhaustif des réparations et interventions est en outre
+effectué, par le délégataire et son concédant.
+
+
+     Tableau n° 3 : Indice de connaissance et de gestion patrimoniale, dans différents territoires,
+                                       sur 120 points en 2024
+
+                                                             Agence de          Agence de
+     SMEB            Ille-et-Vilaine       Bretagne         l’eau Loire-       l’eau Seine-          France
+                                                              Bretagne         Normandie
+       120                111                 110               109                107                103*
+Source / Note : Eau France, SISPEA / * 2023.
+
+
+
+
+17
+   Le réseau comprend également des vannes (robinets, opercules et électro-vannes), les débitmètres et compteurs,
+des capteurs et des régulateurs de pression, des sondes de qualité de l’eau.
+18
+   Source : SISPEA. Les données du système d’information des services publics de l’eau et de l’assainissement
+(SISPEA) permettent des comparaisons en matière de service public de distribution de l’eau potable. Elles sont
+mises à disposition sur le site EauFrance, portail du système d’information sur l’eau qui est géré par le ministère
+de la transition écologique et l’Office français de la biodiversité.
+19
+   Cet indicateur évalue, sur une échelle de 0 à 120, à la fois le niveau de connaissance du réseau et des
+branchements et l’existence d’une politique de renouvellement pluri-annuelle du service d’eau potable.
+
+
+
+
+                                                       22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Les canalisations sont à :
+        -    66,1 % en PVC20 (dont la première génération est sous surveillance),
+        -    17,5 % en PEHD21, un autre polymère thermoplastique, moins durable a priori
+             mais mieux adapté dans le marais de Dol, car résistant mieux au sel qui s’infiltre en
+             sous-sol,
+        -    11,0 % en fonte,
+        -    1,2 % en fonte ductile,
+        -    4,1 % en matériau inconnu, le SMEB indiquant toutefois que l’amiante-ciment a
+             totalement disparu.
+         Leur ancienneté d’installation est inférieure à 10 ans pour 17 % d’entre elles, comprise
+entre 10 et 20 ans pour 15,2 %, entre 20 et 40 ans pour 16,7 %, entre 40 et 60 ans pour 34,9 %,
+entre 60 et 80 ans pour 7,8 % et inconnue pour 8,1 %22. À la fin 2024, l’âge moyen du réseau
+était de 36 ans.
+        Son caractère récent permet de limiter les interventions et de les concentrer sur la
+maintenance préventive, le ciblage des remplacements de portions de réseau (avec une
+sectorisation complémentaire du réseau pour mieux isoler les fuites) et la recherche de fuites.
+       La chambre observe une bonne connaissance de son réseau par le SMEB, ainsi
+qu’un âge et des matériaux présentant des caractéristiques favorables.
+
+
+4.2.2 Le renouvellement du réseau et les investissements consentis
+
+        Depuis le milieu des années 2010, le syndicat a consenti un gros effort de
+renouvellement du réseau, notamment des canalisations, ce qui lui permet de disposer d’un
+circuit comparativement jeune et en bon état : sa moyenne d’âge (36 ans) est nettement
+inférieure aux moyennes départementale et nationale (entre 60 et 80 ans). Jusqu’en 2021, son
+taux de renouvellement23 a ainsi été supérieur aux moyennes des territoires départemental,
+régional, des agences de l’eau et national.
+
+
+                       Tableau n° 4 : Renouvellement des canalisations du SMEB
+
+                                      2019       2020         2021        2022         2023         2024
+ Longueur (en m)                      7 804     13 248       10 281       3 825        1 943        4 780
+ Taux moyen de
+                                      1,70 %    1,75 %       1,28 %       0,96 %      0,58 %       0,54 %
+ renouvellement sur 5 ans
+Source : RPQS (2024 non définitif).
+
+
+
+
+20
+   Polychlorure de vinyle.
+21
+   Polyéthylène de haute densité.
+22
+   Extrait des données du système d’information géographique (SIG) communiquées par le SMEB.
+23
+   Cet indicateur donne le pourcentage de renouvellement moyen annuel (calculé sur les 5 dernières années) du
+réseau d’eau potable par rapport à la longueur totale du réseau, hors branchements.
+
+
+
+
+                                                     23
+                                                                                      SYNDICAT MIXTE
+                                                                                LES EAUX DE BEAUFORT
+
+
+
+        Tableau n° 5 : Taux de renouvellement moyen des réseaux dans différents territoires, en %
+
+                                                                  Agence de      Agence de
+                                 Ille-et-
+                SMEB                             Bretagne        l’eau Loire-   l’eau Seine-   France
+                                 Vilaine
+                                                                   Bretagne     Normandie
+ 2024             0,54             1,07             0,73             0,62           0,56       0,66*
+ 2020             1,75             1,08             0,31             0,47           0,31         nd
+Source/Note : Eau France, SISPEA. nd : non disponible./* 2023.
+
+
+        En rythme de croisière, le syndicat considère que le besoin annuel de maintenance
+(réhabilitation ou remplacement) s’élève à 2,2 M€ HT (un réservoir réhabilité et 16 km de
+réseau remplacés, pour une durée de vie moyenne de 80 ans). Ce montant inclut le
+remplacement de colliers de branchements (450 par an), dont le vieillissement peut être
+prématuré et qui sont à l’origine d’une part prépondérante des fuites.
+         Avec la mise en place de la nouvelle DSP, le rythme de ces travaux va cependant se
+ralentir, pour consacrer davantage de moyens et de temps au plan stratégique de résilience. En
+outre, la nécessité de regrouper les travaux par secteurs géographiques cohérent et par types de
+matériaux, afin d’obtenir de meilleurs prix, peut conduire à différer certaines interventions.
+         Face aux incertitudes croissantes pesant sur la ressource en eau, le SMEB considère
+également que des investissements sont nécessaires pour augmenter les capacités de traitements
+(réalisés par le syndicat de production, mais qui augmentent le prix d’achat de l’eau) et anticiper
+les pénuries (ce qui implique tant le syndicat de production que celui de distribution).
+        Le programme d’investissements 2021-2024 était prévu pour un total de 13,1 M€ HT
+(montant 2021), soit 6,7 M€ pour les canalisations, 3 M€ pour le programme « feeder 2020 »
+(conduites de transfert depuis les sites de production), 2,8 M€ pour le nouveau réservoir de
+Saint-Méloir-des-Ondes24, 0,38 M€ pour le renforcement du pompage et 0,27 M€ pour la
+réhabilitation des réservoirs. Il a été réalisé à hauteur de 99 %.
+        Le programme d’investissements 2024-2030 se monte à 13,2 M€ HT pour les
+trois exercices 2024-2026 :
+           -   5,86 M€ pour la réduction des consommations : 2,41 M€ pour l’anticipation de la
+               sécheresse et la prise de conscience, 0,13 M€ pour l’acculturation aux économies
+               d’eau, 3,1 M€ pour la télérelève, 0,21 M€ pour le recyclage de l’eau de pluie vers
+               les toilettes ;
+           -   2,82 M€ pour le feeder alimentant le réservoir de Saint-Méloir-des-Ondes ;
+           -   0,29 M€ pour la déconstruction de l’ancien château d’eau de Saint-Méloir-des-
+               Ondes ;
+           -   0,35 M€ pour la réhabilitation des réservoirs (environ 100 000 € unitaires) ;
+           -   3,9 M€ pour l’entretien du réseau (remplacement de canalisations et de colliers de
+               branchement).
+
+
+
+
+24
+     Réservoir sur tour de 1 500 m3 et bâche de 1 000 m3.
+
+
+
+
+                                                            24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La chambre souligne le fort renouvellement opéré depuis les années 2010, à un
+rythme supérieur à la moyenne, et l’âge moyen relativement faible du réseau. Cela permet
+au syndicat, pour la DSP en cours, de concentrer les efforts sur les économies d’eau, sans
+abandonner le nécessaire renouvellement du réseau.
+
+
+
+4.3 Les indicateurs de performance du service
+
+                               Tableau n° 6 : Données de performance du service
+
+                                              2019        2020         2021        2022        2023        2024
+Abonnés                                        34 072      34 968       35 702      36 277      36 813      37 053
+Volumes importés                            3 211 863   3 246 365    3 215 362   3 231 839   3 076 565   3 242 414
+Volumes exportés                                    0           0            0           0           0           0
+Volumes mis en distribution                 3 211 863   3 246 365    3 215 362   3 231 839   3 076 565   3 242 414
+Volumes facturés                            2 709 826   2 792 882    2 890 054   2 903 763   2 831 699   2 859 807
+Volumes facturés sur 365 jours              2 709 826   2 792 882    2 858 726   2 903 763   2 831 699   2 859 807
+Volumes de service et consommations
+                                              18 240      18 240       19 019      19 064      19 648      24 199
+sans comptage estimé
+Volumes consommés autorisés                 2 728 066   2 811 122    2 877 745   2 922 827   2 851 347   2 884 006
+Pertes hors volumes de service                483 797     435 243      337 617     309 012     225 218     358 408
+Indice linéaire de consommation (ILC)
+                                                  6,0          6,1         6,2         6,3         6,1         6,2
+(m3/jour/km)
+Indice linéaire des volumes non
+                                                 1,11        0,98         0,77        0,71        0,53        0,83
+comptés (ILVNC) (m3/jour/km)
+Indice linéaire de pertes (ILP), sans les
+                                                 1,06        0,96         0,74        0,68        0,50        0,77
+volumes de service (m3/jour/km)
+Rendement de comparaison* (volumes
+consommés autorisés + exportés /              84,9 %      86,4 %       89,5 %      90,4 %      92,4 %      88,9 %
+volumes produits + importés)
+Rendement brut (contractuel)
+(volumes facturés / volumes mis à             83,7 %      86,0 %       89,0 %      89,8 %      92,5 %      88,2 %
+disposition)
+
+Source/Note : RPQS. Pour 2024, pour les sept dernières lignes, montants recalculés par la CRC Bretagne, à partir
+des données non définitives au 9 octobre 2025 (données à 92 %). /
+* Rendement dit P104.3, pour répondre aux demandes du SISPEA.
+
+
+4.3.1 La qualité des rapports annuels
+
+         Les rapports sur le prix et la qualité du service (RPQS) du SMEB contiennent la quasi-
+totalité des informations nécessaires, mais, dans certains cas, des incohérences peuvent être
+relevées, même si les écarts ne sont généralement pas significatifs :
+          -    différences d’une page ou d’un tableau à l’autre, pour une même donnée (nombre
+               d’abonnés, volumes), en fonction de la date à laquelle la donnée est arrêtée ;
+          -    références d’année ou données de l’année écoulée non mises à jour (tableau général
+               final du RPQS 2023, par exemple) ;
+
+
+
+
+                                                          25
+                                                                                        SYNDICAT MIXTE
+                                                                                  LES EAUX DE BEAUFORT
+
+
+
+        -    absence de permanence dans certains calculs, essentiellement en raison d’un calcul
+             sur 365 jours pour les volumes annuels, effectué certaines années seulement.
+        En conséquence, des incohérences apparaissent avec le rapport d’activité du délégataire
+(RAD), notamment sur certains indicateurs, indices et volumes et ne proviennent pas seulement
+du réajustement sur 365 jours réels.
+        En complément et de manière plus parlante pour le grand public, le SMEB estime un
+nombre de jours « gagnés sur la sécheresse », en fonction des économies réalisées depuis
+15 ans, et un volume moyen de consommation exprimé en litres par personne et par jour, avec
+la détermination de l’effort à fournir pour le diminuer, afin de s’écarter de la référence nationale
+de 120 m3 par an et par compteur, qui n’incite pas aux économies.
+        À partir de 2024, le volume comptabilisé est calculé par la méthode des « DAE » (débits
+à établir), validée et contrôlée par les commissaires aux comptes. Elle prend en compte le
+volume d’eau non encore facturé à la fin de l’exercice comptable pour établir la consommation
+annuelle, du 1er janvier au 31 décembre N, sur la base des relevés au 15 novembre N, pour
+chaque usager du service et en consolidation pour l’ensemble du périmètre contractuel. Ces
+volumes sont pris en considération pour établir le compte annuel de résultat d’exploitation.
+        Le délégataire met toutefois en garde sur les données 2024. En effet, la part du volume
+extrapolé par la méthode DAE est très importante, car pour 4 groupes de facturation sur 6,
+relevés après le 15 novembre 2024, la dernière relève n’a pas pu être prise en compte, et le
+volume comptabilisé semble sous-estimé.
+        Ce n’est qu’avec la télérelève automatique, dès la fin 2025 que les données pourront
+être davantage fiabilisées.
+       La chambre demande au SMEB d’obtenir de son délégataire une permanence des
+méthodes et de veiller, avec lui, à apurer les RPQS et RAD des scories et incohérences
+constatées de manière récurrente, dans l’intérêt d’une intégrité des données dans le temps,
+d’un parangonnage fiable et de l’information des élus et des citoyens.
+
+
+4.3.2 La qualité du service
+
+        Les conformités microbiologique25 et physico-chimique26 de l’eau sont comprises entre
+97,5 et 100 % selon les années au cours de la période examinée, mais généralement proches de
+100 %. Le SMEB se situe ainsi au niveau ou au-dessus des moyennes.
+
+
+
+
+25
+   Respect des limites règlementaires de qualité de l’eau distribuée à l’usager concernant les paramètres
+bactériologiques (présence de bactéries pathogènes dans l’eau).
+26
+   Respect des limites règlementaires de qualité de l’eau distribuée à l’usager concernant les paramètres physico-
+chimiques tels que pesticides, nitrates, chrome, bromate.
+
+
+
+
+                                                       26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     Tableau n° 7 : Indices de qualité, en taux de conformité, dans différents territoires en 2024
+
+                                                                    Agence de      Agence de
+                                       Ille-et-
+                           SMEB                     Bretagne       l’eau Loire-   l’eau Seine-     France
+                                       Vilaine
+                                                                     Bretagne     Normandie
+ Qualité      physico-
+ chimique
+                          99,4 %       99,9 %           89,8 %          97,0 %       99,4 %        97,9 %
+ Qualité
+ microbiologique
+                         100,0 %       99,6 %           86,1 %          94,3 %       90,2 %        95,3 %
+
+Source : Eau France, SISPEA.
+
+
+        Le nombre d’interruptions de service non programmées a varié entre 0,63 et 2,30 par
+an pour 1 000 abonnés pendant la période sous revue, ce qui reste comparativement faible.
+
+
+   Tableau n° 8 : Nombre d’interruptions de service non programmées pour 1 000 abonnés, dans
+                                  différents territoires, en 2024
+
+                                                          Agence de          Agence de
+     SMEB           Ille-et-Vilaine    Bretagne          l’eau Loire-       l’eau Seine-         France
+                                                           Bretagne         Normandie
+      1,73               3,74               3,41             3,24               2,76             2,50*
+Source/Note : Eau France, SISPEA./* 2023.
+
+
+       Le nombre de réclamations, même s’il varie, est demeuré inférieur à 0,6 par an pour
+1 000 abonnés sur la période examinée et reste également inférieur aux moyennes.
+
+
+  Tableau n° 9 : Nombre de réclamations, dans différents territoires, pour 1 000 abonnés, en 2024
+
+                                                          Agence de          Agence de
+     SMEB           Ille-et-Vilaine    Bretagne          l’eau Loire-       l’eau Seine-         France
+                                                           Bretagne         Normandie
+      0,32               1,56               3,01             2,69               5,94             2,80*
+Source/Note : Eau France, SISPEA./* 2023.
+
+
+        La chambre constate des niveaux très satisfaisants des différents indicateurs de
+qualité du service.
+
+
+
+
+                                                   27
+                                                                                           SYNDICAT MIXTE
+                                                                                     LES EAUX DE BEAUFORT
+
+
+
+4.3.3 La recherche de fuites et la réduction des pertes
+
+         La recherche se fait par la méthode d’enquête de fuite, avec l’embauche d’un second
+enquêteur par le délégataire en 2021, dont le salaire et les charges sont compensées par les
+économies réalisées. Des chiens repérant le chlore ou, ponctuellement, des exploitations
+satellitaires peuvent être utilisés. Le SMEB suit également un ILVNC (indice linéaire des
+volumes non comptés)27 de nuit, qui renseigne les enquêtes de fuites, et des secteurs particuliers
+présentant des dépassements de débit ou de volume par rapport aux niveaux attendus.
+        Les pertes primaires sont passées de 1 157 000 m3 en 2010 à 520 000 m3 en 2014, puis
+se sont stabilisées jusqu’en 2019, avant de diminuer de nouveau jusqu’à atteindre 245 000 m3
+en 2023. Le syndicat préserve ainsi la ressource et réduit le coût de ses achats d’eau, le prix ne
+cessant d’augmenter en raison des nécessités d’un traitement croissant.
+         Ses ILVNC et ILP (indice linéaire de pertes)28 se sont nettement améliorés pendant la
+période examinée, jusqu’en 2023. Si l’exercice 2024 marque une dégradation, les indices
+restent néanmoins nettement en-dessous de 1, plus proches des performances d’un réseau urbain
+que rural.
+
+
+                       Tableau n° 10 : Ventilation des volumes mis en distribution
+
+ Volumes :                            SMEB 2024*                    SMEB 2023                   France 2023
+ consommés comptabilisés                88,2 %                        92,0 %                      78,7 %
+ de service et non comptés               0,7 %                         0,6 %                       2,5 %
+ perdus                                 11,1 %                         7,3 %                      18,8 %
+Source : RPQS (*2024 non définitif) ; SISPEA.
+
+
+        Tableau n° 11 : Indices linéaires de pertes (ILP) et de volumes non comptés (ILVNC),
+                         dans différents territoires, en m3/km/jour, en 2024
+
+                                                                       Agence de       Agence de
+                                        Ille-et-
+                        SMEB                           Bretagne       l’eau Loire-    l’eau Seine-       France
+                                        Vilaine
+                                                                        Bretagne      Normandie
+ ILP                      0,8             1,0              1,2             1,3             3,6             3,0*
+ ILVNC                    0,8             1,0              1,2             1,4             4,3             3,4*
+Source : Eau France, SISPEA.
+* 2023.
+
+
+        La chambre observe les efforts anciens et les résultats significatifs et
+comparativement favorables obtenus dans la recherche des fuites et la diminution des
+pertes.
+
+
+
+27
+   Évalue en les rapportant à la longueur des canalisations (hors branchements), la somme des pertes par fuites et
+des volumes d’eau consommés sur le réseau de distribution qui ne font pas l’objet d’un comptage.
+28
+   Évalue, en les rapportant à la longueur des canalisations (hors branchements), les pertes par fuites sur le réseau
+de distribution.
+
+
+
+
+                                                         28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.3.4 Le rendement du réseau
+
+        Alors que le réseau du SMEB est semi-rural, voire rural, et comporte des particularités
+géologiques (marais de Dol), il affiche un rendement29 comparable à celui d’un réseau urbain,
+avec des niveaux proches de 90 % depuis 2021, au-delà également de l’objectif de 85 % fixé
+dans le cadre de la précédente DSP.
+        Si le syndicat suit le rendement de comparaison des services d’eau, permettant un
+parangonnage avec le niveau national, il a aussi intégré dans le contrat de délégation le suivi du
+rendement brut du système de distribution, obligeant le délégataire à intervenir sur tous les
+motifs de pertes en eau.
+         La baisse du rendement en 2024, est liée, selon le syndicat, à plusieurs facteurs. Le
+temps pluvieux a rempli les fossés et zones naturelles et perturbé la méthode acoustique de
+recherche de fuites (utilisée notamment sur les colliers de branchement). Puis, lors de la
+stabilisation des terrains, les conduites ont été fragilisées, surtout au niveau des colliers de
+branchement. Par ailleurs, de nombreux incendies d’ampleur ont accru la consommation d’eau
+sur les poteaux d’incendie, et ultérieurement, au moment de la purge du réseau (la prise d’eau
+sur les poteaux provoquant des décrochages de biofilm et une coloration de l’eau). Les prises
+illégales sur les poteaux d’incendies ont également crû. Enfin, le déploiement de la télérelève a
+entraîné une intervention sur tous les compteurs, ce qui a forcément occasionné des fuites.
+
+
+              Tableau n° 12 : Rendement du réseau, dans différents territoires, en %, en 2024
+
+                                                             Agence de          Agence de
+     SMEB             Ille-et-Vilaine     Bretagne          l’eau Loire-       l’eau Seine-         France
+                                                              Bretagne         Normandie
+       88,9                91,0              89,2               86,5               87,6              81,2*
+Source/Note : Eau France, SISPEA./* 2023 .
+
+
+        La chambre note les bons résultats obtenus en termes de rendement par le SMEB,
+ainsi que leur sensibilité aux événements divers pouvant ponctuellement affecter le réseau,
+comme en 2024.
+
+
+4.3.5 La diminution des consommations finales
+
+        La consommation des particuliers représente 75 à 80 % du volume total selon les
+années. Le territoire compte peu d’industries grandes consommatrices. Après son ouverture, le
+centre aquatique Aquamalo est devenu, de loin, le plus gros consommateur, dépassant Agrial
+Légumes, un restaurant administratif, des Ehpad, campings et supermarchés ou Codif
+International (cosmétiques).
+
+
+
+
+29
+  Rapport entre le volume d’eau consommé par les usagers (particuliers, industriels) et le service public (pour la
+gestion du dispositif d’eau potable) et le volume d’eau potable introduit dans le réseau de distribution.
+
+
+
+
+                                                       29
+                                                                               SYNDICAT MIXTE
+                                                                         LES EAUX DE BEAUFORT
+
+
+
+        Aussi, le syndicat agit selon un principe de proximité, particulièrement dans son plan
+stratégique de résilience lancé à l’occasion de la nouvelle DSP.
+       Celui-ci s’appuie notamment sur la sectorisation temporaire par la mise en place de
+by-pass équipés de réducteurs de pression permettant de diminuer la consommation sans
+compromettre l’accès à l’eau, même en mode dégradé.
+        Lors d’exercices de mise en situation dits « ORSEC sécheresse », sur une période de 3
+ou 4 jours, les habitants sont accompagnés pour expérimenter des conditions
+d’approvisionnement limitées et une réduction volontaire des débits. Cet accompagnement
+inclut des conseils pratiques pour adapter la consommation domestique, en fonction des
+logements et des usages, et du porte-à-porte pour recueillir les retours d’expériences. Les
+opérations peuvent aussi permettre de détecter des fuites.
+        L’objectif final est de préparer l’adaptation de la population aux restrictions d’eau, afin,
+en cas de besoin, de pouvoir allonger la période de maintien en eau par la réduction généralisée
+des débits.
+        La mise en place de la télérelève permettra aux usagers de connaître quotidiennement
+leur consommation et d’agir sur celle-ci.
+        Dans sa séance du 20 mars 2024, le syndicat a également institué des aides financières
+à l’achat de récupérateurs d’eau de pluie, aériens ou enterrés.
+        En outre, des actions de sensibilisation sont mises en place de plus en plus
+régulièrement auprès du public général, des scolaires, des acteurs du tourisme, des
+industriels…, incluant une exposition itinérante, des interventions, des ateliers, des visites
+d’équipements, une campagne sur les radios locales en 2022, des distributions de tracts et
+produits éducatifs.
+         Le plan de résilience a permis d’obtenir près de 6 M€ de subventions de l’agence de
+l’eau Loire Bretagne à partir de 2024 : 3,10 M€ pour la télérelève, 1,42 M€ pour l’anticipation
+de la sécheresse, 0,08 M€ pour les actions d’acculturation aux économies d’eau et 0,37 M€ pour
+la participation à l’acquisition de récupérateurs d’eau de pluie.
+        Le syndicat a été récompensé par un trophée, remis par la Fédération nationale des
+collectivités concédantes de réseaux en 2021, pour sa politique de réduction des prélèvements
+(chasse aux fuites, accompagnement du grand public aux économies d’eau, avertissement des
+populations en période de stress hydrique), et en 2024 (prix spécial du jury) pour son dispositif
+expérimental d’anticipation de crise sécheresse.
+        Pendant la période sous revue, après avoir progressé jusqu’à 81 m3 facturés par an et
+par abonné, la consommation a baissé à 77 m3 en 2023 (78 en 2024 sur la base de données
+provisoires). Au niveau national, en 2023, le niveau était nettement supérieur, à 117 m3 par
+foyer domestique30.
+       La chambre souligne les actions innovantes et volontaristes menées par le syndicat
+pour diminuer les consommations et les premiers résultats positifs obtenus.
+
+
+
+
+30
+  Source : SISPEA. 143 m3 par abonné domestique et non domestique, soit 117 m3 par foyer domestique de
+2,2 personnes en moyenne.
+
+
+
+
+                                                 30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.4 La délégation de la gestion du service public de l’alimentation en eau
+    potable
+
+         Le syndicat a choisi de recourir à la délégation de service public (DSP) pour la gestion
+de la distribution de l’eau potable, afin de bénéficier de l’expertise technique d’une entreprise,
+en mesure, de plus, de mutualiser certaines tâches et fonctions. Le délégataire assure la
+continuité du service, réalise les investissements liés à l’exploitation du réseau (compteurs,
+branchements…), agit pour préserver la ressource et assure les relations avec les usagers, dont
+la facturation et le recouvrement. Le délégant reste en charge des investissements structurants
+(installation ou renouvellement des canalisations, réservoirs…).
+        Le délégataire historique sur le territoire du SMEB est l’entreprise Veolia.
+
+
+4.4.1 Les contrats antérieurs à 2024
+
+        Le syndicat effectue traditionnellement des audits de mi-contrat, confiés à un cabinet
+extérieur et fondant une révision de l’équilibre financier contractuel. Le contrat de 2008 avait
+permis la récupération de 10 M€ auprès du délégataire, dont la moitié prévue au contrat (partie
+non consommée du fonds des travaux de renouvellement) et l’autre moitié non (marges
+considérées comme non justifiées par le syndicat). Jusqu’à la fin du contrat en 2014, le
+délégataire avait pu étaler cette charge. La fin du contrat avait de surcroît permis au syndicat de
+percevoir 2,28 M€ (fonds non consommés et pénalités).
+         Un contrat de 9 ans et demi a été ensuite conclu le 1er juillet 2014. Un avenant signé en
+juillet 2021 a pris en compte le nouveau statut du syndicat, actualisé l’inventaire des ouvrages
+et mis à jour le règlement de service. En conséquence d’une baisse des charges à consentir sur
+les ouvrages et d’une décision commune de réduire de 22 à 15 % les charges indirectes (études,
+système d’information géographique -SIG-, gestion de la clientèle, ingénierie, etc.), cet avenant
+a en outre réduit la marge du délégataire.
+        L’article 41.3 du contrat prévoyait un partage des gains de productivité, calculés de
+manière triennale, en reversant au syndicat 35 % de la différence entre valeur contractuelle de
+référence et montant réalisé de masse salariale, de consommation énergétique, de sous-traitance
+et de dépenses d’accueil téléphonique, incitant donc le délégataire à en comprimer au maximum
+les progressions.
+        Le total des « frais de siège » (« contribution des services centraux et recherche ») et
+des charges de personnel mis à disposition depuis les niveaux régional, territorial et local de
+Veolia, sans être affectés au service des Eaux de Beaufort, a représenté 8,5 à 9 % des charges
+sur la durée du contrat.
+         À la fin de la DSP 2014-2023, le syndicat a appliqué des pénalités pour compteurs non
+relevés, soit un peu plus de 7 000 €, et a récupéré le solde créditeur du fonds de renouvellement,
+soit près de 518 000 €.
+
+
+
+
+                                                31
+                                                                                       SYNDICAT MIXTE
+                                                                                 LES EAUX DE BEAUFORT
+
+
+
+        Par ailleurs, le syndicat met à disposition du délégataire les locaux du centre
+d’exploitation, situés dans le même bâtiment que son siège, mais autonomes, ce qui permet un
+échange d’informations optimisé avec le syndicat. Une convention d’occupation domaniale est
+signée à cette fin depuis 2021, avec l’acquittement d’une redevance annuelle de 60 000 € pour
+936 m² de locaux (bureaux, accueil des usagers, salle de réunion, laboratoire, archives, atelier,
+stockage, vestiaires) et 1 780 m² de terrain (pour manœuvre et stockage de produits, matériaux,
+déchets et véhicules).
+        Rétroactivement, la période d’occupation comprise entre la mi-2019 (mise à disposition
+du centre) et la mi-2021 a fait l’objet d’un protocole de régularisation de 115 000 €, avec un
+paiement étalé de 2021 à 2023 (23 000 € puis deux fois 46 000 €).
+           Avec la nouvelle DSP, la redevance est passée à 70 000 € HT indexés, en 2024.
+        La chambre souligne l’origine des réserves financières accumulées au fil du
+temps : grâce à des audits en cours de contrat, aux stipulations assurant des retours
+financiers au concédant en l’absence de consommation des fonds prévus pour les travaux,
+à l’application effective des clauses en matière de pénalités, le syndicat a veillé à ses
+intérêts, assuré un pilotage, un suivi et un contrôle des DSP et mis en place des actions de
+rééquilibrage permettant de maîtriser les conditions de rémunération et le niveau de la
+marge du délégataire. Pendant les années sous revue, les conditions financières
+antérieures à 2024 ont ainsi été globalement maîtrisées par le concédant.
+
+
+4.4.2 La délégation de service public 2024-2030
+
+        Après un appel public à concurrence en mai-juin 2022, puis des négociations entre
+décembre 2022 et juillet 2023, l’exploitation du service a finalement été déléguée par un contrat
+de délégation de service public à Veolia, à effet du 1er janvier 2024, pour 7 ans jusqu’en 2030.
+
+
+           4.4.2.1 Le cadre général et les objectifs
+
+        Outre le bon fonctionnement des installations et les relations avec les abonnés (relevés,
+facturation, notamment), le délégataire doit développer des actions avec le syndicat pour réduire
+la consommation. Il a pour obligations techniques de :
+           -   fournir une eau potable ;
+           -   entretenir les équipements et installations31 qui lui sont confiés par des opérations
+               spécifiques (nettoyage, étanchéité…) ;
+           -   remplacer à l’identique, si besoin, les matériels électromécaniques et petits
+               équipements.
+           Sur le plan administratif il assure :
+           -   la gestion des usagers (accueil, relève des compteurs, facturation, recouvrement…) ;
+           -   le recouvrement des redevances reversées à divers organismes bénéficiaires (État,
+               syndicat, agence de l’eau…).
+
+
+31
+     Réservoirs, surpresseurs, canalisations, branchements, compteurs, équipements électromécaniques…
+
+
+
+
+                                                       32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Le contrat signé est fondé sur une évolution annuelle de 2 % du nombre d’abonnés
+(de 37 122 en 2024 à 41 805 en 2030). Il est prévu une diminution de la consommation de
+3 060 458 m3 en 2024 à 2 921 124 m3 en 2030, et une réduction des pertes annuelles de
+315 000 m3 à 225 000 m3, c’est-à-dire des objectifs ambitieux, au regard des résultats atteints
+sur la période antérieure.
+        Or, pour les pertes, l’année 2024 devrait être moins favorable qu’envisagé au moment
+de la signature du contrat de délégation, avec environ 383 000 m3 (volume reconstitué par la
+chambre à partir des données du RPQS non définitif).
+        L’objectif de consommation annuelle par abonné, fixé à l’article 4.4.1 de la convention,
+passe de 80,8 m3 en 2024 à 68,5 m3 en 2030 (71 m3 en moyenne triennale glissante en 2030).
+À cet égard, même si l’année 2024 pourrait être, en réalité, un peu plus favorable qu’anticipé
+au moment de la signature de la DSP, l’objectif 2030 reste néanmoins ambitieux au regard du
+palier qui semble avoir été atteint.
+        Un fonds « sobriété de consommation » est mis en place par le délégataire, doté de
+576 000 € pour réaliser diverses actions : diagnostics de consommation, communication,
+sensibilisation, pédagogie, étude sur les ressources alternatives… Son solde créditeur revient
+au syndicat à l’échéance de la délégation.
+        À compter de 2027, tous les ans, si l’objectif n’est pas atteint, le délégataire doit verser
+au syndicat la différence entre les recettes théoriques et celles réellement perçues, ainsi qu’une
+pénalité de 30 000 € actualisée. S’il est dépassé, le syndicat verse cette même différence, mais
+avec un coefficient moindre sur la part importée, ainsi qu’un intéressement de 20 000 €
+actualisé.
+         La mise en place de la télérelève, financée par le syndicat et quasiment achevée à
+la mi-2025, doit également contribuer à réduire la consommation. Le système permet de suivre
+la consommation sur une base quotidienne, mais aussi de déterminer d’éventuelles fuites (avec
+un calcul de consommation en pleine nuit ou une alerte en cas d’absence de temps d’arrêt du
+compteur sur toute une journée), de détecter des retours d’eau et de définir des « profils
+hydrauliques » des compteurs en termes de consommation, de débit, de température. Les
+différentes alertes pourront être traitées et positionnées dans le SIG, contribuant ainsi à
+identifier les fuites et pertes. Les informations consolidées de consommations, par commune
+ou typologie d’usages et d’abonnés, pourront servir à évaluer l’impact des campagnes
+d’incitation à la sobriété.
+         Des objectifs ambitieux de rendement (augmentation progressive de 91,5 % en 2024 à
+93,5 % en 2030) et d’ILVNC (diminution régulière de 0,67 m3/km/jour en 2024 à 0,47 en 2030)
+sont fixés à l’article 16.6 de la concession. Ces objectifs sont indépendants des renouvellements
+effectifs de canalisations et de branchements par le syndicat. En cas de non-respect, une pénalité
+est appliquée, sauf circonstances exceptionnelles.
+        Au contrat est annexé un plan pluriannuel de gros entretien et de renouvellement des
+équipements autres que les canalisations (réservoirs, vannes de sectorisation et de réseau,
+analyseurs, surpresseurs, hydrostabilisateurs, comptage, chloration) et hors gros œuvre, ajusté
+sur la durée de la DSP, de 2024 à 2030, pour un total de 800 000 €. Si le solde du compte de
+renouvellement est créditeur à la fin de la délégation, il est versé au syndicat.
+
+
+
+
+                                                33
+                                                                           SYNDICAT MIXTE
+                                                                     LES EAUX DE BEAUFORT
+
+
+
+        Le compte d’exploitation prévisionnel prévoit sur la période un total de 45 042 473 €
+de produits et de 44 522 809 € de charges, soit un résultat de 519 664 € (1,15 % des produits).
+Parmi les charges, la « contribution des services centraux et recherche » (frais de structure et
+frais généraux) représente 3 992 539 € en cumulé, soit 9 % du total des charges. Ce montant est
+équivalent à ce qui a été constaté sur la période précédente.
+        Les charges ressortent stables voire en légère érosion, qu’il s’agisse des achats d’eau,
+du personnel, de l’énergie, des engins et véhicules, des impositions. Le contrat est donc très
+ambitieux, même en prenant en compte un réseau existant en bon état et performant, en tablant
+sur un engagement important du syndicat en matière de consommation, de qualité et
+d’investissements, et un objectif de sobriété de consommation qui serait atteint.
+        La chambre souligne le caractère ambitieux de la DSP 2024-2030, tant sur la
+sobriété de consommation que sur la diminution des fuites et pertes, ou les hypothèses
+financières d’évolution des charges. Elle relève également le caractère innovant et
+avantageux pour le syndicat du système d’intéressement mis en place et, finalement,
+l’architecture financière favorable définie par le syndicat.
+
+
+       4.4.2.2 Le suivi par le syndicat
+
+       Le délégataire doit remettre tous les ans au syndicat un rapport d’activité contenant un
+compte rendu financier et technique, ainsi qu’une proposition d’amélioration du service. Un
+comité de pilotage est prévu au moins deux fois par an, sur la base notamment d’un tableau de
+bord des engagements contractuels. Un suivi en continu et des contrôles à la diligence du
+syndicat ou d’un cabinet qu’il missionne sont également menés.
+        À l’occasion du contrôle et de l’examen des données non définitives disponibles pour
+l’année 2024, il a pu être constaté que le syndicat suit de manière précise et constante
+l’application du contrat. Il examine les différentes données et détecte les erreurs ou
+insuffisances et complète au travers de questionnaires la production des données du RPQS, du
+SISPEA et du contrat lui-même. La présentation dans les rapports est à améliorer (multiples
+coquilles et scories) mais, en interne, le SMEB dispose bien de tous les indicateurs et éléments
+d’explication pour juger de la mise en œuvre du contrat et des actions correctrices à mener.
+     La chambre constate le caractère satisfaisant des outils et du suivi existants du
+SMEB sur son délégataire, afin d’assurer la bonne mise en œuvre de la délégation.
+
+
+
+
+                                              34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+5 LA SITUATION FINANCIÈRE
+
+         Les données détaillées figurent en annexe.
+
+
+
+5.1 Les produits de gestion
+
+                      Tableau n° 13 : Évolution des produits de gestion courante
+
+en €                                                   2020      2021      2022      2023      2024
+Ventes de produits, services et marchandises         1 955 604 1 903 492 2 028 445 2 285 174 2 449 619
++ Redevances versées par les fermiers et
+                                                         45 603   172 274    48 341   91 929   571 276
+concessionnaires
++ Subventions d’exploitation                                 0         0         0        0    336 029
++ Autres produits de gestion courante (hors
+                                                           847     85 245   114 123   77 839    78 154
+redevances)
++ Produits financiers et gains de change                     0         0         0         0         0
+= Produits de gestion courante                       2 002 054 2 161 010 2 190 910 2 454 942 3 435 078
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+        Les produits de gestion du syndicat sont en constante augmentation sur la période en
+contrôle, de près de 72 % entre 2020 et 2024, soit une évolution annuelle moyenne de +14,4 %.
+         L’exploitation du service procure l’essentiel des produits. Pour les exercices 2020 à
+2023, ils ont été constitués, pour 88 à 98 %, du produit de la vente de l’eau, principalement sous
+l’effet de la hausse des tarifs (en 2022 puis 2023), les volumes facturés restant globalement
+stables sur cette période, et pour 2 à 8 %, des redevances et pénalités versées par le délégataire.
+La part perçue par le syndicat sur la vente d’eau constitue une fraction, minoritaire, du produit
+total de cette vente : en 2024, 35,50 € contre 40 € pour le forfait par abonnement et 0,2009 €
+le m3 contre 1,2992 € pour le délégataire.
+        L’exercice 2024 est particulier : la vente d’eau, tout en continuant d’augmenter en
+valeur absolue, ne représentant plus que 71 % des produits de gestion, car l’exercice a vu
+l’imputation des redevances et pénalités de fin de la DSP achevée en 2023, hissant leur part
+à 17 %.
+       Par ailleurs, depuis 2021, la redevance d’occupation domaniale du centre d’exploitation
+versée par le délégataire vient abonder les autres produits de gestion courante. Enfin, une
+subvention de l’agence de l’eau en 2024, dans le cadre du plan stratégique de résilience, est
+venue améliorer encore le niveau des produits.
+        La chambre relève l’évolution constante des recettes d’exploitation, notamment
+sous l’effet de l’augmentation du prix de l’eau, mais aussi de recettes domaniales nouvelles
+et de recettes ponctuelles en fin de période.
+
+
+
+
+                                                    35
+                                                                                  SYNDICAT MIXTE
+                                                                            LES EAUX DE BEAUFORT
+
+
+
+5.2 Les charges de gestion
+
+                             Tableau n° 14 : Évolution des charges courantes
+
+en €                                               2020       2021       2022       2023       2024
+Charges à caractère général                      558 979    570 816    659 013    622 798    651 225
++ Charges de personnel                             87 055   118 448    141 314    165 037    174 677
++ Autres charges de gestion                        57 305     52 426     51 956     56 010     54 308
++ Charges d’intérêt et pertes nettes de change     14 825     22 231     52 639     88 282     83 156
+= Charges courantes                              718 163    763 921    904 922    932 127    963 366
+Charges de personnel / charges courantes         12,1 %     15,5 %     15,6 %     17,7 %     18,1 %
+Intérêts / charges courantes                      2,1 %      2,9 %      5,8 %      9,5 %      8,6 %
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+        Les charges courantes ont également augmenté sur la période, de plus d’un tiers entre
+2020 et 2024, soit une évolution annuelle moyenne de 7,6 %.
+        Les charges à caractère général ont augmenté sous l’influence d’une légère progression
+de la surtaxe collectée pour le compte du SMG Eau 35, mais aussi en raison du développement
+d’actions de communication et de sensibilisation comme en 2022, avec une importante
+campagne publicitaire sur les économies d’eau (spots radio, dépliants), accompagnée de la
+diffusion de limitateurs de débit. L’obtention de subventions de l’agence de l’eau permet depuis
+2024 de couvrir environ 70 % du coût de ces actions.
+        En outre, si le syndicat a bénéficié d’une importante réduction sur le poste d’assurances
+(dommage aux biens), il a désormais recours à des sociétés pour l’entretien des espaces verts,
+et loue un véhicule électrique.
+       La progression des charges de personnel, qui ont doublé entre 2020 et 2024, est
+consécutive aux embauches de l’automne 2022, destinées à renforcer la structure du syndicat.
+L’embauche d’un intérimaire pour les opérations ORSEC à partir de la fin 2024 n’aura pas
+d’impact significatif, étant compensée à hauteur de 70 % par une subvention de l’agence de
+l’eau.
+       La hausse des charges d’intérêt est liée à la contraction d’un nouvel emprunt
+de 6 M€ courant 2022.
+        Enfin, les autres charges de gestion, constituées pour l’essentiel des indemnités et frais
+de mission et formation des élus, sont stabilisées, le non-remplacement d’un vice-président
+venant compenser les augmentations indiciaires.
+        La chambre constate une évolution maîtrisée des charges de gestion dépendant
+directement du syndicat. Celles-ci sont en progression logique en raison d’un
+renforcement de la structure et des actions en faveur de la baisse des consommations
+d’eau, ainsi que des charges d’intérêt du nouvel emprunt souscrit en 2022.
+
+
+
+
+                                                     36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+5.3 Les résultats de l’exploitation et l’épargne brute dégagée
+
+        Le résultat d’exploitation est généralement positif, à l’exception de l’exercice 2022
+marqué par une conjonction de plusieurs dépenses spécifiques et des encaissements différés de
+recettes s’y rapportant. Avec les recettes ponctuelles de 2024, le résultat d’exploitation s’est
+nettement amélioré et a abondé d’environ un million d’euros supplémentaire la capacité
+d’autofinancement brute, déjà élevée, représentant chaque année plus des 3/5 des produits
+totaux.
+
+
+               Tableau n° 15 : Formation de la capacité d’autofinancement (CAF) brute
+
+                                                                                                  Évolution
+en €                                        2020           2021     2022      2023      2024      annuelle
+                                                                                                  moyenne
+Chiffre d’affaires                        1 955 604 1 903 492 2 028 445 2 285 174 2 449 619 +5,8 %
++ Redevances versées par les fermiers        45 603   172 274    48 341    91 929   571 276 +88,1 %
+= Ressources d’exploitation               2 001 207 2 075 765 2 076 787 2 377 103 3 020 895 +10,8 %
+- Consommations intermédiaires               97 362    90 183   152 108   128 988   126 686 +6,8 %
+- Impôts taxes et versements assimilés
+                                           461 617       480 633    506 905   493 810   524 540   +3,2 %
+(sauf personnel)
+= Valeur ajoutée                          1 442 228 1 504 949 1 417 774 1 754 305 2 369 670       +13,2 %
+Part dans le produit total                 72,1 %    72,5 %    68,3 %    73,8 %    78,4 %          +2,1 %
+- Charges de personnel                       87 055   118 448   141 314   165 037   174 677       +19,0 %
++ Subvention d’exploitation perçues               0         0         0         0   336 029          ns
++ Autres produits de gestion                    847    85 245   114 123    77 839    78 154       +209,9%
+- Autres charges de gestion                  57 305    52 426    51 956    56 010    54 308        -1,3 %
+= Excédent brut d’exploitation            1 298 716 1 419 320 1 338 627 1 611 097 2 554 868       +18,4 %
+Part dans le produit total                 64,9 %    68,4 %    64,5 %    67,8 %    84,6 %          +6,9 %
++/- Résultat financier                      -14 825   -22 231   -52 639   -88 282   -83 156       -53,9 %
++/- Résultat exceptionnel (réel, hors
+                                             -2 204        41 461     1 814    14 596     8 035      ns
+cessions)
+= CAF brute                               1 281 687 1 438 550 1 287 801 1 537 411 2 479 747 +17,9 %
+Part dans le produit total                 64,0 %    69,3 %    62,0 %    64,7 %    82,1 %   +6,4 %
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+        La chambre note un niveau d’épargne brute substantiel, et plus élevé en 2024 pour
+des raisons exceptionnelles. Malgré un renforcement de la structure et des dépenses
+d’intervention volontaristes, la maîtrise des charges et la reprise d’une augmentation des
+tarifs expliquent cette performance.
+
+
+
+
+                                                      37
+                                                                           SYNDICAT MIXTE
+                                                                     LES EAUX DE BEAUFORT
+
+
+
+5.4 Le financement des investissements
+
+       À l’occasion du DOB 2021 (comité syndical du 27 janvier 2021), le SMEB a fait le
+départ entre les emprunts destinés à financer les investissements structurants et la
+« consommation de la trésorerie » pour le renouvellement et le rajeunissement du réseau.
+        La structure de financement adoptée pendant la période sous revue montre ainsi un
+équilibre, avec un autofinancement substantiel à hauteur de 42,7 %, l’obtention de subventions
+significatives pour 32,4 % et un recours à l’emprunt couvrant 36,2 %. Même s’il a financé des
+investissements structurants de long terme et permis de reconstituer le fonds de roulement à
+hauteur d’environ 2 M€ nets sur la période, celui-ci est allé au-delà du strict nécessaire.
+       La chambre relève une structure de financement des investissements bénéficiant
+du niveau élevé de l’autofinancement dégagé, de subventions intéressantes obtenues de
+l’agence de l’eau et d’une mobilisation de l’emprunt prématurée.
+
+
+
+5.5 L’endettement
+
+       Le syndicat rembourse deux emprunts à taux fixe :
+       -   le premier contracté en juin 2014, d’un montant initial de 3,8 M€, pour une durée
+           de 15 ans, avec un taux fixe de 2,83 %, et un capital restant dû au 30 septembre 2025
+           d’environ 300 000 € ;
+       -   le second contracté en juin 2022, d’un montant de 6 M€, pour une durée de 25 ans,
+           avec un taux fixe de 1,29 %, et un capital restant dû au 30 septembre 2025
+           de 5 220 000 €.
+        Ce nouvel emprunt souscrit pendant la période sous revue ne dégrade pas la situation
+financière du syndicat, dont la capacité de désendettement diminue depuis 2022 et reste
+éloignée des seuils de vigilance de 8 ans et a fortiori d’alerte de 12 ans.
+
+
+
+
+                                              38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                              Tableau n° 16 : Capacité de désendettement
+
+                                                                                                     Évolution
+en €                                  2020         2021         2022         2023         2024       annuelle
+                                                                                                     moyenne
+Annuité en capital de la dette         48 731       83 704      189 141      311 146      313 175    +59,2 %
++ Charge d’intérêts et pertes
+                                       14 825       22 231       52 639       88 282       83 156    +53,9 %
+nettes de change
+= Annuité totale de la dette           63 556      105 935      241 780      399 428      396 330    +58,0 %
+Encours de dette au 31 décembre       653 776      570 072    6 380 931    6 069 785    5 756 611    +72,3 %
+Capacité de désendettement en
+                                       0,5          0,4          5,0          3,9          2,3
+années (dette / CAF brute)
+Encours de dette net de trésorerie
+                                   -2 773 718    -2 402 158   -1 491 962   -3 515 734   -2 064 759   -7,1 %
+au 31 décembre
+Capacité de désendettement,
+trésorerie incluse (dette nette de       -2,16        -1,67        -1,16        -2,29        -0,83
+trésorerie / CAF brute)
+Taux d’intérêt apparent de la
+                                     2,27 %       3,90 %       0,82 %       1,45 %       1,44 %
+dette
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+       La chambre constate la maîtrise de l’endettement, avec une capacité de
+désendettement qui reste éloignée du seuil de vigilance communément admis, malgré la
+souscription d’un nouvel emprunt.
+
+
+
+5.6 La situation bilancielle et la trésorerie
+
+        Le fonds de roulement exprime la différence entre les ressources stables du syndicat
+(fonds propres, dettes financières à long terme) et l’actif constitué des immobilisations résultant
+des opérations de travaux et d’équipements. Les ressources stables doivent couvrir les emplois
+stables et engendrer un surplus permettant de financer le cycle d’exploitation (besoin en fonds
+de roulement).
+        Le fonds de roulement est devenu très élevé, ayant bénéficié de la souscription du
+nouvel emprunt en 2022, mais aussi de subventions importantes. Il représente ainsi environ
+9 ans de charges courantes en 2024. La reprise en 2025, à l’achèvement des travaux, de la
+provision constituée en 2014 pour le réservoir de Saint-Méloir-des-Ondes et le feeder vers
+Cancale, à hauteur de 3 M€, ne présente donc aucune difficulté.
+         Le besoin en fonds de roulement (BFR), qui traduit un décalage entre la perception de
+recettes et le paiement de dépenses, augmente depuis 2023. La trésorerie demeure néanmoins à
+un niveau très élevé, représentant plus de 8 ans de charges courantes en 2024.
+
+
+
+
+                                                     39
+                                                                                    SYNDICAT MIXTE
+                                                                              LES EAUX DE BEAUFORT
+
+
+
+                                Tableau n° 17 : Trésorerie au 31 décembre
+
+                                                                                                 Évolution
+en €                                      2020           2021       2022      2023      2024     annuelle
+                                                                                                 moyenne
+
+Fonds de roulement net global           4 612 834 3 696 662 8 080 749 9 897 840 8 501 086        +16,5 %
+- Besoin en fonds de roulement global   1 185 340        724 432   207 856   312 320   679 716   -13,0 %
+=Trésorerie nette                       3 427 494 2 972 230 7 872 893 9 585 520 7 821 370        +22,9 %
+en nombre de jours de charges
+                                         1 742,0     1 420,1       3 175,5   3 753,5   2 963,4   +14,2 %
+courantes
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+       La chambre souligne le montant très élevé de la trésorerie, non rémunérée, qui
+doit amener le syndicat à réfléchir à la mobiliser davantage pour ses investissements.
+
+
+
+5.7 Les choix économiques, financiers et tarifaires
+
+         Les réserves accumulées en 2009, puis 2014, ont été progressivement consommées, à
+la fois en investissant pour renouveler le réseau à un rythme soutenu et en réduisant dans les
+années 2010 les tarifs supportés par l’usager, en abaissant la part du syndicat. Elles ont
+cependant été en partie reconstituées à la faveur de la fin de la DSP 2014-2023, de l’obtention
+de subventions plus élevées qu’attendu, et de la souscription d’un emprunt en 2022.
+        Par ailleurs, le SMEB a systématiquement adopté une analyse et une projection très
+prudentes en matière budgétaire, en surestimant de manière récurrente les investissements
+prévus et en sous-estimant l’épargne qu’il est en mesure de dégager. Il vise ainsi la préservation
+de réserves de précaution pour l’avenir, qui ne sont toutefois pas justifiées à ce niveau.
+         Ainsi, dans le DOB 2020, il était prévu une diminution de la trésorerie, de 8 M€
+en 2019 à 1 M€ en 2023 et moins de 0,5 M€ en 2024. Dans le DOB 2021, pour des besoins
+annuels de renouvellement abaissés de 2 à 1,8 M€ et des tarifs dégageant 1,25 M€ d’épargne
+nette, la trésorerie devait être consommée à la fin 2023. Dans les DOB 2022 et 2023, la
+trésorerie à fin 2024 devait se monter à 1 M€. Dans les DOB 2024 et 2025, le syndicat estimait
+qu’il ne lui « reste[rait] que » 3 M€ de trésorerie fin 2024 ; avec une épargne nette de 1,25 M€,
+il considérait qu’il manquait 1 M€ par an pour couvrir le programme de maintenance des
+équipements, justifiant un prix au m3 de 3,13 € TTC contre 2,79 € au 1er janvier 2024.
+         Le prix du m3 pour une facture-type de 120 m3, qui s’établissait à 3,17 € TTC au
+1er janvier 2014, a diminué jusqu’à 2,32 € en 2020, grâce à l’utilisation des réserves accumulées,
+puis a repris une tendance haussière : 2,37 € en 2021, 2,48 € en 2022, 2,68 € en 2023, 2,79 € en
+2024 et 2,89 € en 2025.
+        La recette du syndicat pour une facture de 120 m3, tenant compte de la part fixe, est
+ainsi passée de 119,48 € HT en 2014 à 45,30 € en 2020 et en 2021, puis 53,21 € en 2022
+et 59,61 € en 2023 et 2024. Au 1er janvier 2025, la contribution au SMG Eau 35 est intégrée
+dans la part volume du syndicat et les redevances de l’agence de l’eau sont modifiées.
+
+
+
+                                                    40
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                     Tableau n° 18 : Évolution du prix de l’eau potable au 1er janvier
+
+                                                      2020                  2021                  2022               2023              2024              2025
+ En €
+                                                   PU    Montant       PU       Montant        PU     Montant    PU     Montant     PU    Montant     PU    Montant
+                                                                            Distributeur (Veolia)
+ Part fixe                                       49,12    49,12     50,20       50,20      51,08      51,08   54,70     54,70     40,00    40,00    40,32      40,32
+ Consommation (m3)                               0,9114    109,38   0,9482      113,78     0,9735     116,82  1,0846    130,15    1,2992   155,90   1,3458     161,50
+                                                                                  Collectivité
+ Part fixe                                       31,50     31,50    31,50       31,50      31,50      31,50   35,50     35,50     35,50    35,50    35,50      35,50
+ Consommation (m3)                               0,1150    13,80    0,1150      13,80      0,1809     21,71   0,2009    24,11     0,2009   24,11    0,3809     45,71
+                                                            Redevances et taxes (agence de l’eau sauf SMG Eau 35)
+ Part SMG Eau 35 (m3)                            0,17      20,40    0,17        20,40      0,17       20,40   0,17      20,40     0,18     21,60    Inclus ci-dessus
+ Préservation de la ressource (m3)               0,0340    4,08     0,0340      4,08       0,0340     4,08    0,0340    4,08      0,0390   4,68     0,0350      4,20
+ Lutte contre la pollution / consommation (m3)   0,3000    36,00    0,3000      36,00      0,3000     36,00   0,3000    36,00     0,3000   36,00    0,3300      39,60
+ Performance des réseaux (m3)                                                                                                                       0,0202      2,42
+ Total HT                                                  264,28              269,76              281,59                304,94            317,79               329,25
+ TVA à 5,5 %                                               14,54               14,84               15,49                 16,77             17,48                18,11
+ Total TTC                                                 278,82              284,60              297,07                321,71            335,27               347,36
+ Par m3                                                    2,32                2,37                2,48                  2,68              2,79                 2,89
+Source : RPQS. PU : prix unitaire.
+
+
+
+
+                                                                                    41
+                                                                                              SYNDICAT MIXTE
+                                                                                        LES EAUX DE BEAUFORT
+
+
+
+         Le forfait (part fixe) apparaît élevé au sein du SMEB, mais permet de faire davantage
+contribuer les résidences secondaires, nombreuses sur le territoire. En revanche, un tel choix
+tarifaire est moins incitatif à la décrue de la consommation. Ainsi en 2023, pour 120 m3, la part
+fixe, pourtant diminuée par rapport à 202232, s’élevait à 79,65 € TTC et la part variable
+à 189,91 € TTC. Au niveau national, elles étaient respectivement de 48 € et 230 € TTC.
+         Comparativement, le SMEB se situe dans des niveaux supérieurs aux moyennes, sauf
+à celle du département.
+
+
+                Tableau n° 19 : Prix de l’eau potable en € TTC/m3, dans différents territoires
+
+                                                                          Agence de      Agence de
+                                        Ille-et-
+                        SMEB                           Bretagne          l’eau Loire-   l’eau Seine-    France
+                                        Vilaine
+                                                                           Bretagne     Normandie
+     2024                 2,89           2,93            2,76                2,63           2,43         2,46
+     2020                 2,37           2,40            2,44                2,23           2,19         2,12
+     Source : Eau France, SISPEA.
+
+
+            Tableau n° 20 : Prix de l’eau potable en € TTC/m3, dans différents territoires, en 2023
+
+                                                                               Agence de
+                                           Services de         Agence de
+              Syndicats                                                          l’eau        France,    France,
+ SMEB                            DSP    50 000 à 100 000      l’eau Loire-
+               mixtes                                                            Seine-       moyenne    médiane
+                                            habitants           Bretagne
+                                                                               Normandie
+     2,79        2,48            2,38           2,39              2,42            2,36          2,32       2,21
+Source : Eau France, SISPEA.
+
+
+        La chambre observe que les équilibres financiers, en exploitation et en
+investissement, sont sains, avec une adéquation globale entre la nature des ressources et
+les emplois.
+        Elle souligne cependant que le SMEB dispose d’une trésorerie très significative,
+résultant de ses actions bénéfiques pour récupérer des montants non dépensés et des
+pénalités auprès du délégataire, de sa capacité certaine à obtenir des subventionnements
+significatifs, mais aussi d’hypothèses financières d’une prudence excessive, en termes
+d’épargne dégagée et de niveaux d’investissements.
+        La souscription d’un emprunt en 2022 était prématurée, en raison d’une trésorerie
+déjà importante et non productive d’intérêts et d’investissements décalés dans le temps.
+S’il est logique de disposer de financements de long terme en regard de dépenses
+d’investissement, le niveau de cet emprunt et surtout le moment de sa souscription ont
+abouti à accroître encore une trésorerie improductive.
+
+
+
+
+32
+  Avec la renégociation dans le cadre de la DSP qui a permis d’obtenir une minoration de la rémunération du
+délégataire.
+
+
+
+
+                                                         42
+                                                             RAPPORT D’OBSERVATIONS PROVISOIRES
+                                                              Document confidentiel en cours de contradiction
+
+
+
+        De plus, si le syndicat a su utiliser pertinemment ses réserves importantes
+accumulées dans le passé pour renouveler fortement son réseau et en faire profiter
+partiellement ses usagers au moyen d’une diminution tarifaire dans les années 2010, le
+rythme et l’ampleur de la politique tarifaire actuelle, consistant en une remontée modérée
+mais réelle du prix de l’eau, ne sont pas justifiés.
+        À terme, l’augmentation probable des coûts de traitement et du prix d’achat de
+l’eau, en conséquence de la rareté croissante de la ressource, constitue une contrainte forte
+et le principal enjeu pour le syndicat, et doit bien entendu être anticipée, pouvant
+nécessiter une progression des tarifs.
+        Mais pour l’heure, le niveau très élevé de la trésorerie et la bonne tenue de
+l’épargne et de la capacité d’autofinancer une large partie des investissements permettent
+de maîtriser les tarifs à des niveaux modérés, pendant la DSP actuelle. L’exploitation des
+données de la télérelève à partir de 2026 doit plutôt être l’occasion de mieux adapter la
+politique tarifaire en réfléchissant à l’introduction d’une part progressive33, pour
+accompagner une compression de la consommation.
+       Le pilotage du niveau de la trésorerie apparaît donc indispensable pour la
+ramener à un niveau plus raisonnable et donc contenir l’endettement et différer ou limiter
+les augmentations tarifaires.
+
+
+ Recommandation n° 4. Formaliser une stratégie budgétaire et financière intégrant un
+ pilotage du niveau de la trésorerie, une politique tarifaire modérée, et une programmation
+ des investissements davantage pluriannuelle.
+
+
+
+
+33
+     Envisagée sur le principe lors du comité syndical du 27 septembre 2023 consacré à la nouvelle DSP.
+
+
+
+
+                                                        43
+                                                                                                 SYNDICAT MIXTE
+                                                                                           LES EAUX DE BEAUFORT
+
+
+
+                                                   ANNEXES
+
+Annexe n° 1. Programme d’investissement présenté dans le rapport sur les
+            orientations budgétaires 2025..................................................................... 45
+Annexe n° 2. Données financières .................................................................................. 46
+Annexe n° 3. Réponse de l’ordonnateur.......................................................................... 50
+
+
+
+
+                                                             44
+                                                                                                                              RAPPORT D’OBSERVATIONS PROVISOIRES
+                                                                                                                               Document confidentiel en cours de contradiction
+
+                  Annexe n° 1. Programme d’investissement présenté dans le rapport sur les orientations budgétaires 2025
+
+                                  Tableau n° 21 : Programme d’investissement prévisionnel (2024-2026) présenté au comité syndical
+
+                                                                                 Montant                        Mode de        Payé au                                         Total
+En €                                                                                                                                       2024         2025       2026
+                                                                                initial HT                    financement     31/12/2023                                     2024-2026
+                           Anticipation sécheresse et prise de conscience       2 424 620     1 697 220     Subvention AELB      10 000     102 140    2 312 480              2 414 620
+                                                                                                727 400     Autofinancement
+                           Acculturation de la population aux économies d’eau      88 406          59 150   Subvention AELB                  18 306      70 100     45 000     133 406
+                           (fonctionnement)                                                        29 256   Autofinancement
+ REDUCTION CONSOS          Télérelève                                           3 100 000     2 170 000     Subvention AELB                2 615 781    484 219               3 100 000
+                                                                                                930 000     Autofinancement
+                           Recyclage eau pluie vers WC                            367 654         257 358   Subvention AELB                   9 408     100 000    100 000     209 408
+                           (fonctionnement)                                                       110 296   Autofinancement
+                           TOTAL REDUCTION CONSOS                               5 980 680     1 796 952     Autofinancement                                                   5 857 434
+                           Feeder 2020 - alimentation château d’eau St-Méloir   3 000 000                   Autofinancement     181 344      79 315    2 739 341              2 818 656
+         FEEDER
+                           TOTAL INVESTISSEMENT FEEDER                          3 000 000                                                                                     2 818 656
+                           Déconstruction château d’eau et bâche au sol St-
+                                                                                  300 000                   Autofinancement      13 518           0            0   286 482     286 482
+  DECONSTRUCTIONS          Méloir
+                           TOTAL DECONSTRUCTIONS                                  300 000                                                                                      286 482
+                           Réhabilitation Mont-Dol 1/20                           110 000                   Autofinancement                       0      10 000    100 000     110 000
+                           Études réhabilitation réservoirs                        20 000                   Autofinancement                       0      20 000                  20 000
+   REHABILITATIONS
+                           Réhabilitation réservoir 2/20                          110 000                   Autofinancement                       0      10 000    100 000     110 000
+     RESERVOIRS
+                           Réhabilitation réservoir 3/20                          110 000                   Autofinancement                       0      20 000     90 000     110 000
+                           TOTAL ENTRETIEN RESERVOIRS                             350 000                                                                                      350 000
+                           Remplacement de canalisations ACBC 2019 +
+                                                                                3 895 383                   Autofinancement                 695 383    1 600 000 1 600 000    3 895 383
+         RESEAU            ACBC 2021 + CSP 2024
+                           TOTAL ENTRETIEN RESEAU                               3 895 383                                                                                     3 895 383
+                                                                                                        TOTAL CHARGES                      3 520 333   7 366 140 2 321 482 13 207 955
+                                                                                                        TOTAL RECETTES                     1 909 130   2 027 689    70 000    4 006 820
+
+       Source : DOB du SMEB (montants arrondis à l’entier le plus proche). AELB : agence de l’eau Loire-Bretagne. ACBC : accord-cadre à bons de commande. CSP :
+       concession de service public.
+
+
+
+                                                                                             45
+                                                                                      SYNDICAT MIXTE
+                                                                                LES EAUX DE BEAUFORT
+
+
+
+                                 Annexe n° 2. Données financières
+
+
+
+                      Tableau n° 22 : Évolution des consommations intermédiaires
+
+                                                                                                     Évolution
+en €                                              2020      2021       2022      2023       2024     annuelle
+                                                                                                     moyenne
+Consommations intermédiaires, dont :              97 362    90 183 152 108      128 988    126 686    +6,8 %
+achats (y compris variation de stocks)             3 853    12 332   5 381        5 104      5 537    +9,5 %
+redevances de crédit-bail                              0         0   7 254        4 528      4 239       ns
+locations et charges de copropriétés               2 847     2 567   3 401        2 968      2 392     -4,3 %
+entretien et réparations                           4 729     7 787  22 775       11 982     25 534   +52,4 %
+assurances et frais bancaires                     20 024    20 261  13 621        7 244     12 661    -10,8 %
+autres services extérieurs et divers               6 305    13 627  13 090        6 969     20 695   +34,6 %
+remboursements de frais (organismes de
+                                                  10 433     1 475      2 744    22 149      6 506    -11,1 %
+rattachement, etc.)
+sous-traitance générale                            5 026     2 668      1 488       844        675 -39,5 %
+honoraires, études et recherche                   15 996    20 168     20 376    24 001     11 182 -8,6 %
+publicité, publications, relations publiques      18 182     2 023     42 310    28 580     26 621 +10,0 %
+transports collectifs et de biens                    357         0          0         0          0 -100,0 %
+déplacements, missions et réceptions               3 666     2 524     12 548     6 586      3 139 -3,8 %
+frais postaux et télécommunications                5 944     4 750      7 118     8 033      7 504 +6,0 %
+autres                                            12 724     3 641      4 851    24 399     18 879 +10,4 %
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+                           Tableau n° 23 : Évolution des charges de personnel
+
+                                                                                                     Évolution
+en €                                            2020       2021      2022       2023       2024      annuelle
+                                                                                                     moyenne
+Rémunérations du personnel                      58 147     51 356    66 564 119 093 124 572          +21,0 %
++ Charges sociales                              21 105     17 844    20 173  39 156  39 812          +17,2 %
++ Impôts et taxes sur rémunérations              1 145        780     1 031   2 199   2 267          +18,6 %
++ Autres charges de personnel                    2 850      1 403     4 953   4 590   7 152          +25,9 %
+= Charges de personnel interne                  83 247     71 382    92 720 165 037 173 803          +20,2 %
++ Charges de personnel externe (y compris
+                                                 3 808     47 066    48 594            0     874     -30,8 %
+personnel accueilli)
+= Charges de personnel totales                  87 055 118 448       141 314 165 037 174 677         +19,0 %
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+
+
+                                                    46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                          Tableau n° 24 : Résultat de la section d’exploitation
+
+                                                                                                          Évolution
+en €                                       2020          2021         2022        2023         2024       annuelle
+                                                                                                          moyenne
+Valeur ajoutée                           1 442 228 1 504 949 1 417 774 1 754 305 2 369 670                +13,2 %
+- Excédent brut d’exploitation           1 298 716 1 419 320 1 338 627 1 611 097 2 554 868                +18,4 %
+= Résultat section d’exploitation          113 039   104 866   -50 007   200 794 1 159 688                +79,0 %
+Part dans le produit total                   5,6 %     5,1 %    -2,4 %     8,4 %    38,4 %                +61,8 %
++ Dotations nettes aux amortissements    1 529 648 1 567 449 1 571 574 1 632 292 1 649 522                 +1,9 %
++ Dotations nettes aux provisions                0         0         0        19         0                  0,0 %
++ Quote-part des subventions
+                                          222 523        233 765      233 765     295 694     329 463     +10,3 %
+d’investissement transférées
++/- Values de cessions                    -138 477         0         0         0         0 -100,0 %
+= Capacité d’autofinancement brute       1 281 687 1 438 550 1 287 801 1 537 411 2 479 747 +17,9 %
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+                            Tableau n° 25 : Financement des investissements
+
+                                                                                                       Cumul sur
+en €                                    2020        2021            2022         2023         2024
+                                                                                                       la période
+CAF brute                            1 281 687     1 438 550       1 287 801    1 537 411    2 479 747  8 025 197
+- Annuité en capital de la dette
+                                         48 731      83 704         189 141      311 146      313 175        945 896
+(hors autres dettes)
+= CAF nette ou disponible (C)        1 232 956     1 354 846       1 098 661    1 226 265    2 166 572     7 079 300
+Part dans le produit total              61,6 %        65,3 %          52,9 %       51,6 %       71,7 %        61,3 %
++ Subventions d’investissement         386 065       960 492         679 388    2 346 695      997 449     5 370 089
++ Produits de cession                  140 000             0               0            0            0       140 000
+= Recettes d’investissement hors
+                                        526 065     960 492         679 388     2 346 695     997 449      5 510 089
+emprunt (D)
+= Financement propre
+                                     1 759 021     2 315 338       1 778 049    3 572 960    3 164 021    12 589 389
+disponible (C+D)
+Financement propre disponible /
+                                        48,3 %       71,6 %          52,4 %      203,5 %       69,4 %         75,9 %
+Dépenses d’équipement
+- Dépenses d’équipement (y
+                                     3 642 623     3 231 510       3 393 961    1 755 869    4 560 776    16 584 740
+compris travaux en régie)
+= Besoin (-) ou capacité (+) de
+                                     -1 883 603     -916 172 -1 615 912         1 817 091 -1 396 755      -3 995 351
+financement propre
+Nouveaux emprunts de l’année (y
+compris pénalités de                           0            0      6 000 000             0            0    6 000 000
+réaménagement)
+Mobilisation (-) ou reconstitution
+(+) du fonds de roulement net        -1 883 603     -916 172       4 384 088    1 817 091 -1 396 755       2 004 649
+global
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+
+
+                                                     47
+                                                                                           SYNDICAT MIXTE
+                                                                                     LES EAUX DE BEAUFORT
+
+
+
+                                       Tableau n° 26 : Stock de dettes
+
+                                                                                                              Évolution
+en €                                  2020           2021           2022           2023           2024        annuelle
+                                                                                                              moyenne
+Encours de dettes au 1er
+                                      702 507        653 776        570 072      6 380 931      6 069 785      +71,4 %
+janvier
+- Annuité en capital de la dette
+                                       48 731         83 704        189 141        311 146        313 175      +59,2 %
+(hors autres dettes)
++ Nouveaux emprunts                          0               0    6 000 000                 0             0      0,0 %
+= Encours de dette du BP au
+                                      653 776        570 072      6 380 931      6 069 785      5 756 611      +72,3 %
+31 décembre
+- Trésorerie nette                   3 427 494      2 972 230     7 872 893      9 585 520      7 821 370      +22,9 %
+= Encours de dette net de la
+                                   -2 773 718    -2 402 158       -1 491 962     -3 515 734     -2 064 759       -7,1 %
+trésorerie
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+                           Tableau n° 27 : Fonds de roulement au 31 décembre
+
+                                                                                             Évolution
+en €                                     2020           2021          2022           2023          2024
+                                                                                             annuelle
+                                                                                             moyenne
+Dotations et réserves                 49 113 087 49 226 127 49 330 992 49 280 985 49 481 779   +0,2 %
+ + Résultat (fonctionnement)             113 039    104 866    -50 007    200 794 1 159 688 +79,0 %
++ Subventions d’investissement         4 008 175 4 734 902 5 180 524 7 231 526 7 899 512 +18,5 %
++ Provisions pour risques et
+                                        3 000 000     3 000 000     3 000 000      3 000 019      3 000 019       0,0 %
+charges
+= Ressources propres élargies         56 234 301 57 065 894 57 461 509 59 713 324 61 540 997                     +2,3 %
++ Dettes financières (hors
+                                         653 776        570 072     6 380 931      6 069 785      5 756 611     +72,3 %
+obligations)
+= Ressources stables (E)              56 888 077 57 635 966 63 842 441 65 783 109 67 297 608                     +4,3 %
+Immobilisations propres nettes        41 064 330 45 821 248 44 256 102 46 924 092 51 696 569                     +5,9 %
+dont immobilisations incorporelles        37 529     37 529     37 529     37 529     40 624                     +2,0 %
+dont immobilisations corporelles
+hors matériel spécifique              40 543 712 45 300 630 43 735 483 46 403 474 51 172 855                     +6,0 %
+d’exploitation (compteurs)
+dont immobilisations financières         483 089        483 089       483 089        483 089       483 089        0,0 %
++ Immobilisations en cours nettes
+                                        8 621 459     5 528 602     8 916 135      6 371 722      4 510 499      -15,0 %
+des immobilisations reçues
++ Immobilisations nettes
+                                        2 589 454     2 589 454     2 589 454      2 589 454      2 589 454       0,0 %
+concédées, affectées, affermées
+= Emplois immobilisés (F)             52 275 243 53 939 304 55 761 691 55 885 269 58 796 522                     +3,0 %
+= Fonds de roulement net global
+                                        4 612 834     3 696 662     8 080 749      9 897 840      8 501 086     +16,5 %
+(E-F)
+en nombre de jours de charges
+                                          2 344,4       1 766,3        3 259,4       3 875,8        3 220,9      +8,3 %
+courantes
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+
+
+                                                        48
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                        Tableau n° 28 : Détail du besoin en fonds de roulement (BFR)
+
+en €                                           2020            2021        2022        2023        2024       Moyenne
+Stocks (approvisionnements, marchandises
+                                                      0               0           0           0           0          0
+et terrains nus)
++ Redevables et comptes rattachés                1 893         224 611     416 067      36 126            0    135 739
+Dont clients                                     1 135         224 142     415 799      36 000            0    135 415
+Dont créances douteuses                            758             470         268         126            0        324
+- Encours fournisseurs                           4 580          12 300     692 920      61 425       3 152     154 875
+Dont fournisseurs d’immobilisations                   0          9 036     685 340      57 886            0    150 452
+Dont fournisseurs - factures non parvenues            0              0           0            0      2 449         490
+= BFR de gestion                                -2 687         212 311    -276 853     -25 299      -3 152     -19 136
+en nombre de jours de charges courantes            -1,4          101,4      -111,7         -9,9        -1,2        -4,5
+- Dettes et créances sociales                         0            650         792            0           0        288
+                                                -1 169
+- Dettes et créances fiscales                              -329 659       -474 956    -266 918    -583 173    -564 772
+                                                   156
+- Autres dettes et créances sur Etat et
+collectivités (subventions à recevoir,                0               0     -8 430      -5 327            0     -2 751
+opérations particulières, charges à payer)
+- Autres dettes et créances                    -18 871     -183 112         -2 115     -65 375     -99 695     -73 833
+Dont dépenses à classer ou régulariser
+                                               21 189                 0           0           0           0      4 238
+(augmentent le BFR)
+Dont recettes à classer ou régulariser
+                                                2 369                 0           0           0           0        474
+(diminuent le BFR)
+Dont autres comptes créditeurs (dettes
+                                                      0               0           0    21 189             0      4 238
+d’exploitation qui diminuent le BFR)
+Dont autres comptes débiteurs (créances
+                                                  151          183 200      2 406      88 844     100 127       74 946
+d’exploitation qui augmentent le BFR)
+= BFR global                                 1 185 340         724 432    207 856     312 320     679 716      621 933
+en nombre de jours de charges courantes          602,4           346,1       83,8       122,3       257,5        282,4
+Source : CRC Bretagne à partir des comptes de gestion.
+
+
+
+
+                                                          49
+                                         SYNDICAT MIXTE
+                                   LES EAUX DE BEAUFORT
+
+
+
+Annexe n° 3. Réponse de l’ordonnateur
+
+
+
+
+                 50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                    Chambre régionale des comptes Bretagne
+                              3, rue d’Arbrissel
+                                  C.S. 64231
+                             35042 Rennes Cedex
+                      https://www.ccomptes.fr/fr/crc-bretagne
+
+
+
+
+                                      51
+

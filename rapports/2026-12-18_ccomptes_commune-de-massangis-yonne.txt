@@ -1,0 +1,1782 @@
+TITRE: Commune de Massangis (Yonne)
+PAGE: https://www.ccomptes.fr/fr/publications/commune-de-massangis-yonne
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-41.pdf
+
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+           COMMUNE DE MASSANGIS
+
+                                               (Département de l’Yonne)
+                                                                            Exercices 2019 et suivants
+
+
+
+
+                28-30, rue Pasteur - CS 71199 - 21011 DIJON Cedex – Téléphone : 03 80 67 41 50
+  bourgognefranchecomte@crtc.ccomptes.fr - Site Internet : http://www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+.
+
+
+
+
+    2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      TABLE DES MATIÈRES
+
+SYNTHÈSE...................................................................................................................... 5
+INTRODUCTION ........................................................................................................... 8
+     1 UNE COMMUNE QUI ACCUEILLE DE NOMBREUX EQUIPEMENTS
+       DE PRODUCTION D’ENERGIE RENOUVELABLE .......................................... 9
+        1.1 La centrale solaire de Massangis est l’une des plus grandes installations
+            photovoltaïques de la région Bourgogne-Franche-Comté.................................. 9
+            1.1.1 Un projet initié par des personnes privées, mais accompagné par la
+                  commune afin de résoudre un problème de pollution des sols ................. 9
+            1.1.2 Une centrale capable d’alimenter en électricité un bassin de vie de
+                  plus de 25 000 personnes ........................................................................ 10
+            1.1.3 Un désengagement progressif de la commune dans la
+                  communication autour de la centrale ...................................................... 11
+        1.2 Deux parcs éoliens en activité et un troisième en cours de construction,
+            malgré l’opposition du conseil municipal ........................................................ 13
+            1.2.1 Deux parcs éoliens dont les ressources fiscales sont garanties sur
+                  plusieurs années....................................................................................... 13
+            1.2.2 Une vive contestation locale contre l’implantation de nouvelles
+                  éoliennes .................................................................................................. 16
+     2 UNE COMMUNE QUI BENEFICIE D’UNE SITUATION FINANCIERE
+       TRES FAVORABLE GRACE A LA FISCALITE TIREE DE LA
+       PRODUCTION D’ENERGIE RENOUVELABLE ............................................... 20
+        2.1 Des ressources financières très au-dessus de la moyenne de la strate.............. 20
+            2.1.1 Des ressources provenant principalement des recettes fiscales
+                  acquittées par les sociétés exploitant les parcs d’énergies
+                  renouvelables de la commune ................................................................. 20
+            2.1.2 D’autres ressources financières qui correspondent aux niveaux
+                  observés à l’échelle de la strate ............................................................... 22
+        2.2 Des charges de gestion élevées dans le but d’améliorer le quotidien des
+            habitants............................................................................................................ 23
+            2.2.1 Un effectif et des frais de personnel importants pour l’amélioration
+                  du cadre de vie et l’accès à certains services publics de proximité ......... 23
+            2.2.2 Des dépenses d’investissement jusqu’à présent limitées qui ont
+                  permis à la commune de constituer des réserves ..................................... 25
+        2.3 Une situation financière qui permet à la commune de mener de lourds
+            travaux de rénovation de son réseau d’eau potable et d’assainissement .......... 27
+
+
+
+
+                                                                     3
+                                                                                                                                    26-075
+                                                                                                COMMUNE DE MASSANGIS
+
+
+
+             2.3.1 L’exercice des compétences « eau » et « assainissement » en dépit
+                   de la volonté initiale de la commune de les transférer à la
+                   communauté de communes ..................................................................... 27
+             2.3.2 Un programme d’investissement coûteux pour remettre aux normes
+                   les réseaux et construire une nouvelle station d’épuration ...................... 30
+ANNEXES ...................................................................................................................... 33
+        Annexe n° 1. Soldes de gestion du budget principal ............................................. 34
+        Annexe n° 2. Attributions de compensation définitives à l’issue de la
+           CLECT du 18 novembre 2019 ......................................................................... 35
+        Annexe n° 3. Attribution de compensation au titre de l’année 2025 ..................... 36
+        Annexe n° 4. Les projets ENR à l’échelle de la CCS (Extraits d’un
+           document de la DDT de septembre 2023) ........................................................ 37
+        Annexe n° 5. Fiscalité économique acquittée par les sociétés d’exploitation
+           des parcs ENR sur le territoire de Massangis ................................................... 42
+
+
+
+
+                                                                   4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                      SYNTHÈSE
+
+       La commune de Massangis, qui compte 382 habitants et se situe à l’est du département
+de l’Yonne, a fait l’objet d’un contrôle de la chambre régionale des comptes de Bourgogne-
+Franche-Comté dans le cadre de travaux menés par les juridictions financières sur les soutiens
+publics à la production d’électricité photovoltaïque et éolienne terrestre.
+        Ce contrôle a notamment permis d’évaluer les ressources financières apportées à la
+commune grâce aux parcs électriques qui sont en activité sur son territoire, ainsi que de rendre
+compte de la manière dont la collectivité contribue au développement des énergies
+renouvelables, au regard des dispositifs et outils existants : interventions financières directes,
+zones d’accélération des énergies renouvelables (ZAEnR), mise à disposition et sécurisation du
+foncier public.
+         Grâce aux retombées d’une centrale solaire et deux parcs éoliens en exploitation sur son
+territoire, la commune bénéficie d’une situation financière particulièrement favorable qui lui
+permet aujourd’hui d’investir dans d’importants travaux de rénovation de ses réseaux d’eau
+potable et d’assainissement.
+
+
+               Une commune qui accueille de nombreux projets d'énergies
+               renouvelables
+
+      La commune de Massangis accueille trois installations de production d'énergies
+renouvelables en activité et une quatrième est en cours de construction.
+        La centrale solaire, inaugurée en 2012, figure parmi les plus importantes de la région
+Bourgogne-Franche-Comté. Elle comprend 700 000 panneaux photovoltaïques répartis sur
+150 hectares et dispose d’une puissance maximale de 56 MWc. Le groupe EDF l’a financée en
+intégralité, la commune se contentant de goudronner un chemin concassé afin de faciliter
+l’accès à l'unité de vie de la centrale.
+        Exploitée par deux sociétés distinctes, la centrale solaire a permis de remédier à la
+pollution des eaux aux nitrates imputable à des pratiques agricoles exercées antérieurement sur
+les terrains sur lesquels elle est aujourd’hui installée. En outre, elle procure à la commune des
+recettes fiscales supérieures à 300 000 € par an. Les contrats d'achat d'électricité expireront en
+2032.
+        S'agissant de l'éolien, un premier parc a été mis en service en 2016 et un second en 2021,
+chacun ayant été financé sans concours de la commune. Ils sont actuellement gérés par deux
+sociétés distinctes et se composent de huit turbines d’une puissance cumulée de 21,8 MW. Leurs
+ressources sont garanties par des tarifs d'achat réglementés jusqu'en 2031 pour le premier parc,
+et en 2041 pour le second. Ces installations génèrent des recettes fiscales importantes pour la
+commune : 48 613 € au titre des attributions de compensation et 22 667 € au titre de l'imposition
+forfaitaire sur les entreprises de réseaux (IFER) pour le parc installé en 2021.
+       Enfin, un troisième parc éolien est en cours de construction pour une mise en service
+prévue en 2028. Il comprendra 10 éoliennes pour une puissance maximale autorisée de 30 MW.
+
+
+
+
+                                                5
+                                                                                            26-075
+                                                                     COMMUNE DE MASSANGIS
+
+
+
+Les estimations produites par la société qui l’exploitera font état de recettes fiscales d’environ
+108 500 € par an pour la commune.
+
+
+               Des contestations locales de plus en plus vives à l'encontre des
+               projets d'énergies renouvelables
+
+         Les parcs éoliens évoluent dans un contexte de fortes oppositions à l’échelle du
+territoire.
+       Depuis 2019, le conseil municipal de Massangis a systématiquement émis un avis
+défavorable sur les projets éoliens soumis à son appréciation dans le cadre d'enquêtes publiques.
+De plus, il a refusé de délimiter une zone d'accélération des énergies renouvelables (ZAEnR),
+dispositif créé par la loi du 10 mars 2023 relative à l'accélération des énergies renouvelables
+afin de faciliter l'acceptabilité locale des projets, considérant que la commune avait déjà
+suffisamment contribué à leur développement.
+        Malgré l’implantation de nombreux projets sur son territoire, la commune a joué un rôle
+limité dans leur déploiement. Elle a certes soutenu, sur le plan politique et institutionnel, la
+centrale solaire, en raison des enjeux liés à la dépollution de la ressource en eau potable.
+Toutefois, elle n’entreprend plus d’actions de communication autour de cette installation depuis
+plusieurs années.
+        Quant aux projets éoliens, la commune n’a pas pu influencer le choix des terrains par
+les sociétés. Elle ne s’est pas dotée de documents d'urbanisme contraignants pour orienter ou
+interdire de tels équipements (carte communale, plan local d'urbanisme, …), ni de foncier
+public adapté pour les accueillir.
+        Adoptant une position désormais hostile au développement des projets d'énergies
+renouvelables, notamment éoliens, les représentants de la commune ne manifestent pas la
+volonté de nouer des contacts avec les sociétés qui seraient pourtant susceptibles de favoriser
+un partage de la valeur produite par les parcs au profit des habitants. C'est particulièrement vrai
+pour le troisième projet en cours de développement alors que des négociations avec la société
+exploitante permettraient aux habitants de bénéficier directement d’une partie des recettes
+issues de la vente de l’électricité.
+
+
+               Une situation financière très favorable grâce aux retombées fiscales
+               des sociétés exploitant les projets d’énergies renouvelables
+
+         Autrefois très préoccupante, la situation financière de la commune s'est sensiblement
+améliorée à la suite de la mise en service des installations d'énergies renouvelables sur son
+territoire.
+        Ainsi, en 2025, la commune pouvait se prévaloir de 595 683 € de produits de gestion,
+soit 1 730 € par habitant, alors que ce montant était de 931 € par habitant pour les communes
+de taille comparable. En particulier, avec des attributions de compensation de l'ordre de
+352 535 €, la commune en perçoit vingt fois plus que ses semblables. Par ailleurs, la commune
+reçoit des indemnités au titre d’une convention de servitudes à titre onéreux conclue avec la
+société exploitant le parc éolien mis en service en 2021.
+
+
+
+
+                                                6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Grâce à ces ressources, la commune a réduit et stabilisé ses taux de fiscalité directe
+locale et pu recruter du personnel supplémentaire pour améliorer le cadre et la qualité de vie
+des habitants. Elle a enfin préservé sa capacité d’autofinancement, sans toutefois engager des
+dépenses d’équipement trop importantes.
+
+
+               De lourds travaux en vue pour réhabiliter des installations de
+               distribution d'eau potable et d'assainissement
+
+        Ces ressources ont surtout permis à la commune de constituer des réserves en vue
+d'importants travaux de réhabilitation de ses installations de distribution d'eau potable et
+d'assainissement.
+       Le fonds de roulement de la commune, qui s’élevait à 146 977 € au 31 décembre 2019,
+a enregistré une progression significative, ce solde ayant atteint 493 444 € en 2025. Il lui a
+permis d’autofinancer une partie des études et va rendre possible la réalisation des travaux de
+mise en conformité des réseaux d’eau et d’assainissement.
+        Le montant global des travaux s’élève à plus de 2,75M € HT. À ce stade, le conseil
+municipal a approuvé des marchés portant essentiellement sur les travaux des réseaux pour un
+montant de 1 748 188 € HT. La commune bénéficiera de deux subventions totalisant 410 623 €
+et d'une avance de 200 949 € de la part de l'Agence de l'eau Seine-Normandie. Elle a également
+contracté un emprunt de 891 000 € auprès de la Banque des territoires, remboursable sur 60 ans.
+       Le maire entend limiter l’impact financier de ces travaux sur les usagers, en ayant
+recours à des subventions d'équilibre du budget principal vers le budget annexe qui retrace la
+gestion de ce service public à caractère industriel et commercial.
+        Si cette dérogation au principe de l'équilibre des dépenses par les recettes des usagers
+est conforme au droit, la chambre invite toutefois la commune à réviser à la hausse la tarification
+de l'eau et de l'assainissement, pour qu’elle corresponde davantage au coût réel du service, mais
+aussi pour préparer le financement des futurs investissements de construction de la station
+d'épuration, dont le montant est aujourd’hui estimé à 1M€ hors taxe.
+
+
+
+
+                                                7
+                                                                                                          26-075
+                                                                                COMMUNE DE MASSANGIS
+
+
+
+                                      INTRODUCTION
+
+       La commune de Massangis est située dans le département de l’Yonne. Elle compte
+382 habitants et s’étend sur 43,4 km2. Elle est membre de la communauté de communes du
+Serein (CCS), créée le 1er janvier 2014 et qui réunit 34 autres communes et près de
+7 500 habitants1. Elle fait partie de l’aire d’attraction et du bassin de vie d’Avallon.
+       M. Xavier COURTOIS, maire en fonctions depuis 2008, a également exercé le mandat
+de président de la CCS de 2020 à 2026 et de conseiller départemental de l’Yonne de 2015 à
+2021. Dix autres élus complètent le conseil municipal, dont trois adjoints au maire.
+        La commune emploie cinq agents municipaux : une secrétaire de mairie, un adjoint
+administratif et trois agents techniques chargés de l’entretien des espaces verts, des bâtiments
+et de la voirie.
+        La commune dispose d’un budget principal et d’un budget annexe « eau et
+assainissement ». Elle est suivie par le service de gestion comptable d’Avallon.
+       La commune comprend l’un des plus grands parcs photovoltaïques de la région
+Bourgogne-Franche-Comté. Il a été mis en service en 2012 et est exploité par deux sociétés. Il
+se compose de 700 000 panneaux et produit une puissance maximale de 56M Wc, permettant
+de répondre aux besoins en électricité d’une population de plus de 25 000 personnes.
+        A cette centrale solaire s’ajoutent deux autres parcs éoliens en activité, ainsi qu’un
+troisième en cours de construction.
+
+
+                 Procédure
+
+       Le contrôle des comptes et de la gestion de la commune de Massangis est inscrit au
+programme 2026 de la chambre régionale des comptes Bourgogne-Franche-Comté pour les
+exercices 2019 et suivants.
+      La lettre d’ouverture du contrôle a été adressée à l’ordonnateur en fonctions,
+M. Xavier COURTOIS, le 28 mai 2026.
+        L’entretien d’ouverture de contrôle s’est tenu le 11 juin 2026.
+       Les observations provisoires de la chambre ont été délibérées le 20 août 2026. Elles ont
+ensuite été adressées à Monsieur le maire. Par ailleurs, des extraits concernant la communauté
+de communes du Serein ont été remis à sa présidente, Madame Sandra PICART.
+       Au vu des réponses reçues, la chambre a arrêté les observations définitives présentées
+ci-après au cours de sa séance du 6 octobre 2026.
+
+
+
+
+        1
+          Le conseil communautaire de la CCS a décidé d’instaurer le régime de la fiscalité professionnelle unique
+par délibération du 14 décembre 2018, avec une prise d’effet au 1 er janvier 2019.
+
+
+
+
+                                                        8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1 UNE COMMUNE QUI ACCUEILLE DE NOMBREUX
+  EQUIPEMENTS DE PRODUCTION D’ENERGIE
+  RENOUVELABLE
+
+        La commune de Massangis accueille sur son territoire trois équipements de production
+d’énergie renouvelable en activité, ainsi qu’un quatrième en cours de construction. La centrale
+solaire, inaugurée en 2012, est l’une des plus importantes de la région Bourgogne-Franche-
+Comté, avec une capacité de production de 56 MWc tandis que les parcs éoliens, mis en service
+en 2016 et 2021, peuvent produire jusqu’à 21,8 MW par an. Au total, ces projets répondent aux
+besoins d’une population de près de 40 000 habitants.
+
+
+
+1.1 La centrale solaire de Massangis est l’une des plus grandes
+    installations photovoltaïques de la région Bourgogne-Franche-Comté
+
+        La centrale solaire de Massangis s’étend sur plus de 150 hectares. Elle est exploitée par
+deux sociétés et procure à la commune des recettes fiscales significatives. Plutôt encline au
+début à communiquer sur le projet, la commune tend, ces dernières années, à ne plus
+entreprendre d’actions de valorisation, d’une part parce que le projet est désormais ancien pour
+elle, d’autre part parce que les contestations se font de plus en plus vives à l’échelle locale
+contre le déploiement des énergies renouvelables.
+
+
+1.1.1 Un projet initié par des personnes privées, mais accompagné par la commune
+      afin de résoudre un problème de pollution des sols
+
+       La création d'une centrale solaire sur la commune de Massangis répondait à un double
+agenda :
+   •   celui du groupe EDF qui, dans la continuité du Grenelle de l'environnement de 2007,
+       avait notamment pris l'engagement de développer les énergies renouvelables en France
+       pour atteindre 20 % de la consommation d'énergie en 2020, et cherchait des terrains afin
+       d’y construire des parcs photovoltaïques ;
+   •   celui de la commune qui voyait dans cette opération une solution adéquate pour résoudre
+       un problème de pollution des eaux par des nitrates lié à des pratiques agricoles dans des
+       champs situés juste au-dessus de la nappe.
+        En revanche, la centrale solaire demeure implantée sur du foncier privé, en l'espèce les
+terrains d'où provenait la pollution des eaux. Le rôle de la commune s'est limité à un portage
+politique et institutionnel du projet : elle a pris part aux discussions préalables, a suivi
+l’évolution du chantier et a communiqué sur les avantages d’une telle installation.
+        Les discussions ont débuté en 2009. Les demandes d'autorisation ont été enregistrées
+en juin 2011 et ont fait l’objet d’arrêtés en ce sens en septembre 2011. La centrale a été mise
+en service dès juillet 2012.
+
+
+
+
+                                               9
+                                                                                          26-075
+                                                                      COMMUNE DE MASSANGIS
+
+
+
+        Cette rapidité dans l’exécution du projet s’explique, en partie, par le souhait d’EDF de
+bénéficier d'un prix de rachat à 32 centimes le kilowatt, et non à 12 centimes selon une nouvelle
+tarification qui allait bientôt entrer en vigueur.
+        D’après la commune, la construction de la centrale a mobilisé jusqu'à 350 personnes et
+nécessité un investissement de 150 millions d'euros, intégralement financé par le groupe EDF.
+Les finances municipales ont néanmoins été mises à contribution pour goudronner la partie
+concassée du chemin menant à la base de vie de la centrale solaire.
+
+
+               Photo n° 1 : La centrale solaire de Massangis s’étend sur 150 hectares
+                                  et comprend 700 000 panneaux
+
+
+
+
+          Source : EDF POWER SOLUTIONS FRANCE.
+
+
+
+1.1.2 Une centrale capable d’alimenter en électricité un bassin de vie de plus de
+      25 000 personnes
+
+        La centrale est exploitée par deux sociétés qui appartenaient initialement au groupe EDF
+avant qu’il ne décide, en mai 2012, de céder l’une d’entre elles, la plus importante en termes de
+volume d’activité, à une société de droit luxembourgeois (MARGUERITE TOUL SARL),
+laquelle l’a ensuite revendue, en août 2019, à une société installée en région Provence-Alpes-
+Côte-d’Azur (TERRES D'ENERGIE).
+        Ainsi, la société par actions simplifiées (SAS) CENTRALE PHOTOVOLTAÏQUE DE
+MASSANGIS 1, détenue aujourd’hui par TERRES D’ENERGIE, dispose d'une capacité de
+production de 36 MWc, tandis que la SAS CENTRALE PHOTOVOLTAÏQUE DE
+MASSANGIS 2, filiale du groupe EDF, peut produire jusqu’à 20 MWc, soit un total 56 MWc.
+Une telle puissance permet d'alimenter en électricité, chaque année, un bassin de vie de 25 000
+habitants.
+       Les deux sociétés de la centrale génèrent un chiffre d’affaires cumulé de plus de
+21 millions d'euros par an en moyenne sur la période examinée. Elles bénéficient chacune d’un
+dispositif d’obligation d’achat à tarif réglementé qui leur garantit une revente sur 20 ans, avec
+
+
+
+
+                                                10
+             RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             possibilité de renouvellement2. Elles s’acquittent d’impôts élevés au profit du territoire. Les
+             données obtenues auprès de la DDFIP de l’Yonne font état de la répartition suivante :
+
+
+                     Tableau n° 1 : Répartition de la fiscalité économique acquittée par les sociétés exploitant
+                                                 la centrale solaire de Massangis
+
+                            SAS CENTRALE PHOTOVOLTAÏQUE                                 SAS CENTRALE PHOTOVOLTAÏQUE
+                                    DE MASSANGIS 1                                              DE MASSANGIS 2
+   En €
+                               IFER         IFER              IFER                          IFER        IFER              IFER
+               CFE                                                             CFE
+                             commune        EPCI              CD89                        commune       EPCI              CD89
+   2019        21 632                        136 260              136 260      33 182                      63 815           63 815
+   2020        28 666                        137 700              137 700      34 263                      64 490           64 490
+   2021        23 299                        138 600              138 600      22 084                      64 911           64 911
+   2022        24 525                        140 760              140 760      23 125                      65 923           65 923
+   2023        26 883                        146 880              146 880      24 770                      68 789           68 789
+   2024        28 075                        123 519              123 519      26 015                      70 475           70 475
+   2025        28 470                        125 736              125 736      26 411                      71 740           71 740
+   Total      181 550                        949 455              949 455     189 850                    470 142           470 142
+
+Source : Récapitulatif de la fiscalité économique de la CCS transmis par la DDFIP.
+
+
+                     En particulier, la commune de Massangis a pleinement profité de la mise en service de
+             la centrale solaire sur son territoire.
+                     Avant l’instauration de la fiscalité professionnelle unique au profit des établissements
+             publics de coopération intercommunale (EPCI) à compter du 1er janvier 2019, elle percevait
+             directement les produits de l’IFER, de la cotisation sur la valeur ajoutée des entreprises (CVAE)
+             et de la cotisation foncière des entreprises (CFE) acquittées par les deux sociétés exploitantes,
+             soit un surplus de fiscalité moyen de 316 784 € par an, entre 2013 et 2018, par rapport aux
+             recettes fiscales enregistrées en 2012.
+                   Depuis, elle reçoit la quasi intégralité de ce surplus par le biais des attributions de
+             compensation versées par la communauté de communes.
+
+
+             1.1.3 Un désengagement progressif de la commune dans la communication autour
+                   de la centrale
+
+                     Selon le maire, les habitants ont accepté l’installation de la centrale solaire dans le
+             village puisqu'elle n’occasionne aucune gêne visuelle, a amélioré la qualité de la ressource en
+             eau potable et, grâce aux recettes fiscales nouvelles, a permis une diminution des taux
+             d’imposition de 1 point à compter de 2016.
+
+
+
+                        2
+                        Contrat n° BTA03000225 pour la société Massangis 1 ; contrats n° BTA0300228 et n° BTA0300229 de
+             la société Massangis 2.
+
+
+
+
+                                                                   11
+                                                                                                            26-075
+                                                                                   COMMUNE DE MASSANGIS
+
+
+
+       Ces recettes ont également contribué à améliorer sensiblement la situation financière de
+la commune, longtemps très tendue, avec en particulier une capacité d'autofinancement
+fréquemment nette négative. La commune a pu investir dans son école élémentaire jusqu’à sa
+fermeture en août 2016, recruter des agents municipaux pour améliorer les services publics
+locaux, entretenir sa voirie et son patrimoine, ainsi que se constituer un fonds de roulement
+important en vue d'investissements futurs sur ses réseaux d'eau et d'assainissement (cf. partie
+2.3).
+
+
+   Graphique n° 1 : Evolution de la situation financière de la commune après la mise en service
+                                   de la centrale solaire (en €)
+
+               600 000
+               500 000
+               400 000
+               300 000
+               200 000
+               100 000
+                     0
+                          2011   2012    2013      2014       2015   2016   2017     2018     2019   2020
+               -100 000
+               -200 000
+
+                                      Fiscalité totale
+                                      CAF nette
+                                      Ressources fiscales propres (nettes des restitutions)
+                                      Fiscalité reversée
+
+             Source : CRC d’après le logiciel ANAFI. A noter : Mise en service de la centrale solaire en 2012 ;
+             entrée en vigueur de la fiscalité professionnelle unique en 2019.
+
+
+        La commune s'est également appropriée la centrale solaire en se faisant dénommer, sur
+son site Internet, « Massangis, Cité Solaire ». Une page spécifique y présente l'équipement sur
+laquelle on peut notamment lire : « [la centrale] fait les beaux jours du maire et des habitants.
+En effet, grâce à cette immense ferme solaire, la commune bénéficie chaque année de 350 000
+euros de recettes fiscales ». Des visites guidées et commentées ont même été organisées en lien
+avec le foyer rural et un habitant bénévole de la commune. Les réservations se faisaient par le
+biais de l'office de tourisme d'Avallon. Chaque année, une centaine de personnes y participaient.
+Ce service est depuis interrompu.
+        Si le maire communiquait beaucoup à l'époque sur la centrale et les bénéfices qu'elle
+procurait à la commune, il ne le fait plus parce que le projet est désormais jugé lointain. De
+plus, selon la commune l’opposition à l'égard des énergies renouvelables, y compris aujourd’hui
+vis-à-vis des parcs photovoltaïques au sol, serait devenue plus marquée, au regard des nuisances
+visuelles engendrées par la grande étendue des parcs et aux difficultés rencontrées avec le
+démantèlement des panneaux solaires. Le maire considère, par ailleurs, que les répercussions
+financières de la centrale n'ont pas suscité une réelle adhésion des habitants. Peu d’entre eux y
+seraient aujourd’hui attachés.
+
+
+
+
+                                                         12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        En revanche, la centrale solaire continue d'être valorisée par le biais de la société EDF
+POWER SOLUTIONS FRANCE dans un but de promotion de l'agri-photovoltaisme. En ce
+sens, la société a initié une collaboration avec un éleveur à la recherche de parcelles pour y
+développer une exploitation ovine : elle lui met gratuitement à disposition les 150 hectares de
+terrain pour bénéficier, en échange, d’un entretien par éco-pâturage. Cette opération a permis à
+l'éleveur de ne pas immobiliser un volume important de capitaux pour acquérir du foncier et y
+construire des bâtiments, et à la société de rompre un contrat d'entretien coûteux. Une vidéo
+promotionnelle de l’opération est disponible sur le site internet de la société.
+
+
+
+1.2 Deux parcs éoliens en activité et un troisième en cours de construction,
+    malgré l’opposition du conseil municipal
+
+        Outre la production d’énergie solaire, deux parcs éoliens sont actifs et apportent à la
+commune des recettes fiscales supplémentaires. Un troisième parc, composé de dix machines,
+accroîtra encore la contribution de Massangis aux énergies renouvelables, malgré l’opposition
+de plus en plus forte du conseil municipal et de certains habitants qui ressentent une forme de
+saturation visuelle des éoliennes sur le paysage communal et ses alentours.
+
+
+1.2.1 Deux parcs éoliens dont les ressources fiscales sont garanties sur plusieurs
+      années
+
+        En parallèle de la construction de la centrale solaire, des discussions avec le maire et
+des propriétaires privés avaient lieu pour installer un premier parc éolien. S’appuyant sur un
+arrêté préfectoral du 14 mai 2007 relatif à la création d’une zone de développement de l’éolien
+sur le territoire des communes de Grimaud, Joux-la-Ville et Massangis, le conseil municipal
+avait autorisé, en mars 2012, l’implantation de mats de mesures destinés à réaliser des études
+de vents sur plusieurs zones cadastrées.
+        Les échanges se sont ensuite engagés avec la société WPD avant qu’elle ne décide de
+se retirer du projet, une fois le parc installé, en vendant sa filiale SAS EOLES YONNE à la
+société INNERGEX en février 2017. Cette dernière continue toujours de posséder cette filiale
+qui exploite un parc étendu sur trois communes et composé de 25 éoliennes ainsi que d'un poste
+source. La commune de Massangis accueille quatre machines de ce parc.
+        La mise en service s'est faite progressivement entre octobre 2016 et janvier 2017 pour
+les 22 premières turbines, puis en mars 2021 pour les trois dernières. L'électricité produite fait
+l'objet d'un contrat d'achat d'électricité à prix fixe avec EDF pour une durée comprise entre
+15 et 20 ans (terme du contrat en 2031 pour le premier parc et 2041 pour le second parc).
+      La capacité de production totale est de 50,9 MW, dont 8 MW pour la portion située à
+Massangis.
+        Le parc apporte des ressources financières à la communauté de communes du Serein
+qui, sur le fondement d’une délibération du 5 décembre 2016 arrêtant un principe de répartition
+à parts égales du produit de la fiscalité sur les éoliennes entre l’intercommunalité et la commune
+
+
+
+
+                                               13
+                                                                                                               26-075
+                                                                                    COMMUNE DE MASSANGIS
+
+
+
+     d’implantation, reverse, chaque année, 24 990 € à la commune de Massangis dans le cadre des
+     attributions de compensation.
+
+
+          Tableau n° 2 : Données du rapport de la CLECT du 18 novembre 2019 sur les parcs éoliens
+                          en service (Massangis : parc éolien SAS EOLES-YONNE)
+
+                                                                                                 Total        Attribution
+                                Puissance
+               Nombre                        Puissance                                         fiscalité      versée aux
+Commune                            par                         CFE              IFER
+              d’éoliennes                     totale                                          perçue par      communes
+                                 éolienne
+                                                                                                la CCS          (50%)
+
+Massangis                  4        2 MW          8 MW           8 148 €         41 832 €        49 980 €         24 990 €
+
+Total CCS              39              NC      79,4 MW         108 671 €        416 256 €      524 927 €      262 463,50 €
+
+Source : Rapport de la CLECT du 18 novembre 2019.
+
+
+             Le parc éolien du champ Gourleau, exploité par la SAS éponyme, une filiale d'EDF
+     POWER SOLUTIONS FRANCE, forme le deuxième parc éolien actuellement en activité sur
+     la commune. Celui-ci a été mis en service fin 2021. Il se compose de sept éoliennes, dont quatre
+     localisées sur la commune de Massangis. Sa puissance totale est de 22,8 MW, dont 13,8 MW
+     produits par les machines sises à Massangis. Le parc a été lauréat de la cinquième tranche de
+     l’appel d’offres de la Commission de régulation de l’énergie dédié à l’éolien terrestre pour
+     10,8 MW et bénéficie d’un tarif en CR17 pour le reste de la puissance, ce qui lui permet de
+     bénéficier d’une rémunération garantie pendant 20 ans.
+              En application de la loi de finances pour 2019, la commune perçoit directement 20 %
+     du produit de l'IFER acquitté par l’exploitant à proportion des machines implantées sur son
+     territoire, soit un montant de 22 667 € par an en moyenne. A cette recette s’ajoute un
+     rehaussement des attributions de compensation décidé par la CLECT du 7 février 2023 de
+     23 623 €. Au total, le surplus moyen de ressources fiscales sur les quatre premiers exercices
+     d'exploitation s’élève à 46 290 €.
+
+
+                       Tableau n° 3 : Données du rapport de la CLECT du 7 février 2023
+                                  relative au parc éolien du champ Gourleau
+
+                                                                                                  IFER
+                                                                                     Total                     Attribution
+                               Puissance                                                        perçue par
+              Nombre                        Puissance                              fiscalité                   versée aux
+Commune                           par                     CFE         IFER                          les
+             d’éoliennes                      totale                              perçue par                   communes
+                               éoliennes                                                        communes
+                                                                                    la CCS                       (50%)
+                                                                                                  (20%)
+                                1 – 3 MW
+Massangis         4                         13,8 MW      14 872 €    53 958 €      68 830 €     21 583,20 €    23 623,40%
+                               3 – 3,6 MW
+
+Source : Rapport de la CLECT du 7 février 2023.
+
+
+             La chambre relève que la communauté de communes se fonde toujours, quand elle
+     révise ses attributions de compensation pour répartir le produit de la fiscalité éolienne avec les
+     communes d’implantation, sur une délibération du conseil communautaire du 5 décembre 2016.
+
+
+
+
+                                                          14
+      RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+              Cette délibération a été adoptée à une époque où la communauté de communes percevait
+      l’intégralité de ce produit destiné au bloc communal. Elle vise le versement d’une compensation
+      aux communes concernées, en leur attribuant 50 % des recettes qu’elle perçoit3.
+              Aujourd’hui, la formulation de cette délibération est susceptible d’induire en erreur dans
+      le calcul de la répartition du produit de cette fiscalité, les règles ayant évolué avec la loi de
+      finances pour 2019. Une lecture stricte des dispositions de la délibération de 2016 pourrait
+      laisser penser que la commune de Massangis n’a pas obtenu l’intégralité du versement qui lui
+      est dû par la communauté de communes au titre de cette répartition.
+               Il conviendrait de préciser dans les prochaines délibérations relatives aux attributions de
+      compensation, que pour l’application du principe de partage à parts égales du produit de la
+      fiscalité éolienne au sein du bloc communal, la communauté de communes prend désormais en
+      considération le produit d’IFER directement perçu par la commune. Lors de la contradiction, la
+      communauté de communes du Serein a indiqué qu’elle procèderait à une réactualisation en ce
+      sens de la délibération du 5 décembre 2016.
+             Les données issues de la DDFIP de l’Yonne informent des retombées suivantes pour
+      l’ensemble du territoire au titre de ces deux parcs éoliens :
+
+
+             Tableau n° 4 : Répartition de la fiscalité économique acquittée par les sociétés exploitant
+                                          les parcs éoliens de Massangis
+
+                           SAS EOLES YONNE
+                   (UNIQUEMENT POUR LES EOLIENNES                       SAS PARC EOLIEN DU CHAMP GOURLEAU
+  En €                IMPLANTEES SUR MASSANGIS)
+                         IFER           IFER             IFER                      IFER         IFER          IFER
+            CFE                                                        CFE
+                       commune          EPCI             CD89                    commune        EPCI          CD89
+  2019      8 590                         42 392             18 168
+  2020      8 730                         42 840             18 360
+  2021      4 387                         43 120             18 480    1 176         Mise en service en octobre 2021
+  2022      4 559                         43 792             18 768    7 436         21 583         53 958         32 375
+  2023      4 897                         45 696             19 584    7 459         22 522         56 304         33 782
+  2024      5 103                         46 816             20 064    7 774         23 074         57 684         34 610
+  2025      5 191                         47 656             20 424    7 908         23 488         58 719         35 231
+ Total     41 457                        312 312            133 848   31 753         90 666    226 665           135 999
+
+Source : Récapitulatif de la fiscalité économique de la CCS transmis par la DDFIP.
+
+
+
+
+               3
+                   100 % de CFE + 70 % d’IFER, les 30 % autres revenant au conseil départemental.
+
+
+
+
+                                                             15
+                                                                                             26-075
+                                                                      COMMUNE DE MASSANGIS
+
+
+
+1.2.2 Une vive contestation locale contre l’implantation de nouvelles éoliennes
+
+        Depuis 2019, un troisième projet éolien se développe sur la commune de Massangis. Il
+résulte de la rencontre entre la société SOLVEO ENERGIES, en recherche de terrains, et
+l'exploitant agricole qui loue une partie de ses parcelles aux deux sociétés exploitant la centrale
+photovoltaïque.
+      Une demande d'autorisation a été présentée au préfet de l'Yonne en juillet 2019,
+complétée en décembre 2020 et en août 2021.
+       Le projet intervient alors que les contestations s’amplifient à l’encontre du déploiement
+des énergies renouvelables, notamment éoliennes, sur la vallée du Serein et ses alentours. Ces
+contestations ont notamment trouvé des relais politiques.
+        À titre d'exemple, en août 2020, le nouvel exécutif communautaire, présidé à l’époque
+par le maire de Massangis, avait annoncé son ambition de lancer un moratoire sur l'éolien, avant
+de revenir sur cette décision pour la traiter à une échelle plus large. En ce sens, l’exécutif
+communautaire avait eu l'occasion de préciser sa position lors d'un séminaire organisé par les
+élus du pôle d'équilibre territorial et rural du Pays Avallonais, en mai 2022, en refusant tout
+nouveau projet éolien sur le territoire. Les élus reprochaient surtout la saturation du paysage
+par une implantation « anarchique » des projets, des nuisances pour le développement du
+tourisme et l'installation de nouveaux habitants ou, encore, des risques pour la biodiversité.
+        Ces expressions politiques au niveau intercommunal ont trouvé un écho auprès du
+conseil municipal de Massangis qui a systématiquement voté contre toute nouvelle construction
+de parc dans le cadre d'enquêtes publiques : projet éolien de Santigny (22 septembre 2020),
+projets éoliens de Joux-la-Ville et de Nitry (23 juin 2022) et, dernièrement, le projet éolien de
+Massangis (22 novembre 2022). Cette dernière délibération désapprouve, par ailleurs, les
+projets de Pisy, Santigny, Moulin-en-Tonnerrois, Sainte Vertu et les Hauts de l’Armançon,
+Argenteuil et, plus généralement, tout nouveau projet, et « exprime sa solidarité envers les
+communes impactées ». Elle donne ainsi pouvoir au maire de s’associer à toute action collective
+tendant à stopper la « prolifération » de projets éoliens sur le territoire de la communauté de
+communes et dans un périmètre rapproché.
+         Le rapport des commissaires en charge de l’enquête publique relative au projet éolien
+de Massangis a souligné l'opposition des 18 communes ainsi que de la CCS qui ont été appelées
+à se prononcer. Il a également rappelé les sujets d'inquiétude à l’origine de l'opposition d'une
+partie des habitants : dégradation du paysage, sentiment de saturation et d'encerclement par les
+éoliennes, atteinte à l'environnement des oiseaux et des chauves-souris, perte d'attractivité du
+territoire, … Le rapport a finalement rendu un avis favorable et les arrêtés d'autorisation ont été
+pris par la préfecture le 23 mai 2023.
+        La contestation de ce projet s'est alors poursuivie devant les juridictions administratives
+qui ont rejeté, à deux reprises, les requêtes formées. En particulier, la décision du Conseil d'Etat
+du 28 avril 2026 a clos la procédure engagée contre les autorisations environnementales et
+ouvert la voie à la construction du parc. Cette dernière devrait intervenir au cours du second
+semestre 2027 pour une mise en service de l’installation, courant 2028.
+      Celui-ci se scindera en deux parties, chacune administrée par une société filiale de
+SOLVEO ENERGIES : la SARL PARC EOLIEN DE LA COME LOTHEREAU et
+la SARL PARC EOLIEN DE VAL NANTE.
+
+
+
+
+                                                16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le parc totalisera dix éoliennes et deux postes de livraison. Il sera raccordé à un poste
+source situé à Joux-La-Ville. La puissance maximale sera de 30 MW, soit une couverture en
+besoins annuels d’énergie d'un bassin de vie de plus de 30 000 personnes. Les estimations
+produites par SOLVEO ENERGIES dans le cadre de l’enquête publique font état des retombées
+fiscales suivantes :
+    •    57 000 € pour la commune de Massangis ;
+    •    160 000 € pour la CCS, dont une partie devrait revenir à la commune sur le fondement
+         de la délibération du conseil communautaire du 5 décembre 2016 ;
+    •    95 000 € pour le conseil départemental de l'Yonne.
+        En conflit avec les porteurs du projet, le maire ne s’est pas engagé dans des négociations
+pour faire bénéficier la commune ou ses habitants d’un partage de la valeur générée par le
+parc (chèque énergie, convention de mécénat, éventuelle contribution à un investissement porté
+par la commune, ...) Une telle action pourrait pourtant sans doute permettre de tempérer les
+contestations à l’encontre du projet, en faisant des habitants de véritables parties prenantes.
+        Ce troisième parc éolien sur la commune de Massangis s'ajoutera aux dix autres et leurs
+61 éoliennes déjà en fonctionnement à l’échelle de la CCS. À moyen terme, le territoire pourrait
+compter jusqu'à 179 machines, soit sept parcs de 38 éoliennes en construction et 14 parcs de 80
+éoliennes en phase d'instruction.
+       C'est dans ce contexte que la commune a décidé de ne pas se saisir du dispositif des
+zones d'accélération des énergies renouvelables (ZAEnR) instauré par la loi du 10 mars 2023
+pour favoriser l’acceptabilité locale des projets.
+
+         La loi du 10 mars 2023 relative à l’accélération de la production d’énergies
+                                   renouvelables (APER)
+Pour remédier aux difficultés de planification spéciale, l’Etat a engagé une refonte de la territorialisation des
+énergies renouvelables avec la loi APER. L’ambition est de créer un chaînage explicite entre les objectifs
+nationaux, leur déclinaison régionale, les décisions communales et la programmation des réseaux.
+En particulier, la loi instaure les zones d’accélération des énergies renouvelables (ZAEnR) afin de substituer à une
+cartographie d’évitement une cartographie d’adhésion locale. Les ZAEnR procèdent d’une logique ascendante :
+les communes identifient, après échanges avec les services de l’Etat et les gestionnaires de réseaux, des zones où
+les projets sont a priori souhaités. Elles peuvent également désigner des zones d’exclusion, mais seulement après
+avoir contribué à l’identification de ZAEnR afin d’éviter les stratégies d’opposition systématique. Ces zones
+n’emportent ni droit automatique à construire ni interdiction absolue en dehors de leur périmètre. Elles visent
+néanmoins à orienter l’instruction, structurer la concertation et améliorer l’insertion des projets, tout en apportant
+une visibilité accrue aux opérateurs.
+La création des ZAEnR se déroule en deux étapes :
+Phase 1 – Exercice à blanc : lancée par le Gouvernement à l’échelle communale, elle visait à inventorier les
+potentiels locaux et à constituer une base empirique. Les communes ont saisi leurs zones sur un portail
+cartographique national. Environ 12 000 communes ont participé, délimitant plus de 700 000 zones, dont près de
+425 000 pour le photovoltaïque.
+Phase 2 – Phase officielle : elle débutera après l’adoption de la programmation pluriannuelle de l’énergie 3 et de
+ses objectifs régionaux fixés par décret. Les comités régionaux de l’énergie seront saisis pour qu’ils élaborent des
+propositions d’objectifs régionaux par filière. Ils se prononceront sur le caractère suffisant des ZAEnR existantes
+et, si elles sont jugées insuffisantes, une nouvelle campagne sera lancée.
+
+
+
+
+                                                         17
+                                                                                              26-075
+                                                                      COMMUNE DE MASSANGIS
+
+
+
+        Lors de sa séance du 30 novembre 2023, le conseil municipal a effectivement choisi de
+ne pas définir de zone, au motif que « la commune [a] suffisamment participé au développement
+des énergies renouvelables ».
+       Plus largement, le maire estime qu'il n'appartient pas aux élus locaux de se prononcer
+sur des zones d'implantation. Selon lui, le dispositif contribuerait à un développement par
+intermittence, non structuré et non planifié, des projets sur le territoire ; il serait de nature à
+alimenter le risque contentieux car le dispositif ne prescrit pas la réalisation d'études d'impact à
+même de définir des critères objectifs pour le choix des zones ; enfin, il fragiliserait les
+délibérations car beaucoup d'élus se trouveraient en situation de conflit d’intérêts en étant
+personnellement concernés, directement ou indirectement, par les profits liés à ces projets, sans
+pour autant qu’ils se déportent des délibérations prises.
+                                                 *
+                                             *        *
+        En définitive, il apparait que la commune de Massangis a joué un rôle assez limité dans
+le développement des énergies renouvelables sur son territoire malgré le grand nombre
+d’installations qu’elle accueille.
+        Les projets examinés sont nés de relations de gré à gré entre les sociétés et des
+propriétaires privés, en l'occurrence des agriculteurs en recherche de revenus complémentaires.
+La commune n'a assumé que le portage institutionnel de la centrale solaire du fait de son
+envergure en termes de superficie couverte et des enjeux politiques qui lui étaient attachés :
+plus grand projet photovoltaïque à la suite du Grenelle de l'environnement de 2007 installé dans
+la région et réponse à un problème de pollution des eaux difficile à résoudre depuis plusieurs
+années. Elle n’a pas disposé de moyens d'action concrets pour influencer le développement du
+projet.
+        Quant aux parcs éoliens, la commune a répondu aux demandes des sociétés qui
+souhaitaient accéder au cadastre pour contacter de potentiels propriétaires susceptibles de faire
+affaire. Elle a mis à disposition des salles pour échanger lors d’enquêtes publiques préalables à
+la délivrance des autorisations environnementales et a formulé, à ces occasions, des avis
+négatifs sans pour autant qu'ils prêtent à conséquence sur le devenir des projets puisque les avis
+des communes et intercommunalités appelées à se prononcer dans le cadre d'une enquête
+publique ne revêtent qu'une portée consultative.
+        Dépourvue de carte communale ou de plan local d'urbanisme, la commune de Massangis
+n’a pas disposé de levier pour agir sur la planification spatiale des projets ENR sur son territoire.
+Son foncier public n’est pas non plus concerné, sauf pour certains passages de câbles s’agissant
+du parc éolien du champ Gourleau qui font l’objet d’une convention de servitudes et d’une
+indemnisation annuelle.
+       Enfin, l’instauration de la fiscalité professionnelle unique au profit des
+intercommunalités a semblé affaiblir le lien entre les sociétés exploitantes et la commune. Lors
+du contrôle, le maire et les services municipaux n’ont pas été en mesure de communiquer les
+coordonnées des sociétés. Un dirigeant de société a confirmé l’absence de toute relation avec
+la commune.
+        La commune de Massangis s’est donc plutôt retrouvée dans une position d’observatrice
+plutôt que d’actrice en ce qui concerne l’implantation des projets ENR sur son territoire.
+
+
+
+
+                                                 18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       En revanche, elle a su en tirer profit pour améliorer significativement sa situation
+financière grâce aux retombées fiscales, qu’elles soient directes via l’IFER pour les installations
+mises en service depuis 2019, ou indirectes via les attributions de compensation versées par la
+CCS. Elle dispose désormais de ressources confortables et garanties sur plusieurs années.
+        Pour autant, ces recettes fiscales supplémentaires ne constituent pas, pour le maire, une
+fin susceptible de justifier l'implantation de nouveaux projets ENR. Les élus tiennent désormais
+une position hostile à l’égard du développement des énergies renouvelables sur leur territoire.
+Depuis 2020, ils s’opposent de manière systématique à tout projet, considérant que la commune
+a atteint sa capacité d’accueil. En ce sens, les nouveaux dispositifs mis en place par la loi pour
+favoriser l'acceptabilité locale, en particulier les ZAEnR, n’ont pas eu l’effet escompté dans le
+cas d’une commune comme Massangis, avec une présence déjà très marquée d’équipements de
+production d’énergies renouvelables.
+
+
+
+
+                                                19
+                                                                                         26-075
+                                                                  COMMUNE DE MASSANGIS
+
+
+
+2 UNE COMMUNE QUI BENEFICIE D’UNE SITUATION
+  FINANCIERE TRES FAVORABLE GRACE A LA FISCALITE
+  TIREE DE LA PRODUCTION D’ENERGIE RENOUVELABLE
+
+        Autrefois membre du réseau d’alerte de la DDFIP en raison d’un fonds de roulement
+insuffisant, la commune jouit désormais d’une situation financière nettement plus favorable
+grâce aux retombées fiscales liées aux énergies renouvelables. Elle dispose de marges de
+manœuvre importantes pour améliorer le cadre et la qualité de vie de ses habitants et s’engager
+dans de lourdes opérations d’investissement.
+
+
+
+2.1 Des ressources financières très au-dessus de la moyenne de la strate
+
+        Les ressources de la commune proviennent, en grande partie, de la fiscalité versée par
+les sociétés exploitant les parcs d’énergies renouvelables implantés sur son territoire.
+
+
+2.1.1 Des ressources provenant principalement des recettes fiscales acquittées par
+      les sociétés exploitant les parcs d’énergies renouvelables de la commune
+
+       Les recettes fiscales de la commune de Massangis se sont élevées à 456 210 € par an en
+moyenne sur la période sous revue. Elles ont représenté 80 % de l'ensemble de ses produits de
+gestion. En montant par habitant, elles correspondent à 1 268 € alors que celui observé auprès
+des communes de taille similaire atteint 432 €, soit un ratio près de trois fois supérieur.
+     L'essentiel des recettes fiscales provient des attributions de compensation versées par la
+communauté de communes du Serein.
+        Entre 2019 et 2021, Massangis a perçu 328 912 € par an puis, à partir du
+1er janvier 2022, 352 535 €. Cette augmentation résulte de l'intégration des quatre machines du
+parc du champ Gourleau en activité depuis l'automne 2021.
+        Rapporté au nombre d'habitants et relativisé à l'échelle de la strate, le montant des
+attributions de compensation perçu par la commune demeure considérable puisqu'il atteint
+952 €, soit 20 fois plus que celui observé auprès des collectivités de taille similaire.
+        Par ailleurs, la commune perçoit depuis 2022 des produits générés par l'imposition
+forfaitaire des entreprises de réseaux (IFER) acquittée par la SAS PARC EOLIEN DU CHAMP
+GOURLEAU pour un montant annuel moyen de 22 667 €.
+
+
+
+
+                                              20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                     L’imposition forfaitaire des entreprises de réseau (IFER)
+Instaurée par l'article 1635-0 quinquies du code général des impôts, l'imposition forfaitaire des entreprises de
+réseau (IFER) s'applique notamment aux exploitants des installations de production d'électricité éolienne ou
+photovoltaïque. Le produit de l'IFER bénéficie aux collectivités territoriales selon des quotités différentes. En
+présence d'un EPCI à fiscalité professionnelle unique, comme c'est le cas pour la commune de Massangis qui est
+membre de la CCS, la clé de répartition est la suivante :
+
+                                                                                  Installés à compter du 1er janvier 2019 :
+                               Installés avant le 1er janvier 2019 :
+Pour les parcs                                                                    20% Commune
+                               70% EPCI
+éoliens                                                                           50% EPCI
+                               30% Département
+                                                                                  30% Département
+
+
+
+                               Installés avant le 1er janvier 2023 :              Installés à compter du 1er janvier 2023 :
+Pour les parcs
+                               50% EPCI                                           20% Commune
+photovoltaïques
+                               50% Département                                    50% EPCI
+                                                                                  30% Département
+
+
+
+      Au total, les recettes fiscales générées par les énergies renouvelables ont rapporté à la
+commune, directement par le biais de l'IFER, ou indirectement par les attributions de
+compensation, 355 363 € en moyenne par an depuis 2019.
+
+
+Tableau n° 5 : Produits fiscaux liés aux énergies renouvelables perçus par la commune de Massangis
+
+                 En €                        2019        2020          2021          2022        2023       2024       2025
+ Fiscalité directe : IFER                           0           0             0      21 583     22 522      23 074     23 488
+ Fiscalité indirecte : AC                  328 912      328 912     328 912         352 535    352 535    352 535    352 535
+            dont IFER photovoltaïque       201 168      201 168     201 168         201 168    201 168    201 168    201 168
+            dont IFER éolien                 24 990      24 990        24 990        48 613     48 613      48 613     48 613
+                 Total                     328 912      328 912     328 912         374 118    375 057    375 609    376 023
+
+Source : CRC d’après les documents transmis lors du contrôle.
+
+
+        A ces produits fiscaux particuliers s'ajoutent 116 169 € par an en moyenne liés aux
+impôts directs locaux. Ce montant est chaque année en baisse du fait du départ continu
+d’habitants. Il reste néanmoins supérieur à la strate, quand bien même les taux votés par le
+conseil municipal sont systématiquement inférieurs – à l'exception de la taxe d'habitation sur
+les résidences secondaires et les logements vacants qui apportent un tiers des recettes4 –, grâce
+à des bases nettes imposées qui demeurent élevées.
+
+
+
+        4
+         Au dernier recensement INSEE de 2023, la part de résidences secondaires était de 31,4 % et celle des
+logements vacants de 16,5 % sur la commune.
+
+
+
+
+                                                            21
+                                                                                                       26-075
+                                                                                COMMUNE DE MASSANGIS
+
+
+
+    Graphique n° 2 : Evolution des recettes fiscales sur la période et comparaison avec la strate
+                                      en euros par habitant
+
+               600 000 €                                                                     1 600 €
+               500 000 €                                                                     1 400 €
+                                                                                             1 200 €
+               400 000 €                                                                     1 000 €
+               300 000 €                                                                      800 €
+               200 000 €                                                                      600 €
+                                                                                              400 €
+               100 000 €                                                                      200 €
+                     0€                                                                       0€
+                           2019     2020     2021        2022       2023       2024   2025
+
+                                      Attribution de compensation
+                                      IFER
+                                      Impôts directs locaux
+                                      Total "Impôts et taxes" / habitant (commune)
+                                      Total "Impôts et taxes" / habitant (strate)
+
+             Source : CRC d’après les données ANAFI et de l’Observatoire des finances et de la gestion
+             publique locales.
+
+
+
+2.1.2 D’autres ressources financières qui correspondent aux niveaux observés à
+      l’échelle de la strate
+
+       Les autres ressources réunissent des dotations et subventions de la part des collectivités
+publiques ainsi que des produits d'exploitation.
+      La commune de Massangis a perçu 63 329 € par an en moyenne sur la période
+2019-2025 au titre des ressources institutionnelles.
+         Celles-ci sont particulièrement dynamiques, de l'ordre de 27,7 %, du fait de la hausse
+des produits de compensation liés aux abattements fiscaux des locaux industriels décidés par
+l’Etat, et qui sont passés de 10 973 € en 2019 à 42 807 € en 2025.
+        En revanche, le poids de la dotation globale de fonctionnement s'est considérablement
+réduit, puisque de 52,9 %, il n’a plus représenté que 16,2 % des ressources institutionnelles de
+la commune en fin de période. Cette évolution résulte de la suppression du versement de la part
+de la DGF destinée à la péréquation à compter de 2023.
+       S'agissant des ressources d'exploitation, la commune de Massangis a obtenu une somme
+de 51 581 € par an en moyenne. Parmi ces ressources figurent les revenus de ses immeubles,
+les indemnités versées par La Poste pour le maintien d’une agence postale ainsi que les
+redevances d'occupation du domaine public acquittées par la SAS PARC EOLIEN DU CHAMP
+GOURLEAU sur le fondement d'une convention de constitution de servitudes à titre onéreux
+signée le 28 mai 2020. Initialement d'un montant de 4 000 €, l'indemnité est depuis révisée
+chaque année selon un indice d'inflation formalisé entre les parties. Elle a atteint 4 467 €
+en 2025.
+
+
+
+
+                                                    22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             Tableau n° 6 : Montant des servitudes pour le parc éolien du champ Gourleau
+
+      2019           2020           2021            2022           2023            2024          2025
+
+    4 000 €         4 001 €        4 079 €         4 329 €        4 390 €        4 418 €        4 467 €
+
+ Source : CRC d’après les comptes de gestion et les comptes financiers uniques de la commune.
+
+
+       La chambre note que l’association foncière et de remembrement de Massangis, présidée
+à l’époque par le maire de la commune, avait conclu, en novembre 2008, une convention avec
+la SAS EOLES YONNE en vue de percevoir 500 € par an de droits d’usage pour des chemins
+d’exploitation qui lui appartenaient. Cette convention prévoyait également que la société
+goudronne, renforce et/ou élargit les voies et chemins, les aménagements nécessaires au bon
+fonctionnement du parc éolien pendant son exploitation étant conservés à la suite de son
+démantèlement. Elle devait enfin prolonger les travaux d’un chemin jusqu’à une route
+départementale.
+       L’association foncière a depuis été dissoute par un arrêté préfectoral du 12 mai 2023.
+La commune a récupéré l’actif et le passif de l’association. Pour autant, aucune trace d’une
+éventuelle indemnité annuelle de 500 € au titre des servitudes à titre onéreux n’apparait dans
+ses comptes sur la période sous revue.
+        De plus, la commune n’a pas été en mesure de transmettre des conventions domaniales
+relatives à l’exploitation de la centrale solaire.
+
+
+
+2.2 Des charges de gestion élevées dans le but d’améliorer le quotidien des
+    habitants
+
+        Dotée de ressources largement supérieures à la moyenne de la strate, la commune de
+Massangis a décidé de les affecter prioritairement à des actions en faveur du cadre et de la
+qualité de vie de ses habitants pour qu’ils puissent bénéficier des retombées fiscales liées aux
+énergies renouvelables.
+       Pour rappel, l’une des mesures prises en application directe des nouvelles recettes
+générées par les projets ENR consiste en la réduction des taux d’imposition de 1 point en 2016,
+puis en leur stabilisation jusqu’à présent.
+
+
+2.2.1 Un effectif et des frais de personnel importants pour l’amélioration du cadre
+      de vie et l’accès à certains services publics de proximité
+
+        Les charges de gestion de la commune se sont établies à 428 365 € par an en moyenne
+sur la période. Parmi elles, deux postes enregistrent des dépenses relativement élevées.
+       Le premier concerne les charges de personnel. D'un montant moyen de 200 898 €, elles
+ont représenté 46,9 % des dépenses de fonctionnement. C'est un montant bien plus important
+
+
+
+
+                                                    23
+                                                                                                26-075
+                                                                        COMMUNE DE MASSANGIS
+
+
+
+que celui observé à l'échelle de la strate lorsqu'il est rapporté au nombre d'habitants puisqu'il
+correspond à 558 € contre 227 €.
+        Au 31 décembre 2025, la commune avait effectivement pourvu cinq équivalents temps
+plein travaillé, deux au profit de la filière administrative et trois autres pour la filière technique.
+Trois agents étaient titulaires de la fonction publique territoriale, les deux autres bénéficiant
+d’un contrat.
+       Le recrutement de ces agents est clairement lié aux recettes fiscales générées par les
+énergies renouvelables.
+        En effet, avec les ressources versées par la centrale solaire, la municipalité a choisi de
+doubler son personnel technique – de 1,5 ETPT à 3 – pour conduire des opérations
+d'embellissement et de fleurissement de la commune, préserver une mare en lien avec le parc
+naturel régional du Morvan et le conseil départemental de l'Yonne et développer des sentiers
+de découverte. En 2024, un emploi non permanent d'adjoint technique a même été créé pour
+renforcer le fleurissement et l'entretien des espaces publics en vue d'obtenir la troisième fleur
+au concours « Villes et villages fleuris ».
+        Un agent supplémentaire a également été embauché à temps plein pour compléter le
+personnel administratif. Cette personne est notamment chargée d'animer l'agence postale, de
+gérer la facturation de l'eau, d’accompagner les associations et d’administrer le site internet de
+la commune.
+        Conformément à la loi du 6 août 2019 de transformation de la fonction publique, la
+commune a arrêté des lignes directrices de gestion du personnel en janvier 2022, après avis
+favorable du comité technique du centre de gestion de l’Yonne. Elles ont depuis été révisées
+pour la période 2025-2030 par arrêté municipal du 21 mars 2025.
+        Ces lignes posent comme orientations générales de la collectivité de « développer une
+politique sociale afin d’améliorer les conditions salariales des agents et l’attractivité de la
+collectivité. Il est également prévu de définir un plan de formation annuel pour une meilleure
+adéquation avec les besoins des agents et de la collectivité ». La commune souhaite favoriser
+le maintien et le développement des compétences, faciliter l’accès à l’action sociale, pérenniser
+les emplois et rationaliser les dépenses publiques.
+       La chambre invite désormais la commune à établir un bilan annuel de la mise en œuvre
+des lignes directrices de gestion en matière de promotion et de valorisation des parcours
+professionnels, puis à le présenter au comité territorial du centre de gestion de l’Yonne,
+conformément à l’article R. 413-36 du code de la fonction publique.
+        Les charges à caractère général constituent le deuxième poste avec le plus de dépenses.
+Leur montant est de 153 399 € par an en moyenne sur la période, soit 35,8 % de l'ensemble des
+charges de gestion de la commune. Il correspond à 426 € par habitant contre 219 € au niveau
+de la strate.
+        La chambre constate leur progression limitée à 6 % depuis 2019. Des efforts de maitrise
+des coûts dans les achats, les prestations de services et les frais postaux et de télécommunication
+sont à souligner. En revanche, les dépenses relatives à l'entretien et aux réparations de la voirie
+communale restent contrastées d'un exercice à l'autre. En 2025, la commune a notamment
+engagé 56 076 € pour des travaux sur les trottoirs dans la traversée du bourg.
+      Peuvent également être relevées parmi les autres dépenses de fonctionnement les
+indemnités des élus (21 366 € par an en moyenne) ainsi que des contributions au service
+
+
+
+
+                                                  24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+départemental d'incendie et de secours (19 110 €) et au syndicat intercommunal d'intérêt
+scolaire (montants variables selon le nombre d’enfants pris en charge).
+        De plus, la commune a apporté deux subventions exceptionnelles de fonctionnement de
+40 000 € en 2021 et de 50 000 € en 2023 au budget annexe « eau et assainissement ». Ces
+subventions restent conformes à l'article L. 2224-2 du code général des collectivités territoriales
+qui admet une exception pour les communes de moins de 3 000 habitants à l'interdiction de
+prendre en charge dans le budget propre des collectivités des dépenses au titre des services
+publics à caractère industriel et commercial dont font partie les services de distribution d'eau et
+d'assainissement.
+       Enfin, la commune a de moins en moins payé de charges d'intérêt pour sa dette.
+Celles-ci sont effectivement passées de 11 235 € en 2019 à 2 156 € en 2025, soit une diminution
+de 80,8 %, du fait de l’absence de tout recours à l’emprunt depuis 2020.
+        En définitive, avec des recettes de fonctionnement supérieures aux dépenses, la capacité
+d'autofinancement de la commune est restée confortable sur l'ensemble de la période. Elle est
+comprise entre 121 471 € et 194 216 € en fonction des années, exception faite de 2021 marquée
+par la crise sanitaire. L'autofinancement de la section d'investissement a toujours représenté
+plus de 20 % des produits de gestion de la commune.
+
+
+  Graphique n° 3 : Dynamique financière du budget principal de la commune de Massangis (en €)
+
+               700 000                                                                     160 000
+                                                                                           140 000
+               600 000
+                                                                                           120 000
+               500 000
+                                                                                           100 000
+               400 000                                                                     80 000
+
+               300 000                                                                     60 000
+                                                                                           40 000
+               200 000
+                                                                                           20 000
+               100 000
+                                                                                           0
+                    0                                                                      -20 000
+                         2019     2020      2021        2022    2023      2024      2025
+
+                                  CAF nette ou disponible      Dépenses d'équipement
+                                  Produits de gestion          Charges de gestion
+
+             Source : CRC d’après les données ANAFI.
+
+
+
+2.2.2 Des dépenses d’investissement jusqu’à présent limitées qui ont permis à la
+      commune de constituer des réserves
+
+        Toutefois, en dépit de ces recettes d'investissement, la commune a décidé de ne pas
+s'engager dans des opérations trop lourdes au cours du mandat 2020-2026.
+
+
+
+
+                                                   25
+                                                                                                            26-075
+                                                                                   COMMUNE DE MASSANGIS
+
+
+
+       En effet, sur l'ensemble de cette période, les dépenses d'équipement se sont élevées à
+459 549 €, avec une nette diminution à partir de 2021, laquelle s'est d'ailleurs poursuivie sur les
+exercices suivants. L'écart avec les sommes observées à l'échelle de la strate s'est accru.
+
+
+ Graphique n° 4 : Les faibles dépenses d’équipement de la commune lui ont permis de thésauriser
+        significativement en vue de lourds investissements sur le prochain mandat (en €)
+
+                  700 000                                                                             450
+
+                  600 000                                                                             400
+                                                                                                      350
+                  500 000
+                                                                                                      300
+                  400 000                                                                             250
+                  300 000                                                                             200
+                                                                                                      150
+                  200 000
+                                                                                                      100
+                  100 000                                                                             50
+                        0                                                                             0
+                              2019      2020       2021        2022       2023          2024   2025
+
+                                            Trésorerie au 31 décembre
+                                            Dépense d'équipement
+                                            Dépenses d'équipement / habitant (commune)
+                                            Dépenses d'équipement / habitant (strate)
+
+                Source : CRC d’après ANAFI et les données de l’Observatoire des finances et de la gestion
+                publique locales.
+
+
+       A ces dépenses d’équipement s'ajoutent des subventions d'investissement versées au
+syndicat départemental d'énergie de l'Yonne pour l’installation d’une borne de recharge pour
+véhicules électriques et l’enfouissement des réseaux électriques dans le hameau de Tormancy.
+Elles portent sur un montant de 93 007 € entre 2019 et 2025.
+        Enfin, l'absence de tout recours à l'emprunt depuis 2020 a permis à la commune de
+diminuer son service de la dette. L'annuité en capital a décru de 63 772 € à 31 155 € sur ces
+cinq dernières années. Pour 2026, elle est prévue à 21 289 € pour le budget principal et
+correspond à deux emprunts, dont un souscrit en 2019 pour un montant de 145 000 € et qui
+court jusqu'en 2030.
+        Interrogé sur ce dernier recours à l’emprunt alors que la commune disposait à l'époque
+de 141 540 € sur son compte au Trésor au 31 décembre 20185, le maire a indiqué qu'il voulait
+profiter des taux d'intérêt particulièrement bas qui étaient alors proposés par les banques et
+préserver la trésorerie de sa commune tandis que plusieurs travaux avaient été engagés en début
+d’exercice.
+       Plus largement, en évitant une mobilisation trop importante de sa section
+d’investissement, le maire a souhaité doter la commune d’une épargne abondante pour financer
+de lourds investissements à venir, en particulier concernant les réseaux d'eau potable et
+
+
+       5
+           Dont 100 000 € liés à une ligne de crédit de trésorerie, également renouvelée en 2019.
+
+
+
+
+                                                          26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+d'assainissement. Au 31 décembre 2025, la commune disposait d’une trésorerie de 518 220 €,
+soit 411,7 jours de charges courantes.
+
+
+
+2.3 Une situation financière qui permet à la commune de mener de lourds
+    travaux de rénovation de son réseau d’eau potable et d’assainissement
+
+        Gestionnaire des services de distribution d’eau potable et d’assainissement, la commune
+s’est engagée, à compter de 2026, dans un programme de remise aux normes de ses réseaux.
+De telles opérations nécessiteront des immobilisations importantes au regard de ses capacités
+financières et invitent à revoir à la hausse la tarification appliquée aux usagers.
+
+
+2.3.1 L’exercice des compétences « eau » et « assainissement » en dépit de la volonté
+      initiale de la commune de les transférer à la communauté de communes
+
+       La commune de Massangis assure la gestion des services de distribution d'eau potable
+et d'assainissement. Elle est assistée par la société VEOLIA qui réalise des prestations
+d’exploitation, des travaux d’entretien et de réparation des réseaux d’eau et d’assainissement.
+De plus, la commune a signé une convention avec le conseil départemental de l’Yonne pour
+bénéficier des interventions de son service d’assistance technique aux exploitants de stations
+d’épuration (SATESE)6.
+        En application de la loi du 3 août 2018 relative à la mise en œuvre du transfert des
+compétences « eau » et « assainissement » aux communautés de communes, le conseil
+municipal s'était exprimé en sa faveur. Selon le maire, il s'agissait déjà d'anticiper la remise aux
+normes des réseaux. Le transfert n'est toutefois pas intervenu puisque la majorité des communes
+membres de la CCS s'était prononcée contre l'exercice de ces compétences. Chaque commune
+du territoire a donc gardé la gestion de ses propres services de distribution d'eau potable et
+d'assainissement.
+        Depuis, la loi du 11 avril 2025 visant à assouplir la gestion des compétences « eau » et
+« assainissement » a supprimé l'obligation de transfert des compétences qui devait intervenir au
+plus tard le 1er janvier 2026. Par une délibération en date du 7 juillet 2025, le conseil
+communautaire du Serein a donc décidé de ne pas transférer ces compétences, laissant ainsi aux
+communes la pleine responsabilité de ces services pour une durée indéterminée.
+
+
+
+
+        6
+        Rémunération annuelle des prestations selon la population prise en compte pour le calcul de la DGF de
+la commune au titre de l’année 2021 : 0,27€ / habitant.
+
+
+
+
+                                                     27
+                                                                                                          26-075
+                                                                               COMMUNE DE MASSANGIS
+
+
+
+           Schéma n° 1 : Evolutions du transfert des compétences « eau » et « assainissement »
+                                    entre les communes et les EPCI
+
+
+
+
+           Source : CRC.
+
+         La distribution d’eau potable et l’assainissement constituent, en vertu de l'article
+ L. 2224-11 du code général des collectivités territoriales, des services publics à caractère
+ industriel et commercial. Ils font l'objet d'un budget annexe au budget principal, équilibré en
+ dépenses et en recettes, et sont, en principe, financés par les redevances des usagers.
+         Pour la commune de Massangis, les dépenses réelles d'exploitation de ces services, qui
+ se composent quasi intégralement de charges à caractère général, ont nettement diminué entre
+ 2019 et 2020, puis entre 2021 et 2022, avant de se stabiliser autour des 80 000 € - 90 000 €. La
+ chambre relève le travail du maire pour renégocier à la baisse les tarifs de l'assistance technique
+ de la production d'eau potable et de l'exploitation des installations d'assainissement collectif. Il
+ a également choisi de reprendre en régie directe la facturation de l’eau à partir de 2021.
+
+
+ Tableau n° 7 : Evolution de la rémunération forfaitaire du prestataire pour ses missions d’assistance
+ technique à la production d’eau potable et à l’exploitation des installations d’assainissement collectif
+
+En €                                               2019     2020      2021     2022     2023     2024      2025
+                                               Tarifs eau potable
+Forfait exploitation et renouvellement            37 271    35 922    27 230   27 774   28 786   29 222    28 756
+Gestion clientèle (rémunération par client)        17,15     13,87        0        0        0        0         0
+                                              Tarifs assainissement
+Forfait exploitation et renouvellement               NC     34 496    27200    27 744   28754    29 912    28 944
+Gestion des boues (rémunération par m )  3
+                                                     NC     110,94      119      122      126      128     169,15
+Gestion des avaloirs et bouches d'engouffrement      NC      16,35        0        0        0        0         0
+Source : CRC d’après les conventions transmises par la commune.
+
+
+
+
+                                                       28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Les recettes d'exploitation sont, quant à elles, restées stables autour de 97 400 €.
+Avec un prix en 2024 de 2,18 € TTC /m3 pour l’eau potable et de 2,41 € TTC/m3 pour
+l’assainissement collectif, la commune propose des tarifs en deçà de la moyenne régionale7.
+        Or, ces recettes n’ont souvent pas permis de couvrir les charges de gestion courante du
+service, si bien que la commune a dû procéder, à deux reprises sur la période sous revue, au
+versement d’une subvention depuis son budget principal pour équilibrer la section
+d’exploitation, mais aussi faire face à certaines dépenses d'investissement qui, dans l'ensemble,
+sont demeurées plutôt contenues, malgré une tendance à la hausse à la fin du mandat précédent.
+
+
+            Graphique n° 5 : Dynamique financière du budget annexe « eau et assainissement »
+                                    de la commune de Massangis
+
+                  250 000 €
+
+                  200 000 €
+
+                  150 000 €
+
+                  100 000 €
+
+                   50 000 €
+
+                        0€
+                              2019       2020       2021        2022         2023       2024   2025
+
+                                           Recettes réelles d'exploitation
+                                           Dépenses réelles d'investissement
+                                           Dépenses réelles d'exploitation
+                                           Recettes "usagers"
+                                           Subvention d'équilibre du budget principal
+
+Source : CRC d’après les comptes de gestion et les comptes financiers uniques de la commune.
+A noter un exercice 2019 particulier avec l’achat d’études à la demande des services préfectoraux en vue de
+réaliser des travaux de réhabilitation des réseaux d’eau, conformément à des arrêtés de mise en demeure, ainsi
+que des produis exceptionnels qui correspondaient à des mandats annulés sur exercices antérieurs.
+
+
+        Si la commune peut effectivement, au regard de sa taille démographique, financer une
+partie des dépenses des services de distribution d’eau et d’assainissement avec les ressources
+de son budget principal, la chambre lui rappelle que les services publics à caractère industriel
+ou commercial doivent, à l’ordinaire, être financés et équilibrés par les redevances payées par
+les usagers.
+
+
+
+
+        7
+            En 2024, le prix de l’eau en région Bourgogne-Franche-Comté était de 2,80 € TTC et celui de
+l’assainissement collectif de 2,38 € TTC.
+
+
+
+
+                                                      29
+                                                                                                             26-075
+                                                                                  COMMUNE DE MASSANGIS
+
+
+
+2.3.2 Un programme d’investissement coûteux pour remettre aux normes
+      les réseaux et construire une nouvelle station d’épuration
+
+        La commune procède actuellement aux travaux de réhabilitation de ses réseaux de
+distribution d'eau potable et d'assainissement.
+         Les opérations découlent de plusieurs arrêtés préfectoraux, dont le premier remonte à
+2016, mettant en demeure la commune de se conformer à la réglementation en vigueur8.
+En particulier, le dernier arrêté préfectoral du 29 juin 2022 enjoint la commune à respecter une
+série d'échéances pour réaliser des études et les travaux correspondants en vue de la
+réhabilitation des réseaux de collecte des eaux usées ainsi que de la construction d'une nouvelle
+station de traitement des eaux usées pour MASSANGIS-Tormancy. L'arrêté prévoit également
+la création d'une nouvelle station de traitement des eaux usées pour MASSANGIS-Civry, tout
+en renvoyant à un arrêté de mise en demeure ultérieur qui, selon les pièces réceptionnées lors
+du contrôle, n’a pas encore été pris.
+        Le maire avance plusieurs raisons pour justifier du retard pris dans le lancement des
+opérations : une volonté de s’associer sous la forme d’un syndicat avec d’autres communes
+confrontées aux mêmes arrêtés de mise en demeure pour mener à bien les travaux, une
+réglementation complexe à assimiler par les nouveaux maires élus en 2020, la crise sanitaire
+qui a freiné l’avancée du projet, une incertitude quant au transfert des compétences « eau » et
+« assainissement » à l’EPCI au plus tard au 1er janvier 2025.
+       Finalement, pour répondre aux prescriptions de l’arrêté préfectoral du 29 juin 2022, la
+commune a engagé des premières dépenses d’investissement pour un montant de 69 961 € TTC.
+Il s’agissait de financer des études préalables, les services de l’Agence technique
+départementale de l’Yonne en tant qu’assistant à maitrise d’ouvrage ainsi que des sondages des
+réseaux d’eau et d’assainissement.
+        L’exercice 2026 marquera, quant à lui, le début des véritables travaux pour la
+réhabilitation des réseaux. Le budget primitif prévoit la somme de 1 886 915 € au titre des
+immobilisations en cours et le conseil municipal a approuvé, lors de sa séance du
+26 février 2026, plusieurs marchés pour un montant de 1 748 188 € HT, soit 2 097 825 € TTC.
+      Il s’agit pour l’essentiel d’opérations liées aux réseaux d’assainissement.
+Mais devra s’ajouter dans un avenir proche la validation de nouveaux devis pour la création de
+la nouvelle station d’épuration. Le montant estimé par la commune de ces travaux
+supplémentaires est d’un million d’euros hors taxes.
+
+
+
+
+         8
+           Arrêté ministériel du 21 juillet 2015 relatif aux systèmes d’assainissement collectif et aux installations
+d’assainissement non collectif.
+
+
+
+
+                                                         30
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Tableau n° 8 : Dépenses d’investissement déjà engagées pour les travaux de mise en conformité des
+                                 réseaux d’eau et d’assainissement de la commune
+
+Approbation des
+travaux en conseil    Point à l’ordre du jour               Observations              Prestataire   Montant HT      Montant TTC
+municipal
+
+                                                    Lot 1 : Topographie /
+                                                                                    SARL CARTOLIA
+                                                    recensement de                                        2 335 €          2 802 €
+                                                                                      INGENIERIE
+                                                    l'encombrement du sous-sol
+                     Etudes préalables aux
+                     travaux de réhabilitation
+19 janvier 2023                                     Lot 2 : Etude géotechnique /
+                     des réseaux
+                                                    diagnostic des enrobés             GEOTEC             3 474 €          4 169 €
+                     d'assainissement
+                                                    bitumeux
+
+                                                    Etudes parcellaires               ALTEREO            15 587 €        18 704 €
+
+                     Proposition de convention de devis pour la mission
+3 avril 2024         d’assistance à maitrise d’ouvrage concernant les travaux de       ATD 89            16 333 €        19 690 €
+                     réhabilitation des réseaux d’assainissement de la commune
+
+                     Synthèse de l’ouverture des    Mission passage de caméras         SATER              3 251 €          3 901 €
+                     plis des appels d’offres
+                     pour le passage des
+                     caméras et les sondages de
+                     sol pour les travaux           Mission sondages de sol           FORALAB             5 467 €          6 560 €
+27 juillet 2025      d’assainissement
+
+                     Proposition de convention de devis pour la mission
+                     d’assistance à maitrise d’ouvrage concernant les travaux de
+                                                                                       ATD 89            11 779 €        14 135 €
+                     reconstruction de la station de traitement des eaux usées de
+                     Tormancy
+
+
+
+
+                     Mission de maitrise d'œuvre travaux de renouvellement du
+                                                                                       C3i SAS           10 716 €        12 859 €
+                     réseau d'eau potable
+
+                                                    Lot 1 : Travaux de
+                                                    renouvellement et mise en
+                                                    séparatif des réseaux
+                                                                                    SOGEA EST SAS     1 557 622 €      1 869 146 €
+                                                    d'assainissement et travaux
+                                                    de renouvellement de
+                                                    conduite
+
+                                                    Lot 2 : Travaux de mise en
+                                                    conformité des
+                     Attribution du marché de                                       SCHMIT TP SAS       109 104 €       130 925 €
+                                                    branchements en domaine
+                     travaux réseaux                privé
+26 février 2026
+                     assainissement et eau
+                     potable
+                                                    Lot 3 : Contrôles de
+                                                    conformité des réseaux
+                                                                                      A3SN SAS           26 596 €        31 915 €
+                                                    d'assainissement en domaine
+                                                    public
+
+                                                    Lot 4 : Contrôles de
+                                                    conformité des
+                                                                                      A3SN SAS            4 200 €          5 040 €
+                                                    branchements en domaine
+                                                    privé
+
+                     Proposition d’attribution d’un marché de maitrise d’œuvre
+                                                                                     ARTELIA SAS         39 950 €        47 940 €
+                     pour la construction de la nouvelle station d’épuration
+
+Source : CRC, d’après les procès-verbaux des conseils municipaux de la commune.
+
+
+
+
+                                                                       31
+                                                                                            26-075
+                                                                     COMMUNE DE MASSANGIS
+
+
+
+        Afin de financer les travaux sur les réseaux, la commune a sollicité et obtenu auprès de
+l'Agence de l'eau Seine-Normandie deux subventions totalisant 410 623 € (109 200 + 301 423)
+ainsi qu'une avance de 200 949 €. Elle n'a, en revanche, pas reçu de réponse favorable de la part
+de l’Etat au titre de la DETR.
+        C’est pourquoi elle a négocié un prêt auprès de la Banque des Territoires, non pas de
+800 000 € comme initialement prévu, mais de 891 000 €, en vue de boucler son plan de
+financement. Ce prêt emportera des annuités en capital de 14 850 €, auxquelles s’additionneront
+des frais d’intérêts, qui viendront grever le budget annexe sur les 60 prochaines années.
+Ainsi, pour 2027, l’échéance s’élèvera à 32 670 €.
+     Le reste, soit 595 253 €, sera couvert par des ressources propres. Par conséquent, la
+commune supportera 76,5 % du financement total des travaux.
+        Le maire assume le choix de faire reposer le service de la dette et le reste à charge par
+des subventions d’équilibre du budget principal afin d’éviter une augmentation trop importante
+des prix pour les usagers du service.
+        Cette voie de financement demeure conforme aux textes, le principe d’équilibre
+financier des services publics industriels et commerciaux par des redevances ne s’appliquant
+pas lorsqu’il s’agit de réaliser des investissements qui, en raison de leur importance et au regard
+du nombre d’usagers, ne peuvent être financés sans augmentation excessive de la redevance,
+a fortiori lorsqu’il s’agit d’une commune de moins de 3 000 habitants qui gère des services de
+distribution d’eau potable et d’assainissement.
+        La chambre invite cependant le conseil municipal à engager une réflexion autour de la
+tarification de l’eau et de l’assainissement, de manière à ce que les usagers du service
+contribuent davantage au coût des travaux. Ce, d’autant plus, que de nouvelles opérations
+d’investissement, non prises en compte à ce stade, interviendront nécessairement sur les
+prochains exercices pour construire la nouvelle station d’épuration sur le hameau de Tormancy.
+
+
+
+
+                                                32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                   ANNEXES
+
+Annexe n° 1. Soldes de gestion du budget principal ...................................................... 34
+Annexe n° 2. Attributions de compensation définitives à l’issue de la CLECT du
+            18 novembre 2019 ...................................................................................... 35
+Annexe n° 3. Attribution de compensation au titre de l’année 2025 .............................. 36
+Annexe n° 4. Les projets ENR à l’échelle de la CCS (Extraits d’un document de la
+            DDT de sept. 2023) .................................................................................... 37
+Annexe n° 5. Fiscalité économique acquittée par les sociétés d’exploitation des
+            parcs ENR sur le territoire de Massangis ................................................... 42
+
+
+
+
+                                                             33
+                                                                                                           26-075
+                                                                                COMMUNE DE MASSANGIS
+
+
+
+                             Annexe n° 1. Soldes de gestion du budget principal
+
+
+                 En €                   2019      2020        2021       2022        2023       2024          2025
+ Ressources fiscales                   449 971    439 060     415 825    445 428    502 018     475 295      465 873
+ Ressources d'exploitation (dont
+                                        39 452     42 623      54 117     55 064     51 231      65 533       53 050
+ produits exceptionnels réels)
+ Ressources institutionnelles
+                                        60 112     50 548      60 563     72 830     56 745      65 746       76 760
+ (dotations et participations)
+ = Produits de gestion (A)             549 535    532 231     530 506    573 323    609 995     606 574      595 683
+ Charges à caractère général           159 387    138 551     164 576    128 705    168 542     145 017      169 012
+ Charges de personnel                  205 029    206 434     200 912    180 204    188 834     203 652      221 222
+ Subventions de fonctionnement
+                                           300       490       40 000      2 700     50 750       3 550             900
+ (dont subventions exceptionnelles)
+ Autres charges de gestion (dont
+                                        52 114     51 480      61 402     60 465     66 946      61 233       66 152
+ charges exceptionnelles réelles)
+ = Charges de gestion (B)              416 829    396 955     466 889    372 074    475 072     413 451      457 287
+ Excédent brut de fonctionnement
+                                       132 706    135 276      63 617    201 248    134 923     193 122      138 396
+ (A-B)
+ CAF brute                             121 471    124 581      55 343    194 216    130 066     194 063      137 335
+ Annuité en capital de la dette         48 681     63 772      61 587     62 637     63 731      55 457       31 155
+ CAF nette ou disponible (C)            72 790     60 809      -6 243    131 579     66 335     138 605      106 181
+ Recettes d'inv. hors emprunt (D)       42 860     29 804      25 640     10 187    172 789      16 227        7 099
+ Financement propre disponible
+                                       115 650     90 613      19 397    141 766    239 124     154 832      113 280
+ (C+D)
+ Besoin ou capacité de financement       -1 741     6 052     -48 606     92 823    180 867      97 558        5 497
+
+ Nouveaux emprunts de l'année          145 000           0           0          0           0          0             0
+
+ Encours de dette du BP au 31
+                                       454 928    390 726     329 139    266 902    203 171     147 714      116 659
+ décembre
+ Fonds de roulement net global         146 977    161 572     112 966    205 789    386 656     484 214      493 444
+ Besoin en fonds de roulement global    17 491       -123      11 189    -45 993    -111 836    -96 153      -24 776
+ Trésorerie nette                      129 486    161 695     101 777    251 781    498 492     580 367      518 220
+
+Source : CRC d’après ANAFI.
+
+
+
+
+                                                         34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            Annexe n° 2. Attributions de compensation définitives
+                  à l’issue de la CLECT du 18 novembre 2019
+
+
+
+
+                                                                    ]
+
+
+
+
+                                     35
+                                                                    26-075
+                                                COMMUNE DE MASSANGIS
+
+
+
+Annexe n° 3. Attribution de compensation au titre de l’année 2025
+
+
+
+
+                               36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             Annexe n° 4. Les projets ENR à l’échelle de la CCS
+                    (Extraits d’un document de la DDT de septembre 2023)
+
+
+
+
+                                         37
+                    26-075
+     COMMUNE DE MASSANGIS
+
+
+
+
+38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     39
+                    26-075
+     COMMUNE DE MASSANGIS
+
+
+
+
+40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     41
+              SAS CENTRALE PHOTOVOLTAÏQUE DE MASSANGIS 1 SAS CENTRALE PHOTOVOLTAÏQUE DE MASSANGIS 2                   SAS EOLES YONNE                   SAS PARC EOLIEN DU CHAMP GOURLEAU
+             CFE IFER COMMUNE IFER EPCI IFER CD89 CFE IFER COMMUNE IFER EPCI IFER CD89                 CFE    IFER COMMUNE IFER EPCI    IFER CD89   CFE IFER COMMUNE IFER EPCI IFER CD89
+     2019   21 632               136 260       136 260 33 182               63 815       63 815       8 590                    42 392     18 168
+42   2020   28 666               137 700       137 700 34 263               64 490       64 490       8 730                    42 840     18 360
+     2021   23 299               138 600       138 600 22 084               64 911       64 911       4 387                    43 120     18 480    1 176        Mise en service en octobre 2021
+                                                                                                                                                                                                      Annexe n° 5. Fiscalité économique acquittée par les sociétés d’exploitation
+
+
+
+
+     2022   24 525               140 760       140 760 23 125               65 923       65 923       4 559                    43 792     18 768    7 436    21 583        53 958            32 375
+     2023   26 883               146 880       146 880 24 770               68 789       68 789       4 897                    45 696     19 584    7 459    22 522        56 304            33 782
+     2024   28 075               123 519       123 519 26 015               70 475       70 475       5 103                    46 816     20 064    7 774    23 074        57 684            34 610
+     2025   28 470               125 736       125 736 26 411               71 740       71 740       5 191                    47 656     20 424    7 908    23 488        58 719            35 231
+
+
+
+
+                                                                                                                                                                                                                       des parcs ENR sur le territoire de Massangis
+
+
+
+                                                                                                                                                                                                                                                                                                           26-075
+                                                                                                                                                                                                                                                                                    COMMUNE DE MASSANGIS
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          Chambre régionale des comptes de Bourgogne-Franche-Comté
+
+               28-30 rue Pasteur – CS 71199 – 21011 DIJON Cedex
+
+                    bourgognefranchecomte@crtc.ccomptes.fr
+
+
+               http://www.ccomptes.fr/fr/crc-bourgogne-franche-comte
+
+
+
+
+                                       43
+

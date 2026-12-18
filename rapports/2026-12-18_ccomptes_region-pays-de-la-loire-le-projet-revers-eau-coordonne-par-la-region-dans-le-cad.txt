@@ -1,0 +1,1992 @@
+TITRE: Région Pays de la Loire - Le projet REVERS’EAU coordonné par la région dans le cadre du programme européen LIFE
+PAGE: https://www.ccomptes.fr/fr/publications/region-pays-de-la-loire-le-projet-reverseau-coordonne-par-la-region-dans-le-cadre-du
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-231%20Region%20PDL%20Fonds%20LIFE.pdf
+
+E,
+
+         RAPPORT D’OBSERVATIONS DÉFINITIVES
+                             ET SA RÉPONSE
+
+
+
+                   RÉGION PAYS DE LA LOIRE
+
+         Le projet REVERS’EAU coordonné par la
+       région dans le cadre du programme européen
+                                             LIFE
+                                                                  Exercices 2021 et suivants
+
+
+
+
+          Le présent document, qui a fait l’objet d’une contradiction avec les
+     destinataires concernés, a été délibéré par la chambre le 10 septembre 2026.
+
+
+
+
+                 25 rue Paul Bellamy – BP 14119 – 44041 NANTES cedex 01 - www.ccomptes.fr
+  LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                              EUROPÉEN LIFE
+
+
+
+
+                                          TABLE DES MATIÈRES
+
+TABLE DES MATIÈRES .............................................................................................. 2
+SYNTHÈSE...................................................................................................................... 4
+INTRODUCTION ........................................................................................................... 6
+     1 REVERS’EAU : UN PROJET FÉDÉRATEUR DOTÉ D’UNE IDENTITÉ
+       FORTE ..................................................................................................................... 9
+        1.1 Un projet fédérateur............................................................................................ 9
+            1.1.1 Un projet unique en France en faveur de la reconquête du bon état
+                  écologique de l’eau.................................................................................... 9
+                1.1.1.1 L’eau, une compétence partagée .............................................................................. 9
+                1.1.1.2 La mobilisation impulsée par la région dans le cadre d’un programme
+                        « vitrine » ............................................................................................................... 11
+             1.1.2 Les partenaires bénéficiaires et leurs actions .......................................... 12
+             1.1.3 Le rôle incontesté de la région dans la conduite du projet ...................... 18
+        1.2 Une organisation et une coordination qui s’inscrivent dans une démarche
+            partenariale ....................................................................................................... 18
+        1.3 Une communication qui véhicule une identité forte et une cohérence de
+            projet ................................................................................................................. 23
+     2 REVERS’EAU : UN PROJET AMBITIEUX ....................................................... 24
+        2.1 Des résultats encore incertains ......................................................................... 24
+            2.1.1 La mesure de la performance des actions du projet est assurée par
+                  la mise en place d’indicateurs, d’outils et de cibles ................................ 24
+            2.1.2 Quelques résultats positifs, mais une incertitude quant à l’atteinte
+                  de l’objectif ............................................................................................. 26
+            2.1.3 Une appréciation des résultats qui nécessitera un temps long et
+                  dont l’interprétation restera délicate ........................................................ 28
+            2.1.4 Le timide déploiement des actions de sensibilisation ............................. 29
+            2.1.5 Certains effets non souhaités peuvent altérer les résultats du projet
+                  et de la politique de l’eau en général ....................................................... 30
+        2.2 La fragile pérennité du projet ........................................................................... 31
+     3 REVERS’EAU : UN SOUTIEN EUROPÉEN COMPLEXE OFFRANT
+       CEPENDANT DE RÉELLES SOUPLESSES ...................................................... 33
+        3.1 La coordination et la gestion du projet : une mission complexe et
+            coûteuse ............................................................................................................ 33
+            3.1.1 Une mission de coordination et une ingénierie administrative
+                  coûteuses pour les finances publiques ..................................................... 33
+            3.1.2 Un accompagnement et un contrôle dans un contexte partenarial .......... 34
+
+
+
+
+                                                                             2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        3.2 Un suivi financier à renforcer ........................................................................... 35
+        3.3 La complémentarité des différents supports de financements européens ........ 36
+ANNEXES ...................................................................................................................... 38
+        Annexe n° 1. Les principaux fondements juridiques de la compétence de la
+           région dans le domaine de l’eau ....................................................................... 39
+        Annexe n° 2. Cartographie des masses d’eau de surface en 2025 ........................ 40
+        Annexe n° 3. Exemple de données produites à partir des dosages réalisés
+           par un syndicat mixte participant au projet ...................................................... 41
+
+
+
+
+                                                                   3
+    LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                EUROPÉEN LIFE
+
+
+
+                                              SYNTHÈSE
+
+        La chambre régionale des comptes a contrôlé l’action de la région Pays de la Loire en
+matière de mobilisation des fonds européens. Plus spécifiquement, elle s’est intéressée au projet
+REVERS’EAU. Ce projet dispose d’un budget de 15 M€ dont près de la moitié est financé par
+le biais du programme européen LIFE, un fonds réservé aux projets structurants en matière
+d’environnement et de climat.
+        Lors du contrôle de la chambre, REVERS’EAU regroupait 13 partenaires/bénéficiaires
+sur le territoire ligérien. La région pilote ce projet d’envergure depuis sa genèse en 2019. Elle
+accompagne les bénéficiaires et coordonne les 32 actions actuellement portées dans ce cadre
+afin d’améliorer la qualité des cours d’eau, de rétablir leur continuité écologique ou encore de
+sensibiliser les acteurs aux enjeux de la ressource en eau.
+
+                  REVERS’EAU, un projet ambitieux en faveur de la restauration écologique
+                  des eaux de surface
+
+       En 2019, seulement 11 % des masses d’eau des Pays de la Loire étaient classées au
+niveau de bon état écologique contre 43 % des masses d’eau en France. Le projet
+REVERS’EAU vise la restauration de la qualité écologique des eaux de surface du territoire
+régional. À cet effet, il pose, pour les Pays de la Loire, un objectif de 37 % de masses d’eau en
+bon état écologique à l’horizon 20271.
+        En 2025 cependant, au regard de l’état des lieux dressé par l’agence de l’eau, l’atteinte
+de cet objectif à l’horizon 2027 paraît compromis. En effet, cet état des lieux dresse une
+situation relativement stable avec seulement 12,8 % des masses d’eau des Pays de la Loire
+considérées en bon état écologique, certaines situations se dégradant par ailleurs à l’échelle du
+bassin2.
+        Pour autant, les investissements déjà entrepris devraient, sur le long terme, participer à
+l’amélioration de la qualité des eaux. Certaines actions comme les kilomètres de haie plantés,
+les ouvrages réalisés en faveur de la continuité écologique des cours d’eau ou les travaux en
+direction de l’hydromorphologie contribueront de manière structurante à l’amélioration de la
+qualité des masses d’eau. En parallèle, si les actions de sensibilisation apparaissent solides dans
+leur contenu, elles demeurent en revanche souvent timides dans leur diffusion.
+        En outre, la région devra veiller à la bonne coordination des actions menées avec la
+police de l’eau, certains comportements étant susceptibles d’annuler les effets souhaités des
+investissements réalisés. Enfin, la pérennité des aménagements et des installations semble
+fragile à défaut de maîtrise ou d’anticipation de leur entretien. De même, la réplicabilité 3 des
+actions menées pourrait être davantage recherchée.
+
+
+
+1
+  Sources : https://lifereverseau-paysdelaloire.fr/presentation-du-projet-life-reverseau/objectif-et-thematiques/
+(consulté en septembre 2026) et documents conventionnels de subventionnement.
+2
+  Source : https://teo-paysdelaloire.fr/tableau-de-bord/etat-ecologique-masses-deau-en-pays-de-la-loire/,
+https://agence.eau-loire-bretagne.fr/archives/archives-actualites/2025/decembre/contenu1/archives-des-
+actualites-de-decembre-2025/etat-des-lieux-2025.html.
+3
+  Capacité d'un processus ou d'une expérience à être reproduit fidèlement dans des conditions identiques.
+
+
+
+
+                                                         4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Une coordination et une ingénierie administrative lourdes mais efficaces
+
+       Bien que fortement subventionnées par la Commission européenne, l’ingénierie
+administrative et la fonction de coordination supportées par la région représentent près de 10 %
+du coût total direct du projet.
+        Le cadre d’accompagnement et de contrôle des bénéficiaires retenus par la région est
+relativement exigeant. Il pourrait néanmoins se recentrer sur les principaux risques identifiés
+au fil du projet. Toutefois, ce format a surtout permis d’instaurer un dialogue de gestion
+sécurisant et de qualité. En effet, la chambre relève positivement la dynamique partenariale et
+la relation de confiance que la région a su tisser tant auprès de ses partenaires/bénéficiaires
+qu’avec l’autorité de contrôle européenne.
+       Enfin, parmi les différentes subventions européennes susceptibles de participer au
+financement des actions en faveur de la ressource en eau, le programme LIFE semble, malgré
+son niveau d’exigence, recueillir l’adhésion des partenaires rencontrés. Tous privilégient ce
+support de financement en comparaison des autres fonds européens quand cela est possible.
+
+
+
+
+                                               5
+  LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                              EUROPÉEN LIFE
+
+
+
+                                  INTRODUCTION
+
+               Procédure
+
+        Le présent contrôle des comptes et de la gestion de la région Pays de la Loire est réalisé
+dans le cadre d’une enquête nationale commune avec la Cour des comptes relative à la
+mobilisation du programme européen LIFE en France. Il porte sur les exercices 2021 et
+suivants.
+        L’ouverture de ce contrôle a été notifiée le 13 janvier 2026 à la présidente de la région,
+Mme Christelle Morançais. L’entretien de début de contrôle et l’entretien de fin de contrôle
+prévu à l’article L. 243-1 al.1 du code des juridictions financières se sont tenus respectivement
+le 26 janvier 2026 et le 1er juin 2026 avec la présidente.
+        La chambre a délibéré ses observations provisoires au cours de sa séance du
+23 juin 2026. Elles ont été notifiées à l’ordonnatrice le 29 juin 2026. Des extraits ont été
+transmis à plusieurs tiers mis en cause et des communications administratives ont été également
+adressées à la chambre régionale d’agriculture Pays de la Loire et à la direction régionale de
+l’environnement, de l’aménagement et du logement en Pays de la Loire le 8 juillet 2026.
+         L’ordonnatrice a répondu le 23 juillet 2026. La chambre a délibéré ses observations
+définitives lors de la séance du 10 septembre 2026.
+
+               Le programme européen LIFE
+
+        Le programme LIFE constitue l’unique instrument financier de l’Union européenne
+spécifiquement dédié à l’environnement et au climat. Depuis sa création en 1992, il a
+accompagné la montée en puissance des politiques environnementales européennes, notamment
+en matière de biodiversité, d’adaptation au changement climatique, d’énergie propre et
+d’économie circulaire. Sa gouvernance, caractérisée par une gestion directe assurée par la
+Commission européenne et mise en œuvre via l’agence européenne dénommée « European
+Climate, Infrastructure and Environment Executive Agency » (CINEA), en fait un dispositif
+original, où la qualité des projets et la capacité de structuration des acteurs nationaux jouent un
+rôle déterminant.
+       Au cours de la période 2014-2020, le programme LIFE était doté d’un budget d’environ
+3,5 milliards d’euros. Il s’établit à environ 5,4 milliards d’euros pour la période 2021-2027.
+        En France, le dispositif est piloté par le ministère chargé de la transition écologique. La
+conduite du programme repose sur un système d’appel à projets, qui peuvent être soit standards
+ou intégrés. Les projets intégrés se distinguent par le fait qu’ils mettent en œuvre, sur une grande
+échelle territoriale, des stratégies ou plans d’actions environnementaux ou climatiques
+développés par les États membres, en réponse aux exigences du cadre européen. Ils induisent
+une implication plus forte des parties prenantes qui sont plus nombreuses que dans un projet
+standard. Ils sont également souvent plus coûteux, bénéficient d’un taux de co-financement
+maximal plus important et ont une durée plus longue que les projets standards.
+
+
+
+
+                                                 6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               La mobilisation du programme LIFE par la région Pays de la Loire
+
+       Sur la période sous revue, deux projets soutenus par le programme LIFE sont en cours
+d’exécution par la région : LIFE REVERS’EAU et LIFE BIODIV’ France.
+        LIFE REVERS’EAU est un projet intégré visant à la reconquête du bon état écologique
+des masses d’eau en Pays de la Loire. En 2019, la France enregistre un taux de 43,1 % de masses
+d’eau qualifiées de bon état écologique, contre seulement 11 % en Pays de la Loire
+(cf. carte n° 1).
+       Le projet se caractérise par sa dimension transversale qui combine plusieurs
+déterminants de la politique de l’eau : interventions directes sur les masses d’eau par divers
+travaux et aménagements, sensibilisations et formations des acteurs, recherche académique et
+mobilisation des acteurs économiques.
+
+
+                      Carte n° 1 : État écologique des masses d’eau en 2019
+
+
+
+
+                      Source : www.eaufrance.fr
+
+
+       Le projet, qui mobilise à l’origine 13 partenaires, est coordonné par la région qui en est
+également bénéficiaire. En 2019, le budget prévisionnel du projet s’établit à 15,09 M€. Ce
+budget est supporté par l’Union européenne, au titre du programme LIFE à hauteur de 7,12 M€.
+L’Agence de l’eau Loire Bretagne (AELB) soutient, pour sa part, le projet à hauteur de 4,11 M€.
+La région assure quant à elle 1,21 M€ du financement. Enfin, les partenaires du projet
+complètent ce co-financement pour un total de 2,7 M€. Le déploiement du projet LIFE
+REVERS’EAU est prévu sur une durée de sept années (du 1er septembre 2020 au
+31 décembre 2027).
+
+
+
+
+                                                  7
+ LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                             EUROPÉEN LIFE
+
+
+
+              Graphique n° 1 : Répartition du budget du projet LIFE REVERS’EAU
+
+
+
+
+       Source : https://lifereverseau-paysdelaloire.fr/presentation-du-projet-life-reverseau/projet/
+
+
+        La région est également partenaire bénéficiaire du programme LIFE BIODIV’ France
+coordonné par l’office français de la biodiversité (OFB). Dans le cadre de ce programme, prévu
+sur la période 2024-2032, la région porte une action en faveur du bocage. Elle est dotée à ce
+titre d’un budget prévisionnel de 900 000 €, éligible à 60 % au financement européen et 20 %
+au financement de l’OFB.
+
+
+
+                       L’action de la région en faveur du bocage ligérien
+     Le projet LIFE BIODIV’ France est un projet qui a pour principal objectif d’accompagner
+     la mise en œuvre de la stratégie nationale pour la biodiversité (SNB 2030).
+
+     Ce projet est coordonné par l’OFB sur l’ensemble du territoire français, pour un budget
+     prévisionnel de 50,4 M€. 48 organismes participent aux actions organisées autour de cinq
+     piliers thématiques : appui aux territoires, renforcement de l’efficacité des aires
+     protégées, accompagnement des filières, mobilisation des citoyens et développement des
+     compétences.
+
+     La région est bénéficiaire associé du projet et agit pour restaurer et préserver le maillage
+     bocager ligérien et sa biodiversité, en partenariat avec la direction régionale de l’OFB et
+     le collectif Pays de la Loire Bocage.
+
+     Son action, qui s’effectue en lien avec le plan régional en faveur de la haie 2024-2030 voté
+     fin 2023 par le conseil régional, porte sur l’accompagnement des acteurs locaux
+     concernés. À ce titre, la région assure une mission de conseil, d’assistance et de formation.
+     Elle met également en œuvre et accompagne des expérimentations et innovations
+     territoriales en faveur de la gestion durable et de la valorisation des haies et des complexes
+     agroforestiers.
+
+
+
+
+                                                      8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La cartographie des haies réalisée de manière collaborative grâce à un outil dédié,
+        GEOPDL Bocage, créé par la région et l’Institut national de l'information géographique
+        et forestière (IGN), fait partie des premières réalisations qui peuvent être observées. Cet
+        outil permet aux planteurs d’y cartographier leurs nouvelles haies. La région accompagne
+        également cinq territoires d’expérimentation lauréats d’un appel à manifestation d’intérêt
+        dans la mise en œuvre de projets innovants autour de la préservation du bocage.
+
+        L’action régionale est étroitement liée au projet LIFE REVERS’EAU qui intègre
+        également des actions sur le bocage et sur les haies en raison de leur co-bénéfices sur la
+        qualité de l’eau : limitation des pollutions diffuses, lutte contre l’érosion, amélioration du
+        stockage de l’eau dans les parcelles.
+
+
+
+       Au regard des caractéristiques du programme intégré LIFE REVERS’EAU, de
+l’ampleur des actions menées, des enjeux financiers en présence et surtout du rôle de la région
+en sa qualité de coordonnateur, le contrôle de la chambre, dont les développements suivent, est
+axé sur LIFE REVERS’EAU.
+
+
+1 REVERS’EAU : UN PROJET FÉDÉRATEUR DOTÉ D’UNE
+  IDENTITÉ FORTE
+
+1.1 Un projet fédérateur
+
+1.1.1 Un projet unique en France en faveur de la reconquête du bon état écologique
+      de l’eau
+
+
+           1.1.1.1 L’eau, une compétence partagée
+
+        En 2019, soit lors du montage du projet, l’état écologique initial des masses d’eau était
+qualifié de mauvais : seulement 11 % des cours d’eau étaient classés en bon état en
+Pays de la Loire4. La ressource en eau subit des pressions multiples, liées notamment aux
+pollutions et aux usages : prélèvements trop importants en lien avec le contexte démographique,
+économique et agricole des Pays de la Loire, travaux sur les cours d’eau impactant la continuité
+écologique des cours d’eau, etc.
+
+
+
+
+4
+    D’après l’état des lieux dressé par l’agence de l’eau Loire-Bretagne en 2019.
+
+
+
+
+                                                          9
+    LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                EUROPÉEN LIFE
+
+
+
+        Le schéma d’aménagement et de gestion des eaux (SDAGE) Loire-Bretagne détermine
+les orientations fondamentales pour une gestion équilibrée de la ressource en eau à l’échelle du
+grand bassin hydrographique en application de la directive cadre sur l’eau (DCE). Il fixe, pour
+l’ensemble du bassin Loire-Bretagne, un objectif ambitieux de 61 % de masses d’eau
+superficielles en bon état écologique à l’horizon 2027. Le projet REVERS’EAU s’inscrit dans
+cette démarche et pose, pour le territoire régional, un objectif de 37 % des masses d’eau en bon
+état écologique à cette même échéance5.
+       Dans ce cadre et celui déterminé par la politique de l’eau en France6, divers acteurs
+publics interviennent en Pays de la Loire, en raison de leur pouvoir de régulation, de
+financement ou d’accompagnement. Les principaux sont :
+
+            • les services et établissements publics de l’État (DREAL7 et OFB) qui veillent,
+notamment, au respect de la règlementation au travers de la police de l’eau et participent à la
+planification régionale ;
+            • l’agence de l’eau Loire-Bretagne, établissement public qui collecte des
+redevances auprès des usagers de l’eau (en application du principe du pollueur-payeur) pour
+financer des projets de protection de la ressource. Elle accompagne techniquement et
+financièrement les territoires ;
+            • le comité de bassin qui fixe la stratégie de l’eau et des milieux aquatiques
+(SDAGE) et vote le programme de l’agence de l’eau et les taux des redevances prélevées par
+l’agence ;
+            • la région, collectivité territoriale qui assure des missions d’animation et de
+concertation en matière de gestion de l’eau et de protection de la ressource. La gestion de l’eau
+représente un enjeu majeur du schéma régional d’aménagement, de développement durable et
+d’égalité des territoires (SRADDET), dans lequel la région coordonne et planifie des actions.
+La collectivité finance, par ailleurs, des plans spécifiques et est chef de file dans différents
+domaines dans lesquels l’eau apparaît comme un enjeu primordial, l’eau étant érigée en priorité
+du mandat depuis 2017 (biodiversité, économie, agriculture, changement climatique)8. Le
+budget total consacré par la région aux politiques concernant directement ou indirectement l’eau
+s’élève au minimum, en 2026, à 5,9 M€ en fonctionnement et 14 M€ en investissement. Sur la
+période 2021-2025, les montants budgétés représentaient au total au moins 39,4 M€ en
+fonctionnement et 108,4 M€ en investissement9. La chambre précise que les documents
+transmis par l’ordonnatrice en fonctions en réponse aux observations provisoires ne lui ont pas
+permis de reconstituer, à ce stade de la procédure, le montant exact consacré par la collectivité
+à cette politique, d’autres actions y concourant potentiellement ;
+
+
+
+5
+  Le site internet consacré au projet affiche ainsi, en septembre 2026, « 37 % : c’est l’objectif de masses d’eau
+superficielles en bon état écologique à l’horizon 2027 grâce à ce projet » (Accueil - Le projet LIFE REVERS'EAU
+en région Pays de la Loire). C’est également l’objectif affiché dans les documents conventionnels signés avec la
+Commission européenne (notamment p. 106 des annexes du « full proposal »).
+6
+  Cf. notamment les quatre grandes lois relatives à l’eau : la loi du 16 décembre 1964 relative au régime et à la
+répartition des eaux et à la lutte contre leur pollution, la loi du 3 janvier 1992 sur l’eau, la loi du 21 avril 2004
+portant transposition de la DCE, la loi du 30 décembre 2006 sur l’eau et les milieux aquatiques et le plan Eau
+national présenté le 29 mars 2023 pour une gestion résiliente et concertée de la ressource en eau.
+7
+  Direction régionale de l’environnement, de l’aménagement et du logement.
+8
+  Cf. annexe n° 1.
+9
+  Ces montants correspondent aux sommes inscrites en autorisation de programme pour les programmes T100,
+T102 et T104, ce dernier étant explicitement consacré à LIFE REVERS’EAU.
+
+
+
+
+                                                        10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            • les établissements publics de coopération intercommunale qui ont la compétence
+obligatoire de gestion des milieux aquatiques, de prévention des inondations et de l’eau potable,
+avec la possibilité de transférer ou déléguer ces compétences à d’autres structures, comme les
+syndicats mixtes, dont font partie les établissements publics territoriaux de bassin.
+
+
+         1.1.1.2 La mobilisation impulsée par la région dans le cadre d’un programme
+                 « vitrine »
+
+        Afin d’obtenir une mobilisation collective pour répondre aux enjeux locaux de qualité,
+de quantité et de gouvernance, le projet intégré LIFE REVERS’EAU est conçu dès son origine
+par la région comme un levier opérationnel, un programme « vitrine ».
+        Ce projet qui ne concerne que le grand cycle de l’eau10 (excluant par conséquent le cycle
+domestique de la ressource en eau potable), vise à accélérer et renforcer la mise en œuvre de la
+directive cadre sur l’eau, déclinée par le schéma directeur d’aménagement et de gestion des
+eaux (SDAGE) Loire-Bretagne. Les mesures REVERS’EAU se concrétisent au travers de la
+mobilisation des acteurs, de la création d’outils méthodologiques ou de démarches qui pourront
+être répliqués, du lancement d’actions concrètes sur les territoires locaux sélectionnés.
+        À terme, sur le plan environnemental, il est prévu que les actions de LIFE
+REVERS’EAU aboutissent à la suppression ou au contournement de 40 plans d’eau, à la
+suppression de 20 obstacles à l’écoulement, à la restauration de 10 km de cours d’eau et à la
+plantation de 30 km de haies. Un renforcement de l’engagement des acteurs de l’eau et des
+acteurs économiques est attendu, de même que la mise en place de formations, le
+développement et le partage d’outils sur les territoires.
+        Comme l’exige le programme LIFE, le projet intégré doit aussi avoir un impact
+socioéconomique, grâce aux emplois créés pour sa mise en œuvre. Il doit en outre prévoir la
+réplication d’au moins quatre actions à l’échelle régionale, nationale ou européenne. Un impact
+sociétal est attendu, grâce à la sensibilisation de plus de 60 000 personnes, aux enjeux du bon
+état de la ressource et la sensibilisation d’une centaine d’agriculteurs sur l’évolution des
+pratiques.
+       Les actions éligibles correspondant à des travaux doivent être réplicables, transférables
+et pérennes. Les actions d’information et de formation doivent induire une montée en
+connaissance et en compétences.
+        Si LIFE REVERS’EAU se distingue des autres projets LIFE en raison de son objet,
+unique en France et rare à l’échelle de l’Union européenne, il est également conçu de façon
+ambitieuse car deux phases d’appels à projets sont prévues au cours de son exécution : la
+première doit permettre de faire appel à des porteurs publics territoriaux et la seconde à des
+acteurs économiques.
+
+
+
+
+10
+  Le grand cycle de l’eau désigne le cycle naturel de l’eau, son mouvement perpétuel sous tous ses états, à l’échelle
+du globe.
+
+
+
+
+                                                        11
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+        Enfin, le projet LIFE REVERS’EAU n’a pas été construit dans une logique d’effet
+d’aubaine qui se traduirait par la substitution d’une partie de la charge de la collectivité sur ce
+vecteur de financement. En effet, entre 2021 et 2026, le budget de fonctionnement de la région
+en faveur de la politique de l’eau n’a pas faibli après déduction des dépenses affectées au projet
+REVERS’EAU. Cette observation doit cependant être nuancée à l’aune de la double réserve de
+la fiabilité incertaine des imputations budgétaires et de la difficulté à isoler le périmètre de la
+politique de l’eau dans le budget régional11.
+        En conséquence, le soutien financier supporté par la Commission européenne pour ce
+projet offre bien un effet de levier pour soutenir la politique de l’eau sur le territoire en
+s’ajoutant à la démarche engagée et non en s’y substituant.
+
+
+1.1.2 Les partenaires bénéficiaires et leurs actions
+
+       13 bénéficiaires associés sont parties prenantes à LIFE REVERS’EAU, après lancement
+du premier appel à projets. Il s’agit des partenaires publics suivants : agence de l’eau
+Loire-Bretagne, chambre régionale d’agriculture Pays de la Loire, communauté de communes
+Erdre et Gesvres, syndicat mixte de la baie de Bourgneuf, établissement public territorial (EPT)
+du bassin de la Vilaine, syndicat mixte Vendée Sèvre Autizes, Le Mans Métropole, département
+de la Mayenne, syndicat mixte du bassin de l’Authion et de ses affluents, département de
+la Vendée, syndicat du bassin de l’Oudon, EPT du bassin de la Sèvre nantaise, université
+d’Angers.
+        À l’issue d’un nouvel appel à projets, deux nouveaux partenaires publics, ainsi qu’une
+entreprise privée devraient intégrer LIFE REVERS’EAU. Ces trois intégrations ne seront
+définitivement entérinées qu’après validation par l’autorité de contrôle (CINEA 12) du projet
+d’avenant afférant à la convention de subvention.
+       La répartition géographique des porteurs et futurs porteurs sur le territoire ligérien est
+plutôt homogène, comme le montre la carte n° 2 ci-après. Elle est par ailleurs relativement
+cohérente avec les masses d’eau identifiées comme prioritaires par les plans d’action
+opérationnels territorialisés (PAOT) des Pays de la Loire (cf. annexe n° 2).
+
+
+
+
+11
+   Le budget de fonctionnement consacré à la politique de l’eau hors projet Revers’eau (programmes T100 et T102)
+évolue de 4,8 M€ en 2021 à 4,9 M€ en 2026.
+12
+   Agence européenne dénommée « European Climate, Infrastructure and Environment Executive Agency »
+(CINEA).
+
+
+
+
+                                                      12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ Carte n° 2 : Porteurs d’actions dans le cadre du programme LIFE REVERS’EAU – à fin mai 2026
+
+
+
+
+Source : CRC Pays de la Loire
+NB : les noms des organismes apparaissant en bleu correspondent aux structures interrogées dans le cadre du
+contrôle de la chambre.
+       Chaque partenaire participe à une ou plusieurs actions, donne le chiffrage de son projet
+et le montant du financement qu’il s’engage à assurer. Tout dépassement de l’enveloppe
+prévisionnelle arrêtée est à la charge du partenaire.
+        LIFE REVERS’EAU s’inscrit dans le cadre des sous-programmes LIFE environnement
+et action pour le climat. Le projet est décomposé en plusieurs piliers qui répondent aux enjeux
+et actions du SDAGE Loire-Bretagne en faveur du bon état écologique des masses d’eau.
+        À l’origine, 32 actions étaient prévues (36 après intégration des nouveaux porteurs de
+projets). 13 actions étaient portées directement par la région concernant la coordination,
+l’animation et le suivi du projet mais aussi les domaines de la gouvernance de l’eau, de la
+sensibilisation et de la formation.
+                  Tableau n° 1 : Les différents piliers du projet LIFE REVERS’EAU
+                                                            Coût total estimé     Subvention
+         Pilier                          Nombre d’actions
+                                                                 en M€          demandée en M€
+         Qualité de l’eau                       4                 2,49                0,62
+         Milieux aquatiques                     5                 2,74                1,4
+         Quantité d’eau                         3                 1,06                0,66
+         Gouvernance                            7                 0,56                0,46
+         Actions transversales                  7                 8,93                2,72
+         Actions obligatoires (portées
+                                               10                 3,40                1,92
+         uniquement par la région)
+         Total                                 36                19,18                7,78
+
+        Source : CRC, d’après les données de la région Pays de la Loire
+
+
+
+
+                                                      13
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+       En outre, des actions complémentaires de la région et de ses partenaires institutionnels
+peuvent être étroitement liées à LIFE REVERS’EAU, notamment en raison des co-bénéfices
+attendus sur la ressource en eau. Il en est ainsi :
+
+•    des plans régionaux en faveur de la haie et de la forêt pilotés par la région et adoptés le
+     21 décembre 2023. Ils visent à renforcer le rôle des haies et des forêts dans la lutte contre le
+     changement climatique, la préservation de la biodiversité et la qualité de l'eau par la gestion
+     durable et la plantation de 500 km de haies par an. Le pilier 1 de LIFE REVERS’EAU induit
+     des effets sur les haies, renforcés également par la participation de la région au projet LIFE
+     Biodiv’France ;
+•    des études hydrologie, milieux, usages, climat déployées dans la quasi-totalité des bassins
+     versants prioritaires qui permettent de définir les volumes prélevables et d'ajuster la gestion
+     de crise, contribuant à une meilleure gestion quantitative de l'eau en vue de mettre en place
+     un projet de territoire pour la gestion de l’eau. Le projet LIFE REVERS’EAU s'appuie sur
+     ces études pour orienter ses actions de gestion de la ressource en eau ;
+•    de l'observatoire de l'eau lancé fin 2023 qui a intégré l’observatoire régional TEO. Cet outil
+     participe à la valorisation des actions du LIFE REVERS’EAU et contribue à l'évaluation de
+     leur impact sur la qualité et la quantité de l'eau ;
+•    l’action « programme Jourdain », déployée par le syndicat départemental d’eau potable
+     Vendée eau, vise à la réutilisation d’une partie des eaux usées traitées pour l’alimentation en
+     eau potable. Bien qu’elle concerne en premier lieu le petit cycle de l’eau13, cette action
+     constitue, dans son objectif, une action complémentaire du pilier 4 de LIFE REVERS’EAU.
+
+       Le tableau n° 2 ci-dessous détaille les actions composant le projet, les porteurs, le coût
+estimé de chacune des actions, ainsi que le montant de subvention demandé à l’Union
+européenne.
+
+
+
+
+13
+  Le petit cycle de l’eau désigne le parcours de l’eau domestique, du point de captage jusqu’au rejet dans le milieu
+naturel. Il comprend le circuit de l’eau potable et celui du traitement des eaux usées. Il se distingue du grand cycle
+de l’eau défini supra.
+
+
+
+
+                                                         14
+              RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                         Tableau n° 2 : Actions portées par les partenaires dans le cadre du projet intégré LIFE REVERS’EAU – à fin mai 2026
+
+                                                                                           Début             Date réelle de      Date réelle ou                                                                 Subvention
+       Actions                                                                                                                                        Partenaires concernés                 Coût estimé en €                   En %
+                                                                                           (prévisionnel)    début               prévue de fin                                                                 demandée en €
+
+
+                                                                                                            Actions obligatoires
+
+C18    Appel à projet vers les territoires                                                                                                            Région                                    16 500            13 200       80%
+
+       Évaluation de l'impact environnemental des actions menées dans le projet LIFE
+D1                                                                                         01/01/2021        01/09/2021            31/12/2027         Région                                   261 200           208 960       80%
+       REVERS’EAU (biodiversité et changement climatique)
+
+D2     Évaluation de la contribution du PI au SDAGE LB                                     01/01/2021        01/01/2021            31/12/2027         Agence de l'eau Loire Bretagne           459 850           367 880       80%
+                                                                                                                                 31/12/2027 (voire 2030
+D3     Évaluation de l'impact socio-économique du PI REVERS’EAU                            01/01/2021        01/09/2021          mais hors financement Région                                  133 080           106 464       80%
+                                                                                                                                 LIFE)
+D4     Compilation des données dans le webtool KPI                                         01/01/2021        01/04/2021            31/12/2027         Région                                    23 600            18 880       80%
+C20    Stratégie de réplicabilité au niveau national et européen                           01/01/2021        01/04/2021            31/12/2027         Région                                    46 880            37 504       80%
+E1     Création des supports de communication                                              01/01/2021        01/01/2021            31/12/2027         Région                                   213 276           170 621       80%
+       Valorisation du projet LIFE REVERS’EAU au sein des réseaux nationaux et
+E2                                                                                         01/01/2022        01/01/2022            31/12/2027         Région                                   119 170            95 336       80%
+       européens (networking)
+
+F1     Gestion et coordination du projet et de ses avancées                                01/01/2020        01/01/2020            31/12/2027         Région                                   627 330           501 864       80%
+
+                                                                                           Enveloppe répartie dans les actions C17a et
+C17    Gérer les actions découlant de l'action A1 avec les acteurs économiques                                                                        Région                                  1 500 000          400 000       27%
+                                                                                           C17b après 2nd appel à projet
+
+                                                                                                              Pilier : qualité
+
+       Développement et promotion d'outils de maîtrise et de gestion du foncier et
+C1                                                                                         01/01/2021        01/04/2021            31/12/2027         Chambre régionale d'agriculture           40 682            24 409       60%
+       d'actions innovantes
+       Développer une synergie "terre/mer" pour la reconquête des eaux des bassins                                                                    Syndicat mixte de la baie de
+C3                                                                                         01/01/2021        01/01/2021            31/12/2026                                                  600 000           360 000       60%
+       versants littoraux                                                                                                                              Bourneuf
+       Accompagnement des acteurs locaux pour la lutte contre l'érosion sur des secteurs
+C8                                                                                         01/01/2021        01/04/2021            31/09/2027         Conseil départemental de la Mayenne      206 500           103 250       50%
+       érosifs forts
+       Réduire la pression phytosanitaire sur la ressource en eau par le développement
+C17a                                                                                       01/05/2023        01/05/2023            31/12/2026         Entreprise X                            1 643 937          137 471       8%
+       d'une filière à bas niveau d'intrants : la luzerne
+
+
+
+
+                                                                                                                       15
+                                                                    LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME EUROPÉEN LIFE
+
+
+
+
+                                                                                             Début             Date réelle de       Date réelle ou                                                               Subvention
+       Actions                                                                                                                                       Partenaires concernés                   Coût estimé en €                   En %
+                                                                                             (prévisionnel)    début                prévue de fin                                                               demandée en €
+
+
+                                                                                                          Pilier : milieux aquatiques
+
+       Étude sur la mobilisation des acteurs afin d'affiner une méthodologie de conduite                                                             EPTB      Sèvre  Nantaise   (en
+                                                                                             En cours de recalage suite abandon du
+C2     de projets d'aménagement d'ouvrages pour la restauration de la continuité                                                                      remplacement de la CC Erdre et             80 450            24 135       30%
+                                                                                             précédent partenaire
+       écologique des cours d'eau                                                                                                                     Gesvres)
+       Aménagement de 15 ouvrages pour restaurer la continuité écologique de deux
+C5                                                                                           01/01/2021        01/07/2024           31/12/2027       Syndicat mixte Vendée Sèvre Autizes        662 660           198 798       30%
+       cours d'eau
+C6     Restauration de la continuité écologique de l'Huisne au Mans                          01/01/2023        01/01/2023           31/12/2027       Le Mans Métropole                          750 000           450 000       60%
+C11a   Restauration hydromorphologique d'une masse d'eau                                     01/03/2021        01/01/2021           31/12/2026       Département de la Vendée                   676 550           405 930       60%
+
+       Étude du fonctionnement de l'estuaire de la Loire pour identifier des leviers pour
+C16                                                                                          01/03/2021        01/03/2021           31/12/2026       Université d'Angers                        567 945           313 775       55%
+       permettre une meilleure circulation des espèces piscicoles migratrices
+
+
+                                                                                                                Pilier : quantité
+
+
+       Étude sur les impacts du changement climatique sur la gestion de la ressource en
+C4                                                                                           01/01/2023        01/01/2023           31/12/2027       ETPB Eaux et Vilaine                       560 600           336 360       60%
+       eau et mise en place d'outils adaptés
+
+C9     Accompagnement des acteurs pour réduire les impacts du drainage                       En cours de redéfinition avec le partenaire             Syndicat mixte du bassin de l'Authion      195 915           127 345       65%
+       Accompagnement des acteurs pour promouvoir une gestion collective de la
+C10                                                                                          01/01/2021        01/03/2021           31/12/2027       Chambre régionale d'agriculture            302 205           196 403       65%
+       ressource en eau
+
+                                                                                                              Pilier : gouvernance
+
+
+       Mobilisation de nouveaux partenaires : les opérateurs économiques agricoles et
+A1                                                                                           01/01/2021        01/07/2021           31/12/2024       Région                                      74 700            59 760       80%
+       agro-alimentaires du territoire
+       Amplifier la gouvernance régionale de l'eau via l'évolution de la conférence
+C13                                                                                          01/01/2021        01/04/2021           30/06/2027       Région                                     116 540            93 232       80%
+       ligérienne de l'eau
+       Formation des élus des EPCI sur le territoire régional pour une meilleure prise en
+C14                                                                                          01/04/2021        01/01/2026           31/12/2027       Région                                      46 830            37 464       80%
+       compte de l'enjeu eau dans leurs politiques et projets de territoire
+       Renforcement des liens entre les acteurs de l'eau et de l'urbanisme - formation des
+C15    animateurs en charge de l'urbanisme et création d'un réseau avec les animateurs de    01/01/2022        01/01/2025           31/12/2027       Région                                      78 400            62 720       80%
+       SAGE
+
+
+
+
+                                                                                                                          16
+                 RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                                                                 Début              Date réelle de     Date réelle ou                                                                  Subvention
+         Actions                                                                                                                                          Partenaires concernés                  Coût estimé en €                      En %
+                                                                                                 (prévisionnel)     début              prévue de fin                                                                  demandée en €
+
+  E3     Sensibilisation aux enjeux liés à la ressource en eau via les sentiers de randonnée     01/01/2021         01/01/2021         30/09/2023         EPTB Sèvre Nantaise                        149 533             74 766        50%
+  E4     Mobilisation des riverains pour la réappropriation des cours d'eau                      01/01/2021         01/01/2021         31/06/2022         CC Erdre et Gesvres                        25 890              15 534        60%
+  E5     Sensibilisation aux enjeux liés à la ressource en eaux dans les lycées                  01/01/2022         01/01/2022         31/12/2027         Région                                     145 010            116 008        80%
+
+
+
+
+                                                                                               Début              Date réelle de     Date réelle ou                                                                  Subvention
+       Actions                                                                                                                                          Partenaires concernés                  Coût estimé en €                       En %
+                                                                                               (prévisionnel)     début              prévue de fin                                                                  demandée en €
+
+
+                                                                                                           Pilier : actions transversales
+
+C7     Caractérisation et restauration d'une tête de bassin versant pilote                     01/01/2021         01/01/2022         31/12/2027         ETPB Eaux et Vilaine                      195 915             127 345         65%
+
+       Restauration d'une masse d'eau en mobilisant les leviers hydromorphologiques de
+C11b                                                                                           01/01/2021         01/01/2021         31/12/2027         Syndicat du bassin de l'Oudon            2 000 000           1 000 000        50%
+       gouvernance, de la sensibilisation et d'acquisition de connaissances
+
+C12    Renaturation du bassin versant du Trézon                                                01/01/2021         01/10/2021         31/12/2027         EPTB Sèvre Nantaise                      1 380 528            526 660         38%
+       Conduite des actions issues de l'action C18 avec l'appel à projet vers de nouveaux      Enveloppe répartie entre les actions C19a , C19
+C19                                                                                                                                                     Région                                   3 000 000            650 000         22%
+       acteurs                                                                                 b et C19 c après appel à projet
+C19a   Programme renforcé et intégré sur la masse d'eau du Jeu                                 01/01/2024         22/04/2024         31/12/2027         Syndicat Y                                932 470             112 450         12%
+                                                                                                                                                        Syndicat Mixte Bassin Authion et ses
+C19b   Projet intégré et collectif pour la reconquête de la Riverolle                          01/01/2025         01/01/2025         31/12/2027                                                   743 862             104 949         14%
+                                                                                                                                                         Affluents
+       Projet de réduction du risque inondation dans le bourg de Champigné par la
+C19c   restauration fonctionnelle des cours d'eau du Piron et des Loges du Piron à             01/01/2025         01/01/2025         31/12/2026         Syndicat Z                                686 908             206 073         30%
+       Champigné
+
+                 Source : CRC des Pays de la Loire, d’après les données de la région
+
+
+
+
+                                                                                                                               17
+ LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                             EUROPÉEN LIFE
+
+
+
+
+1.1.3 Le rôle incontesté de la région dans la conduite du projet
+
+       La région est bénéficiaire coordinatrice du projet. Elle est donc la responsable principale
+du projet dont elle assure la coordination opérationnelle et la gestion administrative et
+financière, ce qui n’a jamais été remis en cause par les partenaires rencontrés.
+       Il ressort en effet des échanges avec ceux-ci que, de par son positionnement territorial,
+ses compétences et les moyens tant financiers qu’administratifs dont elle dispose, la région est
+la mieux placée pour porter un projet d’une telle envergure.
+        Ainsi, elle a animé la réflexion autour de ce projet, dès 2017, en collaboration avec les
+services de l’État et de l’agence de l’eau Loire-Bretagne, cette collaboration ayant permis de
+vérifier la pertinence des actions du projet par rapport aux politiques publiques nationales.
+        La région est également la mieux positionnée pour porter toute l’ingénierie relative au
+montage de ce dossier complexe. Après un premier refus du dossier de candidature par la
+Commission européenne, la région a repris son projet avec l’aide d’un prestataire. Une seconde
+proposition a ainsi été déposée en avril 2019. La validation du dossier, puis la signature de la
+convention de subventionnement par tous les partenaires bénéficiaires est intervenue au cours
+de l’automne 2020.
+       L’exécution de la convention exige un suivi particulièrement rigoureux et technique,
+des échanges avec les acteurs locaux et l’autorité de contrôle européenne (CINEA). En l’espèce,
+compte tenu de son expertise en matière de gestion des fonds européens, la région était en
+mesure d’assurer l’ingénierie administrative associée à ce suivi. Ses capacités ont notamment
+été sollicitées lors de la passation d’un premier avenant en juin 2023 pour intégrer
+Le Mans Métropole en remplacement d’un partenaire qui a abandonné le projet.
+
+
+1.2 Une organisation et une coordination qui s’inscrivent dans une
+    démarche partenariale
+
+        Afin de répondre à sa mission, la région a mis en place une comitologie, une
+structuration interne et des modalités de partenariat transparentes, lisibles, opérationnelles et
+qui recueillent, dans l’ensemble, la satisfaction des partenaires interrogés.
+
+           ➢ La comitologie et le dialogue de gestion mis en place par la région
+
+       Le pilotage et la coordination du projet se traduisent tout d’abord par l’instauration de
+plusieurs instances réunissant les bénéficiaires associés.
+        Le comité des partenaires (COPAR), instance politique composée des élus et chargés de
+mission, se réunit une fois par an. Il a pour objectifs le partage des avancées et réussites des
+différentes actions, ainsi que la connaissance mutuelle des partenaires. Le COPAR est
+l’instance dans laquelle sont validées les évolutions du projet comme l’intégration de nouveaux
+partenaires.
+
+
+
+
+                                               18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le comité technique (COTECH) comprend les chargés de mission administratifs et
+techniques. Il accompagne à la mise en œuvre du projet européen (sur les plans administratif,
+financier et technique). Il permet d’organiser des temps d’échanges, de capitaliser les différents
+retours d’expérience. Sa fréquence de réunion est plus élevée que le COPAR (trois comités
+techniques organisés en 2023 et 2024).
+         La conférence ligérienne de l’eau, instance non exclusive à REVERS’EAU et dédiée à
+la mise en œuvre de la politique de l’eau régionale, se réunit en moyenne une fois par an. Elle
+n’a pas de pouvoir décisionnel à ce jour, et est composée d’élus locaux, d’agents des services
+de l’État, de représentants d’associations, d’organismes consulaires, de coopératives agricoles,
+et de l’agence de l’eau. À noter que l’action C13 du projet qui visait à la transformer en instance
+décisionnelle est devenue caduque. Le choix actuel est de maintenir une instance ouverte, de
+dialogue et la plus participative possible.
+        Une collaboration étroite est assurée avec les services de l’État (DREAL) et l’agence de
+l’eau Loire-Bretagne qui participent au comité de pilotage et au COPAR. Des réunions
+trimestrielles ont lieu avec la cellule LIFE REVERS’EAU pour faire le point sur l’avancement
+du projet et des différentes actions.
+       Cette comitologie et la fréquence de ses réunions paraissent suffisantes pour les
+partenaires rencontrés. Elles permettent d’obtenir la mobilisation des élus. Les réunions de ces
+instances ont été espacées en 2025 et 2026, dans l’attente de la conclusion de l’avenant n° 2 à
+la convention de subventionnement. Cette validation est nécessaire pour entériner l’intégration
+de nouveaux partenaires, ainsi que le dépôt du deuxième rapport intermédiaire de suivi qui
+déclenche le versement par la Commission de la deuxième tranche de subvention.
+         Il convient de noter qu’au sein de cette comitologie portée par la région Pays de la Loire,
+co-existent plusieurs instances de gouvernance et de pilotage de la politique de l’eau sur le
+territoire régional et notamment le comité stratégique régional de l’eau, décliné en comités
+départementaux de l’eau. Les commissions locales de l’eau régissent, quant à elles, la mise en
+œuvre des schémas d’aménagement et de gestion des eaux à l’échelle de chaque sous-bassins
+hydrographiques (cf. schéma n° 1 ci-dessous). La comitologie portée par la région se superpose
+donc à une gouvernance complexe dont il convient d’assurer la juste articulation.
+
+
+
+
+                                                19
+  LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                              EUROPÉEN LIFE
+
+
+
+    Schéma n° 1 : Schéma de gouvernance de la politique de l’eau dans la région Pays de la Loire
+
+
+
+
+Source : Site internet de la direction régionale de l’environnement, de l’aménagement et du logement Pays de la
+Loire
+
+       Enfin, outre le suivi bilatéral semestriel, technique et financier, organisé avec chacun
+des partenaires qui répondent dans l’ensemble aux attendus (cf. infra), les agents de la cellule
+LIFE REVERS’EAU sont disponibles selon les besoins.
+
+
+
+
+                                                      20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Au total, l’implication des partenaires est réelle, soutenue par le fait qu’ils ont tous
+répondu volontairement aux appels à projets. Même si le projet s’inscrit dans la durée et qu’une
+lassitude peut parfois s’installer face au reporting exigé, les enjeux associés sont suffisamment
+importants pour maintenir la dynamique.
+        Par ailleurs, il ressort du contrôle de la chambre qu’il n’y a pas de véritable communauté
+de travail en dehors de cette comitologie, même si certains des partenaires interrogés peuvent
+avoir des échanges avec des partenaires voisins géographiquement. Des journées de travail ont
+pu être organisées entre les partenaires, à l’initiative de la région. Une autre réunion de ce type
+est programmée à l’automne 2026. Ces évènements ne suffisent pas, à eux-seuls, à identifier
+une telle communauté.
+
+    ➢ Des moyens humains dédiés au projet LIFE REVERS’EAU
+
+       La région s’est professionnalisée afin de porter ses actions et d’assurer son rôle de
+coordinateur. Une équipe projet LIFE REVERS’EAU a été créée, intégrée au service eau,
+biodiversité, déchets de la direction de la transition écologique et énergétique de la région.
+        Cette équipe pilote et anime les actions de la région et de ses partenaires, anime
+également le réseau des bénéficiaires associés. Elle fait le lien avec les co-financeurs (AELB
+en particulier), ainsi que les partenaires institutionnels (DREAL et UE).
+        Elle est composée de trois agents à temps plein, dont deux contractuels, sous la
+supervision de la cheffe de service qui consacre, en moyenne, environ 20 % de son temps de
+travail au projet LIFE REVERS’EAU :
+            •   une personne chargée de projet qui assure le pilotage des actions conduites en
+                propre par la région et en charge de la communication et du networking ;
+            •   une personne chargée de projet qui assure le suivi et la coordination des actions
+                des partenaires ;
+            •   une personne chargée de projet qui assure la coordination administrative et
+                financière du projet.
+
+        L’équipe s’appuie ponctuellement sur des personnes ressources dans les autres services
+de la région.
+       Depuis le début du projet, le service a pu rencontrer des difficultés pour assurer sans
+discontinuité son niveau d’intervention en raison du turn-over sur certains postes. Selon les
+partenaires interrogés dans le cadre du contrôle, cette situation n’a pas eu de répercussion
+majeure sur le suivi qualitatif de leur action par la région, l’assistance technique étant assurée.
+        Afin de sécuriser le suivi du projet sur les plans administratif et financier et d’avoir une
+expertise technique complémentaire, la région a fait le choix de recourir à un prestaire pour
+opérer un contrôle de premier niveau sur les justificatifs que les partenaires bénéficiaires
+doivent produire à la région. Ce prestataire effectue également des relances si nécessaire. La
+région réitère, dans un second temps, ce même contrôle et les relances éventuellement
+associées. Si ce format permet de sécuriser les flux entre les partenaires et la région, l’efficience
+de cette organisation pourrait, sur le long terme et pour partie, être réinterrogée (cf. partie 3.1.1).
+
+
+
+
+                                                  21
+  LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                              EUROPÉEN LIFE
+
+
+
+           ➢ La création de moyens dédiés à la remontée d’information par les partenaires à
+             la région
+
+       Les partenaires de la région disposent de deux canaux pour transmettre les éléments
+prévus pour justifier, sur les plans administratif et technique, la réalisation de leurs actions,
+selon une échéance semestrielle.
+        Tout d’abord, le suivi administratif (personnel, marchés, dépenses de tous ordres) est
+opéré grâce à un outil de type Sharepoint. La plateforme LIFE REVERS’EAU a été créée à la
+demande de la région pour piloter le projet et avoir les remontées et pièces justificatives des
+partenaires bénéficiaires qui les versent directement dans l’applicatif. Cet outil a été construit
+en interne avec l’aide d’un prestataire (pour un coût de 77 000 € TTC) sur la base d’un cahier
+des charges prenant en compte les attendus du programme LIFE. Outre le versement de pièces,
+il permet l’extraction de données selon les modalités de présentation demandées dans le cadre
+du reporting à faire auprès de l’autorité de contrôle (CINEA).
+       Le suivi technique est, quant à lui, opéré par la région via un canal Teams spécifique,
+sécurisé, permettant à chaque partenaire de déposer ses rapports techniques, selon un format
+prédéfini, ainsi que l’ensemble des livrables exigés (photos, rapports, indicateurs de suivi, etc.).
+       Ces outils sont opérationnels, ergonomiques et faciles d’utilisation. Ils permettent à la
+région de disposer des éléments pour assurer le suivi des actions.
+
+           ➢ L’instauration d’un cadre juridique précis et didactique pour régir les relations
+             avec les partenaires bénéficiaires
+
+       La région a organisé ses relations avec les partenaires bénéficiaires dans un cadre
+procédural formalisé. Elle a ainsi élaboré et signé une convention bilatérale avec chacun d’entre
+eux, à laquelle a été annexé un guide administratif et financier précisant les obligations
+respectives des parties.
+         Chaque convention de coopération pose le cadre des relations financières entre les
+parties et récapitule les documents contractuels (dont la fiche action, les lignes directrices et
+financières, les modèles de rapport financier et technique, le plan de financement indicatif, la
+liste indicative des pièces justificatives à fournir par type de dépenses).
+        Le rôle et les obligations de la région en tant que bénéficiaire coordonnateur y sont
+décrits (lien avec la Commission européenne et le bénéficiaire, reporting attendu), de même
+que le rôle et les obligations du bénéficiaire associé (information et collaboration avec la région,
+suivi à opérer et pièces justificatives à transmettre selon une fréquentation définie).
+         La gouvernance du suivi du projet et des actions est abordée, de même que les modalités
+de financement de l’action, les modalités d’avenant, la communication à opérer, le contrôle de
+l’utilisation de la subvention, la conservation des pièces justificatives, les visites sur place, les
+modalités de remboursement de la subvention, la résiliation de la convention.
+       S’agissant du guide administratif et financier, son contenu reprend les lignes directrices
+fournies par la Commission. Il concerne les informations relatives aux coûts en personnel qui
+doivent être remontées, l’enregistrement des temps de travail, les procédures de commande
+publique à suivre, la facturation, l’utilisation des logos.
+
+
+
+
+                                                 22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Ce guide a été présenté lors des premiers COTECH. Il n’y a aucune ambiguïté
+concernant les données qui doivent être remontées à la région et les démarches de reporting
+attendues de la part des partenaires.
+
+1.3 Une communication qui véhicule une identité forte et une cohérence de
+    projet
+
+       Afin de valoriser les actions et de promouvoir les résultats du projet
+LIFE REVERS’EAU, une action dédiée à la création de supports de communication (action E1)
+est prévue. Les différents outils de communication doivent venir en appui à l’ensemble des
+actions, participer à la réplicabilité14 des actions et faire connaître et valoriser le projet.
+       Dans cette optique, un kit de communication standard a été remis à chaque bénéficiaire.
+La région a élaboré une charte graphique et un cartouche comprenant tous les logos obligatoires,
+dont un créé spécifiquement pour le projet. Une plaquette de présentation du projet a été
+élaborée et diffusée au début du projet et une newsletter annuelle est prévue. Le coût de
+l’ensemble de ces prestations s’élève à 30 614 € TTC, pour les exercices 2021 à 2025.
+        La région a eu également comme obligation de créer un site web dédié au projet
+REVERS’EAU, avec le recours à un prestataire (20 766 € TTC, comprenant les coûts
+d’hébergement du site, pour les exercices 2021 à 2025). Ce site, facilement accessible au grand
+public, doit présenter le projet, les partenaires et leurs actions dans des rubriques dédiées.
+        Ces pages exposent les actions et leur budget au moment du démarrage de
+LIFE REVERS’EAU. Elles ne seront, cependant, mises à jour qu’à l’échéance du projet. Des
+vidéos des liens renvoyant aux sites des partenaires peuvent être prévus. Ces liens ne sont pas
+toujours opérationnels, comme cela a été le cas pour le lien renvoyant à la boîte à outils créée
+par la chambre régionale d’agriculture non accessible pendant le contrôle de la chambre. En
+réponse aux observations provisoires, la région et la chambre d’agriculture ont démontré que
+ce lien était désormais actif.
+       Les actualités relatives à l’avancée des actions sont communiquées dans une rubrique
+« actualités » qui est mise régulièrement à jour par un chargé de mission de la cellule
+REVERS’EAU.
+        Le fait que tous les évènements et informations, toutes actions confondues, soient postés
+chronologiquement dans cette rubrique rend peu aisée la reconstitution de l’état d’avancement
+des actions, car il convient de naviguer sur toutes les pages de la rubrique « actualités » pour en
+reconstituer le fil individuel. Or, la réplication de ces articles dans la rubrique relative au suivi
+de chaque action permettrait de mieux les répertorier et de faciliter la lecture du projet dans la
+durée.
+        Concernant les projets des partenaires rencontrés, la visibilité du financement européen
+dont ils bénéficient est variable sur leur site internet respectif. L’information du financement
+européen des actions peut même ne pas être mentionnée du tout sur le site (par ex. AELB). Les
+pièces échantillonnées, remises à la région dans le cadre du reporting technique, montrent en
+revanche que l’affichage est bien assuré sur le terrain lorsque l’action concerne des travaux ou
+la production de documents destinés à être diffusés.
+
+
+14
+     Capacité d'un processus ou d'une expérience à être reproduit fidèlement dans des conditions identiques.
+
+
+
+
+                                                         23
+ LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                             EUROPÉEN LIFE
+
+
+
+       En outre, des partenaires interrogés ont indiqué qu’ils pouvaient solliciter les chargés de
+mission de la région pour vérifier que la communication réalisée répondait aux exigences de la
+Commission européenne.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      LIFE REVERS’EAU est un projet intégré visant à la reconquête du bon état écologique
+des masses d’eau en Pays de la Loire. En 2019, la France enregistrait un taux de 43,1 % de
+masses d’eau qualifiées de bon état écologique, contre seulement 11 % en Pays de la Loire.
+       13 partenaires, potentiellement 16 à court-terme, sont regroupés. Ils portent 32 à
+36 actions concourant à améliorer la qualité, l’hydromorphologie, la continuité écologique des
+masses d’eau mais contribuant aussi à la sensibilisation des acteurs ou à la recherche en
+géoscience.
+        Le projet REVERS’EAU vise l’amélioration de l’état écologique des masses d’eau du
+territoire régional. Il participe à la mise en œuvre de la directive cadre sur l’eau (DCE) sur le
+territoire. Ce projet se caractérise par sa dimension transversale et par une identité forte,
+véhiculée au travers de plusieurs supports de communication. Le soutien accordé par l’Union
+européenne au titre du programme LIFE pour financer une partie de ce projet offre un réel
+effet de levier aux investissements dans la politique de l’eau.
+       La région, en sa qualité de coordonnateur, assure l’accompagnement et le contrôle des
+partenaires/bénéficiaires. Le cadre des restitutions attendues et du dialogue de gestion
+orchestré par la région est cohérent et globalement adapté.
+       Les partenaires rencontrés dans le cadre du contrôle s’accordent en outre pour saluer
+le caractère fédérateur et la dynamique partenariale impulsés par la région.
+
+
+
+
+2 REVERS’EAU : UN PROJET AMBITIEUX
+
+2.1 Des résultats encore incertains
+
+2.1.1 La mesure de la performance des actions du projet est assurée par la mise en
+      place d’indicateurs, d’outils et de cibles
+
+      Afin de mesurer l’avancée et les effets de chacune des actions, la convention de
+subventionnement prévoit des jalons, livrables et résultats.
+        Selon la nature des actions, la production de documents peut être attendue par la
+Commission européenne, notamment des études, des thèses, des supports de communication,
+des guides méthodologiques ou encore la réalisation de procédures particulières (appels à
+projets, formations, sensibilisations).
+
+
+
+
+                                               24
+                 RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                         Des états des lieux (T0) et des analyses peuvent être aussi demandés, contenant le suivi
+                 d’indicateurs d’impact, comme ceux relatifs à la qualité biologique et physico-chimique de
+                 l’eau (oxygène, phosphore, nitrates, pesticides, etc.), au régime hydrologique (quantité et
+                 dynamisme de l’eau) ou encore à la morphologie des cours d’eau. Les partenaires sont libres de
+                 suivre d’autres indicateurs complémentaires en fonction de la nature de l’action qu’il porte.
+                        Le reporting que la région assure en sa qualité de coordonnateur auprès de l’autorité de
+                 contrôle CINEA doit obéir à un formalisme et un contenu prédéfinis.
+                        Ainsi, elle doit élaborer et transmettre des rapports intermédiaires au CINEA à l’issue
+                 de chaque phase du projet. Ces rapports doivent présenter des éléments administratifs et
+                 financiers, l’avancée de chacune des actions (faite à partir du reporting technique individuel),
+                 l’évaluation de ce qui a été réalisé et la pertinence environnementale des actions. Tous ces
+                 éléments doivent permettre à l’autorité de contrôle d’apprécier l’avancée et la performance du
+                 projet en cours d’exécution et de valider le versement de l’enveloppe de subvention
+                 correspondante.
+                        En outre, comme prévu dans la convention de subventionnement, la région doit
+                 transmettre des données spécifiques concernant la biodiversité et certains facteurs d’évolutions
+                 biologiques et physico-chimiques, via un outil de reporting défini par la Commission
+                 européenne.
+                         À l’aide d’un bureau d’études, la région avait établi au début du projet une méthodologie
+                 et des indicateurs dont la détermination a été influencée par l’objet même des actions
+                 (plantations de haies, restauration de cours d’eau, par exemple) ou leurs effets (diffusion de
+                 bonnes pratiques par exemple).
+
+                  Tableau n° 3 : Indicateurs posés par la région visant à évaluer les effets de LIFE REVERS’EAU sur
+                                              la biodiversité et le changement climatique
+
+  N°          Code         Nom de l'indicateur                                       C1       C3        C4         C5   C6    C7    C8    C10   C11a   C11b   C12   C16
+
+   1        BCC E.1        Densité des haies                                         +/-                                +/-   +/-   +/-         +/-    ++
+                           Évolution du nombre de personnes qui observent
+   2        BCC I.1
+                           le triton marbré
+                                                                                     +/-                                      +/-   +/-         +/-    ++     ++
+   3         BCC I.2       Le stockage du carbone par les haies                      +/-                                      +/-   +/-         +/-    ++
+   4        BCC I.3        Évolution du front de colonisation de l'anguille                                        ++   ++    +/-               ++     ++
+                           Évolution du nombre de personnes qui observent
+   5        BCC I.4
+                           le martin pêcheur d'Europe
+                                                                                     +/-                                +/-   +/-   +/-         +/-    ++
+   6        BCC I.5        Le stockage du carbone par les sols agricoles             +/-                                      +/-   +/-   +/-          ++
+   7        BCC I.6        Évolution des taxons rhéophiles                                                         ++   ++    +/-         ++    ++     ++     ++    +/-
+                           Évolution dans la probabilité d'impacts liés aux
+   8        BCC I.7.a
+                           forêts riveraines des rivières                                                               ++    +/-               ++     ++     ++
+                           Évolution dans la probabilité d'impacts liés à
+   9        BCC I.7b
+                           l'envasement des rivières
+                                                                                     +/-                           ++   ++    +/-   +/-   ++    ++     ++     ++
+                           Évolution dans la probabilité d'impacts liés à
+  10        BCC I.7c
+                           l'instabilité hydrologique                                                              ++   ++    +/-         ++    ++     ++     ++
+                           Évolution du nombre de publications scientifiques
+  11        BCC R.1
+                           et techniques                                                      ++        ++                                                          ++
+                           Nombre de cours d'eau bénéficiant d'un débit
+  12        BCC R.2        biologique minimal tenant compte du changement                               ++                                ++
+                           climatique
+
+
+
+ ! Actions C1, C7 et C8 : retombées indirectes, car il s'agit de la création ou de la diffusion de connaissances
+
+
+Légende : ++ action impactant directement l’indicateur | +/- : action impactant indirectement l’indicateur
+Source : CRC, d’après les données fournies par la région
+
+
+
+
+                                                                                                   25
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+         Cependant, en cours d’exécution du projet, la Commission a mis en place un nouvel
+outil et de nouveaux indicateurs (par exemple, « modification physique du lit, des berges, de la
+zone riveraine ou des rives d’un plan d’eau, en km²– réduire les pertes d’eau ou les
+prélèvements », « nombre d’obstacles supprimés ou modifiés », « networking – nombre de
+professionnels / experts du secteur »), imposant à la région l’adaptation de ses données.
+       Les effets socio-économiques du projet doivent également être suivis par la région :
+impacts économiques directs et indirects, mobilisation et participation des publics.
+       Pour procéder à ces différentes évaluations et élaborer les rapports, la région a recours
+à deux prestataires, pour un montant de 235 455 € TTC sur les exercices 2022 à 2025.
+
+2.1.2 Quelques résultats positifs, mais une incertitude quant à l’atteinte de l’objectif
+
+        En 2019, lors de l’élaboration du projet REVERS’EAU, le dernier état des masses dressé
+par l’agence de l’eau montrait que seuls 11 % des cours d’eau étaient identifiés en bon état en
+Pays de la Loire (causes majeures de ce mauvais état : pollution, prélèvements trop importants,
+rivières trop artificialisées), contre 24 % à l’échelle du bassin Loire-Bretagne. L’objectif fixé
+par le projet REVERS’EAU est de passer à 37 % des masses d’eau en bon état à l’horizon 2027
+en Pays de la Loire15.
+       Si l’objectif est louable et ambitieux, il convient de préciser que cet indicateur de l’état
+écologique des masses d’eau agrège de nombreux paramètres biologiques,
+hydromorphologiques et physico-chimiques. Si un seul des critères le constituant est qualifié
+de mauvais, il emporte l’appréciation globale de l’état écologique de la masse d’eau concernée,
+quand bien même d’autres paramètres peuvent avoir progressé.
+
+        Graphique n° 2 : Évolution du bon état écologique des masses d’eau en Pays de la Loire
+
+
+
+
+Source : site internet teo-paysdelaloire.fr, d’après les analyses réalisées par l’agence de l’eau Loire-Bretagne.
+
+
+
+
+15
+  Le site internet consacré au projet affiche ainsi, en septembre 2026, « 37 % : c’est l’objectif de masses d’eau
+superficielles en bon état écologique à l’horizon 2027 grâce à ce projet » (Accueil - Le projet LIFE REVERS'EAU
+en région Pays de la Loire). C’est également l’objectif affiché dans les documents conventionnels signés avec la
+Commission européenne (notamment p. 106 des annexes du « full proposal »).
+
+
+
+
+                                                        26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        En 2025, le nouvel état des lieux réalisé par l’agence de l’eau Loire-Bretagne montre
+que la tendance à la dégradation se poursuit. Pourtant, des progrès sont notés sur certaines
+pollutions comme les concentrations de nitrates (33 % des masses d’eau enregistrent une
+amélioration de ce paramètre et 6 % se dégradent). Au regard de cette nouvelle étude, 12 % des
+masses d’eau des Pays de la Loire disposeraient d’un bon état écologique. Des fragilités
+importantes et des tensions persistent voire se dégradent pour certaines masses d’eau
+(cf. graphique n° 2 et cartes n° 3).
+        Cependant, les effets des actions récemment mises en œuvre ne peuvent se traduire dans
+ces résultats à court terme (cf. infra).
+
+
+ Carte n° 3 : Comparaison de l’état écologique des eaux de surface entre 2019 (carte de gauche) et
+                            2025 (carte de droite) par masses d’eau
+
+
+
+
+Source : D’après données produites par l’agence de l’eau Loire-bretagne et mises à disposition par la DREAL
+
+
+        Pourtant, des actions structurantes dont l’incidence sur la qualité de la ressource en eau
+pourrait être décisive, ont d’ores et déjà été mises en œuvre. Elles participeront nécessairement
+à l’amélioration de la qualité écologique des cours d’eau sur le long terme. Peuvent, à ce titre,
+être cités, la plantation de plus de 9 km de haies, la restauration morphologique de cours d’eau
+comme le Chéran, les travaux en faveur de la continuité écologique (comme la suppression de
+plusieurs plans d’eau déconnectés), la renaturation de 3,1 km de cours d’eau sur le Trézon. Par
+ailleurs, un rapport fixant l’état des lieux initial « point zéro » de la qualité de l’eau a été produit
+par l’AELB, rapport qui permettra à l’échéance du projet d’évaluer l’impact des actions
+diligentées.
+
+
+
+
+                                                     27
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+
+              La place de la recherche académique dans le projet REVERS’EAU
+En parallèle des actions en faveur de la qualité des masses d’eau, une action portée par
+l’université d’Angers vise à comprendre les raisons du déficit en oxygène dissout constaté sur
+l’estuaire de la Loire. Ce facteur obère la migration de nombreux poissons.
+Les travaux des chercheurs du laboratoire de planétologie et géosciences ont déjà permis la
+production de plusieurs publications. Elles démontrent que les mouvements des sédiments
+notamment lors d’épisodes de fortes crues, influencent le cycle du fer et du manganèse, deux
+indicateurs du changement de l’état écologique du milieu.
+À terme, ces études pourront mener à des recommandations opérationnelles permettant
+d’identifier des leviers de réduction ou de compensation des épisodes d’anoxie16 et, in fine,
+assurer une meilleure circulation des espèces.
+
+
+2.1.3 Une appréciation des résultats qui nécessitera un temps long et dont
+      l’interprétation restera délicate
+
+        Le temps nécessaire pour évaluer les mesures récentes sera long alors que le nouveau
+schéma d’aménagement et de gestion des eaux (SDAGE 2022-2027) n’a été mis en œuvre que
+récemment. Or, l’analyse environnementale requiert une période longue (environ 10 ans) pour
+être pertinente et permettre de mesurer l’impact réel des actions engagées.
+       Par ailleurs, certaines actions soutenues comportent, par essence, un temps long de mise
+en œuvre. Huit ans ont ainsi été nécessaires pour finaliser les études avant d’entamer la phase
+travaux des 15 ouvrages installés par le syndicat mixte Vendée Sèvre Autizes (écluses, chaussée
+de moulin à eau, bras de contournement, etc.). En parallèle, les deux syndicats interrogés
+soulignent le temps nécessaire pour fédérer les acteurs incontournables du projet. Les
+opérations de reconquête du milieu aquatique et de continuité écologique des cours d’eau
+supposent l’adhésion de la population et des acteurs locaux, à commencer par les associations
+de pêcheurs et les propriétaires privés qui abritent certains ouvrages ou aménagements
+envisagés.
+        De surcroît et alors que la mesure des résultats requiert un temps long, plusieurs actions
+ont pris du retard, soit du fait de la crise sanitaire, soit en raison d’aléas climatiques dus à une
+alternance entre épisodes de sécheresse et de forte pluviométrie.
+        Cumulés, ces éléments expliquent pourquoi il sera encore difficile de compiler les
+résultats sept ans après le démarrage du projet, soit à l’horizon 2027.
+       Multifactorielle par nature, la qualité des masses d’eau est soumise à de nombreux
+facteurs exogènes que le projet LIFE REVERS’EAU ne pourra réguler à lui-seul. Le bon état
+écologique des cours d’eau du territoire est en effet tributaire de nombreux paramètres
+susceptibles d’évoluer indépendamment de la réalisation du projet : intensification et évolution
+des pratiques agricoles, aléas météorologiques, évolutions réglementaires ou des
+comportements sociaux, urbanisme et aménagement du territoire, etc.
+
+
+
+16
+     Manque d’oxygène.
+
+
+
+
+                                                28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Cet aspect rendra nécessairement délicate toute interprétation des résultats à venir. Le
+lien de causalité entre les actions portées par le projet et l’amélioration ou la dégradation
+écologique des masses d’eau pourra difficilement être établi. Pris isolément, certains paramètres
+pourront néanmoins être évalués plus sûrement : nombre de kilomètres de haies, évolution de
+la biodiversité grâce aux systèmes de vidéo-comptage installés sur certains sites (même si
+plusieurs facteurs peuvent également influer), etc.
+        Aussi, l’appréciation des résultats du projet se focalisera surtout sur l’évaluation des
+cibles et jalons atteints pour chacune des actions et chacun des partenaires. De ce point de vue,
+les dispositifs déployés pour mesurer les résultats sont de nature à rassurer sur la capacité de la
+région et de ses partenaires à répondre aux enjeux du projet.
+
+     La mesure des résultats à l’échelle de chaque partenaire – les exemples du syndicat du
+                bassin de l’Oudon et du syndicat mixte Vendée Sèvre Autizes
+
+Le syndicat du bassin de l’Oudon intègre un observatoire de la qualité des eaux sur son
+périmètre géographique. Il réalise à ce titre des prélèvements réguliers et dispose de résultats
+d’analyses physico-chimiques permettant de suivre très précisément l’évolution du bon état
+écologique de ses cours d’eaux et notamment du Chéran. Plus de mille substances et paramètres
+sont ainsi dosés. Parmi eux, sont notamment observées les concentrations de nitrates qui
+diminuent doucement sur la période 2019-2025 alors que les concentrations de phosphores ou
+de cuivre progressent (cf. annexe n° 3). Le syndicat dose également de nombreux résidus
+pharmaceutiques ou perturbateurs endocriniens. Enfin, les pollutions aux pesticides sont
+surveillées au travers de très nombreuses molécules. Bien que quelques stations de prélèvement
+demeurent en deçà de l’objectif, le syndicat relève, pour l’ensemble du sous-bassin, une baisse
+significative de ces polluants par rapport aux années 1990.
+Le syndicat mixte Vendée Sèvre Autizes a, quant à lui, déployé des systèmes de
+vidéo-comptage pour apprécier les évolutions populationnelles en lien avec la construction ou
+la réhabilitation d’ouvrage. Le syndicat mixte précise le caractère coûteux de ces dispositifs :
+3 000 à 5 000 € par installation.
+
+2.1.4 Le timide déploiement des actions de sensibilisation
+        Plusieurs actions visent la sensibilisation des populations et des acteurs du territoire
+vis-à-vis des enjeux de la ressource en eau.
+       Parmi elles, des kits pédagogiques à destination des lycéens ont été produits (action E5
+portée par la région). Ces outils se déclinent en deux formats : des modules pédagogiques de
+cinq séances de 2 à 3 heures chacune et un escape-game.
+         Les supports créés sont très complets et de qualité. Cependant, et bien que modulables,
+le réalisme de leur usage a probablement été insuffisamment questionné, au minimum pour les
+modules pédagogiques dont l’investissement en durée apparaît important (10 à 15 heures pour
+réaliser les cinq modules quand le volume de cours de SVT en seconde générale est de
+54 heures). En outre, des outils similaires téléchargeables gratuitement existent déjà, comme
+par exemple les livres de bord et fascicules développés par l’agence de l’eau
+Seine-Normandie17.
+
+
+17
+     https://www.eau-seine-normandie.fr/enseignants-formateurs/outils-pedagogiques.
+
+
+
+
+                                                       29
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+        En 2024, 171 lycéens et 11 enseignants de la région Pays de la Loire ont participé à la
+phase test du kit pédagogique. En juin 2026, 20 sessions d’escape-game étaient ou avaient été
+programmées au cours de l’année scolaire 2025-2026. Ce second format, plus ludique et plus
+court, semble plus facile à déployer. À l’été 2026, la région dénombrait 196 téléchargements
+pour l’ensemble de ces ressources pédagogiques depuis leur publication en janvier 2025
+(escape-game et modules pédagogiques).
+         Par ailleurs, le déploiement de la boîte à outils produite par la chambre d’agriculture à
+destination des agriculteurs se révèle timide (action C10) : lors du contrôle de la chambre, le
+lien internet de téléchargement ne fonctionnait pas, ni depuis le site REVERS’EAU, ni depuis
+le site internet de la chambre d’agriculture. En décembre 2022, les statistiques de consultation
+faisaient tout de même état de 1 551 téléchargements depuis le 1er janvier 2022.
+        Parmi les actions de sensibilisation, figure l’action de formation de 100 élus du territoire
+(action C14 portée par la région). Cette action, qui ne paraît pas comporter de difficulté majeure,
+n’avait pas encore été mise en œuvre mi-2026 lors du contrôle de la chambre, alors que son
+démarrage était initialement projeté en 2021. En réponse aux observations provisoires,
+l’ordonnatrice en fonctions précise qu’en accord avec CINEA, il a été décidé de débuter cette
+action après les élections municipales de 2026 pour s’adresser aux nouveaux élus. Elle sera
+opérationnelle au second semestre 2026, sur la base d’un état des lieux des formations existantes
+et des besoins de formation des élus en cours de réalisation.
+        En parallèle, quelques mesures ont en revanche bien été déployées et sont à ce jour
+effectives. C’est notamment le cas des actions de communication entreprises sur les sentiers de
+randonnées de la Sèvre nantaise (action E 3 portée par l’EPTB Sèvre nantaise).
+       En somme, les actions de sensibilisation, si elles sont solides dans leur objet comme
+dans leur contenu, demeurent dans l’ensemble et au stade du contrôle de la chambre, encore
+timides dans leur diffusion. Dès lors, mi-2026, l’objectif de sensibilisation de plus de
+60 000 personnes à l’horizon 2027 paraît compromis.
+
+2.1.5 Certains effets non souhaités peuvent altérer les résultats du projet et de la
+      politique de l’eau en général
+
+       Comme décrit supra, certains facteurs exogènes sont susceptibles d’affecter la qualité
+de la ressource en eau. Parmi eux, les comportements des populations comme des
+professionnels se singularisent.
+       Or, certains aménagements financés par le projet REVERS’EAU peuvent
+involontairement renforcer les comportements négligents voire frauduleux. C’est ainsi que les
+« passes à anguilles »18 installées par le syndicat Vendée Sèvre Autizes afin de restaurer la
+continuité écologique peuvent, contrairement à l’effet recherché, faciliter les actions de
+braconnage de la civelle (action C5).
+
+
+
+
+18
+  Une passe à poissons est un dispositif permettant aux poissons - grands et petits migrateurs - de franchir un
+obstacle créé par l’être humain sur un cours d’eau.
+
+
+
+
+                                                      30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Cet exemple, démontre l’intérêt d’une grande concertation des différents acteurs de la
+politique de l’eau (associations de pêcheurs, chambre d’agriculture notamment, police de l’eau,
+etc.). En l’espèce, en 2024, la direction régionale de l’environnement, de l’aménagement et du
+logement (DREAL) Pays de la Loire dénombre 249 contrôles menés par l’office français pour
+la biodiversité en lien avec le braconnage et le trafic de la pêche. Neuf procès-verbaux de
+constatation et 27 amendes forfaitaires ont été recensés à ce titre sur la région en 2024.
+        De même, toujours à titre d’exemple, les contrôles assurés par les services de la
+préfecture sur les pollutions par les nitrates d’origine agricole ou sur l’emploi des pesticides
+font ressortir une fréquence importante de non-conformité (respectivement 60,4 % et 50,2 %
+des contrôles en 2024). Ces constats plaident pour l’appui renforcé des services de l’État et plus
+particulièrement de la police de l’eau en complémentarité de toute action en faveur de
+l’amélioration de la qualité de l’eau. La pression exercée par l’intensité des contrôles participe
+incontestablement à la préservation des milieux.
+        Ces effets non souhaités ne paraissent toutefois pas avoir été spécifiquement identifiés
+dans les documents de programmation ni coordonnés avec les plans de contrôle des services de
+l’État. En réponse aux observations provisoires, l’ordonnatrice en fonctions précise que cette
+identification appartient aux porteurs de projet dans la phase des études préalables. Cependant,
+compte tenu de la mobilisation partenariale qu’ils sous-tendent, une plus grande anticipation
+des comportements délétères persistants ou, involontairement facilités par ces aménagements,
+doit être adossée de manière plus systématique aux travaux effectués en comitologie. En effet,
+pour garantir l’efficacité des mesures prises, la coordination des services de la police de l’eau
+seront déterminants.
+
+2.2 La fragile pérennité du projet
+        Pour assurer la pérennité d’un investissement, tout équipement, toute installation ou tout
+aménagement s’accompagne nécessairement d’une charge de fonctionnement, même minimale.
+Le rétablissement de la morphologie des cours d’eau induit par exemple une surveillance de la
+végétation, pour la gestion des espèces envahissantes, pour vérifier les installations après des
+épisodes de crues, d’inondation ou de tempête. Les ouvrages et aménagements permettant la
+continuité écologique des cours d’eau nécessitent également une vigilance et une maintenance
+minimales. Les investissements numériques ou de nature immatérielle comme les études
+sociologiques, universitaires ou le suivi et l’évaluation des cours d’eau, exigent une réelle
+projection de leur actualisation et de la capacité des acteurs du territoire à les promouvoir dans
+la durée.
+       Or, le projet LIFEREVERS’EAU ignore les charges de fonctionnement et d’entretien
+induites par les investissements qu’il finance. Comme observé sur les quelques actions déjà
+mises en œuvre, même la maintenance d’un lien internet pour la diffusion des supports
+numériques produits n’est pas garantie.
+       S’agissant des ouvrages réalisés sur le domaine public, les partenaires rencontrés
+indiquent que leur entretien serait prévu dans le budget de fonctionnement de la collectivité ou
+de l’établissement. Cependant cet aspect n’est pas vérifié dans le cadre du projet
+REVERS’EAU. D’ailleurs, ce sujet apparaît particulièrement fragile dès lors que cet entretien
+dépend d’une personne tierce.
+
+
+
+
+                                               31
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+        C’est plus spécifiquement le cas des ouvrages et aménagements réalisés sur propriété
+privée19. Si des conventions sont établies avec les propriétaires les engageant, en théorie, à
+assurer un entretien minimal des aménagements réalisés sur leur terrain, en pratique, rien ne les
+y incite ni ne les y contraint. Les conventions ne peuvent en effet intégrer de dimension
+coercitive en l’absence de contrat indemnisant cette charge potentielle. Or, tout agencement de
+terrain ou toute installation requiert une maintenance minimale (par exemple : feuilles qui
+viendraient s’entasser et obstruer l’écoulement en amont ou en aval d’un ouvrage).
+        En matière de réplicabilité, composante associée à la pérennité d’un projet, la diffusion
+des bonnes pratiques et des actions menées ne paraît pas toujours garantie. Dans sa réponse aux
+observations provisoires, l’ordonnatrice en fonctions précise que ce point fera l’objet d’une
+attention particulière dans la phase finale du programme.
+        Quelques actions paraissent néanmoins permettre une relative réplicabilité. Cette
+dimension est d’ailleurs exigée par le programme LIFE et formellement prévue pour quatre
+actions du projet. C’est notamment le cas de l’action C4 relative aux études réalisées par le
+syndicat du bassin de l’Oudon. Une transposition de la méthode alliant étude sociologique et
+conditions de réussite de la concertation est en cours dans le bassin du Cher et devrait être
+dupliquée sur les autres sous-bassins de la Vilaine dont quatre étaient en cours lors du contrôle
+de la chambre. Par ailleurs, la boîte à outils créée par la chambre régionale d’agriculture fait
+l’objet d’une diffusion auprès de ses partenaires et des collectivités locales concernées.
+
+
+__________ ____________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Le projet REVERS’EAU pose, pour la région Pays de la Loire, un objectif de 37 % des
+masses d’eau en bon état écologique à l’horizon 2027. Au regard de l’état des lieux dressé par
+l’agence de l’eau en 2025, l’atteinte de cet objectif à l’horizon 2027 paraît compromis.
+       Pour autant, les investissements déjà entrepris devraient, sur le long terme, participer
+à l’amélioration de la qualité des eaux de la région. Certaines actions comme les kilomètres de
+haie plantés, les ouvrages réalisés en faveur de la continuité écologique des cours d’eau ou les
+travaux en direction de l’hydromorphologie contribueront de manière structurante à
+l’amélioration de la qualité des masses d’eau. En parallèle, si les actions de sensibilisation
+apparaissent solides dans leur contenu, elles demeurent encore timides dans leur diffusion.
+        En outre, la région devra veiller à la bonne coordination des actions menées avec la
+police de l’eau, certains comportements étant susceptibles d’annuler les effets souhaités des
+investissements réalisés. Enfin, la pérennité des aménagements et des installations semble
+fragile à défaut de maîtrise ou d’anticipation de leur entretien. De même, la réplicabilité des
+actions menées pourrait être davantage recherchée dès le démarrage des projets.
+
+
+
+
+19
+   Plusieurs investissements sont réalisés sur des exploitations agricoles ou sur des terrains privés notamment par
+le syndicat de l’Oudon.
+
+
+
+
+                                                        32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3 REVERS’EAU : UN SOUTIEN EUROPÉEN COMPLEXE
+  OFFRANT CEPENDANT DE RÉELLES SOUPLESSES
+
+3.1 La coordination et la gestion du projet : une mission complexe et
+    coûteuse
+
+3.1.1 Une mission de coordination et une ingénierie administrative coûteuses pour
+      les finances publiques
+
+       La coordination et l’ingénierie administrative d’un projet aussi ample que
+LIFE REVERS’EAU s’avèrent coûteuses. Si, au final, le reste à charge estimé par la région
+s’élève à 303 147 €, le montant total estimé de ces missions pour les deniers publics est de
+1,51 M€, soit environ 10 % du coût total du projet, étant précisé que ce montant ne tient pas
+compte des coûts de gestion pour les partenaires bénéficiaires qui doivent disposer de
+personnels compétents pour suivre le pilotage technique, administratif et financier de leurs
+actions.
+
+     Tableau n° 4 : Coût estimé par la région des actions relatives à la coordination du projet
+                                      LIFE REVERS’EAU
+
+                            Actions                  Coût estimé   Subvention demandée   En %
+
+             Mobilisation       de       nouveaux
+             partenaires :     les      opérateurs
+       A1                                             74 700 €           59 760 €        80%
+             économiques agricoles et agro-
+             alimentaires du territoire
+       C18   Appel à projet vers les territoires      16 500 €           13 200 €        80%
+             Stratégie de réplicabilité au niveau
+       C20                                            46 880 €           37 504 €        80%
+             national et européen
+             Evaluation         de        l'impact
+             environnemental des actions menées
+       D1    dans le projet LIFE REVERS’EAU           261 200 €         208 960 €        80%
+             (biodiversité     et     changement
+             climatique)
+             Évaluation de l'impact socio-
+       D3                                             133 080 €         106 464 €        80%
+             économique du PI REVERS’EAU
+             Compilation des données dans le
+       D4                                             23 600 €           18 880 €        80%
+             webtool KPI
+             Création     des    supports     de
+       E1                                             213 276 €         170 621 €        80%
+             communication
+             Valorisation du projet LIFE
+       E2    REVERS’EAU au sein des réseaux           119 170 €          95 336 €        80%
+             nationaux et européens (networking)
+             Gestion et coordination du projet et
+       F1                                             627 330 €         501 864 €        80%
+             ses avancées
+
+             TOTAL                                   1 515 736 €       1 212 589 €
+
+
+     Source : CRC, d’après les données de la région
+
+
+
+
+                                                         33
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+        Parmi les dépenses supportées par la région dans le cadre de l’action F1 « gestion et
+coordination du projet et ses avancées », la chambre note la création de l’interface de gestion
+des données administratives avec les partenaires LIFE REVERS’EAU, pour un montant de
+77 000 € TTC et le recours à un prestataire externe pour aider à la vérification des documents
+et informations transmises. À la date de rédaction de ce rapport, 66 000 € TTC ont été dépensés
+pour réaliser cette prestation en 2024 et 2025. Ce poste de dépense est appelé à augmenter
+jusqu’à la fin du projet, en fonction des besoins de la collectivité.
+         Toujours dans le cadre de cette action F1 et des actions E1 et E2 relatives à la
+communication sur le projet et au networking, la région a déclaré à la Commission européenne
+pour les exercices 2021 à 2025 une masse salariale de 843 127 €, charges comprises. La
+chambre relève que ce montant doit être complété de la réalité des charges constatées. En effet,
+la liste des agents de la région travaillant sur le projet LIFE REVERS’EAU ne fait pas apparaître
+l’encadrement assuré par la cheffe du service Eau.
+       Sur la base d’une estimation de 20 % du temps de travail de cette personne, les coûts
+RH de gestion du projet devraient être majorés d’environ 22 000 € (charges comprises) par an.
+Depuis 2021, ce sont donc au minimum 111 000 € qui auraient dû être comptabilisés en plus
+(154 000 € pour toute la durée du projet).
+        Le montant réel des coûts directs RH au 31 décembre 2025 est donc estimé par la
+chambre à 954 127 €, auquel doivent être ajoutées les charges indirectes, à hauteur de 15 %20.
+Cette évaluation porte le coût total des ressources humaines affectées à la gestion et à la
+coordination du projet à une estimation de 1,09 M€ sur cette période. Pour mémoire, le coût
+initialement estimé des actions E1, E2 et F1 était de 959 776 €, subventionné à hauteur de 80 %.
+Tout dépassement de l’enveloppe restera à la charge de la région, à moins que celle-ci puisse
+obtenir des ajustements dans le cadre des avenants qu’elle conclut avec la Commission
+européenne.
+
+3.1.2 Un accompagnement et un contrôle dans un contexte partenarial
+
+        En sus des livrables produits et des restitutions techniques régulièrement transmises, la
+région vérifie auprès de ses partenaires l’ensemble des pièces administratives relatives aux
+marchés et aux dépenses de personnels. Ce contrôle vise tout autant à anticiper les demandes
+de l’autorité de contrôle CINEA qu’à s’assurer que les partenaires ont bien tous les éléments
+nécessaires pour obtenir le versement des subventions. Un double regard est effectué avec une
+première analyse par un prestataire, puis une seconde vérification par le service.
+        Ce format de double contrôle exhaustif choisi par la région n’est pas exigé par la
+Commission européenne. Même si ce double contrôle constitue une sécurité, une gradation des
+diligences, appuyée sur une analyse des risques, pourrait être envisagée au fil du projet et au
+regard de la qualité des restitutions et de l’expérience acquise par chacun des partenaires, tant
+en raison du coût de la prestation de service (66 000 € TTC depuis sa mise en place début 2024,
+pour les exercices 2024 et 2025) que des modalités du contrôle opéré par CINEA (cf. infra).
+
+
+
+
+20
+     Taux de charges indirectes tel qu’estimé par la région.
+
+
+
+
+                                                          34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Par ailleurs, afin de prévenir tout risque de double financement des actions, la cellule
+REVERS’EAU travaille régulièrement sur le financement des projets avec les autres services
+de la région qui pourraient être concernés, ainsi que tous les trois mois avec l’agence de l’eau
+(AELB) qui est un acteur majeur du financement de la politique de l’eau et du projet
+LIFE REVERS’EAU.
+       En parallèle de sa mission de coordination des bénéficiaires, la région est elle-même
+accompagnée par CINEA tout au long du projet, aussi bien pour la production des restitutions
+attendues que pour les négociations et la rédaction des avenants.
+        Par ailleurs, le contrôle de CINEA introduit une souplesse pour l’appréciation des
+résultats, dès lors que la région est en capacité de justifier les éventuels écarts avec les objectifs
+préalablement fixés.
+       Le temps de validation des avenants peut être relativement long. Alors que l’avenant
+permettant l’intégration de nouveaux partenaires au cours du projet était prévu dès son
+élaboration, ce paramètre temporel est susceptible d’altérer la mobilisation des acteurs et de
+suspendre certaines actions.
+       Pour autant, le dialogue de gestion avec l’autorité de contrôle, comme avec les
+partenaires bénéficiaires, s’inscrit dans une dynamique partenariale caractérisée par une relation
+de confiance entre tous les partenaires.
+       En parallèle et de manière plus informelle, un réseau s’est tissé entre les professionnels
+des régions participant à des projets LIFE notamment avec la région Grand Est, seule autre
+région française à porter un projet LIFE intégré avec le LIFE BIODIV’Est.
+
+3.2 Un suivi financier à renforcer
+
+    ➢ La gestion des flux financiers peut être suivie à l’échelle des projets
+
+       Les différents partenaires interrogés n’ont pas fait état de difficultés particulières
+concernant la gestion des avances, le préfinancement ayant été prévu dès le départ et constituant
+une véritable souplesse pour permettre le lancement des actions.
+        LIFE REVERS’EAU est fortement axé sur la réalisation de travaux en sites naturels. En
+conséquence, un dépassement des coûts projetés peut parfois être constaté en cours de
+réalisation. Au global cependant, la région a indiqué, au cours du contrôle, que les enveloppes
+projetées étaient respectées dans l’ensemble et que le financement des projets était assuré,
+compte tenu du taux de co-financement retenu.
+        Dans le cadre de la mission de coordination et de gestion du projet, les services de la
+région n’ont pas exprimé de difficulté particulière dans le suivi des différents flux financiers.
+Pourtant, les instruments de pilotage ne sont pas nombreux. La cellule dédiée a créé différents
+outils afin d’améliorer et de faciliter le suivi. En cours de finalisation, les éléments transmis à
+la chambre au cours du contrôle et en réponse aux observations provisoires, permettent
+effectivement d’entrevoir un suivi plus adéquat et plus fin des différents flux financiers.
+
+
+
+
+                                                 35
+     LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                                 EUROPÉEN LIFE
+
+
+
+       ➢   Le suivi comptable des charges et des produits des actions doit être renforcé
+
+        D’une façon générale, à l’échelle de l’ensemble des actions du projet, il apparaît difficile
+de retracer les charges supportées par la région ou les produits qu’elle perçoit pour elle-même
+comme leur temporalité à l’échelle du déroulé des actions, la région n’ayant pas mis en place
+de comptabilité analytique. Cette même observation s’applique pour les porteurs extérieurs à la
+région qui ne déversent que les dépenses éligibles au financement REVERS’EAU.
+       D’une part, si le titre de recettes correspondant au premier versement de subvention
+opéré par la Commission européenne est clairement identifiable (titre 5522 du
+6 décembre 2023, pour un montant de 865 887 €), il n’est pas possible de corréler la date de
+perception de ce premier versement, intervenu à l’issue de la validation du premier rapport
+intermédiaire, et les mandats de dépenses en direction des partenaires, dépenses qui peuvent
+concerner le préfinancement, solder certaines des actions à leur échéance ou relever du
+co-financement du projet assuré par la région.
+      Concernant la gestion comptable des actions portées en propre par la région, les
+documents transmis par l’ordonnatrice en fonctions en réponse aux observations provisoires
+montrent que les sommes dépensées sont rattachées à chacune des actions du programme LIFE
+REVERS’EAU.
+        La chambre invite la région à mettre en place une comptabilité analytique relative au
+projet et, en tout état de cause, à améliorer les informations comptables relatives à ses dépenses
+afin de les rapprocher aisément des informations contenues dans les tableaux de suivi tenus par
+la cellule REVERS’EAU. Cette amélioration répondrait ainsi également aux attentes formulées
+par l’autorité de contrôle dans ses observations.
+       L’ordonnatrice en fonctions précise, en réponse aux observations provisoires, qu’une
+analyse plus poussée des informations financières afférentes à ce programme va être rendue
+possible, notamment grâce à la refonte des concepts budgétaires qui est envisagée avec la
+migration vers une nouvelle version du logiciel financier utilisé par la région. La chambre prend
+acte de ces évolutions, incitant la région à mettre en place à cette occasion une véritable
+comptabilité d’engagement.
+
+3.3 La complémentarité des différents supports de financements européens
+
+        Le projet REVERS’EAU, au-delà du soutien européen promu par le programme LIFE
+est co-financé par la région, l’agence de l’eau et les partenaires. Ce projet s’intègre plus
+largement dans la politique de l’eau de la région visant à la mise en œuvre de la directive-cadre
+sur l’eau. Les financeurs de cette politique sont multiples. D’ailleurs, si le co-financement du
+projet REVERS’EAU avec un autre fonds européen n’est pas possible, le soutien de projets
+connexes participant à la politique de l’eau est, en revanche, possible et fréquent.
+        Aussi, la plupart des bénéficiaires rencontrés bénéficient ou ont bénéficié de soutien
+européen au titre du FEDER21 et/ou du FEADER22 pour d’autres projets participant à la
+politique de l’eau et à la mise en œuvre du SDAGE.
+
+
+
+21
+     Fonds européen de développement régional.
+22
+     Fonds européen agricole pour le développement rural.
+
+
+
+
+                                                       36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Si, de manière générale, le montage du dossier et le suivi exigé par la région au titre du
+programme LIFE est jugé lourd et fastidieux par les bénéficiaires rencontrés, tous plébiscitent
+néanmoins ce support de financement en comparaison du FEDER, les restitutions
+administratives du programme FEDER étant perçues comme encore plus fastidieuses. Pourtant
+dans le cadre de ce projet LIFE, le volume et le degré d’exigence en matière d’indicateurs
+techniques de résultat sont supérieurs aux attendus de l’actuel programme FEDER. Tous
+relèvent par ailleurs le caractère plus souple des modalités associées au financement LIFE,
+notamment avec le versement d’avances de paiement intermédiaires alors que les financements
+FEDER ne sont versés qu’à l’achèvement des projets et après validation des pièces produites.
+En outre, les dimensions fédératrices et partenariales de l’accompagnement ressortent comme
+des points forts de ce vecteur de financement.
+       Bien que le programme LIFE recueille la préférence des bénéficiaires, les deux sources
+de financement demeurent complémentaires. Le programme LIFE s’inscrit obligatoirement
+dans un appel à projet dont le calendrier est homogène pour tous les participants. Un projet dont
+la temporalité serait décalée de celle d’un programme LIFE peut donc, sous réserve d’éligibilité,
+soumettre une demande de financement au titre du FEDER, ou selon les cas, du FEADER.
+
+
+__________ ____________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      Bien que fortement subventionnées par la Commission européenne, l’ingénierie
+administrative et la fonction de coordination supportées par la région représentent près de
+10 % du coût total direct du projet.
+        Le cadre d’accompagnement et de contrôle des bénéficiaires retenus par la région est
+relativement exigeant. Il pourrait se recentrer sur les principaux risques identifiés au fil du
+projet. Toutefois, ce format a surtout permis d’instaurer un dialogue de gestion sécurisant et
+de qualité. La chambre relève en effet positivement la dynamique partenariale et la relation de
+confiance que la région a su tisser, tant auprès de ses partenaires/bénéficiaires qu’avec
+l’autorité de contrôle européenne.
+        Le pilotage financier du projet mériterait d’être renforcé tant dans le suivi des flux en
+direction des partenaires que dans le suivi analytique des actions portées par la région
+elle-même.
+       Parmi les différentes subventions européennes susceptibles de participer au
+financement des actions en faveur de la ressource en eau, le programme LIFE semble, malgré
+son niveau d’exigence, recueillir l’adhésion des partenaires rencontrés. Tous privilégient ce
+support de financement en comparaison des autres fonds européens quand cela est possible.
+
+
+
+
+                                               37
+  LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                              EUROPÉEN LIFE
+
+
+
+                                                  ANNEXES
+
+Annexe n° 1. Les principaux fondements juridiques de la compétence de la région
+            dans le domaine de l’eau ............................................................................ 39
+Annexe n° 2. Cartographie des masses d’eau de surface en 2025 ................................. 40
+Annexe n° 3. Exemple de données produites à partir des dosages réalisés par un
+            syndicat mixte participant au projet ........................................................... 41
+
+
+
+
+                                                            38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Annexe n° 1. Les principaux fondements juridiques de la compétence de la région
+                           dans le domaine de l’eau
+
+                                                                        Destiné à la contradiction
+        Le 21 juillet 2017, la région a signé une convention de partenariat avec l’agence de l’eau
+Loire-Bretagne, renouvelée en 2019, afin de renforcer la synergie entre gouvernance et
+financement des actions visant le bon état des eaux. Parallèlement, une commission ad hoc, la
+commission ligérienne de l’eau, a été initiée par la région afin de faciliter les échanges entre
+acteurs régionaux membres du comité de bassin
+        En application de la loi du 7 août 2015 dite loi NOTRé, le conseil régional a délibéré le
+21 mars 2019 pour prendre la compétence d’animation et de concertation dans le domaine de
+la gestion et de la protection de la ressource en eau et des milieux aquatiques (grand cycle de
+l’eau). Cette décision, motivée par le mauvais état écologique des masses d’eau en Pays de la
+Loire, s’appuie sur le schéma directeur d’aménagement et de gestion des eaux (SDAGE) du
+bassin Loire, les schémas d’aménagement et de gestion des eaux (SAGE) ainsi que sur les
+contrats territoriaux eau. L’objectif est d’accompagner la maîtrise d’ouvrage territoriale et de
+développer l’ingénierie nécessaire à la mise en œuvre de projets adaptés pour la reconquête du
+bon état des eaux.
+        Un plan État/région, adopté en décembre 2019, vise à améliorer la mobilisation des
+acteurs, la gouvernance et l’articulation des politiques publiques, tout en accélérant la mise en
+œuvre des projets de territoire.
+      Ces différentes démarches de la région s’inscrivent aussi dans une logique plus large
+d’aménagement du territoire et de préservation des ressources.
+         Ainsi, la question de l’eau constitue un enjeu majeur du schéma régional
+d’aménagement, de développement durable et d’égalité des territoires (SRADDET), arrêté par
+le préfet de région le 22 avril 2022. Ce document stratégique, actuellement en cours de
+modification pour intégrer les enjeux liés à l’estuaire de la Loire et aux zones humides, prévoit
+une coordination et une planification à l’échelle régionale de la gestion de l’eau. Le fascicule
+relatif aux règles générales impose notamment des orientations concernant l’amélioration de la
+qualité de l’eau, la disponibilité de la ressource, la gestion des inondations, la limitation de
+l’imperméabilisation et la préservation des zones humides. Ces règles sont opposables aux
+documents locaux de planification qui doivent leur être compatibles.
+        En outre, la région a déployé le plan « Protégeons notre eau », mobilisant 144 M€. Les
+mesures incluent l’accompagnement à la réduction des produits phytosanitaires, la plantation
+de haies, la transition agricole, la création d’un observatoire de l’eau, le financement de matériel
+d’irrigation performant, la réduction de la consommation d’eau en entreprise, la collecte des
+eaux pluviales dans les lycées et la désimperméabilisation des sols.
+        En sa qualité de chef de file régional en matière de biodiversité, la région a élaboré une
+stratégie 2024-2030 couvrant la Loire, les zones humides et le littoral, cette dernière intégrant
+également sa stratégie « ambition maritime ». L’eau présente des enjeux quantitatifs et
+qualitatifs essentiels dans la mise en œuvre de ses compétences économiques et agricoles.
+        Enfin, depuis 2019, une politique d’adaptation au changement climatique et de réduction
+de ses effets est développée par la région.
+
+
+
+
+                                                39
+LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                            EUROPÉEN LIFE
+
+
+
+         Annexe n° 2. Cartographie des masses d’eau de surface en 2025
+
+                                                                           Destiné à la contradiction
+
+
+
+Carte n° 4 : Masses d’eau de surface et masses d’eau prioritaires des plans d’action opérationnel
+                       territorialisé (PAOT) des Pays de la Loire en 2025
+
+
+
+
+     Source : CRC d’après données collectées par l’outil data.teo-paysdelaloire.fr
+     N.B. : Les masses d’eau coloriées de manière plus foncée correspondent aux masses d’eau prioritaires
+     des plans d’actions opérationnels territorialisés (PAOT) des Pays de la Loire.
+
+
+
+
+                                                 40
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Annexe n° 3. Exemple de données produites à partir des dosages réalisés par un
+                             syndicat mixte participant au projet
+
+                                                                                       Destiné à la contradiction
+
+
+
+            Tableau n° 5 : Moyennes annuelles des résultats de certains dosages réalisés sur deux sites de
+                                            prélèvements du Chéran
+                                         2019       2020         2021      2022       2023      2024     2025   Evolution
+CHERAN à CONGRIER
+ Nitrates                         mg/L   27,02      18,58      15,33      10,38      20,37      21,08   19,25       -0,75
+ Métaux lourds:
+                     Cadmium      µg/L                                     0,01       0,01       0,01    0,01        0,11
+                       Cuivre     µg/L                                     1,25       1,37       5,75    6,34        4,05
+                       Plomb      µg/L                                     0,15       0,14       0,17    0,14       -0,05
+                         Zinc     µg/L                                    16,04      21,34      18,77    3,71       -0,77
+ Phosphore total                  mg/L    0,36       0,20        0,31      0,52       0,44       0,29    0,64        0,54
+ Somme des pesticides totaux      µg/L                                                1,86
+ Température de l'Eau             °C     12,58      12,93      13,74      14,17      13,28      12,38   12,62       0,00
+
+CHERAN à LA BOISSIERE
+ Nitrates                                27,23      16,78      17,23      12,22      22,04      24,51   15,85       -0,93
+ Métaux lourds:
+                      Cadmium     µg/L                                     0,01                  0,02    0,01        0,09
+                        Cuivre    µg/L                                     1,37                  2,85    2,26        0,65
+                         Plomb    µg/L                                     0,10                  0,15    0,12        0,19
+                           Zinc   µg/L                                    13,33                 15,76    8,08       -0,39
+ Phosphore total                          0,26       0,29        0,23      0,45       0,25       0,21    0,37        0,24
+ Somme des pesticides totaux      µg/L                                                1,29
+ Température de l'Eau             °C     11,68      12,19      13,53      13,32      13,13      12,16   12,59       0,07
+Source : CRC, d’après résultats d’analyse transmis par le syndicat mixte du bassin de l’Oudon
+
+
+
+
+                                                            41
+LE PROJET REVERS’EAU COORDONNÉ PAR LA RÉGION DANS LE CADRE DU PROGRAMME
+                                                            EUROPÉEN LIFE
+
+
+
+
+          Les publications de la chambre régionale des comptes
+                             Pays de la Loire
+                       sont disponibles sur le site :
+                     www.ccomptes.fr/crc-pays-de-la-loire
+
+
+
+
+               Chambre régionale des comptes Pays de la Loire
+                            25 rue Paul Bellamy
+                                 BP 14119
+                          44041 Nantes cédex 01
+
+                               Adresse mél.
+                         paysdelaloire@ccomptes.fr
+
+
+
+
+                                    42
+
