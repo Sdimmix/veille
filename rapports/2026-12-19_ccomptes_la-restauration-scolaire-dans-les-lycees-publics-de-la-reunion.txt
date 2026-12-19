@@ -1,0 +1,2465 @@
+TITRE: La restauration scolaire dans les lycées publics de La Réunion
+PAGE: https://www.ccomptes.fr/fr/publications/la-restauration-scolaire-dans-les-lycees-publics-de-la-reunion
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/RTR%20Restauration%20scolaire.pdf
+
+                     RAPPORT D’OBSERVATIONS
+                                 DÉFINITIVES
+                               ET SA RÉPONSE
+
+
+
+                     La restauration scolaire dans les
+                       lycées publics de La Réunion
+
+                                               Exercices 2021 et suivants
+
+
+
+
+44, rue Alexis de Villeneuve-97488 Saint-Denis Cedex- www.ccomptes.fr
+                                                           RAPPORT THÉMATIQUE RÉGIONAL
+                                    LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+
+PROCÉDURE ET MÉTHODES
+
+Trois principes fondamentaux gouvernent l’organisation et l’activité des juridictions financières :
+l’indépendance, la contradiction, et la collégialité.
+L’indépendance institutionnelle des juridictions et l’indépendance statutaire de leurs membres
+garantissent que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
+La contradiction implique que les observations et recommandations formulées à l’issue d’un contrôle
+sont systématiquement soumises aux responsables des administrations ou organismes concernés ; elles
+ne peuvent être rendues définitives qu’après la prise en compte des réponses reçues et, s’il y a lieu,
+après audition des responsables concernés.
+La collégialité garantit le respect des principales étapes des procédures de contrôle. Ainsi les projets
+d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon
+collégiale.
+                                                   ***
+En 2025, la chambre régionale des comptes de La Réunion a procédé au contrôle ciblé de la
+région Réunion, sur la compétence de la restauration scolaire dans les lycées, et à cinq audits-flash de
+lycées sur cette même question. La liste des entités contrôlées figure en annexe.
+Le présent rapport thématique fait la synthèse des observations définitives issues de ces travaux,
+conformément aux articles L. 243-11 et R. 246-15-1 du code des juridictions financières.
+Il s’agit d’une nouvelle faculté éditoriale, introduite par l’ordonnance n° 2022-408 du 23 mars 2022 et
+à laquelle la chambre recourt pour la seconde fois.
+Il intègre également les réponses apportées par les établissements scolaires ayant répondu au
+questionnaire adressé à l’ensemble des lycées au cours de l’instruction (cf. annexe n° 2), ainsi que les
+réponses apportées par les élèves à l’occasion d’un sondage réalisé par la chambre (cf. annexe n° 3).
+Le présent rapport thématique a été délibéré le 9 juin 2026 par la chambre et adressé à la région pour
+recueillir ses remarques. Des extraits ont été envoyé au département de La Réunion et à la direction de
+l’alimentation, de l’agriculture et de la forêt (DAAF). La région et le département ont transmis leurs
+observations.
+                                                   ***
+Tous les rapports de la chambre régionale des comptes sont publics et accessibles en ligne sur son site
+internet.
+
+
+
+
+                                                                                                1
+                                                                  RAPPORT THÉMATIQUE RÉGIONAL
+                                  LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                                              TABLE DES MATIÈRES
+
+PROCÉDURE ET MÉTHODES ............................................................................................ 1
+SYNTHÈSE .............................................................................................................................. 3
+CHIFFRES CLÉS 2025 ........................................................................................................... 5
+CONTEXTUALISATION ...................................................................................................... 6
+I. LA RESTAURATION SCOLAIRE : UNE COMPÉTENCE PARTAGÉE ENTRE
+   ACTEURS PUBLICS LOCAUX ....................................................................................... 7
+    A. Le partage des rôles entre l’État, la région et les EPLE ................................................. 7
+    B. Un fonctionnement organisé autour de cuisines centrales et d’une mutualisation avec le
+       département .................................................................................................................... 8
+          1.      La prévalence des cuisines centrales................................................................................. 8
+          2.      La remise en cause de la mutualisation avec le département ............................................ 9
+II. L’INSTAURATION DU TARIF UNIQUE À UN EURO : UNE FRÉQUENTATION EN
+    HAUSSE, DES COÛTS CROISSANTS .......................................................................... 12
+    A. Une mise en œuvre rapide, des modalités perfectibles ................................................. 12
+          1.      La politique tarifaire ambitieuse définie par la région .................................................... 12
+          2.      Une augmentation dépassant les prévisions les plus optimistes ..................................... 15
+    B. Des budgets relatifs à la restauration scolaire portés par les EPLE mais un financement
+       assuré par la région ....................................................................................................... 18
+          1.      L’équilibre financier des EPLE, soumis au respect des coûts d’objectifs fixés par la région
+                   19
+          2.      Les coûts de la restauration en augmentation pour la région .......................................... 22
+          3.      L’augmentation du montant des recettes perçues par la région ...................................... 25
+III. ....... UNE QUALITÉ NUTRITIONNELLE DES REPAS À AMÉLIORER DANS UN
+   CONTEXTE DE TRANSITION ALIMENTAIRE ....................................................... 26
+    A. Des améliorations à apporter en matière de qualité nutritionnelle, d’hygiène et de sécurité
+        26
+          1.      Des procédures d’auto-contrôle à renforcer en matière d’hygiène et de sécurité alimentaire
+                   26
+          2.      Un respect insuffisant des préconisations relatives à la qualité nutritionnelle ................ 27
+    B. Des objectifs de qualité nutritionnelle inégalement atteints ......................................... 27
+          1.      Le difficile respect d’une règlementation exigeante en matière de qualité des denrées . 28
+          2.      Des actions limitées en matière de gaspillage alimentaire .............................................. 32
+          3.      Le retard dans la valorisation obligatoire des biodéchets ............................................... 35
+ANNEXES .............................................................................................................................. 36
+RÉPONSE(S) (*) .................................................................................................................... 46
+
+
+
+
+                                                                                                                                            2
+                                                           RAPPORT THÉMATIQUE RÉGIONAL
+                                    LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+SYNTHÈSE
+
+Même si la restauration scolaire est, au sein des lycées, un service public facultatif, de multiples enjeux
+lui sont assignés : lutte contre la malnutrition des adolescents, éducation à l’équilibre alimentaire afin
+de limiter les risques en matière de santé publique ou encore enjeux en matière de transition écologique.
+À la rentrée 2025, 42 841 jeunes étaient scolarisés dans les 45 lycées publics de La Réunion, soit autant
+d’usagers potentiels de la restauration scolaire.
+Le service de restauration est organisé et financé par la région et mis en œuvre par les lycées, qui sont
+des établissements publics locaux d’enseignement (EPLE). À La Réunion, la restauration s’articule
+principalement autour de cuisines centrales qui approvisionnaient, jusqu’en 2025, 32 lycées mais aussi
+27 collèges par l’entremise d’un schéma de mutualisation entre les deux collectivités. La remise en
+cause de cette organisation par le département, a entraîné la perte de l’approvisionnement de
+11 collèges. La région s’est engagée dans l’élaboration d’un nouveau schéma directeur visant à adapter
+la capacité de ses outils de production aux évolutions des besoins et aux nouvelles modalités de
+coopération entre collectivités.
+En août 2023, la région a fait le choix d’une tarification du repas à un euro afin de lutter contre la
+précarité et d’offrir l’accès à la restauration à un plus grand nombre de lycéens. Cette mesure s’est
+traduite par une augmentation très importante du nombre de repas servis à la cantine. En 2025, le coût
+du dispositif s’élevait à 6,2 M€ pour un coût net pour la région, après déduction des cofinancements,
+de 3,2 M€. Son succès, sans doute insuffisamment anticipé, s’est avéré être un défi pour les lycées qui
+pour beaucoup d’entre eux ont eu du mal à répondre à la forte augmentation de l’affluence.
+Les objectifs ambitieux fixés par la législation en matière de transition alimentaire ne sont pas atteints.
+Même si des améliorations sont à souligner, les taux minima de produits bio, durables et de qualité ne
+sont pas respectés. Ils se heurtent, notamment au niveau des produits bio, à la fois à des coûts
+importants et à la structuration insuffisante des filières. Le gaspillage alimentaire reste considérable
+notamment en raison des écarts entre effectifs journaliers prévisionnels et réels et la chambre estime
+qu’au moins 22 % des repas commandés par les cuisines est jeté. En 2026, la région a modifié ses
+modalités de financement des services de restauration afin d’inciter les établissements à mieux
+maîtriser leurs coûts et les quantités produites. Toutefois, cette évolution pourrait se traduire également
+par un déficit des budgets des lycées consacrés à la restauration et par la baisse de la qualité des repas
+servis. La région et les établissements concernés doivent élargir leur concertation afin d’explorer
+d’autres dispositifs permettant de réduire le gaspillage.
+L’équilibre budgétaire des établissements produisant des repas est fortement corrélé au respect du coût
+denrées fixé par la région. Il est inférieur à la moyenne constatée en France hexagonale alors que les
+produits sont plus coûteux de 37 % et il stagne depuis le 1er janvier 2024, date de la dernière
+revalorisation. Depuis, les prix des denrées alimentaires ont continué de progresser, de 3,15 % en deux
+ans.
+Les préconisations en matière de qualité nutritionnelle ne sont pas systématiquement respectées et les
+apports en fruits et légumes sont souvent insuffisants. Selon un sondage mené par la chambre auprès
+d’un échantillon de 3 556 élèves de 24 lycées, 50 % d’entre eux considère que les repas qui leur sont
+servis ne sont pas à leur goût et 47 % qu’ils ne sont pas assez variés.
+Outre la compensation financière pour sa politique tarifaire, la région rémunère directement les agents
+affectés dans les lycées et elle prend en charge les investissements sur les équipements. L’absentéisme
+du personnel est important et les formations insuffisantes. La région n’est pas en mesure de calculer
+précisément le coût de revient d’un repas servi, faute de connaître précisément les quotités de travail
+
+
+
+                                                                                                3
+                                                        RAPPORT THÉMATIQUE RÉGIONAL
+                        LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+des agents travaillant en cuisine satellite, dont l’affectation est décidée par les chefs d’établissement,
+et de calcul de l’amortissement des investissements réalisés spécifiquement sur les équipements de
+restauration. Elle l’estime à un montant compris entre 7,55 €et 9,13 €. La région doit poursuivre la
+démarche de fiabilisation de ses coûts.
+
+
+
+
+                                                                                                         4
+                                                                 RAPPORT THÉMATIQUE RÉGIONAL
+                                          LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+CHIFFRES CLÉS 2025
+
+
+
+
+Source : CRC, d’après les constats de rentrée du rectorat
+
+
+
+
+                                                                                     5
+                                                             RAPPORT THÉMATIQUE RÉGIONAL
+                             LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+CONTEXTUALISATION
+
+Corollaire du droit à l’éducation, la restauration scolaire est un service public facultatif accompagnant
+la réussite scolaire des enfants1 : ses carences sont l’un des facteurs de décrochage scolaire2. Elle permet
+de lutter contre la malnutrition des enfants issus de milieux défavorisés et présente un fort enjeu éducatif
+en matière d’équilibre alimentaire afin de limiter les risques en matière de santé publique. Elle facilite
+également l’articulation entre vie professionnelle et vie familiale des parents, notamment des mères de
+famille, et contribue ainsi à réduire les inégalités entre les hommes et les femmes. C’est aussi un levier
+important en matière de transition écologique3.
+La restauration est un sujet intéressant fortement les parents d’élèves. Selon un sondage Ipsos réalisé en
+février 20264, la restauration scolaire à l’école primaire est une préoccupation prioritaire ou importante
+dans le cadre des élections municipales de mars 2026 pour 83 % des parents. Pour eux, elle est un
+rempart contre la précarité alimentaire, elle permet d’éduquer les enfants au goût et à la diversité
+alimentaire, contribue à leur donner de bonnes habitudes alimentaires, et joue un rôle important dans la
+prévention de l’obésité infantile.
+Ces enjeux se poursuivent tout au long de la scolarité des enfants et des adolescents, et ils sont amplifiés
+à La Réunion alors que 36 % des ménages vivent en-dessous du seuil de pauvreté, soit plus de deux fois
+plus qu’en France hexagonale5. Ceci peut s’illustrer par la surreprésentation des lycéens réunionnais
+parmi les boursiers : alors que la population réunionnaise ne représente que 1,3 % de la population
+française, 3,49 % des lycéens boursiers du secteur public, et 7,36 % des lycéens boursiers du dernier
+échelon (c’est-à-dire, les plus défavorisés) sont réunionnais. 42 % des enfants mineurs vivent dans une
+famille monoparentale, soit deux fois plus que dans l’hexagone. Enfin, en 2021, 18 % des adolescents
+réunionnais souffrent de surcharge pondérale, dont 6 % d’obésité6.
+Pour autant, alors que pour la France entière, le taux de lycéens demi-pensionnaires s’élève, en 2023, à
+67 %, La Réunion présente l’un des taux les plus faibles, soit 39,1 %, juste derrière la Guyane et
+Mayotte7. Quoique les études sur la fréquentation de la restauration soient rares et parcellaires, il est
+établi que plus les ménages sont favorisés, plus leurs enfants fréquentent la cantine ; et plus la taille de
+l’unité urbaine est faible, plus la fréquentation est élevée. En effet, en milieu rural ou moins densément
+peuplé qu’une grande ville, l’offre de transport en commun ne permet souvent pas aux lycéens de rentrer
+chez eux pendant la pause méridienne, et il n’y a que peu ou pas d’offre alternative à proximité du lycée.
+À la rentrée 2025, La Réunion compte 46 050 lycéens, dont 11 % sont en filière post-bac (brevet de
+technicien supérieur (BTS), classe préparatoire aux grandes écoles (CPGE) notamment). 93 % d’entre
+eux, soit 42 841 jeunes, sont scolarisés dans l’un des 45 lycées publics de La Réunion, et sont autant
+d’usagers potentiels de la restauration scolaire.
+
+
+
+
+1
+  Cf Défenseur des droits, Un droit à la cantine scolaire pour tous les enfants, 2019.
+2
+  Cf Livre bleu de l’outre-mer, 2018.
+3
+  Haut conseil de la famille, de l’enfance et de l’âge, La restauration scolaire : un enjeu majeur de politique publique,
+12 novembre 2024.
+4
+  Sondage IPSOS, février 2026, La restauration scolaire s’invite à la table des élections municipales.
+5
+  Où ce taux s’élève à 15 %.
+6
+  Ce taux est légèrement supérieur à celui constaté au niveau national, où 15,7 % des adolescents sont en surpoids.
+7
+  Où il s’élève respectivement à 11,9 % et 16,8 %, d’après le rapport du HCFEA précité.
+
+
+                                                                                                                       6
+                                                                     RAPPORT THÉMATIQUE RÉGIONAL
+                                              LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+I.      LA RESTAURATION SCOLAIRE : UNE COMPÉTENCE PARTAGÉE
+        ENTRE ACTEURS PUBLICS LOCAUX
+
+                                                                     responsable du pilotage pédagogique des
+                                                                     enseignants.
+ A.         Le partage des rôles entre l’État,                       Les lycées, qui sont des établissements publics
+            la région et les EPLE                                    locaux     d’enseignement       (EPLE),     sont
+                                                                     administrés par un conseil d’administration
+                                                                     présidé par le chef d’établissement et disposent
+ La gestion des lycées publics relève d’une                          de moyens matériels qui leur sont propres Ils
+ compétence partagée entre l’État8 et les régions.                   sont directement responsables des conditions
+ La région est en charge de la gestion matérielle                    d’hébergement des élèves internes et
+ des lycées sur son territoire et en assure la                       demi-pensionnaires, et du régime alimentaire.
+ construction,    les     grosses    réparations,                    Ils établissent les menus, assurent les
+ l’équipement et le fonctionnement. Elle est                         approvisionnements, président la préparation et
+ chargée de leur entretien ainsi que de la                           la distribution des repas dans le respect des
+ restauration et de l’hébergement dans ces                           règles d’hygiène et de diététique.
+ établissements, à l’exception des missions
+ d’encadrement et de surveillance des élèves qui                     Pour résumer, en matière de restauration
+ relèvent de l’éducation nationale. Elle est                         scolaire, s’il appartient à la région de définir le
+ également compétente pour procéder au                               cadre d’exercice de cette politique, d’en fixer les
+ recrutement et à la gestion des agents exerçant                     orientations générales et de mettre les moyens
+ leurs missions dans les lycées, notamment dans                      nécessaires à la disposition des établissements, il
+ les services de restauration. L’État est                            revient aux lycées d’organiser le service et d’en
+                                                                     assurer le fonctionnement.
+
+
+
+
+ 8
+     Ministère de l’éducation nationale (MEN) ou ministère de l’agriculture pour les lycées agricoles.
+
+
+
+                                                                                                           7
+                                                             RAPPORT THÉMATIQUE RÉGIONAL
+                             LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+
+                             Répartition des rôles et du financement entre l’État, la région et l’EPLE
+
+
+
+
+Source : CRC
+
+
+                                                             repas à des cuisines satellites qui les stockent
+                                                             puis les distribuent. Ces dernières assurent
+                                                             également la cuisson du riz ainsi que le dressage
+B.       Un fonctionnement organisé                          des entrées et des desserts. Le transport entre
+         autour de cuisines centrales et                     l’unité de production et de distribution peut se
+         d’une mutualisation avec le                         faire en liaison chaude ou froide. Dans le
+         département                                         premier cas, les aliments sont conservés à bonne
+                                                             température avant d’être servis aux lycéens.
+                                                             Dans le second cas, les repas peuvent être
+     1. La prévalence des cuisines centrales                 conservés trois jours puis remis en température
+                                                             avant d’être consommés.
+La restauration scolaire est organisée par un
+schéma de distribution. Des cuisines centrales               Les cuisines autonomes fonctionnent de manière
+ou autonomes confectionnent des repas, servis                indépendante : les repas sont élaborés et
+ensuite au sein de différents établissements                 consommés sur place le jour même.
+satellites.                                                  À La Réunion, 88 % des repas consommés par
+Les cuisines centrales sont des unités de                    les lycéens sont confectionnés par une cuisine
+production alimentaire à grande échelle qui                  centrale. Ce mode de fonctionnement diffère de
+réalisent des repas destinés à être consommés                celui de la France hexagonale, où 93 % des repas
+plus tard dans un lieu différent. Elles livrent les          sont confectionnés sur place9.
+
+
+9
+  Régions de France, Politiques régionales en matière de     dispositifs emblématiques en faveur d’une alimentation
+restauration collective : stratégies, objectifs, outils et   accessible et durable, mars 2024.
+
+
+                                                                                                                 8
+                                                            RAPPORT THÉMATIQUE RÉGIONAL
+                                     LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+
+                          Organisation de la restauration scolaire autour d’une cuisine centrale
+
+
+
+
+Source : CRC
+
+
+Seuls cinq lycées, dont les deux lycées agricoles,      aucun autre établissement et est de fait devenue
+sont dotés d’une cuisine autonome. Depuis le            une cuisine autonome. Seuls 12 % des lycéens
+1er janvier 2026, la cuisine centrale en liaison        réunionnais consomment donc chaque jour un
+chaude du lycée Vue Belle n’approvisionne               repas confectionné sur place.
+
+
+                                     Carte n° 1 : Cuisines autonomes
+
+
+
+
+                     Source : CRC
+
+
+                                                        collectivités ont décidé de mutualiser certains de
+   2. La remise en cause de la                          leurs équipements pour en faire bénéficier des
+      mutualisation avec le département                 élèves scolarisés au sein d’un EPLE d’un autre
+                                                        niveau.
+En matière de restauration scolaire, la région et       Ainsi, jusqu’en décembre 2025, les cuisines
+le département sont respectivement compétents           centrales de 7 lycées desservaient également
+pour les lycées et les collèges. Depuis 2010, afin      58 cuisines satellites, et celles de 26 collèges. À
+de rationaliser les outils de production, les deux
+
+
+                                                                                                   9
+                                                             RAPPORT THÉMATIQUE RÉGIONAL
+                             LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+l’inverse, 2 cuisines centrales de collèges                  collèges afin de leur faire prendre en charge
+assuraient l’approvisionnement de 3 lycées. Les              notamment une partie des frais de personnel. La
+demi-pensionnaires de 7 lycées étaient accueillis            modification demandée par la région induisait
+soit dans le réfectoire d’un autre lycée10, soit             une multiplication par 3,6 du prix des repas pour
+dans le réfectoire d’un collège, et une cuisine              les collèges, ce à quoi s’est opposé le
+satellite et une cuisine autonome de lycées                  département. En conséquence, le schéma de
+accueillaient les demi-pensionnaires de                      distribution a été revu à compter du
+2 collèges.                                                  1er janvier 2026.    Désormais,      11 collèges,
+                                                             représentant plus de 5 000 repas quotidiens, ne
+Près de la moitié des repas produits par les
+                                                             sont plus approvisionnés par les cuisines
+cuisines centrales des lycées était ainsi destinée
+                                                             centrales des lycées, et 3 lycées ne sont plus
+aux collégiens (45 %). Par ailleurs, près d’un
+                                                             approvisionnés par la cuisine centrale d’un
+quart (22 %) des collégiens bénéficiait d’un
+                                                             collège11.
+repas préparé par la cuisine d’un lycée.
+                                                             Au final, la fourniture de repas pour les
+La région a souhaité remettre en cause la
+                                                             collégiens ne représente plus que 27 % de la
+tarification appliquée aux repas vendus par ses
+                                                             production des cuisines centrales des lycées.
+cuisines centrales aux cuisines satellites des
+
+
+
+
+10
+   Les élèves du lycée Patu de Rosemont sont accueillis au   achètent     désormais      leurs    repas    au    lycée
+réfectoire du lycée Jean-Claude Fruteau, ceux de             Antoine de Saint-Exupéry, qui a perdu la fourniture de
+Lislet Geoffroy et Julien de Rontaunay à Leconte de Lisle,   repas de cinq collèges. Le lycée Vincendo s’approvisionne
+et ceux des Roches maigres à Antoine Roussin.                auprès du lycée Ambroise Vollard, qui a perdu le collège
+11
+   Les lycées Moulin Joli et Paul Vergès, qui étaient        de Terre-Sainte.
+approvisionnés par la cuisine centrale du collège Titan,
+
+
+                                                                                                                   10
+                                                                RAPPORT THÉMATIQUE RÉGIONAL
+                                         LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+
+                                   La mutualisation des cuisines centrales de la région en 2026
+
+
+
+
+Source : CRC, d’après le schéma de distribution 2026 de la région
+
+
+
+                                                                                                  11
+                                                                RAPPORT THÉMATIQUE RÉGIONAL
+                                LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+  L’ouverture d’un nouveau lycée de la mer est
+  prévue à la rentrée d’août 2027. Il sera équipé
+  d’une cuisine autonome dimensionnée pour
+  accueillir les élèves du lycée Lepervanche, qui
+  déjeunent       actuellement     au     collège
+  Edmond Albius.
+
+
+
+
+II.    L’INSTAURATION DU TARIF UNIQUE À UN EURO : UNE
+       FRÉQUENTATION EN HAUSSE, DES COÛTS CROISSANTS
+
+                                                                cuisines centrales à 2,76 € par repas et celui des
+  A.       Une mise en œuvre rapide, des                        cuisines satellites à 4,35 €.
+           modalités perfectibles                               Ce coût n’a pas été répercuté intégralement sur
+                                                                les familles et a principalement été pris en
+                                                                charge par la région.
+       1. La politique tarifaire ambitieuse
+          définie par la région                                 Entre juillet 2011 et juillet 2023, les tarifs payés
+                                                                par les parents d’élèves n’ont pas été réévalués
+       a. Une multiplicité de tarifs jusqu’en                   par la région. Celle-ci a compensé la perte de
+          2023                                                  recettes des EPLE en leur versant une somme
+                                                                correspondant au différentiel entre le tarif payé
+                                                                par les parents d’élèves et le tarif actualisé,
+  La région fixe chaque année les tarifs de la
+                                                                c’est-à-dire indexé sur les indices des prix à la
+  restauration scolaire12. Ceux-ci peuvent être
+                                                                consommation (IPC) cumulés de la période de
+  modulés mais ne sauraient être supérieurs au
+                                                                référence. Entre 2021 et 2023, cette mesure a
+  coût par usager résultant des charges supportées
+                                                                représenté une charge annuelle de 0,57 M€ pour
+  au titre du service de restauration, après
+                                                                la région.
+  déduction des subventions de toute nature
+  bénéficiant à ce service13. Les familles                      Le paiement de la restauration pour les élèves
+  inscrivent les lycéens à la demi-pension dans                                   boursiers
+  l’établissement dans lequel ils sont scolarisés et            Des bourses sont accordées par le MEN selon les
+  celui-ci perçoit les recettes correspondantes.                ressources des familles des lycéens. Le rectorat
+  Jusqu’en 2023, les tarifs variaient selon les                 verse le montant des bourses aux établissements
+  établissements et le prix d’un repas était compris            dans lesquels sont scolarisés les élèves, et ceux-ci
+  entre 2,67 € et 3,50 €. À compter du                          les reversent ensuite aux élèves (s’ils sont majeurs)
+  1er janvier 2024,    la     région    a     décidé            ou à leurs parents ou aux personnes qui en sont
+  d’uniformiser les tarifs pour tous les                        responsables, après que les frais de demi-pension
+  établissements et fixé le prix de vente des                   ou de pension, pour les internes, aient été déduits14.
+
+
+
+
+  12
+    En application des dispositions de l’article R. 531-52 du   13
+                                                                   En application des dispositions de l’article R. 531-53 du
+  code de l’éducation.                                          code de l’éducation.
+                                                                14
+                                                                   Cf article R. 531-33 du code de l’éducation.
+
+
+                                                                                                                         12
+                                                                 RAPPORT THÉMATIQUE RÉGIONAL
+                                          LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+     b. L’instauration du repas à un euro
+        pour tous les lycéens
+                                                                                    Et ailleurs ?
+À compter de la rentrée d’août 2023, la                     La politique tarifaire varie d’une région à l’autre,
+commission permanente du conseil régional a                 et au sein de certaines régions, d’un établissement
+décidé de mettre en place un nouveau dispositif             à l’autre. Au niveau national, les tarifs
+de tarification à un euro par repas, dans le triple         s’échelonnent entre 0,20 € et 5,55 € par repas.
+objectif d’améliorer le pouvoir d’achat des                 Quatre régions ont instauré une tarification
+familles, de lutter contre les inégalités et de             variable selon le quotient familial. La région
+contribuer à l’amélioration de la santé publique            Île-de-France propose la grille la plus détaillée
+des lycéens. Les familles paient désormais un               avec 10 tranches et un premier tarif à 0,20 €.
+forfait correspondant au nombre de jours                    Le tableau ci-dessous récapitule les principaux cas
+d’inscription (quatre ou cinq) multiplié par un             de figure rencontrés.
+euro.
+Ce tarif est également applicable aux lycéens
+                                                                               Tarification des repas au lycée selon
+post-bac et aux repas du soir des internes.                                        les régions15
+
+                                                                                  Prix du repas pour les       Tarification
+                                                                    Région
+                                                                                         familles                sociale
+                                                             Auvergne-Rhône-
+                                                                  Alpes             Entre 3,50 € et 5 €             non
+                                                                 Bretagne          Entre 2,70 € et 5,15 €     Quotient familial
+                                                            Bourgogne-Franche-
+                                                                  Comté              Entre 3,53 € et 5 €            non
+
+                                                            Centre-Val-de-Loire    Entre 3,40 € et 5,15 €     Quotient familial
+                                                                   Corse           Entre 3,11 € et 3,60 €           non
+                                                                                                              Tarif normal ou
+                                                                   Grand Est         Entre 3 € et 4,75 €            aidé
+                                                                                  3,24 € (forfait) ou 4, 05 €
+                                                              Hauts-de-France              (ticket)                 non
+                                                               Ile-de-France        Entre 0,20 € et 4,58 €    Quotient familial
+                                                                La Réunion                    1€                    non
+                                                                 Martinique                 3,60 €                  non
+                                                                 Normandie          Entre 3,45 € et 4,39 €          non
+                                                             Nouvelle-Aquitaine     Entre 2,30 € et 5,55 €    Quotient familial
+                                                              Pays-de-la-Loire      Entre 3,88 € et 5,39 €          non
+
+                                                            Source : CRC, d’après les sites des régions
+
+
+                                                            Le manque à gagner pour les EPLE est
+                                                            compensé par la région. Elle leur a versé à ce
+                                                            titre plus d’1 M€ en 2023, 5,9 M€ en 2024 et
+                                                            6,2 M€ en 2025. Jusqu’en 2025, la base de la
+                                                            compensation était le nombre de repas
+                                                            commandés par les cuisines satellites aux
+                                                            cuisines centrales16. Depuis le 1er janvier 2026,
+                                                            notamment pour inciter les établissements à
+
+
+15                                                          16
+   Les données pour les régions Guadeloupe et Guyane,            Ou par les repas préparés par une cuisine autonome.
+ainsi que pour Mayotte, ne sont pas accessibles en ligne.
+
+
+
+                                                                                                               13
+                                                              RAPPORT THÉMATIQUE RÉGIONAL
+                              LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+limiter le gaspillage, la région a modifié les                 Illustration des échanges entre les collèges et
+modalités de compensation. Celle-ci est                              les lycées (tarifs en vigueur jusqu’au
+désormais assise sur le nombre de repas servis                               31 décembre 202517)
+aux élèves, avec une marge d’erreur de 5 %.
+                                                              Un lycéen est scolarisé au lycée François de Mahy,
+Cette nouvelle pratique devrait effectivement                 sous le régime demi-pensionnaire cinq jours. Son
+inciter les cuisines satellites à ajuster leurs               lycée n’étant pas équipé d’une cuisine satellite et
+commandes et avoir pour conséquence, pour la                  d’un réfectoire, il déjeune au collège
+région, une rationalisation du montant global des             Paul Hermann, dans lequel le tarif du repas est
+compensations versées. Toutefois, rapportée aux               fixé, jusqu’au 31 décembre 2025, à 3,35 €. Le
+écarts d’effectifs, et faute d’accompagnement                 lycée paie au collège 3,35 € par repas. La famille
+particulier des établissements dans sa mise en                de l’élève paie un euro au lycée et la région verse
+œuvre, cette nouvelle méthode montre ses                      au lycée le complément de 2,35 €.
+limites s’agissant de la qualité des repas servis
+aux élèves. Les établissements sont en effet
+tentés de ne plus commander assez de repas et
+de servir des repas de dépannage en fin de
+service. Cette pratique ressort du sondage réalisé
+auprès des élèves en mars et avril 2026 :
+10 % des élèves ayant rempli le champ libre
+constatent l’absence de choix et le recours aux
+conserves en fin de service, voire l’insuffisance
+des quantités restantes.
+La région encourt également le risque de devoir               Le collégien scolarisé à Amiral Bouvet déjeune au
+verser aux établissements, en fin d’année, des                réfectoire du lycée Jean-Claude Fruteau.
+subventions exceptionnelles pour équilibrer
+leurs budgets, ce qu’elle n’exclut pas.                       Sa famille paie le prix du repas décidé par le
+                                                              département, soit, jusqu’au 31 décembre 2025,
+                                                              3,35 €, au collège. Le collège paie au lycée le tarif
+     c. Les modalités de facturation pour les                 de 4,35 € décidé par la région. Comme il s’agit du
+        demi-pensionnaires accueillis dans un                 repas d’un collégien, la région n’a pas de
+        autre établissement                                   compensation        à     verser      au      lycée.
+
+Les usagers paient le prix fixé par la collectivité
+dont ils dépendent même s’ils mangent dans
+l’établissement d’un autre niveau au sein duquel
+le prix du repas est différent. La différence de
+tarif est alors refacturée entre établissements.
+
+
+
+
+                                                              Source : CRC
+
+
+
+
+17
+  Depuis le 1er janvier 2026, le tarif des repas vendus aux   pour un forfait 4 jours par semaine et 3,51 € par repas pour
+collégiens d’Amiral Bouvet est passé à 3,87 € par repas       un forfait 5 jours.
+
+
+                                                                                                                       14
+                                                                 RAPPORT THÉMATIQUE RÉGIONAL
+                                          LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+     2. Une augmentation dépassant les                                            Augmentation du nombre de
+        prévisions les plus optimistes                               demi-pensionnaires entre 2021 et 202519
+
+                                                            25 000
+La mise en place du repas à un euro n’a pas fait                                                                           20 161
+l’objet d’une évaluation préalable. Ses impacts
+                                                                                                         19 862
+                                                            20 000                                                18 207
+sur le plan financier mais également                                                                15 824
+
+organisationnel notamment sur la fréquentation,             15 000 12 885 12 705       12 601
+la production des cuisines centrales, la capacité                      9 605
+                                                                                   10 381       11 071
+
+des réfectoires ou les effectifs en personnel n’ont         10 000
+pas été anticipés. L’accompagnement des EPLE
+dans le déploiement du dispositif est demeuré                5 000
+
+insuffisant et des ajustements ont dû être opérés
+                                                                -
+après son démarrage.
+
+     a. L’écart entre le nombre de
+        demi-pensionnaires et le nombre de
+        repas consommés                                      Source : CRC, d’après les données de la région
+
+
+La mise en place du repas à un euro a eu pour                À la rentrée d’août 2025, 47 % des élèves
+effet une augmentation très importante du                    scolarisés dans un lycée public était
+nombre      de     demi-pensionnaires.        Entre          demi-pensionnaires contre seulement 29 % en
+janvier 2021 et août 2025, ce nombre                         janvier 2021 même si ce taux reste largement
+a augmenté de 56 %, passant de 12 885 à                      inférieur à la moyenne nationale, qui s’élève à
+20 16118. Entre les deux rentrées d’août 2023 et             67 %20.
+d’août 2024, ce nombre continue de croître
+                                                             Pour autant, s’agissant de cette population, la
+(+ 26 %), puis se stabilise entre les rentrées 2024
+                                                             chambre a pu constater un fort taux
+et 2025 (+ 2%).
+                                                             d’absentéisme dans les structures de
+                                                             restauration. En effet, en 2025, seule un peu plus
+                                                             de la moitié des demi-pensionnaires (53%)
+                                                             déjeunait à la cantine.
+
+
+
+
+18
+   Les données transmises par la région comportent une       manière très importante (45 % des résultats de
+erreur pour Antoine Roussin (plus de demi-pensionnaires      l’échantillon examiné présentent un différentiel de plus de
+que d’élèves inscrits). Le dernier nombre de rationnaires    15 %).
+fiables a donc été retenu, selon les données de la CAF.      20
+                                                                En 2023, selon le HCFEA, précité.
+19
+   Le nombre de demi-pensionnaires transmis par la région
+diffère des chiffres transmis par les EPLE, parfois de
+
+
+
+                                                                                                                  15
+                                                                 RAPPORT THÉMATIQUE RÉGIONAL
+                                 LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                         Part de lycéens et de
+         demi-pensionnaires prenant un repas au
+                      réfectoire21
+
+                                    août-24   août-25                     Et le goût ?
+
+     Nombre de demi-pensionnaires    19 862   20 161    D’après le sondage adressé par la chambre aux
+                                                        lycéens demi-pensionnaires et internes, la moitié
+        Nombre de rationnaires       9 271    10 866    des élèves trouvent que les repas ne sont pas
+                                                        bons ou pas très bons. Certains établissements se
+     Taux de demi-pensionnaires
+        mangeant à la cantine
+                                      47%      54%      démarquent : les trois quarts des élèves
+                                                        scolarisés au lycée Saint-Exupéry trouvent au
+ Taux de lycéens mangeant à la                          contraire que les repas sont bons ou plutôt bons,
+                                      21%      25%
+            cantine
+                                                        de même que 71 % des élèves du lycée
+Source : CRC, d’après la région et la CAF               Paul Vergès (approvisionné par la cuisine
+                                                        centrale du lycée Saint-Exupéry).
+Selon certains EPLE, le repas à un euro a
+conduit à une déresponsabilisation des élèves et        À l’inverse, 72 % des élèves du lycée
+de leurs familles, qui paient en début d’année un       Boisjoly Potier ne sont pas satisfaits des repas
+forfait au montant peu important ne les                 qui leur sont servis, de même que 70 % des
+engageant pas à fréquenter la cantine.                  élèves du lycée Vincendo.
+
+En outre, la qualité médiocre des repas servis          Un peu plus de la moitié des élèves ayant
+peut également expliquer les taux de fuite              répondu au sondage de la chambre (53 %) trouve
+constatés. Tel est le constat établi par le rapport     que les repas sont variés ou plutôt variés, avec
+précité du Haut Conseil de la famille, de               des écarts importants selon les établissements.
+l’enfance et de l’âge (HCFEA).                          Les trois quarts des répondants du lycée
+                                                        Albert Ramassamy        trouvent    ainsi     les
+En réponse aux observations de la chambre, la           propositions variées, ainsi que 69 % des élèves
+région a indiqué qu’elle allait lancer, à la rentrée    de Vincendo. En revanche, 65 % des élèves du
+scolaire d’août 2026, une campagne de                   lycée Marguerite Jauzelon et 61 % des élèves
+sensibilisation des lycéens pour encourager             scolarisés au lycée Paul Moreau trouvent qu’ils
+l’assiduité.                                            ne le sont pas assez.
+                                                        Plus du quart des élèves (28 %) ayant répondu
+                                                        au sondage ont commenté leur réponse. 89 %
+                                                        des commentaires sont négatifs : 75 % d’entre
+                                                        eux ont trait à la qualité des repas (notamment le
+                                                        goût, la variété, les quantités, la cuisson, ou
+                                                        l’hygiène), et 34 % à l’organisation (absence de
+                                                        choix en fin de service, attente et temps de
+                                                        pause).
+                                                        Malgré ces critiques, la chambre estime que le
+                                                        nombre de repas servis a progressé d’environ
+                                                        74 % entre 2022 et 2025.
+
+
+
+
+21
+   Faute de données fiables jusqu’en 2023, ce taux
+concerne uniquement les années 2024 et 2025.
+
+
+                                                                                                        16
+                                                                 RAPPORT THÉMATIQUE RÉGIONAL
+                                          LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+     b. Les réponses apportées à la saturation              15 minutes pour accéder au réfectoire (dont
+        des capacités d’accueil                             24 % plus de 30 minutes), et 56 % estiment
+                                                            qu’ils doivent attendre au moins un peu pour
+      • La capacité des réfectoires                         trouver une place assise. Le ressenti des élèves
+                                                            est globalement cohérent avec le ratio
+Il est normal que les réfectoires ne soient pas             d’occupation des structures de restauration,
+dimensionnés pour recevoir l’ensemble des                   même si la capacité d’accueil n’est pas le seul
+demi-pensionnaires en même temps. D’après le                facteur à prendre en compte (afflux de
+HCFEA, en 2016, le ratio entre le nombre de                 l’ensemble des élèves, organisation de la
+demi-pensionnaires et le nombre de places                   distribution et célérité du service notamment).
+assises est de 2,5. À La Réunion, du fait d’un              Par exemple, le lycée Le Verger, dont le ratio est
+faible nombre historique de demi-pensionnaires,             très élevé, indique que sa capacité d’accueil est
+le ratio d’occupation des réfectoires est faible en         insuffisante et estime la file d’attente à environ
+2021 : seulement deux établissements dépassent              10 minutes. Pourtant, près de la moitié des
+ce ratio de 2,522. Dans 42 % des cas, le ratio est          élèves estime qu’ils doivent attendre plus de
+même inférieur à un, c’est-à-dire que le                    30 minutes (47 %) et seulement 4 % moins de
+réfectoire comporte plus de places assises que de           15 minutes. De même, moins d’un élève sur
+demi-pensionnaires.                                         deux (44 %) déclare trouver une place assise
+L’augmentation         du        nombre          de         sans encombre lorsqu’il arrive dans le réfectoire
+demi-pensionnaires et du nombre de                          avec son plateau.
+demi-pensionnaires consommant leur repas a eu               De manière générale, les lycéens trouvent leur
+pour conséquence une occupation plus                        réfectoire plutôt confortable (à 57 %), malgré
+importante des réfectoires. Désormais, près de la           d’importants écarts entre établissements
+moitié d’entre eux (45 %) dépasse ce ratio-cible            (77 % des élèves du lycée Saint-Exupéry et
+de 2,5 (soit 17 lycées). Seuls 4 lycées                     73 % du lycée Albert Ramassamy sont satisfaits
+enregistrent encore un ratio inférieur à 1. Le ratio        mais      seulement      23 %      du    lycée
+est particulièrement élevé pour 4 établissements            Jean Claude Fruteau et 31 % du lycée
+(Gérard Ethève, avec un ratio de 4,30,                      Angelo Lauret).
+Le Verger, avec un ratio de 3,94 ;
+Marguerite Jauzelon, avec un ratio de 3,74 et               Plusieurs établissements ont également mis en
+Moulin Joli, dont le ratio s’élève à 3,61)23.               place des bars à salade pour les entrées,
+                                                            accessibles en fin de file, afin notamment de
+En réponse à l’augmentation du nombre de                    fluidifier les passages. Ces équipements ont été
+demi-pensionnaires, certains lycées ont étendu              financés par la région.
+l’amplitude horaire de leur salle de restauration
+et réorganisé les espaces pour ajouter des tables,          Une meilleure anticipation des effets du repas à
+y compris, parfois à l’extérieur24. Certains                un euro et un travail davantage partenarial entre
+établissements signalent que la capacité de leur            la région et les EPLE aurait pu permettre aux
+réfectoire est devenue trop juste et que les files          établissements de mieux gérer ces difficultés.
+d’attente sont importantes, pouvant atteindre               Peu d’établissements ont en effet mis en place
+40 à 45 minutes.                                            une priorisation des passages et une adaptation
+                                                            des emplois du temps pour organiser plusieurs
+En réponse au sondage de la chambre, 84 % des               services équilibrés.
+élèves ont indiqué devoir attendre plus de
+
+
+22
+   Il s’agit du lycée Gérard Ethève à Saint-Leu.            24
+                                                              D’après la région, par exemple, le lycée Gérard Ethève
+23
+    Les données relatives à la capacité des réfectoires     compte désormais 40 places assises supplémentaires ; de
+diffèrent selon la région et les EPLE. Celles données par   même, le réfectoire du lycée Marie Curie bénéficiera de
+les EPLE ayant répondu ont été prises en compte.            35 places supplémentaires à compter de la rentrée
+                                                            d’août 2026.
+
+
+
+                                                                                                      17
+                                                           RAPPORT THÉMATIQUE RÉGIONAL
+                           LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+      • Les     offres        alternatives        de    les réfectoires   et   le   développement    des
+        restauration                                    cafétérias.
+Pour limiter les tensions liées à la fréquentation
+des réfectoires, la région a contribué au                    c. Le cas particulier des lycées sans
+développement des offres alternatives de                        réfectoire
+restauration, notamment les cafétérias qui
+                                                        Dans le cas où les lycéens sont accueillis dans
+servent des sandwichs et des salades. Elles
+                                                        les réfectoires de collèges, ces derniers ne sont
+permettent aux élèves de se restaurer à
+                                                        pas     toujours    en    capacité    d’absorber
+l’extérieur du réfectoire mais au sein de leur
+                                                        l’augmentation des effectifs. Par exemple, en
+établissement, et d’éviter qu’ils aient à en sortir
+                                                        2024, seuls 360 élèves scolarisés au lycée
+pour la restauration rapide offerte par les snacks
+                                                        Léon Lepervanche ont pu être accueillis au self
+situés à proximité. Elle n’est toutefois que
+                                                        du collège Edmond Albius. Le département a
+partiellement satisfaisante en termes de qualité
+                                                        précisé que le collège pourrait augmenter la
+nutritionnelle, même si la région y interdit la
+                                                        capacité d’accueil des lycéens, mais qu’aucune
+vente de boissons et de produits sucrés. Par
+                                                        demande ne lui avait été formulée par
+ailleurs, cette interdiction n’est pas toujours
+                                                        l’établissement. De la même manière, le collège
+respectée. La chambre a ainsi recommandé au
+                                                        Paul Hermann limite les rationnaires en
+lycée Marguerite Jauzelon de retirer les produits
+                                                        provenance du lycée François de Mahy à
+sucrés de ses ventes.
+                                                        120 par jour. Ces 2 établissements ont indiqué
+En outre, les formules sont souvent facturées           avoir mis en place une liste d’attente pour
+4,50 € et la tarification à un euro n’est pas           l’année 2025-2026.
+systématiquement applicable.
+                                                        Le lycée Lepervanche, pour rendre la
+Enfin, plusieurs établissements ont développé le        restauration accessible à un plus grand nombre
+« menu sandwich » compris dans le forfait un            d’élèves, achète chaque jour des menus
+euro des demi-pensionnaires, sans avoir installé        sandwichs à la cuisine autonome du lycée
+de cafétéria à proprement parler25.                     Jean Hinglo. Suite au succès du dispositif, il a
+Toutefois,    les    établissements     contrôlés       doublé ses commandes en août 2025, passant de
+n’analysent pas les ventes de leur cafétéria, de        50 menus par jour à la rentrée 2024, à
+manière à s’assurer que certains élèves ne s’y          100 menus par jour.
+restaurent pas tous les jours. Dans un souci
+d’équilibre nutritionnel, le lycée Jean Hinglo a        B.      Des budgets relatifs à la
+prévu de mettre en place un système de rotation                 restauration scolaire portés par
+dans les bénéficiaires des menus sandwichs en
+2026.
+                                                                les EPLE mais un financement
+                                                                assuré par la région
+En marge, certains établissements ont souligné
+que l’augmentation du nombre de repas servis            Les coûts de la restauration scolaire se
+avait nécessité des achats de vaisselle                 répartissent entre ceux supportés par les EPLE et
+supplémentaire et le remplacement de matériels          ceux supportés par la collectivité régionale. Une
+beaucoup plus sollicités.                               partie seulement, encaissée par les EPLE,
+En réponse aux observations de la chambre, la           correspond au prix payé par les familles.
+région a précisé qu’elle entendait poursuivre
+l’augmentation du nombre de places assises dans
+
+
+
+25
+  Les lycées Jean-Claude Fruteau, Ambroise Vollard,
+Léon de Lepervanche, et Albert Ramassamy par exemple.
+
+
+                                                                                                       18
+                                                                   RAPPORT THÉMATIQUE RÉGIONAL
+                                            LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+     1. L’équilibre financier des EPLE,                       Les recettes des budgets annexes des cuisines
+        soumis au respect des coûts                           centrales      sont      constituées      presque
+        d’objectifs fixés par la région                       exclusivement des produits de la vente des repas
+                                                              à leurs satellites28. Elles doivent donc, pour
+     a. Le poids important de la restauration                 équilibrer leurs budgets, produire des repas pour
+        scolaire dans les budgets des EPLE                    un montant égal à leur prix de vente. D’après les
+                                                              contrôles réalisés par la chambre, le résultat des
+                                                              budgets consacrés à la production de repas29
+Les missions de restauration et d’hébergement                 dépend à la fois du niveau de production et de la
+doivent être individualisées dans les budgets des             mise en œuvre d’un suivi strict du coût denrées.
+EPLE. De fait, l’activité financière des cuisines
+centrales est suivie au sein d’un budget annexe               Pour les établissements accueillant une cuisine
+des EPLE auxquels elles sont adossées, tandis                 satellite, l’achat des repas (qui est la principale
+que celle des cuisines satellites et autonomes est            dépense), complété des frais de viabilisation et
+retracée au sein d’une fonction du service de                 des prélèvements de la région sur les recettes des
+restauration et d’hébergement (SRH) du budget                 usagers pour contribuer au financement de la
+général de l’établissement.                                   restauration scolaire, doit être compensé par la
+                                                              vente des repas.
+La restauration et l’hébergement des internes
+constituent une part importante des budgets des
+établissements26, d’un minimum de l’ordre de                       b. Le dimensionnement des cuisines
+25 %, lorsqu’ils ne comportent qu’une cuisine                         centrales
+satellite, et jusqu’à près de 80 % lorsqu’ils
+exploitent une cuisine centrale.                              La majorité des cuisines centrales sont
+                                                              surdimensionnées par rapport aux besoins des
+             Zoom sur les cinq EPLE                           établissements qu’elles desservent.
+             contrôlés par la chambre
+                                                              Depuis 2021, cinq des sept cuisines centrales et
+Le lycée Jean-Claude Fruteau, qui comprend une                une des cinq cuisines autonomes ont vu leur
+cuisine centrale ainsi qu’une cuisine satellite,              production fluctuer de manière très importante,
+consacre 78 % de son budget global à la
+                                                              au-delà de l’augmentation due à la hausse de la
+restauration27.
+                                                              fréquentation. Ces variations sont dues
+Cette part est quasiment identique pour le lycée              principalement à la réalisation de travaux sur
+Marguerite Jauzelon, qui présente les mêmes                   d’autres équipements (le détail des évolutions
+caractéristiques (77 %). Elle est un peu inférieure           est présenté en annexe n° 4). Ainsi, la cuisine de
+pour le lycée Ambroise Vollard (70 %).                        Jean Hinglo a pu multiplier sa production par 3,5
+Pour le lycée Jean Hinglo, qui est doté d’une                 pour approvisionner la cuisine satellite du lycée
+cuisine autonome, c’est une part de 28 %, soit un             Évariste de Parny en 2023 et 2024, de même que
+peu plus d’un quart de son budget général, qui est            celle du lycée Vue Belle a pu augmenter de 76 %
+consacrée à la restauration.                                  en 2023 suite aux travaux de rénovation de la
+Cette part est également de près d’un quart au
+                                                              cuisine du lycée Christian Antou.
+lycée Roland Garros (26 %), qui ne comporte                   Par ailleurs, la cuisine centrale du lycée
+qu’une cuisine satellite et ne confectionne pas de            Mahatma Gandhi a été fermée à la rentrée
+repas.                                                        scolaire 2023-2024, pour des travaux de
+                                                              réhabilitation d’une durée prévisionnelle de
+
+26
+   Hors bourses.                                              29
+                                                                C’est-à-dire, les budgets annexes des cuisines centrales,
+27
+   Pour déterminer ce ratio, les budgets SRH et les budgets   et la fonction SRH des lycées dotés d’une cuisine
+annexes cuisines centrales ont été additionnés.               autonome.
+28
+   Selon les établissements, pour au moins 95 %.
+
+
+
+                                                                                                           19
+                                                              RAPPORT THÉMATIQUE RÉGIONAL
+                              LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+2 ans. Sa production, de l’ordre de 3 715 repas               définies par leurs agréments sanitaires30 : soit
+par jour, a été reportée sur les cuisines des lycées          elles les excèdent largement (par exemple,
+Marguerite Jauzelon           (pour 23 %) et                  l’agrément de la cuisine du lycée
+Jean-Claude Fruteau (pour 77 %). Depuis                       Jean-Claude Fruteau l’autorise à produire
+janvier 2026 et le retrait du département et des              3 000 repas par jour alors qu’elle en produit
+2 collèges de Sainte-Marie, la cuisine centrale de            6 095 en 2026), soit leur production est
+Marguerite Jauzelon ne produit des repas que                  inférieure (par exemple, alors que la cuisine
+pour 2 lycées supplémentaires (soit environ                   centrale du lycée Antoine de Saint-Exupéry a été
+650 repas par jour).                                          agréée pour produire 4 000 repas par jour, elle
+Les transferts de production ont permis aux                   n’en réalise plus que 2 617 en 2026).
+lycées Jean-Claude Fruteau et Jean Hinglo,                    La région s’est engagée en 2026 dans une
+notamment, d’atteindre un seuil critique de                   démarche de réalisation d’un schéma directeur
+production qui a eu pour conséquence un retour                de la restauration scolaire, dont l’un des objectifs
+à l’équilibre de leurs budgets consacrés à la                 est l’optimisation du dimensionnement de ses
+restauration.                                                 outils de production.
+S’agissant du lycée Jean Hinglo, cette
+fluctuation a été rendue possible par la                          c. Le difficile suivi du coût denrées
+transformation de son unité de production en
+cuisine centrale pouvant préparer 1 700 repas                 La région a déterminé un coût denrées dans la
+par jour et ainsi être en mesure de livrer des                décomposition du prix de vente des repas par les
+satellites en cas de saturation de l’une des autres           cuisines centrales. Fixé à 1,90 € entre 2021 et
+cuisines centrales de la zone ouest.                          2023, il a été réévalué à 2,30 € à compter du
+La production globale a par ailleurs                          1er janvier 2024. Ce coût denrées représente
+considérablement diminué depuis le retrait des                désormais 83 % du prix de vente des repas par
+collèges (- 30 % pour Antoine de Saint-Exupéry                les cuisines centrales (2,76 €), et son respect est
+et - 50 % pour Vue Belle).                                    essentiel à l’équilibre global des budgets des
+                                                              cuisines centrales. Les autres dépenses des
+La réouverture prévue en août 2028 de la cuisine              cuisines centrales, soit 0,46 € par repas,
+centrale du lycée Mahatma Gandhi, la                          comprennent les coûts de viabilisation (eau,
+modification substantielle du schéma historique               électricité, gaz), ainsi que l’ensemble des
+de distribution mutualisée avec le département et             contrats d’hygiène et d’entretien des
+le vieillissement de certains outils de production            équipements.
+devraient conduire la région à s’interroger sur le
+dimensionnement de ses outils de production et                Leurs recettes sont principalement composées
+leur rentabilité au regard de la participation                du produit de la vente de ces repas.
+qu’elle accorde aux établissements. La région a
+lancé en 2026 une consultation visant à recruter
+un prestataire afin de l’aider à élaborer un
+schéma directeur de la restauration scolaire lui
+permettant d’adopter une stratégie en la matière,
+d’ici la fin de l’année 2027.
+Les productions quotidiennes des cuisines
+centrales et autonomes sont décorrélées de celles
+
+
+30
+     L’agrément sanitaire d’une cuisine centrale est          denrées d’origine animale dans des conditions d’hygiène
+l’autorisation administrative, délivrée par la direction de   conformes au règlement européen, pour une capacité
+l’alimentation, de l’agriculture et de la forêt (DAAF), qui   donnée.
+atteste qu’elle peut produire des repas contenant des
+
+
+                                                                                                                  20
+                                                             RAPPORT THÉMATIQUE RÉGIONAL
+                                      LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                                                                       Récapitulatif des différents coûts
+                                                            dans les budgets des EPLE (2021-2025)
+         Le cas des cuisines autonomes
+La région n’a pas fixé de tarif spécifique pour les
+repas produits par les cuisines autonomes. Aussi,
+celles-ci les vendent à 4,35 €, comme les cuisines
+satellites. En conséquence, pour permettre
+l’équilibre de leurs budgets, leurs coûts de
+production doivent être proches de ceux des
+cuisines centrales, alors même que les cuisines
+autonomes ne bénéficient pas des mêmes
+économies d’échelle que les cuisines centrales.
+Ainsi, en 2025, la cuisine autonome du lycée
+Jean Hinglo produit environ 625 repas par jour,
+tandis la moyenne quotidienne des 7 cuisines
+centrales s’élève à 3 700 repas.
+La chambre avait indiqué qu’un examen des coûts
+des cuisines autonomes pourrait permettre
+d’identifier les contraintes propres à ces
+établissements et à s’assurer de l’adéquation du
+prix de vente des repas.
+
+
+
+
+                                                      Source : CRC
+
+
+                                                      L’insuffisance du suivi du coût denrées par
+                                                      plusieurs cuisines a conduit à un déficit
+                                                      important       des      budgets      concernés,
+                                                      particulièrement       pour       les      lycées
+                                                      Marguerite Jauzelon et Jean Hinglo. La mise en
+                                                      place d’un suivi journalier a permis toutefois un
+                                                      retour à l’équilibre à compter de 2024 pour la
+                                                      plupart des établissements contrôlés.
+
+
+
+
+                                                                                              21
+                                                                           RAPPORT THÉMATIQUE RÉGIONAL
+                                           LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                              Coûts denrées de cinq cuisines                           2022 et 2025 sont, pour certains produits,
+                          produisant des repas                                         significatives : + 33 % en moyenne pour le riz,
+                                                                                       + 23 % en moyenne pour le grain par exemple34.
+              3,15 €              3,16 €                                                                  Le CODARUN
+                                                                                       La région est coordonnatrice d’un groupement de
+                                                       2,65 €                          commandes relatif à la fourniture de denrées
+                                           2,47 €                2,43 €                alimentaires pour la restauration collective, appelé
+                       2,23 €                       2,18 €
+                                                                          2,25 €       CODARUN, conclu avec 33 EPLE, dont
+2,05 € 2,03 €
+                             1,98 €                                           2,27 €
+                                                                                       14 collèges, ainsi que le centre régional des œuvres
+                          2,06 €              2,07 €                 2,15 €            universitaires (CROUS) et l’assistance à la
+     1,99 €
+                                                                                       formation professionnelle des adultes à
+                                                                                       La Réunion (AFPAR).
+                                                                                       À ce titre, la région gère la passation d’environ
+                                                                                       110 marchés et les membres du groupement
+                                                                                       passent leurs commandes aux conditions et tarifs
+                                                                                       fixés par les marchés. Ce groupement a pour objet
+                                                                                       de permettre un large accès à la commande
+                                                                                       publique pour les fournisseurs, de décharger les
+                                                                                       adhérents des procédures de passation qui
+        2021                    2022                2023                  2024
+                                                                                       s’avèrent lourdes, et de réaliser des économies
+               Marguerite Jauzelon                     Jean-Claude Fruteau             d’échelle.
+               Ambroise Vollard                        Jean Hinglo
+                                                                                       Un ingénieur employé par la région est chargé à
+               Antoine de Saint-Exupéry                Objectif fixé par la région
+                                                                                       temps plein du CODARUN et centralise
+                                                                                       également les dysfonctionnements relatifs à
+Source : CRC, d’après les établissements                                               l’exécution de ces marchés.
+                                                                                       Globalement, les établissements se disent satisfaits
+Malgré la revalorisation de 2024, le coût denrées                                      de cet outil.
+fixé par la région reste 11 % inférieur au montant
+moyen constaté en France hexagonale qui                                                En réponse aux observations de la chambre, la
+s’élève, en 2021-2022 à 2,56 €31 alors même que                                        région s’est engagée à « intégrer l’évolution de
+le prix des denrées alimentaires est 37 % plus                                         l’indice des prix dans la prochaine campagne
+élevé à La Réunion32.                                                                  tarifaire, dans le cadre du schéma directeur ».
+
+En outre, il n’a pas été ajusté depuis le
+1er janvier 2024,     alors   même       qu’entre                                           2. Les coûts de la restauration en
+janvier 2024 et janvier 2026, l’indice des prix à                                              augmentation pour la région
+la consommation relatif à alimentation a
+augmenté de 3,15 % à La Réunion. Cette                                                 Outre la compensation financière relative au
+augmentation représente environ sept centimes                                          repas à un euro, la région prend en charge un
+par repas. Elle est plus importante qu’en France                                       ensemble d’autres frais, les principaux étant les
+hexagonale, celle-ci s’élevant à 1,94 % pour la                                        charges de personnel, ainsi que les
+même période33. Les évolutions de prix des                                             investissements.
+denrées entre les marchés signés par la région en
+
+
+31
+   Selon l’étude menée par Régions de France, précitée.                                34
+                                                                                         Il s’agit des prix constatés à la signature des marchés,
+32
+   Selon l’INSEE, en 2022.                                                             hors avenants ayant pu les moduler à la hausse ou à la
+                                                                                       baisse.
+33
+   Selon l’INSEE.
+
+
+                                                                                                                                              22
+                                                                   RAPPORT THÉMATIQUE RÉGIONAL
+                                            LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+     a. La difficile détermination des charges                particulièrement les agents qui cuisinent. Une
+        de    personnel     affectées   à   la                partie, parfois importante, des autres agents,
+        restauration                                          vient quotidiennement renforcer les équipes
+                                                              pour effectuer la plonge et le service,
+         • La dyarchie du personnel affecté à                 généralement entre 11h et 14h. Une partie des
+            la région à préciser                              agents est également affectée partiellement à
+                                                              l’internat, généralement selon un roulement,
+                                                              pour assurer les repas du soir et le petit déjeuner.
+Les adjoints techniques territoriaux des
+établissements d’enseignement (ATTEE) sont                    La mise en œuvre du repas à un euro a contraint
+des agents polyvalents affectés au sein des EPLE              les établissements à réorganiser leurs services,
+pour en assurer le fonctionnement. Ils sont                   notamment en renforçant la plonge et le service
+employés par la région35, qui exerce sur eux une              pendant le temps de la pause méridienne.
+autorité hiérarchique, tandis que le chef                     La détermination du nombre d’équivalents
+d’établissement       dispose    d’une     autorité           temps plein travaillés (ETPT)37 affectés à la
+fonctionnelle. À ce titre, c’est lui qui fixe leur            restauration en cuisine satellite ou autonome
+emploi du temps, conformément aux                             n’est pas aisée en raison des interventions
+prescriptions d’ordre général édictées par la                 quotidiennes des ATTEE au sein des différents
+région. Il lui revient également de les affecter au           services. La région n’a pas connaissance des
+sein des différents services de l’établissement               quotités de travail affectées à la restauration,
+(restauration, entretien des locaux et des espaces            celle-ci n’ayant pas questionné les EPLE qui
+verts, logistique notamment). Toutefois, c’est la             n’ont pas besoin de se livrer à ce calcul pour
+région qui décide du nombre d’ATTEE affecté                   assurer leur fonctionnement. En conséquence, la
+au sein d’un établissement et c’est elle qui les              région n’est pas en mesure de déterminer avec
+recrute, sans association formelle des                        précision le coût de la masse salariale
+établissements au sein desquels ils sont                      correspondant à la restauration.
+employés.
+                                                              La chambre avait estimé ce coût à 12,5 M€ en
+La chambre a relevé que cette dyarchie36 était                2024, sans tenir compte des personnels officiant
+source de tensions entre les établissements et la             en cuisines satellites (sauf les chefs de cuisine).
+région. En particulier, les EPLE ne sont pas                  Les réponses des établissements sur les quotités
+toujours informés des absences des agents, ce                 de travail consacrées à la cuisine satellite sont
+qui peut nécessiter des réorganisations du                    très variables, allant de 2,75 à 8 ETPT,
+service dans l’urgence. De la même manière, des               dépendant principalement du volume de repas
+établissements ont souligné que des agents sont               servis et de la présence d’un internat. En retenant
+parfois réaffectés dans d’autres lycées sans                  une estimation basse moyenne de 3 ETPT pour
+qu’ils en aient été informés.                                 le fonctionnement des cuisines satellites,
+La réalisation d’un projet de guide des ATTEE                 l’estimation de la chambre quant à la masse
+par la région est en cours, et son adoption devrait           salariale pourrait être renchérie d’au moins
+intervenir en 2026. La diffusion et l’application             3,5 M€.
+effective de ce guide pourrait être de nature à
+contribuer à fluidifier le rôle de chacun.
+De manière générale, une partie des ATTEE est
+affectée à temps plein à la restauration,
+
+
+35
+    En application de l’article L. 214-6-1 du code de         37
+                                                                 Nombre d’agents présents proratisé en fonction de leur
+l’éducation.                                                  quotité de travail et du nombre de jours travaillés dans
+36
+   Issue de la loi n° 2004-809 du 13 août 2004 relative aux   l’année.
+libertés et responsabilités locales.
+
+
+
+                                                                                                         23
+                                                          RAPPORT THÉMATIQUE RÉGIONAL
+                          LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+        • Le poids de l’absentéisme              et    les domaines de la restauration collective38. La
+           l’insuffisance de la formation              mise à jour du plan de formation des ATTEE par
+                                                       la région pourrait être un préalable à
+En matière de personnel, les EPLE sont                 l’établissement d’un dialogue avec le CNFPT
+confrontés à deux problématiques principales.          pour que certaines sessions puissent être
+                                                       dispensées pendant les vacances scolaires, de
+D’abord, si la plupart des établissements              manière à ne pas désorganiser les services alors
+indiquent que leurs effectifs sont théoriquement       que les effectifs sont déjà sous tension.
+suffisants, ils sont confrontés à l’importance du
+nombre d’agents ayant des restrictions                 Afin de contribuer à l’amélioration de la qualité
+médicales (20 % de l’ensemble des agents des           des repas, la région entend procéder, en 2026, à
+EPLE en 2021), et à un fort absentéisme, inégal        une unification des données de l’outil
+entre les établissements. Le nombre cumulé de          informatique utilisé par les lycées afin qu’ils
+jours de congés maladies représente en moyenne         puissent, en autres, partager leurs fiches recettes.
+chaque année l’équivalent de 16 ETPT entre             Les formations des agents à cet outil ont débuté.
+2022 et 2024.                                             La gestion informatique de la restauration
+Pour pallier les absences, la région a créé, en                            scolaire
+juin 2023, des brigades volantes. Une équipe de        L’activité des cuisines est suivie à l’aide d’un
+19 agents à temps plein assure ainsi les               logiciel. L’ensemble des recettes y est enregistré,
+remplacements par périodes de 2 semaines. En           détaillant les ingrédients et le grammage nécessaire à
+2025, plus de la moitié de leurs interventions a       chaque portion, ainsi que les prix des marchés de
+concerné des remplacements en cuisine (soit 160        denrées. Lorsque le chef établit ses menus, il
+sur 284). Les établissements se disent satisfaits      sélectionne sa fiche recette et le nombre de portions
+de l’existence de ces brigades, même si des            qu’il doit produire. Le logiciel génère les bons de
+                                                       commande nécessaires à la production des repas par
+difficultés persistent au sein d’un certain nombre
+                                                       fournisseur.
+d’entre eux.
+                                                       Le logiciel permet également un suivi du stock de
+Ensuite, la chambre considère que globalement,         denrées, le magasinier étant chargé de saisir les
+la formation des agents affectés en cuisine est        entrées et les sorties.
+insuffisante et plusieurs établissements appuient
+                                                       Il ne comprend pas d’interface avec le logiciel de
+ce constat. L’essentiel des formations dispensées
+                                                       gestion comptable utilisé par les services du
+concerne en effet les règles d’hygiène, le             secrétaire général, mais la région a prévu
+nettoyage et les risques sanitaires. Si les            l’acquisition de cette interface en 2026 afin de
+formations en matière d’hygiène et de sécurité         simplifier les circuits des commandes au sein des
+sont effectivement un socle minimal                    EPLE.
+indispensable, des formations spécifiques
+                                                       Par ailleurs, les EPLE sont également dotés d’un
+relatives à la cuisine le sont tout autant afin de
+                                                       logiciel de gestion des convives, qui enregistre les
+proposer des repas à la fois gustativement             passages au réfectoire. Un suivi fin de ces données et
+satisfaisants et conformes aux règles                  un rapprochement avec les cuisines pourrait
+nutritionnelles. La formation spécifique des           permettre une meilleure gestion de la production et
+magasiniers est également indispensable à la           une réduction du gaspillage alimentaire. La région
+bonne gestion des stocks.                              entend se procurer un accès administrateur en 2026
+                                                       pour l’aider dans son rôle de pilotage. Elle pourra
+De nombreuses formations sont proposées par le         ainsi notamment avoir connaissance du nombre de
+centre national de la fonction publique                repas consommés par établissement.
+territoriale (CNFPT) de La Réunion dans tous
+
+
+38
+  Cf. catalogue de formation du CNFPT, antenne de La
+Réunion.
+
+
+                                                                                                          24
+                                                                  RAPPORT THÉMATIQUE RÉGIONAL
+                                           LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+     b. Le       poids      des      dépenses                       3. L’augmentation du montant des
+        d’investissement et de maintenance                             recettes perçues par la région
+
+La région exerce la maîtrise d’ouvrage des                   Pour contribuer au financement des coûts de la
+travaux de construction ou de réhabilitation des             restauration scolaire restant à sa charge,
+cuisines des lycées. À ce titre, elle a réalisé des          notamment la maintenance des équipements et le
+travaux de rénovation pour 5,9 M€ depuis 2019,               personnel, la région procède à des prélèvements
+dans 15 établissements39.                                    sur les recettes des usagers perçues par les
+En outre, elle accorde aux EPLE des subventions              EPLE, correspondant à 23,75 % de leur montant.
+d’équipements spécifiques afin de leur                             Le fonds régional de restauration scolaire
+permettre, notamment, de renouveler du                              (FRR) et le fonds commun des services
+matériel ou d’acquérir de nouveaux équipements                              d’hébergement (FCSH)
+de restauration. La région a engagé à ce titre,
+                                                             Ces deux fonds, recettes pour la région, sont
+entre 2021 et 2025, 2,7 M€40. 30 des 45 lycées
+                                                             alimentés par des prélèvements sur les recettes des
+ont été concernés par ces subventions
+                                                             EPLE.
+spécifiques d’un montant moyen de 45 000 €.
+Plus de 60 % des sommes ont concerné le                      Le FRR, d’un montant de 22,5 % des recettes, est
+remplacement d’électroménager, et près d’un                  destiné à couvrir une partie des coûts de personnel
+tiers l’acquisition de camions ou fourgons.                  affectés à la restauration.
+Quatre établissements ont bénéficié de 58 % des              Le FCSH, d’un montant de 1,25 %, est destiné à
+sommes accordées au titre de ces dotations                   alimenter un fonds de péréquation qui sera
+spécifiques       :      24 %     au      lycée              redistribué par la région pour financer des
+Jean Claude Fruteau,       14 %    au     lycée              réparations ou remplacements imprévus de
+Antoine de Saint-Exupéry, 11 % au lycée                      matériels du SRH ou couvrir des dépenses
+Ambroise Vollard et 10 % au lycée Paul Vergès.               nécessaires à la continuité du service public
+                                                             auxquelles l’établissement ne serait pas en mesure
+L’amortissement de ces investissements, non                  de faire face.
+pris en compte par la région avant la fin de
+l’année 2025, devrait être inclus dans le calcul             La recette globale de ces prélèvements est en
+du coût de revient du repas.                                 hausse en raison de l’augmentation du nombre
+S’agissant du fonctionnement, la région accorde              de demi-pensionnaires, et est passée de 1,3 M€
+aux EPLE des subventions spécifiques pour                    en 2021 à 3 M€ en 202441.
+financer la maintenance curative et la réparation                                 Recettes perçues par la région au
+des équipements de restauration. Pour pallier les                 titre des prélèvements sur les recettes des EPLE
+insuffisances de son système de subventions de
+maintenance, notamment quant à ses délais, la                           2021          2022          2023          2024          2025
+région a adopté depuis août 2024 un nouveau
+                                                              FRR     1 258 497 €   1 311 831 €   1 521 702 €   2 982 531 €   2 031 335 €
+règlement et a ouvert des enveloppes s’élevant à
+0,5 M€ en 2024 puis 0,45 M€ en 2025. Même si                  FCSH      79 424 €      55 069 €      68 638 €      71 170 €     106 079 €
+
+l’intégralité des enveloppes n’a pas été
+                                                             Source : comptes de gestion
+consommée, les établissements contrôlés ont
+souligné les améliorations induites par ce
+système.
+
+
+39                                                           40
+   Lors de travaux de rénovation de lycées, les dépenses        Le montant des dépenses réalisées est inférieur et ne
+relatives aux cuisines ne sont pas toujours spécifiquement   s’élève qu’à 1,9 M€.
+identifiées, ce montant global est donc un montant           41
+                                                                Les recettes s’élèvent à 2,1 M€ en 2025, signifiant que
+minimum.                                                     toutes les sommes dues n’ont pas encore été recouvrées.
+
+
+
+                                                                                                                       25
+                                                                        RAPPORT THÉMATIQUE RÉGIONAL
+                                        LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+   Depuis 2024, la région perçoit directement la
+   prestation d’aide à la restauration scolaire                         Faute de données précises quant à la masse
+   (PARS). La PARS, versée par la caisse                                salariale, de l’absence du calcul des
+   d’allocations familiale (CAF) de La Réunion, est                     amortissements des investissements spécifiques
+   une prestation versée dans les départements et                       pour la restauration scolaire, et de la
+   régions d’outre-mer (DROM) pour contribuer au                        connaissance du nombre exact de repas produits
+   financement de la restauration scolaire, de                          par les cuisines, la région ne peut pas établir avec
+   l’école primaire au lycée42. Son montant, fixé à                     précision le coût de revient des repas. Toutefois,
+   0,30 € par repas depuis le 1er janvier 2018, était                   sur la base d’une analyse réalisée par un cabinet
+   versé aux établissements, pour un montant                            extérieur portant sur un nombre restreint
+   moyen annuel individuel de l’ordre de 9 500 €                        d’établissements, elle l’estime à un montant
+   par an. Il a été considérablement réévalué à                         compris entre 7,55 €et 9,13 €. Ces montants
+   compter du 1er janvier 2024 et s’établit                             doivent être rapprochés du tarif à 1€ facturés aux
+   désormais à 2,15 €43 par repas. Il est désormais                     usagers afin de mesurer l’effort financier fourni
+   versé directement à la région et représente, en                      par la collectivité. À l’avenir, il appartient à la
+   2025, 60 % de ses recettes de fonctionnement                         région d’affiner ses calculs et de fiabiliser ses
+   affectées à la restauration scolaire.                                données.
+                            Montant annuel des recettes de
+                               PARS
+
+         2021        2022        2023        2024           2025
+
+        393 236 €   404 111 €   484 004 €   2 637 919 €   3 041 259 €
+
+   Source : CRC, d’après la CAF
+
+
+
+
+III.       UNE QUALITÉ NUTRITIONNELLE DES REPAS À AMÉLIORER
+           DANS UN CONTEXTE DE TRANSITION ALIMENTAIRE
+
+                                                                        consommateurs et la protection de la santé
+   A.           Des améliorations à apporter en                         publique44, définies au niveau national et
+                matière de qualité nutritionnelle,                      européen. Les services de la DAAF effectuent
+                                                                        des contrôles dans les établissements de
+                d’hygiène et de sécurité                                restauration collective afin de vérifier la bonne
+                                                                        application de ces règles et évaluer la maîtrise du
+           1. Des procédures d’auto-contrôle à                          risque sanitaire.
+              renforcer en matière d’hygiène et de                      Entre 2021 et 2025, la DAAF a contrôlé six
+              sécurité alimentaire                                      cuisines centrales (sur sept) et trois cuisines
+                                                                        autonomes (sur cinq). La maîtrise des risques a
+   La restauration collective est encadrée par des                      été considérée comme suffisante même si une
+   règles visant à assurer la sécurité des
+
+
+   42
+      En application de l’article L. 752-8 du code de la                44
+                                                                          Les règles sont imposées par le « paquet hygiène »
+   sécurité sociale.                                                    depuis 2006, et elles imposent aux exploitants de réfléchir
+   43
+      Cf. article D. 752-5-1 du code de la sécurité sociale.
+
+
+                                                                                                                                26
+                                                                RAPPORT THÉMATIQUE RÉGIONAL
+                                         LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+contre-visite a été nécessaire dans les deux tiers         cours de 20 repas successifs et les tailles de
+des cas pour lever les mises en demeure.                   portions servies doivent être adaptées par classe
+Toutes les cuisines, y compris les cuisines                d’âge45.
+satellites, doivent être dotées d’un plan de               Il ressort de l’examen d’un échantillon de
+maîtrise des risques sanitaires (PMRS) qui                 comptes-rendus des contrôles menés par la
+détaille notamment les bonnes pratiques en                 DAAF sur les grilles de menus46, que dans les
+matière d’hygiène, le plan d’analyse des dangers           trois quarts des cas, les apports en légumes cuits
+ainsi que la gestion des produits non conformes            sont insuffisants. Ceux en fruits crus sont
+et de la traçabilité. La chambre a recommandé              insuffisants dans 58 % des cas, de même que les
+aux cinq établissements ayant fait l’objet de son          viandes contenant du fer dans un tiers des cas et
+contrôle de compléter ou mettre à jour les PMRS            les crudités dans un quart des cas47.
+des cuisines centrales et d’en doter les cuisines
+                                                           Les établissements accueillant une cuisine
+satellites.
+                                                           centrale ou autonome ont mis en place des
+Pour apporter une aide aux établissements dans             commissions des menus, qui se réunissent
+le respect des normes, la région a recruté un              régulièrement pour évoquer les propositions de
+technicien spécialisé, qui a notamment réalisé             menus établies par le chef de cuisine,
+13 audits internes sur l’hygiène et la sécurité            comprenant notamment des représentants
+entre mai et novembre 2025. Cependant, les                 d’élèves, de parents d’élèves, d’enseignants et
+longues périodes de vacance du poste empêchent             des établissements satellites.
+un suivi régulier de la mise en œuvre des
+préconisations.
+
+    2. Un      respect   insuffisant    des                B.       Des     objectifs              de    qualité
+       préconisations relatives à la qualité                        nutritionnelle                  inégalement
+       nutritionnelle                                               atteints
+
+Les gestionnaires de restauration scolaire sont            Depuis 2018, trois textes ont réformé
+tenus de respecter des règles nutritionnelles              profondément la restauration collective en fixant
+édictées par l’article L. 230-5 du code rural et de        un nouveau cadre législatif relatif à la transition
+la pêche maritime. Les plats doivent ainsi                 alimentaire. Les mesures adoptées peuvent être
+comprendre nécessairement un plat principal,               regroupées en trois grands ensembles : d’abord,
+une garniture, un produit laitier, et, au choix, une       le contenu des assiettes, avec des objectifs à
+entrée et/ou un dessert. Le sel et les sauces ne           atteindre en matière de produits bio, durables et
+doivent pas être en libre-service, à la différence         de qualité, puis la lutte contre le gaspillage
+de l’eau et du pain.                                       alimentaire, ensuite la valorisation des
+La variété des repas est appréciée sur la base de          biodéchets.
+la fréquence de présentation des plats servis au
+
+
+
+
+à leurs pratiques d’hygiène et de fabrication dans leurs   46
+                                                              L’échantillon concerne un total de 36 grilles de menus,
+établissements afin de prévenir les risques, selon la      pour cinq cuisines centrales et une cuisine autonome, au
+méthode hazard analysis critical control point (HACCP).    cours de la période 2022-2026
+45                                                         47
+   Voir arrêté du 30 septembre 2011 relatif à la qualité      Pour respecter les règles nutritionnelles, les crudités ou
+nutritionnelle des repas servis dans le cadre de la        fruits frais, les légumes secs et les légumes cuits doivent
+restauration scolaire et de son annexe II.                 figurer au menu de 10 repas sur 20 au moins.
+
+
+
+                                                                                                         27
+                                                               RAPPORT THÉMATIQUE RÉGIONAL
+                               LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+
+                          Les obligations des établissements scolaires en matière de transition alimentaire
+
+
+
+
+Source : CRC
+
+
+     1. Le     difficile   respect   d’une                           Définition des produits bio, durables et de
+        règlementation exigeante en matière                                            qualité
+        de qualité des denrées                                  Les produits bio sont des produits issus de
+                                                                l’agriculture biologique et des produits végétaux
+     a.   Des taux de produits bio, durables et                 étiquetés en conversion51.
+          de qualité en augmentation                            Les produits de qualité et durables sont ceux
+                                                                bénéficiant de labels (label rouge, appellation
+Depuis le 1er janvier 2022, en vertu de la loi                  d’origine, indication géographique protégée,
+EGAlim48, 50 % des produits alimentaires                        spécialité traditionnelle garantie pêche durable,
+doivent être des produits durables, dont 20 % de                région ultra-périphérique (RUP), commerce
+                                                                équitable) ; certifications (issu d’une exploitation à
+bio49. En outre, depuis le 1er janvier 2024,
+                                                                haute valeur environnementale (HVE)), mentions
+60 % des viandes et volailles et produits de la                 (fermier, produit de la ferme, produit à la ferme).
+pêche doivent être durables50.
+                                                                Les produits acquis selon des modalités qui prennent
+                                                                en compte les coûts imputés aux externalités
+                                                                environnementales ou les produits acquis
+                                                                principalement sur la base de leurs performances en
+                                                                matière environnementale et d’approvisionnements
+                                                                directs, dont les caractéristiques sont définies par les
+                                                                acheteurs, sont également pris en compte.
+                                                                Les seuils définis au niveau national sont
+                                                                adaptés outre-mer, une mise en place
+
+48
+   Loi n° 2018-938 du 30 octobre 2018 pour l’équilibre          50
+                                                                   En application de la loi n° 2021-1104 du 22 août 2021
+des relations commerciales dans le secteur agricole et          portant lutte contre le dérèglement climatique et
+alimentaire et une alimentation saine, durable et accessible    renforcement de la résilience face à ses effets.
+à tous, dite loi EGAlim.                                        51
+                                                                   La conversion correspond à la période de transition
+49
+   Ces taux sont calculés sur la somme hors taxe des achats     entre un mode de production conventionnel et l’obtention
+annuels alimentaires incluant les boissons et les collations.   de la certification agriculture biologique.
+
+
+                                                                                                                     28
+                                                                     RAPPORT THÉMATIQUE RÉGIONAL
+                                              LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+progressive devant permettre d’atteindre les
+objectifs nationaux en 2030. À La Réunion,
+deux paliers ont été fixés. Entre 2022 et 2025,
+20 % des produits alimentaires doivent être
+durables, dont 5 % de bio. Puis entre 2026 et
+2029, 35 % des produits doivent être durables,
+dont 20 % de bio.
+                                              La plateforme « ma cantine »
+Une plateforme numérique a été mise en place par le ministère de l’agriculture52 afin, notamment, de
+permettre aux établissements gestionnaires de restauration collective de télédéclarer les informations
+relatives à leurs achats de denrées, et aux usagers et aux citoyens de suivre les objectifs nationaux en
+matière d’alimentation durable. La restauration collective inclut la restauration scolaire, qui en est le
+secteur le plus important, la restauration universitaire, les crèches, les établissements de santé, les
+établissements sociaux et médico-sociaux, les établissements pénitentiaires ainsi que les établissements
+d’hébergement pour personnes âgées dépendantes (EHPAD), indépendamment de leur mode de gestion
+(public ou privé).
+Les gestionnaires de restauration doivent donc déclarer chaque année : les taux de produits bio, durables
+et de qualité, et également indiquer s’ils se conforment à leurs autres obligations en matière de transition
+alimentaire (menu végétarien, lutte contre le gaspillage alimentaire, interdiction du plastique
+notamment).
+Le site est également conçu comme une boîte à outils pour les gestionnaires de restauration collective.
+L’accès aux informations déclarées par les gestionnaires de restauration collective est libre, et les
+rapports au Parlement sur le bilan statistique annuel de l’application des objectifs d’approvisionnement
+en matière de produits EGAlim y sont disponibles.
+Mise en ligne en 2021, la plateforme est encore en expansion. Le nombre de déclarants est en constante
+augmentation : en 2025, environ 40 % des cantines ont télédéclaré leurs données, contre 20 % en 2024.
+En 2025, les cantines de La Réunion sont celles qui enregistrent le plus fort niveau de participation,
+77 % d’entre elles ayant déclaré leurs données (la région qui présente le second taux de réponse est la
+région Pays de la Loire, pour laquelle 62 % des établissements concernés par l’obligation ont déclaré).
+D’après les informations déclarées en 2024 par                objectifs de produits bio, en revanche, plusieurs
+chacun des 11 lycées accueillant une cuisine                  avoisinent le seuil de 60 % en matière de viandes
+centrale    ou     autonome,     les    objectifs             et volailles durables, notamment grâce à la
+d’approvisionnement en produits durables et de                labellisation RUP obtenue par les filières
+qualité sont atteints pour 4 d’entre eux et 5 de              viandes locales. Ces taux sont en progression
+plus en approchent. Si aucun n’atteint les                    depuis 202253.
+
+
+
+
+52                                                            53
+     https://ma-cantine.agriculture.gouv.fr/accueil              Il convient de préciser que les déclarations des lycées
+                                                              étaient parcellaires en 2022 et qu’elles n’ont pas été
+                                                              réalisées en 2023.
+
+
+
+                                                                                                          29
+                                                               RAPPORT THÉMATIQUE RÉGIONAL
+                               LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+
+                       Taux de produits bio, durables et de qualité déclarés par les lycées de La Réunion en 2024
+
+
+
+
+Source : CRC, d’après ma cantine
+
+
+En matière de produits bio, les filières ne sont              La Réunion (une pour la légine et une pour la
+pas suffisamment structurées au niveau du                     langouste, qui ne sont pas des produits
+territoire pour permettre un approvisionnement                habituellement servis en restauration collective,
+conforme aux objectifs de l’ensemble de la                    et une concernant l’espadon)54.
+restauration collective scolaire. Faire venir des
+produits bio de l’hexagone serait coûteux en
+termes       de    prix     et     d’externalités
+environnementales.
+Aucun établissement ne déclare avoir acheté de
+poissons ou produits de la mer durables.
+L’objectif est toutefois quasiment impossible à
+atteindre, seules trois pêcheries pouvant, sous
+conditions, être considérées comme durables à
+
+54
+     Rép. Min n° 25213, JO Sénat, 28/04/2022, p. 2363.
+
+
+                                                                                                                30
+                                                                RAPPORT THÉMATIQUE RÉGIONAL
+                                         LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                    Et ailleurs ?                         toutefois permettre une montée en gamme et une
+                                                          diversification des menus végétariens qui, selon
+D’après le bilan statistique EGAlim de 202555
+                                                          les établissements, rencontrent peu de succès
+(pour les denrées 2024), 43,8 % des cantines de
+                                                          auprès des élèves. La région s’y engage pour la
+France métropolitaine ayant déclaré respectent
+l’obligation d’au moins 20 % de produits bio,             fin de l’année 2026.
+34,4 % celle d’au moins 50 % de produits durables                              Et ailleurs ?
+et de qualité, et 29,4 % respectent la double
+obligation.                                               D’après le rapport EGAlim, l’obligation de servir
+                                                          au moins une fois par semaine un repas végétarien
+Cependant, le taux global EGAlim pour les                 est largement respectée au niveau national :
+familles viandes et poissons est de 36,2 %.               92,5 % des lycées ayant télédéclaré s’y
+Le taux important d’établissements atteignant le          conforment.
+taux de produits bio est dû à un petit groupe de gros
+établissements très avancé en la matière,                      c. L’impact        financier      des        mesures
+représentant un gros volume d’achats.                             EGAlim
+Le secteur de l’éducation est le plus avancé,
+particulièrement grâce aux communes qui gèrent            La région et les établissements contrôlés par la
+la restauration scolaire des écoles primaires.            chambre ont souligné les difficultés rencontrées
+Plus spécifiquement dans les départements et              pour atteindre les objectifs législatifs,
+régions d’outre-mer (DROM), hors Mayotte :                notamment au regard du coût de ces produits.
+40 % des cantines ayant déclaré ont atteint               D’après le rapport au Parlement précité, le
+l’objectif d’au moins 20 % de produits durables et        surcoût moyen pour les produits EGAlim, hors
+de qualité, 15,2 % ont atteint l’objectif d’au moins      contexte inflationniste, s’élevait en 2023, à un
+5 % de bio, et 15,1 % ont atteint le double objectif.     montant compris entre 0,14 et 0,42 € par repas
+                                                          en France hexagonale.
+     b. La mise en œuvre du menu végétarien               À La Réunion, les différences tarifaires entre les
+        hebdomadaire                                      produits bio et non bio, notamment, peuvent être
+                                                          établies en examinant les prix des marchés de
+Depuis le 1er janvier 2023, un menu végétarien            denrées alimentaires : l’approvisionnement en
+doit être servi au moins une fois par semaine             produits bio générerait un surcoût de 39 à 171 %
+dans les réfectoires scolaires.                           pour le riz57, 86 % pour le poulet, 200 % pour les
+Cette obligation est globalement respectée.               pâtes, et au moins 50 % pour les bananes. Les
+Souvent, les établissements confectionnant des            fruits bio sont par ailleurs soumis, pour une
+repas proposent plusieurs choix de menus, dont,           partie d’entre eux, à la saisonnalité : le pic de
+plusieurs fois par semaine, un menu végétarien.           production est atteint alors que les cuisines sont
+Certains établissements considèrent toutefois             fermées pendant les vacances scolaires.
+que le poisson est une option végétarienne.
+La région n’a pas mis en place de plan de
+diversification des protéines, à l’instar de
+nombreuses autres régions (plus de 77 % d’entre
+elles)56. La mise en place d’un tel plan pourrait
+
+
+55                                                        56
+     Rapport du gouvernement au Parlement, bilan             Régions de France, Politiques régionales en matière de
+statistique annuel 2025 de l’application des objectifs    restauration collective : stratégies, objectifs, outils et
+d’approvisionnement fixés à la restauration collective,   dispositifs emblématiques en faveur d’une alimentation
+n° 32 (2025-2026).                                        accessible et durable, mars 2024, op. préc.
+                                                          57
+                                                             Selon la qualité du riz commandé.
+
+
+
+                                                                                                       31
+                                                         RAPPORT THÉMATIQUE RÉGIONAL
+                         LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+   2. Des actions limitées en matière de                         Zoom sur les cinq EPLE
+      gaspillage alimentaire                                     contrôlés par la chambre
+                                                     Au lycée Marguerite Jauzelon, les sources de
+   a. L’élaboration tardive de diagnostics           gaspillage identifiées étaient, d’abord, les écarts
+      généralisés                                    d’effectifs (les demi-pensionnaires inscrits mais
+                                                     qui ne consomment pas leur repas), puis les choix
+Le gaspillage alimentaire est constitué de toute     de menus (inadaptés au goût des élèves), et enfin,
+nourriture destinée à la consommation humaine        des grammages inadaptés (c’est-à-dire des
+qui est perdue, jetée ou dégradée. Il intervient à   portions trop grandes). Le coût du gaspillage y
+tout moment de la chaîne alimentaire, de la          représentait, en moyenne, 76 € par jour, soit
+préparation à la consommation des repas. Lutter      13 285 € par an (c’est-à-dire les denrées
+                                                     nécessaires à la confection de près de 7 000 repas).
+contre le gaspillage alimentaire permet à la fois
+d’économiser des ressources et de préserver les      Au lycée Jean Hinglo, le grammage trop important
+finances des gestionnaires. Aussi en application     des portions, particulièrement du riz, était la
+des dispositions de l’article L. 541-15-3 du code    première cause de gaspillage. Celui-ci coûtait en
+de l’environnement, tous les opérateurs de           moyenne à l’établissement 68 € par jour, soit
+restauration collective doivent réaliser un          11 969 € par an, soit l’équivalent des denrées
+diagnostic avant le 1er janvier 2021, comprenant     nécessaires à la confection de 6 300 repas.
+une estimation des quantités de denrées              L’établissement a indiqué que depuis les pesées,
+alimentaires gaspillées et leur coût, ainsi qu’une   un travail avait été réalisé par le chef de cuisine et
+estimation des approvisionnements en produits        le technicien de la région pour adapter les quantités
+bio ou autres produits durables et de qualité que    dans les fiches techniques des menus.
+les économies liées à la réduction du gaspillage     Le lycée Ambroise Vollard n’a pas fait l’objet de
+leur auraient permis de financer. D’ici 2025, les    diagnostic initial en 2022. Des pesées ont été mises
+établissements de restauration collective doivent    en place entre août et décembre 2025, faisant
+en outre diminuer de 50 % leur gaspillage            ressortir un poids moyen de gaspillage de
+alimentaire par rapport au niveau de 2015. En        147 grammes par convive.
+l’absence de diagnostic réalisé en 2015, cet         Les lycées Roland Garros et Jean-Claude Fruteau
+objectif ne peut qu’être difficilement               n’ont pas fait l’objet d’un diagnostic.
+atteignable.
+                                                     Depuis 2025, la région, dont le rôle est
+La région Réunion a réalisé des diagnostics en       d’accompagner les établissements qui sont
+2021 et 2022 au sein de 7 établissements             directement responsables de la réduction du
+volontaires et y a mené 2 campagnes de pesées.       gaspillage, s’appuie sur un assistant à maîtrise
+Selon celles-ci, le gaspillage moyen par convive     d’ouvrage pour réaliser un diagnostic sur le
+s’est élevé à 156 grammes, soit un taux bien         gaspillage alimentaire dans l’ensemble des
+supérieur à la moyenne nationale en restauration     lycées ayant un service de restauration scolaire.
+collective en établissements scolaires qui est,      Les conclusions de sa mission sont attendues
+selon l’agence de la transition écologique           pour février 2027.
+(ADEME), de 100 grammes par couvert et par
+repas en 2024. Ces diagnostics n’ont pas donné
+lieu à des actions de suivi.                             b. De multiples solutions à combiner
+                                                            pour réduire le gaspillage alimentaire
+
+                                                           • Un nombre élevé de repas non
+                                                             consommés
+                                                     Selon l’ADEME, au niveau national, la première
+                                                     source gaspillage est constituée à 60 % des
+                                                     restes laissés dans les assiettes.
+
+
+                                                                                                        32
+                                                                  RAPPORT THÉMATIQUE RÉGIONAL
+                                           LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+La deuxième source de gaspillage alimentaire                 25,1 % en 2022 à 10,6 % au premier semestre
+identifiée tient aux écarts d’effectifs (pour                2025.
+34 %)58. Ces écarts d’effectifs peuvent                      Pour inciter les établissements à limiter le
+s’expliquer à la fois en raison d’absences (des              gaspillage, la région a changé, en 2026, les
+élèves, ou des enseignants), de l’insuffisance du            modalités de la compensation financière qu’elle
+temps disponible pour déjeuner, d’une                        verse aux lycées en l’asseyant sur la base des
+communication insuffisante entre la vie scolaire             repas servis et non plus commandés.
+et la cuisine (par exemple en cas de stages ou de
+sorties scolaires), ou encore par une                                 • La souplesse dans le choix des forfaits
+insatisfaction quant aux menus proposés.                     Une partie des absences des élèves s’explique
+D’après la région, selon une estimation médiane              par leurs emplois du temps ou leurs choix
+récente, entre 2 000 et 3 000 repas seraient jetés           personnels. Une longue pause méridienne, par
+chaque jour, soit entre 11 et 15 % de la                     exemple, peut leur permettre de rentrer chez eux
+production journalière pour les lycées (ou                   pour déjeuner. Pourtant, les établissements de
+encore, l’équivalent de la production de la                  La Réunion ne proposent que deux forfaits pour
+cuisine centrale du lycée Saint-Exupéry).                    les demi-pensionnaires, de quatre ou cinq jours
+Rapporté à l’année, environ 400 000 repas                    par semaine (selon qu’ils servent un repas le
+seraient ainsi jetés, correspondant à 160 tonnes             mercredi)59. Les familles paient d’avance pour
+de nourriture et représentant un coût de 1,5 M€.             l’année entière (ou parfois, le trimestre),
+Autrement dit, c’est l’équivalent de près d’un               indépendamment du nombre effectif de repas
+tiers des repas consommés en 2025 par les                    consommés. Une plus grande variété de forfaits
+lycéens, au minimum, qui sont jetés chaque                   permettrait de limiter le gaspillage dû aux
+année sans avoir été consommés.                              emplois du temps.
+Cette estimation est difficile à consolider car le
+nombre de repas jetés varie d’une année à l’autre
+et les écarts entre établissements sont parfois très
+importants (cf. annexe n°5) .
+Le taux moyen de repas jetés par rapport aux
+repas commandés s’établit à 22 % en 2024.
+L’augmentation du nombre de repas jetés peut
+aussi s’expliquer par le défaut d’anticipation de
+la mise en place du repas à un euro : les
+établissements,      ne      sachant      évaluer
+l’augmentation des effectifs, ont trop
+commandé. Certains soulignent également que
+le nouveau tarif a entraîné une augmentation des
+passages « selon les envies », rendant
+l’anticipation du nombre de convives aléatoire et
+difficile     à      anticiper.    Le       lycée
+Jean-Claude Fruteau assure désormais un suivi
+mensuel rapprochant les repas commandés des
+repas consommés. Ce suivi a permis de réduire
+le nombre de repas non consommés, passant de
+
+
+58
+  Selon l’ADEME, la dernière source de gaspillage, pour      59
+                                                                  Exceptionnellement trois.
+5 %, est constituée des pertes au niveau de la préparation
+des repas, en cuisine.
+
+
+
+                                                                                                   33
+                                                              RAPPORT THÉMATIQUE RÉGIONAL
+                              LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                      Et ailleurs ?                            pour coïncider avec les délais de confection en
+                                                               procédant au stockage d’une partie des denrées
+                                                               qui auraient été commandées en surnombre (sauf
+Les établissements de La Réunion font partie des               pour les produits frais), qui pourraient alors être
+plus restrictifs s’agissant des choix de forfaits.             utilisées ultérieurement.
+En France hexagonale, la plupart des régions                   La mise en place d’une gestion des stocks
+encouragent la diversité des forfaits de demi-pension
+                                                               permettrait également aux établissements de
+et la prise de repas à l’unité (au ticket) est possible
+presque partout. Ainsi, la plupart des établissements          s’assurer que les dates limites de consommation
+proposent des forfaits de trois, quatre ou cinq jours          ne sont pas dépassées, comme l’a souligné
+complétés de la possibilité d’acheter les repas au             l’audit interne effectué à la cuisine satellite du
+ticket. C’est le cas des régions Bretagne, Bourgogne           lycée Mémona Hintermann-Affejee. Le défaut
+Franche-Comté, Normandie et Nouvelle-Aquitaine.                d’inventaire physique a également été souligné
+La Corse laisse la possibilité de proposer, selon les
+                                                               par la chambre, alors qu’il est essentiel que les
+établissements, des forfaits d’un, deux, trois, quatre         établissements s’assurent également de
+ou cinq jours. Certaines régions laissent aux                  l’absence de perte ou de vol.
+établissements la possibilité de proposer les forfaits         L’optimisation de la gestion des stocks doit être
+qu’ils    souhaitent    (Auvergne      Rhône-Alpes,            combinée avec celle des espaces de stockage.
+Hauts-de-France, Île-de-France, Pays-de-la-Loire).
+                                                               Ceux-ci sont par exemple insuffisants au lycée
+La région Centre-Val-de-Loire a supprimé les                   Jean-Claude Fruteau et doivent être agrandis en
+forfaits et tous les repas s’achètent désormais au             2026.
+ticket.
+                                                               D’autres solutions sont évoquées par l’assistant
+       • Le délai des commandes à la cuisine                   à maîtrise d’ouvrage (AMO) de la région,
+         centrale et la gestion des stocks                     notamment des commandes plus restreintes
+Les établissements accueillant une cuisine                     auprès de la cuisine centrale et le recours, en cas
+satellite sont contraints par les délais de                    de besoin, à des boîtes plus qualitatives.
+commande auprès de la cuisine centrale, de                           • La réservation de repas
+l’ordre de 10 à 15 jours, ainsi que par le délai de
+                                                               Aucun des établissements de La Réunion ne
+conservation des repas qui leur sont livrés
+                                                               s’est engagé dans la possibilité de recourir à des
+(3 jours en liaison froide60).
+                                                               solutions de réservation de repas à l’avance pour
+Ces délais de commande, particulièrement longs                 les lycéens.
+pourraient être optimisés, notamment en
+                                                               La réservation de repas permet pourtant
+procédant à une réelle gestion des stocks et en
+                                                               d’ajuster plus précisément le nombre de repas à
+améliorant les échanges d’information au sein
+                                                               servir quotidiennement.
+des EPLE et entre eux. La chambre a constaté,
+lors du contrôle de la cuisine centrale d’un
+établissement, que celle-ci ne se livrait pas à une
+gestion particulière des stocks. Ainsi, la cuisine
+centrale commande à J-15 les denrées
+nécessaires à la confection des repas commandés
+par les cuisines satellites et les confectionne à
+J-1, J-2 ou J-3 (selon le jour de la semaine). Les
+délais de commande des établissements
+satellites pourraient toutefois être raccourcis
+
+
+60
+   Annexe II de l’arrêté du 8 octobre 2013 relatif aux         alimentaires autres que les produits d’origine animale et
+règles sanitaires applicables aux activités de commerce de     les denrées alimentaires en contenant.
+détail, d’entreposage et de transport de produits et denrées
+
+
+                                                                                                                     34
+                                                                RAPPORT THÉMATIQUE RÉGIONAL
+                                         LA RESTAURATION DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+
+                    Et ailleurs ?                          repas et les épluchures ainsi que les produits
+                                                           périmés ou abîmés non consommés. Leur
+                                                           valorisation est désormais obligatoire depuis le
+La possibilité de recourir à des solutions de              1er janvier 2023 pour les personnes produisant
+réservation de repas a été ouverte à                       plus de cinq tonnes par an, et depuis le
+l’expérimentation pour une durée de trois ans par          1er janvier 2024 pour tous les autres61.
+l’article 256 de la loi du 22 août 2021 (et son
+décret d’application n° 2022-480 du 4 avril 2022).         Tous les lycées proposant un service de
+Aucun bilan de l’expérimentation, aujourd’hui              restauration ne se conforment pas encore à cette
+achevée, n’a été publié, notamment sur ses effets          obligation. Plusieurs lycées ont installé, depuis
+sur le gaspillage alimentaire.                             2023, des composteurs, mais cette démarche n’a
+                                                           pas été pérennisée, principalement en raison du
+Nombre d’établissements se sont engagés dans               travail supplémentaire demandé au personnel et
+cette démarche en France hexagonale.
+                                                           aux élèves éco-délégués.
+Par exemple, la généralisation de la réservation est
+en cours dans les lycées de la région                                Zoom sur la valorisation des
+Centre Val-de-Loire. Ainsi, les lycéens créditent                  biodéchets au lycée Jean Hinglo
+leur compte et réservent leur repas jusqu’à minuit         Parmi les cinq EPLE contrôlés par la chambre, seul
+la veille au plus tard. S’ils se présentent à la cantine   le lycée Jean Hinglo est équipé d’une solution de
+sans avoir réservé, ou s’ils ne consomment pas le          valorisation des biodéchets.
+repas qu’ils ont réservé, une pénalité d’un euro leur
+                                                           Au cours de l’année 2024-2025, l’utilisation d’un
+est facturée en plus du prix du repas. Le
+déploiement étant très récent, ses effets sur le           composteur lui a permis de détourner environ
+                                                           1,4 tonnes de biodéchets des ordures ménagères. Il
+gaspillage n’ont pas encore été mesurés.
+                                                           a ensuite expérimenté, à la rentrée 2025, la
+La réservation de repas est plus aisée à mettre en         déshydratation des biodéchets par un biodigesteur.
+œuvre dans les lycées dotés d’une cuisine                  Même si au regard d’une installation très récente,
+autonome, ou d’une cuisine centrale en liaison             le bilan de cette expérimentation n’a pas encore été
+chaude fonctionnant comme une cuisine                      tiré, les résultats provisoires semblent très
+autonome. Pour les lycées approvisionnés par               satisfaisants. L’utilisation du biodigesteur a en
+une cuisine centrale, l’optimisation des délais de         effet permis de diminuer par 4,4 le poids des
+commande est un préalable indispensable.                   biodéchets, quoique la région et l’établissement
+                                                           cherchent encore des exutoires pour les déchets
+Un travail partenarial continu entre la région et          résiduels.
+les établissements est nécessaire afin de mettre
+en œuvre des solutions pour limiter le gaspillage          L’expérimentation de la déshydratation des
+alimentaire.                                               biodéchets a été étendue en 2026, trois
+                                                           établissements de Saint-Denis s’étant portés
+                                                           volontaires62.
+     3. Le retard dans la valorisation
+        obligatoire des biodéchets
+
+En restauration collective, les biodéchets sont
+les déchets alimentaires comprenant les restes de
+
+
+
+
+61
+   En application de l’article L. 541-21-1 du code de      62
+                                                              Lycées Georges Brassens, Marguerite Jauzelon et
+l’environnement.                                           Isnelle Amelin.
+
+
+
+                                                                                                  35
+                                                         RAPPORT THÉMATIQUE RÉGIONAL
+                         LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+                                                              ANNEXES
+
+Annexe n° 1. Glossaire ......................................................................................................................... 37
+Annexe n° 2. Établissements constituant l’échantillon utilisé pour l’élaboration du rapport de
+             synthèse ........................................................................................................................... 38
+Annexe n° 3. Établissements ayant diffusé le sondage aux lycéens, taux de réponse et
+             méthodologie................................................................................................................... 39
+Annexe n° 4. Évolution de la production des cuisines centrales et d’une cuisine autonome................ 42
+Annexe n° 5. Évolution du nombre de repas jetés et du taux de gaspillage par rapport aux repas
+             commandés ..................................................................................................................... 44
+Annexe n° 6. Rapports d’observations définitives réalisés par la chambre et portant sur la
+             restauration scolaire dans les lycées publics de La Réunion........................................... 45
+
+
+
+
+                                                                                                                                                 36
+                                                   RAPPORT PUBLIC THÉMATIQUE
+               LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+                                          Document confidentiel en cours de contradiction
+
+                                Annexe n° 1. Glossaire
+
+ADEME : agence de la transition écologique
+AFPAR : assistance à la formation professionnelle des adultes à La Réunion
+AMO : assistant à maîtrise d’ouvrage
+ATTEE : adjoint technique territorial des établissements d’enseignement
+BTS : brevet de technicien supérieur
+CA : cuisine autonome
+CAF : caisse d’allocations familiales
+CAP : certificat d’aptitude professionnelle
+CC : cuisine centrale
+CGCT : code général des collectivités territoriales
+CNFT : centre national de fonction publique territoriale
+CPGE : classe préparatoire aux grandes écoles
+CROUS : centre régional des œuvres universitaires
+CS : cuisine satellite
+DAAF : direction de l’alimentation, de l’agriculture et de la forêt
+DROM : départements et régions d’outre-mer
+EHPAD : établissement hospitalier pour personnes âgées dépendantes
+EPLE : établissement public local d’enseignement
+ETPT : équivalent temps plein travaillé
+FCSH : fonds commun des services d’hébergement
+FRR : fonds régional de restauration
+HACCP : Hazard Analysis Critical Control Point
+HCFEA : haut conseil de la famille, de l’enfance et de l’âge
+INSEE : institut national de la statistique et des études économiques
+IPC : indice des prix à la consommation
+MEN : ministère de l’éducation nationale
+PARS : prestation accueil et restauration scolaire
+PEDT : projet éducatif territorial
+PMRS : plan de maîtrise des risques sanitaires
+RUP : région ultra-périphérique
+SRH : service de restauration et d’hébergement
+
+
+
+
+                                                                                      37
+                                                 RAPPORT THÉMATIQUE RÉGIONAL
+                 LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+ Annexe n° 2. Établissements constituant l’échantillon utilisé pour l’élaboration
+                            du rapport de synthèse
+
+ Lycées ayant répondu au questionnaire, même         Nombre d'élèves        Soit % de lycéens dans
+                 partiellement                          (2025)                    l'académie
+Vincendo                                                    597                      1,39 %
+Nelson Mandela                                              678                      1,58 %
+Mahatma Gandhi                                              907                      2,12 %
+Boisjoly Potier                                            1 249                     2,92 %
+Georges Brassens                                           1 111                     2,59 %
+Paul Langevin                                               734                      1,71 %
+Roches Maigres                                              781                      1,82 %
+Evariste de Parny                                          1 340                     3,13 %
+Albert Ramassamy                                            908                      2,12 %
+Le Verger                                                   934                      2,18 %
+Jean Joly                                                   887                      2,07 %
+Paul Vergès                                                1 074                     2,51 %
+Georges Brassens                                           1 111                     2,59 %
+Isnelle Amelin                                              842                      1,97 %
+Leconte de Lisle                                           1 445                     3,37 %
+Antoine de Saint-Exupéry                                   1 166                     2,72 %
+Sarda Garriga                                              1 050                     2,45 %
+Lycées ayant fait l'objet d'un audit flash
+
+Marguerite Jauzelon                                        1 449                     3,38 %
+Jean-Claude Fruteau                                         852                      1,99 %
+Ambroise Vollard                                           1 261                     2,94 %
+Jean Hinglo                                                1 177                     2,75 %
+Roland Garros                                              2 079                     4,85%
+        Lycées dont les élèves déjeunent dans un établissement ayant fait l'objet d'un contrôle
+
+Patu de Rosemont                                            994                      2,32 %
+                       Total                               23 576                   55,03 %
+
+Source : CRC
+
+
+
+
+                                                                                                     38
+                                                     RAPPORT PUBLIC THÉMATIQUE
+                 LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+                                            Document confidentiel en cours de contradiction
+
+Annexe n° 3. Établissements ayant diffusé le sondage aux lycéens, taux de réponse
+                               et méthodologie
+        La chambre a adressé à l’ensemble des proviseurs et secrétaires généraux des
+établissements un questionnaire de satisfaction à destination des demi-pensionnaires et internes,
+accessible par QR Code. Ils étaient chargés de leur diffuser via leur logiciel de gestion de la vie
+scolaire. Elle avait également réalisé une affiche pour les réfectoires, afin que les élèves puissent
+répondre dans la file d’attente. Diffusé initialement le 23 mars 2026, il est resté accessible
+jusqu’au 30 avril.
+       La plupart des EPLE n’ont pas indiqué à la chambre s’ils avaient diffusé le sondage. Le
+lycée Jean Perrin a récupéré les questions de l’enquête et les a transmises aux lycéens via son
+propre outil de sondage. Elles ont été prises en compte.
+         Pour les besoins de l’analyse des réponses, la chambre considère que lorsqu’un
+établissement enregistre moins de 10 réponses, le sondage est considéré comme ayant été
+diffusé par le bouche-à-oreille. Le lycée Moulin Joli est toutefois réintégré dans la liste des
+établissements. En effet, lors de la diffusion du sondage, il avait été omis dans le menu déroulant
+listant les EPLE, et quelques élèves ont précisé dans le champ libre être inscrit au sein de ce
+lycée. 333 réponses ne sont pas rattachées à un établissement.
+
+
+
+
+                                                                                                 39
+                                                    RAPPORT THÉMATIQUE RÉGIONAL
+                    LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+                                                             Taux de réponse
+
+                                         Nombre de            Nombre de demi-
+                Lycée                                                              Nb internes Taux de réponse
+                                          réponses             pensionnaires
+       Antoine de Saint-Exupéry              158                    811               14            19%
+          Pierre Lagourgue                   125                    460                0            27%
+          Evariste De Parny                   94                    936               24            10%
+          Ambroise Vollard                    84                    385               53            19%
+         Marguerite Jauzelon                  83                    748                7            11%
+             Paul Moreau                      82                    377               41            20%
+            Boisjoly Potier                   81                    578               20            14%
+            Isnelle Amelin                    78                    403               110           15%
+            Gérard Ethève                     75                    843               32            9%
+              Jean Hinglo                     69                    591               101           10%
+            Roland Garros                     65                    774               246           6%
+         Albert Ramassamy                     62                    260               12            23%
+               Vincendo                       54                    406                7            13%
+               Le Verger                      53                    473                0            11%
+             Paul Vergès                      52                    817               80            6%
+        Jean-Claude Fruteau                   30                    322               34            8%
+           Antoine Roussin                    26                          174                       15%
+             Marie Curie                      21                    505               68            4%
+          Mahatma Gandhi                      19                    460                1            4%
+               Jean Joly                      17                    547               24            3%
+           Leconte de Lisle                   17                    639               136           2%
+            Angelo Lauret                     16                    110               132           7%
+         Patu De Rosemont                     10                    327               26            3%
+               Moulin Joli                    7                     722               16            1%
+                 (vide)                      333
+
+                 Total                               1 711                12 668        1 184       12%
+
+
+         Lycées comptant moins de dix réponses
+
+
+                Bel Air                          9                  416                23            2%
+   Paule Pignolet de Fresnes Rivière             8                  580                 0            1%
+          Victor Schoelcher                      7                  238                36            3%
+             Bois d'Olive                        3                  639                 7            0%
+              Jean Perrin                        3                  346                24            1%
+           Nelson Mandela                        3                  230                 8            1%
+           Roches Maigres                        3                  236                28            1%
+          Léon Lepervanche                       2                  484                35            0%
+             Pierre Poivre                       2                  426                 7            0%
+            Lislet Geoffroy                      1                  281                30            0%
+    Memona Hintermann-Affejee                    1                  518                85            0%
+            Paul Langevin                        1                  317                62            0%
+            Sarda Garriga                        1                  690                 0            0%
+
+     Jean Perrin (diffusion EPLE)                     134           346                24           36%
+
+ Taux de réponse hors lycées comptant
+                                                     3 556                25 682        2 392       13%
+   moins de 10 (Jean Perrin inclus)
+
+Source : CRC
+
+
+
+                                                                                                                 40
+                                                    RAPPORT PUBLIC THÉMATIQUE
+                LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+                                           Document confidentiel en cours de contradiction
+
+       Le taux de réponse retenu est donc 13 %, pour 24 établissements sur 45 ayant participé,
+soit un peu plus de la moitié. 6 cuisines centrales sur 7 et 3 cuisines autonomes sur 5 sont
+représentées.
+
+
+
+
+                                                                                          41
+                                                  RAPPORT THÉMATIQUE RÉGIONAL
+                  LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+  Annexe n° 4. Évolution de la production des cuisines centrales et d’une cuisine
+                                   autonome
+
+                                                                        Évolution de la production
+                   Évolution de la production          de la cuisine centrale du lycée Antoine de
+de la cuisine centrale de Jean-Claude Fruteau                        Saint-Exupéry
+
+
+
+
+Source : CRC, d’après le schéma de distribution de   Source : CRC, d’après le schéma de distribution de
+la région                                            la région
+
+
+                   Évolution de la production                            Évolution de la production
+de la cuisine centrale de Marguerite Jauzelon           de la cuisine centrale du lycée Vue Belle
+
+
+
+
+Source : CRC, d’après le schéma de distribution de   Source : CRC, d’après le schéma de distribution de
+la région                                            la région
+
+
+
+
+                                                                                                    42
+                                                      RAPPORT PUBLIC THÉMATIQUE
+                  LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+                                             Document confidentiel en cours de contradiction
+
+                    Évolution de la production                          Évolution de la production
+   de la cuisine centrale du lycée Ambroise           de la cuisine autonome du lycée Jean Hinglo
+                    Vollard
+
+
+
+
+Source : CRC, d’après le schéma de distribution de
+la région                                            Source : CRC, d’après le schéma de distribution de
+                                                     la région
+
+
+
+
+                                                                                                   43
+                                                   RAPPORT THÉMATIQUE RÉGIONAL
+                   LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+   Annexe n° 5. Évolution du nombre de repas jetés et du taux de gaspillage par
+                         rapport aux repas commandés
+
+
+
+                                                              2021    2022     2023     2024
+                                      Nombre de repas jetés 18 694    13 685   11 164   11 013
+               Marguerite Jauzelon
+                                       Taux de gaspillage    61%       51%      32%      23%
+                                      Nombre de repas jetés 14 746    15 747   13 365    8 268
+               Jean-Claude Fruteau
+                                       Taux de gaspillage    23%       25%      21%      12%
+                                      Nombre de repas jetés 7 352      6 132    9 851   13 573
+                 Ambroise Vollard
+                                       Taux de gaspillage    20%       17%      21%      23%
+                                      Nombre de repas jetés 6 135      3 143   11 268   25 342
+                  Roland Garros
+                                       Taux de gaspillage     9%        5%      14%      24%
+                                      Nombre de repas jetés    751     5 924    6 412    7 224
+                   Jean Hinglo
+                                       Taux de gaspillage     3%       17%      15%      12%
+                                      Nombre de repas jetés   nc       1 684    6 236   13 504
+                Georges Brassens
+                                       Taux de gaspillage     nc        8%      17%      22%
+                                      Nombre de repas jetés   nc        nc     15 855     nc
+                Evariste de Parny
+                                       Taux de gaspillage     nc        nc      20%       nc
+                                      Nombre de repas jetés   nc        nc      3 592    6 885
+                 Nelson Mandela
+                                       Taux de gaspillage     nc        nc      26%      40%
+                                      Nombre de repas jetés   nc        nc     15 667   24 610
+                 Leconte de Lisle
+                                       Taux de gaspillage     nc        nc      23%      31%
+                 Antoine de Saint-    Nombre de repas jetés   nc       9 042    6 444    4 285
+                     Exupéry           Taux de gaspillage     nc         21%      13%       8%
+Source : CRC, d’après les données transmises par les établissements
+
+
+
+
+                                                                                                 44
+                                                   RAPPORT PUBLIC THÉMATIQUE
+               LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+                                          Document confidentiel en cours de contradiction
+
+   Annexe n° 6. Rapports d’observations définitives réalisés par la chambre et
+    portant sur la restauration scolaire dans les lycées publics de La Réunion
+- Région Réunion, 3 novembre 2025
+- Lycée Marguerite Jauzelon, 23 février 2026
+- Lycée Jean-Claude Fruteau, 27 avril 2026
+- Lycée Ambroise Vollard, 29 mai 2026
+- Lycée Jean Hinglo, 9 juin 2026
+- Lycée Roland Garros, 29 juillet 2026
+
+
+            Ces rapports d’observations définitives sont consultables sur le site :
+                      www.ccomptes.fr/fr/crc-la-reunion-et-mayotte
+
+
+
+
+                                                                                      45
+                                            RAPPORT THÉMATIQUE RÉGIONAL
+            LA RESTAURATION SCOLAIRE DANS LES LYCÉES PUBLICS DE LA RÉUNION
+
+
+                           RÉPONSE(S) (*)
+
+
+
+
+      (*) La (Les) réponse (s) jointe (s) au rapport engage la seule
+responsabilité de son auteur, conformément aux dispositions de l'article
+L.243-5 du Code des juridictions financières.
+
+
+
+
+                                                                        46
+ ENREGISTRÉ AU GREFFE
+  le 30 septembre 2026
+  N° 2026-412
+C.R.C. La Réunion - Mayotte
+      Annexe au courrier de réponse de la Région au rapport d’observations
+     définitives de la Chambre Régionale des Comptes émis dans le cadre du
+  rapport thématique régional portant sur la restauration scolaire dans les lycées
+                 publics de La Réunion - Exercices 2021 et suivants
+
+
+La présente annexe fait partie intégrante de la réponse de la Région. Elle détaille, constat par
+constat, les éléments de contexte et les actions mises en œuvre ou programmées.
+
+1. Le contexte social et la mise en œuvre du repas à 1 €
+
+La mise en place, à compter de la rentrée scolaire d’août 2023, d’un tarif unique de 1 € par repas
+répond à une volonté politique forte : soutenir le pouvoir d’achat des familles, lutter contre les
+inégalités alimentaires et permettre au plus grand nombre de lycéens d’accéder à un repas complet.
+Cette mesure doit être appréciée au regard de la situation sociale du territoire, où 36,1 % de la
+population vit sous le seuil de pauvreté, contre 14,5 % au niveau national. Les territoires ultramarins
+sont également davantage exposés aux inégalités nutritionnelles et à certaines maladies
+chroniques, notamment l’obésité et le diabète.
+
+Le succès du dispositif confirme la réalité des besoins. Entre janvier 2021 et la rentrée 2025, le
+nombre de demi-pensionnaires a augmenté de 56 %.
+
+La Région prend acte de l’observation de la Chambre selon laquelle les conséquences
+organisationnelles de cette augmentation auraient pu faire l’objet d’une anticipation plus
+approfondie. Elle souligne néanmoins que l’ampleur de la hausse était difficile à prévoir et que les
+établissements ont bénéficié d’un accompagnement continu au moyen de réunions techniques, de
+dialogues de gestion, de notes de cadrage et d’échanges directs avec les services régionaux.
+
+La dimension sociale de cette politique a également été reconnue dans le rapport d’information
+n° 2979 de la commission des finances de l’Assemblée nationale du 24 juin 2026, consacré à
+l’évaluation des politiques de soutien à la restauration scolaire outre-mer. À la suite d’un
+déplacement à La Réunion, la rapporteure spéciale a présenté le dispositif « Kantine à 1 euro »
+comme une initiative contribuant à améliorer l’alimentation des lycéens, à réduire les inégalités
+alimentaires et à soutenir le pouvoir d’achat des familles. Le gain procuré aux familles est estimé à
+environ 300 € par an et par enfant.
+
+2. L’adaptation des moyens et des capacités de restauration
+
+Face à l’augmentation de la fréquentation, la Région a engagé plusieurs mesures concrètes. Dix-
+neuf postes supplémentaires ont été créés en cuisine à partir de janvier 2025. Une brigade volante
+a également été mise en place afin d’apporter un renfort ponctuel aux établissements confrontés à
+des absences occasionnelles ou à des difficultés particulières.
+
+La collectivité a par ailleurs engagé ou programmé, selon les situations, le renforcement des
+équipements, l’extension de certaines salles de restauration, la création ou l’aménagement de
+cafétérias et l’adaptation des espaces d’accueil.
+
+La Région a également recruté un technicien spécialisé en hygiène et sécurité, engagé l’élaboration
+d’un guide à destination des ATTEE et renforcé le suivi des plannings afin de mieux connaître les
+quotités de travail consacrées à la restauration scolaire.
+
+
+                                             Page 1 sur 5
+Ces mesures ont vocation à être consolidées dans le cadre du schéma directeur de la restauration
+scolaire engagé en 2026.
+
+Ce schéma permettra notamment :
+
+   •   d’adapter les capacités des cuisines centrales, autonomes et satellites ;
+   •   de réorganiser les flux de production et de livraison ;
+   •   de tenir compte de l’évolution des effectifs et de la fréquentation ;
+   •   de programmer les investissements immobiliers et les équipements ;
+   •   d’améliorer la performance économique et environnementale du service ;
+   •    d’articuler ces orientations avec le schéma directeur des lycées et le schéma directeur
+        immobilier régional.
+La remise en service de la cuisine centrale du lycée Mahatma Gandhi contribuera notamment au
+rééquilibrage des capacités de production dans le secteur Nord-Est.
+
+3. La fiabilisation des coûts de la restauration scolaire
+
+La Région partage l’objectif de poursuivre la fiabilisation du coût complet du repas. Elle précise
+qu’une étude réalisée en 2025 par le cabinet Education et Territoires a déjà permis d’établir des
+coûts différenciés selon les modes de production et de distribution.
+
+Cette étude fait apparaître un coût complet de :
+   • 5,36 € pour les cuisines centrales ;
+   • 9,13 € pour les cuisines satellites ;
+   • 8,57 € pour la cuisine de Vue Belle ;
+   • 7,55 € pour la cuisine d’Antoine Roussin.
+
+Ces montants intègrent les dépenses de personnel, les denrées ou achats de repas, les charges
+de fonctionnement, les investissements et les charges indirectes.
+
+La Région poursuivra cette démarche en intégrant les quotités de travail effectivement consacrées
+à la restauration et en actualisant régulièrement les différentes composantes du coût de revient.
+S’agissant du coût des denrées, la collectivité rappelle qu’il a été revalorisé de plus de 21 % au 1er
+janvier 2024, passant de 1,90 € à 2,30 €. Le groupement de commandes CODARUN permet
+également de mutualiser les achats et de bénéficier d’économies d’échelle.
+
+La Région s’engage à prendre en compte l’évolution de l’indice des prix à la consommation dans la
+préparation des prochaines campagnes tarifaires, en lien avec les orientations du schéma directeur.
+
+4. La compensation régionale et la réduction du gaspillage alimentaire
+
+Depuis le 1er janvier 2026, la compensation régionale est calculée sur la base du nombre de repas
+effectivement servis, et non plus du nombre de repas commandés.
+Cette évolution vise à favoriser un ajustement plus précis des commandes aux besoins réels et à
+prévenir les situations de surproduction.
+Afin de tenir compte des aléas de fréquentation, la Région a instauré une marge de tolérance de
+5 %. La compensation régionale correspond ainsi à 105 % du nombre de repas servis.
+Contrairement à ce que pourrait laisser entendre le rapport, cette évolution ne consiste pas à laisser
+les établissements supporter seuls le risque lié aux variations de fréquentation.
+
+
+
+                                            Page 2 sur 5
+Lorsqu’un établissement rencontre un déficit résultant de circonstances particulières, malgré une
+gestion rigoureuse, sa situation fait l’objet d’un examen individualisé et peut donner lieu à un
+accompagnement financier.
+
+La Région prend néanmoins acte du risque signalé par la Chambre concernant les sous-
+commandes, l’insuffisance des quantités ou le recours à des repas de dépannage en fin de service.
+Un suivi spécifique sera mis en place afin d’apprécier les effets de la nouvelle méthode de
+compensation sur :
+   • le nombre de repas commandés, servis et non consommés ;
+   • la qualité et la variété des repas proposés ;
+   • les éventuelles ruptures en fin de service ;
+   • l’équilibre financier des services de restauration ;
+   • la satisfaction des élèves.
+
+Cette évolution s’inscrit dans une stratégie plus globale de lutte contre le gaspillage alimentaire.
+Les pesées journalières ont été déployées dans 21 restaurants scolaires. Des analyses
+individualisées ont été transmises aux établissements concernés et les données ont vocation à être
+intégrées au progiciel Aidomenu.
+
+La Région poursuit également la généralisation des assiettes « petite faim », la formation des
+personnels, les actions de sensibilisation conduites avec le Rectorat et l’expérimentation de
+nouveaux outils permettant de mieux identifier les causes du gaspillage.
+Le futur schéma directeur de la restauration scolaire fixera des objectifs mesurables et une
+trajectoire de réduction du gaspillage à l’échelle régionale.
+
+5. La qualité nutritionnelle et l’attractivité des repas
+
+La Région a appelé l’attention de la Chambre sur les limites méthodologiques de l’enquête menée
+auprès des élèves, notamment en raison de conditions de diffusion et de taux de participation très
+variables selon les établissements.
+
+Une étude régionale conduite en 2026 auprès de 1 555 lycéens issus de 20 établissements a fait
+apparaître des résultats différents, près de 86 % des répondants jugeant les repas de qualité
+moyenne, bonne ou très bonne.
+
+Ces enquêtes reposant sur des méthodologies différentes, leurs résultats ne peuvent être
+directement comparés. La Région reconnaît néanmoins la nécessité de poursuivre l’amélioration
+de la qualité gustative, de la variété des menus et des conditions d’accueil.
+
+À cette fin, elle prévoit notamment :
+   • le renforcement du suivi de la satisfaction des élèves ;
+   • le déploiement d’un outil permettant de partager et d’harmoniser les fiches recettes entre
+        les lycées ;
+   • l’élaboration d’un plan de diversification des protéines ;
+   • le développement des formations du personnel ;
+   • l’amélioration des conditions d’accueil dans les salles de restauration.
+
+La conception quotidienne des menus relève des établissements. La Région entend néanmoins
+renforcer son accompagnement, en lien avec les chefs d’établissement, les équipes de cuisine, le
+Rectorat et la DAAF.
+
+
+                                            Page 3 sur 5
+6. Les objectifs de la loi EGAlim et les contraintes ultramarines
+
+La Région partage la nécessité de progresser vers les objectifs fixés par la loi EGAlim. Elle rappelle
+toutefois que leur mise en œuvre se heurte, à La Réunion, à des contraintes structurelles tenant à
+l’insularité, au coût des produits importés, au nombre limité de produits locaux bénéficiant de signes
+officiels de qualité et à la structuration encore insuffisante de certaines filières.
+
+Ces difficultés sont confirmées par le rapport d’information de l’Assemblée nationale, qui
+recommande notamment :
+   • la création d’un référentiel des prix des produits locaux ultramarins ;
+   • l’adaptation des dispositifs nationaux et européens aux produits des régions
+      ultrapériphériques ;
+   • le renforcement des filières locales destinées à la restauration collective ;
+   • l’amélioration des conditions d’accès des petits producteurs aux marchés publics.
+
+La Région poursuivra, avec la DAAF et les acteurs économiques concernés, les travaux destinés à
+accroître progressivement la part des produits locaux, durables et de qualité dans les repas.
+
+Elle étudiera également les conditions d’une meilleure mobilisation du programme européen « Lait
+et fruits à l’école », dont seuls trois établissements réunionnais bénéficiaient en 2024-2025, sous
+réserve d’une simplification des démarches et d’une adaptation de ses modalités aux productions
+locales.
+
+7. La valorisation des biodéchets
+
+La Région prend acte du constat de la Chambre selon lequel tous les lycées disposant d’un service
+de restauration ne sont pas encore en conformité avec les obligations de tri à la source et de
+valorisation des biodéchets.
+
+Les premières expérimentations de compostage ont rencontré des difficultés liées aux espaces
+disponibles, aux odeurs, aux besoins en personnel, à la formation et à l’identification d’exutoires
+pérennes.
+
+La collectivité s’oriente donc vers des solutions de déshydratation et de prétraitement. Les
+premières expérimentations ont montré une réduction significative du volume des biodéchets et ont
+été étendues en 2026 à plusieurs établissements.
+
+La Région poursuivra cette démarche par le déploiement progressif d’équipements intégrant des
+systèmes de pesée et par la mise en place de prestations de collecte et de valorisation adaptées.
+
+Le schéma directeur précisera le calendrier de mise en conformité des établissements, les
+équipements à déployer, les modalités de collecte et les solutions de valorisation retenues.
+
+8. Le renforcement de la gouvernance partenariale
+
+La Région partage enfin la nécessité de renforcer la coordination entre les différents acteurs
+intervenant dans la restauration scolaire.
+Elle proposera, dans le cadre du schéma directeur, un pilotage partenarial associant notamment
+les établissements, le Rectorat, la CAF, l’ARS, la DAAF, le Département et les services de l’État.
+
+
+
+
+                                            Page 4 sur 5
+Ce pilotage devra permettre de partager des objectifs et des indicateurs portant sur la fréquentation,
+les coûts, la qualité nutritionnelle, les approvisionnements locaux, le gaspillage alimentaire, les
+biodéchets, les capacités d’accueil et les besoins en personnels.
+
+La Région soutient par ailleurs la proposition formulée dans le rapport parlementaire visant à créer
+un fonds national dédié à la construction, à l’agrandissement et à l’aménagement des restaurants
+scolaires ultramarins. Un tel dispositif contribuerait à répondre aux besoins d’investissement
+identifiés dans plusieurs lycées de La Réunion.
+
+
+
+
+                                            Page 5 sur 5
+       Chambres régionales des comptes de La Réunion et de Mayotte
+                       44 rue Alexis de Villeneuve
+                        97 488 Saint-Denis Cedex
+
+                www.ccomptes.fr/fr/crc-la-reunion-et-mayotte
+                        https://twitter.com/CRCLRM
+https://www.linkedin.com/company/chambres-regionales-comptes-reunion-mayotte
+                  https://bsky.app/profile/crclrm.bsky.social
+

@@ -1,0 +1,267 @@
+TITRE: Institut hospitalo-universitaire (IHU) de Strasbourg
+PAGE: https://www.ccomptes.fr/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/20261217-arret-S2026-Institut-hospitalo-universitaire-de-Strasbourg.pdf
+
+        CHAMBRE DU CONTENTIEUX                       INSTITUT HOSPITALO-UNIVERSITAIRE
+                    -------                                 (IHU) DE STRASBOURG
+             Première section
+                    -------                                            Affaire n° 6
+           Arrêt n° S-2026-1410
+
+    Audience publique du 8 décembre 2026                Question prioritaire de constitutionnalité
+
+        Prononcé du 17 décembre 2026
+
+
+
+                                    République française,
+                                  Au nom du peuple français,
+
+                                             La Cour,
+
+
+Vu la Déclaration des droits de l’Homme et du Citoyen du 26 août 1789 ;
+Vu la Constitution ;
+Vu l’ordonnance n° 58-1067 du 7 novembre 1958 modifiée portant loi organique sur le Conseil
+constitutionnel ;
+Vu le code des juridictions financières ;
+Vu le réquisitoire du 23 mars 2023 par lequel le procureur général près la Cour des comptes
+a saisi le président de la chambre du contentieux de faits laissant présumer l’existence
+d’irrégularités susceptibles de constituer des infractions réprimées par le code des juridictions
+financières dans la gestion de l’Institut hospitalo-universitaire de Strasbourg, dénommé
+« Institut de chirurgie guidée par l’image » ;
+Vu la décision du 26 mai 2026 par laquelle la procureure générale près la Cour des comptes
+a          renvoyé        M. X,          M. Y         et         M. Z        pour         qu’il
+soit statué sur leur responsabilité au titre de diverses infractions relevées à la suite de ce
+réquisitoire ;
+Vu le mémoire, déposé et enregistré le 18 août 2026 au greffe de la Cour des comptes par
+lequel Maître Thierry DAL FARRA, avocat de M. Y, a soulevé une question
+prioritaire de constitutionnalité relative à la conformité aux droits et libertés garantis par la
+Constitution des dispositions des articles L. 131-5 et L. 131-6 du code des juridictions
+financières ;
+Vu le courrier du 23 septembre 2026 par lequel le président de la chambre du contentieux a
+transmis à la procureure générale près la Cour des comptes le mémoire à fin de question
+prioritaire de constitutionnalité ;
+Vu les observations, déposées et enregistrées le 24 novembre 2026 par lesquelles la
+procureure générale près la Cour des comptes a fait connaître son avis sur la question
+prioritaire de constitutionnalité soulevée pour M. Y ;
+Vu le mémoire en réplique de M. Y, enregistré le 7 décembre 2026,                               aux
+observations du ministère public sur la question prioritaire de constitutionnalité ;
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1410                                                                           2/5
+
+
+Entendu, lors de l’audience publique du 8 décembre 2026, M. Irénée HUGEZ, substitut
+général, représentant la procureure générale, en ses observations orales ;
+Entendu Maîtres Thierry DAL FARRA et Elliot ELOIRE, avocats de M. Y, Maître Bernard
+ALEXANDRE au nom de M. X et Maîtres Julie SERRIER et Karima
+EL MOUJAHID au nom de M. Z, la défense ayant eu la parole en dernier ;
+Entendu en délibéré M. Alain STÉPHAN, conseiller président, réviseur, en ses observations ;
+
+1. L’article 61-1 de la Constitution dispose que : « Lorsque, à l’occasion d’une instance en
+   cours devant une juridiction, il est soutenu qu’une disposition législative porte atteinte aux
+   droits et libertés que la Constitution garantit, le Conseil constitutionnel peut être saisi de
+   cette question sur renvoi du Conseil d’État ou de la Cour de cassation qui se prononce
+   dans un délai déterminé. »
+
+2. Aux termes de l’article 23-2 de l’ordonnance du 7 novembre 1958 : « La juridiction statue
+   sans délai par une décision motivée sur la transmission de la question prioritaire de
+   constitutionnalité au Conseil d’État ou à la Cour de cassation. Il est procédé à cette
+   transmission si les conditions suivantes sont remplies : / 1° La disposition contestée est
+   applicable au litige ou à la procédure, ou constitue le fondement des poursuites ; / 2° Elle
+   n’a pas déjà été déclarée conforme à la Constitution dans les motifs et le dispositif d’une
+   décision du Conseil constitutionnel, sauf changement des circonstances ; / 3° La question
+   n’est pas dépourvue de caractère sérieux. »
+
+3. M. Y, directeur général de l’Institut hospitalo-universitaire de Strasbourg du
+   9 décembre 2011 au 31 décembre 2019, soulève une question prioritaire de
+   constitutionnalité relative à la conformité aux droits et libertés que la Constitution garantit
+   des dispositions des articles L. 131-5 et L. 131-6 du code des juridictions financières.
+
+4. L’article L. 131-5 du code des juridictions financières dispose que : « Le justiciable qui agit
+   conformément aux instructions préalables de son supérieur hiérarchique et d’une
+   personne habilitée n’est passible d’aucune sanction. La responsabilité du supérieur
+   hiérarchique ou de la personne habilitée se substitue, dans ce cas, à la sienne. /
+   Ces dispositions ne sont pas applicables dans le cas où l’instruction donnée est
+   manifestement illégale et de nature à compromettre gravement un intérêt public. »
+
+5. Aux termes de l’article L. 131-6 du même code : « Les justiciables ne sont passibles
+   d’aucune sanction s’ils peuvent exciper : / 1° D’un ordre écrit préalable émanant d’une
+   autorité mentionnée aux 1° à 15° de l’article L. 131-2, dès lors que cette autorité a été
+   dûment informée sur l’affaire ; / 2° D’une délibération préalable d’un organe délibérant
+   d’une collectivité territoriale ou d’un groupement de collectivités territoriales mentionné à
+   l’article L. 5111-1 du code général des collectivités territoriales, dès lors que cet organe
+   délibérant a été dûment informé sur l’affaire et que cette délibération présente un lien direct
+   avec celle-ci. »
+
+6. Ces articles, qui prévoient des causes d’exonération ou de transfert de responsabilité pour
+   certaines catégories de personnes, sont applicables au litige et peuvent être contestés par
+   M. Y, qui s’estime exclu de leur bénéfice.
+
+7. Ces mêmes dispositions n’ont pas été déclarées conformes à la Constitution dans les
+   motifs ou le dispositif d’une décision du Conseil constitutionnel. Celui-ci a toutefois déjà
+   validé, par la décision du 2 décembre 2016, no 2016-599 QPC (§ 7), la non-justiciabilité de
+   certains agents publics mentionnée à l’ancien article L. 312-1 du code des juridictions
+   financières, aujourd’hui reprise à l’article L. 131-2, qu’il justifiait par la situation différente
+   des membres du gouvernement et des élus locaux par rapport aux justiciables de la Cour
+   de discipline budgétaire et financière. Il observait par ailleurs que les personnes justiciables
+   n’étaient passibles d’aucune sanction si elles pouvaient exciper d’un ordre écrit de leur
+   supérieur hiérarchique ou, le cas échéant, du ministre ou de l’élu local compétent (§ 8).
+
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1410                                                                          3/5
+
+
+8. M. Y soutient que, par leurs lacunes, le premier alinéa de l’article L. 131-5 du code des
+   juridictions financières et le 2° de l’article L. 131-6 du même code méconnaissent les droits
+   et libertés que la Constitution garantit, en particulier le principe de légalité des délits et des
+   peines, le principe selon lequel nul n’est punissable que de son propre fait et le principe
+   d’égalité devant la loi, protégés par les articles 6, 8 et 9 de la Déclaration des droits de
+   l’homme et du citoyen du 26 août 1789, faute pour le législateur d’y avoir défini les
+   conditions dans lesquelles peut être engagée la responsabilité du gestionnaire public
+   dépourvu de supérieur hiérarchique, mais tenu, en raison de ses fonctions statutaires et
+   des obligations législatives et règlementaires auxquelles il doit se conformer, d’exécuter
+   une décision préalablement adoptée par l’organe délibérant, compétent et informé, d’une
+   personne morale autre qu’une collectivité territoriale ou un groupement de collectivités
+   territoriales, soumis au contrôle de la Cour des comptes.
+
+9. En premier lieu, il fait valoir que les dispositions contestées méconnaîtraient le principe de
+   légalité des délits et des peines, qui découle des articles 8 et 9 de la Déclaration du
+   26 août 1789, en laissant le justiciable dans l’ignorance du régime d’exonération dont il
+   pourrait bénéficier. Toutefois, contrairement à ce que soutient M. Y, l’article
+   L. 131-5 définit de manière précise un transfert de responsabilité au supérieur hiérarchique
+   lorsque celui-ci a donné des instructions préalables qui ne sont pas manifestement
+   illégales ou contraires à un intérêt public. Le 2° de l’article L. 131-6 détermine de manière
+   précise la nature des délibérations présentant un caractère exonératoire, en limitant le
+   champ de l’exonération au cas où l’assemblée a été dûment informée de l’affaire. Le
+   législateur ayant institué un régime de droit commun de la responsabilité financière des
+   gestionnaires publics, il pouvait définir, au sein de ce régime général, des transferts et
+   exonérations spéciaux et strictement délimités sans méconnaître le principe de légalité des
+   délits et des peines. En outre, si M. Y conteste l’interprétation qui a été faite
+   de ces dispositions par la Cour des comptes, qui a estimé qu’une délibération illégale, qui
+   ne devait pas être exécutée, n’exonérait pas le justiciable de sa responsabilité, cette
+   interprétation du juge de premier degré ne saurait entacher d’inconstitutionnalité la
+   disposition législative contestée elle-même.
+
+10. En deuxième lieu, M. Y fait valoir que les dispositions contestées
+    méconnaîtraient le principe selon lequel nul n’est punissable que de son propre fait, qui
+    découle également des articles 8 et 9 de la Déclaration du 26 août 1789, en ce qu’elles
+    introduisent, par un régime spécial, un transfert ou une exonération de responsabilité.
+    Toutefois, les dispositions contestées ne sauraient dispenser le juge financier de son
+    obligation d’examiner, au cas par cas, la responsabilité personnelle de tout justiciable
+    renvoyé devant lui, qu’il invoque ou non une cause légale d’exonération, et quel que soit
+    l‘organisme au sein duquel il exerce ses fonctions. Il incombe en effet au juge financier de
+    tenir compte de l’imputabilité effective de l’infraction et du caractère atténuant, absolutoire
+    ou exonératoire des circonstances de l’espèce, que ces circonstances incluent ou non des
+    instructions préalables d’un supérieur hiérarchique ou une délibération d’un organe
+    délibérant de collectivité territoriale ou de groupement de collectivités. Par suite, en
+    prévoyant des cas de transfert et d’exonération de responsabilité dans certaines situations
+    déterminées sans les étendre aux justiciables dépourvus de supérieur hiérarchique ou qui
+    ne peuvent exciper de délibérations de collectivités territoriales ou de leurs groupements,
+    le législateur n’a pas méconnu le principe de personnalité des peines.
+
+11. En troisième lieu, il fait valoir que les dispositions contestées méconnaîtraient le principe
+    d’égalité devant la loi qui découle de l’article 6 de la Déclaration du 26 août 1789, en ce
+    que des gestionnaires publics ayant accompli des actes similaires et adopté des
+    comportements identiques pourraient bénéficier de circonstances exonératoires
+    différentes selon qu’ils relèvent ou non d’un supérieur hiérarchique, et selon qu’ils
+    exécutent, soit des délibérations des collectivités territoriales ou leurs groupement, soit des
+    décisions des organes délibérants d’autres personnes morales.
+
+12. Toutefois, d’une part, les justiciables dépourvus de supérieur hiérarchique sont tenus à un
+    devoir particulier d’organisation, de contrôle et de surveillance des services, ainsi que de
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1410                                                                         4/5
+
+
+     protection des intérêts financiers et patrimoniaux des organismes dont ils ont la charge.
+     Cette obligation, fondée sur les caractéristiques mêmes de toute organisation, les place
+     dans une situation objectivement distincte de ceux qui reçoivent des ordres ou des
+     instructions d’un supérieur.
+
+13. D’autre part, l’exonération de responsabilité du justiciable qui peut se prévaloir d'une
+    délibération préalable d'un organe délibérant d'une collectivité territoriale ou d'un
+    groupement de collectivités territoriales, prévu au 2° de l’article L. 131-6, répond
+    directement à la situation particulière de ces organes délibérant au regard de ceux des
+    autres personnes morales. En effet, en vertu de l’article 72 de la constitution, les
+    collectivités territoriales s’administrent librement par des conseils élus, qui ont vocation à
+    prendre des décisions dans le sens de l’intérêt général pour l'ensemble des compétences
+    qui peuvent le mieux être mises en œuvre à leur échelon, et qui sont présidées par des
+    autorités qui ne sont pas justiciables de la Cour des comptes en application de l’article
+    L. 131-2 du code des juridictions financières. À l’inverse, les autres personnes morales
+    relevant du contrôle des juridictions financières, de statuts juridiques hétérogènes, sont
+    susceptibles d’être administrées par des organes délibérants qui exercent des
+    compétences plus spécialisées sans être nécessairement tenus par l’intérêt général. En
+    outre, leurs membres, désignés dans des conditions diverses peuvent relever eux-mêmes
+    du régime de responsabilité financière des gestionnaires publics. La situation des
+    collectivités territoriales et de leurs groupements présente ainsi des différences objectives
+    avec les autres organismes soumis au contrôle des juridictions financières, fondées sur
+    des dispositions de niveau constitutionnel, et dont découle directement un régime de
+    responsabilité spécifique expressément validé par le juge constitutionnel ainsi qu’il a été
+    rappelé au point 7.
+
+14. Ces différences de traitement des justiciables sont en rapport direct avec l'objet de la loi,
+    qui est d'instaurer, dans l’intérêt de l’ordre public financier, des sanctions pour les
+    manquements aux règles de gestion publique. Par suite, elles ne méconnaissent pas le
+    principe d’égalité devant la loi, mentionné à l’article 6 de la déclaration du 26 août 1789.
+
+15. La question posée étant ainsi dépourvue de caractère sérieux, il n’y a pas lieu de la
+    transmettre au Conseil d’État.
+
+16. Compte-tenu de ce qui précède et des circonstances de l’espèce, il y a lieu de publier le
+    présent arrêt au Journal officiel de la République française.
+
+
+Par ces motifs,
+
+DÉCIDE :
+
+Article 1er. – La requête de M. Y est rejetée.
+
+Article 2. – Le présent arrêt sera publié au Journal officiel de la République française.
+
+
+Fait et jugé par M. Emmanuel GLIMET, président de chambre, président de la formation ;
+M. Alain STÉPHAN, conseiller président, président de section, M. Grégoire HERBIN,
+conseiller maître, et MM. Nicolas SACHOT et Pierre LIZSEWSKI, premiers conseillers.
+
+En      présence        de    Mme        Karolyn      MOUSTIN,         greffière     de     séance.
+
+
+
+
+             13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+ Arrêt n° S-2026-1410                                                                      5/5
+
+
+En conséquence, la République française mande et ordonne à tous commissaires de justice,
+sur ce requis, de mettre ledit arrêt à exécution, aux procureurs généraux et aux procureurs
+de la République près les tribunaux judiciaires d’y tenir la main, à tous commandants
+et officiers de la force publique de prêter main-forte lorsqu’ils en seront légalement requis.
+
+
+En foi de quoi, le présent arrêt a été signé par
+
+
+
+
+              Karolyn MOUSTIN                                   Emmanuel GLIMET
+
+
+
+
+En application de l’article 23-2 de l’ordonnance n° 58-1067 du 7 novembre 1958 portant loi
+organique sur le Conseil constitutionnel, le refus de transmettre une question prioritaire de
+constitutionnalité ne peut être contesté qu'à l'occasion d'un recours contre la décision réglant
+tout ou partie du litige.
+
+
+
+
+            13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr
+

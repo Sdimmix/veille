@@ -1,0 +1,1530 @@
+TITRE: Centre hospitalier et universitaire (CHU) de Rennes (Ille-et-Vilaine) - cahier n°1 : l'adaptation de l'immobilier hospitalier au changement climatique
+PAGE: https://www.ccomptes.fr/fr/publications/centre-hospitalier-et-universitaire-chu-de-rennes-ille-et-vilaine-cahier-ndeg1
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-32.pdf
+
+      RAPPORT D’OBSERVATIONS DÉFINITIVES
+                          ET SA RÉPONSE
+
+
+
+                 CENTRE HOSPITALIER ET
+               UNIVERSITAIRE DE RENNES
+                 CAHIER N°1 : L’ADAPTATION DE L’IMMOBILIER
+                  HOSPITALIER AU CHANGEMENT CLIMATIQUE
+
+
+                                                                       (Ille-et-Vilaine)
+                                                                 Exercices 2019 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                     a été délibéré par la chambre le 6 octobre 2026.
+
+
+                                   Chambre régionale des comptes
+                                3, rue Robert d’Arbrissel, CS 64231,
+                                     35042 RENNES CEDEX
+                                   CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                                       TABLE DES MATIÈRES
+
+TABLE DES MATIÈRES .............................................................................................. 2
+SYNTHÈSE...................................................................................................................... 4
+INTRODUCTION ........................................................................................................... 5
+     1 PRÉSENTATION DU CHU DE RENNES ............................................................. 6
+     2 L’IDENTIFICATION DES RISQUES : SITUATION TERRITORIALE ET
+       RISQUE CLIMATIQUE .......................................................................................... 7
+        2.1 Les risques climatiques propres au territoire rennais ......................................... 7
+        2.2 Les épisodes climatiques les plus marquants des dix dernières années ............. 9
+        2.3 La cartographie des risques climatiques ........................................................... 10
+        2.4 L’inventaire des vulnérabilités internes ........................................................... 10
+        2.5 L’articulation avec les plans territoriaux d’adaptation ..................................... 10
+     3 LA GOUVERNANCE LIÉE AUX QUESTIONS CLIMATIQUES .................... 11
+        3.1 Le projet d’établissement et son volet éco-responsable ................................... 11
+        3.2 Le suivi des bâtiments et des infrastructures .................................................... 11
+        3.3 Organisation et moyens humains dédiés .......................................................... 12
+        3.4 Le rôle de l’établissement en tant que pivot du groupement hospitalier
+            territorial ........................................................................................................... 13
+        3.5 Le degré d’expertise : la participation des experts dans les actions
+            menées .............................................................................................................. 13
+        3.6 Une intégration du CHU dans les projets locaux ............................................. 14
+     4 LES INVESTISSEMENTS ET LEUR PLANIFICATION ................................... 15
+        4.1 Le schéma directeur immobilier et le plan pluriannuel d’investissement ........ 15
+        4.2 L’organisation de l’expertise dans les investissements .................................... 19
+        4.3 Le système OPHELIE ...................................................................................... 19
+        4.4 Le respect des exigences réglementaires .......................................................... 20
+        4.5 Le suivi de la vétusté ........................................................................................ 21
+     5 LA CONSOMMATION D’ÉNERGIE .................................................................. 22
+        5.1 Analyse de la consommation énergétique ........................................................ 22
+        5.2 Les énergies renouvelables ............................................................................... 24
+        5.3 Les investissements en économies d’énergie ................................................... 24
+        5.4 Les retours sur investissement .......................................................................... 25
+     6 LES FINANCEMENTS ET LES SURCOÛTS ..................................................... 26
+        6.1 Les sources de financement mobilisées............................................................ 26
+        6.2 La soutenabilité financière ............................................................................... 26
+        6.3 Les critères de sélection ................................................................................... 26
+        6.4 Les projets envisagés mais non aboutis par faute de financements ................. 27
+
+
+
+                                                                      2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     7 LA CONTINUITÉ DE L’ACTIVITÉ ET LES ASSURANCES ........................... 28
+        7.1 Les plans de continuité d’activité ..................................................................... 28
+        7.2 Les assurances et les risques couverts .............................................................. 29
+        7.3 Le budget et les procédures de réhabilitation ................................................... 29
+ANNEXE ........................................................................................................................ 30
+        Annexe n° 1. Actions entreprises par le CHU de Rennes en matière
+           d’économies d’énergie ..................................................................................... 31
+        Annexe n° 2. Réponse de la directrice générale du CHU de Rennes ..................... 32
+
+
+
+
+                                                                    3
+                        CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                                       SYNTHÈSE
+
+          Le centre hospitalier universitaire (CHU) de Rennes est un acteur public de premier plan
+en région Bretagne. Disposant d’un capacitaire de 1 666 lits et 297 places répartis sur plusieurs
+sites, il emploie plus de 10 000 professionnels, dont 10 % de médecins « seniors ». Son budget
+d’exploitation est de l’ordre du milliard d’euros. Les dix écoles et instituts de formation qui lui
+sont rattachés accueillent, chaque année, un millier d’étudiants. Il constitue l’établissement
+support du groupement hospitalier territorial Haute Bretagne qui regroupe une dizaine
+d’établissements en Ille-et-Vilaine.
+        Situé au cœur de la métropole rennaise, le principal aléa climatique auquel le CHU de
+Rennes est soumis réside dans les vagues de chaleur qui peuvent affecter à la fois les individus,
+les infrastructures et les réseaux.
+        Agissant dans le cadre du plan climat-air-énergie territorial de Rennes Métropole,
+l’établissement s’est organisé pour faire face aux risques climatiques et dispose des plans et
+outils nécessaires. Les zones de vulnérabilité sont identifiées et traitées de manière à préserver
+prioritairement la qualité et la permanence de l’offre de soins ainsi que la continuité des
+systèmes d’information. Le changement climatique ne fait pas l’objet d’une comitologie dédiée,
+cette problématique étant traitée par le CHU dans l’ensemble plus vaste que constitue la
+transition écologique.
+       Sur le plan patrimonial, le très important projet immobilier en cours, intitulé « Nouveau
+CHU », permettra au CHU de Rennes de disposer, au fur et à mesure de sa réalisation, d’une
+proportion de plus en plus importante de surfaces de plancher répondant aux exigences de la
+réglementation thermique. Si l’outil OPHELIE, déployé au niveau national pour le suivi du
+patrimoine immobilier, n’est pas utilisé par l’établissement, celui-ci dispose d’outils alternatifs
+qui mériteraient toutefois être complétés sur certains aspects.
+        Depuis plusieurs années, le CHU dispose d’un plan d’actions visant à la réduction des
+consommations énergétiques. Toutefois, le projet de « Nouveau CHU » a entraîné une rupture
+de la tendance baissière des consommations. De manière transitoire, l’établissement a dû
+supporter concomitamment les consommations liées à la phase de chantier et celles liées au
+fonctionnement des bâtiments existants. Il devra continuer de porter une attention soutenue sur
+ce sujet.
+
+
+
+
+                                                4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                 INTRODUCTION
+
+        Le contrôle des comptes et de la gestion du centre hospitalier universitaire (CHU) de
+Rennes a été inscrit au programme 2026 de la chambre régionale des comptes Bretagne. Il porte
+sur trois volets spécifiques : l’adaptation de l’immobilier hospitalier au changement climatique,
+la sécurité des systèmes d’information ainsi que la situation financière du CHU au regard de
+l’important projet immobilier en cours.
+      Le présent rapport, sous forme de cahier, est consacré au premier thème, l’adaptation de
+l’immobilier du CHU de Rennes au changement climatique.
+        Le contrôle du CHU de Rennes a porté sur les exercices 2019 et suivants. Il a été ouvert
+par un courrier du 2 février 2026, adressé à Mme Virginie Valentin, directrice générale depuis
+le 9 août 2025. Sa prédécesseure, Mme Véronique Anatole, en fonction jusqu’au 30 avril 2025,
+et Mme Anne Kittler, qui a assuré l’intérim du 1er mai 2025 au 9 août 2025, en ont été informées
+par un courrier du même jour, ainsi que Mme Nathalie Appéré, maire de Rennes en sa qualité
+de présidente du conseil de surveillance.
+        L’entretien d’ouverture de contrôle s’est déroulé le 4 mars 2026 avec Mme Virginie
+Valentin. L’entretien de fin de contrôle s’est tenu le 21 mai 2026. Par courriels respectifs des
+27 avril et 26 mai 2026, Mme Anatole et Mme Kittler ont indiqué renoncer au bénéfice d’un
+entretien de fin de contrôle.
+       Lors de sa séance du 1er juillet 2026, la chambre a arrêté ses observations provisoires.
+       Les observations provisoires ont été adressées le 27 juillet 2026 aux directrices
+générales successives du CHU de Rennes sur la période contrôlée, ainsi qu’à l’Agence régionale
+de santé.
+        À sa demande une prolongation du délai de réponse a été accordée à Mme Valentin,
+directrice générale en fonction. Sa réponse a été enregistrée au greffe de la chambre le
+28 septembre 2026.
+       Aucune autre réponse n’a été produite et il n’a été fait aucune demande d’audition.
+        Après avoir examiné la réponse reçue, la chambre a arrêté ses observations définitives
+lors de sa séance du 6 octobre 2026.
+
+
+
+
+                                               5
+                           CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+        1        PRÉSENTATION DU CHU DE RENNES
+
+         Le CHU de Rennes constitue l’établissement support du groupement hospitalier
+territorial Haute Bretagne qui regroupe une dizaine d’établissements de santé en Ille-et-Vilaine.
+       L’établissement constitue un acteur de première importance en région Bretagne1. Avec
+10 000 professionnels dont 10 % de médecins « seniors », il est le premier employeur régional.
+Lui sont rattachés une dizaine d’écoles et instituts de formation qui accueillent, chaque année,
+près d’un millier d’étudiants2. Son organisation interne est structurée en 10 pôles d’activités
+hospitalo-universitaires. Avec un budget total de l’ordre d’un milliard d’euros, l’hôpital dispose
+d’un large éventail de services cliniques couvrant l’ensemble des besoins de santé de la
+population.
+        Il disposait, en fin d’année 2025, d’un capacitaire de 1 666 lits et 297 places répartis sur
+quatre sites, tous situés sur le territoire de la commune de Rennes.
+        En lien avec le monde universitaire, l’institut national de la santé et de la recherche
+médicale (Inserm) et le centre national de la recherche scientifique (CNRS), le CHU participe
+étroitement aux activités de recherche et réalise jusqu’à un millier de publications par an.
+        Dans le domaine de la transition écologique, l’hôpital met en œuvre diverses actions :
+politique d’achats responsables, développement des mobilités alternatives, optimisation des
+consommations d’énergie, réduction de la production de déchets ou encore analyse de vie des
+équipements médicaux en lien avec ses partenaires industriels.
+        La politique immobilière est également concernée au premier chef par la transition
+écologique, particulièrement dans le cadre du projet de construction du « Nouveau CHU »
+entrepris en 2019 et dont l’achèvement est prévu en 2030. Estimé à 850 M€, ce projet
+immobilier porte, dans sa version actualisée au premier semestre 2026, sur la construction ou
+la restructuration de plus de 190 000 m² SDO (« surface dans œuvre »). D’ores et déjà de
+nouveaux bâtiments sont entrés en service, à l’instar du centre chirurgical et interventionnel
+(52 000 m² SDO). Des bâtiments anciens et vétustes (Hôpital Sud – 60 000 m² SDO - et bloc
+hôpital – 40 000 m² SDO) ont vocation à être cédés ou détruits au terme de l’opération.
+
+
+
+
+1
+  Premier CHU de France à avoir été labellisé « Haute qualité des soins », mention la plus élevée de la Haute
+autorité de santé en 2021, et l’un des premiers certifiés « Hébergeur de données de santé », le CHU de Rennes
+figure parmi les plus attractifs auprès des internes.
+2
+  458 internes sont également affectés au CHU et 1 000 étudiants en médecine, pharmacie et odontologie y
+réalisent leur stage.
+
+
+
+
+                                                     6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+    2   L’IDENTIFICATION   DES   RISQUES :                                                        SITUATION
+TERRITORIALE ET RISQUE CLIMATIQUE
+
+
+         2.1      Les risques climatiques propres au territoire rennais
+
+       Le territoire de Rennes Métropole, établissement public de coopération intercommunale
+regroupant 43 communes pour 480 000 habitants, est exposé à des aléas climatiques identifiés
+dans le diagnostic de vulnérabilité figurant dans son plan climat-air-énergie territorial
+(PCAET3). Ces aléas ont été repris dans l’étude d’impact environnemental réalisée en 2020 par
+le CHU dans la perspective de son projet immobilier.
+        Le diagnostic de vulnérabilité du PCAET fait état d’une intensification plutôt rapide des
+effets liés au changement climatique. Le contexte rennais s’inscrit dans les projections
+nationales lesquelles prévoient un échauffement de 2,7 °C à l’horizon 2050 et, au pire, jusqu’à
+4 °C en 21004. La température moyenne annuelle pourrait ainsi passer de 11,5 °C à 14,5 °C à
+la fin de ce siècle.
+        Si la température moyenne annuelle, par rapport à la période de référence 1976-2005,
+devait augmenter de 2,7 °C au niveau national d’ici 2050, elle progresserait « seulement » de
+2 °C en Bretagne5. Englobant des territoires bordant la Manche et l’Atlantique, la région se
+situe en effet dans une zone qui se réchauffe moins par rapport au reste du pays. La progression
+des températures attendue pour le bassin rennais serait, selon le PCAET, la suivante :
+
+
+    Tableau n° 1 : Évolution attendue des températures moyennes annuelles pour Rennes Métropole
+                             (au regard des horizons à l’échelle nationale)
+
+
+
+
+       Source : PCAET Rennes Métropole – diagnostic de vulnérabilité au changement climatique (2025)
+
+
+         Selon les projections de Météo-France, fondées sur les scénarii du groupe d’experts
+intergouvernemental sur l’évolution du climat (GIEC), l’exposition du secteur rennais passerait
+d’élevée à très élevée pour plusieurs aléas majeurs : extrêmes chauds, sécheresses, inondations
+et retrait-gonflement des argiles.
+
+
+
+3
+  Issu de la loi n° 2015-992 du 17 août 2015, relative à la transition énergétique pour la croissance verte, le PCAET
+est un outil de planification, à la fois stratégique et opérationnel, qui permet aux collectivités d’aborder l’ensemble
+de la problématique air-énergie-climat sur leur territoire (source : Cerema).
+4
+  Les écarts de 2,7 °C et 4 °C étant appréciés à compter de l’ère préindustrielle.
+5
+  Dans une fourchette comprise entre 1,5 et 2,1 °C selon les modèles.
+
+
+
+
+                                                          7
+                           CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+        Suivant le PCAET, les journées de forte chaleur, pour le secteur rennais, augmenteraient
+de 5 à 23 jours par an, les nuits chaudes de 1 à 13. Il est prévu une chute du nombre de jours de
+gel de 29 à 10 par an. Les sols devraient être davantage soumis au « stress hydrique », avec
+167 jours secs par an contre 148 actuellement. Si le cumul annuel de précipitations restait
+proche de 720 mm, leur répartition deviendrait plus irrégulière, avec une hausse des épisodes
+de fortes pluies. Le nombre de jours à risque significatif de feux de végétation passerait de deux
+par an comme actuellement à 10 par an en 2100.
+        Les évolutions attendues auront des impacts sur la ressource en eau, la santé, les
+infrastructures et les écosystèmes, justifiant une adaptation du territoire6.
+         Incluse dans un territoire à risque important d’inondation (« Vilaine de Rennes à
+Redon »), la commune de Rennes est couverte par un plan de prévention du risque inondation
+(PPRI). Cependant, le CHU n’est pas situé, en tant que tel, en zone d’aléa « inondation » même
+si le site est fortement imperméabilisé, favorisant le ruissellement en cas de pluies fortes. Un
+risque de remontée de nappes souterraines est également répertorié. Des incertitudes se sont
+faites jour sur le niveau de la nappe « liée » au CHU, nécessitant des investigations
+géotechniques et une vigilance accrue pour les éventuelles constructions souterraines.
+       D’autres risques plus spécifiques sont également sous-jacents, liés au retrait-gonflement
+des argiles. Même si les craintes restent résiduelles, le CHU a pris ce risque en considération
+dans son projet immobilier.
+       Le diagnostic de vulnérabilité métropolitaine mentionne des aléas éventuels
+susceptibles d’affecter le CHU de manière indirecte, notamment ses réseaux : tempêtes, vents
+violents, augmentation du risque de feux de végétation.
+        Sur le plan sanitaire, les principaux effets attendus du changement climatique,
+concernent une vulnérabilité accrue des populations face aux chaleurs extrêmes, en
+particulier chez les personnes âgées, ainsi qu’une aggravation attendue des pathologies7 liées à
+la chaleur, à la qualité de l’air et aux allergènes. Le PCAET souligne qu’une forte chaleur
+constitue un facteur de vulnérabilité majeur pour les infrastructures et les réseaux structurants
+(électricité, télécommunications, transports), pouvant entraîner des phénomènes de surchauffe,
+de déformation d’infrastructures ou de dysfonctionnement des équipements.
+
+
+
+
+6
+  Notamment par la végétalisation, la désimperméabilisation et la réduction des îlots de chaleur urbains afin
+d’accroître la résilience métropolitaine.
+7
+  L’augmentation des nuits dites « tropicales » limite la récupération physiologique, tandis que la dégradation
+potentielle de la qualité de l’air renforce les risques cardio-respiratoires.
+
+
+
+
+                                                      8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     2.2          Les épisodes climatiques les plus marquants des dix dernières
+années
+
+       Un épisode caniculaire est intervenu le 28 juin 2019 avec un pic de température à
+40,5 °C enregistré à Rennes. Le CHU a été contraint d’activer son plan canicule/plan bleu8.
+Aucun dommage matériel n’a été constaté. Les impacts ont principalement concerné la
+mobilisation des personnels et une tension sur certains secteurs cliniques, mais sans fermeture
+de service. Depuis cet épisode, une préparation est organisée chaque année dans le cadre du
+volet « vague de chaleur » du plan EPI-CLIM9 intégré au plan blanc10. Plus récemment, les
+épisodes caniculaires de mai et juin 2026, avec des températures avoisinant les 42 °C, ont
+également contraint l’hôpital à adapter ses moyens11.
+        En novembre 2023, la tempête Ciarán s’est manifestée pendant deux jours avec des
+rafales de vent supérieures à 130 km/h. Des mesures d’anticipation12 avaient été prises par le
+CHU, de sorte que les conséquences de cet épisode tempétueux ont été modérées : aucun arrêt
+majeur d’activité hospitalière n’a été recensé tandis que les coûts directs se sont limités à la
+réparation de légers dégâts matériels.
+      En 2025, le département d’Ille-et-Vilaine a été touché par des inondations sans
+conséquences majeures pour le CHU de Rennes qui n’a subi aucun dommage matériel et a
+seulement dû prendre des mesures organisationnelles13.
+       De la même façon, l’épisode de neige-verglas intervenu en début d’année 2026 n’a pas
+entraîné de perturbations dans l’activité de l’établissement.
+       En définitive, le CHU de Rennes n’a subi aucun dégât d’ordre structurel du fait
+d’un de ces évènements climatiques exceptionnels. Les conséquences ont concerné la gestion
+des effectifs (adaptation des plannings), l’hébergement des personnes âgées et le suivi des
+réseaux d’information.
+
+
+
+
+8
+  Mise à jour des procédures, information des professionnels et des encadrants, sensibilisation des établissements
+d’hébergement pour personnes âgées dépendantes (Ehpad) conventionnés (notamment via les urgences), et surtout
+le renforcement ponctuel des effectifs malgré un absentéisme estival accru, avec un recensement des équipements
+disponibles (ventilateurs, brumisateurs, vaporisateurs, gels rafraîchissants, salles rafraîchies).
+9
+  Le plan ORSAN EPI-CLIM consiste à définir l’organisation du système de santé face à un événement saisonnier
+provoquant des tensions dans l’offre de soins en situation d’épidémie, de phénomène climatique extrême (canicule,
+vague de froid) ou environnemental (pollution).
+10
+   Chaque établissement de santé est doté d’un dispositif de crise dénommé « plan blanc » qui lui permet de
+mobiliser immédiatement les moyens dont il dispose en cas d’afflux de patients pour faire face à une situation
+sanitaire exceptionnelle.
+11
+   Adaptation des flux, mobilisation de personnels, heures supplémentaires.
+12
+   Le CHU a diffusé des consignes de prudence à ses personnels, avec une attention particulière portée aux secteurs
+critiques (service d’aide médicale d’urgence – SAMU – et urgences), activé les gardes et astreintes techniques,
+procédé à des visites de sécurité sur l’ensemble du site, vérifié les groupes électrogènes et mobilisé une société de
+nettoyage préventif. Des consignes spécifiques ont été adressées aux entreprises intervenant sur les chantiers afin
+de limiter les risques matériels.
+13
+   Adaptation des flux, mobilisation de personnels, heures supplémentaires.
+
+
+
+
+                                                         9
+                            CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+        2.3      La cartographie des risques climatiques
+       Pour un établissement de santé, le processus de cartographie des risques climatiques ne
+revêt pas un caractère obligatoire. Il permet cependant de formaliser la complexité des risques
+auxquels celui-ci est confronté.
+        Le CHU de Rennes a établi, en 2025, une cartographie des risques climatiques auxquels
+il est exposé, laquelle est intégrée plus globalement dans la « carte des risques de situations
+sanitaires exceptionnelles (SSE) » de l’établissement. Validée par un comité de pilotage
+spécifique, elle inclut les risques identifiés sur l’ensemble des sites du CHU.
+        L’étude d’impact environnementale (EIE) du schéma directeur immobilier de
+l’établissement prévoit également une cartographie des risques. Datant de juin 2020, cette
+cartographie est en cours d’actualisation. Elle est portée à la connaissance des équipes en charge
+de chaque nouveau projet inscrit au schéma directeur.
+
+
+        2.4      L’inventaire des vulnérabilités internes
+        Le diagnostic de vulnérabilité, destiné à identifier les services majeurs potentiellement
+exposés (blocs chirurgicaux, urgences, réanimation…) repose sur un guide de gestion des SSE
+et des tensions hospitalières ainsi qu’un plan de sécurisation destiné à l’identification des zones
+critiques, leur niveau d’exposition et les mesures à prendre.
+       Le guide de gestion des SSE et des tensions hospitalières du CHU de Rennes comprend
+des plans de poursuite d’activité qui précisent les secteurs sensibles14 dont l’altération serait
+préjudiciable sur l’offre de soins. Les vulnérabilités internes sont ainsi formellement identifiées.
+
+
+        2.5      L’articulation avec les plans territoriaux d’adaptation
+        Pour l’identification et la hiérarchisation des risques climatiques, le CHU de Rennes
+s’inscrit à titre très principal dans le cadre du PCAET de Rennes Métropole15.
+         L’établissement travaille également avec les services de l’État et les collectivités
+territoriales16 sur les questions liées à l’aménagement17 des surfaces et leur adaptation : eaux
+pluviales, limitation de l’imperméabilisation des sols, prévention des phénomènes de
+ruissellement. Enfin, l’agence régionale de santé (ARS) constitue un partenaire plus spécifique
+dans le cadre d’actions sanitaires ponctuelles18.
+
+
+
+
+14
+   Services de soins, blocs opératoires, réanimation, urgences, hébergement des personnes âgées, plateaux
+laborantins et techniques, …
+15
+   Exemple : l’établissement a adhéré en 2022 à la « Charte de l’arbre » portée par la métropole rennaise qui vise
+notamment à lutter contre les îlots de chaleur urbains.
+16
+   Notamment celles associées au GHT Haute Bretagne dont le CHU constitue l’établissement support.
+17
+   À titre d’exemple, parmi les projets d’aménagement récents, le traitement paysager et la désimperméabilisation
+du futur « parvis Pontchaillou ».
+18
+   À l’exemple d’un diagnostic entomologique et d’un plan de lutte contre les arboviroses établis sur le site de
+Pontchaillou afin de lutter contre la prolifération du moustique tigre.
+
+
+
+
+                                                       10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+    3  LA GOUVERNANCE                                           LIÉE           AUX          QUESTIONS
+CLIMATIQUES
+
+
+        3.1      Le projet d’établissement et son volet éco-responsable
+
+       L’article L. 6143-2 du code de la santé publique dispose que « le projet d'établissement
+comprend un volet éco-responsable qui définit des objectifs et une trajectoire afin de réduire le
+bilan carbone de l'établissement ».
+        Le projet d’établissement 2024-2028 du CHU de Rennes respecte bien cette
+disposition : « axe 4 : s’impliquer dans la prévention, la promotion de la santé et la réponse
+aux enjeux environnementaux, sociaux et éthiques, en partenariat avec les usagers ». Il est
+notamment prévu d’« agir en faveur de la décarbonation des activités du CHU et de sa
+responsabilité sociétale et environnementale, en s’appuyant sur les réalisations19 déjà
+effectives et en mobilisant six leviers prioritaires, en interne et en lien avec les partenaires ».
+        Le changement climatique n’est pas pris en considération en tant que tel ; les objectifs
+prioritaires de l’axe 4 visant plus généralement à « accélérer la transition écologique du CHU
+par le développement des pratiques éco-responsables ».
+
+
+
+        3.2      Le suivi des bâtiments et des infrastructures
+
+       La problématique immobilière ne figure pas dans les objectifs du volet éco-responsable
+du projet d’établissement.
+       Toutefois, le projet d’établissement comporte des cibles20 de qualité de vie au travail
+lesquelles ont été intégrées dans le projet « Nouveau CHU »21 : le programme des bâtiments
+impose l’atteinte des performances de niveau E3C122 et poursuit des objectifs exigeants de
+performance énergétique et de réduction de l’empreinte carbone.
+
+
+
+
+19
+   Soins éco-responsables, achats durables et économie circulaire, maîtrise des consommations d’énergie,
+alimentation écoresponsable et zéro gaspillage, réduction et tri des déchets.
+20
+   « S’impliquer dans la prévention, la promotion de la santé et la réponse aux enjeux environnementaux, sociaux
+et éthiques, en partenariat avec les usagers » : utilisation de nouveaux matériaux, diffusion de lumière naturelle,
+qualité de l’air, qualité acoustique, équipements pour favoriser la pratique du vélo et du sport, matériaux
+biosourcés…
+21
+   Centre chirurgical et interventionnel, plateforme logistique, bâtiment Direction et Pôle santé publique, hôpital
+femme-mère-enfant…
+22
+   L’évaluation de la performance énergétique et environnementale d’un bâtiment s’exprime selon plusieurs
+niveaux de combinaisons. Le niveau E3C1 fait partie des niveaux exigeants.
+
+
+
+
+                                                       11
+                              CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+       Le bâtiment Direction et Pôle Santé Publique du CHU a obtenu la reconnaissance du
+label bâtiment bas carbone (BBCA) niveau Excellence. Par ailleurs, un profil « haute qualité
+environnementale » (HQE) est défini dans le programme technique avec un niveau
+« performant » sur le confort hygrothermique. Les cahiers des charges comportent des
+exigences comme, par exemple, la limitation des dépassements de température intérieure à
+28 °C sur une durée de 50 heures par an au maximum.
+       Par ailleurs, la stratégie patrimoniale comprend un plan d’actions prévoyant la réduction
+des consommations énergétiques, en lien avec les actions définies par la commission « stratégie
+de transformation écologique et sociale » visant à améliorer la résilience des bâtiments, anciens
+et nouveaux, et plus particulièrement à limiter les consommations d’énergie.
+       La prise en compte, en termes environnementaux, de l’immobilier et des infrastructures
+concerne prioritairement le projet immobilier « Nouveau CHU » qui mobilisera l’établissement
+jusqu’en 2030.
+
+
+
+           3.3     Organisation et moyens humains dédiés
+
+        Le CHU a mis en place une commission « stratégie de transformation écologique et
+sociale », instance pluriprofessionnelle réunissant la direction générale, les représentants du
+corps médical ainsi que les représentants des différents services et corps de métiers. Cette
+commission est amenée à élaborer une stratégie de transformation écologique au regard des
+bilans « carbone » successifs. Elle est copilotée par un des directeurs adjoints de l’établissement
+et un praticien hospitalier. Le contenu des comptes rendus mensuels atteste d’une activité
+régulière.
+       Cette commission comporte un groupe de travail « bâtiment énergie » qui pilote les
+enjeux de réduction de l’empreinte énergétique de l’établissement et des mesures d’adaptation.
+       Depuis 2023, le CHU de Rennes dispose d’un conseiller en transition énergétique et
+écologique en santé (CTEES), dont le poste est financé par la direction générale pour l’offre de
+soins (DGOS) au ministère de la santé. Ce poste a récemment été transformé en « chargé de
+mission énergie et environnement ».
+        Dans le cadre d’un partenariat avec l’École des hautes études en santé publique, l’hôpital
+participe à la création d’un module de formation consacré à l’adaptation au changement
+climatique.
+        Depuis 2024, la transition écologique au sein du CHU bénéficie de financements ciblés
+mais modérés : entre 2024 et 2025, une somme de 85 000 € HT a ainsi été consacrée à
+l’élaboration d’une trajectoire de décarbonation. Un budget de 50 000 € doit également être
+alloué, en 2026, à la mise en œuvre d’un appel à projets interne de responsabilité sociétale des
+entreprises (RSE)23.
+
+
+
+
+23
+     La RSE désigne la contribution des entreprises aux enjeux du développement durable.
+
+
+
+
+                                                        12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      3.4 Le rôle de l’établissement en tant que pivot du groupement
+hospitalier territorial
+
+        Le groupement hospitalier de territoire (GHT) est un dispositif conventionnel,
+obligatoire depuis 2016, institué entre les établissements publics de santé par lequel ces derniers
+s'engagent à se coordonner autour d’une stratégie de prise en charge commune et graduée du
+patient. Le CHU de Rennes est l’établissement support du GHT Haute Bretagne qui couvre une
+grande partie du département d’Ille-et-Vilaine.
+       Le CHU exerce à ce titre un rôle d’appui en matière d’adaptation climatique auprès des
+autres établissements membres, d’un point de vue technique et en matière de mutualisation
+d’expertise.
+       L’appui technique consiste à structurer24 la transition énergétique des établissements
+membres du GHT. L’accompagnement inclut l’étude et le développement de solutions en
+énergies renouvelables25 ainsi que l’analyse des possibilités de raccordement à des réseaux de
+chaleur.
+        Le CTEES (« chargé de mission énergie et environnement ») du CHU apporte son
+expertise en matière de performance énergétique des bâtiments : audits énergétiques,
+diagnostics des usages et des systèmes, outils d’analyse26. Il accompagne également, autant que
+de besoin, l’élaboration de schémas directeurs immobiliers et d’énergie, mettant en place des
+outils de suivi et de pilotage énergétique. Enfin, il accompagne, à la demande, les établissements
+dans leurs démarches d’achats d’énergie, d’analyse d’offres et de gestion des contrats
+d’exploitation.
+        Le CHU de Rennes s’inscrit donc dans une dimension à la fois locale et territoriale en
+apportant un soutien aux autres établissements membres du GHT Haute Bretagne,
+particulièrement sur les questions énergétiques.
+
+
+
+      3.5 Le degré d’expertise : la participation des experts dans les
+actions menées
+
+        En matière d’expertise, le CHU de Rennes s’appuie avant tout sur l’expertise détenue
+en interne par son CTEES. De formation ingénieur environnemental, celui-ci intervient sur des
+missions diverses : la définition et le pilotage de la politique énergétique de l’établissement
+(suivi des consommations, plan d’actions, respect des obligations réglementaires), l’appui
+technique aux projets d’investissement sur les volets énergétiques et environnementaux
+(immobilier, équipements, approvisionnement énergétique), la conduite d’opérations de
+transition énergétique (audits, performance des bâtiments, énergies renouvelables, mobilité
+durable) ou encore l’accompagnement des projets de décarbonation.
+
+
+
+24
+   Visites patrimoniales, collecte et analyse des données énergétiques et techniques dans le cadre d’un diagnostic
+partagé.
+25
+   Biomasse, géothermie, solaire thermique, photovoltaïque.
+26
+   Tels que les simulations thermiques dynamiques.
+
+
+
+
+                                                       13
+                             CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+         Le CHU peut, par ailleurs, bénéficier, à la demande, du réseau des conseillers
+territoriaux créé en 2022 au niveau de l’ARS, sous l’égide d’un coordonnateur régional.
+       À ce jour, le CHU n’a pas mis en place de procédure d’audit, avec la définition
+d’indicateurs mesurables, portant sur les questions liées à l’adaptation climatique.
+
+
+
+         3.6      Une intégration du CHU dans les projets locaux
+
+        Le CHU s’inscrit dans les dynamiques territoriales de transition écologique,
+principalement à l’échelle de la métropole rennaise. Il est ainsi intégré au réseau de chaleur
+urbain (RCU) géré par Rennes Métropole, pour sécuriser l’approvisionnement énergétique tout
+en bénéficiant d’une décarbonation. L’hôpital participe également au plan de déplacements
+urbains de la métropole, avec la mise en œuvre d’actions favorisant le covoiturage pour les
+déplacements domicile-travail.
+        Par ailleurs, l’établissement entreprend des démarches de préservation de
+l’environnement, notamment de développement du patrimoine végétal27 et de gestion de la
+ressource en eau28.
+        L’hôpital participe également aux dispositifs de gestion des réseaux énergétiques avec
+une stratégie d’« effacement » de la consommation électrique en cas de saturation du réseau
+public, par un basculement ponctuel sur des groupes électrogènes29.
+
+
+
+
+27
+   Adhésion à la « Charte de l’arbre ».
+28
+   Un projet de conventionnement est en discussion avec la SPL Eau du Bassin Rennais en charge de la gestion de
+l’eau pour la réduction des consommations d’eau.
+29
+   Cette organisation concourt à la stabilité du réseau local tout en garantissant la continuité des activités de soins.
+
+
+
+
+                                                          14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       4       LES INVESTISSEMENTS ET LEUR PLANIFICATION
+
+
+      4.1 Le schéma directeur immobilier et le plan pluriannuel
+d’investissement
+
+        Dans le cadre de son schéma directeur immobilier établi en 2016, le CHU de Rennes
+s’est engagé dans un projet de reconstruction in situ. Ce projet dit « Nouveau CHU » s’appuie
+sur des priorités médicales et fonctionnelles. Il a émergé par l’entremise de revues périodiques
+sur les investissements (RPI) qui ont intégré, dans un volet spécifique, les questions liées à la
+transition écologique.
+       Le projet « Nouveau CHU » fera l’objet d’un rapport dédié de la chambre (cahier n° 2),
+portant plus particulièrement sur sa soutenabilité financière.
+        À la demande de la chambre, le CHU de Rennes a produit un tableau récapitulatif des
+projets immobiliers menés depuis 2019 et dont un aspect prend en compte l’adaptation au
+changement climatique :
+
+
+
+
+                                               15
+                                                                                                 CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                Tableau n° 2 : Tableau récapitulatif des investissements du CHU de Rennes depuis 2019 en lien avec l’adaptation au changement climatique
+
+                           Montant de
+                                               Période          Source(s) de
+Description du projet   l’investissement                                                  Résultats projetés (qualitatifs et financiers)                       Résultats atteints
+                                             d’exécution        financement
+                           prévisionnel
+
+                                                                                                                                                      RT 2012 avec démarche HQE
+                                                                  COPERMO30            RT 2012 avec démarche HQE
+          CCI (centre                                                                                                                                 Confort thermique
+                                                                                       Confort thermique
+    chirurgical et           222 M€           2019-2025
+                                                                Autofinancement        Réduction des consommations du traitement de l’air             Mise en service trop récente pour
+   interventionnel)
+                                                                                       Réduction des consommations liées à l’éclairage (LED)       mesurer   la   baisse  effective des
+                                                                                                                                                   consommations.
+
+                                                                                                                                                      RT 2012 avec démarche HQE
+                                                                  COPERMO              RT 2012 avec démarche HQE
+                                                                                                                                                      Confort thermique
+           Plateforme                                                                  Confort thermique
+                             26,5 M€          2022-2025
+   logistique (PLA)                                             Autofinancement        Réduction des consommations du traitement de l’air             Mise en service trop récente pour
+                                                                                       Réduction des consommations liées à l’éclairage (LED)       mesurer   la   baisse  effective des
+                                                                                                                                                   consommations.
+
+
+
+
+       30
+          Le COPERMO (Comité interministériel de la Performance et de la Modernisation de l’offre de soins hospitaliers) était une instance interministérielle permanente de décision
+       et de conseil qui est notamment chargée d’instruire les demandes de financement portant sur des projets d’investissement d’ampleur exceptionnelle. Sa suppression a été décidée
+       dans le cadre des accords du Ségur de la santé intervenus en 2022. Les projets supérieurs à 100 M€ nécessitent désormais un accord du conseil national de l'investissement en
+       santé (CNIS).
+
+
+
+
+                                                                                            16
+        RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                              Montant de
+                                                Période     Source(s) de
+Description du projet      l’investissement                                         Résultats projetés (qualitatifs et financiers)                      Résultats atteints
+                                              d’exécution   financement
+                              prévisionnel
+
+
+                                                                                                                                                RT 2012 avec démarche HQE
+                                                                                                                                                Labellisé BBCA
+                                                                                  RE 2020 avec démarche HQE
+                                                                                                                                                Confort thermique
+                                                                                  Réduction des consommations du traitement de l’air
+                                                                                                                                                La puissance produite par la production
+                                                              COPERMO             Réduction des consommations liées à l’éclairage (LED)
+                                                                                                                                            photovoltaïque sur la première année
+            Bâtiment                                                              Autosuffisance en matière de chauffage par la mise en
+                               20,2 M€        2023-2024                                                                                     complète (2025) correspond à peu près à
+tertiaire (directionnel)                                    Autofinancement   œuvre de panneaux photovoltaïques
+                                                                                                                                            celle projetée (différence de 974 KWH avec
+                                                                                  Confort thermique
+                                                                                                                                            les 205 049 KWH/an projetés)
+                                                                                  Récupération de l’eau de pluie pour alimenter
+                                                                                                                                                Récupération de l’eau de pluie pour
+                                                                              l’ensemble des toilettes du bâtiment
+                                                                                                                                            alimenter l’ensemble des toilettes du
+                                                                                                                                            bâtiment
+
+                                                              COPERMO            RT 2012 avec démarche HQE
+        PFME (pôle                                                               Confort thermique
+                               224 M€         2024-2028                                                                                        En attente de la réalisation (2028)
+ femme-mère-enfant)                                         Autofinancement      Réduction des consommations du traitement de l’air
+                                                                                 Réduction des consommations liées à l’éclairage (LED)
+        Remplacement
+                                                                                                                                                Utilisation de propane pour les groupes
+ de la production de                                        Autofinancement      Suppression de l’usage d’un gaz fluoré impactant la
+                               1,5 M€            2025                                                                                       froids     ayant     un    faible    impact
+   froid de l’unité                                                           couche d’ozone
+                                                                                                                                            environnemental
+   culinaire UCP
+
+         Remplacement                                                            Suppression des chaudières fioul
+                                                            Autofinancement                                                                    Installation de chaudières à gaz avec
+    de 2 chaudières            0,1 M€         2020-2021
+                                                                                 Réduction des émissions de gaz à effet de serre            subvention européenne
+  (bâtiment SMPRE)
+
+                                                                                 Forte réduction des flux routiers pour le transport des
+            Système                                                           déchets et du linge sale
+   d’aspiration des                           2022-2029     Autofinancement                                                                    En attente de la réalisation (2029)
+déchets et du linge sale                                                         Installation d’un banaliseur pour l’ensemble des déchets
+                                                                              courants (DASRI) à la plateforme logistique
+
+
+
+
+                                                                                      17
+                                                                                           CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                            Montant de
+                                              Période      Source(s) de
+Description du projet    l’investissement                                           Résultats projetés (qualitatifs et financiers)                      Résultats atteints
+                                            d’exécution    financement
+                            prévisionnel
+
+            Mise en
+    service d’AGV                                           Autofinancement            Forte réduction des flux routiers pour le transport
+                                            2024-2029                                                                                           En attente de la réalisation (2029)
+(véhicules automatisés                                                        des fournitures hôtelières et pharmaceutiques
+     spécialisés)
+
+         Mise en place
+                                                                                                                                                Réduction de la production de gaz NOX
+d’un système ADBLUE                                         Autofinancement      Réduction de la production de gaz NOX sur 2 des
+                             0,3 M€            2025                                                                                          sur 2 des 4 groupes conformément à la
+   à la centrale de                                                           4 groupes
+                                                                                                                                             rubrique ICPE 2910
+     Pontchaillou
+
+       Source : CHU de Rennes (RT = réglementation thermique ; RE = réglementation environnementale)
+
+
+
+
+                                                                                      18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Destiné à planifier le financement des opérations d’investissement, le plan pluriannuel
+d’investissement ne prévoit pas de clauses environnementales, contrairement aux RPI.
+       Depuis 2019, le CHU procède à sa restructuration immobilière. Les premières
+opérations du « Nouveau CHU » ont été réceptionnées en mai 2024 (bâtiment tertiaire),
+décembre 2024 (CCI) et février 2025 (plate-forme logistique). Il est prématuré d’établir un bilan
+environnemental de ces réalisations.
+       Le CHU s’est fixé une trajectoire de décarbonation à l’horizon 2030 (-16,5 %) et 2050
+(-80 %), alignée sur les objectifs climatiques nationaux.
+
+
+
+        4.2      L’organisation de l’expertise dans les investissements
+
+       Le CHU s’appuie sur des expertises externes en ce qui concerne le volet
+environnemental de ses projets immobiliers31.
+       Il recourt également à son CTEES pour assurer un appui technique sur le volet
+énergétique et environnemental des investissements immobiliers.
+        Tous les marchés afférents au projet immobilier du « Nouveau CHU » intègrent des
+prescriptions fondées sur les cibles HQE (haute qualité environnementale). Une évaluation des
+propositions techniques est menée pendant la phase de conception, depuis la consultation
+jusqu’à la validation de l’étude de projet. Cette analyse s’appuie sur les documents produits,
+tels que les notes de simulation thermique dynamique (STD)32 et les notes environnementales
+aux différentes étapes. En phase d’exécution et de réception, le CHU s’appuie également sur
+ses assistants techniques à maîtrise d’ouvrage (ATMO) pour l’évaluation du respect des clauses
+environnementales.
+       Les deux marchés « bâtiment tertiaire » et « centre chirurgical et interventionnel »,
+correspondant aux premières livraisons dans le cadre du « Nouveau CHU », comprennent ainsi
+des clauses spécifiques concernant la transition écologique.
+
+
+
+        4.3      Le système OPHELIE
+
+        OPHELIE est un outil d’inventaire non obligatoire mais dont l’utilisation est préconisée
+par le ministère de la santé aux établissements publics de santé pour leur permettre de suivre au
+plus près leur patrimoine immobilier33.
+
+
+
+
+31
+   Ainsi, pour l’étude d’impact environnemental du projet de reconstruction, le CHU a recouru à une assistance à
+maîtrise d’ouvrage. Il en a été de même pour le suivi environnemental du chantier des phases 1 et 2.
+32
+   La STD est un outil d'analyse qui permet d’évaluer les besoins énergétiques et le confort thermique d’un projet.
+33
+   Instruction n° DGOS/PF1/2014/115 du 18 avril 2014.
+
+
+
+
+                                                       19
+                             CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+        Cet outil n’est pas utilisé par le CHU de Rennes qui dispose d’un outil spécifique
+permettant d’inventorier les surfaces et les bâtiments avec une mise à jour permanente34.
+L’hôpital dispose ainsi d’une base complète de plans numérisés de son patrimoine (bâtiments,
+plan de masse et topographique, plan des réseaux, plan de propriété) maintenue à jour « au fil
+de l’eau » en fonction des différentes opérations effectuées.
+      Néanmoins, cet outil n’est pas utilisé par le CHU pour la planification des travaux, le
+schéma directeur immobilier reposant sur un diagnostic réalisé par un prestataire.
+        Par ailleurs, les données ne sont pas géolocalisées et interopérables. Aucun indicateur
+prédictif n’est prévu en vue d’anticiper les fragilités35.
+        Contrairement aux potentialités offertes par OPHELIE, le CHU de Rennes ne dispose
+donc pas d’un outil permettant d’anticiper les fragilités de son patrimoine et d’identifier les
+situations potentiellement à risque, tels que des bâtiments vétustes ou non conformes. La
+chambre l’invite donc à compléter le dispositif existant.
+
+
+
+         4.4      Le respect des exigences réglementaires
+
+      Les bâtiments construits dans le cadre du « Nouveau CHU »36 sont conformes à la
+règlementation environnementale en vigueur au moment du dépôt du permis de construire37 :
+RT 2012 pour le CCI, le PFME et la plateforme logistique avancée (PLA), et RE 2020 (labellisé
+BBCA) pour le bâtiment tertiaire38.
+       La surface de plancher (SDP) cumulée des trois premiers bâtiments livrés entre 2024
+et 2025 (CCI, tertiaire, PLA) ne représente encore que 18,4 % de la SDP totale du CHU, soit
+58 025 m².
+
+
+
+
+34
+   Fondé sur l’applicatif CARL SOURCE, il s’agit d’un outil de gestion de maintenance avec assistance
+informatique (progiciel GMAO). L’outil de GMAO permet d’identifier l’ensemble des biens sous maintenance et
+la gestion des inventaires techniques : les équipements sont identifiés et géolocalisés dans la base de plans. Cette
+GMAO permet également de structurer les opérations de maintenance curative via les demandes d’intervention
+émises par les utilisateurs. Pour les terrains détenus par le CHU, un suivi est réalisé par ses équipes techniques
+pour maintenir à jour les données, le fonds documentaire ayant été réalisé par la société QUARTA en 2016. Les
+différents locaux sont enrichis de métadonnées : libellé et type de local, surface, unité fonctionnelle, type de sol…
+35
+   Intelligence artificielle, capteurs en temps réel.
+36
+   Aucune information n’a pu être donnée sur le bâti antérieur.
+37
+   La date à retenir pour déterminer les modalités d’application de la réglementation thermique est celle du dépôt
+de la demande de permis de construire.
+38
+   Aussi dénommé direction et pôle santé publique - DPSP
+
+
+
+
+                                                        20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         4.5       Le suivi de la vétusté
+
+       L’établissement dispose pour chacun de ses actifs d’un taux de vétusté, lequel mesure
+le niveau d’amortissement des bâtiments rapportés à leur valeur brute. Pour 2024, le CHU a
+indiqué à la chambre un taux de vétusté de 43,5 % pour les constructions et de 74,3 % pour les
+équipements.
+       L’annexe de son compte financier 2024 mentionne un taux de 65,9 % sur le volet
+« constructions et bâtiments » qui s’explique par le fait qu’il n’est pas tenu compte des
+immobilisations alors en cours (CCI et bâtiment tertiaire, non encore intégrés).
+      Au niveau national, le taux de vétusté des constructions des hôpitaux publics avoisinait
+60 % en 2024 et celui des équipements 80 %39.
+       Sans son nouveau projet immobilier, le niveau de vétusté des bâtiments du CHU serait
+supérieur à la moyenne nationale.
+         Le niveau de vétusté a des conséquences directes sur les températures. Les récentes
+canicules (mai et juin 2026) ont conduit le CHU à suivre leur évolution au sein des services,
+jusque dans les chambres des patients. Si l’hôpital déclare ne pas avoir rencontré de difficultés
+avec ses nouvelles structures, la situation est autre dans les bâtiments anciens où la température
+a largement dépassé 30 °C dans les unités de soins ainsi que dans les locaux logistiques et
+tertiaires40.
+
+
+
+
+39
+   Ministère de la santé - direction de la recherche, des études, de l’évaluation et des statistiques - Éditions annuelles
+« Établissements de santé ».
+40
+   Le CHU ne dispose pas de dispositif général lui permettant de mesurer le niveau de température moyen sur
+l’ensemble d’un bâtiment.
+
+
+
+
+                                                           21
+                                 CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+               5       LA CONSOMMATION D’ÉNERGIE
+
+
+               5.1     Analyse de la consommation énergétique
+
+                         Tableau n° 3 : Tableau récapitulatif des consommations d’énergie
+
+                                                                  Autres conso     Autres       Conso
+          Conso élec                   Conso gaz      Coût gaz                                            Coût total
+ Année                 Coût élec (€)                                (RCU*)         coûts         totale
+           (kWh)                        (kWh)           (€)                                                  (€)
+                                                                     (kWh)       (RCU) (€)      (kWh)
+ 2019     37 923 704     4 151 671     8 459 005       430 881     30 250 000    2 103 932   76 632 709    6 686 484
+ 2020     36 605 363     4 167 309     7 937 076       400 463     27 952 000    1 939 360   72 494 439    6 507 132
+ 2021     37 180 552     4 201 696     8 770 792       374 809     31 599 000    2 524 537   77 550 344    7 101 042
+ 2022     36 558 104     3 871 347     8 250 450       447 774     26 417 000    3 325 967   71 225 554    7 645 087
+ 2023     35 056 662    11 022 710     6 637 703      1 156 011    25 389 530    2 760 247   67 083 895   14 938 968
+ 2024     39 752 900     6 845 812     7 040 434       808 062     26 467 000    2 518 542   73 260 334   10 172 416
+ 2025     40 145 795     5 394 763     7 082 060       699 538     30 519 000    3 119 277   77 746 855    9 213 579
+
+Source : CHU de Rennes (* réseau de chaleur urbain)
+
+
+               De 2019 à 2023, la consommation globale d’énergie a suivi une trajectoire décroissante,
+        seulement interrompue par les effets de la crise sanitaire de 2020-2021 et de la suractivité des
+        services hospitaliers qui en a résulté. L’augmentation des coûts à partir de 2023 s’explique par
+        le renouvellement des marchés énergétiques, intervenu dans un fort contexte d’inflation.
+               En 2024 puis en 2025, la consommation d’énergie a significativement augmenté (+9 %
+        puis +6 %). Cette forte progression est due à la construction du nouveau bâtiment du centre
+        chirurgical et interventionnel (CCI) puis à sa mise en service en février 2025. Le chantier du
+        CCI a consommé près de 4,2 millions de kWh d’électricité en 2024, soit 89 % de
+        l’augmentation de la consommation électrique entre 2023 et 2024.
+              La mise en service du bâtiment CCI en février 2025 est intervenue sans désaffection
+        concomitante des autres bâtiments existants. Il s’en est suivi une progression importante
+        (+15 %) de la consommation d’énergie issue du réseau de chaleur urbain (RCU).
+                En réponse aux observations provisoires, la directrice générale du CHU rappelle que le
+        schéma directeur immobilier prévoit la fermeture du site de l’Hôpital Sud à horizon 2029, ainsi
+        que la désaffection de bâtiments d’hospitalisation du site de Pontchaillou au terme de
+        l’opération immobilière. Elle précise que l’ampleur de la mise en œuvre de ce schéma implique
+        transitoirement le maintien concomitant de l’ensemble des bâtiments du site de Pontchaillou
+        pour disposer des espaces nécessaires à la fois aux différentes phases de travaux, au
+        déploiement de nouvelles activités autorisées (ex : soins médicaux de réadaptation) et, enfin,
+        au regroupement des services de médecine adulte de l’Hôpital Sud à la livraison du bâtiment
+        Femme-mère-enfant en 2029.
+               Pour l’ensemble des bâtiments du CHU de Rennes, le chauffage est principalement
+        assuré par le RCU géré par Rennes Métropole. Depuis 2023-2024, la consommation du CHU
+
+
+
+
+                                                            22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+suit l’évolution des DJU41 ce qui tend à témoigner d’une meilleure maîtrise qu’auparavant de
+la consommation calorifique :
+
+
+      Graphique n° 1 : Évolution de la consommation de RCU versus évolution des DJU à 21 °C
+
+                                     35 000                                                                        3400
+                                     30 000                                                                        3300
+
+                                     25 000                                                                        3200
+                                                                                                                   3100
+
+                               MWH
+                                     20 000
+                                                                                                                   3000   DJU
+                                     15 000
+                                                                                                                   2900
+                                     10 000                                                                        2800
+                                      5 000                                                                        2700
+                                         0                                                                         2600
+                                                2019      2020     2021      2022     2023      2024     2025
+
+                                                       TOTAL RCU EN MWH                DJU (chauffagiste) 21°C
+
+
+        Source : CHU de Rennes
+
+
+        La tendance baissière des consommations d’électricité et de RCU du CHU de Rennes
+observée depuis plus de 12 ans a ainsi été interrompue, au moins provisoirement, par les travaux
+et la mise en service du nouveau bâtiment CCI.
+
+
+        Graphique n° 2 : Évolution de la consommation et des coûts des énergies depuis 2013
+
+
+                                                                  TOTAL ELECTRICITE KWH
+                                                                  TOTAL RCU EN KWH
+                                                                  TOTAL GAZ EN KWh
+                                                                  TOTAL ELECTRICITE €
+                                                                  TOTAL GAZ EN €
+                              45 000 000                                                                         €11 000 000
+
+
+
+
+          CONSOMMATIONS KWH
+                                                                                                                                MONTANTS TTC
+                              40 000 000                                                                         €10 000 000
+                              35 000 000                                                                         €9 000 000
+                              30 000 000                                                                         €8 000 000
+                              25 000 000                                                                         €7 000 000
+                                                                                                                 €6 000 000
+                              20 000 000                                                                         €5 000 000
+                              15 000 000                                                                         €4 000 000
+                              10 000 000                                                                         €3 000 000
+                                                                                                                 €2 000 000
+                               5 000 000                                                                         €1 000 000
+                                       0                                                                         €-
+                                              2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+                                                                         ANNEES
+
+
+
+
+        Source : CHU de Rennes
+
+
+
+41
+  Le degré jour unifié (DJU) est la différence entre la température extérieure et une température de référence qui
+permet de réaliser des estimations de consommation d’énergie thermique pour maintenir un bâtiment à un niveau
+confortable en proportion de la rigueur des saisons.
+
+
+
+
+                                                                             23
+                            CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+        5.2       Les énergies renouvelables
+
+        Les deux principaux sites du CHU de Rennes – Pontchaillou et Hôpital Sud – sont
+essentiellement chauffés par le réseau de chaleur urbain de Rennes Métropole. Ils consomment
+respectivement une part d’énergies renouvelables (biomasse) de 66,1 % et 58,2 % (données de
+novembre 2025). De 2019 à 2025, cette part a représenté 168 GWh, soit le tiers de la
+consommation énergétique totale de l’établissement.
+       Le CHU mène des initiatives directes, à l’image de son dispositif photovoltaïque installé
+en 2024 sur le nouveau bâtiment de la direction générale (bâtiment tertiaire, « direction et pôle
+santé publique »), afin de compenser la consommation des pompes à chaleur de ce bâtiment et
+le rendre ainsi autonome. La puissance produite en 2025 correspond à celle estimée
+(205 000 kWh/an).
+
+
+
+        5.3       Les investissements en économies d’énergie
+
+        Le CHU de Rennes indique avoir engagé depuis 2013 une démarche volontariste
+d’économie d’énergie. Initiée à l’origine par des choix d’organisation interne, cette démarche
+s’est prolongée plus récemment dans le cadre de la modernisation d’équipements et dans un
+contexte financier plus défavorable (liste détaillée en annexe).
+        Les systèmes de climatisation ont été installés prioritairement pour répondre à des
+besoins techniques et réglementaires, notamment dans les locaux sensibles à environnement
+maîtrisé (salles d’opération, services de réanimation, locaux hébergeant des équipements
+d’imagerie, plateformes de laboratoires soumis à des contraintes thermiques, salles de tests
+d’effort en consultation, etc…). Des aménagements climatisés sont prévus par ailleurs dans les
+établissements d’hébergement des personnes âgées dépendantes et en unité de soins de longue
+durée.
+        Les nouvelles constructions sont soumises à des obligations environnementales strictes.
+Le programme technique nécessite notamment qu’elles s’inscrivent dans une démarche
+s’appuyant sur les principes du bioclimatisme42. Le niveau « très performant » est exigé pour
+la cible relative à la gestion de l’énergie.
+
+
+
+
+42
+  Insertion dans le site, orientation, protection contre les vents dominants, optimisation des apports solaires par
+dispositifs brise-soleil…
+
+
+
+
+                                                        24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Selon le CHU, la stratégie de maîtrise des consommations énergétiques fait désormais
+partie intégrante de la stratégie de l’établissement : les cahiers des charges techniques
+applicables aux nouveaux bâtiments incluent des exigences liées à la question climatique43.
+      Une veille technique identifie les innovations susceptibles de prévenir les problèmes de
+mauvaise adaptation environnementale et climatique.
+
+
+
+        5.4      Les retours sur investissement
+
+       En un an, l’installation de panneaux photovoltaïques sur le bâtiment tertiaire, livré
+en 2024, a produit, à 5 % près, l’énergie escomptée. De même, les travaux d’isolation réalisés
+ont produit immédiatement l’effet attendu.
+       Les interventions sur les groupes de froid du bâtiment CUR (gériatrie aigüe) ont permis
+une économie immédiate et le temps de retour sur investissement prévu est de 1,5 an. Il en va
+de même pour les groupes de froid de l’Hôpital Sud avec un temps de retour estimé à neuf mois.
+       L’économie relative au remplacement des chaudières est liée au changement du
+consommable (gaz contre fioul) : l’économie financière est liée à la fluctuation des cours. Le
+temps de retour prévu est de 12 ans.
+       Enfin, le remplacement systématique des éclairages par des appareils à LED a généré
+spontanément l’économie escomptée. Le temps de retour calculé avec les coûts de l’électricité
+en vigueur est de l’ordre de 1,9 an.
+       Les premières opérations du « Nouveau CHU » ayant été réceptionnées en mai 2024
+(bâtiment tertiaire « DPSP »), décembre 2024 (CCI) et février 2025 (PLA), tout audit ou
+analyse de rentabilité serait prématuré, faute d’un recul suffisant.
+
+
+
+
+43
+  La récupération d’énergie sur l’air extrait des centrales de traitement d’air (CTA) est systématiquement exigée.
+De même, le paramétrage du passage en mode « veille » des CTA des salles d’opération fait partie des exigences
+posées par le CHU. Les programmes techniques des nouveaux bâtiments orientent les groupements, lors des
+marchés, vers l’étude et la mise en œuvre de solutions visant à optimiser la performance énergétique, telles que la
+récupération de la chaleur produite par les groupes froids ou encore l’intégration de systèmes de traitement
+thermique passifs, comme les plafonds rayonnants. Dans le cadre des prescriptions HQE intégrées aux programmes
+techniques des nouveaux projets, le constructeur doit respecter des exigences concernant les impacts
+environnementaux et sanitaires des matériaux. L’accent est mis plus particulièrement sur l’empreinte « carbone »
+du bâtiment, avec la recommandation de privilégier l’utilisation de matériaux biosourcés. Le critère
+environnemental, dont l’impact « carbone » est une composante, est également analysé dans le cadre du choix du
+candidat lors des projets de reconstructions.
+
+
+
+
+                                                       25
+                              CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+           6        LES FINANCEMENTS ET LES SURCOÛTS
+
+
+           6.1      Les sources de financement mobilisées
+
+       Le CHU de Rennes n’a pas bénéficié de financements ciblés sur la transition écologique,
+hormis le financement du ministère de la santé (DGOS) pour le poste de CTEES évoqué
+précédemment.
+        L’établissement a prévu de financer essentiellement par l’emprunt le projet immobilier
+dont la réalisation est en cours.
+
+
+
+           6.2      La soutenabilité financière
+
+       Toutes les opérations d’investissement sont inscrites au plan global de financement
+pluriannuel (PGFP).
+       L’équilibre financier est assuré non pas au cas par cas mais pour la globalité des
+opérations avec l’emprunt comme variable d’équilibre, l’établissement indiquant vouloir
+conserver un montant plancher de fonds de roulement.
+        Le CHU de Rennes a très majoritairement recours à l’emprunt et à l’autofinancement
+pour réaliser ses projets immobiliers. Le cahier n° 2 à venir traitera spécifiquement de la
+situation financière du CHU et de la soutenabilité du « Nouveau CHU ».
+
+
+
+           6.3      Les critères de sélection
+
+       L’adaptation aux exigences environnementales est inscrite au cœur du projet de
+reconstruction immobilière validé en son temps par le COPERMO44. Le principal enjeu
+concerne l’adaptation thermique des bâtiments construits et, en priorité, l’amélioration du
+confort thermique non seulement pour répondre aux conditions climatiques actuelles mais aussi
+aux scénarii établis par le GIEC.
+       Plus globalement, le projet en cours vise à répondre aux enjeux environnementaux et
+climatiques, sans qu’il soit possible de distinguer dans le coût de la rénovation ce qui relève
+plus spécifiquement des uns ou des autres.
+
+
+
+
+44
+     Remplacé depuis 2022 par le conseil national de l’investissement en santé (CNIS).
+
+
+
+
+                                                        26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       6.4    Les projets envisagés mais non aboutis par faute de financements
+
+      Plusieurs projets de rénovation ou de construction ont été suspendus ou même
+abandonnés en raison de l’absence de financements, estimés par le CHU à la somme de 400 M€.
+       Ces projets portent/portaient sur la reconstruction de la cuisine centrale, la
+reconstruction ou la rénovation des instituts de formation et la rénovation des sites de
+La Tauvrais (unité de soins de longue durée) et de l’Hôtel Dieu (Ehpad).
+
+
+
+
+                                            27
+                             CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+    7  LA CONTINUITÉ                                        DE         L’ACTIVITÉ                  ET         LES
+ASSURANCES
+
+
+         7.1      Les plans de continuité d’activité
+
+        Une analyse des risques a été établie par le CHU dans le cadre du plan de gestion des
+tensions hospitalières et des situations sanitaires exceptionnelles (PGTHSSE) lequel intègre
+explicitement les risques climatiques majeurs susceptibles d’affecter le fonctionnement de
+l’hôpital.
+       L’hôpital a ainsi élaboré un plan EPI-CLIM intégrant des volets « vague de chaleur » et
+« intempérie – tempête ».
+       Les systèmes d’information sont identifiés comme constituant le point faible majeur en
+cas d’évènement climatique exceptionnel entraînant une coupure électrique prolongée, une
+inondation de locaux techniques ou une défaillance des réseaux. Des procédures de mode
+dégradé et des fiches réflexes ont été élaborées pour le maintien des activités vitales45 et la
+gestion du dossier patient. Un plan de reprise d’activité informatique (PRAI) définit des
+procédures numériques dégradées46 permettant d’assurer la continuité des services. Ces
+procédures font l’objet de tests réguliers (plusieurs fois par an) afin de vérifier la disponibilité
+des sauvegardes et former les équipes.
+        Le CHU travaille sur ces sujets en collaboration avec le groupement de coopération
+sanitaire « e-Santé Bretagne ». L’établissement s’est engagé également, en 2026, dans le
+programme national CaRE – Domaine 2 « Stratégie de continuité et de reprise d’activité », afin
+de renforcer et harmoniser les plans de continuité et de reprise d’activité (PCRA) à l’échelle du
+GHT Haute Bretagne.
+        Les volets du PGTHSSE et les procédures associées sont revus à chaque besoin nouveau
+identifié et à l’aune des retours d’expérience après exercice ou évènement réel survenu au
+niveau national. Le volet du PGTHSSE dédié aux questions climatiques est appliqué
+annuellement dans le cadre du plan national de prévention des vagues de chaleur : dès
+l’ouverture de la période de veille saisonnière (1er juin – 15 septembre), les mesures de
+préparation sont ainsi réévaluées47. Les épidémies récurrentes de type « hivernale » (grippe,
+Covid) permettent, par ailleurs, de tester, en conditions réelles, les cas d’afflux massif de
+patients, la mobilisation de lits, voire l’ouverture d’une unité spécifique et de son éventuelle
+montée en charge. Sont également considérées les vagues d’intempéries « neige-verglas » afin
+d’analyser les capacités d’accueil et d’hébergement48.
+
+
+45
+   SAMU et unités de soins.
+46
+   Sauvegarde et redondance des données critiques notamment du dossier patient informatisé (DPI), des
+sauvegardes régulières automatisées, la vérification périodique de la capacité de restauration des données, des
+postes informatiques dédiés sécurisés permettant l’accès à une copie actualisée des données critiques du DPI, des
+procédures de fonctionnement en mode dégradé, des supports papier, des dispositifs d’alerte automatique en cas
+d’incident sur le système d’information.
+47
+   Vérification des équipements sensibles (climatisation, groupes électrogènes), actualisation des listes d’astreinte,
+contrôle des stocks critiques, sensibilisation des équipes et organisation de la veille.
+48
+   Unités ambulatoires ou hôpitaux de jour.
+
+
+
+
+                                                         28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Le CHU s’inscrit en outre dans une logique territoriale, à l’exemple du SAMU qui
+participe aux exercices organisés par les services préfectoraux dont certains concernent des
+aléas climatiques.
+        Bien que l’hôpital ne dispose pas de plan de continuité (PCA) « incendie » spécifique,
+les PCA existants couvrent indirectement ce risque. L’hôpital dispose d’un plan d’organisation
+interne de la sécurité (POIS) pour chacun de ses sites, décrivant les actions à mener lors d’un
+tel évènement.
+       Une interopérabilité des PCA est possible en cas de gestion de crise régionale, au travers
+des déclinaisons des plans ORSAN49.
+
+
+         7.2      Les assurances et les risques couverts
+
+        Le CHU bénéficie d’un contrat « Assurance Dommages aux Biens », souscrit le
+1er janvier 2024 qui couvre la majorité des risques climatiques majeurs, notamment ceux liés à
+la canicule et aux inondations.
+         Les conditions générales ne prévoient pas de plan d’actions obligatoire pour améliorer
+la résilience immobilière. À fins préventives, l’assureur effectue une visite de risques visant à
+accompagner l’hôpital dans sa connaissance des risques de dommages50.
+       Des contrats « Assurance Tous Risques Chantier » ont été souscrits dans le cadre de la
+construction du bâtiment CCI et de la nouvelle plateforme logistique avancée (PLA).
+
+
+         7.3      Le budget et les procédures de réhabilitation
+
+       L’instruction budgétaire et comptable M21 à laquelle est soumis le CHU de Rennes ne
+prévoit pas la constitution d’un fonds de réserve « catastrophe ».
+       Les provisions pour risques et charges ne sont possibles que si le risque est identifié,
+probable et correctement évalué. Or, sauf exposition à un risque spécifique identifié, un risque
+climatique présente un caractère aléatoire, notamment quant à l’intensité de l’aléa, ce qui fait
+obstacle à la constitution d’une provision. Le CHU de Rennes n’a constitué aucune provision
+couvrant un éventuel risque.
+       En cas de dommages, et hors couverture assurantielle, le CHU devrait donc s’en
+remettre, pour le réparer, à son fonds de roulement.
+
+
+49
+   Le dispositif ORSAN a pour objectif d’organiser la réponse du système de santé pour faire face aux situations
+sanitaires exceptionnelles. Il organise de façon coordonnée la mobilisation des professionnels de santé et la montée
+en puissance des opérateurs de soins. Il définit les parcours de soins des patients et structure les filières de prise en
+charge. Il recherche les approches les plus efficientes au sein de chaque territoire en prenant en compte les
+particularités et les ressources locales disponibles dans le secteur de ville, en établissements de santé et en
+établissements et services médico-sociaux.
+50
+   En application des articles L. 125-1 et suivants du code des assurances, sont garantis les dommages matériels
+directs subis par les biens assurés et ayant eu pour cause déterminante l’intensité anormale d’un agent naturel. La
+garantie ne peut être mise en jeu qu’après publication au Journal officiel de la République française d’un arrêté
+interministériel ayant constaté l’état de catastrophe naturelle.
+
+
+
+
+                                                          29
+                                 CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                                                       ANNEXE
+
+Annexe n° 1. Actions entreprises par le CHU de Rennes en matière d’économies
+            d’énergie ..................................................................................................... 31
+Annexe n° 2. Réponse de la directrice générale du CHU de Rennes .............................. 32
+
+
+
+
+                                                                 30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Annexe n° 1. Actions entreprises par le CHU de Rennes
+                            en matière d’économies d’énergie
+
+
+       En 2020, deux chaudières à fioul ont été remplacées par deux chaudières à gaz, pour un
+montant de 138 933 € TTC (dont 13,7 % financé par des aides « certificats d’économie
+d’énergie » dit CEE).
+      En 2023, la chaudière à gaz de la crèche a été remplacée par une chaudière à
+condensation, pour un montant de 23 123 € TTC.
+        En 2022, des actions d’optimisation ont été effectuées sur les installations de production
+de froid avec la mise en place d’une régulation dite à haute pression flottante afin d’améliorer
+le rendement énergétique :
+       • modification de la régulation des groupes froids du bâtiment CUR (gériatrie aigüe),
+pour un montant de 110 815 € TTC (dont 77,3 % financés par des CEE) ;
+       • modification de la régulation des groupes froids de l’Hôpital Sud, pour un montant
+de 65 855 € TTC (financés presque exclusivement par des CEE).
+        Des actions d’isolation ont été menées en 2022 et 2023 dans le cadre des travaux dit
+à 1 € : isolation de 12 438 m² de plancher haut des espaces non chauffés, isolation de
+1 576 points singuliers, isolation des réseaux de chauffage.
+      Une maîtrise des consommations a été engagée en 2023 avec le blocage des têtes
+thermostatiques à 19 °C maximum sur l’ensemble des radiateurs des secteurs tertiaires.
+       En 2024, la régulation de la sous-station de chauffage du village médical a été remplacée
+pour un montant de 18 744 € TTC (dont 30 % financés par des CEE), ainsi que les régulateurs
+de chauffage des sous-stations du centre de cardio-pneumologie (CCP), pour un montant de
+21 543 € TTC (dont 34,7 % financés par des CEE).
+        Depuis 2025, les équipes techniques du CHU ont assuré le remplacement systématique
+des éclairages des zones de circulation par des luminaires LED : au 1er février 2026,
+1 475 luminaires ont été remplacés par 1 313 équipements de type LED. Selon le CHU, une
+telle démarche s’inscrit dans la continuité des remplacements réalisés dans le cadre de la
+maintenance courante, des opérations de « relamping » menées en 2020 à l’unité centrale de
+production, en néphrologie et au CCP (environ 1 300 appareils remplacés pour 161 445 € TTC),
+ainsi qu’en blanchisserie et au garage des urgences de la structure mobile d’urgence et de
+réanimation – SMUR (60 appareils pour 15 219 € TTC).
+
+
+
+
+                                               31
+            CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+Annexe n° 2. Réponse de la directrice générale du CHU de Rennes
+
+
+
+
+                              32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     33
+CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                  34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                     35
+CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+                  36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Réponse aux observations définitives en application de l’article L. 243-5
+                           du code des juridictions financières
+
+      Aucune autre réponse destinée à être jointe au présent rapport n’a été adressée
+                           à la chambre régionale des comptes.
+
+
+
+
+                                            37
+CENTRE HOSPITALIER ET UNIVERSITAIRE DE RENNES (CAHIER N° 1)
+
+
+
+
+  Chambre régionale des comptes Bretagne
+            3, rue d’Arbrissel
+                C.S. 64231
+           35042 Rennes Cedex
+
+
+     www.ccomptes.fr/fr/crc-bretagne
+
+
+
+
+                   38
+

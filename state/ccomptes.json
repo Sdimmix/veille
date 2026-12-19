@@ -665,7 +665,7 @@
   "title": "Commune de Mazères (Ariège)",
   "first_seen": "2026-12-08",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/OCR2026-53.pdf",
-  "file": "2026-12-08_ccomptes_commune-de-mazeres-ariege.txt",
+  "file": null,
   "chars": 124817
  },
  "/fr/publications/commune-de-sisco-haute-corse": {
@@ -677,7 +677,7 @@
   "title": "Les Ateliers des Capucins de Brest-société publique locale (SPL) et association foncière urbaine libre (AFUL) (Finistère)",
   "first_seen": "2026-12-08",
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-29.pdf",
-  "file": "2026-12-08_ccomptes_les-ateliers-des-capucins-de-brest-societe-publique-locale-spl-et-association-fo.txt",
+  "file": null,
   "chars": 346403
  },
  "/fr/publications/commune-de-chateau-gontier-sur-mayenne-mayenne": {
@@ -930,5 +930,50 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/NDR2026-31.pdf",
   "file": "2026-12-18_ccomptes_commune-de-la-selle-la-forge-orne.txt",
   "chars": 110612
+ },
+ "/fr/publications/collectivite-de-corse-cahier-ndeg-2-la-commande-publique-dans-le-domaine-routier": {
+  "title": "Collectivité de Corse - Cahier n° 2 : la commande publique dans le domaine routier",
+  "first_seen": "2026-12-19",
+  "pdf": null
+ },
+ "/fr/publications/centre-hospitalier-et-universitaire-chu-de-rennes-ille-et-vilaine-cahier-ndeg1": {
+  "title": "Centre hospitalier et universitaire (CHU) de Rennes (Ille-et-Vilaine) - cahier n°1 : l'adaptation de l'immobilier hospitalier au changement climatique",
+  "first_seen": "2026-12-19",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-32.pdf",
+  "file": "2026-12-19_ccomptes_centre-hospitalier-et-universitaire-chu-de-rennes-ille-et-vilaine-cahier-n-1-l-a.txt",
+  "chars": 84431
+ },
+ "/fr/publications/commune-de-saint-malo-ille-et-vilaine-9": {
+  "title": "Commune de Saint-Malo (Ille-et-Vilaine)",
+  "first_seen": "2026-12-19",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-28_0.pdf",
+  "file": "2026-12-19_ccomptes_commune-de-saint-malo-ille-et-vilaine.txt",
+  "chars": 195947
+ },
+ "/fr/publications/communaute-dagglomeration-valence-romans-agglo-cavra-drome": {
+  "title": "Communauté d’agglomération Valence Romans Agglo (CAVRA) (Drôme)",
+  "first_seen": "2026-12-19",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/ARA202667%20%282%29.pdf",
+  "file": "2026-12-19_ccomptes_communaute-d-agglomeration-valence-romans-agglo-cavra-drome.txt",
+  "chars": 248062
+ },
+ "/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg": {
+  "title": "Institut hospitalo-universitaire (IHU) de Strasbourg",
+  "first_seen": "2026-12-19",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261217-arret-S2026-Institut-hospitalo-universitaire-de-Strasbourg.pdf",
+  "file": "2026-12-19_ccomptes_institut-hospitalo-universitaire-ihu-de-strasbourg.txt",
+  "chars": 16601
+ },
+ "/fr/publications/le-musee-archeologique-de-mariana-prince-rainier-iii-de-monaco-commune-de-lucciana": {
+  "title": "Le musée archéologique de Mariana \"Prince Rainier III de Monaco\" Commune de Lucciana (Haute-Corse)",
+  "first_seen": "2026-12-19",
+  "pdf": null
+ },
+ "/fr/publications/la-restauration-scolaire-dans-les-lycees-publics-de-la-reunion": {
+  "title": "La restauration scolaire dans les lycées publics de La Réunion",
+  "first_seen": "2026-12-19",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/RTR%20Restauration%20scolaire.pdf",
+  "file": "2026-12-19_ccomptes_la-restauration-scolaire-dans-les-lycees-publics-de-la-reunion.txt",
+  "chars": 166268
  }
 }
