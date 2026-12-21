@@ -1,0 +1,2756 @@
+TITRE: Note thématique - La politique de l’enseignement supérieur
+PAGE: https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/20261221-note-thematique-Enseignement-superieur.pdf
+
+           ENTITÉS ET POLITIQUES PUBLIQUES
+
+
+
+
+               LA POLITIQUE
+         DE L’ENSEIGNEMENT
+                  SUPÉRIEUR
+ACTIVER DE NOUVEAUX LEVIERS POUR FORMER
+                  LES TALENTS DE DEMAIN
+
+
+
+
+               LES ENJEUX STRUCTURELS
+                       POUR LA FRANCE
+                             DÉCEMBRE 2026
+                                                    COUR DES COMPTES 3
+
+
+
+
+                                         SOMMAIRE
+
+7    AVERTISSEMENT
+
+9    SYNTHÈSE
+
+13   INTRODUCTION
+
+15	1 - DÉCRYPTER LES ENJEUX ET LES MUTATIONS
+    RÉCENTES DE L’ENSEIGNEMENT SUPÉRIEUR
+
+15	A - La massification non maîtrisée des étudiants,
+    en particulier dans les filières académiques
+    des universités
+
+16	B - Les conséquences de la massification en termes
+    d’échec, d’emploi des jeunes diplômés
+    et de déclassement dans le monde du travail
+
+18	C - Une dégradation inquiétante de la situation
+    financière des universités
+
+19	D - Un essor de l’apprentissage, dont le coût élevé
+    pour les finances publiques a nécessité
+    des mesures d’ajustement
+
+21	E - Le développement de l’enseignement supérieur
+    privé, qui accueille désormais plus d’un étudiant
+    sur quatre
+
+23         F - Les scénarios pour l’avenir
+
+24	2 - DÉVELOPPER ET AFFERMIR L’EXCELLENCE
+    DES VOIES TECHNIQUES, PROFESSIONNELLES
+    ET D’APPRENTISSAGE
+
+24	A - Conforter l’approche par les compétences
+    en cessant d’orienter de manière massive
+    et inadaptée vers des filières généralistes
+
+26	B - Faire des voies professionnelles et techniques
+    des filières d’excellence et d’orientation privilégiée
+
+28	C - Consolider les formations en apprentissage
+    en renforçant leur qualité et en sécurisant
+    leur financement recentré
+29	D - Dynamiser les parcours, en alliant qualité
+    de l’orientation, passerelles, césures et reprises
+    de formation
+
+31	E - Davantage impliquer les entreprises dans
+    les formations pour mieux répondre aux besoins
+    de l’économie
+
+33	3 - ADAPTER L’ENSEIGNEMENT SUPÉRIEUR
+    À LA RÉVOLUTION DE L’INTELLIGENCE ARTIFICIELLE
+
+34	A - Moderniser la pédagogie à l’heure de l’IA
+    tout en maîtrisant les risques
+
+35	B - Conforter la formation-recherche-innovation
+    en IA
+
+36	C - Anticiper les mutations du marché du travail
+    en termes d’offre et de contenu des formations
+    initiales dans tous les secteurs
+
+38	D - Accroître le volume des filières académiques
+    d’excellence
+
+39	E - Mieux impliquer l’enseignement supérieur dans
+    la formation tout au long de la vie pour adapter
+    les compétences à la révolution de l’IA
+
+41	4 - RENFORCER LA RESPONSABILITÉ DES UNIVERSITÉS
+    ET ORGANISER LEUR DIFFÉRENCIATION
+
+41	A - Franchir une nouvelle étape dans l’autonomie
+    et la responsabilité des établissements
+
+42	B - Organiser la différenciation des universités en
+    fonction de leur vocation en matière de recherche
+
+43         C - Approfondir l’ancrage territorial des universités
+
+45         D - Repenser la gouvernance des universités
+
+47	E - Mieux connaître et maîtriser les coûts
+    et les leviers de ressources afin de sortir
+    les universités de l’impasse financière
+                                                     COUR DES COMPTES 5
+
+
+
+
+49	5 - FIXER LE CAP STRATÉGIQUE DE L’ENSEIGNEMENT
+    SUPÉRIEUR POUR LES CINQ PROCHAINES ANNÉES
+
+49	A - Définir une doctrine sur le rôle du baccalauréat
+    et les conditions d’entrée dans l’enseignement
+    supérieur
+
+50	B - Après un pic dans cinq ans, se préparer à l’enjeu
+    du déclin de la démographie étudiante
+
+51	C - Définir un cap pour l’internationalisation
+    de l’enseignement supérieur
+
+52	D - Doter la France d’une stratégie
+    interministérielle de l’enseignement supérieur
+    en cohérence avec les priorités de recherche
+    et d’innovation
+
+55   CONCLUSION
+
+57   RÉFÉRENCES AUX TRAVAUX DE LA COUR DES COMPTES
+
+61   GLOSSAIRE
+6  la politiquede l’enseignement supérieur
+                                                                      COUR DES COMPTES 7
+
+
+
+
+                                    AVERTISSEMENT
+
+La présente note de synthèse sectorielle fait partie d’une série de
+travaux réalisés par la Cour des comptes conformément à sa mission
+constitutionnelle d’information des citoyens et aux dispositions du 5° de
+l’article R. 143-11 du code des juridictions financières.
+La vocation de ces notes est de présenter de façon concise la synthèse des
+principales observations dressées par la juridiction financière à l’occasion
+de travaux antérieurement publiés, de les actualiser si nécessaire et de les
+mettre en perspective à l’échelle d’un secteur ou d’un domaine de l’action
+publique, dont le poids financier est significatif. Cette contribution à une
+appréciation documentée et précise des enjeux de politique publique ne
+prétend pas à l’exhaustivité mais la Cour a veillé à couvrir des domaines
+variés et structurants en s’appuyant sur des travaux approfondis et récents.
+Comme par le passé, la Cour vise ainsi à nourrir le débat public en ouvrant
+différentes voies de réformes possibles. Ces notes traitent de segments
+de l’action publique essentiels pour rétablir l’équilibre et la soutenabilité
+des finances publiques tout en veillant au respect des grands équilibres
+nationaux et aux politiques qui les soutiennent (compétitivité, équité
+sociale, formation, transition écologique, défense nationale, etc.).
+La présente note a été préparée, puis délibérée le 22 octobre 2026, par
+la troisième chambre, présidée par Mme Casas, présidente de chambre,
+et composée de M. Suard, conseiller maître, président de section,
+Mmes Duclos-Grisier et Fontaine, conseillères maîtres, MM. Malcor et
+Mousson, conseillers maîtres, de M. Kruger, conseiller maître et M. Rousselot,
+conseiller maître honoraire, rapporteur à temps partiel, en tant que
+rapporteurs et, en tant que contre-rapporteur, M. Vallernaud, conseiller
+maître, président de section. Elle a ensuite été examinée et approuvée, le 10
+novembre 2026, par le comité du rapport public et des programmes de la
+Cour des comptes, composé de Mme de Montchalin, Première présidente,
+M. Serre, rapporteur général, Mme Camby, M. Lejeune, Mme Thibault,
+MM. Hayez, Cazé, Glimet et Mme Casas, présidentes et présidents de
+chambre de la Cour, MM. Albertini, Vught, Roux, Mmes Daussin-Charpantier
+et Daam, présidentes et présidents de chambre régionale des comptes, et
+M. Nicolas Groper, premier avocat général, entendu en ses avis.
+Les publications de la Cour des comptes sont accessibles en ligne sur le
+site internet de la Cour et des chambres régionales et territoriales des
+comptes. : www.ccomptes.fr.
+                                                                        COUR DES COMPTES 9
+
+
+
+
+                                                      SYNTHÈSE
+
+Chiffres clés :
+
+
+    y La France compte 3 millions d’étudiants à la rentrée 2025, dont 54 % sont
+      à l’université et 26 % sont dans un établissement privé.
+    y 21 % des étudiants sont en apprentissage, proportion qui a triplé entre
+      2019 et 2024 et amorcé un déclin depuis.
+    y Les femmes constituent 56 % des étudiants en 2025, mais leur présence
+      varie selon les filières : majoritaires dans les formations paramédicales
+      ou sociales (83 %) , elles sont minoritaires en instituts universitaires
+      de technologie (41 %) ou dans les formations d’ingénieurs (30 %).
+    y 15 % des étudiants sont étrangers (41 % pour les doctorants).
+    y Durant l’année 2024-25, 37 % des étudiants ont perçu une aide financière
+      directe de l’État (bourses sur critères sociaux pour l’essentiel), pour un coût
+      total de 6,8 Md€ hors financement de la sécurité sociale étudiante.
+    y Le secteur public compte 94 000 enseignants, dont 59 % sont enseignants-
+      chercheurs.
+    y La part de la dépense intérieure d’éducation consacrée à l’enseignement
+      supérieur s’élève à 45 Md€ en 2024 (dernière année disponible), soit
+      1,5 % du PIB. Elle est financée à hauteur des deux-tiers par les
+      administrations publiques (30 Md€, dont 25 Md€ par l’État), 22 %
+      par les entreprises (10 Md€) et 11 % par les ménages (5 Md€).
+10  la politiquede l’enseignement supérieur
+
+
+
+
+        LA POLITIQUE DE
+        L’ENSEIGNEMENT SUPÉRIEUR
+                                                                     Adapter l’enseignement
+                                                                     supérieur à la révolution
+                                                                     de l’intelligence artificielle
+
+            Développer et affermir l’excellence
+            des voies techniques, professionnelles
+            et d’apprentissage
+                                                     Renforcer
+                                                     la responsabilité
+                                                     des universités
+                                                     et organiser
+                                                     leur différenciation
+
+
+
+
+        Source : Cour des comptes
+
+
+        Depuis plusieurs décennies, les acteurs de l’enseignement supérieur ont consenti
+        des efforts continus pour accueillir des générations toujours plus nombreuses
+        d’étudiants, améliorer leur réussite, professionnaliser les formations, renforcer
+        les liens avec les entreprises, transformer les établissements et répondre aux
+        évolutions de la recherche. L’engagement des enseignants, des chercheurs, des
+        personnels, des dirigeants d’établissement et des administrations ne saurait être
+        mis en doute. Les fruits de ces efforts sont également patents. Le paysage de
+        l’enseignement supérieur s’est profondément transformé. Pourtant, en dépit de ces
+        progrès, l’enseignement supérieur est aujourd’hui confronté à une crise profonde.
+
+        Décrypter les enjeux et les mutations récentes de l’enseignement supérieur
+
+        L’enseignement supérieur français a profondément changé sous l’effet de sa
+        massification. L’université en a supporté l’essentiel, dans un système marqué
+        par la quasi-gratuité et le principe de non-sélection à l’entrée. Il en résulte un
+        taux d’échec en premier cycle de 54 à 60 % selon les années et, pour certaines
+        formations, des difficultés d’insertion et d’emploi des jeunes diplômés, ainsi
+        que des phénomènes de déclassement dans le monde du travail. Il en découle
+        également une dégradation inquiétante de la situation financière des universités :
+        en 2026, quatorze d’entre elles relèvent d’une procédure de conditions de retour à
+        l’équilibre financier et vingt-deux autres sont considérées comme financièrement
+        fragiles. Parallèlement, deux transformations majeures ont recomposé le
+                                                                        COUR DES COMPTES 11
+
+
+
+
+paysage : le développement spectaculaire de l’apprentissage, dont le coût pour
+les finances publiques n’a pas été maîtrisé et qui délivre parfois des formations
+dont la qualité n’est pas assurée, et l’essor de l’enseignement supérieur privé, qui
+accueille désormais plus d’un étudiant sur quatre et répond à une demande de
+professionnalisation, de sélectivité et de parcours différenciés.
+
+Après avoir consacré une note structurelle à la politique publique en faveur de
+la recherche et de l’innovation, la Cour identifie ici plusieurs leviers d’action pour
+l’enseignement supérieur, à partir notamment des enquêtes qu’elle a conduites en
+la matière.
+
+Développer et affermir l’excellence des voies techniques, professionnelles
+et d’apprentissage
+
+Une part importante des étudiants est orientée vers les formations académiques
+généralistes sans que ces parcours correspondent toujours à leurs aspirations
+ou aux besoins de l’économie. Les formations professionnelles et techniques, qui
+entretiennent des liens plus étroits avec les entreprises et offrent souvent une
+meilleure insertion, devraient être considérées comme des filières d’excellence à
+privilégier. Cela suppose de raisonner davantage en compétences qu’en niveau de
+diplôme, de consolider l’apprentissage en améliorant sa qualité et son efficience, de
+multiplier les passerelles, césures et possibilités de reprise d’études, et d’associer
+plus étroitement les entreprises à la conception, à la mise en œuvre et au
+financement des formations.
+
+Adapter l’enseignement supérieur à la révolution de l’intelligence artificielle
+
+L’intelligence artificielle (IA) constitue un défi structurant pour l’enseignement
+supérieur. Elle transforme à la fois les pratiques pédagogiques, les modalités
+d’évaluation, les compétences attendues et le contenu de nombreux métiers.
+L’enseignement supérieur doit donc simultanément adapter ses méthodes
+d’enseignement, renforcer ses pôles d’excellence en IA, former davantage de
+spécialistes, diffuser les compétences liées à l’IA dans toutes les disciplines et
+développer massivement la formation continue. Le « mur de formation » qui
+se profile concerne les étudiants autant que les actifs et appelle une réponse
+urgente et beaucoup plus ambitieuse et structurée qu’aujourd’hui. Il est également
+nécessaire d’accroître le volume des filières académiques d’excellence, notamment
+dans le domaine scientifique, sans compromettre le niveau d’exigence et en veillant
+à ce que leurs enseignements intègrent pleinement les enjeux de maîtrise de la
+donnée et d’IA.
+12  la politiquede l’enseignement supérieur
+
+
+
+
+        Renforcer la responsabilité des universités et organiser leur différenciation
+        Les universités doivent franchir une nouvelle étape. Leur autonomie – donc leur
+        responsabilité – reste incomplète, notamment en matière d’accueil des étudiants,
+        de ressources humaines, de patrimoine et de financement. Leur différenciation
+        est désormais une réalité qu’il convient d’organiser, en fonction de leur vocation
+        en matière de recherche. Leur vocation territoriale doit être renforcée, leur
+        gouvernance clarifiée et leur financement mieux adapté à leurs missions et à leur
+        environnement, ce qui suppose la mise en place d’une comptabilité analytique.
+        L’enjeu est moins de concentrer les pouvoirs au sein des établissements que de
+        mieux identifier les responsabilités et de permettre à chaque établissement de
+        définir en propre une stratégie cohérente.
+
+        Fixer le cap stratégique de l’enseignement supérieur pour les cinq prochaines
+        années
+        Dans un contexte des finances publiques difficile, ces trois grandes transformations
+        ne peuvent procéder d’une succession de mesures ponctuelles. La France ne
+        dispose plus, depuis la stratégie de 2015, d’un cadre national actualisé permettant
+        d’ordonner ses choix. Une stratégie interministérielle pour les cinq prochaines
+        années devrait fixer un nombre réduit de priorités, traiter explicitement le rôle du
+        baccalauréat et les conditions d’entrée dans l’enseignement supérieur, anticiper
+        la décrue démographique après un pic dans cinq ans et définir les finalités de
+        l’accueil des étudiants européens et internationaux. L’objectif n’est plus seulement
+        d’adapter le système à ses contraintes, mais de définir collectivement ce que la
+        France propose pour redonner confiance à sa jeunesse et ce qu’elle attend de
+        son enseignement supérieur, afin de prendre les moyens de former les talents de
+        demain.
+                                                                                        COUR DES COMPTES 13
+
+
+
+
+                                                   INTRODUCTION
+L’enseignement supérieur a considérablement évolué dans les dernières décennies.
+La massification continue, en particulier vers les licences universitaires généralistes,
+le développement spectaculaire de l’apprentissage depuis le début des années
+2020 et l’essor du secteur privé depuis une dizaine d’années ont recomposé son
+paysage en profondeur.
+La France compte trois millions d’étudiants à la rentrée 2025, dont 54 % sont à
+l’université et 26 % sont dans un établissement privé. 21 % des étudiants sont
+en apprentissage, proportion qui a triplé entre 2019 et 2024 et amorcé un déclin
+depuis. Les femmes constituent 56 % des étudiants en 2025, mais leur présence
+varie selon les filières : majoritaires dans les formations paramédicales ou sociales
+(83 %), elles sont minoritaires au sein des instituts universitaires de technologie
+(41 %) ou dans les formations d’ingénieurs (30 %). 15 % des étudiants sont
+étrangers (41 % pour les doctorants). Durant l’année 2024-25, 37 % des étudiants
+ont perçu une aide financière directe de l’État (bourses sur critères sociaux
+pour l’essentiel), pour un coût total de 6,8 Md€ hors financement de la sécurité
+sociale étudiante. Le secteur public compte 94 000 enseignants, dont 59 % sont
+enseignants-chercheurs. La part de la dépense intérieure d’éducation consacrée
+à l’enseignement supérieur s’élève à 45 Md€ en 2024 (dernière année disponible),
+soit 1,5 % du produit intérieur brut (PIB). Elle est financée à hauteur des deux-tiers
+par les administrations publiques (30 Md€, dont 25 Md€ par l’État), 22 % par les
+entreprises (10 Md€) et 11 % par les ménages (5 Md€).
+Ces transformations interviennent alors que de nouveaux défis se précisent.
+L’évolution des métiers et la révolution de l’intelligence artificielle modifient
+considérablement les besoins de la société et de l’économie, auxquels il faut
+s’adapter impérativement. Les contraintes financières, l’évolution des territoires,
+la compétition internationale ainsi que le retournement démographique à terme,
+pèsent également sur l’avenir de l’enseignement supérieur.
+L’ensemble de ces conditions implique des adaptations d’ampleur sans lesquelles
+le succès des étudiants – dans l’obtention de leurs diplômes comme dans leur
+insertion professionnelle – serait compromis. La plupart des acteurs ont déjà
+beaucoup évolué pour tenter de répondre à tout ou partie de ces défis, mais sans
+stratégie d’ensemble ni vision partagée. Il est aujourd’hui nécessaire de traiter de
+façon plus systémique les défis auxquels l’enseignement supérieur est confronté.
+Après avoir analysé en 2021 les difficultés rencontrées par les universités et proposé
+d’approfondir résolument les conditions d’une autonomie restée jusqu’alors
+au milieu du gué1, la Cour a choisi d’élargir la réflexion à la politique publique
+
+
+
+1. Cour des comptes, Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note
+sur les enjeux structurels pour la France, octobre 2021.
+14  la politiquede l’enseignement supérieur
+
+
+
+
+        de l’enseignement supérieur dans son ensemble. En s’appuyant sur ses travaux
+        récents et en cohérence avec la note structurelle sur la recherche et l’innovation
+        qu’elle vient de publier2, elle a souhaité se saisir du problème posé et ouvrir des
+        perspectives d’avenir qui pourraient nourrir un débat désormais nécessaire.
+
+           La Cour appelle ainsi à :
+            – décrypter les enjeux et les mutations récentes de l’enseignement supérieur
+              (partie 1) ;
+            – développer et affermir l’excellence des voies techniques, professionnelles et
+              d’apprentissage (partie 2) ;
+            – adapter l’enseignement supérieur à la révolution de l’intelligence artificielle
+              (partie 3) ;
+            – renforcer la responsabilité des universités et organiser leur différenciation
+              (partie 4) ;
+            – et fixer le cap stratégique de l’enseignement supérieur pour les cinq
+              prochaines années (partie 5).
+
+
+
+
+        2. Cour des comptes, La politique en faveur de la recherche et de l’innovation : simplifier
+        l’organisation, mobiliser tous les leviers d’efficacité, note sur les enjeux structurels pour la France,
+        décembre 2026.
+                                                                                                  COUR DES COMPTES 15
+
+
+
+
+1 - DÉCRYPTER LES ENJEUX ET LES MUTATIONS RÉCENTES
+DE L’ENSEIGNEMENT SUPÉRIEUR
+L’accès aux études supérieures, autrefois réservé              effets de volume lourds de conséquences. Ce
+à une élite sociale et culturelle, est devenu la               constat est connu, mais cinq points paraissent
+norme pour des générations entières, avec des                  mériter plus particulièrement attention.
+
+            Schéma n° 1 : enjeux et mutations récentes de l’enseignement supérieur
+
+
+                                 Cinq points d’attention pour décrypter
+                   les enjeux et les mutations récentes de l’enseignement supérieur
+
+
+                                        A. La massification non maîtrisée des étudiants,
+                                   en particulier dans les filières académiques des universités
+
+
+                                  B. Les conséquences de la massification en termes d’échec,
+                           d’emploi des jeunes diplômés et de déclassement dans le monde du travail
+
+
+
+                            C. Une dégradation inquiétante de la situation financière des universités
+
+
+
+                          D. Un essor de l’apprentissage, dont le coût élevé pour les finances publiques
+                                              a nécessité des mesures d’ajustement
+
+
+
+                                       E. Le développement de enseignement supérieur privé,
+                                        qui accueille désormais plus d’un étudiant sur quatre
+
+
+
+           Source : Cour des comptes
+
+
+
+A - La massification non maîtrisée                             jusqu’aux années 2000. Au cours des dix
+des étudiants, en particulier dans les                         dernières années, l’augmentation de plus de
+filières académiques des universités                           500 000 étudiants s’est répartie principalement
+                                                               sur les écoles de commerce (+ 131 000), les
+Fixé en 1985, l’objectif de mener 80 % d’une
+                                                               sections de techniciens supérieurs (STS)
+classe d’âge au niveau du baccalauréat a été                   en apprentissage (+ 129 000) et seulement
+atteint en 2012 et désormais près de 80 %                      ensuite les universités (+ 121 000). En volume,
+des néo-bacheliers poursuivent leurs études                    l’université demeure néanmoins le principal
+dans l’enseignement supérieur. Les universités                 établissement d’accueil, avec 54 % des inscrits
+ont porté l’essentiel de cette augmentation                    contre 60 % en 2014.
+16  la politiquede l’enseignement supérieur
+
+
+
+
+                     Graphique n° 1 : croissance des effectifs étudiants, 1960-2024
+
+          Millions
+          3,5
+
+           3
+
+          2,5
+
+           2
+
+          1,5
+
+           1
+
+          0,5
+
+           0
+            1960     1970   1980    1990    2000     2010   2018     2019      2020     2021     2022      2023    2024
+                                                                                                                    [p]
+            Autres établissements   Classes préparatoires   Section de technicien     Institut universitaire   Université
+            et formations           aux grandes écoles      supérieur et assimilés    de technologie (IUT)     (hors IUT)
+            (dont secteur privé)
+
+       Source : MESRE – SIES
+
+
+La massification des effectifs, qui correspond                   taux d’échec élevé à l’université. Les universités
+à une décision politique autant qu’à une                         n’ont pas vu leurs moyens évoluer au rythme
+aspiration sociale, s’est faite sans stratégie                   de la hausse des effectifs étudiants. Entre 2010
+propre à adapter l’enseignement supérieur à                      et 2024, ces derniers ont augmenté de 13 %,
+ce changement radical et avec le maintien des                    alors que le nombre d’enseignants-chercheurs
+deux principes que sont la quasi-gratuité des                    a baissé de 7 % (- 11 % pour les maîtres de
+frais d’inscription et l’absence de sélectivité. À               conférences).
+l’université, en dehors de quelques disciplines,
+comme la médecine ou le droit, l’absence de                      B - Les conséquences de la massification
+sélectivité contraste avec celle qui conditionne                 en termes d’échec, d’emploi des jeunes
+l’accès aux grandes écoles et leurs classes                      diplômés et de déclassement dans le
+préparatoires 3. Le coût moyen par étudiant
+                                                                 monde du travail
+illustre cette partition : en 2024, il atteignait
+environ 19 000 € pour un étudiant en classe                      La France affiche en 2024 le taux d’acceptation
+préparatoire, 17 200 € en STS et 12 500 €                        dans les universités le plus élevé parmi 20
+en université, montant qui serait encore                         pays de l’Organisation de coopération et de
+inférieur si l’on retirait la part de la recherche.              développement économiques (OCDE), 95 %
+Ces écarts s’expliquent pour l’essentiel par                     des candidats se voyant proposer une place
+la différence des taux d’encadrement. Ils se                     dans un programme du supérieur (69 % au
+réduiraient toutefois fortement si on conduisait                 Royaume- Uni, 40 % en Suède). Comme la Cour
+la comparaison du coût par étudiant diplômé,                     le relevait déjà en 2021, la réussite à l’université
+en tenant compte du profil des étudiants et du                   des étudiants issus de la voie générale est
+
+
+3. La Cour reviendra dans un prochain rapport sur ce sujet.
+                                                                                                   COUR DES COMPTES 17
+
+
+
+
+médiocre et celle des voies technologique et                     Particulièrement préoccupantes, les données
+professionnelle très faible 4. Cette situation                   disponibles sur la poursuite, la réorientation
+ne s’est pas améliorée : le taux de réussite en                  ou l’interruption des études montrent que plus
+licence en trois ou quatre ans s’élève à moins                   d’un étudiant sur trois ne poursuit pas dans la
+de 40 % pour la cohorte 2020 (chute de cinq                      voie qu’il avait empruntée en première année
+points par rapport aux bacheliers de 2019).                      d’université. La sortie sans validation dès la
+Les dispositifs et mesures de remédiation                        première année concerne 17 % des inscrits.
+mis en œuvre (« cordées de la réussite »,                        Cette proportion est encore plus élevée pour
+augmentation des bourses et des aides sociales                   les filières de lettres, sciences du langage, arts
+de l’État, qui concernent aujourd’hui plus d’un                  (environ 50 % des étudiants), ou de langues
+étudiant sur trois, dispositif « oui si », etc.) n’ont           et de sciences humaines et sociales (environ
+pas inversé la tendance.                                         40 %). Le coût annuel des redoublements et
+La plateforme Parcoursup affecte les étudiants                   des sorties sans diplôme sur le premier cycle
+en fonction des choix qu’ils expriment et des                    est supérieur à 500 M€6.
+places disponibles5. Cela laisse aux universités                 L’absence de sélection en premier cycle
+la possibilité de classer les candidatures en                    contraste avec celle mise en place à l’entrée
+fonction de critères voulus comme objectifs                      du master dont les conditions d’accueil sont
+et transparents. Il s’agit pour certaines d’une                  fixées par les établissements. La fin du premier
+forme de sélection, à leur échelle, en fonction                  cycle peut donc conduire à des goulots
+de la demande. Mais cette sélection de fait                      d’étranglement, à une réorientation ou à une
+résulte des capacités d’accueil des universités,                 fin d’études non souhaitées par les étudiants.
+définies par les rectorats principalement au                     Ainsi, 32 % des candidats ne reçoivent aucune
+regard du volume de vœux attendus, sans                          proposition sur la plateforme Mon Master.
+tenir suffisamment compte des débouchés
+                                                                 Cette situation conduit de fait à une gestion
+professionnels des cursus proposés ni des
+                                                                 des flux d’étudiants par l’échec au sein des
+spécificités des établissements concernés. Les
+                                                                 universités. Elle a un coût social et économique
+filières peu demandées recueillent ainsi des
+                                                                 élevé mais aussi humain pour des étudiants
+étudiants moins bien « classés » ou issus des
+                                                                 qui sortent du système de formation après
+listes complémentaires. Le processus prend par
+                                                                 plusieurs années d’échec.
+ailleurs mal en compte les profils des candidats
+et leur maîtrise des attendus pédagogiques                       Les difficultés d’emploi des jeunes diplômés
+que requièrent leur filière d’affectation.                       constituent un autre point d’attention. En
+Des étudiants titulaires d’un baccalauréat                       moyenne, 6,3 % des diplômés du supérieur sont
+professionnel peuvent ainsi être inscrits dans                   au chômage en France en 2024, niveau qui se
+des licences, de langue par exemple, auxquelles                  situe sensiblement au-dessus de la moyenne
+ils ne sont pas préparés et où leurs chances de                  des pays de l’OCDE (4,9 %). La situation est
+succès sont quasi inexistantes.                                  contrastée selon les filières : le taux d’emploi
+
+
+4. Cour des comptes, Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note sur les enjeux
+structurels pour la France, octobre 2021.
+5. La Cour reviendra dans un prochain rapport sur ce sujet.
+6. Cour des comptes, « La prévention de l’échec en premier cycle universitaire », in Rapport public annuel, mars 2025.
+18  la politiquede l’enseignement supérieur
+
+
+
+
+salarié en France des diplômés en 2024                         dans une situation préoccupante. Ainsi par
+de licence professionnelle ne poursuivant                      exemple, les écoles supérieures d’art et design
+pas leurs études s’établit à 80 % à 12 mois,                   territoriales, les écoles nationales supérieures
+loin devant ceux de licence générale (62 %,                    d’architecture et de paysage et plusieurs
+et même 52 % pour les diplômés en lettres,                     grandes écoles prestigieuses présentent des
+langues et arts) et même de master (70 %).                     signes de difficulté.
+Les difficultés d’emploi des jeunes diplômés
+                                                               D a n s le s e c te u r p u b l i c , c ’e st le m o n d e
+tendent à s’accentuer du fait du remplacement
+                                                               universitaire qui pâtit le plus d’un effet ciseau
+de certaines tâches par l’intelligence artificielle.
+                                                               entre une massification toujours à l’œuvre en
+En outre, un jeune sur cinq cesse ses études en
+                                                               2026 et des financements qui, en dépit d’une
+cours de formation et voit ensuite son insertion
+                                                               augmentation avérée sur la durée, marquent
+sur le marché du travail plus difficile.
+                                                               le pas. La subvention pour charges de service
+S’ajoute un phénomène de déclassement                          public (SCSP) versée aux universités par l’État a
+des jeunes diplômés dans l’emploi. En 2020,                    continûment augmenté (+ 26 % entre 2018 et
+trois ans après sa sortie du système éducatif,                 2025), mais sa croissance est restée inférieure
+près d’un diplômé sur trois occupe un emploi                   à celle des charges des universités (+ 30 %
+moins qualifié que celui auquel l’ont préparé                  en euros courants sur la même période). En
+ses études. Cette situation est durable pour                   outre, la rigidité du budget des universités
+les deux-tiers d’entre eux, six ans après leur                 est élevée, l’essentiel de leurs dépenses étant
+sortie du système éducatif. Le déclassement                    constitué de charges de personnels. La loi de
+touche principalement les jeunes diplômés de                   programmation pour la recherche de 20207
+formations tertiaires et en langues, littérature               n’est plus respectée, ce qui génère aussi un
+et sciences humaines et sociales. Parmi les                    important défaut de financement. Quant à
+diplômés de niveau bac + 5 en lettres, langues                 la part de la trésorerie potentiellement libre
+ou sciences humaines et sociales, 35 % sont                    d’emploi, elle a diminué, passant de 47 % en
+en emploi déclassé six ans après leur sortie du                2019 à 27 % en 20248.
+système éducatif.
+                                                               Pour faire face à cette dégradation, les universités
+                                                               ont tenté d’augmenter leurs ressources
+C - Une dégradation inquiétante                                propres. Ainsi, le développement des contrats
+de la situation financière                                     d’apprentissage a généré des recettes de l’ordre
+des universités                                                de 800 M€ en 2025, contre 230 M€ cinq ans
+Les établissements publics d’enseignement                      plus tôt. La formation continue a également
+supérieur hors universités ne présentent pas,                  permis d’augmenter les ressources d’environ
+en moyenne en 2026, de signes alarmants                        280 M€. Cependant, les recettes dégagées
+de crise de solvabilité. Certains sont toutefois               par ces nouvelles ressources restent faibles
+
+
+
+7. Loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses
+dispositions relatives à la recherche et à l'enseignement supérieur.
+8. Cour des comptes, Analyse de l’exécution budgétaire 2025 – Mission Recherche et enseignement supérieur, avril 2026
+et Cour des comptes, La trésorerie des universités et des établissements publics de recherche, observations définitives,
+avril 2026.
+                                                                                                  COUR DES COMPTES 19
+
+
+
+
+au regard des enjeux 9 et, en dépit d’efforts                  situation financière est jugée insoutenable à
+notables et récents, les universités n’ont pas                 prendre des mesures correctrices ; elles sont
+su, globalement, tirer un profit significatif                  quatorze en 2026. La santé financière de vingt-
+de l’abondement massif de l’État pour le                       deux autres universités est considérée comme
+financement de l’apprentissage. A contrario, de                fragile. L’État a financé la massification jusqu’au
+grandes universités de recherche, riches d’une                 point où il n’en a plus été capable. Cette
+dotation propre issue des initiatives d’excellence,            situation inquiétante a conduit à l’organisation
+disposent de moyens suffisants pour éviter les                 d’assises sur le financement des universités au
+déficits globaux ; c’est aussi le cas de certaines             premier semestre 2026. Une conclusion de ces
+universités de proximité, qui ont su s’adapter de              travaux est que le mur de financement pour
+longue date à leur situation territoriale.                     les universités devrait être infranchissable dès
+                                                               2030. Il y a donc urgence d’autant plus grande
+Les ressources issues des appels à projets
+                                                               que le contexte global des finances publiques
+des programmes d’investissements d’avenir
+                                                               est défavorable.
+ou de France 2030 ont apporté une bouffée
+d’oxygène à de nombreuses universités. Mais
+                                                               D - Un essor de l’apprentissage,
+ces marges de manœuvre sont temporaires
+                                                               dont le coût élevé pour les finances
+et n’infléchissent pas le déséquilibre financier
+                                                               publiques a nécessité des mesures
+global. En outre, comme la Cour a déjà eu                      d’ajustement
+l’occasion de le souligner, la volonté d’afficher
+                                                               Rendu possible en 1987 dans l’enseignement
+des enveloppes budgétaires importantes et
+                                                               s u p é r i e u r, l’a p p r e n t i s s a g e a c o n n u u n
+d’engager rapidement les crédits du plan
+                                                               développement spectaculaire avec la loi du
+France 2030 a abouti à faire financer des
+                                                               5 septembre 2018 pour la liberté de choisir
+actions qui ne correspondaient pas à des
+                                                               son avenir professionnel et le plan Un jeune,
+investissements d’avenir mais auraient dû
+                                                               une solution de 2020, dans le contexte de
+relever de crédits ministériels de droit commun,
+                                                               sortie de la crise sanitaire. Cette dynamique
+en particulier s’agissant de politiques pérennes
+                                                               est très nette dans l’enseignement supérieur :
+concernant, par exemple, l’accompagnement
+                                                               62 % des contrats d’apprentissage signés
+des étudiants en licence10.
+                                                               en 2023 relèvent de formations post-bac,
+Dans cet équilibre de financement mal établi,                  contre 25 % en 2010. Les 657 900 apprentis
+les signaux inquiétants ne manquent pas.                       de l’enseignement supérieur de l’année
+En 2025, neuf universités relevaient d’une                     2024‑25 correspondent à 9,2 % des jeunes
+procédure de conditions de retour à l’équilibre                âgés de 18 à 25 ans et à 21,8 % des étudiants.
+financier, dispositif de contrôle budgétaire                   L’apprentissage est devenu une composante
+destiné à obliger un établissement dont la                     massive de l’enseignement supérieur.
+
+
+
+
+9. Cour des comptes, La formation en alternance : une voie en plein essor, un financement à définir, rapport public
+thématique, juin 2022.
+10. Cour des comptes, « La prévention de l’échec en premier cycle universitaire », in Rapport public annuel, mars 2025
+et Cour des comptes, Le plan d’investissement France 2030 : bilan à mi-parcours et enseignements pour l’avenir, rapport
+public thématique, octobre 2026.
+20  la politiquede l’enseignement supérieur
+
+
+
+
+          Graphique n° 2 : évolution des effectifs des apprentis du supérieur (2012-2025)
+
+             700 000
+
+             600 000
+
+             500 000
+
+             400 000
+
+             300 000
+
+             200 000
+
+             100 000
+
+                    0
+                        2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+
+         Source : MESRE – SIES
+
+
+L’apprentissage rencontre un grand succès                      d’évaluation des formations. Les ministères
+dans les études à vocation professionnelle.                    chargés du travail et de l’enseignement
+Les étudiants trouvent dans cette mixité                       supérieur n’ont pas conduit d’étude récente
+entre enseignement pratique et académique                      sur l’impact économique de l’apprentissage.
+une valeur ajoutée manifeste, avec un accès                    Selon une note publiée en 2021 par un cabinet
+facilité à l’emploi, des études plus courtes et                d’études, l’alternance aurait généré 425 000
+une autonomie financière (salaire minimum                      emplois, 41 Md€ de valeur ajoutée et rapporté
+mensuel de 53 % du salaire minimum de                          11 Md€ aux finances publiques en quatre ans11.
+croissance (SMIC) entre 21 et 25 ans pour la                   Dans une note de conjoncture publiée en juin
+première année d’apprentissage). La réputation                 2025, l’INSEE a établi que l’alternance avait
+péjorative des débuts a disparu. Grandes                       compté pour plus d’un tiers dans la baisse du
+écoles et universités en font désormais un                     chômage des dernières années.
+facteur d’attractivité et d’insertion dans                     Toutefois la forte expansion de l’apprentissage
+l’emploi. Le lien entre le monde académique                    a entraîné un quasi-triplement de son coût
+et le monde professionnel s’est resserré : les                 pour les finances publiques et des excès ont
+branches ont contribué à la rédaction des                      été constatés dans des filières ne débouchant
+fiches du répertoire national des certifications               pas sur des formations de qualité. Dans une
+professionnelles (RNCP) en blocs de                            note de juillet 202312, la Cour a estimé le coût
+compétences et participent aux conseils de                     annuel moyen par contrat d’apprentissage à
+perfectionnement, instances universitaires                     19 200 €, ce qui en faisait le dispositif le plus
+
+
+11. Cabinet ASTERES, L’apprentissage dans l’enseignement supérieur : un investissement créateur de valeur, étude
+économique, septembre 2021.
+12. Cour des comptes, Recentrer le soutien public à la formation professionnelle et à l’apprentissage, note thématique -
+contribution à la revue des dépenses publiques, juillet 2023.
+                                                                                               COUR DES COMPTES 21
+
+
+
+
+coûteux de la politique de l’emploi, pour un                   On recense en 2023 plus de 1 500 établissements
+montant total d’environ 15 Md€. Ce soutien                     d’enseignement supérieur privés. Ce secteur
+public est nettement supérieur à celui d’autres                est très divers, par la taille, la réputation ou le
+pays européens : ainsi, en Allemagne, il s’élève               statut des établissements. Ils peuvent être à
+à 4 700 € par apprenti, du fait d’un meilleur                  but lucratif ou non, cette dernière condition
+partage des responsabilités et des coûts avec                  étant requise pour le label d’établissement
+les entreprises, entraînant aussi une plus                     d’enseignement supérieur privé d’intérêt
+forte adéquation des formations aux besoins                    général (EESPIG). Ils se distinguent également
+économiques.                                                   par leur filière de formation, courte ou longue,
+                                                               et leur capacité à préparer à des diplômes
+Face à cette situation, et conformément aux
+                                                               nationaux ou à des titres qui leur sont
+recommandations réitérées de la Cour13, des
+                                                               propres. Nombreux sont les établissements
+baisses de 5 % en moyenne des niveaux de
+                                                               spécialisés dans le post-bac ou l’enseignement
+prise en charge publique du coût du contrat
+                                                               professionnel. Les élèves préparant un brevet
+sont inter venues en septembre 2022 et
+                                                               de technicien supérieur (BTS) en apprentissage
+2023, les primes incitatives accordées aux
+                                                               sont trois fois plus nombreux dans le privé que
+employeurs ont été diminuées en juillet 2025
+                                                               dans le public.
+et un reste à charge pour l’employeur de 750 €
+a été instauré pour les étudiants qui préparent
+un diplôme au-dessus de bac + 3. Par l’effet de
+ces mesures, on observe en 2025 une baisse de
+8 % des effectifs en apprentissage en section
+de technicien supérieur et de 15 % des offres
+d’alternance proposées en ligne, tandis que
+le nombre de demandeurs a continué de
+progresser de 13 %.
+
+E - Le développement
+de l’enseignement supérieur privé,
+qui accueille désormais plus
+d’un étudiant sur quatre
+L’enseignement supérieur privé accueille
+près de 800 000 étudiants en 2025, soit 26 %
+des effectifs étudiants, contre 19 % en 2015.
+Depuis 2014, les inscriptions y ont augmenté
+de 67 %, contre 9 % pour le public, absorbant
+ainsi presque la moitié de l’augmentation des
+effectifs post-bac.
+
+
+
+13. Cour des comptes, Les mesures d’aide exceptionnelles : une sortie de crise à achever pour le budget de l’État,
+contribution à la revue des finances publiques en vue des projets de loi de finances 2025 et 2026, janvier 2025 et Cour
+des comptes, « L’emploi des jeunes », in Rapport public annuel, mars 2025.
+22  la politiquede l’enseignement supérieur
+
+
+
+
+           Graphique n° 3 : évolution des inscriptions dans l’enseignement supérieur,
+                                       base 100 en 2010
+
+           180
+
+           170
+
+           160
+
+           150
+
+           140
+
+           130
+
+           120
+
+           110
+
+           100
+             2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
+                                                                                    [p]
+                                             Privé        Public         Ensemble
+
+        Source : MESRE – SIES, État de l’enseignement supérieur, de la recherche et de l’innovation en France, 2026.
+
+
+Cette croissance est en partie la conséquence                      un tel mouvement. De fait, le secteur est entré
+de la loi du 5 septembre 2018 pour la liberté                      dans une phase de consolidation, marquée par
+de choisir son avenir professionnel, beaucoup                      des redressements ou liquidations judiciaires,
+d’établissements privés ayant su jouer des                         surtout pour les établissements dont le modèle
+avantages du contrat d’apprentissage et                            reposait fortement sur l’apprentissage et, dans
+de prise en charge des frais de scolarité par                      certains cas, sur une croissance financée par
+France compétences. Une mission conjointe                          l’endettement.
+de l’Inspection générale des affaires sociales                     Néanmoins, le succès plus général rencontré
+et de l’Inspection générale de l’éducation, du                     par l’enseignement supérieur privé s’explique
+sport et de la recherche de juin 2026 a dressé                     aussi par des avantages que le secteur public
+un constat sévère sur l’enseignement supérieur                     n’est pas en mesure d’offrir, en termes de
+privé lucratif. Elle a estimé que ce secteur,                      parcours, d’accompagnement individuel, de
+largement soutenu par les financements publics                     professionnalisation et de sélectivité. Les
+liés à l’apprentissage, souffrait d’une qualité                    établissements privés investissent notamment
+pédagogique inégale, de pratiques commerciales                     dans des secteurs de niche peu représentés
+parfois abusives voire frauduleuses et d’un                        dans le public (métiers d’arts et de création,
+manque de transparence sur les diplômes, avec                      design, architecture intérieure, numérisation de
+un risque de défaillance de certains acteurs et                    secteurs d’activité, etc.) quand ils ne bénéficient
+une réglementation très limitée. La refonte du                     pas d’un quasi-monopole (comme pour les
+dispositif de certification Qualiopi et le projet                  préparations au diplôme d’État de kinésithérapie
+de loi relatif à la régulation de l’enseignement                   ou des formations d’ostéopathes). Les meilleurs
+supérieur privé de juillet 2025 visent à remédier à                d’entre eux peuvent aussi jouer un rôle d’aiguillon
+ces critiques. Les associations représentatives de                 sur des défis comme la pédagogie centrée sur
+ces établissements sont également favorables à                     l’étudiant, le développement de compétences
+                                                                                                   COUR DES COMPTES 23
+
+
+
+
+orientées vers le monde professionnel, ou                        – Un deuxième scénario consisterait à plaider
+encore les enseignements par unités courtes et                     en faveur d’un réinvestissement public massif.
+en petits effectifs.                                               Dans la situation actuelle des finances
+                                                                   publiques, il est d’autant moins crédible qu’il
+F - Les scénarios pour l’avenir                                    ne permettrait pas, en soi, de répondre aux
+                                                                   enjeux critiques d’orientation des jeunes et
+Face aux enjeux et mutations récentes de
+                                                                   d’adaptation aux besoins de l’économie.
+l’enseignement supérieur, plusieurs scénarios
+se dessinent :                                                   – Un troisième scénario, que privilégie la Cour,
+                                                                   est celui d’une réforme structurelle qui passe
+– Le premier, du statu quo, reviendrait à
+                                                                   en particulier par une revalorisation et une
+  programmer l’étouffement des universités
+                                                                   transformation en filière d’excellence des
+  toujours obligées d’accepter des cohortes
+                                                                   voies professionnelles et techniques, par la
+  que, pour beaucoup d’entre elles, elles ne
+                                                                   préparation de l’enseignement supérieur
+  peuvent que mal accueillir. La Cour fait
+                                                                   au défi de l’intelligence artificielle, par un
+  sienne l’observation de la première et unique
+                                                                   renforcement de la responsabilité des
+  stratégie de l’enseignement supérieur
+                                                                   universités et une organisation de leur
+  publiée en 2015 : « Stagner serait reculer,
+                                                                   différenciation, et par la nécessité de fixer un
+  prendre le risque d’une crise identitaire et
+                                                                   cap stratégique national clair.
+  sociale, d’une fuite des élites, d’un déficit
+  d’innovation et d’une perte de compétitivité ».
+
+
+                                          Conclusion intermédiaire
+    L’enseignement supérieur français a profondément changé sous l’effet de sa massification.
+    L’université en a supporté l’essentiel, dans un système marqué par la quasi-gratuité et le
+    principe de non-sélection à l’entrée. Il en résulte un taux d’échec en premier cycle de 54 à
+    60 % selon les années et, pour certaines formations, des difficultés d’insertion et d’emploi
+    des jeunes diplômés, ainsi que des phénomènes de déclassement dans le monde du
+    travail. Il en découle également une dégradation inquiétante de la situation financière des
+    universités : en 2026, quatorze d’entre elles relèvent d’une procédure de conditions de retour
+    à l’équilibre financier et vingt-deux autres sont considérées comme financièrement fragiles.
+    Parallèlement, deux transformations majeures ont recomposé le paysage : le développement
+    spectaculaire de l’apprentissage, dont le coût pour les finances publiques n’a pas été
+    maîtrisé et qui délivre parfois des formations dont la qualité n’est pas assurée, et l’essor
+    de l’enseignement supérieur privé, qui accueille désormais plus d’un étudiant sur quatre et
+    répond à une demande de professionnalisation, de sélectivité et de parcours différenciés.
+    Après avoir consacré une note structurelle à la politique publique en faveur de la recherche
+    et de l’innovation14, la Cour identifie ici trois leviers d’action pour l’enseignement supérieur, à
+    partir notamment des enquêtes qu’elle a conduites en la matière.
+
+
+
+14. Cour des comptes, La politique en faveur de la recherche et de l’innovation : simplifier l’organisation, mobiliser tous
+les leviers d’efficacité, note sur les enjeux structurels pour la France, décembre 2026.
+24  la politiquede l’enseignement supérieur
+
+
+
+
+2 - DÉVELOPPER ET AFFERMIR L’EXCELLENCE DES VOIES
+TECHNIQUES, PROFESSIONNELLES ET D’APPRENTISSAGE
+Face à l’augmentation du nombre de jeunes à                    cause afin de renforcer et d’affermir l’excellence
+former, l’absence de stratégie a conduit à un                  des voies techniques, professionnelles et
+choix par défaut : celui d’accueillir dans des                 d’apprentissage. La Cour identifie cinq pistes
+filières généralistes des élèves peu armés pour                pour y parvenir.
+y réussir. Cette logique doit être remise en
+
+             Schéma n° 2 : développer et affermir l’excellence des voies techniques,
+                              professionnelles et d’apprentissage
+
+
+                         Cinq pistes pour développer et affermir l’excellence
+                       des voies techniques, professionnelles et d’apprentissage
+
+
+                               A. Conforter l’approche par les compétences en cessant d’orienter
+                                  de manière massive et inadaptée vers des filières généralistes
+
+
+                                        B. Faire des voies professionnelles et techniques
+                                       des filières d’excellence et d’orientation privilégiée
+
+
+
+                                        C. Consolider les formations en apprentissage,
+                              en renforçant leur qualité et en sécurisant leur financement recentré
+
+
+
+                                  D. Dynamiser les parcours en alliant qualité de l’orientation,
+                                         passerelles, césures et reprises de formation
+
+
+
+                                  E. Davantage impliquer les entreprises dans les formations
+                                        pour mieux répondre aux besoins de l’économie
+
+
+
+           Source : Cour des comptes
+
+
+
+A - Conforter l’approche par les                               de la première vocation sur la seconde
+compétences en cessant d’orienter                              s’est longtemps imposée, notamment dans
+de manière massive et inadaptée vers                           le monde académique. Elle s’est érodée au
+des filières généralistes                                      fil du temps, devant les attentes du secteur
+                                                               économique et des familles. À partir de la
+Passer d’une logique de niveau de diplôme
+                                                               loi du 26 janvier 1984 sur l’enseignement
+à une logique de compétences est essentiel.
+                                                               supérieur (dite « loi Savary »), les pouvoirs
+La finalité de l’enseignement supérieur est
+                                                               publics ont redéfini l’équation pour faire de
+double : acquérir du savoir, propre à cultiver
+                                                               l’insertion professionnelle un élément essentiel
+l’esprit critique et citoyen, et être formé pour
+                                                               de l’enseignement supérieur. L’attention
+un ou plusieurs métiers. La prééminence
+                                                                                             COUR DES COMPTES 25
+
+
+
+
+portée à l’acquisition de compétences s’est                     humaines et sociales qui se trouvent en
+déjà renforcée depuis plusieurs années 15 ,                     situation de déclassement sur le marché de
+notamment avec la mise en place des fiches                      l’emploi est élevé. De fait, l’employabilité
+RNCP des diplômes nationaux, suivies avec                       des jeunes et le développement de leurs
+les représentants des secteurs professionnels,                  compétences professionnelles ne constitue
+la définition de blocs de compétences dans                      en général pas une priorité de ces cursus. En
+les formations ou encore le déploiement des                     outre, l’enseignement en master universitaire
+« approches par compétences », sur lesquelles                   ne comprend pas toujours l’intervention de
+le bachelor universitaire de technologie (BUT)                  professionnels des métiers auxquels il est censé
+est construit depuis 2021.                                      préparer, contrairement à la pratique observée
+                                                                dans les écoles d’ingénieur et de commerce
+Comparativement à d’autres pays, la France a
+                                                                ou en médecine. Sans tomber dans le piège
+fait le choix d’orienter massivement les jeunes
+                                                                d’une adéquation stricte entre formations
+vers des filières d’enseignement supérieur
+                                                                et emplois, la question du bilan avantage-
+académique généraliste qui ne correspondent
+                                                                coût de formations universitaires longues
+pas nécessairement à leurs appétences ni
+                                                                non suffisamment qualifiantes se trouve ainsi
+aux besoins de la société, et dont ils sortent
+                                                                posée.
+en majorité avec un niveau au plus licence ou
+sans diplôme. Environ un étudiant sur deux                      L’État a pris conscience de la gravité de cette
+est aujourd’hui conduit à emprunter un tel                      situation, n’hésitant pas à reconnaître le
+parcours. Une réorientation de ces jeunes                       paradoxe français où coexistent un taux de
+vers des filières davantage porteuses d’avenir                  diplômés élevé et des difficultés d’accès à
+apparaît nécessaire. La Cour a déjà eu l’occasion               l’emploi plus fortes que dans d’autres pays, et
+de souligner le décalage entre la licence                       pour des postes souvent déclassés par rapport
+généraliste et les besoins des entreprises 16,                  au niveau du diplôme obtenu. L’outil InserSup
+même si des efforts de professionnalisation                     a été développé pour renforcer l’information
+sont faits. Le taux de chômage des jeunes                       des jeunes, au moment de leur orientation, sur
+diplômés de licence qui entrent sur le marché                   l’insertion professionnelle des diplômés, mais
+du travail, à 10 % en moyenne, est encore plus                  il fait l’objet de vives critiques des universités.
+élevé pour certaines disciplines comme les                      Le plan Emploi futur présenté en mai 2026
+lettres et arts (17 %) ou les sciences humaines                 vise aussi à remédier à cette situation, mais
+et le droit (13 %). Nombre d’étudiants issus                    la question centrale de l’orientation massive
+de ces filières universitaires généralistes se                  des jeunes vers des filières académiques
+tournent vers l’offre de formation privée pour                  généralistes peu adaptées n’est pas posée
+acquérir des compétences à même d’accroître                     comme telle.
+leur employabilité.
+                                                                Des initiatives ont identifié les leviers que sont
+Ce phénomène concerne aussi le niveau                           le passage à une logique de compétences,
+master, où le volume de jeunes issus de                         la valorisation des voies professionnelles et
+formation en lettres, langues, ou sciences                      techniques, l’implication des entreprises ou
+
+
+15. Cour des comptes, Évaluation du plan d’investissement dans les compétences (PIC), rapport d’évaluation de
+politique publique, janvier 2025.
+16. Cour des comptes, Universités et territoires, rapport public thématique, février 2023.
+26  la politiquede l’enseignement supérieur
+
+
+
+
+encore l’adaptation à l’intelligence artificielle.                avec le monde du travail. En 2025, 57 % des
+C’est le cas en par ticulier du dispositif                        étudiants effectuent leur troisième année de
+Compétences et métiers d’avenir dans le                           BUT en apprentissage, 44 % des étudiants en
+cadre de France 2030, qui a soutenu plus de                       BTS et 21 % des étudiants en cycle ingénieur.
+200 projets pour un financement public de
+                                                                  Cependant, contrairement à d’autres pays,
+près de 1,3 Md€ et un coût total d’environ
+                                                                  les formations professionnelles et techniques
+2,8 Md€, le solde étant appor té par les
+                                                                  demeurent encore peu développées en France.
+membres associés, au premier rang desquels
+                                                                  Au niveau bac + 3, on compte chaque année
+les entreprises. Mais, comme la Cour a déjà eu
+                                                                  plus de 143 000 diplômés de licence générale,
+l’occasion de le souligner, ce dispositif n’a pas
+                                                                  contre 21 000 de licence professionnelle
+suffisamment été cadré en amont par l’analyse
+                                                                  et 36 000 de BUT, alors que l’inser tion
+des besoins en compétences et des évolutions
+                                                                  professionnelle des diplômés de licence
+à opérer dans l’offre de formation existante,
+                                                                  générale est nettement moins favorable. De
+et une approche plus stratégique et globale
+                                                                  nombreux pays européens, en premier lieu
+gagnerait à être adoptée, en bénéficiant des
+                                                                  la Suisse et l’Allemagne, ont opté pour la
+retours d’expérience des projets financés17.
+                                                                  valorisation de la formation professionnelle,
+                                                                  et ce dès le secondaire. La voie professionnelle
+B - Faire des voies professionnelles                              n’y concerne d’ailleurs pas que les métiers
+et techniques des filières d’excellence                           d’exécution : elle peut mener, avec des
+et d’orientation privilégiée                                      passerelles vers les filières académiques, à
+En 2025-26, 718 500 étudiants sont inscrits                       des métiers d’encadrement dans l’industrie de
+dans des formations professionnelles et                           pointe et dans le tertiaire de haut de gamme.
+techniques, y compris d’ingénieur, soit moins
+d’un étudiant sur quatre.
+Ces voies bénéficient d’un lien étroit avec
+le monde économique. Le BTS, le BUT et la
+licence professionnelle incluent un nombre
+obligatoire de semaines de stage en entreprise,
+de même que les formations d’ingénieurs.
+Au moins un quart des enseignements en
+BUT et en licence professionnelle doivent être
+assurés par des professionnels. La réforme du
+diplôme universitaire de technologie (DUT,
+formation en deux ans, devenu BUT, formation
+en trois ans fondée sur une pédagogie par
+compétences, centrée sur les mises en
+situation professionnelle) et des licences
+professionnelles en 2021 a renforcé le lien
+
+
+
+17. Cour des comptes, La stratégie nationale pour l’intelligence artificielle : consolider les succès de la politique publique
+de l’IA, élargir son champ, rapport public thématique, novembre 2025.
+                                                                                                COUR DES COMPTES 27
+
+
+
+
+               Orientation vers les filières professionnelles et techniques :
+                             comparaisons internationales
+              En Suisse, 70 % des élèves choisissent la filière professionnelle dès l’âge
+              de 15 ans, le plus souvent sous la forme d’un apprentissage en entreprise
+              plusieurs jours par semaine. En Allemagne, ce sont un peu plus de 50 % des
+              jeunes qui s’orientent vers ces filières, avec une offre calée sur les besoins
+              économiques des Länder. Aux Pays-Bas, tout comme en Autriche, Croatie,
+              République tchèque, Finlande ou Slovénie, les filières professionnelles et
+              techniques regroupent également plus des deux tiers des jeunes. Selon
+              l’OCDE, le taux de chômage des 25-34 ans titulaires d’un diplôme du
+              deuxième cycle du secondaire ou du post-secondaire non tertiaire s’établit à
+              3 % en Allemagne et à 5 % en Suisse, contre 7 % en moyenne dans les pays
+              de l’OCDE et 10 % en France.
+              De leur côté, les États-Unis se sont aussi clairement engagés dans une
+              politique de renforcement les filières techniques (Career and Technical
+              Education), au lycée comme dans le supérieur, notamment dans les collèges
+              universitaires (Community Colleges). Depuis 2025, face au constat d’une
+              pénurie de techniciens et de travailleurs qualifiés répondant aux besoins
+              de l’économie, le mouvement s’est nettement accéléré, avec l’objectif
+              d’atteindre plus d’un million de nouveaux apprentis actifs.
+
+
+
+E n Fr a n c e, e n - d e h o r s d e l a fo r m at i o n      entreprises employeurs indiquent avoir des
+d’ingénieur, les voies professionnalisantes ne                 difficultés pour recruter des ingénieurs, et que
+sont pas identifiées comme filières d’excellence,              les besoins en ingénieurs sont amenés à croître.
+alors que les besoins de l’économie sont                       La Cour a déjà eu l’occasion de dénoncer
+élevés 18. Des tensions de recrutement pour                    ce déficit d’orientation vers les métiers
+certains métiers de niveau baccalauréat à                      industriels et scientifiques, qui contribue à
+bac + 2 ou 3 sont observées, où les entreprises                accentuer les pénuries de compétences
+font face à une inadéquation des compétences                   en ingénieurs, scientifiques et techniciens,
+des jeunes avec la demande. Les écoles                         pourtant essentielles pour l’innovation et la
+d’ingénieur font elles-mêmes face à un déficit                 production dans des secteurs stratégiques et
+d’attractivité relatif auprès des étudiants :                  sous tension comme l’industrie, l’énergie, le
+leurs effectifs stagnent depuis 2021, autour                   numérique, la transition écologique, la santé,
+de 175 000 étudiants, alors que 70 % des                       les biotechnologies, etc.19
+
+
+
+
+18. Cour des comptes, « L’orientation au collège et au lycée », in Rapport public annuel, mars 2025.
+19. Cour des comptes, 10 ans de politiques publiques en faveur de l’industrie : des résultats encore fragiles,
+communication à la commission des finances de l’Assemblée nationale, novembre 2024, et Cour des comptes,
+L’enseignement supérieur face au défi de la transition écologique, rapport public thématique, décembre 2023.
+28  la politiquede l’enseignement supérieur
+
+
+
+
+L’orientation préférentielle des jeunes vers les                 les familles sont très attentives aux résultats,
+formations supérieures professionnelles et                       en termes d’insertion professionnelle, des
+techniques, en école d’ingénieur, à l’université                 formations qu’elles s’apprêtent à financer.
+ou dans des établissements privés, devrait
+être privilégiée. Tant les perspectives d’emploi                 C - Consolider les formations
+pour les jeunes que les besoins stratégiques                     en apprentissage en renforçant
+de la France y appellent. L’objectif pourrait                    leur qualité et en sécurisant leur
+tendre progressivement vers l’orientation d’un                   financement recentré
+étudiant sur deux dans ces filières, comme
+                                                                 L’apprentissage est appelé à demeurer une voie
+c’est le cas en Allemagne, contre moins d’un
+                                                                 majeure de professionnalisation des jeunes et
+sur quatre aujourd’hui. Cela supposera de
+                                                                 il est essentiel d’en confirmer le déploiement.
+diversifier et d’accroître l’offre de formation
+                                                                 En offrant aux étudiants de découvrir le travail
+dans ces filières, dont certaines sont en forte
+tension, en misant sur la complémentarité                        concret auquel ils se préparent, l’apprentissage
+de l’offre publique et de l’offre privée, qui ne                 leur permet à la fois de démontrer leurs savoir-
+doivent pas être opposées mais répondre                          faire et savoir-être, d’acquérir les gestes et
+de façon performante aux évolutions de la                        les contraintes opérationnelles du métier, et
+demande de compétences de l’économie.                            de développer leur réseau professionnel. Il
+Cela devrait conduire à une réallocation par                     permet de renforcer le lien entre théorie et
+rapport à d’autres filières moins porteuses.                     pratique tout au long de la formation, plutôt
+En particulier, le développement des instituts                   que de manière séquentielle, ce qui répond à
+universitaires de technologie (IUT) et de                        une attente d’étudiants pour qui une formation
+l’offre de licences professionnelles au sein                     trop théorique est facteur de décrochage. Pour
+des universités publiques est souhaitable.                       certains métiers où le geste technique revêt
+Il sera aussi essentiel de veiller à renforcer                   toute son importance – y compris dans le cas
+la qualité des parcours proposés, dans les                       de services à la personne –, l’apprentissage est
+établissements publics comme privés.                             un outil précieux d’acquisition de compétences
+Une telle évolution impliquera de poser aussi                    qui ne peuvent pas être transmises sans une
+la question du financement de ces filières. En                   pratique régulière dans un cadre professionnel,
+effet, la massification vers l’enseignement                      en particulier dans les premiers niveaux de
+s u p é r i e u r p r ofe s s i o n n e l e t te c h n i q u e   formation. Enfin, dans un cadre aujourd’hui
+serait en apparence plus coûteuse que la                         réformé, la rémunération des étudiants en
+situation actuelle où prédominent les voies                      apprentissage favorise la poursuite d’études
+académiques généralistes. La prise en compte                     de jeunes pour qui la question financière
+des taux d’échec et des résultats en termes                      constituerait un obstacle. Dans près de neuf cas
+d’insertion professionnelle des jeunes issus des                 sur dix, les diplômés de filières d’apprentissage
+filières généralistes amène toutefois à réviser                  sont embauchés sans avoir à rechercher un
+ce jugement, y compris en termes de retour                       emploi : le coût global de l’apprentissage pour
+sur investissement pour les finances publiques.                  les finances publiques doit prendre en compte
+C’est d’ailleurs l’un des facteurs qui explique la               les dépenses sociales évitées et les recettes
+montée en puissance de l’enseignement privé :                    supplémentaires qu’il permet.
+                                                                                                  COUR DES COMPTES 29
+
+
+
+
+Confirmer le déploiement des formations en                      comparativement jeunes mais qui manquent
+apprentissage ne pourra se faire sans renforcer                 d’expérience du monde professionnel. L’âge
+leur qualité et sécuriser leur financement. La                  moyen des étudiants en France, de 22,8 ans, est
+Cour a souligné, dans un rapport de 2023 20,                    nettement inférieur à celui observé au Danemark,
+que les politiques menées jusqu’alors visaient                  en Suisse ou en Suède, où il est supérieur à
+une augmentation du nombre d’apprentis sans                     25 ans. Surtout, le système d’enseignement
+maîtriser les effets d’aubaine. L’apprentissage                 français établit une séparation marquée entre
+devrait être recentré sur les formations où il est              formation initiale et entrée dans le monde
+le plus nécessaire, en poursuivant les efforts                  professionnel, alors que d’autres pays valorisent
+pour impliquer davantage les entreprises dans                   l’orientation précoce, les passerelles entre filières,
+le pilotage, la mise en œuvre et le financement                 l’acquisition d’expériences professionnelles avant
+de ces formations, comme c’est le cas en                        le premier emploi, les césures et la possibilité de
+Allemagne. Face à la raréfaction et à la qualité                reprendre des études tout au long de la vie.
+inégale des offres, certains établissements
+                                                                Une information dès le plus jeune âge en vue
+privés ont en outre mis en place des cellules
+                                                                de faciliter l’orientation est indispensable.
+d’accompagnement des étudiants pour les aider
+                                                                Certains pays associent avec succès orientation
+à identifier les contrats les plus adaptés, voire
+                                                                précoce et développement de passerelles entre
+susciter de tels contrats dans des entreprises
+                                                                filières. Ces deux facteurs, combinés, peuvent
+ciblées. Une plus grande efficience des
+                                                                contribuer à mieux répondre aux aspirations des
+dispositifs de soutien et un renforcement des
+                                                                jeunes et à valoriser les voies professionnelles
+contrôles de leur emploi, pour limiter les risques
+                                                                et techniques22. Ainsi, l’orientation, éclairée par
+d’abus et de fraude21, sont indispensables. C’est
+                                                                une information de qualité, s’opère une première
+une ambition du plan Qualité et lutte contre
+                                                                fois dès 10-12 ans en Allemagne, en Autriche
+la fraude dans la formation professionnelle
+                                                                ou aux Pays-Bas, et vers 15 ans en Suisse ou
+qui a été présenté en juillet 2025. Plusieurs
+                                                                au Danemark. Dans ces pays, choisir une voie
+dispositions législatives et réglementaires
+                                                                professionnelle ne ferme pas définitivement
+s’inscrivent également dans ce sens, notamment
+                                                                l’accès à l’enseignement académique à différents
+les lois du 30 juin 2025 contre toutes les fraudes
+                                                                niveaux. L’orientation précoce suppose aussi un
+aux aides publiques et du 25 juin 2026 relative
+                                                                plus grand continuum entre les niveaux scolaires
+à la lutte contre les fraudes sociales et fiscales.
+                                                                et supérieurs, avec des diplômes intermédiaires
+                                                                qui valident l’acquisition de compétences. Elle
+D - Dynamiser les parcours, en alliant                          permet aux jeunes d’éviter l’orientation par
+qualité de l’orientation, passerelles,                          défaut vers des voies généralistes, de sortir de
+césures et reprises de formation                                spirales de l’échec et de déployer des talents
+La linéarité des parcours d’études supérieures                  plus diversifiés que dans le seul développement
+en France produit une population de diplômés                    de facultés académiques.
+
+
+20. Cour des comptes, Recentrer le soutien public à la formation professionnelle et à l’apprentissage, note thématique -
+contribution à la revue des dépenses publiques, juillet 2023.
+21. Cour des comptes, Les abus et les fraudes aux aides à l’apprentissage : des risques majeurs, une politique de lutte à
+construire, rapport public thématique, novembre 2026.
+22. Cour des comptes, « L’orientation au collège et au lycée », in Rapport public annuel, mars 2025.
+30  la politiquede l’enseignement supérieur
+
+
+
+
+M ê m e s i e lle s re ste nt e n co re l i m i té e s ,        de la césure reste marginale : moins de 1 %
+le s p o s s i b i l i té s d e ré o r i e nt at i o n et d e   des étudiants titulaires d’un baccalauréat
+poursuite d’études se développent, à la                         général étaient en césure en 2024. Une césure
+faveur du système européen de transfert et                      entre la licence et le master pourrait aussi
+d’accumulation de crédits (European Credit                      se développer, le master ayant une vocation
+Transfer and Accumulation System, ECTS)                         professionnalisante plus marquée.
+et de la reconnaissance progressive des                         D’autres pratiques, de type services d’intérêt
+blocs de compétences. Ainsi par exemple, un                     général, sont très développée par exemple
+étudiant en BTS peut poursuivre ses études                      aux États-Unis (Community Services) et même
+en licence professionnelle, et un étudiant en                   parfois rendues obligatoires pour accéder au
+BUT candidater à des masters et des écoles                      niveau supérieur. Elles permettent aux jeunes,
+d’ingénieurs. Mais les voies de réorientation                   dès le lycée puis à l’université, de sortir du cadre
+sont encore peu développées et les étudiants                    académique, de contribuer bénévolement à des
+concernés gagneraient à bénéf icier de                          missions d’intérêt général, et ainsi de prendre
+dispositifs de transition pour acquérir les                     conscience de l’environnement dans lequel
+prérequis des filières d’accueil.                               s’exercera leur vie professionnelle.
+Depuis la disparition du service national qui,                  Enfin, l’évolution rapide des compétences
+pour les jeunes concernés, masculins pour                       attendues par le marché du travail rend
+l’essentiel, jouait de facto un rôle de césure, les             nécessaires le renforcement de la formation
+étudiants enchaînent en général directement                     tout au long de la vie, et la possibilité de
+après le secondaire l’ensemble de leurs études.                 la reprise d’études. La formation continue
+La possibilité d’effectuer une année de césure                  en France concerne sur tout des cursus
+dans l’enseignement supérieur est reconnue                      non diplômants. Cer tains dispositifs,
+depuis 2015. L’étudiant peut interrompre sa                     malheureusement trop peu accessibles ou
+formation pendant un à deux semestres, en                       connus, visent à atténuer le compartimentage
+conservant son statut étudiant et son droit                     entre formation et vie active, comme la
+à réintégrer sa formation. Depuis 2023, dans                    validation des acquis de l’expérience (VAE),
+certaines universités, le dispositif PaRéO                      qui permet la reconnaissance de compétences
+propose aux bacheliers en questionnement                        sur la base de la pratique professionnelle. Il
+sur leur orientation une année pour mûrir                       demeure que les parcours professionnels et
+un projet d’études ou professionnel avant de                    d’études manquent de flexibilité, alors même
+s’engager dans un cursus spécifique. L’idée de                  que les tâches à effectuer et les compétences
+réintroduire une année de propédeutique est                     requises évoluent rapidement. Les employeurs
+également à l’étude. Cependant, en dépit des                    accordent une importance croissante aux
+bienfaits constatés en termes d’expérience,                     compétences, y compris non-cognitives, d’où
+de maturité des jeunes et de construction                       l’importance de les valoriser et de les faire
+de leur vocation professionnelle, la pratique                   reconnaître, au-delà des seuls diplômes.
+                                                                                         COUR DES COMPTES 31
+
+
+
+
+                            La non-linéarité de la formation supérieure :
+                               l’exemple des pays d’Europe du Nord
+               En Finlande, deux-tiers des jeunes choisissent à 16 ans la voie de la
+               formation professionnelle. Des dispositifs de passerelles permettent aux
+               étudiants d’adapter progressivement leur parcours. Le Danemark et la
+               Suède se distinguent par des transitions progressives entre enseignement
+               secondaire et enseignement supérieur, une majorité des étudiants prenant
+               le temps d’une année de césure. Cette pratique s’inscrit dans un système
+               d’enseignement supérieur particulièrement flexible, où les reprises d’études,
+               les interruptions temporaires et les réorientations sont socialement
+               acceptées et institutionnellement facilitées. Cette logique de flexibilité se
+               prolonge à l’âge adulte par un effort important en matière de formation
+               continue. Selon Eurostat, en 2021, la part des adultes âgés de 25 à 64 ans
+               ayant participé à une formation au cours des quatre semaines précédant
+               l’enquête atteignait 35 % en Suède et 31 % en Finlande, contre 11 % en
+               moyenne dans l’Union européenne.
+
+
+
+
+E - Davantage impliquer les entreprises                        aux besoins du marché du travail. La France
+dans les formations pour mieux                                 a pris conscience de cette nécessité et
+répondre aux besoins de l’économie                             développé une dynamique de rapprochement.
+L’ i m p l i c a t i o n d e s e n t r e p r i s e s d a n s   Cependant, ces efforts restent inégaux et les
+l’enseignement supérieur est l’une des                         rapprochements opérés sont loin d’atteindre la
+conditions du rapprochement entre formation                    maturité, y compris en termes de définition des
+initiale et parcours professionnel, favorisant                 contenus des formations et de gouvernance des
+l’employabilité des étudiants et la réponse                    établissements, observée dans d’autres pays.
+32  la politiquede l’enseignement supérieur
+
+
+
+
+                    Participation des entreprises à la gouvernance
+               de l’enseignement supérieur : l’exemple de l’Allemagne,
+                             de la Suisse et des États-Unis
+            En Allemagne, le modèle le plus abouti est celui des « hautes écoles duales ».
+            Par exemple, à la Duale Hochschule Baden-Württemberg de Stuttgart,
+            première université publique duale du pays, l’étudiant est recruté par une
+            entreprise avant son inscription à l’université et signe avec cette entreprise
+            un contrat qui couvre la durée de ses études. Il alterne ensuite tous les trois
+            mois entre cours à l’université et travail en entreprise, tout en percevant une
+            rémunération mensuelle. Les quelque 9 000 entreprises partenaires ne se
+            limitent pas à accueillir les 34 000 étudiants : elles sélectionnent les candidats,
+            participent à la définition des contenus pédagogiques, mettent à disposition
+            des intervenants professionnels et siègent dans les instances consultatives
+            de l’université qui définissent le contenu des enseignements (compétences,
+            savoir-faire et savoir-être attendus). Le taux d’insertion professionnelle des
+            étudiants issus de l’établissement est très élevé : environ 85 % se voient
+            proposer un contrat à durée indéterminée avant même l’obtention de leur
+            diplôme. De même, en Suisse, la participation des entreprises à la gouvernance
+            des universités est particulièrement développée dans les « hautes écoles
+            spécialisées » (Fachhochschulen), qui constituent l’une des principales voies de
+            l’enseignement supérieur. Aux États-Unis, la quasi-totalité des établissements
+            publics et privés sont dirigés par un conseil, où siègent des personnalités
+            du monde économique, chargé notamment de désigner le président de
+            l’université, d’approuver le budget, de définir la stratégie de développement de
+            l’université et de valider ses principales orientations académiques.
+
+
+
+La par ticipation d’acteurs économiques                essentielle pour s’assurer de la pertinence des
+à la gouvernance des établissements                    cursus d’enseignement et adapter les contenus
+d’enseignement supérieur gagne à être                  pédagogiques aux évolutions des métiers.
+développée dans une perspective stratégique.
+                                                       Le rôle des entreprises ne saurait, en effet,
+Depuis la loi du 10 août 2007 relative aux
+                                                       se restreindre à l’accueil d’apprentis : la
+libertés et responsabilités des universités, les
+                                                       co-construction des contenus des formations
+conseils d’administration des établissements
+d’enseignement supérieur publics comptent              et le recours, notamment au niveau master, à
+des membres externes, parmi lesquels des               des professeurs issus du monde professionnel,
+représentants du monde économique. Lorsqu’ils          sont autant de leviers à développer. Le code
+existent et qu’ils ne sont pas simplement              de l’éducation le prévoit depuis 2013. La
+formels, les conseils de perfectionnements             participation de professionnels aux activités
+des formations auxquels participent des                d’enseignement reste cependant faible : le
+entreprises constituent également une instance         statut d’enseignant associé, qui permet à des
+                                                                                           COUR DES COMPTES 33
+
+
+
+
+professionnels d’enseigner dans une spécialité              recherchent, les entreprises pourraient ainsi
+directement en rapport avec leur activité, ne               devenir co-responsables de la qualité des
+concerne que 8 % des enseignants contractuels               formations dispensées et de leur adéquation
+en 2021, et 2 % des personnels enseignants                  avec les besoins de l’économie. Les assises sur
+des établissements d’enseignement supérieur                 le financement des universités ont aussi mis en
+publics. Plus largement, le recours à des                   évidence le trop faible recours aux dispositifs
+chargés d’enseignement issus des entreprises                de mécénat des entreprises et des particuliers.
+est un mode de formation à renforcer.
+Afin d’en garantir la qualité des enseignements,                    Conclusion intermédiaire
+il est nécessaire également de renforcer
+                                                               Une part importante des étudiants
+l’attention portée aux enjeux de pédagogie et
+                                                               e st o r i e nté e ve r s le s fo r m at i o n s
+de structuration des « blocs de compétences »
+                                                               académiques généralistes sans que
+à acquérir, y compris à un niveau de granularité
+                                                               ces parcours correspondent toujours
+fin (par modules de 3-4 heures), comme
+                                                               à leurs aspirations ou aux besoins
+cela peut s’observer dans certains grands
+                                                               de l’économie. Les formations
+établissements privés, qui remettent en
+                                                               professionnelles et techniques, qui
+question régulièrement la pertinence des
+                                                               entretiennent des liens plus étroits
+formations dispensées. La formation des
+                                                               avec les entreprises et offrent souvent
+étudiants à la création d’entreprise devrait par
+                                                               une meilleure inser tion, devraient
+ailleurs être systématisée, dans laquelle les
+                                                               être considérées comme des filières
+entreprises elles-mêmes pourraient jouer un
+                                                               d’excellence à privilégier. Cela suppose
+rôle prépondérant.
+                                                               de raisonner davantage en compétences
+Enfin, le rôle des entreprises dans                            qu’en niveau de diplôme, de consolider
+le financement des établissements                              l’apprentissage en améliorant sa
+d’enseignement supérieur serait également à                    qualité et son efficience, de multiplier
+valoriser, dans le contexte d’une plus grande                  les passerelles, césures et possibilités
+participation aux décisions stratégiques                       de reprise d’études, et d’associer
+et à l a d éf i n i t i o n d e s p ro g ra m m e s . E n      plus étroitement les entreprises à la
+« investissant » dans un établissement qui                     conception, à la mise en œuvre et au
+forme les jeunes aux compétences qu’elles                      financement des formations.
+
+
+
+3 - ADAPTER L’ENSEIGNEMENT SUPÉRIEUR À LA RÉVOLUTION
+DE L’INTELLIGENCE ARTIFICIELLE
+L’impact de l’intelligence artificielle (IA)                supérieur des cinq prochaines années, il est
+dans l’enseignement supérieur est devenu                    incontournable de s’atteler aux enjeux liés
+majeur. Parmi les priorités de premier rang                 à cette révolution technologique. La Cour
+de la politique publique de l’enseignement                  identifie plus particulièrement cinq priorités.
+34  la politiquede l’enseignement supérieur
+
+
+
+
+                 Schéma n° 3 : adapter l’enseignement supérieur à la révolution de l’IA
+
+
+                                Cinq pistes pour adapter l’enseignement supérieur
+                                    à la révolution de l’intelligence artificielle
+
+
+                               A. Moderniser la pédagogie à l’heure de l’IA tout en en maîtrisant les risques
+
+
+
+
+                                           B. Conforter la formation-recherche-innovation en IA
+
+
+
+                                     C. Anticiper les mutations du marché du travail en termes d’offre
+                                        et de contenu des formations initiales dans tous les secteurs
+
+
+
+                                       D. Accroître le volume des filières académiques d’excellence
+
+
+
+                                       E. Mieux impliquer l’enseignement supérieur dans la formation
+                                 tout au long de la vie pour adapter les compétences à la révolution de l’IA
+
+
+
+              Source : Cour des comptes
+
+
+
+A - Moderniser la pédagogie                                        enseignants, la protection des données, le
+à l’heure de l’IA tout en maîtrisant                               choix d’outils externes, ouverts ou payants,
+les risques                                                        ou développés en interne, les enjeux de
+                                                                   souveraineté, la nature du contrat avec le
+Un premier domaine d’ac tion pour
+                                                                   fournisseur, etc.
+l’enseignement supérieur touche à l’impact
+de l’IA sur la pédagogie. Dans son rapport de                      Le second tient à l’adaptation au fait que les
+novembre 2025 sur la stratégie nationale pour                      étudiants recourent eux-mêmes de plus en plus
+l’intelligence artificielle23, la Cour a souligné                  aux applications d’IA, qui peuvent désormais
+que ce défi se posait au moins sur deux plans.                     aisément effectuer des travaux à leur place,
+                                                                   y compris pour des tâches complexes faisant
+Le premier concerne le déploiement de l’IA
+                                                                   appel à la créativité.
+pour moderniser les outils pédagogiques –
+avec de nombreuses questions essentielles                          La Cour avait recommandé de définir et
+comme la valeur pédagogique de l’outil, les                        mettre en œuvre, d’une part, un programme
+opportunités d’accompagnement personnalisé                         d’adaptation à l’IA des outils et des méthodes
+de jeunes qui rencontrent des difficultés                          pédagogiques qui favorise la construction de
+d’apprentissage, l’appropriation par les                           l’esprit et repense les modalités d’évaluation
+
+
+
+23. Dans ce chapitre, sauf mention contraire, il est systématiquement fait référence à la publication suivante : Cour
+des comptes, La stratégie nationale pour l’intelligence artificielle : consolider les succès de la politique publique de l’IA,
+élargir son champ, rapport public thématique, novembre 2025.
+                                                                                    COUR DES COMPTES 35
+
+
+
+
+et de travaux à la maison et, d’autre part, un     compris pour l’ancrage des apprentissages
+programme de formation initiale et continue        et le développement de l’esprit critique et
+de l’ensemble des enseignants – étant observé      des interactions entre étudiants. La mise à
+que la formation de formateurs serait une          disposition d’outils d’IA auprès des étudiants
+première étape indispensable –, en s’appuyant      constitue un moment déterminant de leur
+notamment sur l’offre de formation certifiante     fa m i l i a r i s at i o n ave c le s ac te u r s et le s
+disponible gratuitement en ligne, de plus en       standards existants. À ce titre, il est essentiel
+plus variée et de qualité.                         que les établissements du supérieur soient
+Ces recommandations n’ont pas encore été           sensibilisés aux offres souveraines en matière
+mises en œuvre. La pédagogie reste d’une           de technologie éducative, particulièrement
+façon générale le parent pauvre au sein            développées et compétitives. Il convient aussi,
+des universités. Un premier pas a été fait à       lors de la sensibilisation aux outils d’IA, que les
+travers une plateforme collaborative en libre      établissements puissent adopter une approche
+accès, dénommée IA Sup, créée à l’automne          neutre, qui n’enferme pas les enseignants
+2025 pour mutualiser des documents à               et les étudiants dans un environnement
+destination des enseignants et personnels          technologique dont ils pourraient devenir
+d’appui de l’enseignement supérieur. Dans          captifs, d’autant plus s’il s’agit d’offres extra-
+une logique peu dirigée, cette plateforme          européennes. Se pose enfin, dans les prochains
+rassemble des ressources pédagogiques et           mois, le défi de cartographier et d’encadrer
+des documents institutionnels, la plupart du       les usages dans l’enseignement supérieur
+temps partagées après des expériences locales      des systèmes d’IA à haut risque au sens du
+d’universités françaises ou francophones.          règlement européen du 13 juin 2024, en
+L’accompagnement des transformations de la         particulier ceux qui concernent les processus
+pédagogie et des apprentissages constitue un       de sélection et d’évaluation des étudiants.
+axe structurant de la feuille de route sur l’IA
+pour l’enseignement supérieur, rendue publique     B - Conforter la formation-recherche-
+dans le cadre de l’annonce en juin 2026 des        innovation en IA
+mesures concernant l’IA au sein de l’État (plan    Un deuxième domaine d’action touche à la
+Notre IA). Mais ces premiers efforts sont très     formation des étudiants à l’IA, à la maîtrise
+loin de ceux qu’ont commencé à développer          des données et aux disciplines scientifiques
+certains acteurs privés de l’enseignement          connexes. Ces domaines sont devenus, en
+supérieur, qui investissent massivement dans       l’espace de quelques années, une composante
+la refonte de la pédagogie pour s’adapter aux      décisive de la pertinence et de l’attractivité
+besoins des jeunes et aux bouleversements          de l’enseignement supérieur et, au-delà, de la
+introduits par l’IA.                               recherche, de l’innovation et de la compétitivité
+À l’image des meilleures pratiques observées       d’un pays.
+à l’étranger, un immense chantier reste            L’un des actifs essentiels de la stratégie
+à mener dans les prochaines années pour            nationale pour l’IA (SNIA), feuille de route
+adapter la pédagogie de l’enseignement             interministérielle qui a été engagée à partir
+supérieur à l’IA, en en tirant tout le potentiel   de 2018 pour soutenir l’innovation et le
+possible tout en en maîtrisant les risques, y      déploiement de cette technologie, a été la
+36  la politiquede l’enseignement supérieur
+
+
+
+
+constitution et la structuration progressive                     essentiel de renforcer le cadre permettant de
+d’un écosystème d’excellence en formation                        retenir les talents étrangers en IA formés en
+et en recherche, notamment avec la mise en                       France, et d’en attirer davantage.
+place en 2024 de neuf pôles, les IA Clusters.
+                                                                 Il faut également renforcer l’interdisciplinarité
+L a p o l i t i q u e p u b l i q u e d e l’ I A d a n s l e s
+                                                                 e nt re l’ I A et de s dom a ine s priorit ai res
+prochaines années devra continuer à faire
+                                                                 comme l’ingénierie, la santé, l’énergie, le droit,
+porter ses efforts sur cette priorité, sous le
+                                                                 l’environnement ou la finance (formations dites
+pilotage de l’Agence de programmes dans le
+                                                                 « IA+X » ou « X+IA » selon la part que l’IA y tient).
+numérique de l’Institut national de recherche
+en informatique et en automatique (INRIA). En                    Il est enfin indispensable de développer les
+outre, l’excellence de la formation supérieure                   passerelles avec les entreprises, en veillant
+en IA et les interactions avec la recherche et                   à concilier les enjeux d’excellence et de
+l’innovation ne peuvent être conçues comme                       souveraineté. Il est en effet essentiel d’exposer
+pour une filière industrielle classique mais bien                les étudiants aux avancées de la recherche
+dans une logique qui permette à des acteurs                      privée en IA, aujourd’hui particulièrement en
+variés de développer des interactions fluides et                 pointe, de faciliter l’intervention d’ingénieurs
+facilitées par l’État.                                           et de chercheurs du secteur privé dans les
+                                                                 enseignements, et de développer les projets
+La Cour estime que, pour permettre une
+                                                                 communs entre laboratoires publics et
+transformation davantage structurelle, une
+                                                                 entreprises.
+nouvelle étape doit être franchie, qui passe
+notamment par quatre pistes d’action.                            Première étape dans ce chantier de
+La première tient à la nécessité de conduire un                  transformation, plusieurs formations et
+exercice prospectif sur les objectifs quantitatifs               modules pluridisciplinaires ont été ouverts ou
+et qualitatifs de besoins en personnel dans la                   le seront à court terme par les établissements
+formation supérieure et la recherche en IA et,                   lauréats d’appels à projets de France 2030,
+plus largement, pour les métiers scientifiques.                  en combinant l’enseignement de l’IA et de
+Cet exercice de gestion prévisionnelle des                       disciplines comme la santé et la biologie,
+emplois, des effectifs et des compétences                        l’environnement, les sciences de l’ingénieur,
+(GPEEC) doit pouvoir être reconduit très                         la cybersécurité, l’aéronautique, le droit, la
+régulièrement compte tenu de l’évolution                         gestion, l’économie ou les sciences sociales.
+rapide des technologies liées à l’IA (baisse                     Mais sur l’ensemble de ces pistes, l’essentiel
+par exemple des besoins en programmation                         reste à accomplir.
+informatique, ou recomposition complète des
+besoins en cybersécurité).                                       C - Anticiper les mutations
+                                                                 du marché du travail en termes
+La deuxième impose d’adopter une logique
+                                                                 d’offre et de contenu des formations
+d’investissement pluriannuelle, responsabilisant
+les acteurs et garantissant une cohérence des
+                                                                 initiales dans tous les secteurs
+objectifs et des financements dans la durée, avec                Un troisième domaine d’action concerne
+des évaluations régulières des performances.                     l’anticipation des mutations du marché du
+En particulier, dans l’objectif de renforcer                     travail en termes d’offre et de contenu des
+l’attractivité des formations concernées, il paraît              formations supérieures dans tous les secteurs.
+                                                                                               COUR DES COMPTES 37
+
+
+
+
+Au-delà des métiers scientifiques directement                      d’esprit critique, etc. Des instituts privés de
+liés à l’IA, l’impact de cette technologie sur                     formation supérieure mettent ainsi l’accent
+l’ensemble des champs professionnels appelle                       sur le développement chez leurs étudiants des
+à une remise à plat de l’offre et du contenu des                   aptitudes liées à la maîtrise des outils d’IA :
+formations initiales dispensées.                                   savoir trouver et exploiter l’outil le plus adapté
+                                                                   aux besoins ; limiter les risques d’erreur ou
+Nombre de formations, y compris académiques
+                                                                   de biais ; protéger les données sensibles ; ou
+de niveau licence, se trouvent, dans le
+                                                                   encore exercer son jugement professionnel.
+contexte de l’IA, exposées au risque de devenir
+                                                                   Ces compétences recherchées renforcent
+obsolètes ou de mal préparer les jeunes aux
+                                                                   l’employabilité des jeunes diplômés et limitent
+nouvelles attentes du marché du travail. Ainsi,
+                                                                   les risques de chômage.
+par exemple, la valeur ajoutée de formations
+académiques courtes de droit, d’économie, de                       En France, le nombre de jeunes concernés par
+gestion, d’administration, de lettres, de langues                  ce risque est d’autant plus élevé que, d’une
+ou encore de communication se voit remise en                       part, les filières académiques généralistes y
+question, dans la mesure où certaines tâches                       tiennent une place prépondérante par rapport
+auxquelles ces formations préparent – analyse                      aux filières professionnelles et techniques et,
+documentaire, rédaction, synthèse, traduction,                     d’autre part, la massification de ces filières
+génération de supports de communication,                           s’est opérée sur les niveaux de qualification
+ré d ac t i o n d e d o c u m e nt s st a n d a rd i s é s ,       intermédiaires ou dans des secteurs devenus à
+traitement administratif, etc. – peuvent être                      faible valeur ajoutée par rapport à l’IA.
+réalisées de façon de plus en plus performante
+                                                                   Ce chantier d’une ampleur inédite reste pour
+par des systèmes d’IA dont l’adoption par
+                                                                   l’essentiel à mener. Même si elle est éloignée
+les entreprises progresse rapidement. Les
+                                                                   des références des pays occidentaux, la
+professions du travail intellectuel « routinier »
+                                                                   recomposition effectuée par la Chine pour
+– postes « juniors » dans des fonctions de
+                                                                   renforcer l’adéquation entre les diplômes
+juristes, analystes, chargés d’étude, rédacteurs,
+                                                                   délivrés et les besoins des entreprises, dans un
+t rad u c te u r s , a s s i st a nt s ad m i n i st rat i f s ,
+                                                                   contexte de montée du chômage des jeunes, a
+financiers ou ressources humaines, comptables,
+                                                                   marqué les esprits : au-delà de la refonte des
+p ro g ra m m ate u r s i nfo r m at i q u e s , etc . –
+                                                                   contenus de l’ensemble des formations, ce
+apparaissent particulièrement exposées. Mais
+                                                                   pays a ainsi procédé à la fermeture en quatre
+avec la montée en puissance des outils d’IA,
+                                                                   ans de près d’un tiers des cursus universitaires
+des activités intellectuelles à plus forte valeur
+                                                                   (environ 12 000 programmes diplômants) dans
+ajoutée se trouvent aussi exposées à leur tour.
+                                                                   des secteurs qu’il considère comme saturés ou
+Les diplômés les mieux placés pour tirer parti                     dépassés à l’heure de l’IA, et à l’ouverture de
+de cette transformation du marché du travail                       l’ordre d’un quart de formations nouvelles (plus
+devront combiner une expertise solide, un                          de 10 000 programmes) sur des métiers jugés
+niveau de formation suffisamment élevé                             d’avenir. Les filières académiques ne sont pas
+et pluridisciplinaire, une maîtrise des outils                     les seules concernées par ce devoir d’inventaire,
+d’IA adaptés au secteur professionnel, une                         comme l’illustre la réflexion qui a commencé
+créativité et des compétences « humaines »                         à être engagée en Allemagne sur l’offre de
+indispensables – relationnelles, managériales,                     formation en alternance, afin d’identifier les
+38  la politiquede l’enseignement supérieur
+
+
+
+
+métiers techniques les plus menacés ou, au                  académiques d’excellence. En France, ces filières,
+contraire, les plus favorisés par la diffusion              qu’il s’agisse des grandes écoles (ingénieur,
+de l’IA. En particulier, les besoins en termes              commerce, sciences politiques etc.) ou de voies
+de supercalculateurs, centres de données ou                 sélectives des universités (médecine, certaines
+encore d’énergie électrique et de réseaux,                  filières de droit ou d’économie, certaines
+ouvrent des opportunités d’emploi d’un volume               doubles licences etc.) restent d’un volume
+inédit, y compris pour des profils de technicien            comparativement modeste (moins de 10 %
+ou de maintenance, auxquels il est essentiel que            d’une classe d’âge) par rapport à d’autres pays,
+l’offre de formation professionnelle s’adapte.              avec un taux de reflux à l’entrée considérable.
+Dans ce contexte, la Cour a appelé à adapter                L’accès aux études de médecine fournit une
+la formation initiale dans tous les secteurs et             illustration archétypique d’un système où l’hyper-
+anticiper les mutations du marché du travail. La            sélection à l’entrée ou dans les premières années
+prise de conscience de l’évolution des besoins en           – au surplus organisée de manière complexe
+compétences sur le marché du travail qu’implique,           et qui n’est ni homogène ni équitable selon
+à rythme accéléré, la révolution technologique              les territoires et les formations – avait conduit
+en cours, reste encore faible. Rien de structuré            à écarter une grande majorité des étudiants
+ni à la hauteur des enjeux n’a encore été pensé             qui s’y présentent, y compris des jeunes à haut
+ni mis en place pour répondre au défi que ces               potentiel et très motivés. La réforme conduite,
+bouleversements impliquent. L’identification des            avec la suppression du numerus clausus, illustre
+formations à adapter ou à fermer et des filières à          l’importance des enjeux liés à l’adaptation du
+encourager en réponse à l’émergence de l’IA est             contenu des formations et de leurs effectifs aux
+délicate et impose une veille proactive. La Cour            besoins des territoires et par spécialités, dans une
+a recommandé de cartographier l’évolution liée              perspective renouvelée par l’IA24.
+à l’IA des compétences et du marché de l’emploi             Les filières d’excellence, en veillant à ce que
+(« prospective emploi-compétences ») et de                  leurs enseignements intègrent pleinement
+passer en revue le contenu de l’ensemble des                les enjeux de maîtrise de la donnée et d’IA,
+formations supérieures à tous les niveaux et dans           gagneraient à toucher un plus grand nombre
+toutes les disciplines, afin d’adapter le volume et         de jeunes. Accroître progressivement le volume
+le contenu de chaque filière aux besoins nouveaux           de ces diplômés, notamment dans le domaine
+qui résultent de la diffusion de l’IA dans la société       scientifique, pour passer d’un flux compris
+et dans l’économie, étant précisé que ces revues
+                                                            aujourd’hui entre 6 et 10 % d’une génération à
+devraient être complétées en région afin de tenir
+                                                            15 %, 20 % ou même 25 %, sans compromettre
+compte de dynamiques territoriales.
+                                                            le niveau d’exigence, conduirait à mettre sur
+                                                            le marché du travail un nombre beaucoup
+D - Accroître le volume des filières                        plus élevé de scientif iques, ingénieurs,
+académiques d’excellence                                    chercheurs, etc. dont la société a besoin,
+Un quatrième domaine d’action touche                        tout en adaptant cette offre aux évolutions
+à l’accroissement du volume des filières                    qu’implique l’IA. Ce mouvement est facilité par
+
+
+24. Cour des comptes, L’accès aux études de santé : quatre ans après la réforme, une simplification indispensable,
+communication à la commission des affaires sociales du Sénat, décembre 2024 et Cour des comptes, Le troisième cycle
+des études de médecine, communication à la commission des affaires sociales du Sénat, octobre 2026.
+                                                                                                COUR DES COMPTES 39
+
+
+
+
+le fait que l’évolution de l’offre de formation                étant en général sensiblement plus élevé,
+au service des grands défis nationaux comme                    l’augmentation des effectifs de ces formations
+la réindustrialisation et la souveraineté, le                  pose aussi la question de leur financement.
+vieillissement de la population, la transition                 Le développement des bachelors proposés
+écologique ou l’IA, est au cœur de la nouvelle                 directement après l’obtention du baccalauréat
+génération de contrats d’objectifs, de moyens                  p a r d e p lu s d e p lu s d e g ra n d e s é co le s
+et de performance (COMP) qui commencent à                      d ’ i n g é n i e u r et d e co m m e rce, p o u r d e s
+structurer les relations entre l’État et certains              volumes croissants – et même devenus parfois
+établissements d’enseignement supérieur.                       supérieurs aux voies d’accès classiques par
+Une augmentation des effectifs de ces filières                 des classes préparatoires –, moyennant des
+suppose, pour ne pas compromettre leur                         frais de scolarité sensiblement plus élevés,
+niveau académique, de disposer, en amont, de                   illustre cet enjeu et, corrélativement, celui de
+viviers à haut potentiel suffisants et à même                  l’égalité des chances pour y accéder, même si
+d’y être orientés. Or cette excellence n’est pas               des mécanismes de bourses sont mis en place.
+suffisamment préparée par l’école, le collège                  Il fait peu de doute qu’une participation accrue
+et le lycée, notamment dans les matières                       des entreprises à de telles filières d’excellence
+scientifiques. Des exemples intéressants de                    sera l’une des solutions de l’équation : le succès
+parcours accélérés existent dans d’autres                      de la campagne de cofinancement des IA
+pays, par exemple l’Advanced Program ou le                     Clusters a montré que la demande du marché
+dispositif de Dual Enrollment aux États-Unis,                  était élevée.
+qui permettent dans le premier cas l’acquisition
+et la validation dès le lycée de crédits de                    E - Mieux impliquer l’enseignement
+l’enseignement supérieur, notamment dans les                   supérieur dans la formation tout
+domaines scientifiques, et dans le second une                  au long de la vie pour adapter les
+double inscription à l’université en parallèle du              compétences à la révolution de l’IA
+lycée, le Frühstudium en Allemagne, équivalent                 C o m m e l a C o u r l’a s o u l i g n é d a n s s o n
+à l’Advanced Program américain, ou le dispositif               rapport de novembre 2025 sur la SNIA, un
+des Further Mathematics A-levels au Royaume-                   c i n q u i è m e d o m a i n e d ’ac t i o n co n ce r n e
+Uni, qui est un programme en mathématiques                     l’adaptation, par la formation continue,
+de niveau supérieur proposé aux meilleurs                      d e s co m p éte n ce s d e s t rava i lle u r s n o n
+lycéens. La Cour a déjà souligné l’importance                  seulement aux bouleversements de l’IA, mais
+du « continuum bac -3 / bac +3 » qui doit                      aussi, plus généralement, à l’évolution des
+permettre à l’élève de préparer son avenir                     technologies et des connaissances 26 ainsi
+d’étudiant sans souffrir du manque de dialogue                 qu’au caractère de moins en moins linéaire
+entre les acteurs du monde scolaire et de                      des trajectoires professionnelles. La Cour a
+l’enseignement supérieur25. Des efforts restent                souligné que la révolution de l’IA appelait
+à réaliser pour progresser dans cette direction.
+                                                               à un effort sans précédent de formation
+Enfin, le coût des formations sélectives                       continue et d’accompagnement des mutations
+
+
+25. Cour des comptes, Accès à l’enseignement supérieur : premier bilan de la loi orientation et réussite des étudiants,
+communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, février 2020.
+26. Cour des comptes, La formation continue des médecins, communication à la commission des affaires sociales de
+l’Assemblée nationale, septembre 2024 et Cour des comptes, La formation continue des enseignants de l’enseignement
+public, référé au ministre de l’éducation nationale et de la jeunesse, juillet 2023.
+40  la politiquede l’enseignement supérieur
+
+
+
+
+professionnelles dans tous les secteurs                   de l’emploi et des compétences consacrés à l’IA
+économiques, y compris pour les « cols                    dans les branches professionnelles. Plusieurs
+blancs ». La question se pose du rôle que les             de ces branches ont déjà publié des rapports
+établissements d’enseignement supérieur,                  sur l’impact de l’IA sur leur secteur activité et
+notamment les universités qui ont développé               les besoins de formation qui en résultent.
+des centres d’excellence en matière d’IA,
+                                                          L’enjeu n’est pas seulement de permettre aux
+sont appelées à jouer dans ce domaine de la
+                                                          travailleurs d’acquérir une formation de base
+formation tout au long de la vie.
+                                                          à des systèmes d’IA de nature généraliste
+L’Agence de programmes dans le numérique                  (AI Literacy) mais aussi des compétences
+de l’INRIA a entrepris de cartographier l’offre           plus structurées et spécifiques à leur activité
+de formation continue en IA, qui apparaît très            (AI Augmented Professional) et de leur offrir
+en-deçà des besoins. Le plan Impulsion IA                 un accompagnement aux transformations
+engagé par l’État en septembre 2026 vise                  de leur métier et de leur secteur d’activité
+à soutenir la formation continue à l’IA pour              qui en découlent. Face à des mutations
+les salariés, les apprentis et les demandeurs             technologiques d’une telle ampleur et d’une
+d ’e m p l o i , n ot a m m e n t a u m o y e n d e l a   telle rapidité, un système décentralisé et
+plateforme publique et gratuite d’acculturation           responsabilisant pourrait s’avérer plus réactif
+Explore IA, la création d’une certification d’État        qu’un cadre structuré autour des notions
+sur l’utilisation professionnelle de l’IA, un             d’obligations de l’employeur, de droits
+parcours d’accompagnement à l’IA proposé                  individuels (compte personnel de formation) et
+aux demandeurs d’emploi par France travail,               d’organismes de formation et de financement
+ainsi qu’un appel à manifestation d’intérêt pour          mutualisés (opérateurs de compétences).
+multiplier les engagements de développement
+
+
+                                       Conclusion intermédiaire
+    L’intelligence artificielle constitue un défi structurant pour l’enseignement supérieur.
+    Elle transforme à la fois les pratiques pédagogiques, les modalités d’évaluation, les
+    compétences attendues et le contenu de nombreux métiers. L’enseignement supérieur
+    doit donc simultanément adapter ses méthodes d’enseignement, renforcer ses pôles
+    d’excellence en IA, former davantage de spécialistes, diffuser les compétences liées à l’IA
+    dans toutes les disciplines et développer massivement la formation continue. Le « mur
+    de formation » qui se profile concerne les étudiants autant que les actifs et appelle une
+    réponse urgente et beaucoup plus ambitieuse et structurée qu’aujourd’hui. Il est également
+    nécessaire d’accroître le volume des filières académiques d’excellence, notamment dans le
+    domaine scientifique, sans compromettre le niveau d’exigence et en veillant à ce que leurs
+    enseignements intègrent pleinement les enjeux de maîtrise de la donnée et d’IA.
+                                                                                                       COUR DES COMPTES 41
+
+
+
+
+4 - RENFORCER LA RESPONSABILITÉ DES UNIVERSITÉS
+ET ORGANISER LEUR DIFFÉRENCIATION
+En dépit des efforts indéniables du ministère,                     en l’état d’un écosystème aux prises avec ses
+des établissements, des enseignants et des                         difficultés. Dynamiser l’université en vue de
+personnels de soutien en vue d’améliorer le                        relever les défis de demain conduit désormais
+système universitaire, avec une implication                        à franchir de nouveaux paliers. La Cour identifie
+souvent exemplaire des acteurs, toutes les                         cinq pistes essentielles.
+initiatives prises ont conduit à un maintien
+
+    Schéma n° 4 : renforcer la responsabilité des universités et organiser leur différenciation
+
+
+                           Cinq pistes pour renforcer la responsabilité des universités
+                                         et organiser leur différenciation
+
+
+                                            A. Franchir une nouvelle étape dans l’autonomie
+                                                 et la responsabilité des établissements
+
+
+                                              B. Organiser la différenciation des universités
+                                          en fonction de leur vocation en matière de recherche
+
+
+
+                                           C. Approfondir l’ancrage territorial des universités
+
+
+
+
+                                               D. Repenser la gouvernance des universités
+
+
+
+                                   D. Mieux connaître et maîtriser les couts et les leviers de ressources
+                                           afin de sorti les universités de l’impasse financière
+
+
+
+             Source : Cour des comptes
+
+
+
+A - Franchir une nouvelle étape                                    progrès induits par la loi du 10 août 2007
+dans l’autonomie et la responsabilité                              relative aux libertés et responsabilités des
+des établissements                                                 universités (LRU), les universités restaient
+                                                                   bridées dans leur autonomie27.
+Dans sa note structurelle de 2021, la Cour
+constatait que le paysage universitaire avait                      Le chantier de l’autonomie et de la responsa­
+été profondément recomposé par un train                            bilisation des universités n’a pas connu de
+permanent de réformes mais, du fait de                             progrès significatifs depuis cinq ans. La mise en
+responsabilités mal définies et en dépit des                       œuvre contrariée de la loi de programmation
+
+
+27. Cour des comptes, Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note sur les enjeux
+structurels pour la France, octobre 2021.
+42  la politiquede l’enseignement supérieur
+
+
+
+
+sur la recherche de 2020 et les nouvelles                        B - Organiser la différenciation
+méthodes de contractualisation ont permis                        des universités en fonction de leur
+d’enregistrer quelques avancées 28 . Mais                        vocation en matière de recherche
+« l’acte II de l’autonomie » ne s’est pas produit :
+                                                                 Depuis la loi de 1984, les universités ont
+les universités n’ont aucune marge pour leur
+                                                                 connu plusieurs vagues de créations, de
+politique d’accueil des étudiants ; la gestion des
+                                                                 regroupements et de réorganisations qui
+ressources humaines reste largement soumise
+                                                                 ont accentué leurs différences 31. Sous une
+à des cadres et décisions qui leur échappent ;
+                                                                 même dénomination d’université coexistent
+l’autonomie immobilière a connu un coup d’arrêt,
+                                                                 aujourd’hui des établissements qui conduisent
+faute de moyens 29 et plus généralement la
+                                                                 une recherche de niveau mondial et orientent
+dépendance financière des universités bloque
+                                                                 leurs formations en conséquence quand
+tout mouvement. Les travaux de l’European
+                                                                 d’autres accueillent une part plus importante
+University Association sur l’autonomie des
+universités placent la France dans les toutes                    d’étudiants de premier cycle et concentrent
+dernières positions des 35 pays qu’elle a                        leurs forces de recherche sur quelques
+examinés. On ne peut tenir les universités pour                  disciplines. Cette différenciation résulte d’une
+responsables de leurs résultats lorsqu’elles ne                  politique assumée et de financements sélectifs,
+sont pas autonomes.                                              souvent extrabudgétaires, notamment au titre
+                                                                 des programmes d’investissements d’avenir, du
+Une nouvelle étape est aujourd’hui nécessaire,
+                                                                 plan Campus et de France 2030.
+pour renforcer à la fois l’autonomie et la
+responsabilité des universités. Ce mouvement                     Un paysage juridique complexe a émergé,
+doit permettre à chaque université, en fonction                  composé d’universités de droit commun,
+de son potentiel et du territoire, de décliner dans              d’établissements publics expérimentaux
+une stratégie propre les priorités nationales en                 (EPE)32 et de grands établissements Dès lors,
+matière tant d’enseignement supérieur que de                     la question des traits communs entre une
+recherche et d’innovation. Comme la Cour l’a                     université issue du modèle de 1984 et un
+déjà souligné, une maîtrise des moyens humains                   grand établissement portant le même nom
+et matériels, ainsi que des composantes de la vie                d’« université » est posée tant les écarts entre
+étudiante, ne va pas sans une évaluation régulière               eux sont patents. S’ajoute à cela que le paysage
+des résultats, dont les conséquences devront être                des EPE, dont la souplesse d’organisation
+tirées en termes managérial et financier. Cette                  a permis d’adapter la gouvernance, n’est
+autonomie ne doit pas non plus être incompatible                 pas sécurisé en droit : la question se pose
+avec la poursuite des efforts de mutualisation30.                en effet de la pérennité du dispositif, dont
+
+
+28. Cour des comptes, Les contrats d’objectifs, de moyens et de performance (COMP) conclus entre l’État
+et les établissements d’enseignement supérieur, audit flash, mars 2025.
+29. Cour des comptes, L’immobilier universitaire : du défi de la croissance à celui du transfert de propriété,
+rapport public thématique, octobre 2022.
+30. Cour des comptes, L’Agence de mutualisation des universités et des établissements d’enseignement supérieur ou de
+recherche, observations définitives, septembre 2026.
+31. Cour des comptes, Universités et territoires, rapport public thématique, février 2023.
+32. Cour des comptes, Les regroupements d’établissements d’enseignement supérieur et de recherche : premier bilan
+des établissements publics expérimentaux, observations définitives, février 2026.
+                                                                                                   COUR DES COMPTES 43
+
+
+
+
+l’expérimentation s’achève en 2028 ; à défaut                       C - Approfondir l’ancrage territorial
+d’une clarification législative avant cette                         des universités
+échéance, les établissements concernés se
+                                                                    Les diagnostics territoriaux du ministère
+trouveront dans l’incertitude quant au maintien
+                                                                    illustrent le rôle central des universités dans
+de leurs statuts, situation qui pourrait devenir
+                                                                    l’organisation des territoires. Cette vocation
+inextricable.
+                                                                    doit être placée au cœur des politiques à venir.
+Dans la continuité de sa note structurelle                          Trois priorités peuvent être distinguées.
+précitée de 2021, la Cour a proposé, dans
+                                                                    La première impose d’approfondir les liens
+sa note de novembre 2026 sur la politique
+                                                                    avec les collectivités territoriales. Partenaires
+publique en faveur de la recherche et de
+                                                                    indispensables des universités, celles-ci
+l’innovation 33, une organisation du paysage
+                                                                    consacrent chaque année environ 1,5 Md€ à
+u n i v e r s i t a i r e e n t r o i s c até g o r i e s , n o n
+                                                                    l’enseignement supérieur et à la recherche.
+hiérarchisées : quelques universités à haute
+                                                                    Leur action est toutefois dispersée. Les
+intensité de recherche, concentrant deux-tiers
+                                                                    régions, confortées dans leur rôle de chefs
+à trois-quarts des financements en faveur
+                                                                    de file territoriaux par les lois du 27 janvier
+de la recherche publique, des universités de
+                                                                    2014 de modernisation de l’action publique
+recherche régionales, davantage ancrées dans
+                                                                    territoriale et d’affirmation des métropoles
+leur territoire, et des établissements consacrés
+                                                                    (MAPTAM), du 7 août 2015 portant nouvelle
+à l’enseignement. Cette perspective vise à faire
+                                                                    organisation territoriale de la République
+coïncider une différenciation déjà à l’œuvre
+                                                                    (NOTRe) et du 5 septembre 2018 pour la
+avec une organisation clarifiée et assumée.
+                                                                    liberté de choisir son avenir professionnel 34,
+Des « collèges universitaires » pourraient                          conduisent leurs propres politiques sans
+ainsi mettre l’accent sur la formation et la                        toujours assurer une coordination satisfaisante
+transmission des savoirs pour les étudiants                         avec les autres collectivités ni entretenir avec
+dont la vocation première n’est pas d’être au                       les universités de relations très structurées35.
+contact des derniers développements de la                           La loi de programmation de la recherche a
+recherche, mais d’acquérir les compétences                          amorcé une évolution en prévoyant un volet
+nécessaires aux métiers de demain. Afin de                          territorial dans les contrats de site conclus
+développer l’offre de formations techniques,                        entre l’État et les regroupements universitaires,
+certains collèges universitaires pourraient                         associant la région et éventuellement d’autres
+prendre la forme d’« instituts de technologie »,                    collectivités. La nouvelle génération de COMP
+sur le modèle d’exemples internationaux                             qui a commencé à être mise en œuvre en
+reconnus (États-Unis, Allemagne). Dans une                          2026 renforce cet effort de territorialisation.
+perspective longue, les régions pourraient jouer                    Il reste néanmoins à faire des collectivités
+un rôle prépondérant dans le développement                          des partenaires proactifs de la stratégie
+de ces collèges universitaires.                                     universitaire. Les régions disposent déjà
+
+
+33. Cour des comptes, La politique en faveur de la recherche et de l’innovation : simplifier l’organisation, mobiliser tous
+les leviers d’efficacité, note sur les enjeux structurels pour la France, décembre 2026.
+34. Cour des comptes, L’Office national d’information sur les enseignements et les professions (Onisep), observations
+définitives, mars 2024.
+35. Cour des comptes, Universités et territoires, rapport public thématique, février 2023.
+44  la politiquede l’enseignement supérieur
+
+
+
+
+des schémas régionaux de l’enseignement                         qui devrait appeler une coopération étroite
+supérieur, de la recherche et de l’innovation                   entre collectivités, universités et centres
+(SRESRI), mais leur participation à la définition               régionaux des œuvres universitaires et
+de l’offre de formation demeure limitée. Le                     scolaires (CROUS)36.
+même effort est nécessaire pour la vie étudiante,
+
+
+
+                           Le rôle essentiel des Länder dans le pilotage
+                                   des universités en Allemagne
+              L’Allemagne offre un point de comparaison utile. L’enseignement supérieur
+              relève de la compétence des Länder, souverains en matière culturelle
+              et éducative. Les universités y sont autonomes, mais leur stratégie
+              s’inscrit dans les lois universitaires des Länder (Landeshochschulgesetze),
+              qui disposent de compétences importantes de pilotage et de gestion,
+              notamment en matière de recrutement. Une coordination avec le niveau
+              fédéral est assurée notamment par la Gemeinsame Wissenschaftskonferenz
+              (GWK), mais l’accord des Länder demeure nécessaire lorsque les universités
+              sont directement concernées. Cette répartition se retrouve dans le
+              financement : environ 75 % des ressources des établissements publics
+              d’enseignement supérieur proviennent des Länder, 15 % de l’État fédéral
+              et 10 % de financements tiers, principalement pour la recherche. Le poids
+              politique et économique des Länder est donc sans commune mesure avec
+              celui des régions françaises, sans que l’autonomie universitaire soit pour
+              autant remise en cause ; cette organisation produit toutefois de fortes
+              disparités régionales.
+
+
+
+La deuxième priorité tient à la nécessité de                    Le Royaume-Uni dispose à cet égard de
+mesurer l’impact économique des universités.                    mesures plus régulières, jusqu’à l’évaluation
+À la fois employeuse, acheteuse, pôle de                        de l’impact global du système universitaire. La
+consommation, productrice de compétences                        Cour a déjà appelé à créer un cadre commun
+et actrice de l’innovation, une université                      d’évaluation permettant des comparaisons
+ne peut être considérée comme un simple                         entre établissements et territoires37.
+poste de dépense. Les études d’impac t
+                                                                Enfin, le renforcement de l’action déconcentrée
+économique se multiplient mais reposent
+                                                                de l’État est une priorité. Une circulaire de
+sur des méthodes hétérogènes et alimentent
+                                                                2021 a créé, dans sept régions académiques, la
+encore peu la contractualisation ou les règles
+                                                                fonction de « recteur délégué à l’enseignement
+de financement.
+                                                                supérieur, à la recherche et à l’innovation ».
+
+
+
+36. Cour des comptes, La contribution de vie étudiante et de campus, rapport d’initiative citoyenne, mai 2025.
+37. Cour des comptes, Universités et territoires, rapport public thématique, février 2023.
+                                                                                                 COUR DES COMPTES 45
+
+
+
+
+Cette fonction est cependant restée fragile                       décision. Les EPE et grands établissements
+j u s q u ’à l a c i r c u l a i r e d ’a o û t 2 0 2 5 q u i ,   ont bénéficié d’une plus grande liberté pour
+reconnaissant l’excès de centralisation, place les                redéfinir leur gouvernance, sans toujours
+recteurs et leurs délégués en première ligne pour                 échapper à ces difficultés. Ces architectures
+la contractualisation, avec des leviers tels que                  peuvent parfois fragiliser l’unité de gestion
+les capacités d’accueil, la carte des formations                  jusqu’à provoquer des crises de gouvernance,
+ou les crédits immobiliers. Dix contrats ont été                  et imposer une administration provisoire39. La
+signés en 2026 selon cette nouvelle formule. Si la                décentralisation interne est inévitable dans
+décision était prise de confirmer cette fonction,                 une université de 40 000 ou 60 000 étudiants ;
+il conviendrait de définir plus précisément les                   elle devient problématique lorsque plusieurs
+compétences du recteur délégué pour qu’il                         niveaux peuvent inter venir sur la même
+soit pleinement chargé de l’écosystème de                         décision sans qu’aucun ne soit clairement
+l’enseignement supérieur et de la recherche                       responsable du résultat.
+sur son territoire. Doté, par redéploiement,
+                                                                  S’inspirant des meilleures pratiques observées
+d’équipes adaptées, il serait le responsable au
+                                                                  à l’étranger, notamment en Allemagne, aux
+niveau déconcentré de la mise en œuvre de la
+                                                                  États-Unis ou au Royaume-Uni, une réforme
+politique de l’enseignement supérieur, disposant
+                                                                  devrait rechercher moins la concentration
+d’une véritable capacité de négociation avec
+                                                                  du pouvoir au sein de l’établissement que
+les universités et les collectivités. Une telle
+                                                                  sa clarification. Un conseil d’administration
+organisation pourrait être expérimentée avant
+                                                                  et un président pleinement responsables de
+d’être étendue, le cas échéant, à l’ensemble des
+                                                                  la stratégie, des ressources et des résultats
+régions académiques38.
+                                                                  pourraient coexister avec un sénat académique
+                                                                  doté de compétences propres en matière de
+D - Repenser la gouvernance                                       formation et, pour les universités concernées,
+des universités                                                   de recherche. Les facultés ou composantes
+La gouvernance universitaire soulève des                          exerceraient des responsabilités explicitement
+difficultés largement identifiées mais rarement                   déterminées ou déléguées. Cette architecture
+traitées de manière globale. Les conseils                         permettrait de concilier autonomie, collégialité
+d’administration sont pléthoriques et leur                        et cohérence de décision, tout en confortant la
+responsabilité diluée. Certaines universités                      capacité des universités à exercer pleinement
+comptent plus d’une quinzaine de vice -                           leurs responsabilités. L’essentiel de ces
+présidents. À cet exécutif s’ajoute un conseil                    questions d’organisation pourrait relever
+académique réunissant la commission de                            des établissements. La décision du Conseil
+la formation et de la vie universitaire et la                     constitutionnel du 15 octobre 2026, qui a
+commission de la recherche, qui disposent de                      déclassé dans le domaine réglementaire
+compétences parfois plus importantes que                          plusieurs dispositions du code de l’éducation
+le conseil académique plénier. L’ensemble                         touchant à la gouvernance universitaire, pourra
+dilue les responsabilités et allonge la prise de                  faciliter une telle évolution.
+
+
+38. La Cour reviendra dans un prochain rapport sur ce sujet.
+39. Cf. par exemple Cour des comptes, L’université d’Évry-Paris-Saclay, observations définitives, févier 2025, et Cour des
+comptes, L’établissement public d’aménagement Paris-Saclay, rapport portant sur une entreprise publique, juillet 2026.
+46  la politiquede l’enseignement supérieur
+
+
+
+
+                                                        Cette clarification suppose aussi de reconnaître
+      Les « sénats académiques »                        pleinement la place du directeur général
+      dans les modèles étrangers                        des services (DGS). Placé sous l’autorité du
+                                                        président, sa responsabilité dans l’organisation
+   D a n s d e n o m b re u s e s u n i ve r s i té s
+                                                        et la mise en œuvre des décisions le place
+   étrangères, le sénat académique porte
+                                                        au cœur de la gouvernance. La comparaison
+   la légitimité propre de la communauté
+                                                        avec les directeurs généraux des collectivités
+   universitaire sur les questions
+                                                        territoriales souligne le décalage entre
+   académiques, tandis que le conseil
+                                                        l’é te n d u e d e s e s r e s p o n s a b i l i té s , d e s
+   d’administration ou de gouvernance
+                                                        compétences requises pour assurer sa fonction,
+   traite de la stratégie générale, du
+                                                        et sa reconnaissance statutaire. L’absence
+   budget, du patrimoine et du contrôle de
+                                                        d’accès de ces DGS à la catégorie A+ ou à la
+   l’exécutif. À University College London,
+                                                        qualité d’administrateur de l’État, même au sein
+   le Council gouverne l’établissement et
+                                                        de très grandes universités, est difficilement
+   l’Academic Board constitue l’autorité
+                                                        justifiable et devrait être corrigée.
+   académique supérieure. À Berkeley,
+   l’Academic Senate s’inscrit dans la                  Enfin, la désignation du président, aujourd’hui
+   « gouvernance partagée » et dispose                  par élection, est à revoir. Les campagnes
+   de compétences importantes sur les                   électorales sont longues, souvent fortement
+   cursus, l’admission, les diplômes et les             p o l a r i s a n te s , e t p e u v e n t s u s c i te r d e s
+   standards académiques. À la Humboldt-                tensions durables. Le mandat de quatre ans,
+   Universität de Berlin, le sénat intervient           même renouvelable, est court au regard du
+   plus largement encore, notamment                     temps nécessaire à la définition et la mise
+   sur la planification structurelle, le                en œuvre d’une stratégie universitaire :
+   budget, l’organisation des facultés et               contractualisation, transformation de l’offre
+   l’ouverture des formations. Les facultés             de formation, immobilier, politique scientifique
+   ou composantes n’y disparaissent                     ou réorganisation des composantes produisent
+   pas. En Allemagne, elles disposent de                leurs effets sur une durée supérieure à quatre
+   compétences propres, mais le sénat                   ans. À l’image de pratiques observées dans
+   central conserve la capacité d’arbitrer              plusieurs pays, il pourrait être envisagé
+   les choix structurants. À University                 que le président ne soit plus élu à l’issue
+   College London, l’organisation                       d’une compétition interne, mais recruté
+   procède par délégations explicites                   par une procédure ouverte, nationale voire
+   de l’Academic Board vers les Faculty                 internationale, comme le font déjà en France
+   Boards et les départements. À Berkeley,              les grandes écoles. Un comité de sélection
+   la forte décentralisation entre campus,              a s s o c i a n t m e m b r e s d e l’ u n i v e r s i té e t
+   Colleges, Schools et Departments est                 personnalités extérieures indépendantes serait
+   compensée par la distinction entre une               chargé d’examiner les candidatures ; la décision
+   chaîne administrative et une chaîne                  finale reviendrait au conseil d’administration
+   académique.                                          après avis du sénat académique. Un mandat
+                                                        unique, d’une durée supérieure à quatre ans,
+                                                        pourrait accompagner cette évolution.
+                                                                                                  COUR DES COMPTES 47
+
+
+
+
+E - Mieux connaître et maîtriser                                En l’absence de comptabilité analytique
+les coûts et les leviers de ressources                          opérationnelle et du fait d’un contrôle interne
+afin de sortir les universités                                  encore perfectible42, il est difficile de savoir si
+de l’impasse financière                                         le coût de ces formations excède la ressource
+                                                                qu’elles procurent. Plus généralement,
+Face aux difficultés financières que rencontrent
+                                                                l’absence de données financières homogènes
+les universités, une augmentation significative
+                                                                fragilise aussi bien les décisions de gestion des
+des ressources publiques est peu probable. Les
+                                                                établissements que les arbitrages de l’État.
+universités doivent développer leurs ressources
+propres.                                                        Disposer du coût complet des formations, de
+                                                                même que des coûts par champs disciplinaires,
+L’augmentation des droits d’inscription est                     est indispensable. C’est à ce prix que les
+souvent considérée comme le principal levier
+                                                                universités pourront mieux piloter leur masse
+de hausse des ressources et a été examinée
+                                                                salariale. L’outil « projet connaissance des
+en détail par le rapport de juin 2026 issu des
+                                                                coûts des activités » (P2CA) déployé dans les
+assises sur le financement des universités. En
+                                                                établissements de l’enseignement supérieur va
+supposant qu’une augmentation des droits
+                                                                dans ce sens. Les bonnes pratiques identifiées
+soit votée par le législateur et validée par le
+                                                                au sein des établissements d’enseignement
+Conseil constitutionnel, le montant dégagé
+                                                                supérieur publics ou privés doivent être
+par chaque université constituerait un apport
+                                                                diffusées.
+certes appréciable mais il ne permettrait pas
+de combler l’essentiel des besoins à couvrir.                   Les financements tirés de la recherche, pour
+Compte tenu des difficultés financières                         les universités concernées, de fondations et
+rencontrées par certains étudiants40, le risque                 œuvres philanthropiques ou encore d’une
+existe également que nombre d’entre eux                         participation accrue des entreprises partenaires
+renoncent à poursuivre leurs études, avec un                    apparaissent comme les leviers les plus à
+effet d’éviction sur les recettes.                              même de changer la donne. Si un programme
+                                                                d’investissements pour l’enseignement
+L’apprentissage en alternance, la formation tout
+                                                                supérieur succédait à France 2030, il devrait
+au long de la vie et les diplômes universitaires,
+                                                                s’accompagner d’une réflexion sur le caractère
+créés et délivrés par les universités, sous leur
+                                                                pérenne des transformations attendues.
+propre responsabilité, afin de proposer des
+formations spécialisées ou complémentaires                      Mais il ne suffit pas d’augmenter les ressources
+répondant à des besoins spécifiques de                          des universités pour résorber leurs difficultés
+formation ou de professionnalisation, sont                      financières structurelles. Pour éviter un
+un autre gisement potentiel de ressources.                      financement à l’aveugle, il faut l’éclairer par
+Cependant, les montants en jeu représentent                     une stratégie nationale reposant sur des choix
+là encore une très faible part des ressources                   et arrêtant des priorités suffisamment peu
+globales comparativement à la SCSP41.                           nombreuses pour qu’elles restent pertinentes.
+
+
+40. Cour des comptes, « Le soutien de l’État à la vie étudiante », in Rapport public annuel, février 2022.
+41. Cour des comptes, La formation en alternance, rapport public thématique, juin 2022.
+42. Cour des comptes, Le contrôle interne dans les universités : un déploiement inégal, un pilotage à renforcer, des
+bénéfices opérationnels à valoriser, observations définitives, janvier 2026.
+48  la politiquede l’enseignement supérieur
+
+
+
+
+Il importe de répondre d’abord aux grands            e n te r m e s d ’ i n s e r t i o n p rofe s s i o n n e lle
+enjeux en termes d’orientation des étudiants,        et, inversement, freiner le développement
+de réduction de l’échec et d’accroissement de        de filières généralistes à fort taux d’échec
+l’efficacité des formations, avant d’envisager       et faibles débouchés, tout particulièrement
+sur quel modèle économique construire                dans un contexte où l’irruption de l’IA va
+l’équilibre financier des universités. La question   contribuer à accélérer certaines tendances
+de l’efficience de l’allocation des moyens doit      observées. Les nouveaux contrat d’objectifs,
+être liée aux choix de formation proposés            de moyens et de performance (COMP), dont
+par les établissements afin de favoriser les         la généralisation est prévue en 2027, doivent
+filières d’excellence, en par ticulier dans          venir à l’appui d’une telle stratégie d’autant
+l’objectif de maintenir le potentiel scientifique    plus qu’ils constituent pour chaque université
+de la nation avec un renouvellement nécessaire       un instrument sur mesure.
+des générations, et les plus performantes
+
+
+                                   Conclusion intermédiaire
+   Les universités doivent franchir une nouvelle étape. Leur autonomie – donc leur responsabilité
+   – reste incomplète, notamment en matière d’accueil des étudiants, de ressources humaines,
+   de patrimoine et de financement. Leur différenciation est désormais une réalité qu’il convient
+   d’organiser en fonction de leur vocation en matière de recherche. Leur vocation territoriale
+   doit être renforcée, leur gouvernance clarifiée et leur financement mieux adapté à leurs
+   missions et à leur environnement, ce qui suppose la mise en place d’une comptabilité
+   analytique. L’enjeu est moins de concentrer les pouvoirs au sein des établissements que de
+   mieux identifier les responsabilités et de permettre à chaque établissement de définir en
+   propre une stratégie cohérente.
+                                                                                                     COUR DES COMPTES 49
+
+
+
+
+5 - FIXER LE CAP STRATÉGIQUE DE L’ENSEIGNEMENT SUPÉRIEUR
+POUR LES CINQ PROCHAINES ANNÉES
+L’enseignement supérieur a besoin, pour se                     de la présente note, mais devrait également
+réformer, de voir loin. Il lui faut pour cela une              répondre à trois impératifs stratégiques
+stratégie nationale qui s’attèle aux leviers                   incontournables.
+d’action évoqués dans les parties 2, 3 et 4
+
+               Schéma n° 5 : stratégie interministérielle de l’enseignement supérieur
+
+
+                             Fixer le cap stratégique de l’enseignement supérieur
+                                        pour les cinq prochaines années
+
+                                                        Développer et affermir l’excellence
+                                             des voies techniques, professionnelles et d’apprentissage
+
+                  Trois leviers                         Adapter l’enseignement supérieur
+                    d’action                        à la révolution de l’intelligence artificielle
+
+                                                    Renforcer la responsabilité des universités
+                                                        et organiser leur différenciation
+
+                                                  Définir une doctrine sur le rôle du baccalauréat
+                                             et les conditions d’entrée dans l’enseignement supérieur
+                      Trois
+                                                             Après un pic dans cinq ans,
+                   impératifs
+                                            se préparer à l’enjeu du déclin de la démographie étudiante
+                  stratégiques
+                                                     Définir un cap pour l’internationalisation
+                                                           de l’enseignement supérieur
+
+
+                  >> Doter la France d’une stratégie interministérielle de l’enseignement supérieur
+                            en cohérence avec les priorités de recherche et d’innovation
+
+
+             Source : Cour des comptes
+
+
+
+A - Définir une doctrine sur le rôle du                        juillet 2026) ou internationales (notamment
+baccalauréat et les conditions d’entrée                        celles tirées des résultats des tests PISA, TIMMS
+dans l’enseignement supérieur                                  et, pour les étudiants, TIMMS Advanced) ont
+                                                               mis en avant la chute préoccupante du niveau
+L a st raté g i e n at i o n ale n e p o u r ra fa i re
+                                                               de français et de mathématiques des jeunes qui
+l’économie d’une réflexion approfondie sur
+                                                               se dirigent vers l’enseignement supérieur43.
+le niveau des néo-bacheliers. De nombreuses
+études françaises (par exemple celle de                        Le baccalauréat, en tant que premier diplôme
+l’Observatoire des sciences et techniques de                   de l’enseignement supérieur, et ses épreuves
+
+
+
+43. Comme la Cour l’a déjà souligné, le socle des connaissances indispensables se construit dès le primaire. Voir Cour
+des comptes, L’enseignement scolaire : tirer parti du dividende démographique pour améliorer la performance éducative,
+note sur les enjeux structurels pour la France, novembre 2026, et Cour des comptes, L’enseignement primaire, rapport
+public thématique, mai 2025.
+50  la politiquede l’enseignement supérieur
+
+
+
+
+terminales, ne jouent plus leur rôle de filtre                   garantir non l’accès pour tous à n’importe
+dans l’accès à l’enseignement supérieur. Il                      quelle filière, mais la réussite de chacun dans
+paraît nécessaire d’ouvrir une discussion sur sa                 une filière adaptée à ses capacités et aux
+valeur, son coût et son rôle social. Le devenir du               besoins de la société.
+baccalauréat doit faire l’objet d’un débat public.
+
+L a véritable dif f iculté qu’une stratégie                      B - Après un pic dans cinq ans,
+nationale doit s’efforcer de résoudre n’est pas                  se préparer à l’enjeu du déclin
+seulement de nature pédagogique. Depuis                          de la démographie étudiante
+la loi du 12 novembre 1968 d’orientation de                      Entre 1960 et 2025, le nombre d’étudiants
+l’enseignement supérieur, dite « loi Faure »,                    inscrits est passé de 310 000 à plus de trois
+toute mesure susceptible d’instaurer une                         millions. Il devrait passer à 3,1 millions en
+sélection généralisée à l’entrée de l’université                 2028 puis atteindre un pic de de 3,2 millions
+a été écartée au nom d’une démocratisation                       à horizon 2032-2033. Après quoi, une décrue
+qui promeut davantage l’égalité d’accès que                      des effectifs, déjà à l’œuvre dans le primaire
+l’égalité des chances, toutefois non sans                        et le secondaire, devrait intervenir dans le
+disparités sur le territoire44. Le statu quo n’est               supérieur. Quelques études et extrapolations
+pas tenable. Certains systèmes étrangers                         laissent entendre qu’il y aurait entre 2,2 et 2,5
+méritent examen. L’Allemagne par exemple                         millions d’étudiants en 2050-2060 à population
+conditionne l’accès aux filières académiques les                 d ’é t u d i a n t s é t r a n g e r s é g a l e, m a i s c e s
+plus recherchées à la note obtenue à l’Abitur ;                  tendances doivent être affinées, en l’absence
+au Royaume-Uni, seul environ un jeune en                         d’études officielles permettant de définir les
+fin de lycée sur trois accède à l’université et                  évolutions démographiques de la population
+l’entrée dans les filières les plus réputées                     étudiante au-delà de l’horizon 2034 au niveau
+est extrêmement sélectif. Dans ces pays,                         national, par territoire, et par filières. Il s’agit
+excellence, mérite et exigence vont de pair.                     pourtant d’un sujet central pour l’avenir de
+La stratégie nationale de l’enseignement                         l’enseignement supérieur et de nombreuses
+s u p é r i e u r d ev ra d o n c ré p o n d re à t ro i s       mesures anticipatrices sont à prendre au plus
+questions, dont aucune ne peut être traitée                      tôt.
+séparément : quelle exigence de niveau est                       Surtout, la contraction démographique ne
+attendue au sortir du lycée ? quelle valeur                      sera pas également répartie sur le territoire :
+donner au baccalauréat, entre certificat                         les établissements d’enseignement supérieur
+d ’é t u d e s e t d i p l ô m e s é l e c t i f ? q u e l l e   des grandes métropoles, où se concentrent
+différenciation instaurer dans le parcours                       la majorité des étudiants, seront touchés
+d’entrée dans le supérieur selon les acquis réels                tardivement par rapport à ceux de régions
+des candidats et l’excellence des formations ?                   moins attractives, où une déprise est déjà
+Les réponses doivent fixer la nature de la                       observable. Cette inégalité territoriale mérite
+démocratisation de l’enseignement supérieur :                    d’être anticipée. Il y a urgence à planifier les
+
+
+44. Cour des comptes, « L’accès des jeunes des territoires ruraux à l’enseignement supérieur : l’exemple du Grand Est et
+de la Bourgogne-Franche-Comté », in Rapport public annuel, mars 2025 et Cour des comptes, L’enseignement supérieur
+et la recherche dans les outre-mer, rapport public thématique, novembre 2024.
+                                                                                                COUR DES COMPTES 51
+
+
+
+
+conséquences de ce phénomène qui aura                          étrangers qui ont obtenu le baccalauréat en
+un impact sur les maquettes de formations,                     France (114 000 en 2024-25) des étudiants
+les recrutements d’enseignants, les                            en mobilité internationale (329 000, soit 12 %
+investissements immobiliers, le calcul des                     des étudiants), cette seconde catégorie étant
+dotations budgétaires ou les ressources                        en général utilisée pour apprécier l’attractivité
+issues des droits d’inscription. En outre,                     de l’enseignement supérieur d’un pays. La
+des phénomènes de concurrence entre                            France était le deuxième pays d’accueil en
+établissements pour la captation des étudiants                 1980, derrière les seuls États-Unis. Elle est
+pourraient voir le jour et nécessiter une                      désormais au huitième rang, notamment
+régulation.                                                    derrière le Canada, l’Allemagne et la Turquie.
+                                                               La stratégie interministérielle Bienvenue
+Enfin, il importe de corréler les études sur la
+                                                               en France, engagée fin 2018, a lancé une
+démographie étudiante avec une connaissance
+                                                               dynamique qui s’est essoufflée 45. Les labels
+sur la longue durée des départs à la retraite
+                                                               ad hoc et les droits d’inscription différenciés
+des enseignants. Cet impératif nécessite de
+                                                               n’ont pas suffi à répondre aux questions
+consolider les efforts en matière de GPEEC
+                                                               que soulève la présence d’un demi-million
+des personnels enseignants, afin d’adapter
+                                                               d’étudiants étrangers. L’objectif quantitatif
+l’offre aux besoins, y compris par champs
+                                                               de 500 000 étudiants n’est pas, en soi, une
+disciplinaires. Les COMP pourraient être des
+                                                               stratégie et plusieurs questions restent en
+outils décisifs pour préparer, au cas par cas, les
+                                                               suspens.
+transformations qui s’annoncent.
+                                                               Il convient tout d’abord d’établir les finalités
+C - Définir un cap                                             de l’accueil : stratégie d’influence (former par
+pour l’internationalisation                                    exemple les élites étrangères francophones et
+de l’enseignement supérieur                                    francophiles de demain), objectif économique
+                                                               (créer un réservoir de main-d’œuvre qualifiée
+L’internationalisation de l’enseignement
+                                                               dans des domaines prioritaires), renforcement
+supérieur est un enjeu structurant, et même
+                                                               des liens européens, ou objectif académique
+vital dans le cas des écoles de commerce et
+                                                               (attirer les meilleurs talents scientifiques,
+d’ingénieurs, dont les nombreux étudiants
+                                                               et ainsi constituer une filière d’immigration
+internationaux sont sélectionnés et paient des
+                                                               choisie).
+droits d’inscription. Pour l’année universitaire
+2024-25, plus de 443 000 étudiants étrangers                   Toute stratégie doit établir un lien entre la
+étaient inscrits dans l’enseignement supérieur                 fo r m at i o n d e s ét u d i a nt s e u ro p é e n s et
+français, en augmentation de 17 % en cinq                      internationaux et les besoins économiques
+ans. Ils représentent près de 15 % des effectifs               ou scientifiques de la nation. Dans
+étudiants en France et 63 % d’entre eux sont                   certaines disciplines scientifiques, le taux
+en université. Un tel volume se rapproche                      d’internationalisation est de plus de 50 % au
+de l’objectif fixé à 500 000 étudiants en                      niveau du master, comme en électronique,
+2027. Il convient de distinguer les étudiants                  en génie civil , en mathématiques et en
+
+
+
+45. Cour des comptes, Une évaluation de l’attractivité de l’enseignement supérieur français pour les étudiants
+internationaux, rapport d’évaluation de politique publique, mai 2025.
+52  la politiquede l’enseignement supérieur
+
+
+
+
+informatique, sans que l’on sache si cela                        être présentée aux commissions compétentes
+répond à un besoin. Ces situations peuvent                       du Parlement. Depuis la publication d’une
+aussi s’expliquer par la désaffection croissante                 première stratégie en 2015, le ministère
+des étudiants français pour cer taines                           n’a respecté ni son obligation de révision
+matières, notamment scientifiques. Dans les                      quinquennale ni celle de l’information biennale
+disciplines sensibles (intelligence artificielle,                du Parlement. En outre, peu des orientations
+cryptographie, technologies duales, etc.),                       proposées par la stratégie de 2015 ont été
+l’ouverture internationale doit composer                         suivies. Le besoin d’actualisation est patent.
+avec la protection du potentiel scientifique et                  Depuis six ans, la France ne dispose d’aucun
+technique de la nation. Ce sujet, délicat et qui                 document stratégique actualisé pour définir
+touche aux questions de souveraineté, ne peut                    les orientations pluriannuelles de son système
+être laissé aux seuls établissements.                            d’enseignement supérieur 46 . Les COMP
+                                                                 conclus avec les établissements ne sauraient
+Enfin, la question de l’accueil durable des
+                                                                 compenser l’absence de stratégie nationale.
+diplômés est tout aussi structurante. Aucune
+cible n’est fixée sur la proportion des étudiants                En cohérence avec le cap fixé en matière de
+internationaux formés en France qui devrait                      recherche et d’innovation47 et dans un cadre
+y demeurer pour travailler. Il faut déterminer                   compatible avec l’impératif de redressement
+si la France les forme pour son marché                           des finances publiques, la stratégie nationale
+du travail ou pour celui des pays d’origine                      en matière d’enseignement supérieur doit
+dans une logique de co-développement. Il                         définir un petit nombre de priorités fermement
+faut aussi évaluer les risques de formation, y                   pilotées. Il conviendrait, contrairement à la
+compris d’étudiants français qui effectuent                      première édition, d’en confier la préparation
+des mobilités internationales, au profit de pays                 à un échelon interministériel. L’avenir de
+concurrents.                                                     l’enseignement supérieur engage tous les
+                                                                 ministères, à commencer par ceux chargés
+D - Doter la France d’une stratégie                              de l’éducation nationale, de l’économie, des
+interministérielle de l’enseignement                             armées, de la santé, de l’agriculture, du travail
+supérieur en cohérence avec les                                  et de l’emploi, ou encore de la culture.
+priorités de recherche et d’innovation
+La loi du 22 juillet 2013 relative à
+l’enseignement supérieur et à la recherche,
+dite « loi Fioraso », dispose qu’une stratégie
+nationale de l’enseignement supérieur
+comportant une programmation pluriannuelle
+des moyens soit élaborée et révisée tous les
+cinq ans sous la responsabilité du ministre
+chargé de l’enseignement supérieur. Elle doit
+
+
+46. Cour des comptes, La direction générale de l’enseignement supérieur et de l’insertion professionnelle et la direction
+générale de la recherche et de l’innovation, référé au Premier ministre et observations définitives, février 2026.
+47. Cour des comptes, La politique en faveur de la recherche et de l’innovation : simplifier l’organisation, mobiliser tous
+les leviers d’efficacité, note sur les enjeux structurels pour la France, décembre 2026.
+                                                                               COUR DES COMPTES 53
+
+
+
+
+                                Conclusion intermédiaire
+Dans un contexte des finances publiques difficile, les trois grandes transformations que sont
+le développement et l’affermissement de l’excellence des voies techniques, professionnelles
+et d’apprentissage, l’adaptation de l’enseignement supérieur à la révolution de l’intelligence
+artificielle et la dynamisation de l’université pour relever les défis de demain, ne peuvent
+procéder d’une succession de mesures ponctuelles. La France ne dispose plus, depuis la
+stratégie de 2015, d’un cadre national actualisé permettant d’ordonner ses choix. Une
+stratégie interministérielle pour les cinq prochaines années devrait fixer un nombre réduit
+de priorités, traiter explicitement le rôle du baccalauréat et les conditions d’entrée dans
+l’enseignement supérieur, anticiper la décrue démographique après un pic dans cinq ans
+et définir les finalités de l’accueil des étudiants européens et internationaux. L’objectif n’est
+plus seulement d’adapter le système à ses contraintes, mais de définir collectivement ce
+que la France propose pour redonner confiance à sa jeunesse et ce qu’elle attend de son
+enseignement supérieur, afin de prendre les moyens de former les talents de demain.
+54  la politiquede l’enseignement supérieur
+                                                                         COUR DES COMPTES 55
+
+
+
+
+CONCLUSION
+
+
+ Depuis plusieurs décennies, les acteurs de l’enseignement supérieur ont consenti
+ des efforts continus pour accueillir des générations toujours plus nombreuses,
+ améliorer la réussite des étudiants, professionnaliser les formations, renforcer
+ les liens avec les entreprises, transformer les établissements et répondre aux
+ évolutions de la recherche. L’engagement des enseignants, des chercheurs, des
+ personnels, des dirigeants d’établissement et des administrations ne saurait
+ être mis en doute. Les fruits de ces efforts sont également patents. Le paysage
+ de l’enseignement supérieur s’est profondément transformé.
+
+ Pourtant, en dépit de ces progrès, l’enseignement supérieur est aujourd’hui
+ confronté à une crise profonde. Il a absorbé successivement la massification,
+ l’évolution des aspirations sociales, la montée de l’apprentissage, l’expansion
+ du secteur privé et la diversification de ses missions sans que son architecture
+ d’ensemble soit véritablement repensée. Les universités concentrent
+ particulièrement ces contradictions : elles sont appelées à être autonomes
+ sans disposer de tous les leviers de leur autonomie ; elles ne peuvent assumer
+ la responsabilité de leur équilibre sans maîtriser l’ensemble de leurs charges
+ et de leurs ressources, dont bien sûr leurs ressources humaines. La réussite
+ étudiante se heurte aux conséquences de volumes d’entrée non maîtrisés.
+ Le financement ne constitue qu’une manifestation, particulièrement visible,
+ d’un problème plus général : l’écart croissant entre les missions confiées et la
+ capacité à les exercer.
+
+ Prolonger cette situation par de nouveaux ajustements ponctuels ne
+ suffira plus. L’enjeu des prochaines années n’est pas de préserver à tout
+ prix les équilibres hérités, mais de déterminer ce que la Nation attend de
+ son enseignement supérieur. Cela suppose de redonner toute leur place
+ aux formations techniques et professionnelles sans affaiblir l’excellence
+ académique pour laquelle la France doit s’imposer de grandes ambitions. Il faut
+ préparer l’ensemble des formations à la révolution de l’intelligence artificielle.
+ Enfin, il faut donner aux universités les moyens d’assumer réellement leur
+ autonomie et leur responsabilité, leur différenciation et leur ancrage territorial.
+ La situation des finances publiques, les évolutions démographiques comme
+ l’internationalisation rendent ces choix plus urgents encore.
+56  la politiquede l’enseignement supérieur
+
+
+
+
+          Une telle transformation ne peut résulter de la seule initiative des
+          établissements, pas davantage qu’elle ne peut être conduite par une
+          administration centrale omnisciente. Dans un cadre cohérent avec les
+          contraintes actuelles qui pèsent sur les finances publiques, elle appelle une
+          stratégie nationale, interministérielle et pluriannuelle, suffisamment claire
+          pour fixer un nombre limité de priorités et suffisamment ouverte pour laisser
+          aux établissements la responsabilité de les mettre en œuvre. La France dispose
+          des acteurs, des compétences et de l’engagement humain nécessaires. Ce
+          qui lui manque désormais est moins une nouvelle série de réformes qu’une
+          vision partagée de ce qu’elle veut faire de son enseignement supérieur. Après
+          plusieurs décennies consacrées à accompagner sa croissance et à en corriger
+          les effets, le temps est venu pour la politique publique de l’enseignement
+          supérieur d’anticiper, de choisir et d’organiser l’avenir
+                                                                            COUR DES COMPTES 57
+
+
+
+
+   RÉFÉRENCES AUX TRAVAUX
+   DE LA COUR DES COMPTES
+• La politique en faveur de la recherche et de l’innovation : simplifier l’organisation,
+  mobiliser tous les leviers d’efficacité, note sur les enjeux structurels pour la France,
+  décembre 2026
+• L’enseignement scolaire : tirer parti du dividende démographique pour améliorer
+  la performance éducative, note sur les enjeux structurels pour la France,
+  décembre 2026
+• Les abus et les fraudes aux aides à l’apprentissage, rapport public thématique,
+  novembre 2026
+• Le plan d’investissement France 2030 : bilan à mi-parcours et enseignements pour
+  l’avenir, rapport public thématique, octobre 2026
+• Le troisième cycle des études de médecine, communication à la commission des
+  affaires sociales du Sénat, octobre 2026
+• L’Agence de mutualisation des universités et des établissements d’enseignement
+  supérieur ou de recherche, observations définitives, septembre 2026
+• L’établissement public d’aménagement Paris-Saclay, rapport portant sur une
+  entreprise publique, juillet 2026
+• La trésorerie des universités et des établissements publics de recherche, observations
+  définitives, avril 2026
+• Les regroupements d’établissements d’enseignement supérieur et de recherche :
+  premier bilan des établissements publics expérimentaux | Cour des comptes,
+  observations définitives, février 2026
+• La direction générale de l’enseignement supérieur et de l’insertion professionnelle
+  et la direction générale de la recherche et de l’innovation, référé au Premier
+  ministre et observations définitives, février 2026
+• Le contrôle interne dans les universités : un déploiement inégal, un pilotage
+  à renforcer, des bénéfices opérationnels à valoriser, observations définitives,
+  janvier 2026
+• La stratégie nationale pour l’intelligence artificielle : consolider les succès de
+  la politique publique de l’IA, élargir son champ, rapport public thématique,
+  novembre 2025
+• Une évaluation de l’attractivité de l’enseignement supérieur français pour
+  les étudiants internationaux, rapport d’évaluation de politique publique, mai 2025
+58  la politiquede l’enseignement supérieur
+
+
+
+
+            RÉFÉRENCES AUX TRAVAUX
+            DE LA COUR DES COMPTES
+        • La contribution de vie étudiante et de campus, rapport d’initiative citoyenne, mai 2025
+        • « L’emploi des jeunes », in Rapport public annuel, mars 2025
+        • « L’orientation au collège et au lycée », in Rapport public annuel, mars 2025
+        • « La prévention de l’échec en premier cycle universitaire », in Rapport public annuel,
+          mars 2025
+        • « L’accès des jeunes des territoires ruraux à l’enseignement supérieur : l’exemple
+          du Grand Est et de la Bourgogne-Franche-Comté », in Rapport public annuel,
+          mars 2025
+        • Les contrats d’objectifs, de moyens et de performance (COMP) conclus entre l’État
+          et les établissements d’enseignement supérieur, audit flash, mars 2025
+        • L’université d’Évry-Paris-Saclay, observations définitives, févier 2025
+        • Les mesures d’aide exceptionnelles : une sortie de crise à achever pour le budget
+          de l’État, contribution à la revue des finances publiques en vue des projets de loi
+          de finances 2025 et 2026, janvier 2025
+        • Évaluation du plan d’investissement dans les compétences (PIC), rapport
+          d’évaluation de politique publique, janvier 2025
+        • L’accès aux études de santé : quatre ans après la réforme, une simplification
+          indispensable, communication à la commission des affaires sociales du Sénat,
+          décembre 2024
+        • L’enseignement supérieur et la recherche dans les outre-mer, rapport public
+          thématique, novembre 2024
+        • La formation continue des médecins, communication à la commission des affaires
+          sociales de l’Assemblée nationale, septembre 2024
+        • L’Office national d’information sur les enseignements et les professions (Onisep),
+          observations définitives, mars 2024
+        • L’enseignement supérieur face au défi de la transition écologique, rapport public
+          thématique, décembre 2023
+        • La formation continue des enseignants de l’enseignement public, référé au ministre
+          de l’éducation nationale et de la jeunesse, juillet 2023
+        • Recentrer le soutien public à la formation professionnelle et à l’apprentissage,
+          note thématique - contribution à la revue des dépenses publiques, juillet 2023
+                                                                            COUR DES COMPTES 59
+
+
+
+
+             RÉFÉRENCES AUX TRAVAUX
+              DE LA COUR DES COMPTES
+• Universités et territoires, rapport public thématique, février 2023
+• L’immobilier universitaire : du défi de la croissance à celui du transfert de propriété,
+  rapport public thématique, octobre 2022
+• La formation en alternance : une voie en plein essor, un financement à définir,
+  rapport public thématique, juin 2022
+• « Le soutien de l’État à la vie étudiante », in Rapport public annuel, février 2022
+• Les universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note sur
+  les enjeux structurels pour la France, octobre 2021
+• Accès à l’enseignement supérieur : premier bilan de la loi orientation et réussite
+  des étudiants, communication au comité d’évaluation et de contrôle des politiques
+  publiques de l’Assemblée nationale, février 2020
+
+
+
+
+ Les publications de la Cour des comptes sont consultables sur le site Internet :
+                               www. ccomptes.fr
+                                                                 COUR DES COMPTES 61
+
+
+
+
+                                               GLOSSAIRE
+
+
+– BAIP 		        Bureau d’aide à l’insertion professionnelle des étudiants
+– BTS		          Brevet de technicien supérieur
+– BUT		          Bachelor universitaire de technologie
+– CAS		          Compte d’affection spéciale
+– COMP 		        Contrats d’objectifs, de moyens et de performances
+– CROUS		        Centre régional des œuvres universitaires et scolaires
+– DGS		          Directeur général des services (au sein d’une université)
+– DUT		          Diplôme universitaire de technologie
+– ECTS		Système européen de transfert et d’accumulation de crédits
+         (European Credit Transfer and Accumulation System)
+– EESPIG 		Établissement d’enseignement supérieur privé d’intérêt général
+– EPE		          Établissement public expérimental
+– GPEEC		Gestion prévisionnelle des emplois, des effectifs
+          et des compétences
+– INRIA		Institut national de recherche en informatique
+          et en automatique
+– INSEE		        Institut national de la statistique et des études économiques
+– IA		           Intelligence artificielle
+– IUT		          Institut universitaire de technologie
+– LMD		          Licence-Master-Doctorat
+– LRU		Loi du 10 août 2007 relative aux libertés et responsabilités
+        des universités
+– MAPTAM 	Loi du 27 janvier 2014 de modernisation de l’action publique
+           territoriale et d’affirmation des métropoles
+– MESRE		Ministère de l’enseignement supérieur, de la recherche
+          et de l’espace
+– NOTRe		Loi du 7 août 2015 portant nouvelle organisation territoriale
+          de la République
+– OCDE		Organisation de coopération et de développement économiques
+– P2CA		         Projet connaissance des coûts des activités
+– RNCP		         Répertoire national des certifications professionnelles
+– SCSP 		        Subvention pour charges de service public
+– SIES		Sous-direction des systèmes d’information et études statistiques
+         du MESRE
+62  la politiquede l’enseignement supérieur
+
+
+
+
+            – SMIC		            Salaire minimum interprofessionnel de croissance
+            – SNIA		            Stratégie nationale pour l’intelligence artificielle
+            – SRESRI		Schéma régional de l’enseignement supérieur, de la recherche
+                       et de l’innovation
+            – STS 		            Section de technicien supérieur
+            La présente note
+    est disponible sur le site internet
+de la Cour des comptes : www.ccomptes.fr
+
+
+
+
+          LES ENJEUX STRUCTURELS
+                  POUR LA FRANCE
+                                    DÉCEMBRE 2026
+

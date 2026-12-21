@@ -1,0 +1,3159 @@
+TITRE: La mobilisation et les actions du programme européen Life en Région Grand Est - Région Grand Est - GIP Grand Est Europe
+PAGE: https://www.ccomptes.fr/fr/publications/la-mobilisation-et-les-actions-du-programme-europeen-life-en-region-grand-est-region
+PDF: https://www.ccomptes.fr/sites/default/files/2026-12/GER202656.pdf
+
+ RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          LA MOBILISATION ET LES
+         ACTIONS DU PROGRAMME
+        EUROPÉEN LIFE EN RÉGION
+                     GRAND EST
+
+(Région Grand Est – GIP Grand Est Europe)
+                                                             Exercices 2021 et suivants
+
+
+
+
+   3-5 rue de la Citadelle - 57000 METZ - T. +33 3 54 22 30 49 - grandest@crtc.ccomptes.fr
+  LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                         EST
+
+
+
+                                      TABLE DES MATIÈRES
+SYNTHÈSE...................................................................................................................... 4
+RECOMMANDATIONS ................................................................................................ 6
+PROCÉDURE.................................................................................................................. 7
+INTRODUCTION ........................................................................................................... 8
+     1 UN INSTRUMENT FINANCIER AU SERVICE D’UNE POLITIQUE
+       ENVIRONNEMENTALE ....................................................................................... 9
+        1.1 Life, un instrument financier dédié à l’environnement et au climat .................. 9
+            1.1.1 Des ressources modérées mais des objectifs ambitieux ............................ 9
+            1.1.2 Des procédures de montage et de sélection exigeantes ........................... 10
+        1.2 Le cadre juridique international et national de la protection de la
+            biodiversité ....................................................................................................... 12
+            1.2.1 Les fondements internationaux ............................................................... 12
+            1.2.2 Une politique partagée construite progressivement ................................ 13
+            1.2.3 L’évolution de la stratégie française pour la biodiversité ....................... 13
+            1.2.4 Le rôle de coordination des régions et les déclinaisons régionales
+                  de la stratégie biodiversité ....................................................................... 14
+     2 LE GRAND EST, UN PATRIMOINE NATUREL À PRÉSERVER ................... 16
+        2.1 Une politique régionale historiquement protéiforme et ambitieuse en
+            matière d’environnement .................................................................................. 16
+            2.1.1 Un patrimoine naturel aussi exceptionnel que fragile ............................. 16
+            2.1.2 Des acteurs territoriaux précurseurs dans la protection de
+                  l’environnement et de la biodiversité ...................................................... 17
+        2.2 Une feuille de route de la stratégie régionale de la biodiversité en Grand
+            Est partenariale, en réponse à des enjeux transversaux .................................... 19
+            2.2.1 Une gouvernance stratégique à clarifier .................................................. 19
+            2.2.2 Une stratégie en cohérence avec les orientations nationales ................... 21
+            2.2.3 Des actions structurantes et concrètes ..................................................... 22
+     3 LE PROJET BIODIV’EST, UNE MOBILISATION ADROITE DU
+       FONDS LIFE POUR LA MISE EN ŒUVRE DE LA SRB .................................. 23
+        3.1 Une imbrication explicite de la SRB et du projet « Biodiv’Est » .................... 23
+            3.1.1 Le plus important projet Life régional en France, source
+                  d’inspiration pour le programme national. .............................................. 23
+            3.1.2 Un projet fondé sur un partenariat robuste issu de la gouvernance
+                  de la SRB ................................................................................................. 24
+            3.1.3 Un cadre d’intervention commun pour la biodiversité............................ 26
+        3.2 Des moyens financiers habilement mobilisés au profit de la biodiversité
+            régionale ........................................................................................................... 27
+            3.2.1 Un plan de financement complété par la mobilisation de fonds
+                  communautaires ...................................................................................... 27
+
+
+
+
+                                                                     2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+             3.2.2 Des synergies mises en place avec d’autres financements publics et
+                   privés ....................................................................................................... 28
+        3.3 Une gouvernance et un suivi administratif et financier à optimiser ................. 29
+            3.3.1 Une action dédiée à la coordination du projet qui se déploie dans
+                  une comitologie complexe ...................................................................... 29
+            3.3.2 Un suivi administratif et financier à renforcer ........................................ 30
+     4 UNE ÉVALUATION COMPLEXE À FIABILISER, MAIS DES
+       RÉSULTATS CONCRETS SUR LE TERRITOIRE ............................................ 34
+        4.1 Des modalités d’évaluation et de communication très encadrées .................... 34
+            4.1.1 Le cadre évaluatif imposé par le programme Life .................................. 34
+            4.1.2 Une communication intégrée au projet global Biodiv’Est ...................... 35
+            4.1.3 La difficile évaluation des contributions qualitatives et financières
+                  du projet Biodiv’Est à la SRB ................................................................. 36
+            4.1.4 Une exécution financière en progression, sans résorption complète
+                  du retard initial ........................................................................................ 38
+        4.2 Des résultats concrets et un effet levier pour la biodiversité du territoire ........ 38
+            4.2.1 La protection des espèces et des milieux ................................................ 38
+            4.2.2 Une combinaison d’actions pour l’amélioration de la biodiversité
+                  dans les espaces agricoles et prairiaux .................................................... 39
+            4.2.3 Des opérations pilotes pour l’atténuation du changement
+                  climatique en milieu forestier .................................................................. 41
+            4.2.4 De la sensibilisation de tous les publics à la biodiversité la création
+                  d’une cellule spécialisée dédiée à la mobilisation des acteurs du
+                  territoire ................................................................................................... 42
+        4.3 La stratégie post Life Biodiv’Est...................................................................... 45
+            4.3.1 La transférabilité et la pérennisation des actions innovantes en
+                  question ................................................................................................... 45
+            4.3.2 S’appuyer sur les compétences en ingénierie Life pour le projet
+                  Adapt’est ................................................................................................. 47
+ANNEXES ...................................................................................................................... 49
+        Annexe n° 1. Liste des abréviations ...................................................................... 50
+        Annexe n° 2. L’organisation des fonds européens ................................................. 52
+        Annexe n° 3. Programme et types de projets Life depuis 2014 ............................ 55
+        Annexe n° 4. Les dates clés de la politique de l’Union européenne en
+           matière de biodiversité ..................................................................................... 56
+        Annexe n° 5. Grandes familles de paysages de la région Grand Est .................... 57
+        Annexe n° 6. Projets Life sur le ressort de la région Grand Est depuis 1993 ....... 58
+        Annexe n° 7. Comparaison synthétique des axes prioritaires de la SRB et du
+           projet Life ......................................................................................................... 60
+        Annexe n° 8. Les différentes contributions financières au projet Biodiv’Est ....... 62
+        Annexe n° 9. Échantillons de projets à visée environnementale cofinancés
+           par les programmes Interreg en Grand Est ....................................................... 63
+
+
+
+
+                                                                    3
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+                                      SYNTHÈSE
+
+        La chambre a examiné le contrôle du pilotage et de la mise en œuvre, par la région
+Grand Est, du projet Biodiv’Est, financé par l’instrument financier pour l’environnement
+européen Life depuis son lancement en 2021. Ce contrôle s’est également étendu au groupement
+d’intérêt public Grand Est Europe (GIP GEE), organe de représentation du territoire régional à
+Bruxelles.
+
+
+               Le programme Life : un instrument financier exigeant pour les politiques
+               environnementales européennes, nationales et régionales
+
+        Créé en 1992 par la Commission européenne, le programme Life soutient les initiatives
+de préservation de l’environnement et du climat. Ce fonds en gestion directe a évolué au fil des
+cadres financiers pluriannuels ; son suivi est confié à une agence extérieure. L’obtention de ce
+financement requiert une ingénierie fine et répond à des procédures de sélection exigeantes, en
+particulier pour les projets intégrés associant de nombreux acteurs.
+        Dans le même temps, la réglementation encadrant les actions de valorisation et de
+préservation de la biodiversité s’est progressivement structurée. En France, la stratégie
+nationale pour la biodiversité (SNB) désigne les régions comme cheffes de file territoriales.
+Dotée à la fois d’une diversité remarquable de milieux naturels et exposée à la pression de
+l’activité humaine, la région Grand Est a élaboré une stratégie régionale de la biodiversité
+(SRB) ambitieuse. Faute d’agence régionale dédiée, sa gouvernance repose sur une architecture
+complexe de comités et conseils aux compétences imprécises, associant parfois les mêmes
+acteurs. Consciente de ces limites, la région s’est fixée pour objectif de simplifier cette
+gouvernance. Aussi, la chambre recommande à la région de clarifier le rôle de chaque instance,
+à l’occasion de la révision de la SRB.
+
+
+               Mobiliser les fonds européens pour soutenir la mise en œuvre de la SRB : un
+               modèle inspirant pour le niveau national
+
+        Pour la mise en œuvre de sa SRB, la région a habilement mobilisé les financements
+européens et, en premier lieu, le fonds Life. Répondant à un appel à projets publié en 2021, elle
+a obtenu le financement du projet Biodiv’Est, co-financé par cinq partenaires (DREAL, OFB,
+trois agences de l’eau). D’un coût total estimé à 26 M€, le projet est subventionné à hauteur de
+60 % par la Commission européenne, soit 15,7 M€. Sa mise en œuvre associe 14 partenaires,
+dont certains bénéficient directement de fonds européens : parcs naturels régionaux (PNR),
+conservatoires d’espaces naturels (CEN), chambre d’agriculture, office national des forêts,
+conservatoire botanique national et réseau associatif.
+       Les 27 actions opérationnelles définies visent à concrétiser les 195 actions structurantes
+de la SRB. En complément, la région, autorité de gestion des fonds de cohésion, a mobilisé des
+fonds communautaires via son programme opérationnel. Projet d’envergure unique en France
+porté par une région, Biodiv’Est a inspiré le dispositif national Life Biodiv France, destiné à la
+mise en œuvre de la SNB.
+
+
+
+
+                                                4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Cette organisation associant de nombreux acteurs a été déployée au travers d’une
+comitologie complexe, parfois superposée à celle de la SRB, que la chambre appelle à
+rationaliser. De plus, le rythme d’exécution budgétaire, en dépenses comme en recettes, doit
+être fiabilisé pour assurer un suivi plus rapproché afin de prévenir les risques de décalages des
+états financiers.
+
+
+               Des résultats mesurables sur le territoire malgré des difficultés d’évaluation
+
+        Au terme de chaque phase, la région évalue l’avancement du projet. Le démarrage tardif
+de la première phase, clôturée en décembre 2023, imputable à des difficultés de recrutement et
+de passation de marchés publics ou partenariats, a été partiellement compensé dès 2024, suivant
+le bilan provisoire au terme de la phase 2 en juin 2026.
+      La chambre relève toutefois que l’évaluation qualitative des contributions du projet dans
+la SRB globale reste difficile à réaliser et que le suivi financier doit être encore fiabilisé.
+        En dépit de ces difficultés, les premiers résultats au sein du territoire sont visibles. Des
+espèces végétales et animales en situation de vulnérabilité font l’objet d’actions spécifiques de
+protection. Sous la coordination de la chambre régionale d’agriculture, 40 fermes pilotes
+promeuvent des pratiques agroécologiques destinées à préserver la biodiversité. Pilotées par
+des PNR, des actions de préservation de la biodiversité en milieux forestiers ont permis
+l’identification de bonnes pratiques sylvicoles et de mettre en place un système de paiement
+pour services environnementaux visant à préserver les arbres les plus âgés.
+        Mesure structurante majeure, la création d’une cellule d’assistance technique au sein
+des maisons de la région réparties sur tout le territoire a permis d’apporter une ingénierie de
+proximité. Neuf agents accompagnent les acteurs locaux dans la conception et la réalisation de
+leurs projets, assurant l’animation territoriale du projet et la diffusion des outils et financements
+disponibles auprès de l’ensemble des partenaires.
+
+               Pérennisation et perspectives
+
+       La Commission exige la pérennisation et la réplicabilité des actions. Dès la fin de la
+phase 2, plusieurs actions sont déjà identifiées comme transposables à d’autres territoires. La
+pérennité reste toutefois difficile à identifier et devra être anticipée avant le terme du projet.
+Pour autant, plusieurs actions, inscrites dans le programme opérationnel des fonds de cohésion
+de la région pour la préservation de la biodiversité et de l’environnement, pourront être
+soutenues, après Life, par des Fonds européen de développement régional (FEDER).
+       Reconnue en dépit de sa complexité par la Commission et les cofinanceurs comme
+adaptée aux enjeux environnementaux, l’architecture du projet a conduit la région à proposer,
+en 2025, un nouveau dispositif similaire sur le thème de l’adaptation au changement climatique.
+Le projet Adapt’Est, doté de 15,2 M€ de fonds Life (budget de total 26 M€), devrait débuter en
+2026 pour s’achever en 2036.
+       Au terme de son rapport, la chambre a formulé les deux recommandations figurant
+ci-après.
+
+
+
+
+                                                 5
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+                          RECOMMANDATIONS
+
+
+Recommandation n° 1. (RGE) : Clarifier la gouvernance de la stratégie régionale de la
+biodiversité à l’occasion de sa révision, en précisant le rôle respectif de chaque instance.
+
+Recommandation n° 2. (RGE) : Fiabiliser le suivi de l’exécution financière du programme
+Life dans les plus brefs délais.
+
+
+
+
+                                             6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                    PROCÉDURE
+
+        En application des articles L. 311-3 et L. 311-4 du code des juridictions financières, la
+chambre régionale des comptes Grand Est a inscrit à son programme 2026 le contrôle
+coordonné des comptes et de la gestion de la région Grand Est et du groupement d’intérêt public
+Grand Est Europe (GIP GEE). Il porte sur l’organisation et la coordination du projet Biodiv’Est
+financé par le programme européen Life les exercices 2021 et suivants.
+        Les lettres d’ouverture du contrôle ont été adressées le 29 janvier 2026 au président du
+conseil régional de la région Grand Est et au directeur général du GIP GEE ainsi qu’à leurs
+prédécesseurs.
+       Le préfet de région, et le directeur régional des finances publiques ont été informés par
+courriers du greffe le même jour de l’ouverture du contrôle.
+         L’entretien d’ouverture a été réalisé le 4 février 2026 avec le représentant légal du GIP
+et sa prédécesseure. Le même entretien a été réalisé le 9 février 2026 avec la directrice adjointe
+de cabinet, représentant le président du conseil régional en présence du directeur de la
+délégation aux fonds européens (DFE), du directeur de la direction de l’eau, de la biodiversité
+et du climat (DEBC), et du directeur du rayonnement transfrontalier international et européen
+(DRTIE). Le 27 février 2026 le dernier entretien d’ouverture s’est déroulé avec le précédent
+président du conseil régional.
+        Les entretiens préalables de fin de contrôle, prévus à l’article L. 243-1 du code des
+juridictions financières, ont été réalisés le 16 juin 2026 avec le directeur général du GIP GEE,
+le 17 juin 2026 l’ancienne ordonnatrice du GIP GEE, puis le même jour avec la directrice
+adjointe de cabinet pour la région Grand Est et enfin avec le précédent ordonnateur de la région.
+       Les observations provisoires ont été arrêtées par la chambre en séance le 2 juillet 2026.
+Elles ont été transmises aux ordonnateurs de chacun des organismes le 8 juillet 2026. Une lettre
+de clôture d’instruction a été adressée le même jour à l’ordonnateur en fonctions jusqu’au
+31 décembre 2021, en l’absence d’observation de la chambre portant sur sa période d’exercice.
+        Après analyse des réponses, la chambre a arrêté les présentes observations définitives
+lors de sa séance le 17 septembre 2026.
+
+
+
+
+                                                7
+    LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                           EST
+
+
+
+                                      INTRODUCTION
+
+        Lancé en 1992, le programme « Life » (L’Instrument pour le Financement de
+l’Environnement) finance des projets concrets et innovants soutenant les politiques
+environnementales et climatiques de l’Union Européenne. Géré de façon centralisée par la
+Commission européenne, il est mis en œuvre en gestion directe, par l’Agence exécutive
+européenne pour le climat, les infrastructures et l’environnement (CINEA) sur la base d’appels
+à projets ouverts à l’ensemble des ressortissants européens (personnes morales et physiques), y
+compris les États et collectivités territoriales.
+                                  Les modalités de gestion des fonds européens
+        Les programmes de financement relèvent de trois modes de mise en œuvre :
+        - en gestion directe : la Commission européenne pilote l’ensemble du processus, de l’appel à
+propositions à l’évaluation des résultats ;
+        - en gestion indirecte : la gestion est confiée à des organisations partenaires ou à d’autres
+autorités à l’intérieur ou à l’extérieur de l’Union ;
+         - en gestion partagée : la Commission européenne délègue la gestion de certains programmes
+aux États membres qui peuvent eux-mêmes déléguer à des acteurs locaux ou partager la gestion avec
+ceux-ci.
+        Le taux de retour1 de ce programme pour la France reste modeste, comparé à celui
+d’autres États membres2. Si le taux moyen de retour s’établit à 11 % pour l’ensemble des
+programmes en gestion directe et indirecte durant le « cadre financier pluriannuel » 2014-2020,
+il n’est que de 6 % pour le programme Life sur la même période, avec une forte variabilité
+annuelle.
+        La région Grand Est a saisi cette opportunité pour mettre en œuvre sa stratégie régionale
+pour la biodiversité (SRB) au travers du projet Biodiv’Est. Accompagnée de cinq cofinanceurs,
+elle a obtenu un financement de 15 M€ à partir de 2021, représentant 60 % du coût total du
+projet, pour la mise en œuvre de différentes actions sur l’ensemble de son territoire.
+        Ce dispositif s’articule avec les autres fonds européens dont la région assure l’autorité
+de gestion, notamment le Fonds européen de développement régional (FEDER) et le Fonds
+européen de développement agricole et rural (FEADER). La maîtrise de ces programmations,
+ainsi que le travail avec les cofinanceurs relevant pour l’ensemble de l’État, représente une
+opportunité pour la région et l’ensemble des quatorze partenaires dans la mise en œuvre d’une
+stratégie opérationnelle territoriale.
+      Le présent rapport s’attachera à analyser les atouts et les limites de ce projet intégré,
+examine les résultats obtenus et interroge la pérennité des actions menées.
+
+
+
+1
+  Le taux de retour budgétaire en matière de fonds européen représente la part des dépenses du budget de l’Union
+qui revient à un État membre sous forme de subvention, contrats, contributions aux programmes rapportées aux
+contributions dudit état. À titre de comparaison, ce taux de retour budgétaire global est de 11,2 % pour
+l’Allemagne, 10,8 % pour l’Espagne et 9,1 % pour l’Italie pour la période 2014-2020.
+2
+  Rapport de l’inspection générale de l’environnement et du développement durable (IGEDD), « Augmenter la
+quantité et la qualité des projet éligibles au programme Life », 2025.
+
+
+
+
+                                                       8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1 UN INSTRUMENT FINANCIER AU SERVICE D’UNE
+  POLITIQUE ENVIRONNEMENTALE
+
+
+1.1 Life, un instrument financier dédié à l’environnement et au climat
+
+        Les aides européennes en faveur de l’environnement se diversifient, notamment par le
+« verdissement » des objectifs des fonds structurels classiques (cf. Annexe n° 2). Toutefois, le
+programme Life demeure un instrument financier inédit de la Commission européenne, créé
+pour financer des projets innovants, dans les domaines de l’environnement et du climat.
+
+
+1.1.1 Des ressources modérées mais des objectifs ambitieux
+
+       Créé en 1992 pour une période initiale de quatre ans, le programme « Life I 1992-1995 »
+disposait d'un budget de 400 millions d'écus. Au cours des périodes de programmation
+suivantes, le montant alloué au programme a été en constante augmentation, passant à
+3,46 Mds€ dans le cadre du budget européen 2014-2020 puis à 5,43 Mds € pour la période
+2021-2027. Bien que croissant, ce montant reste modeste comparé au budget global de l’Union,
+estimé à 1 800 Mds€3.
+        En gestion directe, la Commission européenne définit la stratégie et les règlements
+tandis que l’Agence européenne dénommée « european climate, infrastructure and
+environment executive agency » (CINEA) assure la mise en œuvre opérationnelle : publication
+des appels à projets (AAP), sélection des projets, gestion des fonds alloués et suivi administratif
+et financier des projets en lien avec les porteurs4.
+        Le programme Life est dédié depuis sa création, à l’environnement, la conservation de
+la nature et l’action climatique. Pour autant, au gré des périodes de programmation, les volets
+d’intervention spécifiques, décrits dans les règlements Life successifs (2013 et 2021) et leurs
+programmes de travail pluriannuels associés, ont évolué selon les priorités européennes, tout en
+maintenant une prédominance du volet environnemental.
+
+
+
+
+3
+  Montant révisé en 2024.
+4
+  Le contrôle financier est confié à des cabinets spécialisés : NEEMO pour la période 2014-2020 et ELMEN pour
+la période 2021-2027.
+
+
+
+
+                                                     9
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+            Tableau n° 1 : répartition des fonds Life par domaines par domaines prioritaires
+
+                                     Life 2014-2020                                   Life 2021-2027
+                                       En Mds €                                         En Mds €
+    Domaines         Dont Sous-                                         Dont Sous-
+                                            Montants          %                               Montants      %
+   prioritaires      programme                                          programme
+                   « Environnement
+                   et utilisation                                    « Nature et
+                                           0,94                                              2,14
+                   rationnelle des                                   biodiversité »
+                   ressources »
+  Environnement                                       2,59    75 %                                  3,49     64 %
+                   « Nature et
+                                           1,24                      « Économie
+                   biodiversité »
+                                                                     circulaire et qualité   1,35
+                   « Gouvernance et                                  de vie »
+                                           0,41
+                   appui connexe »
+                   « Atténuation du                                  « Atténuation     du
+                   changement              0,42                      changement              0,95
+                   climatique »                                      climatique »
+                   « Adaptation au
+  Climat.                                             0,86    25 %                                  1,95     36 %
+                   changement              0,32
+                   climatique »                                      « Transition vers
+                                                                                             0,99
+                                                                     l’énergie propre »
+                   « Gouvernance et
+                                           0,12
+                   appui connexe »
+
+  Total                                       3,46           100 %                              5,43       100 %
+
+Source : CRC Grand Est d’après les programmes de travail pluriannuel Life pour
+2014-2017, 2018-2020, 2021-2024 et 2025-2027
+
+
+
+1.1.2 Des procédures de montage et de sélection exigeantes
+
+       Les modalités de sélection et de financement ont évolué entre les périodes 2014-2020
+et 2021-2027 (voir Annexe n° 3).
+
+          Les projets cofinancés doivent être une réponse à un problème environnemental
+
+        Le programme distingue désormais les projets dits « intégrés » (PI) ou « stratégiques »,
+visant à soutenir la mise en œuvre de stratégies existantes des États membres, des projet dits
+« standards qui doivent démontrer un impact concret et chiffré, innovant et réplicable.
+        Le programme Life fonctionne depuis sa mise en place sur la base d’appels à projets
+annuels ouverts aux organismes publics et privés, dans les mêmes conditions. Toute candidature
+doit s’inscrire dans l’un des sous-programmes et proposer une solution innovante et
+opérationnelle à un problème environnemental précis, visant une amélioration pérenne. Les
+projets centrés sur des coûts d’infrastructure la recherche fondamentale ou l’acquisition de
+connaissances, ou ayant uniquement un intérêt local sans lien avec la politique
+environnementale et climatique de l’UE sont exclus.
+
+
+
+
+                                                             10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La complexité des partenariats pour les projets intégrés
+        Contrairement aux projets standards qui peuvent être présentés par un seul acteur, les
+projets intégrés requièrent la constitution de consortiums associant plusieurs acteurs aux rôles
+différents :
+       -    le bénéficiaire coordinateur rédige la proposition et représente juridiquement le
+            partenariat auprès de la Commission européenne et de son agence dédiée ;
+       -    les bénéficiaires associés mettent en œuvre des actions dans le cadre du projet et
+            perçoivent une part de la subvention ;
+       -    les partenaires associés participent au projet sans recevoir de financement. Ils
+            peuvent notamment fournir un soutien technique ou logistique pour la réalisation du
+            projet ou partager des ressources, expertises ou données ;
+       -    les co-financeurs assurent une partie du financement du projet sans participer aux
+            actions.
+        Outre la solidité du partenariat, la proposition doit détailler précisément l’état des lieux,
+les actions et sous-actions à mener, les résultats attendus et les modalités de suivi (indicateurs
+clés de projets ou « key performance indicators » KPI). Les partenaires doivent aussi prévoir
+un plan de financement tenant compte du taux moyen de cofinancement de la Commission
+européenne, limité à 60 % en moyenne, et des difficultés éventuelles de mobilisation de
+ressources complémentaires, nationales et européennes, liées aux décalages de calendrier et aux
+critères d’éligibilité.
+        Comme le relève le rapport de l’inspection générale de l’environnement et du
+développement durable (IGEDD), publié en janvier 2025, ces modalités sont ressenties comme
+« dissuasives » par les candidats. Malgré la possibilité de rédiger le dossier en français, le portail
+Life de l’agence et la documentation technique sont principalement en anglais. De plus, la
+méthode de notation, bien que fixée par des décisions d’exécution, peut paraître opaque. La
+Cour des comptes européenne (CCE) relève que le principe de l’équilibre géographique « réduit
+la capacité du processus de sélection à permettre de repérer et de soutenir les projets ayant le
+plus d’impact environnemental ».
+        Le rapport de l’IGEDD souligne le caractère « particulièrement sélectif » du programme
+Life par rapport à d’autres programmes européens. « En se référant au taux de sélectivité,
+c’est-à-dire au ratio entre le total des projets retenus et le total des projets éligibles tous pays
+confondus, on constate qu’il est en moyenne de 24,5 % pour les projets [standards] sur la
+période 2021-2023 [signifiant que] seul un projet standard déposé sur quatre est retenu ». En
+France, les projets intégrés à l’échelle régionale sont rares, seules deux régions, Pays de la Loire
+et Grand Est, en ont coordonné pour la période 2014-2020.
+
+       Un faible taux de retour pour la France
+
+        Selon le rapport précité de l’IGEDD, comparé aux autres pays européens, « la France
+se situe depuis 2014 en troisième place dans l’accès aux financements du programme Life, en
+nombre de projets financés et en montant reçu par habitant, loin derrière l’Espagne et l’Italie ».
+L’inspection générale renvoie par ailleurs aux estimations de la direction du budget faisant état
+d’un taux de retour français d’environ 6 % sur le budget européen 2014-2020 et de 9 % en 2021.
+
+
+
+
+                                                 11
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+ Schéma n° 1 : les 10 principaux pays bénéficiaires de financement Life depuis 2014 en nombre de
+                                   projets Life et en montant
+
+
+
+
+  Source : CINEA / traitement statistique IGEDD
+
+
+        L’IGEDD constate que l’amélioration de la quantité et de la qualité des projets français
+éligibles à Life doit passer en premier lieu par un renforcement de l’accompagnement des
+porteurs locaux par les directions du ministère de la transition écologique.
+       En second lieu, l’inspection préconise de mieux accompagner la montée en expertise
+des porteurs français en ingénierie de projets européens pour qu’ils soient en capacité d’assurer
+la fonction de coordinateur. À cet égard, elle préconise « d’inviter les conseils régionaux à
+s’engager dans la « promotion, l’animation et la participation à des projets Life ».
+
+
+
+1.2 Le cadre juridique international et national de la protection de la
+    biodiversité
+
+
+1.2.1 Les fondements internationaux
+
+        Créée en 1992, année de création du fonds Life la convention sur la diversité biologique
+(CDB) signée lors du sommet de la Terre à Rio de Janeiro, reconnaît, pour la première fois, la
+conservation de la biodiversité comme une « préoccupation commune à l’humanité ». Ratifiée
+par la France en 1994, elle compte aujourd’hui 168 signataires.
+        En Europe, cette convention est le point de départ de l’élaboration de textes
+fondamentaux pour la biodiversité au niveau communautaire. Ceux-ci forment un corpus
+juridique contraignant pour les États en matière de protection de la biodiversité, préparant
+l’avènement du pacte vert européen en 2019. (Voir Annexe n° 4).
+
+
+
+
+                                                  12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1.2.2 Une politique partagée construite progressivement
+
+        L’action environnementale de l’Union émerge progressivement, parallèlement à la prise
+de conscience des enjeux environnementaux au début des années 1970. Depuis 1973, des
+programmes d’action pluriannuels en matière d’environnement sont publiés par la Commission,
+afin de fixer les objectifs de la politique environnementale de l’UE.
+        Cette politique a par la suite été formellement inscrite et renforcée dans les traités
+successifs en 19865, 19926, 19977 et 20078. Aux termes de ces évolutions, les articles 4 et 192-4
+du traité sur le fonctionnement de l’Union européenne (TFUE) disposent que l’Union possède
+une compétence partagée avec les États dans le domaine de l’environnement et que « sans
+préjudice de certaines mesures adoptées par l’Union, ce sont en premier lieu les États membres
+qui assurent le financement et l’exécution de la politique en matière d’environnement ». Dans
+ce cadre, les principaux instruments de la politique environnementale de l’Union sont législatifs
+et couvrent les différents champs spécifiques de la politique communautaire comme l’eau, l’air,
+le bruit, les substances chimiques, ou la biodiversité (voir Annexe n° 4).
+        Dans les années 1980, une ligne budgétaire pour la conservation de l’environnement a
+permis de financer quelques projets via les règlements « ACE » (action communautaire pour
+l'environnement) de 1981 à 1984 et ACNAT (action de la communauté pour la nature) entre
+1991 et 1992. Ensuite, l'Union s'est dotée d’engagements chiffrés de plus en plus ambitieux,
+notamment avec le pacte vert, sa feuille de route environnementale initiée en 2019, et sa
+stratégie biodiversité pour 2030, adoptée par le parlement européen en 2021.
+
+
+1.2.3 L’évolution de la stratégie française pour la biodiversité
+
+       La stratégie nationale pour la biodiversité (SNB) française s’inscrit dans une dynamique
+de long terme. Elle s’est, ainsi, structurée en plusieurs paliers ou générations successifs depuis
+2004.
+         Dix années après la signature de la convention sur la diversité biologique, la France a
+adopté officiellement sa première SNB, fixant un cadre pour la mise en œuvre nationale des
+recommandations de la CDB pour la période 2004-2010. Celle-ci reposait sur un engagement
+institutionnel de l’État à stopper la perte de biodiversité en intégrant celle-ci dans toutes les
+politiques publiques. Selon le bilan dressé par le comité français de l’union internationale pour
+la conservation de la nature (UICN), l’objectif fixé de stopper l’érosion de la biodiversité d’ici
+2010 n’a pas été atteint. Si cette stratégie a bien intégré la biodiversité dans les différentes
+politiques sectorielles de l’État, son objectif principal n’a pas été atteint, faute de portage
+politique et de moyens adaptés.
+        Portée par le Grenelle de l’environnement en 2007 et les lois qui en sont issues, la France
+a révisé sa stratégie initiale, en 2010, année internationale de la biodiversité, avec l’adoption de
+la deuxième SNB pour 2011-2020. Cette 2ème stratégie adoptait une approche partenariale, est
+
+
+5
+  Acte unique européen : intégration de la politique environnementale dans les politiques communes.
+6
+  Maastricht : l’environnement devient un domaine d’action officiel de l’Union.
+7
+  Amsterdam : intégration du développement durable comme objectif et compétence de l'Union européenne.
+8
+  Lisbonne : le changement climatique et le développement durable deviennent une priorité de l’Union.
+
+
+
+
+                                                    13
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+déclinée en six orientations stratégiques et 20 objectifs. La principale novation en a été la mise
+en œuvre, selon différents niveaux, étatique, régional et infra régional, mais aussi sociétal avec
+des acteurs du monde économique et issus de la société civile.
+        Malgré cela, son bilan est jugé « globalement sévère » selon l’analyse stratégique de
+l’office français de la biodiversité (OFB) : « Les engagements de l’État se sont rapidement
+dilués, la SNB n’a pas fortement influencé l’action régionale et le dispositif de mobilisation des
+acteurs n’a pas été maintenu et animé dans la durée » tandis que l’atteinte des objectifs étudiés
+n’a pu être évaluée du fait de « cibles non quantifiées » et d’« indicateurs de suivi non liés aux
+objectifs ».
+        La troisième SNB s’inscrit dans le cadre de la COP 15 Biodiversité tenue à Montréal en
+2022. Désignée sous l’appellation « SNB 2030 », elle couvre la période 2022-2030. Plus
+ambitieuse que les précédentes, elle réaffirme et accélère l’engagement de la France en faveur
+de la biodiversité en proposant 40 mesures et 209 actions organisées autour de quatre axes, la
+réduction des pressions sur la biodiversité, la restauration de la biodiversité dégradée, la
+mobilisation de tous les acteurs et la garantie des moyens d’atteindre ces ambitions, en termes
+de finances et de gouvernance. Elle accorde un rôle central aux régions pour décliner ces
+orientations territorialement au travers l’élaboration d’une stratégie régionale de biodiversité
+(SRB) tenant compte des orientations de la SNB.
+
+
+1.2.4 Le rôle de coordination des régions et les déclinaisons régionales de la
+      stratégie biodiversité
+
+         Depuis la loi n° 2014-58 du 27 janvier 2014 de modernisation de l'action publique
+territoriale et d'affirmation des métropoles, dite « loi MAPTAM », les régions sont chargées
+d’organiser « en tant que cheffe de file », les modalités de l’action commune pour l'exercice des
+compétences relatives « à la protection de la biodiversité ».
+        Sur cette base, la loi n° 2016-1087 du 8 août 2016 pour la reconquête de la biodiversité,
+de la nature et des paysages (art.8) a aussi confié aux régions la responsabilité d’élaborer une
+stratégie régionale pour la biodiversité (SRB) tenant compte des orientations de la SNB évoquée
+ci-dessus, en prenant en compte les enjeux territoriaux.
+        Pour mieux coordonner et renforcer les synergies ainsi que les compétences territoriales
+existantes, la loi pour la biodiversité permet également aux régions, de créer, sur leur ressort,
+des agences régionales de la biodiversité (ARB) associant l'ensemble des acteurs locaux
+volontaires, collectivités et services de l’État, pour mener des actions conjointes en faveur de
+la biodiversité sans se substituer aux compétences propres de chacun.
+      En 2023, huit régions métropolitaines ont adopté ou actualisé leur SRB : la
+Bourgogne-Franche-Comté, le Grand Est, l’Ile-de-France, la Normandie, la
+Nouvelle-Aquitaine, l’Occitanie, les Pays de la Loire, et la Provence-Alpes-Côte d'Azur.
+
+
+
+
+                                               14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                        Carte n° 1 : les générations de SRB en France (2023)
+
+
+
+
+       Source : DREAL Bretagne
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      Le programme Life au sein du budget européen est ancien. Il s’inscrit dans une
+dynamique internationale de protection de l’environnement et du climat.
+       Dans le même temps, la stratégie française en matière de protection de la biodiversité
+évolue pour intégrer les engagements internationaux, auxquels contribue le programme Life.
+        Désignées comme les cheffes de file de la mise en œuvre de cette stratégie, en prenant
+en compte la spécificité de chacun de leurs territoires, les régions françaises doivent élaborer
+des stratégies régionales de biodiversité dont la mise en œuvre est éligible aux projets intégrés,
+financés par le programme Life.
+
+
+
+
+                                                15
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+2 LE GRAND EST, UN PATRIMOINE NATUREL À PRÉSERVER
+
+
+2.1 Une politique régionale historiquement protéiforme et ambitieuse en
+    matière d’environnement
+
+        La région Grand Est, quatrième des 18 grandes régions françaises par sa superficie
+(57 441 km²), se caractérise par une grande diversité de milieux naturels et de paysages allant
+des champs ouverts au bocage, des plaines aux montagnes). Sa faune et sa flore, soumises à de
+fortes pressions, conduisent la région à adopter une stratégie de protection alignée sur les
+politiques européennes et nationales.
+
+
+2.1.1 Un patrimoine naturel aussi exceptionnel que fragile
+
+         Des paysages diversifiés menacés d’appauvrissement
+        Selon la convention du Conseil de l’Europe sur le paysage9, celui-ci est une « partie de
+territoire, telle que perçue par les populations, dont le caractère résulte de l'action de facteurs
+naturels et/ou humains et de leurs interrelations ». Le paysage reflète ainsi les forces naturelles,
+mais aussi les modes de vie et les projets d’aménagement.
+       Située à la croisée de plusieurs climats10, la région Grand Est présente des paysages
+contrastés, façonnés par les activités passées et présentes, témoignant des spécificités de la
+région entre territoire rural et industriel, ainsi que de son histoire.
+       Les paysages du Grand Est se répartissent en quatre grandes familles, illustrées dans la
+carte annexée : les paysages de cours d’eau, les paysages de côtes, les paysages agricoles de
+plaines et plateaux et les paysages forestiers. (Cf. Annexe n° 5).
+        L’identité paysagère du Grand Est se trouve menacée de banalisation et
+d’appauvrissement par les pressions engendrées par l’activité humaine. L’extension de
+l’urbanisation, liée à la construction de zones d’habitations et de zones commerciales en plaine,
+ou la transformation des paysages montagneux par la plantation de résineux dans des milieux
+jusqu’alors ouverts sont autant de bouleversements amplifiés par le changement climatique.
+         Des milieux hétérogènes en équilibre précaire et des espèces menacées
+       Quatre grandes familles de milieux, sont réparties sur l’ensemble de la région,
+hétérogènes en surface et en diversité, et abritent de nombreuses espèces :
+         -   les milieux forestiers et boisés couvrent 1,9 M d’hectares soit 35 % du territoire
+             régional ;
+
+
+
+
+9
+ Convention du Conseil de l'Europe sur le paysage amendée par le Protocole de 2016.
+10
+  Climat océanique à l’ouest, continental à l’est, sub-montagnard dans les Ardennes et montagnard dans les
+Vosges.
+
+
+
+
+                                                   16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        -    les milieux ouverts représentent 56 % du territoire et comprennent les prairies
+             permanentes (non cultivées depuis cinq ans), les plaines de culture, les prés salés
+             continentaux ainsi que les vergers ;
+        -    les zones humides et milieux aquatiques sont variés mais limités par
+             l’artificialisation des cours d’eau (aménagement de ports, canalisation etc.) ;
+        -    les autres milieux dits « anthropisés », sont les cavités souterraines creusées par
+             l’homme et les milieux artificialisés et urbains.
+       Les menaces qui pèsent aujourd’hui sur ces milieux sont fortes : fragmentation et
+dégradation, artificialisation et changements d’usage des terres, pollutions, et effets du
+changement climatique affectent leur fonctionnement écologique.
+        Selon le diagnostic préalable à la rédaction de la stratégie régionale de biodiversité, la
+région Grand Est se trouve exposée à trois dangers majeurs que sont le changement climatique,
+la pollution et l’intensification des pratiques agricoles, avec de forts impacts sur la conservation
+des milieux et la santé des écosystèmes. Ces risques sont aggravés par l’artificialisation des
+sols, la fragmentation des milieux traversés par les infrastructures de transport et la
+sur-fréquentation des espaces naturels fragiles liée au développement du tourisme.
+        Chacun des milieux du Grand Est abrite ainsi une biodiversité spécifique identifiée dans
+le cadre du diagnostic réalisé par la région et nécessitant une protection particulière. Parmi eux
+se trouvent notamment le grand tétras, la cigogne noire, le grand hamster, le crapaud vert ou
+encore plusieurs variétés d’orchidées endémiques.
+        Par ailleurs, la prolifération des « espèces exotiques envahissantes » (EEE)11 a une
+incidence sur cette biodiversité. Ainsi, ces espèces constituent une menace pour la faune locale,
+car elles accaparent une part trop importante des ressources (espace, lumière, ressources
+alimentaires, habitat…) nécessaires à la survie des autres espèces. Elles peuvent aussi être
+prédatrices directes des espèces locales.
+       Selon une enquête réalisée en 2018 par le Cerema Est, la région connaît une soixantaine
+d’EEE de type animal ainsi qu’une soixantaine de type végétal. En avril 2019, avec l’appui
+financier de la direction régionale de l’environnement, de l’aménagement et du logement
+(DREAL) Grand Est, de l’agence de l’eau Rhin-Meuse et de la région Grand Est, le
+conservatoire d’espaces naturels (CEN) de Lorraine a aussi mis en place une plateforme
+d’animation sur les espèces exotiques envahissantes dans le Grand Est.
+
+
+2.1.2 Des acteurs territoriaux précurseurs dans la protection de l’environnement et
+      de la biodiversité
+
+        Forte d’un patrimoine riche et vulnérable, la région Grand Est a utilisé très tôt les
+vecteurs nationaux et européens disponibles pour identifier, protéger et conserver le patrimoine
+naturel.
+
+
+
+11
+    Une espèce exotique envahissante a été définie en 2000 par l’union internationale pour la conservation de la
+nature (UICN) comme « une espèce allochtone dont l'introduction par l'Homme (volontaire ou fortuite),
+l'implantation et la propagation menacent les écosystèmes, les habitats ou les espèces indigènes avec des
+conséquences écologiques, économiques ou sanitaires négatives ».
+
+
+
+
+                                                      17
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+          Des outils diversifiés pour la protection du patrimoine naturel
+      Créées en 1957, les réserves naturelles sont des territoires sur lesquels s’applique une
+réglementation adaptée aux enjeux de protection des milieux et des espèces. Le Grand Est en
+compte 49 au total : 21 réserves naturelles nationales (RNN) et 28 réserves naturelles régionales
+(RNR), dédiées à la préservation de 16 860 hectares de terrain.
+       Outils d'aménagement destinés aux espaces ruraux puis périurbains, permettant la
+rénovation de villages et le développement d'équipements de loisirs, les parcs naturels
+régionaux (PNR) ont été institués par le décret n° 67-158 du 1er mars 1967 et ont
+progressivement recentré leurs actions sur la protection de l'environnement depuis les années
+1990. Avec six PNR créés entre 1970 et 2011, sur les 58 que compte la France, le réseau de la
+région Grand Est s’avère particulièrement significatif couvrant 15 % du territoire régional, près
+de 650 communes et 525 000 habitants12.
+         La région gère également un vaste réseau « Natura 2000 ». Outil de la politique
+européenne de préservation de la biodiversité, ce réseau constitue un cadre pour la protection
+des espèces et habitats les plus menacés, tout en favorisant la participation des acteurs locaux
+et la gestion adaptée des territoires. Ces sites représentent 10 % du territoire régional, 4,5 % des
+sites français en nombre et 8,6 % en superficie13 :
+        En complément, la région développe des actions supplémentaires de conservation via
+différents dispositifs d’inventaires et de valorisation du patrimoine :
+     - depuis le lancement, en 1982, de l’inventaire des « zones naturelles d'intérêt écologique,
+       faunistique et floristique » (ZNIEFF) par le ministère en charge de l’environnement, la
+       région actualise en continu la connaissance de son territoire : 2 258 ZNIEFF sont recensées
+       portant 1 859 espèces et 491 habitats déterminants ;
+     - quatre sites du Grand Est ont été labellisés « Ramsar » pour la gestion des zones humides.
+        La « gestion conservatoire » est une autre spécificité régionale, puisque les trois CEN
+de la région14 protègent, par la maîtrise foncière ou d’usage, 15 233 hectares de sites naturels
+au sein du territoire, dont 7 000 de zones humides. Associations de protection de la nature à but
+non lucratif, les conservatoires sont des acteurs majeurs de la protection de la biodiversité.
+       Les premiers projets environnementaux financés par l’UE au sein des précédentes
+régions dans les années 1990 et 2000
+        Avant l’émergence de la région Grand Est en tant que collectivité locale à part entière
+suite à la loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, les
+administrations étatiques ou territoriales présentes sur son ressort avaient ainsi déjà initié des
+projets de sauvegarde de la nature financés par le programme Life.
+       Entre 1993 et 2021, 13 projets ont ainsi été mis en œuvre pour un montant total de
+27,40 M€ (voir Annexe n° 6).
+
+
+
+12
+   Voir Synthèse régionale relative aux parcs naturels régionaux (PNR) du Grand Est | Cour des comptes.
+13
+   183 sites du Grand Est relevant de la directive « habitats, faune, flore » sont des « zones spéciales de conservation
+» (ZSC) pour une surface de 220 020 hectares ; 43 sites relevant de la directive « oiseaux » et sont des Zones de
+Protection Spéciale (ZPS) pour une superficie de 493 105 hectares.
+14
+   Conservatoire des Sites Alsaciens (CSA), Conservatoire d’Espaces Naturels de Champagne-Ardenne (CENCA)
+et Conservatoire d’Espaces Naturels de Lorraine (CENL).
+
+
+
+
+                                                          18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2.2 Une feuille de route de la stratégie régionale de la biodiversité en
+    Grand Est partenariale, en réponse à des enjeux transversaux
+
+
+2.2.1 Une gouvernance stratégique à clarifier
+
+       En application de la loi du 8 août 2016 pour la reconquête de la biodiversité, et en
+déclinaison de la stratégie nationale biodiversité 2011-2020, le conseil régional du Grand Est a
+adopté officiellement sa stratégie régionale pour la période 2020-2027 par délibération
+n° 20SP-769 du 9 juillet 2020. Comme le prévoit la loi, l’élaboration de la SRB s’est faite de
+manière partenariale mais sans création d’agence régionale de la biodiversité (ARB).
+       Le travail de construction de la SRB a ainsi été mené, en collaboration étroite des
+administrations concernées15 regroupées au sein d’un groupe de travail dénommé « collectif
+régional pour la biodiversité », associant par ailleurs un comité régional de la biodiversité
+(CRB). Celui-ci constitue, selon l’arrêté conjoint du préfet et du président de la région
+Grand Est en date du 11 mars 2019, « le lieu privilégié d’échange, de concertation et de
+consultation sur toute question relative à la biodiversité au sein de la région ». La démarche
+de concertation s’est ensuite déroulée entre mars 2019 et juin 2020, sur l’ensemble du territoire
+régional.
+        Au quotidien, la gouvernance de la SRB réunit le collectif régional, la CRB ainsi que
+les partenaires et acteurs du territoire qui ne font partie d’aucune de ces deux instances. Un
+conseil scientifique régional du patrimoine naturel (CSRPN), instance consultative à
+compétence scientifique sur le patrimoine naturel, est également associé aux décisions
+régionales concernant la protection et la gestion de la biodiversité.
+
+
+
+
+15
+   Office français de la biodiversité (OFB), agences de l’eau (Rhin-Meuse, Seine-Normandie,
+Rhône-Méditerranée-Corse), direction régionale de l’environnement, de l’aménagement et du logement (DREAL).
+
+
+
+
+                                                    19
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+                 Graphique n° 1 : la gouvernance de la biodiversité dans le Grand Est
+
+
+
+
+      Source : Comité de pilotage de lancement du Life Biodiv’Est du 25 février 2022
+
+
+        Informel, sans arrêté de création ni règlement intérieur, le collectif régional de la
+biodiversité a un rôle indéniable d’impulsion et de coordination de la politique régionale en faveur
+de la biodiversité. Néanmoins, les interactions qu’il peut avoir avec les autres acteurs ainsi que la
+délimitation de ses compétences avec le CRB, qui lui a été institué par la loi, sont confuses.
+        Une convention de coopération entre les membres a été signée le 17 novembre 2022
+pour la période 2023-2027, en remplacement du précédent accord-cadre qui couvrait la période
+2017-2021. Elle fixe les missions du collectif et ses liens avec le comité régional de la
+biodiversité. Pour autant cette convention reste un cadre général qui nécessite une déclinaison
+opérationnelle en application des objectifs fixés par la SRB dans les actions du défi F2,
+« clarifier la gouvernance de la biodiversité ». En l’absence d’ARB, la chambre régionale des
+comptes recommande donc à la région d’intensifier la mise en œuvre des deux principales
+actions liées à cet axe de travail :
+  - F.2.02 « Produire une infographie « qui fait quoi » dans le Grand Est en matière de
+    biodiversité” en lien avec le défi E7 ‘’Faciliter l’information sur les dispositifs de soutien
+    financier et leur cohérence’’ » ;
+  - F.2.03 « Développer le rôle central du comité régional biodiversité dans les grandes
+    orientations régionales en matière de biodiversité ».
+       La chambre note l’engagement de la région d’évaluer l’atteinte de ces objectifs et de les
+préciser le cas échéant dans le cadre de l’évaluation de la SRB prévue au cours du deuxième
+semestre 2027. Au regard des développements qui précèdent, la chambre formule la
+recommandation suivante :
+
+
+
+
+                                                          20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+ Recommandation n° 1. (RGE) : Clarifier la gouvernance de la stratégie régionale de la
+ biodiversité à l’occasion de sa révision, en précisant le rôle respectif de chaque instance.
+
+
+2.2.2 Une stratégie en cohérence avec les orientations nationales
+
+            Les documents stratégiques de la SRB
+            La SRB du Grand Est a été constituée de trois documents complémentaires :
+  - un diagnostic de synthèse des connaissances sur la biodiversité du territoire ;
+  - un document d’orientations stratégiques présentant les axes de travail ;
+  - une déclinaison de ces axes de travail en actions concrètes dans une « feuille de route
+    biodiversité ».
+        Le document d’orientation stratégiques, identifie six axes d’actions et 36 « défis » pour
+la période 2020-2027. Celui-ci, a servi de base à l’établissement de la feuille de route qui
+constitue le document opérationnel de la stratégie. Il comprend 195 actions structurantes pour
+la sauvegarde de la biodiversité.
+
+
+                     Schéma n° 2 : les composantes de la stratégie régionale biodiversité
+
+
+
+
+       195 actions
+
+
+
+
+                                                  6 axes stratégiques
+
+
+Source : CRC Grand Est d’après la SRB du Grand Est – Orientations stratégiques
+
+
+       Une feuille de route opérationnelle en cohérence avec les autres plans nationaux et
+régionaux
+       Les six objectifs stratégiques de la feuille de route biodiversité entrent en résonance
+avec ceux des principaux plans nationaux et régionaux relevant du domaine du développement
+durable et de la biodiversité que sont la SNB et le schéma régional d’aménagement, de
+développement durable et d’égalité des territoires (SRADDET).
+
+
+
+
+                                                         21
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+      Tableau n° 2 : présentation croisée des objectifs stratégiques des plans nationaux et régionaux
+                                        en lien avec la biodiversité
+
+                            SNB 2011-2020                  SRADDET Grand Est                      SRB Grand Est
+       Adoption               Février 2011                     Novembre 2019                        Juillet 2020
+                                                       Obj. 6. Protéger et valoriser le
+                                                       patrimoine naturel et la
+                                                       fonctionnalité des milieux et
+                                                       les paysages.
+                    A - Susciter l’envie d’agir        Obj.7. Préserver et
+                    pour la biodiversité               reconquérir la Trame verte et      A – Protéger l’existant
+                    B - Préserver le vivant et sa      bleue
+                                                                                          B – Reconquérir les milieux
+                    capacité à évoluer                 Obj. 8. Développer une             dégradés
+                    C - Préserver le vivant et sa      agriculture durable de qualité
+                                                       à l’export comme en proximité      C – Mieux connaître pour agir
+                    capacité à évoluer
+     Objectifs                                                                            D – Limiter les pressions
+                    D - Assurer un usage durable       Obj. 9. Valoriser la ressource
+     stratégiques
+                    et équitable de la biodiversité    en bois avec une gestion           E – Mobiliser tous les acteurs
+                                                       multifonctionnelle des forêts      F - Améliorer l’efficacité et la
+                    E - Assurer la cohérence des
+                    politiques et l’efficacité de      Obj. 10. Améliorer la gestion      cohérence des politiques
+                    l’action                           qualitative et quantitative de     publiques en matière de
+                                                       la ressource en eau                biodiversité
+                    F - Développer, partager et
+                    valoriser les connaissances        Obj. 11. Économiser le foncier
+                                                       naturel, agricole et forestier
+                                                       Obj. 24. Organiser les
+                                                       gouvernances et associer les
+                                                       acteurs du territoire
+
+Source : CRC Grand Est
+
+
+
+2.2.3 Des actions structurantes et concrètes
+
+        D’une durée initiale de trois ans, la feuille de route comprend 195 actions structurantes
+qui constituent autant de réponses concrètes aux enjeux identifiés dans le diagnostic. À ce sujet,
+la région a indiqué qu’au vu de l’avancée de la mise en œuvre de la SRB et de son ambitieuse
+feuille de route 2020-2023, il a été décidé de ne pas établir de nouvelle feuille de route pour
+rester concentré sur la mise en œuvre des 195 actions. Pour autant la région devra mettre en
+cohérence sa SRB avec la SNB 2030 qui définit de nouveaux objectifs.
+        Pour chaque action un coordonnateur, des partenaires potentiels et des indicateurs de
+suivi sont identifiés.
+        Le coordonnateur a pour rôle de donner l’impulsion d’une action et de rapporter au
+collectif régional pour la biodiversité les avancées de l’action. Les coordonnateurs et
+bénéficiaires sont tous des acteurs régionaux concernés à des degrés divers par la préservation
+de la biodiversité. Les coordonnateurs seuls, ou en binôme, sont souvent, la région, la DREAL,
+l’OFB, la DRAAF16, les agences de l’eau voire le collectif régional biodiversité lui-même.
+       Les partenaires englobent soit des catégories d’intervenants potentiels (collectivités,
+associations…) qui ne sont pas explicitement désignés, soit des organismes expressément
+
+
+
+16
+     Direction régionale de l’alimentation, de l’agriculture et de la forêt.
+
+
+
+
+                                                            22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+nommés, lesquels sont souvent en grande majorité membres du comité et du collectif régional
+biodiversité.
+        Afin de mettre en œuvre cette stratégie ambitieuse, la région a recouru au programme
+Life, permettant de financer de nombreuses actions.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+      La région Grand Est a adopté une stratégie régionale de biodiversité ambitieuse,
+cohérente avec les orientations nationales.
+        Associant de nombreux acteurs et niveaux de décision et de suivi, la gouvernance de
+cette stratégie doit néanmoins être clarifiée, conformément aux objectifs que la région s’est
+elle-même fixée.
+
+
+
+
+3 LE PROJET BIODIV’EST, UNE MOBILISATION ADROITE DU
+  FONDS LIFE POUR LA MISE EN ŒUVRE DE LA SRB
+
+
+3.1 Une imbrication explicite de la SRB et du projet « Biodiv’Est »
+
+
+3.1.1 Le plus important projet Life régional en France, source d’inspiration pour le
+      programme national.
+
+       À l’issue des travaux ayant conduit à l’élaboration de la SRB, la région a recherché les
+moyens de soutenir financièrement les objectifs ambitieux fixés. Par l’intermédiaire de sa
+représentation permanente à Bruxelles, la collectivité a été informée du lancement d’un appel
+à candidatures destiné à financer des projets intégrés visant à développer des actions de
+préservation de la nature et de la biodiversité.
+
+                La stratégie de veille sur les fonds sectoriels de la région Grand Est
+La région Grand Est a créé un groupement d’intérêt public Grand Est Europe (GIP GEE) en 2021.
+Regroupant de nombreux acteurs du territoire (universités, chambres consulaires, agence de
+développement économique, collectivités territoriales) et organisé en représentation permanente à
+Bruxelles, le GIP GEE assure la défense et la promotion des intérêts territoriaux auprès des instances
+européennes et dans les différents réseaux d’influence.
+Ainsi, il tient informé, via différents outils de communication (lettre d’information, site internet, contact
+direct), ses membres des opportunités de financement susceptibles de les intéresser. Il favorise
+également les rencontres entre acteurs lors d’événements régionaux, afin d’accroître les chances
+d’obtention de fonds sectoriels ou de prise en compte des enjeux territoriaux dans les orientations
+européennes.
+
+
+
+
+                                                     23
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+        Déposé sur la période de programmation 2014-2020, le projet Life Biodiv’Est est un
+projet dit « intégré », axé sur la mise en œuvre de la politique environnementale de l’Union
+européenne. Le projet a été approuvé par l’agence dédiée en date du 1er décembre 2021 sous le
+numéro Life20 IPE/FR/000019.
+        Telle que définie par l’agrément, la durée du projet, est de dix années, du
+1er octobre 2021 au 30 septembre 2031, et le montant total des dépenses éligibles est estimé à
+plus de 26 M €, financés à 60 % par l’Union européenne, soit un remboursement de 15,7 M €
+dont 7,35 M € destinés à la région.
+
+                       Un projet servant de modèle au projet national Biodiv’France
+Selon le rapport de l’IGEDD précité17, la région Grand Est figure parmi les rares régions françaises
+coordinatrices d’un projet Life en France. Elle se classe cinquième parmi les régions françaises
+bénéficiaires de ce type de fonds avec une mobilisation moyenne annuelle de 67 M€ entre 2014 et 2022.
+Ce seul projet représente près de 10 % du montant perçu par la France au titre du programme entre 2014
+et 2024 pour le sous-programme « nature et biodiversité » (179 M€).
+Le projet « Life Biodiv France », premier « projet stratégique de protection de la nature » (SNAP),
+obtenu au niveau national par la France suite à un appel à projets en 2022, s’inspire directement du
+projet Biodiv’Est pour mettre en œuvre la stratégie nationale biodiversité 2030.
+
+
+
+
+3.1.2 Un projet fondé sur un partenariat robuste issu de la gouvernance de la SRB
+
+       Le projet mobilise certains des acteurs de la biodiversité de la région présentés
+précédemment, qui ont des rôles différents dans le projet. Autour de la région Grand Est,
+« coordinateur bénéficiaire », sont associés 14 « partenaires co-bénéficiaires » qui participent
+financièrement au projet selon des degrés variables et en assurent la mise en œuvre :
+       -   les 6 PNR : Ardennes, Ballon des Vosges, Forêt d’Orient, Lorraine, Montagne de
+           Reims, Vosges du Nord et le Parc National de Forêts, sont impliqués dans les actions
+           d’ingénierie, d’innovation et de sensibilisation ;
+       -   l’office de données naturalistes d’Alsace, « ODONAT Grand Est » est à la tête du
+           réseau régional des associations naturalistes pour la faune. Il est impliqué dans les
+           actions d’amélioration de la connaissance ;
+       -   les trois CEN, de Lorraine, de Champagne-Ardenne et d’Alsace interviennent dans les
+           actions d’amélioration de la connaissance, d’ingénierie, d’animation foncière, de
+           d’animation de la vie citoyenne et du bénévolat ;
+       -   le conservatoire botanique national du bassin parisien (CBNP) a pour missions la
+           connaissance et la conservation du patrimoine végétal. Il intervient dans les actions
+           d’amélioration de la connaissance et d’ingénierie ;
+       -   la chambre régionale d’agriculture du Grand Est (CRAGE) est impliquée, comme
+           organisme consulaire, dans les actions d’ingénierie et de développement des projets de
+           biodiversité en espace agricole ;
+
+
+17
+     Voir note de bas de page n° 2.
+
+
+
+
+                                                   24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   -   la tête de réseau des 45 associations d’éducation à la nature, l’association régionale
+       pour l’initiation à l’environnement et à la nature en Alsace (ARIENA) est impliquée
+       dans les actions de mobilisation, sensibilisation et formation.
+        Aux côtés de la région Grand Est, cinq cofinanceurs portent les 40 % de financements
+restants du projet :
+   -   la DREAL ;
+   -   l’OFB ;
+   -   les trois agences de l’eau Rhin-Meuse, Seine-Normandie et Rhône-Méditerranée.
+       Dans ce cadre, la DREAL et l’OFB ont attribué directement leur contribution sous la
+forme de subventions versées à la région, sous couvert de conventions spécifiques, celle-ci se
+chargeant de les reverser aux bénéficiaires associés.
+       Le projet a aussi reçu le soutien sous forme de lettres adressées au président de la région,
+de 13 organismes régionaux, nationaux et étrangers de différents statuts, tels que la préfecture
+du Grand Est, les régions Bourgogne-Franche-Comté et Pays-de-la Loire ou la fédération des
+parcs naturels de Wallonie. Deux nouveaux partenaires ont aussi intégré le projet par voie
+d’avenant au premier semestre 2026, le conservatoire botanique Alsace-Lorraine ainsi que le
+GRAINE Champagne-Ardenne, une association d’éducation à l’environnement.
+
+
+                           Schéma n° 3 : le partenariat du projet Biodiv’est
+
+
+
+
+                 Source : Région Grand Est – plaquette de présentation du projet Biodiv’Est
+
+
+
+
+                                                       25
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+3.1.3 Un cadre d’intervention commun pour la biodiversité
+
+         Des objectifs affichés en adéquation avec ceux de la SRB
+        Le dossier Biodiv’Est complet comprend un formulaire administratif de présentation du
+partenariat, un formulaire technique présentant les éléments de contexte du projet (le
+diagnostic), et un formulaire détaillant les différentes actions proposées. Sont annexés au
+dossier 18 appendices, en particulier les cadres d’action prioritaires (CAP) Natura 2000, pour
+2014-2020 et 2021-2027, ainsi que les pièces constitutives de la SRB. Un formulaire financier
+détaille les dépenses et les contributions financières du projet.
+        Le dossier approuvé par la Commission européenne stipule ainsi expressément que
+« L’objectif global du projet Biodiv’Est est d’inverser le déclin de la biodiversité dans la région
+Grand Est, en France [et que] à cette fin, elle vise à mettre en œuvre sur une période de dix
+années le cadre d’action prioritaire (CAP) 2021-2027 pour Natura 200018, ainsi que la
+stratégie régionale pour la biodiversité ». La mise en œuvre est découpée en 4 phases qui sont
+autant de jalons pour l’évaluation administrative et financière du projet.
+
+
+                             Schéma n° 4 : les calendriers SRB et Life Biodiv’Est
+
+
+
+
+Source : CR du comité de pilotage de lancement du projet Life Biodiv’Est
+
+
+        Le projet Biodv’Est comprend six champs thématiques, qui croisent avec les six axes
+prioritaires de la SRB. Il affiche 27 actions opérationnelles qui ont été pensées pour répondre
+aux 195 actions structurantes de la SRB ou bien pour répondre à un défi de manière plus
+transversale (plusieurs actions structurantes à la fois).
+        À l’exclusion de sept actions dédiées à l’évaluation et à la coordination du projet,
+20 actions, ventilées dans les champs thématiques indiqués ci-dessus, s’inscrivent en réponse
+au diagnostic de synthèse des connaissances sur la biodiversité du territoire de la SRB (voir
+Annexe n° 7).
+         Des actions assorties de livrables et d’indicateurs mesurables
+        Présentées dans le formulaire dédié, les actions sont transversales et ont vocation à
+toucher de manière directe ou indirecte l’ensemble du réseau écologique, des milieux et espèces
+remarquables. Elles sont subdivisées en sous-actions et sont assorties d’une estimation de leurs
+coûts respectifs (frais de personnels, fournitures, prestations de service, déplacement...).
+        Un responsable de la mise en œuvre de chacune des actions est désigné, qui peut être,
+soit la région elle-même, soit l’un de ses partenaires associés. Des accords de partenariat
+précisent, en complément, la contribution des partenaires à des actions qu’ils ne conduisent pas.
+
+
+
+18
+  Le CAP est le cadre national destiné à déterminer et programmer les besoins de financement liés au réseau
+Natura 2000.
+
+
+
+
+                                                           26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        À chaque action correspondent en outre des objectifs chiffrés, différents livrables
+assortis de dates d’exécution précises (comptes-rendus, fiches méthodologiques, plans
+d’actions, pièces de marché…) avec des balises et étapes clés intermédiaires.
+        Le projet initial définit un ou plusieurs indicateurs de performance, les « indicateurs clés
+du projet » ou KPI (« key project indicators »). Ces KPI ont été retravaillés au lancement par
+les partenaires et l’agence européenne dédiée car ils ne correspondaient pas aux attentes de la
+Commission. Ils servent de base tant au suivi opérationnel qu’à la remontée d’information à la
+Commission pour l’évaluation des apports du projet aux objectifs environnementaux de l’UE.
+Le cas échéant les KPI peuvent être valorisés dans le cadre de l’information du public.
+
+
+
+3.2 Des moyens financiers habilement mobilisés au profit de la biodiversité
+    régionale
+
+       Dans le cadre du projet Life, la région a su traduire une stratégie politique en projet
+financier aux sources multiples et complémentaires.
+
+
+3.2.1 Un plan de financement complété par la mobilisation de fonds
+      communautaires
+
+       Le fonds européen de développement régional (FEDER)
+       Le projet dans sa globalité mobilise un montant de 26,11 M€ pour une période de 10 ans
+(2021-2031). Le cofinancement de la Commission européenne à hauteur de 15,67 M €
+représente 60 % des coûts éligibles. La région a su utiliser différents canaux pour financer les
+10,4 M € non-subventionnés. (Cf. Annexe n° 8).
+        D’abord, la contribution apportée par la région elle-même représente 17,5 % des coûts
+totaux. Les cofinanceurs apportent 19,9 % des fonds et les bénéficiaires associés 2,6 %.
+        D’autre part, le cadre financier des projets Life autorisant la mobilisation de sources de
+financement pertinentes de l’Union européenne, la région a mobilisé près de 17 M € de fonds
+supplémentaires FEDER pour cinq actions dites « complémentaires » identifiées dès le dépôt
+du projet. Le statut d’autorité de gestion de la région pour le FEDER a été favorisant à cet égard,
+pour orienter ces financements en faveur de la biodiversité et améliorer leur pilotage par un
+travail en commun entre le service FEDER Transition écologique et les équipes de la DEBC.
+Ce financement correspond à la priorité 2 du programme opérationnel « Accélérer la transition
+écologique et répondre à l’urgence climatique » et en particulier l’objectif spécifique
+« améliorer la protection et la préservation de la nature et de la biodiversité et renforcer les
+infrastructures vertes ».
+       D’autres actions non identifiées au départ sont également en cours de mobilisation de
+fonds FEDER :
+   -   création d’un indicateur sur le suivi des populations de pollinisateurs en milieux
+       agricoles – en cours d’instruction de côté du FEDER (C02) ;
+   -   analyses de sol complémentaires pour les fermes vitrines (C07).
+
+
+
+
+                                                27
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+              Le fonds européen agricole de développement rural FEADER
+           Selon le rapport intermédiaire de fin de phase 1 du projet Biodiv’Est en date du
+   31 décembre 2024, aucune action complémentaire du projet n’avait, à cette date été financée
+   par les fonds FEADER.
+           Ce même rapport indique toutefois qu’entre 2014 et 2022, les engagements juridiques
+   pris en Grand Est en faveur de Natura 2000 ont représenté 16,76 M€ au titre du FEADER (part
+   européenne et nationale comprises), dont la déclinaison régionale du cadre d’action prioritaire
+   constitue l’une des actions du projet Biodiv’Est.
+              L’apport des programmes de coopération transfrontalière INTERREG
+          Avec 750 km de frontières, de la Belgique à la Suisse, en passant par le Luxembourg et
+   l’Allemagne, le fait transfrontalier est indéniablement un marqueur fort de la région Grand Est.
+           Ce positionnement particulier permet à la région de bénéficier des fonds de trois
+   programmes INTERREG (programmes de coopération territoriale européennes) en particulier
+   « Rhin supérieur » et « Grande Région », dont elle est autorité de gestion pleine pour le premier
+   et partagée pour le second, ainsi que France-Wallonie-Flandres, dont elle est autorité partenaire,
+   avec deux départements éligibles dans la zone de coopération (Ardennes et Marne).
+          Chacun des trois programmes comprend, sur les périodes 2014-2020 et 2021-2027, sous
+   des vocables différents, un axe dédié à l’environnement et / ou des objectifs spécifiques
+   consacrés à la biodiversité. Dans ce cadre, les acteurs de la biodiversité ont su se montrer agiles
+   pour capter des fonds pour la préservation de la biodiversité sur le territoire (voir Annexe n° 9).
+
+
+   3.2.2 Des synergies mises en place avec d’autres financements publics et privés
+
+          La région évoque que, durant la phase 1, quatre actions complémentaires ont été
+   financées par les partenaires et du mécénat.
+
+
+                                      Tableau n° 3 : la contribution des fonds externes
+
+                          Objet                                     Montants en €                     Contributeur
+                                                                                               Collectif régional Biodiversité
+ Accompagnement des porteurs de projets « AAP                          3 547 433 €
+                                                                                               (Conseil régional Grand Est,
+ Trame Verte et Bleue » (action C04)                         dont 1 376 500 € engagé en 2023
+                                                                                               DREAL, OFB, AE)
+ Développement d’une identité visuelle pour le Pôle de
+ Gestionnaires des milieux naturels (action C06)
+                                                                        4 500 €                Région Grand Est
+
+ Conception graphiques des cahiers techniques (action C06)              5 520 €                Mécénat
+
+ Développement sur la Plateforme Biodiversité Grand Est                 5 500 €                Région Grand Est
+
+Source : Rapport de phase 1 du projet
+
+
+
+
+                                                             28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+3.3 Une gouvernance et un suivi administratif et financier à optimiser
+
+
+3.3.1 Une action dédiée à la coordination du projet qui se déploie dans une
+      comitologie complexe
+
+       Le projet Biodiv’Est contient une action dédiée à la coordination du projet, l’action F1
+« Coordination du projet ». La région Grand Est en est expressément le « bénéficiaire
+responsable de la mise en œuvre » « avec la participation des représentants de tous les autres
+bénéficiaires du projet ».
+         Pour piloter cette tâche, la région a ainsi procédé à la mise en place d’un « pôle Life
+Biodiv’Est » au sein du service de l’eau et de la biodiversité de la direction « transition,
+territoires et ruralités », comprenant un coordinateur, un assistant administratif et financier, et
+a positionné un responsable de communication du projet au sein du service communication
+transversale (cf. infra action dédiée E1).
+       La coordinatrice du projet, en poste depuis juin 2024, a en particulier pour mission de
+coordonner l'ensemble du projet, y compris la liaison à assurer entre les partenaires
+co-bénéficiaires, et de superviser la mise en œuvre des actions de communications spécifiques
+au projet Life intégré en lien avec le chargé de communication.
+        Son action s’insère dans la comitologie dédiée au projet. Selon les termes du dossier
+soumis à la Commission européenne, le projet Life Biodiv’Est « s’appuie sur la même
+gouvernance que la biodiversité régionale », à savoir, le collectif régional de la biodiversité, le
+comité régional biodiversité et le conseil scientifique régional du patrimoine naturel (cf. supra).
+Toutefois cette gouvernance est doublée d’une comitologie spécifique au fonctionnement du
+projet.
+        Présidé par la région Grand Est, le « comité de pilotage » (CoPil) réunit, une fois par an,
+les représentants des financeurs et des bénéficiaires associés au niveau décisionnel tandis que
+le « comité technique opérationnel » (CoTech) réunit, deux fois par an, ces mêmes représentants
+au niveau technique pour veiller à la cohérence des actions des parties prenantes du projet et à
+leur mise en œuvre opérationnelle. La coordinatrice organise et anime ainsi ces réunions, mais
+aussi toutes les réunions au cours du projet, comme les réunions bilatérales avec les
+bénéficiaires, les groupes de travail et autres réunions du « Collectif » où l’on parle du Life
+Biodiv'Est.
+       Par ailleurs, chaque action possède sa propre gouvernance (CoPil et CoTech) réunissant
+les co-bénéficiaires de l’action, les cofinanceurs impliqués et d’autres acteurs. Au total, 12
+comités de pilotage et plus de 20 comités techniques/scientifiques sont animés par an. Des
+groupes de travail thématiques et transversaux peuvent aussi se réunir autant que de besoin, de
+même que des réunions du collectif biodiversité peuvent être consacrées au projet.
+
+
+
+
+                                                29
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+                             Schéma n° 5 : la comitologie du projet Biodiv’est
+
+
+
+
+       Source : région Grand Est, note de présentation du projet Life
+
+
+        Si le dispositif semble fonctionner, certains partenaires et cofinanceurs ont témoigné de
+sa lourdeur. Dans la continuité de la recommandation formulée concernant la SRB, la chambre
+invite la collectivité à une rationalisation de la comitologie dédiée du projet.
+
+
+3.3.2 Un suivi administratif et financier à renforcer
+
+       Une architecture financière interne de projet intrinsèquement complexe
+       Avec 14 partenaires et six cofinanceurs (dont la région Grand Est), le montage financier
+du projet Life Biodiv’Est, nécessite un pilotage financier structuré.
+       Les dépenses directes du projet se composent des frais de personnels (57 % du total des
+dépenses), de prestations externes (33 %), de déplacement, d’équipement, d’investissement et
+de fonctionnement des partenaires. S’y ajoutent des coûts indirects correspondant à un
+pourcentage forfaitaire de 7 % appliqués aux coûts directs éligibles, tel que cela est prévu dans
+la convention de financement et les règles du programme.
+       Des « accords de partenariat » ont été établis, au début du projet, entre la région et
+chacun de ses partenaires pour définir leurs contributions aux actions du projet et les flux
+administratifs et financiers entre eux. En premier lieu les bénéficiaires sont tenus, selon leur
+rôle de déclarer leurs dépenses à la région tous les six mois lors d’un point de situation
+intermédiaire sur la base d’un formulaire-type transmis par la région, mais aussi selon le
+calendrier défini par l’agence européenne dédiée (voir Tableau n° 4 :). Les états des dépenses
+sont obligatoirement accompagnés des copies des pièces justificatives (comprenant les feuilles
+de temps pour les frais de personnels) et les livrables transmis par les bénéficiaires associés
+sont également joints.
+
+
+
+
+                                                          30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       En outre, face à des erreurs lors de la remontée des dépenses effectuée en
+décembre 2023, notamment en ce qui concerne la collecte des justificatifs provenant des
+partenaires, la région Grand Est, en tant que coordinateur et garant du bon usage des
+subventions Life, a mis en place des nouvelles règles : une remonté de dépenses tous les trois
+mois et un accompagnement renforcé depuis le mois de janvier 2024 par le biais d’appels
+téléphoniques réguliers avec les partenaires.
+        Les flux en recettes sont également complexes. En effet, trois cofinanceurs sur cinq (les
+trois agences de l’Eau) versent directement leurs cofinancements aux bénéficiaires sur la base
+de demandes de subventions, tandis que l’OFB et la DREAL, versent leur subvention à la région
+pour que celle-ci les reverse aux partenaires. Ainsi la région effectue et suit ces versements en
+recettes, en complément des paiements issus du programme Life, établis sur la base des
+remontées de dépenses.
+
+
+                       Schéma n° 6 : les flux financiers internes au projet Biodiv’est
+
+
+
+
+   Source : CRC Grand Est d’après les accords de partenariat et les conventions de cofinancement
+
+
+        Le cadre strict du suivi administratif et financier européen
+       À cet environnement complexe de gestion interne s’ajoute le cadre rigide des
+rapportages « par phase » contractuellement prévus auprès des agences européennes dédiées.
+        L’article I.4 de la convention d’agrément prévoit en effet la transmission concomitante
+à l’agence de contrôle et suivi, de rapports techniques et financiers d’avancement du projet par
+« phase », après deux ans, cinq ans, sept ans et dix ans de mise en œuvre (rapport final). Les
+délais de transmission de ces rapports sont répercutés sur les bénéficiaires qui s’engagent, dans
+les accords de partenariat évoqués ci-dessus, à transmettre leurs éléments d’information au plus
+tard trois mois avant la soumission des rapports par la région à l’agence.
+
+
+
+
+                                                          31
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+  Tableau n° 4 : calendrier de transmission des rapports d’avancement financier et technique du
+                                        projet Biodiv’Est
+
+                                            Date     limite    pour    la
+                                                                            Date      limite    pour    la
+                                            transmission des informations
+                                                                            transmission     du    rapport
+                                            du bénéficiaire associé à la
+                                                                            financier à l’Agence
+                                            Région Grand Est
+     Rapports d’avancement de la phase 1                     30/09/2023                       31/12/2023
+     Rapports d’avancement de la phase 2.                    30/03/2026                       30/06/2026
+     Rapports d’avancement de la phase 3                     30/09/2028                       31/12/2028
+     Rapports finaux d’avancement                        31/07/2031                       31/10/2031
+    Source : CRC Grand Est d’après la convention d’agrément et les accords de partenariat de la région
+    avec les bénéficiaires
+
+
+        La forme et le contenu des rapports doivent être conformes aux directives émises par
+l'agence. Les tableaux financiers doivent en particulier être complétés en anglais accompagnés
+des justificatifs adéquats, que les bénéficiaires des projets peuvent transmettre sur une
+plateforme dédiée. Les paiements de la Commission se décomposent quant à eux en
+« préfinancements » (au démarrage du projet), paiements intermédiaires et paiement du solde
+suite aux remontées des dépenses.
+         Sous l’autorité de la coordinatrice de projet, un conseiller financier est spécifiquement
+chargé de la bonne mise en œuvre du projet en termes de rapportage financier, assurant tout à
+la fois l’exécution financière des marchés relatifs aux projets Life Biodiv’Est, et la perception
+des recettes de l’Union européenne et des autres financeurs ainsi que leur reversement aux
+co-bénéficiaires du projet. Une supervision fonctionnelle de son action est assurée par la
+direction administrative et financières (DAF) relevant de la direction générale adjointe
+« transition, territoires et ruralités », laquelle garantit la traçabilité analytique du projet dans le
+budget régional sous un numéro d’opération dédié.
+       Preuve de la complexité de ces opérations financières et en dépit des contrôles effectués,
+la demande de paiement consolidée transmise par la région à l’agence dédiée le 24 mai 2024 à
+l’occasion de l’achèvement de la phase 1 du projet a fait l’objet d’un rejet partiel. Sur un
+montant présenté de dépenses de 3,5 M €, 0,6 M € ont été déclarées inéligibles en raison
+notamment du non-respect de la procédure concurrentielle, d’un dépassement de
+remboursement des frais de transport, et de dépenses attribuées à tort à des frais généraux.
+        Une traçabilité des dépenses dans la comptabilité de la région à renforcer
+       La note fournie par la DAF du service transition relative à la « comptabilité analytique »
+précise que le « suivi financier du projet repose sur plusieurs outils permettant d’assurer la
+traçabilité des dépenses : le système comptable de chaque partenaire, dans lequel les dépenses
+sont imputées conformément aux règles budgétaires applicables, des tableaux de suivi financier
+dédiés au projet, permettant de suivre l’état d’avancement des dépenses par poste de coûts et
+par partenaire, [et] les outils de reporting exigés par le programme ». Le suivi financier du
+pôle Life est ainsi réalisé, au moyen de tableaux retraçant les dépenses directes et indirectes des
+partenaires, lesquelles sont rattachées aux différentes actions du projet.
+       Le suivi annuel financier montre une consommation à la fin de l’année 2025 en phase
+avec le prévisionnel cumulé. Néanmoins, l’exécution annuelle montre un démarrage du projet
+en décalage avec les prévisions initiales.
+
+
+
+
+                                                      32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            Tableau n° 5 : dépenses annuelles 2021-2025 rapportées au budget prévisionnel
+
+  En milliers d’€                                  2021        2022       2023       2024       2025         Total
+  Prévisionnel RGE (personnel + marchés +
+                                                         0    1 642,06   1 425,26   1 266,11   1 243,64      5 577,09
+  coûts indirects)
+  Prévisionnel co-bénéficiaires (subventions)             0   1 317,87   1 758,67   1 739,44   1 678,06      6 494,04
+  Prévisionnel total (a)                                  0   2 959,93   3 183,93   3 005,55   2 921,71     12 071,13
+  Réalisé part RGE sur ses actions                     3,85     559,87   1 114,58   1 107,78   1 498,99      4 285,07
+  Réalisé RGE, reversement de subventions
+                                                       1,34    567,43    1 257,51   1 409,38   1 325,26      4 560,92
+  aux co-bénéficiaires
+  Réalisé total (b)                                  5,19     1 127,30   2 372,10   2 517,16   2 824,24      8 846,00
+  solde (a-b)                                      - 5,19     1 832,63     811,84     488,39      97,46      3 225,13
+ Source : CRC Grand Est d’après Région Grand Est
+
+
+      Les recettes annuelles se basent sur l’exécution des conventions signées avec la
+Commission et les cofinanceurs indirects (DREAL et OFB) et les titres sont émis annuellement.
+Par conséquent, les recettes ne suivent pas le même rythme que les dépenses avec des
+conséquences sur l’exécution budgétaire.
+
+
+                                 Tableau n° 6 : recettes encaissées 2021-2025
+
+       En milliers d’€          2021            2022          2023        2024          2025              Total
+      Commission                       0    3 133,08                     1 704,52                          4 837,60
+      DREAL                            0         62,55          70,93       52,53                                 186
+      OFB                              0                        92,36                    516,28             608,65
+      TOTAL                            0    3 195,63          163 29     1 757,04        516,28            5 632,25
+    Source : CRC Grand Est d’après région Grand Est
+
+
+        Le suivi est intégralement réalisé au sein de la direction de la transition écologique et la
+délégation des finances n’a pas de vision transversale des flux financiers entrants et sortants
+spécifiques au projet Biodiv’Est.
+        Toutefois, dans le cadre de la procédure comptable de la région, les états liquidatifs
+établis suite au contrôle de l’éligibilité des dépenses et de la conformité des pièces justificatives,
+font, selon la note évoquée ci-dessus « l’objet de contrôles supplémentaires dans le cadre de la
+procédure comptable de la collectivité successivement par la direction des finances de la région
+et par le comptable public (payeur) ».
+        De plus, les données financières sont suivies sur plusieurs tableurs dont les données
+consolidées ne sont pas concordantes entres elles, en raison des différents calendriers de
+remontées des informations. Le rapport indépendant d’audit financier du projet Life Biodiv’Est,
+établi par une société extérieure dans le cadre du rapport de fin de phase 1 pour « évaluer si les
+coûts réclamés par le bénéficiaire dans les états financiers ci-joints ont été réclamés
+conformément à l’accord de subvention » indique également que l’auditeur n’a pas « été en
+mesure de vérifier le système comptable interne de la région Grand Est, [le] fonctionnement de
+la région Grand Est ne permet[tant] pas ce contrôle ».
+       La chambre confirme les observations réalisées et recommande à la région Grand Est
+d’assurer un suivi plus rapproché et fiabilisé de l’exécution comptable du projet, afin de
+s’assurer du respect de l’annualité budgétaire d’une part, et, d’autre part, du respect de
+
+
+
+                                                              33
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+l’exécution financière telle que prévue au budget. Compte tenu des constats figurant supra, la
+chambre recommande de :
+
+ Recommandation n° 2. (RGE) : Fiabiliser le suivi de l’exécution financière du
+ programme Life dans les plus brefs délais.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Pour la mise en œuvre de sa stratégie SRB et en coopération avec son organe de
+représentation permanente à Bruxelles, la région a su mobiliser la plus importante enveloppe
+française portée par une collectivité du programme Life pour le budget européen 2014-2020.
+       Le projet intégré Lif Biodiv’Est associe cinq autres cofinanceurs et 14 partenaires pour
+mettre en œuvre 27 actions. Son montage financier est complété par la mobilisation de
+subventions extérieures et de fonds FEDER.
+       Ce projet d’envergure présente néanmoins une architecture de gouvernance complexe
+et son suivi administratif et financier nécessite d’être amélioré pour respecter les principes
+d’annualité budgétaire et en fiabiliser le suivi.
+
+
+
+
+4 UNE ÉVALUATION COMPLEXE À FIABILISER, MAIS DES
+  RÉSULTATS CONCRETS SUR LE TERRITOIRE
+
+
+4.1 Des modalités d’évaluation et de communication très encadrées
+
+
+4.1.1 Le cadre évaluatif imposé par le programme Life
+
+        L’évaluation du projet repose sur l’avancement des livrables, le respect des points
+d’étapes et les renseignements des indicateurs clés de projet (KPI) définis dans le dossier
+approuvé. Les rapportages techniques ont lieu en même temps que les rapportages financiers
+selon le calendrier des phases décrit supra (voir Tableau n° 4 :).
+        Au moment de la clôture de l’instruction, l’évaluation de la phase 2 était en cours
+d’achèvement avec notamment une visite technique des agences européenne de suivi
+opérationnel et financier fin avril 2026. Le rapport relatif à l’évaluation de la première phase a
+été établi au 31 mars 2024.
+        Très détaillé, ce rapport technique comprend un résumé du cadre du projet et de ses
+objectifs, au premier chef la mise en œuvre de la SRB, et des actions, principales et
+complémentaires, ainsi que leurs retombées environnementales et socio-économiques. Il est
+accompagné d’appendices concernant 17 actions, diverses annexes sur les impacts
+
+
+
+
+                                               34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+socio-économiques du projet, l’avancée des livrables et balises, les recrutements effectués dans
+le cadre du projet, mais aussi des photos et un échange de questions-réponses entre l’agence et
+la région lors de la visite technique de fin de phase.
+       Le rapport technique précise que les « KPI » Life ont été validés, et seront évalués au
+milieu du programme en juin 2026.
+        Après cinq années d’exécution du projet, toutes les actions ont été engagées même si
+elles n’ont pas le même rythme d’avancement. Ainsi, à l’issue de la phase 2, certains
+ajustements sont proposés tels des recrutements ou encore le développement d’une plateforme
+destinée à mobiliser des bénévoles. Ces actions font l’objet d’un chiffrage et le coût
+supplémentaire est compensé par des économies. L’équipe projet évalue les besoins
+complémentaires à 1,5 M€ dont 1,25 M€ de dépenses de personnel (prolongation de poste ou
+recrutement complémentaire). Le financement de cette révision budgétaire devrait provenir du
+report de crédits liés à la sous-consommation au terme de la phase 2 pour 0,74 M €, de dépenses
+inférieures aux prévisions pour 0,55 M € et de dépenses inéligibles n’entrant pas dans
+l’économie du projet final pour 0,75 M € 19; soit un total prévisionnel de 2,04 M €.
+
+
+4.1.2 Une communication intégrée au projet global Biodiv’Est
+
+        Conformément à l’article II.8 de l’annexe I de la convention d’agrément relative à la
+« visibilité du financement de l’Union européenne », le bénéficiaire chargé de la coordination
+prend plusieurs engagements pour assurer la publicité du projet Biodiv’Est financé par le
+programme Life.
+
+
+          Tableau n° 7 : règles de communication imposées aux bénéficiaires du programme Life
+
+          Supports                             Obligations                                                Mise en œuvre
+                                                                                      « Le projet Life XXX est financé par l’Union
+                          Mention expresse du financement de l’UE
+                                                                                      européenne »
+
+     Matériel
+     d'information   ou
+     promotionnel.        Figuration du logo du programme Life, d’une
+                          « importance appropriée » au document
+
+
+
+                                                                                      Ce site doit présenter en détail :
+                          Tous les projets Life doivent avoir une présence en
+                          ligne.                                                      - les objectifs, les actions, l'avancement et les résultats
+                                                                                      du projet ;
+     Présence en ligne
+                                                                                      - et afficher le logo Life ;
+                          Des pages dédiées intégrées à un site web existant, ou,
+                          un site web indépendant sont possibles.                     - voire le logo Natura 2000 pour les projets situés sur
+                                                                                      des sites Natura 2000
+                          Les panneaux d’affichage décrivant le projet doivent
+     Panneaux
+                          être installés à des endroits stratégiques accessibles au   Le logo Life doit toujours figurer sur les panneaux.
+     d’information
+                          public
+
+ Source : CRC Grand Est d’après le site internet de l’agence CINEA
+
+
+
+
+19
+     Dont les 0,6 M€ de dépenses inéligibles de 2023.
+
+
+
+
+                                                                      35
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+        La communication est intégrée au projet Biodiv’Est puisque l’une des 27 actions du
+projet est consacrée à cette communication20. Celle-ci comprend deux volets : l’organisation de
+séminaires d’ouverture (2022), de mi-parcours (2025) et de clôture du projet Life (2030), et la
+création d’outils spécifiques. L’ensemble de l’action est mis en œuvre par une personne chargée
+de la communication spécialement recrutée au sein de l’équipe projet Biodiv’Est.
+       La stratégie de communication 2022-2024 ainsi que les plans de communication 2025
+et 2026 recensent de nombreuses actions de promotion du programme.
+        Le site internet consacré au projet est intégré à la plateforme biodiversité de la région.
+Une première page renvoie à cinq autres pages décrivant le projet dans sa globalité, ses actions
+regroupées dans cinq champs thématiques sur six (à l’exclusion de l’axe à visée évaluative), le
+partenariat, les actions de formation à la biodiversité, et le podcast du projet Life Biodiv’Est
+« Agir pour le vivant ». Lors de l’instruction, la chambre avait souligné que la communication
+omettait parfois la mention des financements européens. À la faveur du contrôle, la région a
+veillé à renforcer la visibilité sur l’ensemble des pages dédié au projet.
+        D’une manière générale, la région Grand Est répond à ses obligations de
+communication. La chambre invite toutefois la collectivité à faire preuve de vigilance et à
+appliquer les règles de communication aux pages internet elles-mêmes sur lesquelles le
+financement de l’Union européenne et des autres partenaires est moins immédiatement
+identifiable.
+
+
+4.1.3 La difficile évaluation des contributions qualitatives et financières du projet
+      Biodiv’Est à la SRB
+
+       Dans les faits, il apparaît difficile d’apprécier les contributions effectives de Life à la
+mise en œuvre de la SRB, tant en montant financier qu’en termes opérationnels, les actions des
+deux cadres étant fortement imbriquées. Certaines actions du Life Biodiv’Est ont été conçues
+pour répondre à une action structurante précise de la SRB ou bien pour répondre à un défi de
+manière plus globale (plusieurs actions structurantes à la fois).
+       Dans le rapport de fin de phase 1, la région Grand Est a reconnu que, « l’appréciation
+de la contribution du projet Life Biodiv’Est à la SRB représente une certaine difficulté du fait
+des nombreux recroisements entre les axes, les défis et les actions structurantes au sein de la
+SRB ». Une action Life Biodiv’Est peut venir contribuer à de multiples actions structurantes
+comparables au sein d’un même défi, voire au sein de plusieurs défis compris dans différents
+axes. A l’inverse, un défi de la SRB ne bénéficie généralement pas de la contribution d’une
+seule action du Life Biodiv’Est.
+        La méthodologie de la région Grand Est pour évaluer la contribution de Life à la SRB
+est détaillée dans le rapport technique. Elle consiste à distinguer d’une part, « la contribution
+potentielle maximale du Life Biodiv’Est à la SRB (à l’échelle des défis), basée sur le poids des
+différentes actions Life dans la contribution à la SRB (calculé dans l’état initial) » de la
+« contribution effective du Life aux axes, défis et actions de la SRB, basée sur l’état
+
+
+
+
+20
+     E01 - Création d’outils de communication sur le projet Biodiv’Est.
+
+
+
+
+                                                         36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+d’avancement des actions Life contribuant à la SRB (calculée à partir de la première évaluation
+intermédiaire) ». Cette formulation apparait néanmoins peu opérationnelle dans les faits.
+        En fin de phase 1, la région mentionnait que « 69 liens entre le projet Life Biodiv’Est et
+les actions structurantes de SRB [avaient] pu être identifiés » et que « en moyenne, il est
+possible de considérer que le projet Life est susceptible de contribuer à hauteur de 15 à 20%
+des objectifs de la SRB ». Lors de la visite technique de l’agence européenne fin avril 2026, la
+présentation de cet item faisait état de 51 actions de la SRB en lien avec le projet Biodiv’Est et
+de 7 % de contribution effective du projet Life à la SRB.
+       La chambre a été dans l’incapacité de corroborer ou de contredire ces données. Dans le
+cadre de l’instruction, les services ont indiqué que le projet Life Biodiv’Est représentait 66 liens
+avec les actions de la SRB et que les 51 actions mentionnées dans le rapport de phase 2 étaient
+finalement 56.
+       Bien que consciente des difficultés liées au suivi et à l’articulation de la SRB avec le
+programme Life, la chambre souligne l’intérêt de la démarche évaluative engagée. Elle relève
+toutefois une non concordance entre les évaluations réalisées et invite la région à veiller à leur
+mise en cohérence ainsi qu’à mesurer la contribution effective du programme LIFE à la mise
+en œuvre de la SRB pour confirmer la pertinence de la démarche.
+
+
+   Schéma n° 7 : contribution du Life Biodiv’Est à la stratégie régionale biodiversité (fin phase 2)
+
+
+
+
+Source : Diaporama présenté à CINEA lors de la visite technique du 28 avril 2026
+
+
+       Au-delà de ces correspondances qualitatives, l’évaluation de la contribution du projet
+Biodiv’Est d’un point de vue financier à la SRB est de 100 % selon la responsable du projet au
+sein de la région dans la mesure où l’intégralité du financement du projet Life contribue à la
+SRB. Cet élément n’a pas non plus pu être démontré par les constats de la chambre.
+
+
+
+
+                                                     37
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+4.1.4 Une exécution financière en progression, sans résorption complète du retard
+      initial
+
+       Le rapport de phase 1 indiquait que la totalité des actions du projet avaient démarré,
+avec pour la majorité d’entre elles un retard au démarrage lié à des temps de recrutement
+sous-estimés.
+       En fin de phase 1 (2021-2023), les dépenses présentées à CINEA s’élevaient à 3,52 M€
+soit un taux de consommation de crédits de 57 % par rapport à la maquette programmée en
+phase 1 d’un montant de 6,15 M€ et un taux de consommation rapportée à la maquette globale
+de 13,42 %.
+        À l’approche de la fin de la phase 2, les éléments transmis et présentés aux instances de
+suivi font état de dépenses cumulées au 31 décembre 2025 de 9,6 M€, soit un taux de réalisation
+financière globale de 80 %. Le montant de dépenses exécutées depuis l’achèvement de la
+phase 1 est de 6,12 M€, soit un montant équivalent à celui prévu pour la seule phase 2. Cette
+exécution n’a toutefois pas permis de résorber totalement le retard pris par la première phase.
+Ce montant devra toutefois être consolidé des réalisations du premier semestre 2026 dont les
+données seront arrêtées au 30 septembre.
+       Ainsi, la chambre insiste sur la nécessité de fiabilisation du suivi des données financières
+d’exécution du programme dont le décalage d’exécution pourrait exposer la région à une
+révision de la participation de la Commission au moment de la clôture du programme en 2031.
+
+
+
+4.2 Des résultats concrets et un effet levier pour la biodiversité du
+    territoire
+
+        Le déploiement concret des actions nécessite une juste définition des cibles et besoins
+ainsi que la passation de marchés publics. Toutes les actions n’ont pas encore abouti mais l’effet
+levier de certaines d’entre elles pour la biodiversité, tel qu’il ressort du rapport technique de
+phase 1 et du rapport prévisionnel de phase 2, semble prometteur.
+        Le comité de pilotage s’assure du suivi de la mise en œuvre des actions au regard des
+objectifs poursuivis, de leur pérennité et réplicabilité selon les directives de la Commission.
+
+
+4.2.1 La protection des espèces et des milieux
+
+       Au titre de la protection des espèces et des milieux, l’action la plus emblématique et la
+plus onéreuse (3,06 M€ sur un total de 5,9 M€) est l’action A03, consistant en l’élaboration de
+dix plans régionaux d’action (PRA) pour les espèces et milieux naturels menacés dans le
+Grand Est. Démarrée en retard, l’action a fait l’objet d’un rattrapage en phase 2.
+      Portée par la région Grand Est avec l’office de données naturalistes d’Alsace
+(ODONAT) et les associations affiliées, l’action est avancée à près de 50 % puisque quatre
+PRA sont validés et en cours de mise en œuvre et deux autres en cours de validation.
+
+
+
+
+                                                38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                         Schéma n° 8 : synthèse de l’état d’avancement des 10 PRA
+
+
+
+
+Source : Région Grand Est – diaporama présenté à CINEA lors de la visite technique du 28 avril 2026
+
+
+        Lors de la réunion technique avec l’agence européenne du 28 avril 2026, la région a mis
+en avant un très bon avancement de l’action tout en pointant « un budget insuffisant pour
+l’entièreté du programme » justifiant pour la phase 3 le renforcement de l’équipe projet avec
+0,5 ETP. Cette action affiche un taux de réalisation financier de 50,42 %.
+
+
+4.2.2 Une combinaison d’actions pour l’amélioration de la biodiversité dans les
+      espaces agricoles et prairiaux
+
+      Trois actions majeures de Biodiv’Est contribuent de façon conjuguée à la préservation
+de la biodiversité en milieu agricole pour un montant total programmé de 2,7 M€. La
+gouvernance des actions agricoles (C07, C10 et C11) s’organise avec un comité de pilotage
+commun.
+        Avec pour objectif d’évaluer les services écosystémiques des prairies du Grand Est,
+l’action C10, « Programme d'amélioration des connaissances de l'impact du changement
+climatique et de ses services rendus par les agroécosystèmes prairiaux du Grand Est » vise in
+fine à « déduire des pratiques agricoles […] compatibles écologiquement et économiquement
+à leurs éventuelles modifications » et d’engager un programme de connaissance des services
+rendus par les prairies pour développer un système de paiements pour services
+environnementaux21 (PSE). Pour l’instant, l’action a vu la création en 2024 d’un observatoire
+des prairies du Grand Est pour suivre 60 prairies via le conventionnement avec des agriculteurs.
+
+
+21
+   Destiné aux agriculteurs, le dispositif expérimental des paiements pour services environnementaux (PSE),
+présenté par le Premier ministre le 4 juillet 2018) dans le cadre du plan biodiversité, permet de rémunérer les
+services environnementaux rendus par les agriculteurs et de soutenir la performance environnementale des
+systèmes d’exploitation agricole.
+
+
+
+
+                                                          39
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+        Sur les prairies, le projet Biodiv’Est prévoit aussi de tester des cortèges d’espèces
+prairiales moins sensibles au changement climatique afin d’anticiper les modifications des
+agroécosystèmes dans le cadre de l’action C11, « Opérations pilotes d’adaptation et atténuation
+du changement climatique en prairie ». A titre d’exemple, le projet a permis l’acquisition d’une
+nouvelle brosseuse pour récolter les graines de prairies locales en 2025. Celle-ci doit permettre
+de « récolter les graines sur des prairies naturelles riches en biodiversité, en lien avec des
+agriculteurs volontaires. Des sélections seront également réalisées sur les espèces végétales
+les plus résilientes aux sécheresses et canicules pour alimenter la future filière régionale de
+semences herbacées Végétal Local ».
+         L’action la plus emblématique et la plus onéreuse (1,5 M €) concernant les espaces
+agricoles est l’action C07 mise en œuvre par la chambre régionale d’agriculture Grand Est
+(CRAGE) « Ingénierie pour la construction et l'animation de programme d'amélioration de la
+biodiversité en milieux agricoles "Restaurer la biodiversité dans les espaces agricoles" ».
+L’action vise précisément à tester des pratiques agricoles favorables à la biodiversité dans les
+exploitations agricoles afin d’orienter les actions futures des agriculteurs. Réparties sur tout le
+territoire, 40 fermes vitrines ont été sélectionnées, pour développer des pratiques
+agroécologiques au sein de leur exploitation pour concilier à la fois biodiversité et contraintes
+économiques. Certains résultats sont déjà perceptibles, selon le suivi des KPI : 22,31 km
+cumulés de haies ont été plantées, 1,85 km de bords de champ délimités et 150 ha de sols ont
+été améliorés.
+
+
+      Carte n° 2 : 40 fermes pilotes sélectionnées dans le cadre du programme Life Biodiv’Est
+
+
+
+
+       Source : Région Grand Est, portail de la biodiversité
+
+
+
+
+                                                          40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4.2.3 Des opérations pilotes pour l’atténuation du changement climatique en milieu
+      forestier
+
+       Deux actions concernent la préservation des milieux forestiers qui font l’objet d’un
+pilotage commun avec les parcs naturels régionaux (PNR).
+       Dans le cadre de l’action C08, les partenaires, sous l’égide du PNR des Vosges du Nord,
+ont pour objectif de mettre en place un observatoire des forêts des six PNR (qui représentent
+24 % de la surface totale des forêts) pour analyser l’évolution des différents milieux forestiers
+face au changement climatique. L’action se base en particulier sur la mise en œuvre de 4 000
+« placettes » permanentes de collecte des données sur différents PNR et mobilise à la fois des
+fonds Life et des fonds FEDER.
+        Selon les éléments présentés en comité technique en mai 2025, l’avancement de l’action
+semble satisfaisant même si l’un de marchés de placettes a été retardé par un marché
+infructueux.
+
+
+                 Graphique n° 2 : mesure et mise en place des placettes sur 10 ans
+
+
+
+
+             Source : Région Grand Est, comité technique Biodiv’Est du 17 mai 2025
+
+
+       La seconde action (C09) ambitionne d’identifier les meilleures pratiques sylvicoles pour
+renforcer la résilience et la résistance des peuplements forestiers face au changement
+climatique. Elle a déjà permis de « créer deux sites pilotes sur l’adaptation de la
+multifonctionnalité de la forêt face au changement climatique » l’un multisite au sein du PNR
+des Vosges du Nord, l’autre au cœur du PNR de la montagne de Reims.
+         Cette action vise d’autre part à développer un deuxième système de PSE adaptés aux
+« vieux bois » pour favoriser la création d’îlots de vieillissements et de sénescence. Ce volet a
+fait l’objet d’appels à projet entre 2024 et 2025, aboutissant à des projets couvrant 120 hectares
+sur l’objectif global des 200 hectares d’îlots de sénescence à atteindre d’ici la fin du programme
+Life Biodiv’Est (soit 60 % de l’objectif atteint).
+
+
+
+
+                                                      41
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+4.2.4 De la sensibilisation de tous les publics à la biodiversité la création d’une
+      cellule spécialisée dédiée à la mobilisation des acteurs du territoire
+
+        L’axe n° 2 du projet Biodiv’Est est spécifiquement dédié à la mobilisation et
+sensibilisation de tous les publics à la biodiversité selon des formats adaptés à chaque public,
+décliné en trois actions pour environ 4,57 M €.
+           Sensibilisation des différents publics à intensifier
+        En matière de sensibilisation des scolaires (action E04), 168 projets pédagogiques visant
+la sensibilisation de la jeunesse sur les enjeux « eau et biodiversité » ont été lancés au fil des
+deux premières phases du projet (2022-2026), pour lesquels 3 870 élèves et enseignants se sont
+mobilisés au sein de 165 établissements scolaires du primaire et secondaire (collèges)22.
+       D’autres actions sont également en cours pour favoriser des changements de pratiques
+chez les décideurs et les acteurs socioprofessionnels. Dans le cadre de l’action C01 dédiée à la
+formation des élus, des premières rencontres ont permis de sensibiliser 25 élus en 2025, et une
+nouvelle campagne est en préparation en 2026 pour les nouveaux élus. Ce nombre peut
+néanmoins paraitre relativement faible au regard du nombre d’élus de l’ensemble de la région.
+        La chambre relève également que les actions de formations et d’éducation à
+l’environnement sont une des missions des PNR. Dès lors, il pourrait se révéler pertinent, dans
+un but d’intensification, de rapprocher ces actions de celles déjà menées au sein des parcs et
+que la région finance dans le cadre de subventions interparcs23.
+        S’agissant des acteurs socio-économiques visés par l’action E03, 598 et 635 d’entre eux
+ont été approchés en 2024 et 2025 pour contribuer à intégrer la notion d’impacts/dépendances
+à la biodiversité dans la stratégie environnementale des entreprises industrielles. Pour autant, la
+région n’indique pas le « taux de transformation » de ces approches en action concrète.
+           La cellule d’assistance technique (CAT)
+        D’un montant de 4,14 M€, la création d’une « cellule d’assistance technique » (CAT)
+est l’action la plus onéreuse mais la plus structurante pour le projet. Son objet est de mettre à
+disposition des acteurs de terrain une ingénierie de proximité pour faire émerger et
+accompagner le montage de projets de préservation de l’environnement dans les territoires.
+        Positionnés initialement dans huit des douze maisons de région créées par la collectivité
+en 2016, pour assurer une cohérence des politiques sectorielles sur son territoire, les chargés de
+mission territoriaux « Eau-Biodiversité » de la cellule sont au nombre de neuf depuis l’été 2025
+avec l’arrivée d’un référent à Nancy.
+       Ces neuf personnels ont été embauchés sur des postes de catégorie A, comme
+contractuels ou titulaires, aux grades d’attaché ou d’ingénieur pour un montant annualisé de
+505 057 € en 2025. Le recrutement a néanmoins connu un retard par rapport au projet initial
+compte tenu de la technicité recherchée pour ces postes.
+       Leurs missions générales sont l’animation territoriale (sensibilisation, rencontre et
+mobilisation des maires, entreprises, agriculteurs, forestiers, associations…),
+l’accompagnement technique et financier pour le montage de projets, la capacité de relai
+
+
+22
+     Moyenne de 4,2 jours de mobilisation pour chacun des acteurs.
+23
+     Voir région Grand Est - Enquête sur les parcs naturels régionaux (PNR) | Cour des comptes, décembre 2025.
+
+
+
+
+                                                        42
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   territorial des dispositifs, d’appel à projets, d’outils régionaux (région, DREAL, OFB, agences
+   de l’eau). De surcroît, les partenaires les ont stratégiquement déclinées avec des spécificités
+   selon les enjeux propres des territoires.
+
+
+                         Tableau n° 8 : missions prioritaires des chargés de mission CAT
+
+                Zone                   Maison de région de rattachement                 Référence thématique
+ Charleville-Mézières                 Charleville-Mézières                Transfrontalier / Fleuves / Zones Humides
+                                                                          Agroécologie / Biodiversité / Eau en grandes
+ Châlons-en-Champagne                 Châlons-en-Champagne
+                                                                          cultures
+ Troyes / Chaumont                    Chaumont                            Prairies naturelles / Filières d’élevage
+                                                                          Energie renouvelables / Eau (éolien,
+ Verdun / Bar-le-Duc / Saint-Dizier   Bar-le-Duc
+                                                                          méthanisation, biocarburants)
+                                                                          Planification /– Aménagement / Nature en ville /
+ Thionville / Longwy / Metz           Thionville
+                                                                          Friches
+ Nancy                                Nancy                               Non défini
+                                                                          Equilibre sylvocynégétique        /    Changement
+ Epinal                               Epinal
+                                                                          climatique en forêt
+ Saverne / Haguenau / Strasbourg      Strasbourg                          Entreprises
+                                                                          Tourisme / Fréquentation / Médiation usage /
+ Sélestat / Mulhouse                  Mulhouse
+                                                                          Gestion espace naturel
+
+Source : Région Grand Est, Missions prioritaires des MR en 2022 et bilan d’activité CAT 2025
+
+
+           Sur le plan hiérarchique chaque chargé de mission est encadré par le chef de service
+   développement territorial de la / des maisons de région à laquelle il est rattaché. Sur le plan du
+   management fonctionnel, le lien entre les chefs de service en maison de région, et les équipes
+   liées au programme Biodiv’Est est assuré par le chef de pôle Life Biodiv’Est. Par ailleurs, un à
+   deux séminaires annuels rassemblent les chargés de mission, les encadrants et animateurs,
+   l’équipe ainsi que les membres du collectif régional biodiversité pour construire le pilotage des
+   activités de la cellule.
+            De plus, leur positionnement au sein des maisons de région permet un travail en
+   proximité avec les agents territoriaux et en particulier les animateurs en fonds de cohésion
+   européens ou encore les autres services assurant un accompagnement des opérateurs
+   territoriaux, potentiels porteurs de projets. Cette relation privilégiée assure une cohérence des
+   co-financements territoriaux sur le territoire.
+            Depuis sa mise en place, la CAT a contribué à accompagner un peu plus de
+   1 700 actions. Cet accompagnement prend des formes diverses, comme la mise en relation
+   d’acteurs, l’aide à la recherche de financement, l’avis technique lors de l’évaluation des dossiers
+   voire le suivi de projet. Au bilan 2025, les actions d’accompagnement sont comme les années
+   précédentes, majoritairement orientées sur les collectivités (83 %), situées principalement en
+   territoires dits ruraux voire peu peuplés à habitats dispersés, démontrant que la CAT joue
+   pleinement son rôle dans des zones dépourvues d’ingénierie administrative et financière.
+
+
+
+
+                                                             43
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+       Schéma n° 9 : typologies de territoires et de porteurs accompagnés par la CAT en 2025
+
+
+
+
+Source : Bilan d’activité 2025 de la CAT
+
+
+       Au plan financier, la région reconnait dans le rapport de phase 1, qu’il apparaît difficile
+au vu des différents niveaux d’intervention de la CAT, de suivre avec précision les montants
+mobilisés au sein des différentes structures du collectif régional biodiversité, ainsi que sur les
+programmations FEDER et FEADER.
+        Le suivi des activités de la CAT au 13 janvier 2026 ne permet en effet pas d’objectiver
+de montant précis des aides apportées. Néanmoins, il offre un aperçu des types de dispositifs
+offerts aux porteurs. On citera notamment le dispositif trame verte et bleue (TVB), porté au
+niveau régional par l’ensemble des partenaires du collectif biodiversité, les atlas de la
+biodiversité communale (ABC), et des aides diverses nationales et régionales pour la protection
+des ressources en eau ou encore la restauration des milieux.
+
+
+
+
+                                                44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Carte n° 3 : carte des actions accompagnées par la cellule d’assistance technique depuis le lancement
+                                 du projet Life Biodiv’Est (2022-2025)
+
+
+
+
+ Source : Bilan d’activité 2025 de la CAT
+
+
+      Dans le cadre de la phase 3, la région souhaite renforcer l’équipe de la CAT avec un
+dixième poste représentant un montant de 256 000 € jusqu’à la fin du projet.
+
+
+
+4.3 La stratégie post Life Biodiv’Est
+
+
+4.3.1 La transférabilité et la pérennisation des actions innovantes en question
+
+        La transférabilité : exporter les actions et capitaliser sur les bonnes pratiques
+       La transférabilité des actions est un prérequis de l’acceptation d’un projet Life. L’action
+E07 du projet y est dédiée aux fins de « d’identifier les méthodes, les approches et les techniques
+qui ont montré leur efficacité dans le cadre du projet et d’évaluer d’une part leur réplicabilité
+en Grand Est et d’autre part leur transférabilité dans d’autres territoires français et
+éventuellement européen du projet Life Biodiv’Est ». Cette action représente un montant
+prévisionnel global de 84 790 €.
+      Selon le rapport de phase 1 et les éléments préparatoires du rapport de phase 2, l’action
+a débuté en retard en 2023 mais a connu un rattrapage par la suite. D’un point de vue
+
+
+
+
+                                                 45
+         LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                                EST
+
+
+
+       méthodologique, son cadre a été défini en phase 1, et des groupes de travail ont été mis en place
+       ainsi qu’un marché aux fins de réaliser des fiches de transférabilité pour les actions du projet.
+             S’agissant des outils, la rédaction de 21 fiches de transférabilité a débuté en 2023. La
+       chambre souligne toutefois qu’à la clôture de la contradiction, en 2026, ces fiches demeuraient
+       incomplètes, notamment en raison de l’absence de nombreux indicateurs de suivi ou des
+       données d’évaluation. La région a indiqué que ces fiches seraient finalisées et mises en ligne au
+       deuxième semestre 2026.
+               En revanche, une boîte à outils à destination des élus est développée et animée sur le
+       site de l’Ariena en collaboration avec la région Grand Est avec l’appui des acteurs du projet
+       Life Biodiv’Est. Les 61 outils différents présentés sont consacrés à la « restauration de mares »,
+       la « gestion des milieux naturels et des zones humides » ou encore à la « préservation des terres
+       agricoles ». S’il évoque le projet Biodiv’Est et présente les logos de l’ensemble des financeurs,
+       ce site ne comprend pas les mentions requises pour la valorisation d’un projet soutenu
+       financièrement par l’Union européenne.
+               En termes de suivi et d’animation sur la durée du projet, de nombreuses interventions
+       ont eu lieu en vue de présenter le projet Life Biodiv’Est, dont 46 en 2024. Ces actions ont été
+       organisées tant dans le cadre de l’action E07, que dans le cadre de l’action E06 consacrée à la
+       mise en réseau.
+
+
+                Tableau n° 9 : exemples d’évènements consacrés à la présentation du projet Biodiv’Est
+
+                  Évènements                          Date                                   Réalisation
+                                                               Présentation du Life lors du Groupe de Travail « Biodiversité » des
+ Intervention auprès des régions de France        06/06/2023
+                                                               Régions de France
+                                                               Lors du dépôt du projet Life Biodiv’Est les Régions Bourgogne-
+                                                               Franche-Comté et Pays de la Loire ont été identifiées comme des
+ Rencontre croisée avec les régions Miroirs       21/11/2023   Régions Miroirs du Grand Est pour bénéficier du partage et transfert
+                                                               d’expériences.
+ Animation d’un atelier aux rencontres                         Co-animation d’un atelier autour des outils de mise en œuvre des SRB,
+                                                  12/12/2023
+ biodiversité et territoires                                   au côté de l’UICN, les Régions Pays de la Loire et co-animé par l’OFB
+                                                               Ces rencontres ont rassemblé une quarantaine de participants : porteurs
+ Rencontre annuelle des porteurs de projets                    de projets Life français et belges, bénéficiaires associés, l’équipe
+                                                  02/10/2024
+ inter Life francophones                                       ELMEN ainsi que des représentants de la Commission Européenne et
+                                                               du Ministère de l’Écologie pour partager les bonnes pratiques.
+ Séminaire européen « Life Platform Meeting:
+                                                               Échanges sur le rôle des paiements pour services environnementaux
+ Agriculture for the Benefit of Biodiversity »    11/11/2024
+                                                               (PSE) dans la préservation de la biodiversité en milieu agricole
+ organisé par le Life Belgium for biodiversity
+ Interventions de la région dans le cadre de la                Valorisation de la biodiversité comme levier essentiel pour la
+                                                  01/09/2025
+ foire agricole de Châlons                                     performance agricole
+                                                               Les échanges ont concerné les financements disponibles pour la
+ Accueil à Strasbourg d’une délégation de
+                                                               biodiversité en Grand Est (en particulier le projet Life), la gestion des
+ 12 gestionnaires de Parcs Naturels de Basse-     23/03/2026
+                                                               sites Natura 2000 par les PNR, ou encore la prise en compte du
+ Autriche
+                                                               règlement européen de la restauration de la nature.
+ Rencontre croisée avec les régions                            Présentation des avancées du projet Life Biodiv’Est, et partager
+                                                  08/04/2026
+ « Miroirs »                                                   mutuellement des bonnes pratiques
+
+Source : région Grand Est, rapports phase 1 et 2 et plateforme pour la biodiversité
+
+
+
+
+                                                               46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Le projet « after Life » : une pérennité des actions à construire
+       Si la réplicabilité des actions du projet semble avoir été anticipée dès la conception et le
+dépôt du projet, celle de la pérennisation des actions est évoquée comme objectif final dans les
+documents constitutifs du dossier. L’action F1 relative à la coordination du projet fixe
+notamment comme livrable, un plan « After Life » à produire au 31 octobre 2031 en même
+temps que le rapport final du projet. À cette fin, un atelier de travail doit être organisé en 2031
+« pour travailler avec les co-bénéficiaires et les co-financeurs du projet pour identifier les
+actions à poursuivre, les postes à conserver et les ressources financières à mobiliser ».
+        Ainsi, pour le moment, les éléments tangibles de pérennisation, notamment financière,
+du projet Biodiv’Est ne sont pas connus ni même anticipés. Le rapport de phase 1 évoque une
+réflexion sur la mobilisation de fonds complémentaires « au long de la deuxième phase du
+projet ». Les comptes-rendus des comités de pilotage des 3 juin 2025 et 27 mars 2026 évoquent
+effectivement prudemment les défis que constituent le maintien de la plateforme biodiversité,
+des postes créés dans le cadre du projet et des actions pilote après le Life.
+       Lors du comité de pilotage de 2026, il est notamment fait mention d’une « préconisation
+d’épargner des fonds Life en sécurité » et de la mobilisation des fonds propres des partenaires
+du collectif. Pour stabiliser la gouvernance, l’hypothèse de création d’une agence régionale de
+biodiversité en bonne et due forme pour l’après-Life est envisagée par les partenaires.
+       En tout état de cause, la chambre relève que la pérennisation des actions n’est pas prise
+en compte dans les objectifs de mise en œuvre des actions à ce stade du projet. Elle invite la
+région à anticiper la pérennisation de ses projets structurants dès le début de la phase 3.
+
+
+4.3.2 S’appuyer sur les compétences en ingénierie Life pour le projet Adapt’est
+
+       Sur la base de l’expérience du projet intégré Biodiv’Est, la région et une partie de ses
+partenaires ont souhaité proposer un nouveau projet au montage similaire pour des actions dans
+le champ de l’adaptation au changement climatique du programme Life.
+        Ainsi, le projet Life Adapt’Est a été déposé en date du 6 mars 2025 dans le cadre de la
+programmation européenne 2021-2027. Le projet a été validé au début de l’année 2026 pour un
+montant de 26 M € avec un financement de 15,2 M€. Sa mise en œuvre doit durer neuf années
+du 1er janvier 2026 au 31 décembre 2034.
+       Se basant sur les enseignements de Biodiv’Est, en termes d’architecture, d’animation,
+et d’ingénierie, le projet intègre des ajustements pour répondre aux nouvelles exigences de
+l’Union européenne, pour les besoins propres à un projet sur l’adaptation au changement
+climatique.
+       S’agissant des objectifs, le projet Life ADAPT’EST n’est pas la continuation de
+Biodiv’Est puisqu’il vise spécifiquement la mise en œuvre de la feuille de route régionale
+d’accélération de l’adaptation au changement climatique en Grand Est et des contributions aux
+mesures du troisième plan national d’adaptation au changement climatique.
+       Ce projet portera ainsi des mesures majeures en matière d’adaptation au changement
+climatique avec par exemple des solutions de stockage et de rétention de l’eau en prévision des
+épisodes de sécheresse pour les sols agricoles mais également pour les espaces urbains, ou
+
+
+
+
+                                                47
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+encore l’adaptation des villes et infrastructures aux changements climatiques (végétalisation,
+mobilités).
+       Le projet mobilise un consortium plus large de 28 partenaires avec un coordinateur (la
+région Grand Est), 22 co-bénéficiaires et six partenaires24. Il reprend les outils d’animation du
+premier projet (comité technique annuel plénier, équipe projet, alternance présentiel/distanciel,
+réunions informatives et collaboratives, espaces de travail partagés…). En outre le projet
+envisage certaines mutualisations transversales avec le projet Biodiv’Est : pilotage
+administratif et financier, formations communes des membres, CAT.
+        La chambre relève cet objectif de mutualisation comme une bonne pratique de recherche
+d’efficience de gestion au bénéfice des territoires.
+
+
+_________________________ CONCLUSION GÉNÉRALE _________________________
+
+     Le projet Life Biodiv’Est, initiative ambitieuse pour la mise en œuvre de la stratégie
+régionale pour la biodiversité (SRB), a inspiré le dispositif national Biodiv’France.
+      Si la région Grand Est a su mobiliser efficacement cinq cofinanceurs et quatorze
+partenaires pour atteindre ses objectifs de préservation de la biodiversité, elle doit encore
+néanmoins optimiser sa gouvernance pour la rendre plus efficiente et fiabiliser le suivi
+financier de sa stratégie.
+      L’ancrage territorial du projet, matérialisé par la cellule d’assistance technique,
+constitue un atout majeur pour accompagner les bénéficiaires. Les premiers résultats des
+27 actions menées commencent à produire leurs effets et leur réplicabilité à d’autres territoires
+est déjà envisagée. Il conviendra néanmoins d’anticiper, dès le début de la troisième phase, les
+conditions de pérennisation de ces mesures à l’issue du projet.
+     Fort de cette expérience, la région a reproduit cette architecture pour répondre à un
+nouvel appel à projets. Elle a ainsi obtenu un financement complémentaire dans le cadre du
+programme Life, dédié à l’adaptation au changement climatique, associant vingt-deux
+co-bénéficiaires et six partenaires.
+      Si le programme Life s’avère être un levier financier déterminant pour concrétiser
+l’action environnementale de la région, sa pérennité n’est aujourd’hui pas acquise dans le
+cadre de la négociation du futur budget pluriannuel de l’Union européenne pour la période
+2028-2034.
+
+
+
+
+24
+ DREAL, ADEME, Agence de l’eau Rhône Méditerranée Corse, Météo-France, Bioeconomy for Change (B4C),
+Agence qualité construction.
+
+
+
+
+                                                48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                      ANNEXES
+
+Annexe n° 1. Liste des abréviations ............................................................................... 50
+Annexe n° 2. L’organisation des fonds européens .......................................................... 52
+Annexe n° 3. Programme et types de projets Life depuis 2014 ..................................... 55
+Annexe n° 4. Les dates clés de la politique de l’Union européenne en matière de
+            biodiversité ................................................................................................. 56
+Annexe n° 5. Grandes familles de paysages de la région Grand Est ............................. 57
+Annexe n° 6. Projets Life sur le ressort de la région Grand Est depuis 1993 ................ 58
+Annexe n° 7. Comparaison synthétique des axes prioritaires de la SRB et du
+            projet Life ................................................................................................... 60
+Annexe n° 8. Les différentes contributions financières au projet Biodiv’Est ................ 62
+Annexe n° 9. Échantillons de projets à visée environnementale cofinancés par les
+            programmes Interreg en Grand Est ............................................................ 63
+
+
+
+
+                                                                 49
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+                             Annexe n° 1. Liste des abréviations
+
+
+AAP : appels à projets
+ABC : atlas de la biodiversité communale
+ACE : action communautaire pour l'environnement
+ACNAT : action de la communauté pour la nature
+ARB : agence régionale de la biodiversité
+ARIENA : association régionale pour l’initiation à l’environnement et à la nature en Alsace
+CAP : cadre d'action prioritaire
+CAT : cellule d’assistance technique
+CBNP : conservatoire botanique national du bassin parisien
+CCE : cour des comptes européenne
+CDB : convention de la biodiversité
+CEN : conservatoire des espaces naturels
+CFP : cadre financier pluriannuel
+CINEA : european climate, infrastructure and environment executive agency
+CoPil : comité de pilotage
+CoTech : comité technique opérationnel
+CRAGE : chambre régionale d’agriculture du Grand Est
+CRB : comité régional de la biodiversité
+CSRPN : conseil scientifique régional du patrimoine naturel
+DEBC : direction de l’eau, de la biodiversité et du climat
+DFE : direction des fonds européens
+DRAAF : direction régionale de l’alimentation, de l’agriculture et de la forêt
+DREAL : direction régionale de l’environnement, de l’aménagement et du logement
+DRTIE : direction du rayonnement transfrontalier, international et européen
+EEE : espèces exotiques envahissantes
+FEADER : fonds européen agricole de développement rural
+FEDER : fonds européen de développement régional
+FESI : fonds européens structurels et d’investissement
+GIP GEE : groupement d'intérêt public Grand Est Europe
+IGEDD : inspection générale de l'environnement et du développement durable
+INTERREG : programmes de coopération territoriale européennes
+
+
+
+
+                                              50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+KPI : indicateurs clés de projet (Key Performance Indicators)
+MAPTAM : modernisation de l'action publique territoriale et d'affirmation des métropoles
+ODONAT : office de données naturalistes d’Alsace
+OFB : office français de la biodiversité
+PAC : politique agricole commune
+PNR : parcs naturels régionaux
+PSE : paiements pour services environnementaux
+RGE : Région Grand Est
+RIOP : rapport intermédiaire sur l'organisation et le fonctionnement
+RNN : réserves naturelles nationales
+RNR : réserves naturelles régionales
+SNAP : stratégique de protection de la nature
+SRADDET : schéma régional d’aménagement, de développement durable et d’égalité des
+territoires
+SRB : stratégie régionale pour la biodiversité
+SNB : stratégie nationale pour la biodiversité
+TFUE : traité sur le fonctionnement de l’Union européenne
+TVB : trame verte et bleue
+UE : Union européenne
+UICN : union internationale pour la conservation de la nature
+ZNIEFF : zones naturelles d'intérêt écologique, faunistique et floristique
+
+
+
+
+                                                 51
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+                   Annexe n° 2. L’organisation des fonds européens
+
+
+
+
+                     L’organisation des financements européens
+
+       Une fois tous les sept ans, les pays de l’Union européenne adoptent un « cadre financier
+pluriannuel » (CFP) qui fixe les montants maximums que l’UE pourra dépenser chaque année
+pour financer ses grandes politiques publiques. Le « CFP 2021-2027 » a été adopté en
+décembre 2020 et révisé en 2024, représentant un montant de près de 1 800 Mds€.
+        Le cadre financier se décline ainsi en politiques publiques concrètement mises en œuvre
+au moyen d’un cinquantaine de programmes de financement différents. Ces programmes sont
+dits « sectoriels » ou « structurels ». Les premiers financent des projets spécifiques en rapport
+avec les politiques de l’UE dans des domaines aussi divers que le marché intérieur, la gestion
+des frontières et la politique de défense et de sécurité, la recherche, l’éducation et
+l’environnement. Les seconds, les « fonds européens structurels et d’investissement » (FESI)
+ont vocation à corriger les déséquilibres et renforcer la cohésion économique des régions et
+regroupent les politiques historiques de l'Union européenne.
+        La politique de cohésion économique, sociale et territoriale ainsi que la préservation des
+ressources naturelles, qui inclut la politique agricole commune (PAC) ainsi que la politique des
+affaires maritimes et de la pêche représentent plus de la moitié du cadre financier pluriannuel
+pour la période budgétaire de 2021 à 2027.
+
+
+
+
+                                               52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Graphique n° 1 : principaux programmes et fonds au titre du cadre financier pluriannuel 2021-2027
+                                           en Mds €
+
+
+
+
+Source : Site du conseil de l’union européenne
+
+
+
+
+                                                 53
+ LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                        EST
+
+
+
+
+                       Les trois modes de gestion des fonds européens
+
+        Actuellement, les programmes de financement relèvent de trois modes de mise en œuvre
+alternatifs : en gestion directe, en gestion indirecte : en gestion partagée (voir encadré en
+introduction)
+        Au niveau européen, près de deux tiers du budget est mis en œuvre de manière partagée
+entre 2014 et 2020 mais le poids des fonds en gestion directe s’est renforcé dans le
+CFP 2021-2027, celui des fonds en gestion partagée ne représentant plus que 64 % contre 71 %
+lors du précédent CFP.
+
+
+    Graphique n° 2 : évolution de la répartition des dépenses par type entre les CFP 2014-2020 et
+                                              2021-2027
+
+
+
+
+Source : SGAE « la relation de la France aux fonds européens » - Avril 2025
+
+
+        Entre 2021 et 2027, on compte 29 fonds pour un montant total de 227,6 Mds€ (hors
+action extérieure).
+
+
+
+
+                                                           54
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+               Annexe n° 3. Programme et types de projets Life depuis 2014
+
+
+
+
+Source : CRC Grand Est d’après les règlements et programmes de travail pluriannuels pour le programme Life
+
+
+
+
+                                                          55
+     LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                            EST
+
+
+
+     Annexe n° 4. Les dates clés de la politique de l’Union européenne en matière de
+                                        biodiversité
+
+
+
+
+     Année                      Textes                                                    Objectifs
+                                                      Protection, gestion et régulation des espèces d’oiseaux vivant naturellement à
+ 1979              Directive « Oiseaux »*
+                                                      l’état sauvage sur le territoire européen des États membres
+                   Directive « Habitats, faune
+ 1992                                                 Protection autres espèces d'animaux et de végétaux
+                   flore »*
+                                                      Atteinte du bon état écologique et chimique des masses d’eau d’ici 2027, en
+                   Directive cadre sur l’eau
+ 2000                                                 limitant la pollution, en restaurant la continuité écologique des cours d’eau et en
+                   (DCE)
+                                                      préservant les ressources en eau pour les usages humains et les écosystèmes
+                   Directive sur l’évaluation des     Evaluation obligatoire par les Etats membres de l’impact environnemental des
+ 2001
+                   incidences                         projets publics et privés avant leur mise en œuvre.
+                   Directive sur la responsabilité
+ 2004                                                 Prévention et réparation des dommages environnementaux
+                   environnementale
+                                                      Règles de gestion des déchets sans mettre en danger la santé humaine ou
+                   Directive cadre relative aux
+ 2008                                                 l’environnement et sans causer de nuisances ou de dommages à la nature et aux
+                   déchets
+                                                      zones protégées.
+                                                      Réduction de l’émission des gaz à effet de serre (GES), et accroissement de
+ 2008              Premier plan énergie-climat
+                                                      l’utilisation d’énergies renouvelables
+                   Révision de la directive
+ 2009                                                 Protection et régulation de plusieurs espèces d’oiseaux vivant à l’état sauvage
+                   « Oiseaux » de 1979
+                   Règlement sur la prévention        Interdiction de mettre sur le marché, de conserver, de transporter ou encore de
+ 2014              et la gestion des espèces          libérer dans l'environnement des spécimens constituant une menace pour la
+                   exotiques envahissantes            biodiversité.
+ 2019              Pacte vert                         Document stratégique fixant la feuille de route l’Union européenne pour
+                                                      atteindre la neutralité climatique en 2050.
+ 2021              Règlement sur la neutralité        Transformation de l’engagement politique du Pacte en obligation juridique, en
+                   climatique (loi européenne         consacrant l’objectif de l’Union européenne d’atteindre la neutralité climatique
+                   pour le climat)                    d’ici 2050
+                                                      Cadre global d’engagements et d’actions pour lutter contre les principales causes
+                   Stratégie en faveur de la          de la perte de biodiversité : les changements d’utilisation des terres et de la mer,
+ 2021
+                   biodiversité 2030                  la surexploitation des ressources biologiques, le changement climatique, la
+                                                      pollution ; et les espèces exotiques envahissantes.
+                   Directive relative à la            Instauration de sanctions pénales pour les activités qui enfreignent les
+                   protection de                      obligations légales telles que la criminalité liée aux espèces sauvages, la
+ 2024
+                   l’environnement par le droit       détérioration des habitats, le transfert illégal ou le déversement de déchets, les
+                   pénal                              infractions liées à la pollution et le commerce illégal de substances dangereuses
+                                                      Objectif de restauration d’au moins 30 % des zones terrestres et maritimes de
+                   Règlement relatif à           la
+ 2024                                                 l’Union d’ici à 2030 et 90 % de l’ensemble des écosystèmes ayant besoin d’être
+                   restauration de la nature
+                                                      restaurés d’ici à 2050
+
+Source : CRC Grand Est
+Note : *Les directives Oiseaux et Habitat ont créé le réseau Natura 2000, un réseau de zones et d'aires protégées qui parcourt
+l'ensemble des pays européens.
+
+
+
+
+                                                                   56
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+           Annexe n° 5. Grandes familles de paysages de la région Grand Est
+
+
+
+
+Source : Stratégie régionale Biodiversité Grand Est
+
+
+
+
+                                                      57
+        LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                               EST
+
+
+
+          Annexe n° 6. Projets Life sur le ressort de la région Grand Est depuis 1993
+
+
+
+
+                                                                 Montant du
+                                         Numéro de               co-           Responsable de
+Année     Nom projet                                     Durée                                    Partenaires
+                                         référence               financement   la coordination
+                                                                 reçu
+                                                                               CEN Picardie,
+          Life Vallées inondables du     ACNAT-Life
+                                                                               CEN
+1993      Nord et de l’Est de la         B4-3200  (92)   5 ans   1M€                              CENCA
+                                                                               Champagne-
+          France                         14688
+                                                                               Ardenne
+          Action Communautaire pour
+                                         Life92
+1993.     la Nature "prés salés de la                    4 ans   0,40 M €      PNRL - CENL
+                                         NAT/F/012500
+          vallée de la Seille"
+          Life "Sauvegarde des zones
+                                         Life94
+1994      humides de la Petite                           3 ans   0,50 M €      PNRL - CEN
+                                         NAT/F/000834
+          Woëvre"
+          Life Nature Tourbières de
+                                         Life95
+1995      France           1995-1999,                    4 ans   1,30 M €      FCEN               Plusieurs CEN
+                                         NAT/F/000494
+          bénéficiaire-coordinateur
+          Life Nature Pelouse sèche
+                                         Life98
+1998      relictuelle de France 1998-                    4 ans   1,67 M €      FCEN               10 CEN
+                                         NAT/F/005237
+          2002
+                                                                                                  DIREN Alsace, SNS,
+                                                                                                  ONF, Alsace Nature,
+                                                                                                  CEN Alsace, Ariena,
+                                                                                                  Conseil Général du Bas-
+                                                                                                  Rhin, Conseil Général du
+          Conservation et restauration                                         Conseil            Haut-Rhin, Com. com.
+                                         Life00
+2002      des habitats de la bande                       6 ans   2,79 M €      Régional           Seltz- delta de la Sauer,
+                                         NAT/F/7277
+          rhénane                                                              Alsace             Commune d’Offendorf,
+                                                                                                  Commune de Rhinau,
+                                                                                                  Commune         de     la
+                                                                                                  Wantzenau,
+                                                                                                  Communauté urbaine de
+                                                                                                  Strasbourg
+                                                                                                  DREAL Alsace, Conseil
+                                                                                                  Général du Bas-Rhin,
+          Life Nature Lauter-Donon                                                                Agence de l’Eau Rhin-
+                                                                                                  Meuse, Communes de
+           La protection des forêts de   Life06                                                   Wissembourg-
+2006      la Basse Lauter et des                         6 ans   0,42 M €      ONF Alsace
+                                         NAT/F/000142                                             Altenstadt,
+          Vosges moyennes (massif                                                                 Niederlauterbach,
+          du Donon                                                                                Salmbach,        Conseil
+                                                                                                  général du Bas-Rhin,
+                                                                                                  CEN Alsace
+                                                                                                  Région Alsace, Groupe
+          Des forêts pour le Grand       Life08NAT/000                                            Tétras Vosges, DREAL
+2010                                                     3 ans   1,36 M €      Région Lorraine
+          Tétras (2010-2013)             474                                                      Alsace,   Lorraine  et
+                                                                                                  Franche Comté, CIMV
+
+          "Transformons les tracés de                                          Elia
+          lignes à haute tension en      Life10/NAT/BE                         (gestionnaire du
+2011      couloirs      verts"      -                    6 ans   1,17                             RTE, Région Wallone
+                                         /709                                  réseau        de
+          expérimentation sur un site                                          transport
+          test dans le PnrFO (site
+
+
+
+
+                                                            58
+         RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                                                          Montant du
+                                              Numéro de                   co-               Responsable de
+ Année       Nom projet                                        Durée                                           Partenaires
+                                              référence                   financement       la coordination
+                                                                          reçu
+             N2000 Pelouse des Brebis, à                                                    d’électricité en
+             Brienne-la-Vieille).                                                           Belgique)
+
+                                                                                                               Agence     Eau    Seine
+                                                                                                               Normandie, Agence de
+                                                                                                               l’Eau            Rhône
+             Continuités     écologiques,                                                   Parc     naturel
+                                              Life+10                                                          Méditerranée     Corse,
+ 2011        gestion des bassins versants                      6 ans      1,6 M €           régional     du
+                                              NAT/FR/192                                                       DREAL        Bourgogne
+             et faune associée.                                                             Morvan
+                                                                                                               Franche Comté, Région
+                                                                                                               Bourgogne       France
+                                                                                                               Comté
+                                                                                                               AERM, Région Grand
+                                                                                                               Est, DREAL, Alsace
+                                                               71 mois
+                                                                                                               Collectivité Européenne,
+                                              Life14           (52                          SYCOPARC –
+             Corridors transfrontaliers ;                                                                      Département de Moselle,
+ 2014                                         NAT/FR/00029     mois       2,17 M €          PNR des Vosges
+             Life Biocorridors                                                                                 Massif des Vosges
+                                              0                +     19                     du Nord
+                                                                                                               Bezirks Verband Pfalz,
+                                                               mois)
+                                                                                                               RBT, Rheinland Pfalz,
+                                                                                                               Com Com, ONF, SDEA
+             Life "Naturarmy" - To
+             promote and strengthen the
+                                                                                                               Fédération           des
+             Army as a Natura 2000 site                        40 mois
+                                                                                                               Conservatoires d’espaces
+             manager, in France and in                         (01/09/
+                                              Life18GIE/FR/0                                Ministère   des    naturels, CEN Nouvelle-
+ 2019        Europe [Promouvoir et                             2019 au    11,38 M €
+                                              01029                                         Armées             Aquitaine,         CEN
+             renforcer l’armée dans son                        31/12/2
+                                                                                                               Champagne-Ardenne,
+             rôle de gestionnaire de site                      023)
+                                                                                                               CEN Pays-de-la-Loire
+             Natura 2000, en France et en
+             Europe]
+             Life "Connexions" - Priority
+             actions for grasslands,
+             forests     and    associated
+             species      connexions     in
+                                                                                                               CEN       Champagne-
+             Wallonia (BE) and Great
+                                              Life19                                                           Ardenne, CEN Lorraine,
+             East region (FR) [Actions
+ 2021                                         NAT/BE/00009     7 ans      1,48 M €          Natagora           Jardin Botanique de
+             prioritaires      pour      la
+                                              3                                                                Meise, SPW-DEMNA,
+             connexion       de   prairies,
+                                                                                                               SPW-DNF
+             pelouses, forêts humides et
+             espèces associées en régions
+             wallonne (BE) et Grand Est
+             (FR)
+ Total                                                                    27,40 M €
+
+Source/note : CRC Grand Est d’après le dossier de candidature Life Biodiv’est déposé par la région
+
+
+
+
+                                                                   59
+            LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                                   EST
+
+
+
+                Annexe n° 7. Comparaison synthétique des axes prioritaires de la SRB et du
+                                              projet Life
+
+
+            SRB                                                                   Biodiv’Est
+   Axes           Nombres         Champs           Nombre
+                                                                             Libellé action                 Responsable   Montants prévus
+prioritaires      d’actions     thématiques        d’actions
+                                                               A03 -10 plans d'action régionaux espèces
+                                                                                                              DRGE         3 057 443€ €
+                                                                     et milieux naturels menacés
+                                                                 C05 -Construction et animation d'une
+                                                               stratégie foncière régionale en faveur des    CEN CA          510 610 €
+                                                                            espaces naturels
+                                                               C06 - Construction et animation d'un pôle
+                                                                                                            CEN LORR        1 047 280 €
+                              1 - Protection,                    de gestion des milieux en Grand Est
+A - Protéger                  gestion d'espèces
+                     45                               5          C12 - Stratégie "quiétude de la faune
+l'existant                    et des milieux
+                              naturels                          sauvage" : création et animation de 50        PNRBV          831 845
+                                                                    zones de quiétude (60 000 ha)
+                                                               C13 - Création / extension de 10 Réserves
+                                                                  Naturelles Régionales (RNR) pilotes
+                                                                 (environ 500 hectares) permettant de
+                                                                                                              CRGE           525 227
+                                                                préserver des sites naturels intéressants
+                                                                   pour les patrimoines géologique,
+                                                                       faunistique et floristique
+B-
+Reconquérir
+                     57
+les milieux
+dégradés
+                                                                   A02 - Diagnostic de l'ingénierie,
+                                                                                                              CRGE           154 722 €
+                                                                    cartographier la biodiversité
+C - Mieux                                                         C02 - Elaboration, centralisation et
+                              3 - Partage des
+connaitre            15                               3         publication d'indicateurs et descripteurs     CRGE           484 094 €
+                              connaissances
+pour agir                                                             de la biodiversité régionale
+                                                                C03 - Harmonisation de la cartographie
+                                                                                                              CRGE           200 000 €
+                                                                      des trames vertes et bleues
+                                                                C07 - Ingénierie pour la construction et
+                                                               l'animation de programme d'amélioration       CRAGE          1 481 750 €
+                                                                 de la biodiversité en milieux agricoles
+                              4 - Biodiversité
+                                                                 C10 - Programme d'amélioration des
+                              et changement
+                                                               connaissances de l'impact du changement
+                              climatique en           3                                                       PNRL           450 815 €
+                                                                climatique et de ses services rendus par
+                              espaces
+                                                                    les agroécosystèmes prairiaux
+                              agricoles
+                                                                C11 - Opération pilotes d'adaptation /
+D – Limiter                                                    atténuation du changement climatique en        PNRL           714 911 €
+                     32
+les pressions                                                              milieux prairiaux
+                                                                 C08 - Programme d'amélioration des
+                                                               connaissances sur l'impact du changement
+                                                                 climatique sur les milieux forestiers et     PNRVN          297 500 €
+                              5 - Changement                    connaissance sur les services rendus par
+                              climatique en           2                  les milieux forestiers
+                              milieux forestiers
+                                                                C09 - Opération pilotes d'adaptation /
+                                                               atténuation du changement climatique en       PNRMR          1 099 550 €
+                                                                           milieux forestiers
+
+
+
+
+                                                                        60
+          RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+            SRB                                                                 Biodiv’Est
+                                                             C01 - Création de modules de formation
+                                                             eaux-biodiversité à destination des élus,
+                                                                                                           Ariena       1 721 225 €
+                                                             des professionnels et de l'enseignement
+                                                                            supérieur
+                                                                 C04 - Création d’une une cellule
+                                                            d’assistance technique pour accompagner
+                                                               l’ensemble des acteurs locaux, pour
+                                                                                                           CRGE         4 141 952 €
+                                                                 engager des actions concrètes de
+                                                                  préservation/restauration de la
+                                                                           biodiversité.
+E-                                                          E01 - Création d'outils de communication
+                            2 - Mobilisation,                                                              CRGE         1 128 800 €
+Mobiliser                                                               sur le projet Life
+                   28       sensibilisation et      7
+tous les
+                            formation
+acteurs                                                       E02 - Développement de la plateforme
+                                                                                                           CRGE         484 840 €
+                                                                     Régionale Biodiversité
+                                                             E03 - Construction et déploiement d'une
+                                                              stratégie de mobilisation des acteurs        CRGE         552 052 €
+                                                                         (économiques)
+                                                               E04 - Sensibilisation des classes de
+                                                            primaires, collèges et lycées du Grand Est     Ariena       2 366 600 €
+                                                                         à la biodiversité
+                                                             E05 - Animation de la vie citoyenne et du
+                                                                                                         CEN Alsace     641 990 €
+                                                                           bénévolat
+F-
+Améliorer
+l’efficacité et
+la cohérence
+des                18
+politiques
+publiques en
+matière de
+biodiversité
+                                                               D01 - Evaluation de l’impact socio-
+                                                                                                           CRGE         277 920 €
+                                                                     économique du projet
+                                                            D02 - Evaluation de l’impact du projet sur
+                                                             la biodiversité du territoire (espèces et     CRGE         227 920 €
+                                                                    restauration de milieux)
+                                                              D03 - Evaluation de la contribution du
+                            6 - Stratégie et
+                                                               projet à la mise en œuvre du Cadre
+                            évaluation                                                                     CRGE         227 920 €
+                                                    7         d’Action Prioritaire et de la Stratégie
+                            7 - Coordination                         Régionale Biodiversité
+                            & Management
+                                                               A01 - Déclinaison régionale du CAP
+                                                                                                           CRGE         131 835 €
+                                                                          Natura 2000
+                                                                       E06 - Mise en réseau                CRGE          20 800 €
+                                                                 E07 - Stratégie de transférabilité        CRGE         148 534 €
+                                                                  F01 – Coordination de projet             CRGE         1 456 566 €
+Frais
+                                                                                                                      1 697 339,07 €
+généraux
+TOTAL              195                             27                                                                 26 182 040,07 €
+
+Source : CRC Grand Est d’après stratégie régionale biodiversité Grand Est et projet Life Biodiv’Est
+
+
+
+
+                                                                     61
+LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                       EST
+
+
+
+  Annexe n° 8. Les différentes contributions financières au projet Biodiv’Est
+
+
+
+
+                           Contributions                              Montants en €               %
+   Financement Union européenne                                             15 665 424   60 %
+   Conseil régional Grand Est                                                4 569 981   17,5 %
+   Autofinancement des bénéficiaires associés                                 667 511    2,6 %
+                                                    CEN Lorraine               39 869
+                                                      CEN Alsace               32 258
+                                       CEN Champagne-Ardenne                   28 365
+                                                                CBN             5 318
+                                                                PNF             4 100
+                                                            PNRBV              48 375
+                                                            PNRVN              33 680
+                                                            PNRFO               4 100
+                                                            PNRMR             109 440
+                                                             PNRA              12 011
+                                                             PNRL             131 852
+                                                            CRAGE             164 192
+                                                           ODONAT              19 925
+                                                           ARIENA              34 027
+   Co-financeurs                                                             5 206 124                19,9 %
+                                                            DREAL             620 000                  2,4 %
+                                                             AERM            1 500 000                 5,7 %
+                                                             AESN             600 000                  2,3 %
+                                                            AERMC             108 338                  0,4 %
+                                                                OFB          2 377 786                 9,1 %
+   Total Life Biodiv’Est                                                    26 109 040                100 %
+                     Connaissance milieux forestiers (action C08)            1 280 000                 7,7 %
+          Inventaires milieux prairiaux et Paiement pour Services
+                                                                              901 300                  5,4 %
+                                  Environnementaux (action C10)
+             Gestion Réserves Naturelles Régionales (action C13)             3 003 000                 18 %
+       Projets de restauration de la Trame Verte et Bleues (action
+                                                                            10 000 000                59,9 %
+                                                             C03)
+                                 50 atlas biodiversité (action C04)          1 500 000                  9%
+             Total Actions complémentaires éligibles au FEDER               16 684 300                100 %
+   Total Life Biodiv’Est + actions complémentaires                          42 793 340
+
+ Source : Formulaire financier du projet Life Biodiv’Est
+
+
+
+
+                                                           62
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Annexe n° 9. Échantillons de projets à visée environnementale cofinancés par les
+                            programmes Interreg en Grand Est
+
+
+                                                                                                                       Montant perçu
+Programme       Période       Priorité                   Projet                 Organismes participants en RGE
+                                                                                                                         (en M €)
+                                             AGRICLIMATE
+                           Adaptation au                                        - CRAGE
+                                             Apporter au secteur agricole
+                21-27      changement        des solutions afin de limiter      - TERRASOLIS                                       0,25
+                           climatique        ses émissions de gaz à effet de    - CDA de la Marne
+France-                                      serre
+Wallonie-
+Flandres                                     ORION
+                            Accès à l'eau
+                          2 et gestion       Evaluer les vulnérabilités et      Université de Reims Champagne-
+                                             capacités de résilience des                                                           0,41
+                21-27       durable de                                          Ardenne
+                            l’eau            écosystèmes aquatiques
+                                             transfrontalier de la Meuse
+                                                                                - CENTRE REGIONAL DE LA
+                                             REGIOWOOD 2                        PROPRIETE FORESTIERE
+                           Environneme                                          LORRAINE ALSACE
+                                             Renforcer la gestion durable
+                14-20      nt et cadre de    en forêt privée au profit de       - Fibois Grand Est                                 0,49
+                           vie               toute la Grande Région et de       - INRA
+                                             son patrimoine naturel             - UNIVERSITE DE
+Grande-
+Région                                                                          STRASBOURG
+                           Adaptation        Resi'Cow                           - Chambres d’agricultures (57,
+                           des territoires                                      Alsace, 54, 55, 88, et Grand Est)
+                           face       aux    Favoriser l’adaptation et la
+                21-27                        résilience au changement           - EMC2                                             0,22
+                           risques liés au
+                           changement        climatique de l’élevage bovin      - LORraine Céréales
+                           climatique        de la Grande Région                Approvisionnement
+
+                           Protection des
+                           espèces
+                                             RAMSAR RHINATURE/
+                           végétales et
+                                             RAMS'ARTENSCHUTZ
+                           animales sur
+                                             Conservation d'espèces cibles      Ligue pour la Protection des Oiseaux
+                14-20      le plan                                                                                                  0,4
+                                             menacées et de leurs habitats      d’Alsace
+                           transfrontalier
+                                             dans la zone Ramsar du Rhin
+                           dans l’espace
+                                             supérieur
+                           du Rhin
+                           supérieur
+                                             Biodiv'pâture               -
+                           Protection et     Biodiv'Beweidung
+Rhin-
+                           préservation      Conservation par le pâturage       Ligue pour la Protection des Oiseaux
+Supérieur       21-27                                                                                                              0,37
+                           de la nature et   extensif des espèces et des        d’Alsace
+                           la biodiversité   habitats menacés dans la zone
+                                             Ramsar du Rhin supérieur
+                                             Rhinaissance 2.0
+                                             Programme       détaillé     de
+                           Protection et     travaux    de      restauration
+                           préservation      écologique sur l'île de Rhinau,
+                21-27                                                           Région Grand Est                                   0,19
+                           de la nature et   le Vieux Rhin et le
+                           la biodiversité   Taubergiessen                 et
+                                             rétablissement de la continuité
+                                             piscicole
+
+Source : CRC Grand Est d’après les bases de données transmises par la région pour les projets Rhin supérieur et Grande Région et
+les informations disponibles sur le site du programme France-Wallonie-Flandres
+
+
+
+
+                                                                   63
+LA MOBILISATION ET LES ACTIONS DU PROGRAMME EUROPÉEN LIFE EN RÉGION GRAND
+                                                                       EST
+
+
+
+
+                    « La société a le droit de demander compte
+                    à tout agent public de son administration »
+             Article 15 de la Déclaration des Droits de l’Homme et du Citoyen
+
+
+
+                L’intégralité de ce rapport d’observations définitives
+                          est disponible sur le site internet
+                 de la chambre régionale des comptes Grand Est :
+                             www.ccomptes.fr/fr/crc-grand-est
+
+
+
+
+                    Chambre régionale des comptes Grand Est
+                           3-5, rue de la Citadelle
+                                57000 METZ
+                             Tél. : 03 54 22 30 49
+
+                         www.ccomptes.fr/fr/crc-grand-est
+
+        https://www.linkedin.com/company/chambre-regionale-comptes-grand-est
+                         https://www.instagram.com/crcgrandest
+      https://www.facebook.com/people/Chambre-régionale-des-comptes-Grand-Est
+                     https://bsky.app/profile/crcgrandest.bsky.social
+
+
+
+
+                                          64
+

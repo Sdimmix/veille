@@ -1,0 +1,3062 @@
+TITRE: Grenoble-Alpes Métropole - La prévention des inondations (Isère)
+PAGE: https://www.ccomptes.fr/fr/publications/grenoble-alpes-metropole-la-prevention-des-inondations-isere
+PDF: https://www.ccomptes.fr/sites/default/files/2026-11/ARA202665.pdf
+
+       RAPPORT D’OBSERVATIONS DÉFINITIVES
+                           ET SA RÉPONSE
+
+
+
+       GRENOBLE-ALPES MÉTROPOLE
+              LA PREVENTION DES
+                    INONDATIONS
+                                                                                                          (Isère)
+                                                                            Exercices 2019 et suivants
+
+
+
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés, a
+                    été délibéré par la chambre le 18 septembre 2026.
+
+
+
+
+  124-126 boulevard Vivier Merle - CS 23624 - 69503 LYON cedex 03 - T +33 4 72 60 12 12 - auvergnerhonealpes@ccomptes.fr
+                      GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+                                AVANT-PROPOS
+
+       La chambre régionale des comptes Auvergne-Rhône-Alpes a procédé, dans le cadre de
+son programme de travail 2025, au contrôle des comptes et de la gestion de Grenoble-Alpes
+Métropole, pour les exercices 2019 et suivants.
+       Ce contrôle a été réalisé dans le cadre d’une enquête régionale de la chambre régionale
+des comptes sur la prévention des inondations et a donc porté exclusivement sur ce thème.
+       Il a été engagé par lettre du 26 novembre 2025 adressée à M. Christophe Ferrari,
+président en fonctions depuis le début de la période contrôlée jusqu’au 30 avril 2026.
+       Le contrôle a été mené sur pièces et sur place. L’entretien préalable à la formulation
+d’observations, prévu à l’article L. 243-1 du code des juridictions financières, a eu lieu le
+11 juin 2026 avec M. Ferrari et le 12 juin 2026 avec M. Guillaume Lissy, son successeur
+nouvellement élu.
+        Délibéré par la chambre le 25 juin 2026, le rapport d’observations provisoires a été
+notifié le 22 juillet 2026 à M. Guillaume Lissy, ordonnateur en fonctions et à M. Christophe
+Ferrari, ancien ordonnateur, ainsi que, sous la forme d’extraits, aux tiers mis en cause. Après
+avoir examiné les réponses écrites reçues, la chambre a arrêté les observations définitives
+ci-après, lors de sa séance du 18 septembre 2026.
+
+
+
+
+                                              2
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                  TABLE DES MATIÈRES
+
+  SYNTHÈSE ................................................................................................................ 5
+  RECOMMANDATIONS ............................................................................................ 8
+  INTRODUCTION ....................................................................................................... 9
+  1 UN TERRITOIRE MARQUÉ PAR UN RISQUE AIGU D’INONDATION ....... 11
+    1.1 Une géographie propice aux inondations ......................................................... 11
+    1.2 Un territoire fortement urbanisé et industrialisé............................................... 13
+    1.3 Un risque excédant les limites administratives de l’EPCI ............................... 15
+  2 UNE MÉTROPOLE DEVENUE GARANTE DE LA PRÉVENTION DES
+    INONDATIONS .................................................................................................... 17
+    2.1 L’affirmation récente de la compétence métropolitaine................................... 17
+        2.1.1 Une compétence restrictive, devenue effective depuis 2018 .................. 17
+        2.1.2 Une responsabilité locale de prévention excédant la compétence en
+              matière de GEMAPI ................................................................................ 18
+    2.2 La prévention des inondations, compétence partagée entre l’État, les
+        collectivités locales et les propriétaires privés ................................................. 18
+    2.3 Un paysage institutionnel local rénové ............................................................ 19
+        2.3.1 Une recomposition de la compétence à l’échelle de la métropole .......... 20
+        2.3.2 Une compétence métropolitaine transférée pour l’essentiel à un
+              syndicat mixte spécialisé ......................................................................... 22
+        2.3.3 Un exercice en propre de la compétence territorialement et
+              matériellement limité............................................................................... 24
+        2.3.4 L’adhésion récente de GAM à un nouvel établissement public de
+              bassin ....................................................................................................... 26
+  3 UNE GOUVERNANCE MÉTROPOLITAINE ENCORE INACHEVÉE ........... 27
+    3.1 Des instances métropolitaines à mieux coordonner ......................................... 27
+        3.1.1 Les commissions métropolitaines thématiques ....................................... 28
+        3.1.2 Le comité métropolitain pour la gestion des milieux aquatiques et
+              de la prévention des inondations (COMMAPI) ...................................... 28
+    3.2 L’attention portée à l’action du SYMBHI ........................................................ 30
+  4 LA POLITIQUE DE PREVENTION DU RISQUE INONDATION .................... 31
+    4.1 Les stratégies localisées et leurs outils opérationnels ...................................... 31
+        4.1.1 Les documents-cadres stratégiques ......................................................... 31
+        4.1.2 Les programmes d’action de prévention des inondations (PAPI) ........... 33
+        4.1.3 Les schémas d’aménagement intégrés .................................................... 34
+        4.1.4 Les programmes d’action de prévention des inondations propres à
+              GAM........................................................................................................ 36
+    4.2 La connaissance du risque, sa surveillance et sa prévision .............................. 37
+        4.2.1 Une cartographie tenue à jour ................................................................. 38
+        4.2.2 Les outils déployés pour la surveillance des zones à risque ................... 39
+
+
+
+                                                                3
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+        4.2.3 Un système d’anticipation et d’alerte tenant compte du changement
+              climatique ................................................................................................ 39
+5 UNE MÉTROPOLE DEVENUE GESTIONNAIRE D’OUVRAGES DE
+  PROTECTION ....................................................................................................... 41
+  5.1 Un processus de transfert inabouti ................................................................... 43
+      5.1.1 Le recensement des ouvrages de protection ............................................ 43
+      5.1.2 Les ouvrages des affluents de l’Isère, du Drac et de la Romanche ......... 44
+      5.1.3 La mise à disposition non formalisée des ouvrages communaux ........... 45
+  5.2 L’application d’une gestion différenciée des ouvrages .................................... 46
+      5.2.1 La coopération avec le SYMBHI ............................................................ 46
+      5.2.2 La gestion déléguée de certains ouvrages de prévention ........................ 47
+6 LE COÛT ET LE FINANCEMENT DE LA GEMAPI ......................................... 49
+  6.1 Les dépenses de fonctionnement et d’investissement ...................................... 49
+      6.1.1 Des contributions et des charges de personnel prédominantes ............... 49
+      6.1.2 Des subventions d’équipement supérieures à l’investissement
+            direct ........................................................................................................ 50
+  6.2 Les ressources financières dévolues à la GEMAPI .......................................... 53
+      6.2.1 Une restitution incomplète d’attributions de compensation au
+            budget annexe .......................................................................................... 53
+      6.2.2 Des perspectives de mobilisation accrue de la taxe GEMAPI ................ 54
+ANNEXES ................................................................................................................ 58
+
+
+
+
+                                                               4
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                            SYNTHÈSE
+
+                 Un territoire à risque d’inondation important, évolutif et disparate
+        Par sa configuration, la métropole de Grenoble est exposée à plusieurs aléas susceptibles
+de provoquer des inondations : la crue de ses trois cours d’eau majeurs (Isère, Drac et
+Romanche, endigués sur l’essentiel de leur cours), le débordement torrentiel de leurs affluents
+et la rupture potentielle de retenues artificielles. Elle a connu des inondations majeures, au
+XIXème et au XXème siècle notamment. L’urbanisation croissante et l’installation d’activités
+économiques le long des rivières ou à proximité placent aujourd’hui 150 000 habitants et
+120 000 emplois en zone inondable.
+        Cette agglomération est presque intégralement située en territoire à risque d’inondation,
+tel qu’identifié par les autorités publiques. Depuis cinquante ans, les événements torrentiels ont
+présenté une récurrence croissante devenue élevée, alors que les rivières n’ont provoqué que
+peu de crues.
+                                                                            Linéaire endigué de l’Isère,
+         Composition du territoire à risque d’inondation par
+                                                                    du Drac, de la Romanche et de leurs
+              secteur et intercommunalité
+                                                                                  affluents
+
+
+
+
+                                                                          Linéaire de digues
+
+
+Source : stratégie locale de gestion du risque inondation (SLGRI) 2018.
+
+
+
+
+                                                       5
+                       GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+               Une prévention des inondations ne relevant pas exclusivement de la
+               métropole
+        La protection contre de tels risques relève depuis 2018 de la compétence décentralisée
+dite de « gestion des milieux aquatiques et de prévention des inondations » (GEMAPI). Elle
+concerne l’aménagement des cours d’eau, leur entretien, la préservation et la restauration de
+leurs rives ainsi que celles des espaces humides.
+        À cette échéance, la métropole de Grenoble s’est obligatoirement substituée à ses
+communes membres pour la définition, l’exercice et le financement de ces missions,
+complémentaires à la gestion des eaux pluviales, compétence lui incombant également au titre
+du service public local de l’assainissement. L’État conserve toutefois des prérogatives
+fondamentales d’orientation réglementaire, de planification et d’anticipation opérationnelle
+face au risque d’inondation. Les propriétaires riverains portent également une responsabilité
+d’entretien des cours d’eau tant que la métropole n’intervient pas à leur place pour motif
+d’intérêt général.
+        La désignation légale de Grenoble-Alpes Métropole (GAM) comme autorité
+responsable de la GEMAPI a permis d’enclencher un processus de recomposition parmi les
+entités locales publiques ou privées jusqu’alors actives en la matière. GAM a simultanément
+décidé le transfert d’une partie de ses missions GEMAPI au syndicat mixte des bassins
+hydrauliques de l’Isère (SYMBHI), chargé de les exercer sur les principaux cours d’eau
+traversant le territoire métropolitain. GAM conserve en revanche la compétence en matière de
+GEMAPI sur les affluents de ces rivières. À ce titre, seuls 30 des 160 kilomètres de digues
+répertoriés dans l’agglomération relèvent de la métropole, laquelle peut choisir d’en confier
+l’aménagement ou la gestion au SYMBHI.
+       Le processus de décision implique ses représentants élus siégeant en commission
+consultative thématique et dans son organe délibérant où l’information exhaustive est délivrée.
+Elle inclut également un dialogue avec l’ensemble de ses partenaires de proximité mais la
+dynamique du comité métropolitain spécialisé qu’elle a installé tend à s’essouffler. La chambre
+recommande à la métropole de Grenoble d’examiner périodiquement l’activité globale du
+SYMBHI et son financement, compte tenu de l’intensité et du montant de leurs engagements
+réciproques.
+        En outre, la métropole de Grenoble participe depuis le 1er janvier 2025 à l’établissement
+public territorial de bassin de l’Isère, dont la vocation est de coordonner la prévention des
+inondations à une très large échelle, en considérant le cours complet de cette rivière et
+l’intégralité des sous-bassins qui l’alimentent. Visant une solidarité pérenne entre les territoires
+amont et aval, l’organisme rassemble 14 autres membres dont le SYMBHI.
+        La prévention locale des inondations par la métropole est particulièrement structurée et
+dotée d’outils opérationnels détaillés. Le système de surveillance des zones à risque ainsi que
+le dispositif de prévision et d’alerte apparaissent complets. GAM les fait évoluer en tenant
+compte de l’enneigement moins durable et de la modification graduelle du régime des
+précipitations, facteurs d’épisodes plus critiques dans des secteurs qui en étaient jusqu’alors
+épargnés. Ces dispositifs bénéficient aux communes membres qui le souhaitent, au moyen
+d’une offre d’accompagnement à la gestion de crise, incluant la réalisation d’exercices et le
+retour d’expérience.
+
+
+
+
+                                                 6
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       GAM exerce ses responsabilités GEMAPI en partage avec le SYMBHI, notamment
+dans le cadre d’une coopération d’assistance technique fournie à ce dernier. Cet exercice se
+caractérise par la souplesse autant que par la nécessaire coordination entre les décideurs publics.
+Dans ce contexte, le dispositif appliqué permet néanmoins une prévention efficiente des
+inondations.
+
+               Des investissements passé conséquents dont le financement est
+               largement fiscalisé
+       L’effort d’investissement cumulé sur la période dépasse 20 M€ et correspond pour 60 %
+à des subventions accordées pour des projets conduits par d’autres maîtres d’ouvrage, dont le
+SYMBHI.
+       GAM dispose d’un budget annexe afin de retracer les flux financiers relatifs à la
+GEMAPI. Le reversement des attributions de compensation à la charge des communes,
+consécutif au transfert de ces missions vers la métropole, y est enregistré. Effectué depuis le
+budget principal, il n’est toutefois pas intégral puisque son montant est inférieur de 260 000 €
+à celui approuvé par délibération à l’issue de l’évaluation des charges transférées. En
+compensation, d’autres ressources sont mobilisées pour équilibrer le budget annexe.
+        Le financement de la prévention métropolitaine des inondations inclut les recettes de la
+taxe GEMAPI. La rigidification des charges annuelles courantes et la montée en puissance du
+programme de travaux (Drac, Romanche et Domeynon) de 2026 à 2030 pourraient conduire à
+mobiliser davantage le produit de cette taxe. À partir des perspectives de travaux portées à sa
+connaissance, la chambre a calculé que la taxe, fixée en 2025 à près de 10 € par habitant et par
+an, pourrait tripler d’ici à 2028 si la métropole devait prolonger dans les conditions antérieures
+le financement de ses actions de prévention des inondations par l’impôt, hors hypothèse de
+recours à l’emprunt.
+       Le président de la métropole estime pour sa part que compte tenu du programme
+d’investissement mis à jour et d’un financement par de nouveaux emprunts, la réévaluation
+graduelle de la taxe ne serait nécessaire qu’à partir de 2030 pour s’élever en 2035 à près de
+15,4 € par habitant et par an.
+
+
+
+
+                                                7
+                     GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+                          RECOMMANDATIONS
+
+Recommandation n° 1. (performance) : Présenter au conseil métropolitain le rapport annuel
+d’activité du SYMBHI.
+
+Recommandation n° 2. (régularité) : Conclure les conventions de mise à disposition relatives
+aux ouvrages communaux (Doménon, Lanfrey), conformément à l’article L. 566-12-1 du code
+de l’environnement.
+
+
+
+
+                                             8
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                                           INTRODUCTION
+
+       Premier risque naturel en France par la population exposée (26 %)1, le risque inondation
+revêt une acuité singulière en Isère sur le territoire de Grenoble-Alpes Métropole (GAM),
+exposé à des crues torrentielles, au débordement de rivières et au ruissellement des eaux
+pluviales urbaines.
+
+                   Carte n° 1 : Exposition au risque inondation de la population française
+                                    par commune ou intercommunalité
+
+
+
+
+Source : Institut Géographique National.
+
+
+
+
+1
+    Source : portail georisques.gouv.fr.
+
+
+
+
+                                                     9
+                          GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+       Au cours de la dernière décennie, ces événements y ont été épisodiques, brefs et
+globalement modérés dans leur ampleur mais leur intensité tend à augmenter sur le long-terme
+compte tenu de la fréquence accrue de précipitations extrêmes au carrefour des influences
+climatiques atlantiques et méditerranéennes. L’altitude croissante de la limite entre pluie et
+neige contribue également à rendre leur ampleur plus incertaine.
+
+    Graphique n° 1 : Décompte cumulé des types d’inondation dans l’agglomération de Grenoble
+    (événement torrentiel, débordement de rivière, facteurs multiples ou tous facteurs confondus)
+
+
+
+
+Source : reporte occurrence of multiscale flooding in an alpine conurbation over the long run (1850–2019),
+J-D. Creutin J. Blanchet A. Reverdy A. Brochet C. Lutoff Y. Robert (Université Grenoble Alpes, Office national
+des forêts).
+
+        La gestion du risque inondation s’inscrit dans une démarche à la fois préventive et
+réglementaire. Elle repose sur des outils nationaux et locaux visant à protéger les populations
+et à limiter les dommages.
+        Les politiques de prévention des inondations en France ont évolué d’une approche
+réactive centrée sur les infrastructures vers une anticipation intégrée à la gestion courante. Cette
+transformation vise la réduction de la vulnérabilité des territoires, en associant l’État, les
+collectivités locales et d’autres opérateurs locaux dont EDF, concessionnaire des barrages en
+amont au titre de la régulation du débit et du risque technologique.
+        GAM, établissement de coopération intercommunale (EPCI), réunit 49 communes de
+dimension hétérogène2 et concentre près de 450 000 habitants3 sur 546 km2. Issue de la fusion
+en 2014 de la communauté d’agglomération Grenoble métropole avec deux communautés de
+communes, elle a accédé au statut de métropole en 20154. De façon historique, elle exerce en
+lieu et place de ses communes membres les principales missions suivantes :
+
+
+2
+  Source : données INSEE 2022. Grenoble est la commune comptant la plus peuplée (156 389 habitants) et
+Mont-Saint-Martin celle comptant la plus faible population (93 habitants).
+3
+  Données GAM.
+4
+  Cf. art. L. 5217-1 du CGCT.
+
+
+
+
+                                                     10
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+• l’aménagement du territoire (documents d’urbanisme) ;
+• le développement économique et culturel (zones d’activités, soutien à la recherche) ;
+• la mobilité (voirie, transports) ;
+• l’habitat (plan local de l’habitat, logement social) ;
+• la cohésion sociale (politique de la ville, insertion) ;
+• les services publics de l’eau, de l’assainissement et des déchets ;
+• la protection de l’environnement (plan climat5, gestion des risques).
+        Depuis le 1er janvier 2018, GAM exerce également de plein droit la compétence en
+matière de gestion des milieux aquatiques et de la prévention des inondations6 (GEMAPI).
+Devenue l’institution locale chargée de prévenir les inondations sur son territoire, elle doit à cet
+effet décliner une planification, peut transférer ou déléguer cette activité selon le droit commun
+et recourir à une ressource fiscale affectée7.
+        La prévention des inondations ne se réduit pas à l’exercice de la compétence GEMAPI.
+Elle est également prise en considération dans la politique d’urbanisme et dans la gestion du
+ruissellement des eaux pluviales urbaines. La gestion de crise incombe quant à elle au maire de
+la commune, chargé d’organiser l’alerte, de définir et de mettre en œuvre le plan communal de
+sauvegarde (PCS) en recherchant si nécessaire des moyens à l’échelle intercommunale.
+        La politique de prévention des inondations par la métropole s’exerce ainsi dans un
+périmètre géographique exigeant (partie 1). Elle s’inscrit dans un cadre institutionnel (partie 2)
+et une gouvernance (partie 3) rénovés. Son efficacité requiert une connaissance précise du
+risque, conditionnant la mise en œuvre de la stratégie locale et des outils opérationnels adéquats
+(partie 4) mais aussi la gestion de divers équipements et ouvrages (partie 5). La prise en charge
+de ses coûts appelle un financement adapté (partie 6).
+
+
+
+1 UN TERRITOIRE                            MARQUÉ                PAR         UN        RISQUE            AIGU
+  D’INONDATION
+
+
+1.1 Une géographie propice aux inondations
+
+       Particulièrement exposé aux grandes crues de l’Isère et du Drac, le territoire de la
+métropole comporte au total plus de 675 km de cours d’eau et 2 200 hectares de zones humides.
+Entouré des massifs de la Chartreuse, de Belledonne et du Vercors dont les contreforts
+présentent des pentes marquées, il est très exposé aux conséquences des précipitations et aux
+inondations.
+       Le bassin hydrographique de l’agglomération grenobloise s’organise autour de la
+confluence de deux grands cours d’eau alpins, l’Isère et le Drac. Ce dernier est également
+
+
+5
+  L’intercommunalité s’est dotée dès 2004 d’un « plan climat ». Il s’agissait alors de la première agglomération
+française à élaborer ce document, à une époque où il était encore facultatif.
+6
+  Cf. loi du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (loi
+MAPTAM) et loi du 7 août 2015 portant nouvelle organisation territoriale de la république (NOTRé).
+7
+  Taxe dite « GEMAPI ».
+
+
+
+
+                                                        11
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+alimenté par la Romanche et quelques affluents plus modestes comme la Gresse, au régime
+parfois torrentiel.
+
+              Carte n° 2 : Carte des principaux cours d’eau de Grenoble-Alpes Métropole
+
+
+
+
+                                                                                              Isère et affluents
+
+
+
+
+                                                                                         Drac, Romanche
+                                                                                          et affluents
+
+
+
+
+Source : Grenoble-Alpes Métropole.
+
+        La première crue documentée ayant entrainé l’inondation de la plaine grenobloise
+remonte au Moyen Âge, à la suite de la rupture d’un barrage naturel dans la vallée de la
+Romanche8. Alors que de nombreux épisodes destructeurs sont répertoriés tout au long de la
+période moderne, des crues dévastatrices en 1856 pour le Drac9 et en 1859 pour l’Isère10 ont
+marqué la mémoire locale et sont à l’origine de la politique de protection de l’agglomération
+contre les inondations.
+
+
+8
+  En 1219, une vague de crue déferlant par la Romanche et le Drac puis refoulant l’Isère avait entrainé la destruction
+des ponts et l’inondation de la plaine grenobloise, faisant de très nombreuses victimes.
+9
+  Pour le Drac, il s’agit de la crue de référence qui correspond à une crue centennale. Le débit de pointe de cette
+crue de référence était de 1 800 m³/s dans la traversée de Grenoble.
+10
+   L’eau se serait élevée à 5,35 mètres au-dessus du niveau habituel des basses eaux à Grenoble. La rivière aurait
+atteint un débit de 1 800 m³/sec, provoqué des dégâts considérables et entraîné la mort de six personnes. Il s’agit
+de la dernière inondation en date de la commune de Grenoble et de la crue de référence d’un retour de 200 ans.
+
+
+
+
+                                                         12
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+         Malgré l’édification progressive de digues sur l’ensemble du bassin hydrographique du
+territoire, le XXème siècle a vu ensuite de nombreux débordements, dont deux majeurs :
+• en 1928, la rupture de digues en aval de Grenoble a provoqué la submersion de nombreux
+   villages sur les deux rives de l’Isère et de centaines d’hectares de terres agricoles, ainsi que
+   des dégâts importants pour leurs exploitations ;
+• en 1948, la crue conjointe de l’Isère et du Drac a entraîné la rupture de plusieurs digues entre
+   Le Fontanil et Tullins et inondé environ 8 000 hectares. Les hauteurs d’eau ont pu dépasser
+   3,5 mètres. Cet épisode a entrainé la coupure de deux voies ferrées importantes
+   (Grenoble-Lyon et Grenoble-Valence) mais aussi de nombreuses voiries pendant plusieurs
+   jours. Les dégâts ont été rétrospectivement estimés à plus de 185 M€.
+        La période plus récente est également rythmée par des épisodes d’inondation dont la
+dernière crue historique du 15 novembre 2023, lors de laquelle l’Isère a atteint un débit
+d’environ 1 040 m³ par seconde à Grenoble, soit l’une des plus fortes crues observées depuis la
+fin du XIXème siècle. Grâce aux digues, aux aménagements récents et aux stations de pompage,
+ses conséquences ont été temporaires et circonscrites à quelques secteurs11.
+
+
+1.2 Un territoire fortement urbanisé et industrialisé
+
+        L’agglomération grenobloise a connu une croissance démographique d’environ 16 %
+entre 1968 et 1975 (+ 55 442 habitants). Elle gagnait encore 12 000 habitants de 2010 à 2015,
+avant que ce rythme ralentisse au cours des six années suivantes (+ 4 000 habitants). Cette
+évolution s’est accompagnée du doublement du nombre de résidences principales entre 1968 et
+201412 et d’une forte diminution du nombre moyen de personnes par ménage13. Les logements
+collectifs représentent près de 80 % du parc résidentiel14.
+        L’accroissement de la population, occupant d’abord le cœur de la plaine alluviale
+formée par les rivières, s’est traduit par une forte urbanisation à partir des années 1960,
+dynamisée par l’organisation des Jeux olympiques d’hiver en 1968 à l’origine
+d’infrastructures15 encore présentes dans le paysage urbain de Grenoble et des communes
+voisines. Cette urbanisation s’est développée dans la première couronne de l’agglomération,
+depuis Voreppe au nord jusqu’au Touvet à l’est, avant de s’étendre au-delà. En 2022, la densité
+moyenne de 824 habitants par km² connaissait des pics à plus de 8 000 habitants par km² dans
+le centre de Grenoble.
+        L’activité économique industrielle rassemble plus de 30 000 emplois dans le périmètre
+de la métropole, soit plus de 13 % de l’effectif salarié local16. Elle totalise au moins un actif sur
+six en incluant les relations de sous-traitance. L’appareil productif est en partie spécialisé dans
+l’industrie de pointe (énergies renouvelables, technologies médicales et mécanique
+notamment), la recherche et le développement scientifique. Il concentre 21 % des salariés du
+
+
+
+11
+   Inondation du dépôt du tramway à Gières et de portions de voies ferrées à La Tronche, Meylan et Grenoble.
+12
+   Données INSEE : 103 518 résidences principales en 1968 contre à 204 680 en 2014.
+13
+   Données INSEE : 3,1 en 1968 contre 2,1 en 2014.
+14
+   Source : INSEE, recensement 2022.
+15
+   Nouvelle gare SNCF, hôpital sud, stade de glace, village olympique, entre autres.
+16
+   Source : INSEE, 2025.
+
+
+
+
+                                                      13
+                         GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+secteur privé de l’aire d’attraction de Grenoble, dont des professionnels très qualifiés 17.
+Plusieurs des établissements concernés sont situés en zone inondable ou à proximité immédiate
+de celle-ci.
+        De nombreux barrages construits sur le cours de l’Isère, du Drac et de la Romanche
+contribuent à la régulation de l’écoulement de ces cours d’eau. L’hypothèse de leur rupture
+constitue cependant un risque technologique que la prévention des inondations doit prendre en
+considération.
+        38 % du territoire de GAM, soit environ 1 400 hectares de zones urbanisées18 sont
+situées en zone inondable19, concernant 150 000 habitants et 120 000 emplois. Une inondation
+de ces secteurs serait aujourd’hui susceptible de causer d’importantes perturbations à l’échelle
+régionale et plusieurs millions d’euros de dommages.
+
+        Carte n° 3 : Risque d’inondation des trois principales rivières, densité de population
+                     et taux d’emploi communal dans la métropole grenobloise.
+
+
+
+
+Source : chambre régionale des comptes d’après les données Datagouv, Ademe et Observatoire des territoires.
+
+
+
+
+17
+   Source : Banque de France, baromètre 2025 de l’économie métropolitaine.
+18
+    Sept communes sont particulièrement concernées par le risque inondation : Veurey-Voroize, Noyarey,
+Sassenage, Fontaine, Seyssinet-Pariset, Claix et Grenoble.
+19
+   Plan Particulier des Risques Inondation (PPRI) du Drac.
+
+
+
+
+                                                     14
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+1.3 Un risque excédant les limites administratives de l’EPCI
+
+        Les circonscriptions administratives diffèrent du périmètre des bassins
+hydrographiques, définis comme la zone géographique qui reçoit les précipitations circulant
+naturellement jusqu’à un cours d’eau et ses affluents ou une nappe en sous-sol. Ces bassins
+hydrographiques sont eux-mêmes subdivisés en sous-bassins versants. Le territoire de GAM
+draine ainsi une proportion significative des eaux de surface du bassin versant
+Rhône-Méditerranée. Les principaux cours d’eau alimentant l’agglomération de Grenoble
+totalisent un bassin amont d’environ 7 000 km² où le débit spécifique20 varie entre 28 et 38 litres
+par seconde.
+        Selon les données Météo France établies sur la base des moyennes de référence entre
+1981 et 2010, la hauteur des précipitations annuelles recueillies par le bassin versant de l’Isère
+se situe dans une fourchette de 1 000 à 2 000 mm, pour un volume exprimé en litres par m2 et
+par an d’une valeur équivalente.
+       La rivière Isère, principal cours d’eau du territoire, prend sa source dans le massif de la
+Vanoise et se jette dans le Rhône au nord de Valence. Sa gestion est donc un enjeu commun
+aux départements de la Savoie, de l’Isère, et de la Drôme. Deux de ses affluents, le Drac et la
+Romanche, proviennent du département des Hautes-Alpes.
+       La prévention du risque suppose donc de tenir compte à la fois des territoires voisins et
+de ceux d’où proviennent les rivières. À cet effet, un rapprochement s’est effectué à plusieurs
+échelles hydrographiques selon la nature des interventions nécessaires. Il concerne tout autant
+l’amont de l’Isère à l’est de GAM à partir de la communauté de communes Le Grésivaudan,
+que son aval au nord de la métropole, depuis la communauté d’agglomération du Pays
+voironnais et au-delà (cf. partie 2.3).
+
+
+
+
+20
+  Mesure de l’écoulement moyen des précipitations d’un bassin versant, définie comme le volume d’eau provenant
+chaque seconde d’un kilomètre carré.
+
+
+
+
+                                                     15
+                        GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+        Carte n° 4 : Cartographie du risque d’inondation par aléa sur le territoire de GAM
+
+
+
+
+Source : Grenoble-Alpes Métropole.
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Traversée par l’Isère, la Romanche, le Drac et leurs affluents à forte pente soumis à un
+régime de crue torrentielle, l’agglomération grenobloise a connu plusieurs inondations
+catastrophiques, dont deux durant la première moitié du milieu du XXème siècle.
+       Son urbanisation croissante ainsi que la concentration d’activités économiques,
+notamment industrielles, à proximité du lit de ces rivières renforce l’importance cruciale d’une
+prévention efficace des inondations, dont les répercussions locales et le coût global seraient
+considérables. 150 000 habitants et 120 000 emplois se situent aujourd’hui en zone inondable.
+        Les limites administratives locales ne coïncidant pas avec les réalités hydrographiques,
+la prévention des inondations nécessite une coopération étroite entre diverses autorités
+publiques, à la fois depuis l’amont des rivières pour les événements susceptibles d’affecter
+l’agglomération mais aussi en aval de celle-ci, pour anticiper les conséquences de tels épisodes
+sur les territoires recueillant à leur tour les eaux qu’elle reçoit.
+
+
+
+
+                                               16
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+2 UNE  MÉTROPOLE     DEVENUE                                           GARANTE                  DE        LA
+  PRÉVENTION DES INONDATIONS
+
+
+2.1 L’affirmation récente de la compétence métropolitaine
+
+        La gestion du risque inondation s’inscrit dans un cadre normatif à la fois européen21 et
+national. Si la prévention des inondations a été confiée aux intercommunalités, celles-ci doivent
+agir en cohérence et concertation avec les services de l’État et d’autres opérateurs locaux
+(cf. annexe n° 1).
+
+
+2.1.1 Une compétence restrictive, devenue effective depuis 2018
+
+        La compétence intercommunale relative à la GEMAPI est établie par de deux
+dispositions législatives :
+• l’article 56 de la loi du 27 janvier 2014 de modernisation de l’action publique territoriale et
+   d’affirmation des métropoles (MAPTAM) l’a attribuée aux EPCI à fiscalité propre ;
+• l’article 12 de la loi du 7 août 2015 portant nouvelle organisation territoriale de la République
+   (NOTRé) l’a réservée en exclusivité aux EPCI et fixé son exercice obligatoire au 1 er janvier
+   2018.
+        Aux termes de l’article L. 211-7 du code de l’environnement, la GEMAPI est définie
+par quatre types d’intervention, parmi d’autres actions concourant plus largement à la
+prévention des inondations, comme la maîtrise des eaux pluviales et de ruissellement ou
+l’animation et la concertation locale en la matière :
+• l’aménagement d’un bassin ou d’une fraction de bassin hydrographique ;
+• l’entretien et l’aménagement d’un cours d’eau, canal, lac ou plan d’eau, y compris leurs
+   accès ;
+• la défense contre les inondations et contre la mer ;
+• la protection et la restauration des sites, des écosystèmes aquatiques et des zones humides
+   ainsi que des formations boisées riveraines.
+        Par délibération du 29 septembre 2017, GAM a déterminé les modalités de la prise de
+compétence GEMAPI et de son financement. En fonction d’un état des lieux du territoire, elle
+a défini comme enjeu prioritaire la protection des populations, des habitations et des emplois
+contre les crues violentes des cours d’eau. Cet EPCI exerce donc la compétence de plein droit
+depuis le 1er janvier 2018, en lieu et place de ses communes membres.
+         La loi du 30 décembre 2017 relative à l’exercice des compétences des collectivités
+territoriales dans le domaine de la gestion des milieux aquatiques et de la prévention des
+inondations a toutefois ouvert à d’autres acteurs locaux la possibilité circonstanciée
+d’intervenir. Les départements et les régions peuvent ainsi exercer certaines missions en accord
+avec les EPCI mais aussi financer certaines actions GEMAPI portées par les communes, les
+EPCI et les syndicats fermés ou encore apporter une assistance technique.
+
+
+
+21
+   Cf. directive n° 2007/60/CE du Parlement Européen et du Conseil du 23 octobre 2007 relative à l’évaluation et
+à la gestion des risques d’inondation.
+
+
+
+
+                                                      17
+                            GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+2.1.2 Une responsabilité locale de prévention excédant la compétence en matière de
+      GEMAPI
+
+       Au titre de la prévention des inondations, la GEMAPI s’intéresse à la seule thématique
+« inondation par débordement de cours d’eau »22. Elle n’intègre pas celle de la maîtrise des
+eaux pluviales et de ruissellement, composante du « grand cycle de l’eau »23 et potentiellement
+déterminante dans la prévention des inondations.
+        Définie à l’article L. 2226-1 du code général des collectivités territoriales (CGCT), « la
+gestion des eaux pluviales urbaines correspondant à la collecte, au transport, au stockage et
+au traitement des eaux pluviales des aires urbaines constitue un service public administratif
+relevant des communes […] ». Les missions relevant de ce service public sont, en l’absence de
+texte plus précis, détaillées à l’article R. 2226-1 CGCT24.
+        La gestion des eaux de ruissellement est reliée au service public des eaux pluviales
+urbaines, dès lors qu’il s’agit du ruissellement dit « maîtrisable », c’est-à-dire capté par des
+infrastructures spécifiques sans entraîner de dysfonctionnement ni causer de dommage aux
+personnes ni aux biens25.
+        La loi dite « Grenelle 2 »26 a confié en 2010 la compétence en matière d’eaux pluviales
+aux communautés d’agglomération lorsque ces dernières exerçaient la compétence en matière
+d’assainissement collectif. Tel était le cas depuis 1994 pour le territoire métropolitain de
+Grenoble. Cette situation a été confirmée par la loi MAPTAM qui a entraîné la transformation
+de la communauté d’agglomération grenobloise en métropole27 au 1er janvier 2015 et rendu les
+compétences en matière d’eau et d’assainissement obligatoires pour les métropoles. La gestion
+des eaux pluviales urbaines est aujourd’hui rattachée à l’assainissement.
+
+
+2.2 La prévention des inondations, compétence partagée entre l’État, les
+    collectivités locales et les propriétaires privés
+
+       Les dispositions de l’article L. 211-7 du code de l’environnement fondent l’étude,
+l’exécution et l’exploitation de tous travaux, actions, ouvrages ou installations présentant un
+caractère général ou d’urgence en matière aquatique ou hydraulique. Elles ne recouvrent pas la
+
+
+
+
+22
+   Le classement des cours d’eau relève de critères administratifs principalement fondés sur son fonctionnement à
+l’étiage (c’est-à-dire selon son débit minimal). Certains vallons peuvent donc être classés cours d’eau et d’autres
+non, alors qu’ils ont le même type de comportement en période de crues.
+23
+   C’est-à-dire la circulation naturelle et continue de l’eau entre l’océan, l’atmosphère, les sols, les rivières et les
+nappes souterraines. Il s’agit du trajet naturel de l’eau sans intervention humaine contrairement au petit cycle de
+l’eau qui concerne l’eau potable et l’assainissement.
+24
+   Issu du décret n° 2015-1039 du 20 août 2015 relatif au service public de gestion des eaux pluviales urbaines.
+25
+    Au contraire, le ruissellement non maîtrisable est celui qui excède la capacité de collecte, de stockage et
+d’évacuation du territoire. Quelle que soit son origine (rurale ou urbaine, préexistante ou induite par
+l’urbanisation), il doit être géré comme un risque au même titre que le débordement d’un cours d’eau, même s’il
+n’est pas a priori inclus dans la compétence GEMAPI.
+26
+   Loi du 12 juillet 2010 portant engagement national pour l’environnement.
+27
+   Cf. décret n° 2014-1601 du 23 décembre 2014 portant création de la métropole dénommée « Grenoble-Alpes
+Métropole ».
+
+
+
+
+                                                          18
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+totalité des missions de prévention des inondations : la gestion de crise, la réduction de la
+vulnérabilité et la culture du risque en sont notamment absentes.
+       Face au risque d’inondation, l’État conserve un rôle prépondérant de prévention par des
+actions d’information, la définition d’une stratégie nationale et l’édiction d’une politique
+réglementaire d’entretien et de gestion des cours d’eau (cf. partie 4.1), fixées notamment au
+moyen de la Stratégie nationale de gestion des risques d’inondation (SNGRI) et des Plans de
+gestion des risques d’inondation (PGRI).
+        La SNGRI approuvé en 2014 fixe trois objectifs prioritaires : augmenter la sécurité des
+populations, réduire les dommages et accélérer le retour à la normale. Les préfets
+coordonnateurs de bassin arrêtent les PGRI à l’échelle des districts hydrographiques 28,
+identifient les territoires à risque important (TRI) et pilotent les évaluations préliminaires des
+risques (EPRI). L’État conserve aussi la responsabilité de l’entretien et de la gestion des cours
+d’eau domaniaux relevant du domaine public fluvial et de la police de l’eau29.
+        Les propriétaires riverains de cours d’eau non-domaniaux doivent les entretenir
+régulièrement30 en contrepartie du droit d’usage et du droit de pêche dont ils jouissent. Malgré
+cette obligation légale, l’entretien qu’ils réalisent est souvent insuffisant. Des associations
+syndicales autorisées de propriétaires (ASA) peuvent leur être substituées : créées à l’initiative
+de propriétaires intéressés, d’une collectivité territoriale ou de l’État31, elles sont soumises à la
+tutelle de ce dernier. La loi ouvre également la possibilité aux collectivités de se substituer au
+propriétaire défaillant en cas d’urgence ou d’intérêt général, par l’intermédiaire d’une
+procédure de déclaration d’intérêt général.
+
+
+2.3 Un paysage institutionnel local rénové
+
+        Pour l’exercice de la compétence en matière de GEMAPI, les EPCI ont le choix d’en
+confier tout ou partie à un syndicat mixte par transfert32 ou par délégation33. Ces options peuvent
+s’exercer sur une partie ou sur l’ensemble du territoire métropolitain (cf. annexe n° 2).
+        Confrontée à une logique de bassins versants pour les cours d’eau majeurs dépassant ses
+limites administratives, GAM a défini son périmètre d’intervention et ajusté les conditions
+d’exercice de son pouvoir de décision avant l’application de ses nouvelles prérogatives.
+
+28
+   Unités territoriales définies par la directive-cadre sur l’eau de 2000. Ils englobent des zones terrestres et
+maritimes composées d’un ou plusieurs bassins versants, ainsi que les eaux souterraines et côtières associées. Ils
+servent d’unité de base pour la gestion intégrée des ressources en eau dans l’Union européenne.
+29
+   En application de l’article L. 2212-2 du CGCT, les maires disposent d’un pouvoir de police générale relatif à la
+prévention des inondations et d’un pouvoir de police spécial de conservation des cours d’eau non domaniaux. Ils
+doivent ainsi informer les administrés préventivement, assurer la mission de surveillance et d’alerte et organiser
+les secours en cas d’inondation.
+30
+   Cf. art. L. 215-14 et L. 432-1 du code de l’environnement.
+31
+   L’association syndicale autorisée est un établissement public administratif contrôlé par l’État. Ses membres sont
+des personnes privées, des personnes morales et des personnes de droit public (commune ou département). Son
+objet vise à prévenir les risques naturels ou sanitaires, les pollutions et les nuisances, à préserver, restaurer ou
+exploiter les ressources naturelles, à aménager, à entretenir les cours d’eau, lacs ou plans d’eau, voies et réseaux
+divers, à mettre en valeur des propriétés. Exerçant une mission d’intérêt général, une ASA dispose de prérogatives
+de puissance publique et les travaux qu’elle entreprend sont généralement qualifiés de travaux publics.
+32
+   Cf. art. L. 5211-61 du CGCT.
+33
+   Cf. art. L. 1111-8 du CGCT et L. 213-12 du code de l’environnement.
+
+
+
+
+                                                        19
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+La métropole a ainsi choisi de recourir à une gouvernance partagée, conjuguant l’action d’un
+syndicat mixte pour les grands cours d’eau et la mise en œuvre d’une gestion technique en régie
+pour leurs affluents.
+
+
+2.3.1 Une recomposition de la compétence à l’échelle de la métropole
+
+       Au 31 décembre 2017, la prévention des inondations sur le territoire métropolitain était
+scindée entre de multiples organismes, aux périmètres et aux missions disparates :
+• 4 syndicats intercommunaux compétents coexistaient, hétérogènes par leurs dimensions et
+  leurs moyens. Ils étaient constitués selon une logique de bassin ou de sous-bassin : le
+  Syndicat mixte des bassins hydrauliques de l’Isère (SYMBHI), le Syndicat intercommunal
+  de la Gresse et du Drac et de leurs affluents (SIGREDA), le Syndicat intercommunal du
+  Lavanchon (SIL) et le Syndicat intercommunal des torrents du Saint-Eynard (SITSE) ;
+• des propriétaires fonciers étaient rassemblés en six associations syndicales autorisées (ASA) ;
+• l’association départementale Isère Drac Romanche (ADIDR), fédérant le département de
+  l’Isère, les communes riveraines et les ASA concernées, avait pour objet d’assurer l’entretien
+  et la gestion des digues, notamment le long de ces trois rivières.
+       Le SYMBHI était alors composé de représentants du département de l’Isère, du Syndicat
+mixte d’assainissement du canton de l’Oisans et de la Basse Romanche (SACO) et de deux
+EPCI (agglomération de Grenoble et communauté de communes Le Grésivaudan). Il avait pour
+mission principale de réaliser les investissements sur les systèmes d’endiguement des cours
+d’eau majeurs mais se positionnait également en maître d’ouvrage délégué au bénéfice de l’État
+pour les travaux relatifs au cours amont de l’Isère réalisés sur le domaine public fluvial.
+        Le SIGREDA exerçait des missions liées à la préservation des milieux aquatiques.
+Regroupant 74 communes dont sept membres actuels de GAM, plusieurs EPCI et le
+département, il portait le contrat de rivière du Drac et la réserve nationale régionale 34 (RNR)
+constituée à partir de sous-bassins versants.
+
+
+
+
+34
+   Espaces protégés classés par les régions pour préserver la biodiversité, les milieux naturels et les espèces
+associées, incluant souvent des rivières et cours d’eau remarquables. Elles visent à protéger des habitats fluviaux
+riches en faune et flore, tout en permettant une gestion active et une sensibilisation du public.
+
+
+
+
+                                                       20
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+      Carte n° 5 : Carte des principaux acteurs institutionnels de la prévention des inondations
+                         avant le transfert de la compétence à la métropole
+
+
+
+
+Source : Grenoble-Alpes Métropole.
+
+        Ce paysage institutionnel a été simplifié par plusieurs décisions concomitantes ou
+successives :
+• le SITSE et le SIL ont été dissous à compter du 1er janvier 2018 ;
+• durant l’année 2018, la métropole de Grenoble s’est substituée aux communes de son
+  territoire également membres du SIGREDA ;
+• après avis concordant de ses membres résiduels35, le SIGREDA a fait l’objet d’une
+  fusion-absorption par le SYMBHI à effet du 1er janvier 201936 et a été dissout à la même
+  date.
+
+
+
+
+35
+  Les communautés de communes de la Matheysine et du Trièves, GAM et le département de l’Isère.
+36
+  Cf. délibération du SIGREDA du 4 septembre 2018, délibération de GAM n° 68-11-2018 et délibérations
+concordantes de l’ensemble des communes membre du SIGREDA en 2018.
+
+
+
+
+                                                 21
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+2.3.2 Une compétence métropolitaine transférée pour l’essentiel à un syndicat mixte
+      spécialisé
+
+         À l’occasion du transfert de la compétence en matière de GEMAPI en 2018 aux EPCI à
+fiscalité propre, le SYMBHI a proposé d’élargir son domaine d’action GEMAPI à l’ensemble
+des EPCI du département isérois situés sur le bassin versant de l’Isère. Cette démarche
+répondait d’une part à la nécessité d’exercer la compétence à une échelle géographiquement
+cohérente et d’autre part à la volonté de mutualiser les moyens techniques et financiers. En
+conséquence, ce syndicat a connu à partir de cette date de nombreuses évolutions de son
+périmètre d’intervention, de sa gouvernance et de son financement.
+         Selon les transferts opérés par ses communes membres, le SYMBHI réalise des missions
+d’animation et de coordination dans les domaines de la gestion du risque inondation, de
+l’aménagement des cours d’eau, de l’amélioration de la gestion quantitative de l’eau et de la
+satisfaction des usages en étiage, de la restauration des cours d’eau et du portage de contrat de
+rivière.
+       Fort de son expérience en tant que gestionnaire des systèmes d’endiguement37 et porteur
+du projet Isère amont, le SYMBHI exerce pour le compte de GAM la compétence en matière
+de GEMAPI pour les axes majeurs de l’Isère, du Drac38 et de la Romanche depuis le 1er janvier
+2018. Il est ainsi devenu à cette date le principal organisme coordonnant et mutualisant le
+« grand cycle de l’eau » en Isère, intervenant sur près de la moitié du département39.
+         Le montant global des projets GEMAPI subventionnés par l’agence de l’eau sur le
+territoire de GAM approchait 19 M€ pour la période 2020-2024, dont 14 M€ portés par le
+SYMBHI soit près de 75 % de ce total. Au-delà du montant de ses propres projets GEMAPI,
+pour près de 5 M€, la métropole a également financé des études et aménagements protégeant
+l’agglomération et portés en amont par d’autres maîtres d’ouvrage (cf. parties 4 et 6).
+
+
+
+
+37
+   Le linéaire de digues concernées par le transfert est d’environ 58 km au 1er janvier 2018. Il a été porté à 221 km
+lors de la disparition de l’ADIDR en 2019.
+38
+   La compétence relève également du SYMBHI pour la Gresse, affluent du Drac.
+39
+   Cf. chambre régionale des comptes Auvergne Rhône-Alpes, rapport d’observations définitives relatif au
+SYMBHI (2015-2021).
+
+
+
+
+                                                        22
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Évolution des compétences transférées au SYMBHI et de son périmètre depuis 2018
+         1er janvier 2019 Modification de statuts consécutive à deux décisions du conseil syndical :
+                          - délibération du 1er octobre 2018 approuvant la fusion-absorption du
+                          SIGREDA et de l’ADIDR ;
+                          - délibération du 19 décembre 2018, approuvant le transfert de la
+                          compétence en matière de GEMAPI par la communauté de communes Le
+                          Grésivaudan.
+         1er janvier 2020 Modification de statuts consécutive à la délibération du 18 décembre 2019
+                          approuvant l’adhésion du Syndicat mixte du lac du pays voironnais
+                          (SYLARIV) qui exerce la compétence GEMAPI pour les communautés
+                          de communes de Bièvre Est (CCRV) et du Vercors.
+           16 mars 2020 Modification de statuts consécutive à la délibération du 9 mars 2020
+                          approuvant l’extension de l’exercice de la compétence GEMAPI pour la
+                          communauté d’agglomération du pays voironnais (CAPV) à ses
+                          communes de Rives et de Tullins.
+         1er janvier 2021 Modification des statuts consécutive à la délibération du 16 décembre
+                          2020 approuvant le transfert de la compétence GEMAPI de la
+                          communauté de communes de l’Oisans et l’extension des compétences
+                          transférées hors GEMAPI au titre du « grand cycle de l’eau » par la
+                          CCRV.
+          3 octobre 2022 Modification des statuts au 3 octobre 2022, consécutive aux délibérations
+                          du 22 mars 2022 et du 29 septembre 2022 décidant la transformation du
+                          syndicat en établissement public d’aménagement et de gestion de l’eau
+                          (EPAGE)40.
+
+
+        La transformation du SYMBHI en EPAGE a nécessité un ajustement des compétences
+transférées par GAM au syndicat afin de répondre au critère de la cohérence hydrographique41.
+Limitée depuis 2018 aux grandes rivières du territoire métropolitain, la compétence transférée
+en matière de GEMAPI a été à cette occasion étendue à la totalité du territoire métropolitain
+mais uniquement pour la réalisation d’études générales relatives aux bassins versants de l’Isère,
+du Drac, de la Gresse et de la Romanche.
+         Pour se conformer à cette exigence, une convention de coordination a été conclue entre
+le syndicat et GAM afin de « formaliser le partenariat et l’articulation entre les deux structures
+pour l’exercice de la compétence GEMAPI ». De même, les missions du SYMBHI concernant
+la réalisation d’études globales sur les cours d’eau à l’échelle des grands bassins versants de
+l’Isère, du Drac, et la Romanche et de la Gresse ont été formalisées.
+
+
+
+
+40
+   Syndicat mixte spécialisé à l’échelle complète d’un bassin. Son périmètre doit être d’un seul tenant, sans enclave
+et sans superposition avec un autre EPAGE.
+41
+   Cf. délibération du conseil métropolitain en date du 4 février 2022.
+
+
+
+
+                                                        23
+                               GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+         Tableau n° 1 : Périmètre des compétences transférées par GAM au SYMBHI en 2022
+
+                                 Compétences transférées                                 Périmètre d’intervention
+
+
+ Missions GEMAPI
+
+                                                                                       Grands axes Isère, Romanche,
+                                                                                        Drac et rivière de la Gresse
+ Intégralité de la GEMAPI :
+                                                                                        Lit majeur de ces cours d’eau
+ 1°, 2°, 5° et 8° de l’article L. 211-7 I du code de l’environnement.
+                                                                                       à l’exclusion de leurs affluents
+
+
+ Réalisation d’études générales concernant les bassins versants de l’Isère, du Drac,       Ensemble du périmètre
+ de la Gresse et de la Romanche : 1° ,2°, 5° et 8° de l’article L. 211-7 I du code             métropolitain
+ de l’environnement.
+
+  Missions HORS GEMAPI
+
+
+ Animation et coordination de la gestion des risques d’inondation et d’aménagement
+ de cours d’eau.
+
+ Contribution à l’atteinte du bon état de l’Isère et de ses affluents.
+
+ Animation et concertation dans le domaine de la gestion et de la protection
+                                                                                       Grands axes Isère, Romanche,
+ de la ressource en eau et des milieux aquatiques, restauration et la préservation
+                                                                                        Drac et rivière de la Gresse
+ de la qualité des eaux de surface et souterraines.
+                                                                                        (lit majeur de ces cours d’eau
+                                                                                       à l’exclusion de leurs affluents)
+ Amélioration de la gestion quantitative de l’eau et de la satisfaction des usages.
+
+ Développement d’usages récréatifs des rivières du bassin dans un cadre permettant
+ la préservation du patrimoine naturel.
+
+ Contribution à la mise en place d’un EPTB sur le bassin versant de l’Isère.
+
+Source : statuts du SYMBHI, septembre 2022.
+
+
+2.3.3 Un exercice en propre de la compétence territorialement et matériellement
+      limité
+
+       La métropole de Grenoble a conservé le plein exercice en propre de la compétence en
+matière de GEMAPI sur les affluents de l’Isère aval et bas-Grésivaudan, du Grésivaudan, de la
+Romanche, du Drac aval et de la Gresse (cf. annexe n° 3).
+        GAM s’est ainsi substituée à ses communes membres le 1er janvier 2018. À l’issue d’un
+processus qui s’est déroulé de 2018 à 2022, l’actif et le passif des ASA, du SIL et du SITSE lui
+ont été dévolus après la dissolution de ces organismes.
+       Ces transformations se sont notamment traduites par la prise en charge des ouvrages de
+défense contre les inondations situés sur ces affluents, en application du décret n° 2015-256 du
+12 mai 2015, dit décret « digues ».
+        Le SYMBHI est investi de la compétence pour l’aménagement et la gestion des digues
+du Drac, de la Romanche, de la Gresse et de l’Isère. Pour les sous-bassins concernant plusieurs
+collectivités, une coopération demeure possible par convention.
+
+
+
+
+                                                                24
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Sur les 160 km de digues recensés sur le territoire métropolitain, GAM a ainsi repris en
+régie presque 30 km de leur linéaire ainsi que 80 ouvrages ponctuels, l’essentiel (130 km) étant
+géré par le SYMBHI. La métropole se réserve toutefois la possibilité de confier certains travaux
+de construction ou de confortement au SYMBHI, dont les statuts permettent leur maîtrise
+d’ouvrage déléguée.
+       En application de l’article 59 de la loi MAPTAM 42 et par l’intermédiaire de GAM, le
+SYMBHI est également devenu depuis le 1er janvier 2024 gestionnaire des digues domaniales
+implantées sur le territoire métropolitain et dont l’objectif de prévention des inondations ne
+dépasse pas ce périmètre. Ce transfert de gestion a été formalisé par conventions entre l’État et
+le SYMBHI pour deux portions du Drac (cf. partie 5), dont celle supportant la voirie
+autoroutière A480 en rive droite du Drac et qui relevait jusqu’alors du concessionnaire de ce
+tronçon autoroutier pour sa gestion courante.
+        Pour ce dernier cas, d’importants travaux de confortement de la digue nécessités par
+l’élargissement du tronçon sur plusieurs kilomètres ont été inclus dans les travaux déclarés
+d’utilité publique mis à la charge de la société concessionnaire. Le suivi des recommandations
+de l’étude de danger et les mesures de réduction consécutives à l’opération appellent en
+revanche une prise en charge partielle par le SYMBHI et indirectement par la métropole. La
+chambre n’a pas examiné la répartition de ce coût.
+
+     Carte n° 6 : Organisation géographique de l’exercice de la compétence en matière de GEMAPI
+                         sur le territoire de la métropole de Grenoble en 2025
+
+
+
+
+Source : Grenoble-Alpes Métropole.
+
+
+
+42
+  « L’État ou l’un de ses établissements publics, lorsqu’il gère des digues à la date d’entrée en vigueur de la
+présente loi, continue d’assurer cette gestion pour le compte de la commune ou de l’établissement public de
+coopération intercommunale à fiscalité propre compétent pour la défense contre les inondations et contre la mer
+pendant une durée de dix ans à compter de cette date ».
+
+
+
+
+                                                      25
+                            GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+2.3.4 L’adhésion récente de GAM à un nouvel établissement public de bassin
+
+         Un établissement public territorial de bassin (EPTB) est un groupement de collectivités
+territoriales43 constitué en vue de faciliter, à l’échelle d’un bassin versant ou d’un regroupement
+de sous-bassins hydrographiques, la prévention des inondations, la gestion équilibrée et durable
+de la ressource en eau, ainsi que la préservation, la gestion et la restauration de la biodiversité
+des écosystèmes aquatiques et des zones humides. Il contribue, s’il y a lieu, à l’élaboration et
+au suivi du schéma d’aménagement et de gestion des eaux (SDAGE). Il assure la cohérence de
+l’activité de maîtrise d’ouvrage des établissements publics d’aménagement et de gestion de
+l’eau (EPAGE).
+       Le SDAGE Rhône Méditerranée Corse avait défini en 2015 le bassin versant de l’Isère
+comme prioritaire pour l’établissement d’un EPTB. La création de celui-ci procédait de la
+volonté des départements, des EPCI et des syndicats, situés sur le bassin versant de l’Isère et
+qui exercent tout ou partie des compétences du grand cycle de l’eau, dont les compétences
+GEMAPI, de se regrouper à cette échelle pour coordonner leurs actions.
+        Institué par décision préfectorale du 20 décembre 2024, l’EPTB Isère est devenu effectif
+le 1er janvier 2025.Son périmètre a été arrêté par la préfète coordinatrice du bassin Rhône
+Méditerranée44. Cet établissement répond aux enjeux de la prévention des inondations en
+incluant le cours amont de cette rivière et de ses principaux affluents. Il associe par conséquent
+les collectivités et leurs organismes de regroupement au-delà des limites administratives
+départementales ou régionales (cf. annexe n° 4).
+
+                            Carte n° 7 : Carte du périmètre de l’EPTB de l’Isère
+
+
+
+
+                    Grenoble Alpes métropole
+
+
+
+
+Source : arrêté préfectoral n° 24-095 du 23 mai 2024.
+
+
+
+
+43
+     En application des articles L. 5711-1 à L. 5721-9 du CGCT.
+44
+     Cf. arrêté préfectoral n° 24-095 du 23 mai 2024.
+
+
+
+
+                                                        26
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Les statuts de l’EPTB Isère lui confèrent des missions de coordination, d’animation,
+d’information et de conseil auprès de ses membres pour la gestion du grand cycle de l’eau sur
+l’ensemble du bassin versant de l’Isère.
+       Par délibération du 5 juillet 2024, le conseil métropolitain a approuvé l’adhésion de
+GAM à l’EPTB Isère. Membre du comité syndical au sein du collège de l’Isère, GAM détient
+12,15 % du total des voix, auxquels s’ajoutent indirectement 5,93 % par l’intermédiaire du
+SYMBHI également représenté au sein de l’EPTB.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       Bien que la prévention des inondations reste partagée entre l’État et de nombreux
+acteurs locaux, la loi a conféré en 2018 une responsabilité essentielle en la matière à la
+métropole. Cette dernière s’est alors substituée à divers organismes publics qui intervenaient
+jusqu’alors sur son territoire, contribuant à rationaliser le paysage institutionnel pour la mise
+en œuvre de cette politique.
+       GAM a néanmoins fait le choix d’exercer cette mission en propre de manière limitée,
+en transférant à un syndicat mixte, le SYMBHI, l’exercice de la compétence en matière de
+GEMAPI pour l’Isère, le Drac, la Romanche et la Gresse, dont le bassin versant dépasse son
+propre territoire. Cette approche a pour intérêt de respecter d’une part la logique
+hydrographique et d’autre part l’unité de la gestion des milieux aquatiques et de la protection
+contre les inondations. La métropole exerce en régie la compétence sur les affluents de ces
+cours d’eau majeurs.
+       La prévention des inondations au sens large a connu en 2025 une structuration locale
+supplémentaire avec l’émergence d’un établissement public inter-régional, compétent pour
+toute mission de coordination, d’animation, d’information et de conseil à l’échelle du bassin
+versant de l’Isère, depuis la frontière italienne jusqu’au confluent de cette rivière avec le
+Rhône. GAM participe à la vie de ce nouvel organisme hauteur de 12,5 %.
+
+
+
+
+3 UNE   GOUVERNANCE                            MÉTROPOLITAINE                      ENCORE
+  INACHEVÉE
+
+
+3.1 Des instances métropolitaines à mieux coordonner
+
+       Peu dissociable du grand cycle de l’eau partagé entre de multiples intervenants, la
+prévention des inondations est aujourd’hui concertée au sein de plusieurs instances
+métropolitaines consultatives ou décisionnaires.
+
+
+
+
+                                               27
+                         GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+3.1.1 Les commissions métropolitaines thématiques
+
+         GAM a institué des commissions thématiques45 « services publics de proximité » et
+« territoires en transition » par délibération du 18 septembre 2020. Investies d’une fonction
+préparatoire, ces commissions ont été chargées d’examiner les projets de décision avant leur
+discussion en conseil métropolitain. Bien qu’elles ne disposent pas d’un pouvoir décisionnel,
+elles permettent d’approfondir les questions techniques, budgétaires, juridiques ou
+opérationnelles.
+        Ces deux commissions réunies régulièrement ont eu chacune à connaître de sujets
+intéressant la GEMAPI et parfois du même sujet. Leur porosité témoigne du caractère
+transversal de cette politique, pouvant relever de l’urbanisme et du grand cycle de l’eau. Par
+délibération du 19 juin 2026, une seule commission thématique leur a été substituée après
+renouvellement du conseil métropolitain.
+        Ce choix d’organisation questionne toutefois la possibilité pour les élus d’accéder à
+l’intégralité de l’information utile pour la politique considérée car ceux-ci ne sont pas tous
+membres de la commission thématique. Les enjeux et projets intéressant la compétence
+GEMAPI ne sont portées à la connaissance du plus grand nombre d’entre eux que de manière
+restreinte ou simplifiée, tandis que la situation du budget annexe de la GEMAPI ou la taxe
+GEMAPI ne relèvent que du conseil métropolitain sans examen thématique préalable.
+
+
+3.1.2 Le comité métropolitain pour la gestion des milieux aquatiques et de la
+      prévention des inondations (COMMAPI)
+
+        Créé en mai 201946, le COMMAPI a été institué comme instance consultative et de
+dialogue entre la métropole et les parties intéressées par les questions et priorités
+métropolitaines relatives à la gestion du grand cycle de l’eau, notamment les investissements
+proposés dans le cadre de la compétence en matière de GEMAPI. Son objectif principal est de
+servir une coordination politique et technique sur le territoire.
+       Sa composition a été ajustée en 202047. Sa présidence et sa vice-présidence sont
+désormais attribuées à des élus métropolitains, désignés par le président de la métropole. Le
+COMMAPI comporte quatre collèges :
+• un collège de représentants élus du bloc communal et d’acteurs publics ;
+• un collège de représentants de l’État et de ses établissements publics ;
+• un collège des organisation professionnelles, des associations et des experts ;
+• un collège des représentants des instances de participation métropolitaines.
+       Afin d’éclairer la décision métropolitaine et d’informer les interlocuteurs du territoire,
+cinq comités locaux calqués sur le contour des bassins hydrographiques ont été constitués.
+Chacun rassemble un collège de représentants des communes48 et un collège de représentants
+des associations de riverains et des acteurs locaux de la GEMAPI (cf. annexe n° 5).
+
+
+
+45
+   En application de l’article L. 2121-22 du CGCT.
+46
+   Cf. délibération du conseil métropolitain n° 67 du 24 mai 2019.
+47
+   Cf. délibération du conseil métropolitain n° 20 du 20 novembre 2020.
+48
+   Chaque commune a la faculté de désigner deux élus dits « référents » qui siégeront également au COMMAPI
+dans sa composition plénière.
+
+
+
+
+                                                   28
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                       Carte n° 8 : Carte des comités locaux du territoire métropolitain
+
+
+
+
+Source : Grenoble-Alpes Métropole.
+
+        Conformément à sa délibération constitutive, le COMMAPI se réunit en séance plénière
+au moins une fois par an49. Il est fait état à chaque séance de l’avancement de la feuille de route
+fixée par le conseil métropolitain. Ses membres sont invités à faire part de leur avis notamment
+sur le programme des travaux réalisés et à venir.
+        Cependant, le taux de participation de ses membres n’a cessé de décroître malgré un
+léger rebond en 2025. Cette désaffection mérite que GAM en étudie les causes et parvienne à
+restituer au COMMAPI une meilleure capacité de mobilisation en vue d’une participation
+pleinement représentative.
+         Les comptes-rendus révèlent que certains sujets y sont évoqués de façon récurrente
+comme l’entretien des ouvrages de protection, le pilotage en gestion de crise ou encore la charte
+GEMAPI. Celle-ci a pour objectif de définir les grands principes de la GEMAPI sur le territoire,
+le rôle respectif des communes et de la métropole, l’articulation avec les acteurs techniques de
+l’eau. Elle a également pour but de favoriser les coopérations et d’aboutir à la définition de
+projets prioritaires selon des modalités consensuelles. Bien qu’engagé depuis 2021, ce dernier
+chantier n’avait pas encore été approuvé par le conseil métropolitain fin 2025.
+
+
+
+49
+     Excepté pour l’année 2020 en raison du contexte de crise sanitaire.
+
+
+
+
+                                                          29
+                       GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+3.2 L’attention portée à l’action du SYMBHI
+
+       GAM a choisi de transférer l’essentiel de sa compétence en matière de GEMAPI au
+SYMBHI, auquel elle adhère. Contrairement au mécanisme de la délégation de compétence en
+vertu de laquelle le délégataire agit au nom de l’autorité délégante dans le cadre d’un contrat de
+mandat, le transfert entraîne le dessaisissement du titulaire initial de la compétence.
+        Par le transfert opéré en direction du SYMBHI, la métropole n’intervient pour les
+rivières concernées qu’en qualité de membre de cet EPAGE dans lequel elle ne dispose pas
+d’un pouvoir de décision majoritaire. L’information sur l’activité du SYMBHI ne parvient
+qu’aux élus métropolitains disposant d’un siège dans les organes de celui-ci, dans la mesure où
+le rapport annuel d’activité du syndicat n’est pas présenté au conseil métropolitain.
+       En pratique, de nombreux conseils municipaux et intercommunaux prennent acte du
+rapport d’activité du syndicat mixte, par souci de transparence et de contrôle politique. La
+chambre n’a pas relevé qu’une telle pratique soit appliquée par GAM. Elle lui recommande par
+conséquent d’y recourir, compte tenu de l’importance des compétences transférées au
+SYMBHI, des enjeux financiers associés et de l’influence dont dispose la métropole dans
+l’organe délibérant de ce syndicat (39,9 %).
+
+
+ Recommandation n° 1. (performance) : Présenter au conseil métropolitain le rapport
+ annuel d’activité du SYMBHI.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Du fait de la portée des enjeux liés au grand cycle de l’eau comme de la diversité des
+interlocuteurs concernés sur son territoire, GAM veille à l’animation d’un dialogue spécifique
+dans le cadre d’un comité ad hoc (COMMAPI). Elle en recueille l’avis avant ses décisions et
+diffuse par son intermédiaire l’information auprès des représentants de chaque sous-bassin
+versant. La gestion des milieux aquatiques et la prévention des inondations est soumise à ce
+processus consultatif. Malgré ses variations, le taux de participation des membres du
+COMMAPI présente toutefois une diminution dont les motifs méritent d’être recherchés.
+        Préalablement aux décisions du conseil métropolitain, les orientations et actions de la
+politique GEMAPI relevaient jusqu’en juin 2026 de deux commissions spécialisées, dont les
+comptes-rendus ne témoignaient pas d’une information financière globale quant aux
+engagements qu’elle implique. Celle-ci n’est livrée aux conseillers métropolitains qu’à
+l’occasion du débat budgétaire.
+       Compte tenu de la représentation de GAM dans le comité syndical du SYMBHI et du
+financement apporté à ce dernier par la métropole, l’activité de cet organisme attributaire
+d’une partie de la compétence GEMAPI nécessite également une meilleure information du
+conseil métropolitain.
+
+
+
+
+                                               30
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+4 LA POLITIQUE DE PREVENTION DU RISQUE INONDATION
+
+         La connaissance du risque inondation vise l’ensemble des informations relatives à l’aléa
+et à la vulnérabilité du territoire, compte tenu de ses enjeux. Elle doit permettre de délimiter les
+zones inondables comme de scénariser les situations d’inondation.
+         Au-delà d’une obligation de surveillance, le réchauffement climatique conduit la
+métropole à établir différentes versions de scénario d’inondation à partir de l’évolution
+prévisionnelle du régime des précipitations. Les incidences sont complexes à modéliser du fait
+de l’altitude des reliefs alentour.
+
+4.1 Les stratégies localisées et leurs outils opérationnels
+
+4.1.1 Les documents-cadres stratégiques
+
+        Différentes planifications thématiques se superposent sur le territoire métropolitain.
+Pour le risque d’inondation, les stratégies et plans d’action établis par les services de l’État y
+sont déclinés par la réalisation d’une évaluation préliminaire des risques (EPRI), la sélection
+des territoires à risque important d’inondation (TRI), la cartographie des zones inondables et la
+définition d’une politique d’intervention par bassin sous la forme d’un plan de gestion des
+risques (PGRI). Une planification analogue existe en matière de gestion de l’eau et des
+aménagements afférents. Ces deux séries de documents doivent être compatibles.
+
+                    Documents de planification applicables au territoire de GAM
+        Risque inondation
+     • la stratégie nationale de gestion des risques inondation (SNGRI) arrêtée en 2014 poursuit trois
+       objectifs : augmenter la sécurité des populations, réduire le coût des dommages et raccourcir
+       le délai de retour à la normale dans les territoires sinistrés ;
+     • le plan de gestion du risque inondation50 (PGRI) approuvé en mars 202251 fixe la stratégie
+       relative au bassin hydrographique. À la même échelle, l’État a également établi un schéma
+       directeur de prévision des crues (SDPC) ;
+     • une stratégie locale de gestion des risques inondations (SLGRI)52 était en vigueur de 2018 à
+       2026, GAM étant classé53 parmi les territoires à risque d’inondation important (TRI).
+        Grand cycle de l’eau
+     • le schéma directeur d’aménagement et de gestion des eaux (SDAGE) en prescrit les
+       orientations au niveau du bassin hydrographique ;
+     • le schéma d’aménagement et de gestion des eaux (SAGE), légalement facultatif au niveau des
+       sous-bassins versants, en précise les modalités.
+
+
+
+
+50
+   Les PGRI sont arrêtés par le préfet coordonnateur de bassin.
+51
+   Le premier PGRI du bassin a été adopté par arrêté préfectoral du 7 décembre 2015.
+52
+    Les SLGRI ont été supprimées par l’article 10 de la loi du 19 mai 2026 visant à soutenir les collectivités
+territoriales dans la prévention et la gestion des inondations.
+53
+   Cf. arrêté n° 18-350 du 16 octobre 2018 du préfet Auvergne-Rhône-Alpes et du département du Rhône, préfet
+coordonnateur de bassin.
+
+
+
+
+                                                     31
+                          GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+        Le PGRI 2022-2027 du bassin Rhône-Méditerranée comporte cinq objectifs,
+eux-mêmes détaillés en sous-objectifs :
+• mieux prendre en compte le risque dans l’aménagement et maîtriser le coût des dommages
+  liés à l’inondation ;
+• augmenter la sécurité des populations exposées aux inondations en tenant compte du
+  fonctionnement naturel des milieux aquatiques ;
+• améliorer la résilience des territoires exposés ;
+• organiser les acteurs et les compétences ;
+• développer la connaissance sur les phénomènes et les risques d’inondation.
+        En matière de gestion de l’eau, le SDAGE 2022-2027 du bassin Rhône-Méditerranée
+est orienté vers la préservation de la qualité des masses d’eau du bassin versant. Il fixe neuf
+orientations fondamentales, dont la huitième vise à augmenter la sécurité des populations
+exposées aux inondations en tenant compte du fonctionnement naturel des milieux aquatiques.
+Son orientation n° 6, visant la préservation et la restauration de milieux aquatiques, intéresse
+de manière indirecte la prévention des inondations quant aux phénomènes de crue.
+        Conformément à l’article L. 212-5-1 du code de l’environnement, le SAGE comprend
+un plan d’aménagement et de gestion durable de la ressource en eau et des milieux aquatiques
+(PAGD), lequel formalise le projet de territoire en matière de gestion de l’eau en exprimant ses
+objectifs et les moyens retenus pour les atteindre. Il est assorti d’un règlement et de ses
+documents cartographiques annexes. L’agglomération de Grenoble est aujourd’hui concernée
+par le seul SAGE Drac-Romanche. Les communes situées dans le Grésivaudan ou sur les
+contreforts de la Chartreuse ne sont pas couvertes par un document analogue.
+        D’autres documents d’aménagement et d’urbanisme concernent également la
+prévention des inondations. La prise en considération du risque d’inondation s’inscrit
+notamment dans les « porter à connaissance » (PAC)54 par lesquels l’État notifie aux communes
+et à leurs groupements les informations nécessaires à l’exercice de leur compétence
+d’urbanisme. Lorsque le risque le justifie, le recours à un plan de prévention du risque
+d’inondation (PPRi) crée des servitudes d’utilité publique affectant l’utilisation des sols. Il doit
+alors être annexé au plan local d’urbanisme55 (PLU).
+
+
+
+
+54
+   Cf. art. L. 132-2 du code de l’urbanisme.
+55
+    GAM a approuvé le 20 décembre 2019 un PLUi couvrant l’intégralité du territoire de la métropole grenobloise.
+Il remplace les plans d’occupation des sols (POS) et plans locaux d’urbanisme (PLU) communaux.
+
+
+
+
+                                                      32
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+     Graphique n° 2 : Articulation des documents de planification relatifs au territoire de GAM
+
+
+
+
+Source : chambre régionale des comptes.
+
+
+4.1.2 Les programmes d’action de prévention des inondations (PAPI)
+
+        Créé afin de promouvoir la gestion globale du risque d’inondation dans un périmètre
+cohérent, le dispositif PAPI mobilise localement tous les leviers de prévention (étude du risque,
+sensibilisation, amélioration de la prévision, anticipation et diminution de l’exposition au
+risque), au-delà d’une seule logique de protection technique (digues). Soumis à une instruction
+des services déconcentrés de l’État56, il a pour objectif est de réduire la fréquence, l’ampleur et
+les conséquences dommageables de l’inondation sur les personnes, les biens, les activités
+économiques et l’environnement, tout en facilitant le retour à la normale après l’événement.
+         La mise en œuvre du PAPI articule une phase d’étude (« PAPI d’intention ») donnant
+lieu à la définition d’un programme d’études préalables (PEP) d’environ trois ans, suivie d’une
+phase de travaux sur une durée de six ans. Le programme d’études et de travaux à réaliser
+totalise plusieurs dizaines d’actions, relevant d’un de ses huit axes complémentaires57.
+        Au cours de la période, la métropole de Grenoble a été concernée par quatre PAPI,
+portés par le SYMBHI :
+• le PAPI de l’Isère amont, terminé en 2021 pour un peu plus de 135 M€ hors taxes (HT),
+  s’étendait à 29 communes dont six membres de la métropole. Il a été financé par GAM à
+  hauteur de 17,4 %, soit 23,5 M€ ;
+
+
+56
+   Cf. art. L. 563-3-1 du code de l’environnement.
+57
+  1. Amélioration de la connaissance et de la conscience du risque, 2. Surveillance, prévision des crues et des
+inondations, 3. Alerte et gestion de crise, 4. Prise en compte du risque inondation dans l’urbanisme, 5. Réduction
+de la vulnérabilité des personnes et des biens, 6. Gestion des écoulements, 7. Gestion des ouvrages de protection
+hydrauliques, 0. Animation, coordination, suivi du programme, évaluation.
+
+
+
+
+                                                       33
+                                GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+• le PAPI des affluents de l’Isère dans le Grésivaudan, présenté aux services de l’État en janvier
+  2020, lui a succédé pour un montant prévisionnel aujourd’hui établi à 4,32 M€ HT. Il couvre
+  cinq communes de la métropole parmi les 48 concernées. La contribution de GAM s’élève
+  pour l’heure à 0,21 M€ (4,9 %) ;
+• le PAPI de la Romanche a débuté en 2017 pour protéger notamment Vizille et les communes
+  limitrophes contre une crue centennale. Son programme d’études préalables a été déposé en
+  préfecture en décembre 2021. Estimé aujourd’hui à 7,51 M€ HT, il concerne quatre
+  communes de la métropole sur les 19 incluses au total dans le périmètre. Le financement
+  provenant de GAM s’élève à 0,29 M€ HT (3,9 %) ;
+• le PAPI « Au fil du Drac », visant 19 communes dont 10 de la métropole, a été engagé en
+  2017 et présenté aux services de l’État en avril 2018. Le montant de l’opération
+  d’aménagement, hors études préalables, a été projeté en janvier 2026 à 85 M€ HT dont
+  23 M€ HT financés par GAM (27 %).
+
+       En tenant compte de la clé de répartition conventionnelle prévue entre les membres du
+SYMBHI, les trois PAPI en cours d’exécution sont financés pour leur globalité à hauteur de
+25 % (25,5 M€) par la métropole et 57 % par l’État.
+
+     Tableau n° 2 : Répartition du financement des PAPI actuels concernant la métropole de Grenoble
+                                                                        Contribution
+        Financeurs          Affluents                                                   Répartition
+                                         Romanche    Drac     Total       Drac &                       Part
+         (M€ HT)            de l'Isère                                                    globale
+                                                                        Romanche58
+        SYMBHI                   1,076       2,464   30,211    33,751        - 21,374        12,377     12 %
+     État BOP 113 181            0,258       0,292    1,869     2,419                         2,419      2%
+       État FPRNM                1,857       3,051   30,021    34,929                        34,929     34 %
+      État Fonds vert   -                    0,934    2,773     3,707                         3,707      4%
+     Agence de l’eau    -                    0,294   17,615    17,909                        17,909     17 %
+           CLE          -                    0,168    0,099     0,267                         0,267      0%
+          GAM                    0,211       0,291    6,285     6,787         18,742         25,529     25 %
+          Autres                 0,916       0,011    1,941     2,868          2,632          5,500      5%
+          Total                  4,318       7,505   90,814   102,637                       102,637    100 %
+Source : annexes financières PAPI (BOP : budget opérationnel de programme, Autres : communes, communautés
+de communes, département, EDF hors travaux Drac financés par le département), calculs chambre régionale des
+comptes.
+
+
+4.1.3 Les schémas d’aménagement intégrés
+
+        Le schéma d’aménagement intégré d’un cours d’eau s’articule autour des objectifs de
+protection des personnes et des biens, de préservation et de restauration des milieux aquatiques
+et de valorisation d’un territoire. Trois documents de cette nature, concernant le Sonnant
+d’Uriage, le Lavanchon et le Vernon, ont été établis par GAM en qualité de maître d’ouvrage.
+
+
+
+58
+  Les montants indiqués équivalent au retraitement d’engagements relatifs aux études et travaux à la charge du
+SYMBHI mais supportés indirectement par GAM et d’autres collectivités ou établissements selon une clé de
+répartition statutaire ou négociée.
+
+
+
+
+                                                        34
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+Un quatrième59 relève d’une co-maîtrise d’ouvrage avec le SYMBHI. Ces schémas comportent
+la réalisation d’une tranche ferme de 2023 à 2026, en trois phases : diagnostic, détermination
+des enjeux et de la vulnérabilité du territoire, élaboration et comparaison des scénarios
+d’aménagement.
+       De façon plus substantielle, la protection de l’agglomération de Grenoble contre les
+crues de l’Isère s’inscrit dans une approche analogue à plus grande échelle. Elle est portée par
+le SYMBHI dans le cadre du projet Isère Amont, afin de redonner de la place au cours d’eau
+contraint par des rives artificialisées en le reconnectant à ses annexes naturelles. Ces zones
+d’expansion, d’une capacité cumulée de 35 millions de m3, sont destinées à ralentir et atténuer
+la crue en déviant et en stockant le flux supérieur à la crue trentennale dans des secteurs
+agricoles ou naturels moins vulnérables. Grâce à elles, le débit calculé pour une crue de
+référence de la rivière est diminué d’un tiers en cœur d’agglomération.
+
+                           Carte n° 9 : Aménagements du projet Isère Amont
+                           et débits prévisionnels atténués en crue bicentennale
+
+
+
+
+Source : SYMBHI.
+
+        Avant travaux de réaménagement sur les digues, dans le lit de la rivière, sur les berges
+et dans la plaine, le système d’endiguement de l’Isère ne protégeait Grenoble et ses environs
+que pour des épisodes de crue mineurs à moyens. Ce projet ambitieux a été conçu pour répondre
+aux crues d’intensité bi-centennale. Il est financé par le SYMBHI et ses membres dont GAM,
+l’État et le département de l’Isère.
+
+
+
+
+59
+     Source : schéma d’aménagement intégré du Domeynon.
+
+
+
+
+                                                    35
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+       Après 18 ans d’études, la tranche prioritaire de travaux s’est déroulée entre 2009 et 2015
+et a sécurisé la partie soumise à la fréquence d’inondation la plus élevée du fait de
+l’urbanisation. Les travaux environnementaux ont été engagés en 2022 dans les zones
+d’effacement des digues, à l’issue d’une seconde phase de travaux de protection réalisés
+pendant une dizaine d’années pour un montant global excédant 160 M€ TTC.
+
+
+4.1.4 Les programmes d’action de prévention des inondations propres à GAM
+
+        GAM a défini un programme d’actions convergeant avec les objectifs inscrits dans la
+SLGRI. Deux feuilles de route successives assorties de montants prévisionnels ont ainsi été
+établies, dont la réalisation est présentée en COMMAPI seulement. La chambre observe que la
+métropole de Grenoble n’en a pas établi de bilan formalisé ni présenté leur avancée en
+commission thématique.
+        La première feuille de route, approuvée par le conseil métropolitain en 2017 dans la
+perspective de la prise de compétence en matière de GEMAPI, couvre la période 2018-2020.
+Elle a prévu :
+• au titre de la défense contre les inondations :
+  - de poursuivre les engagements financiers des communes pour la réalisation des travaux
+     initiés sur l’Isère amont conduits par le SYMBHI ;
+  - de répondre aux obligations réglementaires sur les systèmes d’endiguement ;
+  - de développer une vision planifiée et hiérarchisée des enjeux ;
+  - de mettre en œuvre les actions urgentes au regard des enjeux déjà identifiés ;
+  - de faciliter la transition des mises à disposition des digues par les ASA ;
+  - de mettre en place le dispositif contractuel de gestion des digues du Drac avec l’État ou
+     ses concessionnaires jusqu’en 2024 ;
+• d’entretenir et d’aménager les cours d’eau, canaux, lac ou plan d’eau et leurs accès ;
+• d’aménager ou poursuivre l’aménagement des bassins ou d’une fraction de bassin
+  hydrographique dans le cadre des PAPI, en restaurant notamment les champs d’expansion de
+  crue et des espaces de bon fonctionnement des cours d’eau ;
+• d’animer et concerter la GEMAPI.
+       La seconde feuille de route, conçue pour la période 2021-2026 et davantage synthétique
+dans ses perspectives budgétaires, a été votée par l’assemblée délibérante en mi-2021. Elle
+prévoit des axes structurants similaires, de fait reconduits.
+       GAM a également conçu et mis en œuvre des plans pluriannuels de gestion (PPG) des
+cours d’eau visant à étudier la dynamique des eaux de surface et leur histoire, à planifier les
+travaux d’entretien sur cinq ans et à programmer les travaux de restauration des milieux. Ces
+PPG, à vocation opérationnelle et non financière, prévoient de recourir le cas échéant à
+déclaration d’intérêt général préalable aux travaux.
+      En 2025, cinq PPG étaient établis en fonction du périmètre des comités locaux du
+COMMAPI. Ils ont permis la restauration du lit et des berges de plusieurs cours d’eau, le retrait
+de déchets, la sensibilisation des riverains, la régularisation réglementaire60 des plages de
+
+
+60
+  Les plages de dépôt ont pour objectif de retenir les matériaux solides transportés par la rivière pour maintenir le
+niveau naturel du lit et éviter une élévation du niveau d’eau lors des crues. Souvent créées sans déclaration, ni
+
+
+
+
+                                                        36
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+dépôts. Ils ont également emporté des relations complexes avec les propriétaires privés, parfois
+difficiles à identifier ou réfractaires à certains projets61.
+
+     Tableau n° 3 : Contenu commun des plans pluriannuels de gestion des cours d’eau de GAM
+           PPG                Date                                    Actions communes
+
+ Bassin versant Drac           2022   Entretien (végétation, ouvrages, digues, plantes invasives, préservation du milieu)
+                                      Travaux de plantation
+ Bassin versant Romanche       2022   Suivi de l’état des cours d’eau (suivis ripisylve, hydro, topo, profil, diagnostic
+                                      complémentaire, visite de surveillance périodique, pollutions)
+                                      Sensibilisation aux enjeux gémapiens auprès des riverains et des autres acteurs et
+ Bassin versant Chartreuse     2021
+                                      services, opérations de nettoyage participatif
+                                      Études thématiques à l’échelle du territoire (recherche d’écrevisses autochtones,
+ Bassin versant Vercors        2025   inventaire des tufières, suivi qualité physico chimique)
+                                      Partenariat avec le service Agriculture pour initier des projets de réduction du
+ Bassin versant Belledonne     2025   piétinement du bétail
+
+Source : GAM, comptes-rendus du COMMAPI.
+
+
+                   Photo n° 1 : Illustrations de travaux réalisés dans le cadre des PPG
+
+
+
+
+                                            Travaux de rattrapage d’entretien de      Entretien des ouvrages de gestion
+ Restauration de piège à ruisseau           la végétation des berges et des digues              sédimentaire
+
+Source : GAM, comptes-rendus du COMMAPI.
+
+
+
+4.2 La connaissance du risque, sa surveillance et sa prévision
+
+       GAM a déployé une démarche approfondie pour mieux comprendre les phénomènes
+d’inondation et l’incidence du changement climatique sur leur évolution. Elle fait évoluer en ce
+sens ses outils de prévision et de gestion des crises.
+
+
+
+
+autorisation préalable elle doivent faire l’objet d’un régularisation administrative (dossier de bénéfice d’antériorité)
+des mises en conformité pour répondre aux prescriptions de l’article L. 214-6 du code de l’environnement.
+61
+   Par exemple, opposition de propriétaires au projet de réouverture de la partie couverte du ruisseau des Forts.
+
+
+
+
+                                                          37
+                          GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+4.2.1 Une cartographie tenue à jour
+
+       À partir des cartes de référence des crues pour les secteurs de l’agglomération traversés
+par un ou plusieurs des principaux cours d’eau, GAM perfectionne la connaissance et la
+prévention du risque inondation. La chambre n’a pas examiné les modalités de collaboration
+entre la GEMAPI et l’occupation du sol, notamment quant au contrôle du respect des
+prescriptions d’urbanisme en vigueur sur le territoire et aux mesures appliquées en cas de
+construction sans autorisation.
+
+                  Carte n° 10 : Zones inondables d’une crue bi-centennale de l’Isère
+                           à l’entrée nord-est de Grenoble-Alpes Métropole
+
+
+
+
+Source : syndicat mixte des bassins hydrauliques de l’Isère (SYMBHI).
+
+
+
+      Des modélisations de l’aléa inondation ont été réalisées dans le cadre des études de
+danger nécessaires aux autorisations des systèmes d’endiguement et aux schémas
+d’aménagement des cours d’eau (cf. partie 5).
+        L’outil d’estimation du risque, corrélé à la surveillance des systèmes d’endiguement en
+crue, repose sur les données d’observation météorologique et les instruments de prévision de
+Météo France. Il inclut en particulier :
+• des bulletins d’avertissement local en fonction de différents événements météorologiques
+  (forte pluie, vent, température) ;
+• l’envoi de messages d’avertissement lorsqu’un niveau de risque significatif est atteint ;
+• la possibilité d’un appel à prévisionniste 24h/24.
+       Le rapprochement des observations fournies par Météo France et des événements
+documentés montre que la fonte du manteau neigeux comme l’altération des sols tendent à
+produire des inondations mais aussi des glissements de terrain dans des secteurs qui en étaient
+auparavant exempts ou presque, et à les rendre récurrents.
+
+
+
+
+                                                     38
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        La métropole a créé une application cartographique d’aide à la gestion de crise qu’elle
+met à la disposition des communes souhaitant adhérer à cette offre mutualisée. Elle leur permet
+de hiérarchiser les enjeux mais aussi les secteurs les plus vulnérables (typologie, fragilité, degré
+d’exposition, en fonction du niveau d’aléa) et de développer une analyse localisée des
+vulnérabilités.
+
+
+4.2.2 Les outils déployés pour la surveillance des zones à risque
+
+        Depuis 2020, des visites de surveillance de tronçons des cours d’eau sont réalisées une
+fois par mois par les techniciens de rivière de GAM. Elles ont pour but l’acquisition d’une
+meilleure connaissance du terrain, l’anticipation des désordres, le repérage des urgences,
+l’animation des plans de gestion et la sensibilisation des usagers et riverains. Leur compte rendu
+est diffusé aux membres du COMMAPI.
+        GAM a organisé un dispositif de gestion de crise pour la surveillance des systèmes
+d’endiguement. Établi sur la base des études de danger, il fonctionne grâce à l’interaction de
+plusieurs outils :
+• le suivi en temps réel par un superviseur des niveaux de cours d’eau sur lesquels des systèmes
+  d’endiguement sont autorisés. Cette mission a été confiée à un prestataire extérieur ;
+• l’extranet d’observations et de prévisions météorologiques ;
+• le livret opérationnel à destination des agents chargés de la surveillance, détaillant les tâches
+  et conduites à tenir.
+        À l’échelle des commues protégées par des systèmes d’endiguement, les plans
+d’anticipation graduée (PAG) s’ajoutent à ce dispositif selon le niveau de criticité de l’aléa. Le
+PAG, complémentaire au plan communal de sauvegarde (PCS), est dévolu à l’anticipation des
+inondations liées à la défaillance des systèmes d’endiguement62.
+         La surveillance des systèmes d’endiguement est incluse dans le système d’astreinte de
+la métropole, en relais d’une cellule de veille active en jour ouvré. La mobilisation du personnel
+en gestion de crise est déclenchée si un niveau de sollicitation significative des ouvrages est
+constaté ou en cas de prévisions météorologiques défavorables pouvant entraîner une telle
+sollicitation. Rendu obligatoire pour les EPCI à fiscalité propre, un plan intercommunal de
+sauvegarde (PICS) a été arrêté en juillet 202563. Les crues font l’objet d’un retour d’expérience
+en COMMAPI.
+
+
+4.2.3 Un système d’anticipation et d’alerte tenant compte du changement climatique
+
+        4.2.3.1 Améliorer la compréhension des phénomènes d’inondation
+
+      L’autorité exécutive de la métropole indique avoir engagé au cours de la période
+examinée des actions d’adaptation face au changement climatique. Cette démarche s’étend à la
+modélisation du risque d’inondation.
+
+
+
+62
+  Sa conception a été développée par l’École des Mines d’Alès.
+63
+  Cf. loi du 25 novembre 2021 visant à consolider notre modèle de sécurité civile et valoriser le volontariat des
+sapeurs-pompiers et les sapeurs-pompiers professionnels, dite loi « Matras ».
+
+
+
+
+                                                       39
+                             GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+       GAM a débuté en 2021 avec l’université Grenoble-Alpes (UGA) un projet collaboratif
+« Climat Métro » s’intéressant aux impacts du changement climatique sur les phénomènes de
+crue. Cette étude visait à estimer la diversité des situations d’inondation influencées par les
+modifications rapides du climat.
+       L’analyse s’est concentrée d’une part sur la pluviométrie extrême à des échelles qui
+perturbent à la fois les torrents et les rivières et, d’autre part sur l’évolution de leurs facteurs
+atmosphériques qui conjuguent les perturbations majeures et les orages, selon les bassins
+versants et les saisons.
+        Elle conclut à la disparité du risque de crue sur le territoire métropolitain, selon qu’il est
+porté par les rivières ou par les torrents. Pour les premières, le risque résulte des perturbations
+atlantiques et méditerranéennes, tandis que les seconds correspondent à une très grande
+diversité de situations dont la principale est le phénomène d’orage. Depuis les années 1980, les
+crues générées par les torrents se sont multipliées alors que les rivières n’ont provoqué que peu
+de crues majeures lors des décennies récentes, malgré la persistance de ce risque.
+
+           4.2.3.2 Se préparer aux crises
+
+         Le PICS précise le rôle de l’intercommunalité aux côtés des communes et de l’État.
+GAM assume désormais des obligations renforcées en matière de rétablissement de ses
+compétences mais aussi en termes de coordination des moyens entre les collectivités du
+territoire.
+         La métropole veille également à l’accompagnement d’exercices de crise réguliers pour
+valider les procédures, améliorer la coordination et développer la culture du risque sur le
+territoire. Depuis 2022 soit avant même l’existence du PICS, GAM a organisé plusieurs
+exercices à vocation intercommunale, dont l’un relatif à une inondation de plaine et de torrent.
+Elle a également participé, au titre de ses compétences et en appui, à quatre exercices
+communaux ainsi qu’à plusieurs exercices préfectoraux (déclenchement de plans particuliers
+d’intervention autour des installations classées).
+       L’offre mutualisée d’assistance pour la gestion des risques, des crises et du retour à des
+conditions d’organisation ordinaires recueille l’adhésion de 35 communes. L’objectif est
+d’apporter la connaissance des aléas et des enjeux associés, des ressources et des outils
+mobilisables.
+
+           4.2.3.3 Renforcer l’action préventive et la capacité d’adaptation locales
+
+        L’agglomération de Grenoble a été, au milieu des années 2000, le premier EPCI de
+France à se doter d’un plan Climat. Cet instrument opérationnel, devenu obligatoire depuis 2013
+pour les EPCI de plus de 50 000 habitants64, est désormais désigné comme plan Climat Air
+Énergie65. Il a pour finalité d’améliorer la qualité de l’air, de réduire la consommation d’énergie
+et de limiter les émissions de gaz à effet de serre à l’échelle locale.
+       Sa mise à jour est prescrite tous les six ans. GAM a engagé l’élaboration d’un Plan Air
+Climat Énergie Métropolitain pour les années 2026-2032. En cours de rédaction, ce plan repose
+sur un diagnostic de vulnérabilité pour structurer une stratégie d’adaptation cohérente à
+
+
+64
+     Cf. loi du 12 juillet 2010 portant engagement national pour l’environnement.
+65
+     Cf. art. L. 229-26 du code de l’environnement.
+
+
+
+
+                                                         40
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+l’échelle du territoire métropolitain, définir des actions concrètes pour réduire l’exposition aux
+risques climatiques et renforcer la résilience locale.
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        L’imbrication de la politique GEMAPI, de la gestion de l’eau et des questions
+d’aménagement se prolonge dans les documents stratégiques locaux, gageant une approche à
+la fois complète et cohérente entre les autorités publiques. La majorité du périmètre de la
+métropole de Grenoble est en effet identifiée par l’État comme territoire à risque important
+d’inondation.
+        Trois programmes d’action de prévention des inondations, conventionnés avec d’autres
+autorités publiques, y sont aujourd’hui en vigueur (affluents de l’Isère, Romanche Séchilienne)
+ou en cours d’étude avec estimation des travaux (Drac), après l’achèvement d’un premier
+programme particulièrement significatif pour l’Isère amont. Le montant prévisionnel de celui
+relatif au Drac est estimé à plus de 100 M€ et repose à 25 % sur une contribution de la
+métropole de Grenoble.
+       GAM a simultanément formalisé une politique GEMAPI qui lui est propre à partir
+d’objectifs pluriannuels dont dérivent des plans de gestion opérationnelle (études, entretien et
+plantations, sensibilisation) couvrant l’ensemble de son territoire.
+        Les interventions concrètes ainsi prévues sont éclairées par une connaissance et une
+surveillance du risque d’inondation. Celles-ci procèdent notamment d’une attention
+particulière aux évolutions climatiques accélérées, susceptibles de modifier le régime des
+précipitations dans leur saisonnalité et leur intensité.
+       Face à un risque dont la fréquence tend à s’accroître, GAM actualise avec régularité
+un plan intercommunal de sauvegarde. Elle propose à ses communes membres une offre
+mutualisée d’assistance, d’exercice et de veille afin de développer la culture collective du
+risque et une résilience facilitée.
+
+
+
+
+5 UNE MÉTROPOLE DEVENUE GESTIONNAIRE D’OUVRAGES
+  DE PROTECTION
+
+        La métropole est compétente depuis le 1er janvier 2018 pour gérer les ouvrages de
+protection (systèmes d’endiguement et aménagements hydrauliques) contre les inondations66.
+L’objectif du transfert de cette compétence aux EPCI était de mettre un terme à la multiplicité
+des gestionnaires et aux disparités d’entretien héritées de cette situation. Cet objectif n’empêche
+pas diverses solutions pratiques, dont le coût de gestion global demeure difficile à reconstituer.
+
+
+
+
+66
+     Cf. art. L. 211-7 alinéa 5 du code de l’environnement.
+
+
+
+
+                                                         41
+                          GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+                       Le cade juridique applicable aux systèmes d’endiguement
+                                  et aux aménagements hydrauliques
+
+        L’article 58 de la loi 27 janvier 2014 de modernisation de l’action publique territoriale et
+     d’affirmation des métropoles (MAPTAM) a créé les conditions juridiques permettant l’émergence
+     d’un gestionnaire unique des ouvrages de prévention des inondations. Il prévoit notamment les
+     modalités de mise à disposition des digues et ouvrages « mixtes » à l’autorité chargée de
+     l’exercice de la compétence en matière de GEMAPI et complète les dispositions de l’article
+     L. 562-8-1 du code de l’environnement, notamment sur deux points :
+     • il précise la responsabilité des gestionnaires d’ouvrages, laquelle ne pouvant désormais être
+       engagée à raison des dommages que ces ouvrages n’ont pas permis de prévenir, dès lors que
+       les obligations légales et réglementaires applicables à leur conception, leur exploitation et leur
+       entretien ont été respectées ;
+     • il renforce l’information du préfet de département sur le niveau de protection des territoires qui
+       bénéficient des moyens mis en œuvre par les collectivités ou par un groupement de collectivités
+       pour prévenir les inondations.
+        Le décret « digues » n° 2015-526 du 12 mai 201567 a établi les règles de conception,
+     d’entretien et d’exploitation des ouvrages gérés en tant que système d’endiguement, en
+     application de l’article L. 562-8-1 du code de l’environnement. Il étend ces principes aux
+     ouvrages autres que les digues permettant de protéger un territoire contre des risques
+     d’inondation. Il est accompagné d’un mode d’emploi issu de la circulaire du 13 avril 2016.
+        L’article L. 566-12-1 du code de l’environnement définit les digues comme « des ouvrages
+     construits ou aménagés en vue de prévenir les inondations et les submersions ». Il prévoit que les
+     digues appartenant à des personnes morales de droit public et achevées avant la date d’entrée en
+     vigueur de la loi MAPTAM sont mises gratuitement à la disposition des EPCI compétents en
+     matière de GEMAPI.
+        Le décret identifie deux types d’ouvrage :
+     • les systèmes d’endiguement constitués d’un ensemble d’ouvrages. L’article R. 562-13 du code
+       de l’environnement vise notamment des ouvrages, autres que des barrages, qui complètent la
+       prévention et des dispositifs de régulation des écoulements hydrauliques tels que des vannes et
+       des stations de pompages.
+     • les aménagements hydrauliques qui correspondent à « l’ensemble des ouvrages qui permettent,
+       […] de stocker provisoirement des écoulements provenant d’un bassin, sous-bassin ou
+       groupement de sous-bassins hydrographiques […] » afin d’éviter des débordements de cours
+       d’eau en crue sur le territoire devant être protégé, comme les barrages écrêteurs de crue ou les
+       bassins de stockage par exemple.
+         Un système d’endiguement est également défini par le niveau de protection qu’il offre c’est-
+     à-dire par la hauteur maximale que peut atteindre l’eau sans que la zone ne soit inondée en raison
+     du débordement, du contournement ou de la rupture des ouvrages de protection. Le niveau de
+     protection est ainsi apprécié en fonction soit d’un débit de cours d’eau en crue, soit d’une cote
+     atteinte par celui-ci. Il est justifié dans une étude de danger.
+        En fonction de la population protégée, les systèmes d’endiguements font l’objet
+     d’une classification (de A à C) définies par la réglementation (article R. 214-13 du
+     code de l’environnement). La classe de l’ouvrage détermine certaines règles applicables.
+
+
+
+67
+  Décret transposant la directive européenne 2007/60/CE du 23 octobre 2007 relative à l’évaluation et à la gestion
+des risques d’inondation.
+
+
+
+
+                                                       42
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+   L’étude de danger doit par exemple être réactualisée plus souvent pour les ouvrages de classe A
+   protégeant une population nombreuse.
+       Les systèmes d’endiguement sont soumis à une autorisation environnementale au titre de la
+   loi sur l’eau (cf. article R. 562-14 du code de l’environnement). Ces dispositions instituent un
+   régime de régularisation pour les digues ou systèmes achevés avant la date de publication du
+   décret « digue ». L’autorisation est alors délivrée par arrêté complémentaire.
+      Les obligations d’exploitation et d’entretien des gestionnaires de systèmes d’endiguement sont
+   précisées par les articles R. 214-122 et suivants du code de l’environnement. Outre des
+   obligations documentaires, le gestionnaire est notamment tenu à des vérifications de bon
+   fonctionnement des organes de sécurité et à des visites approfondies de l’ouvrage effectuées au
+   moins une fois dans l’intervalle de deux rapports de surveillance prévus par l’article R. 214-126
+   du code de l’environnement.
+      La loi MAPTAM a enfin organisé un transfert des digues gérées par l’État ou l’un de ses
+   établissements publics (digues domaniales) vers les autorités « gemapiennes » à l’issue d’une
+   période de 10 ans, dont l’échéance est survenue en 2024. Dans l’intervalle, l’État devait continuer
+   à en assurer la gestion. Il demeure propriétaire des digues, mises à disposition des autorités
+   compétentes en GEMAPI.
+
+
+
+5.1 Un processus de transfert inabouti
+
+5.1.1 Le recensement des ouvrages de protection
+
+        La délibération du 29 septembre 2017 définissant les modalités de la prise de
+compétence en matière de GEMAPI témoigne d’une approche rigoureuse. Elle indique que la
+gestion des ouvrages de protection contre les inondations « nécessite de les répertorier
+précisément, d’établir, le cas échéant, par modélisation hydraulique le niveau de crue maximal
+auquel ces ouvrages sont en capacité de répondre (définition de la crue de référence), de mener
+les investigations géotechniques pour s’assurer de leur tenue à la charge hydraulique lors de
+la crue de référence, d’envisager les scénarios de rupture en deçà et au-delà la crue de
+référence et d’établir les mesures susceptibles de maîtriser ces risques dans le cadre d’une
+étude de danger ».
+         GAM ayant transféré au SYMBHI l’essentiel de sa compétence en matière de GEMAPI
+et l’article L. 566-12-1-I du code de l’environnement précisant que « […] la digue n’est pas
+mise à disposition si son influence hydraulique dépasse le périmètre de la commune ou de
+l’établissement public de coopération intercommunale à fiscalité propre compétent et s’il existe
+un gestionnaire », la métropole est devenue gestionnaire des seuls ouvrages présents sur les
+affluents de l’Isère, du Drac et de la Romanche qui se situent en dehors du champs de
+compétence du SYMBHI et à la condition que leur périmètre de protection ne dépasse pas le
+territoire intercommunal.
+       L’inventaire des « digues » relevait initialement de la compétence de l’État. L’essentiel
+d’entre elles préexistait à la date du transfert de leur gestion à GAM et avait fait l’objet d’un
+
+
+
+
+                                                   43
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+classement par l’État dans le cadre de la loi sur l’eau68. La métropole pouvait donc réemployer
+des éléments existants afin de disposer rapidement et à moindre frais d’un premier recensement.
+        Cependant, GAM ne disposait pas d’une connaissance exhaustive des nombreux
+ouvrages présents sur les affluents (notamment des dispositifs de régulation des écoulement
+hydrauliques) à la date de leur mise à disposition. Le transfert des ouvrages de protection contre
+les inondations a conduit la métropole à inventorier dans un premier temps les systèmes
+d’endiguement et d’aménagements hydrauliques présents sur son territoire afin de définir ceux
+ayant vocation à assurer la protection d’une zone contre les inondations au sens du décret de
+201569.
+        Au total, plus de cent trente ouvrages ont été répertoriés, comprenant notamment des
+bassins de rétention et de décantation, des plages de dépôts, des pièges à embâcles, des grilles
+et des vannes. Ces ouvrages sont répartis en trois secteurs pour leur entretien : « Chartreuse –
+Vercors Nord », « Drac » et « Romanche-Belledonne ». GAM recherche autant que possible
+l’acquisition de l’assiette foncière des ouvrages pour en maîtriser l’entretien et l’usage.
+
+
+5.1.2 Les ouvrages des affluents de l’Isère, du Drac et de la Romanche
+
+        Depuis le décret « digues » précité70, les gestionnaires des systèmes d’endiguement ont
+l’obligation de définir les zones qu’ils souhaitent protéger et d’identifier les ouvrages
+nécessaires à cette protection afin que la zone protégée reste « pieds au sec ». La métropole de
+Grenoble a ainsi déterminé que des ouvrages préexistant au transfert de la compétence en
+matière de GEMAPI nécessitaient des travaux de remise à niveau.
+        Tout système d’endiguement, existant ou neuf, avec ou sans travaux, nécessite une
+procédure de régularisation ou d’autorisation environnementale71. Le décret « digues » a fixé
+pour le dépôt des demandes d’autorisation une échéance maximale, différée par dérogation72.
+
+
+
+
+68
+   Classement par la police de l’eau en tant que digues "de protection contre les inondations et submersions" dans
+le cadre de la rubrique 3.2.6.0. (1°) de la nomenclature de la loi sur l’eau en vigueur à l’époque pour les ouvrages
+crées avant le 28 janvier 2014. Depuis le décret n° 2015-526 du 12 mai 2015, une classification des systèmes
+d’endiguement selon trois classes lui a été substituée :
+      Classe            Population protégée par le système d’endiguement ou l’aménagement hydraulique
+        A                   Population>30 000 personnes
+        B                   3 000<Population ≤ 30 000 personnes
+        C                   30<Population ≤ 3 000 personnes
+69
+   Les premiers ouvrages d’endiguement du Drac et de l’Isère apparaissent entre le XVIᵉ et le début du XVIIᵉ siècle
+puis sont développés à partir de 1670-1690.
+70
+   Cf. décret n° 2015-526 du 12 mai 2015 relatif aux règles applicables aux ouvrages construits ou aménagés en
+vue de prévenir les inondations et aux règles de sûreté des ouvrages hydrauliques.
+71
+   Les autorisations de système d’endiguement sont délivrées par arrêté préfectoral.
+72
+   Cf. décrets n° 2019-895 du 28 août 2019 portant diverses dispositions d’adaptation des règles relatives aux
+ouvrages de prévention des inondations et n° 2019-896 modifiant l’article D. 181-15-1 du code de
+l’environnement.
+
+
+
+
+                                                        44
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+        Plusieurs cours d’eau présentent des ouvrages qui avaient été classés au titre du décret
+n° 2007-1735 du 11 décembre 2007 relatif à la sécurité des ouvrages hydrauliques. Des
+demandes d’autorisation ont été formulées par GAM pour trois systèmes d’endiguement sur :
+• le Furon en classe B en rive droite et en classe C en rive gauche ;
+• le Domeynon en classe C ;
+• le torrent de Jaillères en classe C.
+        Les dossiers pour l’obtention de l’autorisation comprennent l’étude de danger, visant à
+apprécier si le dispositif protège effectivement la zone contre les inondations qu’il a vocation à
+prévenir. Elle examine la délimitation de la zone protégée, la cote de protection, les scénarios
+de défaillance, les points de fragilité, ainsi que l’organisation de la surveillance, de l’entretien
+et de la gestion de crise. Ces études sont confiées à des bureaux d’étude spécialisés.
+        Le système d’endiguement du Furon a fait l’objet d’un arrêté préfectoral en 202373. Les
+arrêtés concernant le Domeynon et le torrent de Jaillères sont en cours d’instruction par les
+services de l’État, les dossiers ayant été déposés avec retard le 28 juin 2024.
+        La chambre invite par conséquent la métropole à anticiper le délai d’actualisation des
+études de danger pour respecter le délai prévu par l’article R. 214-117 du code de
+l’environnement, aujourd’hui fixé à 15 ou 20 ans selon la classe d’ouvrage considérée.
+
+
+5.1.3 La mise à disposition non formalisée des ouvrages communaux
+
+       GAM exerce en propre la gestion des ouvrages de protection installés sur les affluents
+des grandes rivières. Afin d’exercer ses missions de gestionnaire et à défaut d’en être
+propriétaire, elle doit avoir la disposition de ces équipements.
+        L’article L. 566-12-1 du code de l’environnement vise à mettre à disposition de
+l’autorité compétente pour la prévention des inondations toutes les anciennes digues
+appartenant à des personnes morales de droit public qui existaient avant la loi MAPTAM,
+c’est-à-dire avant le 28 janvier 2014. Ce même article prévoit que le principe de cette mise à
+disposition doit obligatoirement faire l’objet d’une convention entre le propriétaire de l’ouvrage
+et le gestionnaire afin :
+• d’identifier précisément les ouvrages dont il est question, ce qui est important en termes de
+   responsabilité pour la prévention des inondations ;
+• de marquer le moment où l’autorité compétente pour la prévention des inondations
+   commence à exercer matériellement cette compétence au lieu de l’ancien gestionnaire ;
+• de régler les éventuelles questions liées à une superposition d’usage car il est fréquent qu’une
+   digue soit aussi le support d’une voirie routière74 ;
+• en tant que de besoin, de régler des questions de compensation financière entre les parties.
+
+
+
+     Système d’endiguement                 Classe A et B                             Classe C
+      Échéance maximale                     31/12/2019                              31/12/2021
+      de dépôt de demande       ou 30/06/2021 si dérogation acceptée    ou 30/06/2023 si dérogation acceptée
+          d’autorisation         (à demander avant le 31/12/2019)        (à demander avant le 31/12/2021)
+73
+   Arrêté préfectoral n° 38-2023-11-30-00009.
+74
+   La mise à disposition de la digue n’a pas pour conséquence de mettre l’entretien de la route à la charge de
+l’autorité compétente pour la prévention des inondations.
+
+
+
+
+                                                      45
+                           GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+        L’ordonnateur a recensé l’ensemble des ouvrages présents sur son territoire mais
+indique qu’aucune convention de mise à disposition des digues transférées n’a été établie. S’il
+est réglementaire que le transfert des digues gérées par les ASA ait été réalisé par arrêté
+préfectoral et que celui des digues autrefois gérées par les syndicat dissous avec substitution de
+la métropole se soit matérialisé par le transfert de leur actif et de leur passif à l’EPCI, GAM
+aurait dû conclure des conventions pour les ouvrages demeurant propriétés communales. La
+chambre recommande par conséquent la préparation et l’approbation de telles conventions, afin
+de circonscrire les responsabilités respectives de GAM et des communes.
+
+
+ Recommandation n° 2. (régularité) : Conclure les conventions de mise à disposition
+ relatives aux ouvrages communaux (Doménon, Lanfrey), conformément à
+ l’article L. 566-12-1 du code de l’environnement.
+
+       La chambre prend acte de la réponse de l’ordonnateur, s’orientant vers l’établissement
+d’une convention de mise à disposition pour ces ouvrages.
+
+
+5.2 L’application d’une gestion différenciée des ouvrages
+
+5.2.1 La coopération avec le SYMBHI
+
+       Consécutivement au transfert dont il est attributaire, le SYMBHI exerce la compétence
+en matière de GEMAPI pour l’Isère, le Drac, la Gresse et la Romanche. Cette responsabilité
+emporte la gestion des ouvrages implantés sur ces cours d’eau, dont la mise en service s’est
+notamment échelonnée entre 2015 et 2023 dans le cadre du PAPI de l’Isère amont. La chambre
+n’a examiné que le contrôle exercé par GAM sur l’activité confiée au SYMBHI et non l’action
+de ce dernier.
+        À la date du transfert de gestion de ces ouvrages, le SYMBHI ne disposait pas du savoir-
+faire ni des moyens de GAM pour l’exploitation d’ouvrages hydrauliques : dans le cadre de la
+gestion du service public de l’assainissement, la métropole avait acquis une longue expérience
+dans l’exploitation des stations de refoulement et des vannes motorisées.
+       Le SYMBHI a recherché une assistance technique auprès de GAM lors de la phase de
+conception de la station de pompage de La Tronche. L’expertise de la métropole a été proposée
+pour l’exploitation de l’ouvrage dans le cadre d’une coopération. Fortes de ce précédent, les
+deux institutions ont approuvé en 2025 par délibérations concordantes75 les termes d’une
+convention de coordination portant sur l’exploitation des stations de pompage de La Tronche
+et de Cheminade, des vannes de Jaillières et des clapets mobiles de Murianette-Gières, de
+Montbonnot, de Saint-Ismier et du Versoud.
+      La convention, conclue pour une durée de cinq ans, prévoit que les parties s’accordent
+chaque année sur un programme d’actions à réaliser76, lequel doit donner lieu à compte rendu.
+Le programme de maintenance des ouvrages électromécaniques pour l’année 2025 est établi
+
+
+75
+     Délibération GAM n° 2025-04-34 du 4 avril 2025 et délibération SYMBHI n° 2025–III–011 du 19 mai 2025.
+76
+     Maintenance préventive et corrective des ouvrages.
+
+
+
+
+                                                     46
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+sur la base d’une dépense prévisionnelle de 87 400 € H.T, dont 68 000 € HT de dépenses de
+personnel. Les interventions font l’objet d’un décompte annuel, fondé sur des barèmes horaires
+définis pour chaque catégorie de personnel. Les frais de fournitures, consommables et
+télécommunications sont forfaitisés.
+
+
+5.2.2 La gestion déléguée de certains ouvrages de prévention
+
+         5.2.2.1 Les conventions avec les communes
+
+        Comme le prévoient les article L. 5215-27 et L 5217-7 du CGCT, une « métropole peut
+confier, par convention avec la ou les collectivités concernées, la création ou la gestion de
+certains équipements ou services relevant de ses attributions à une ou plusieurs communes
+membres […] ». GAM a choisi de recourir à cette option pour la gestion de certains ouvrages
+de protection contre les inondations, en la justifiant par la nécessité opérationnelle et
+l’articulation avec les PCS de ces communes.
+
+         Tableau n° 4 : Conventions de gestion d’ouvrages hydrauliques conclues entre GAM
+                           et les communes d’Eybens, Sassenage et Vizille
+
+                                             Missions                Missions       Durée de la
+            Type d’ouvrage                                                                               Financement
+                                          de la commune          de la métropole    convention
+ Commune d’Eybens
+ Ensemble d’ouvrages hydrauliques                                                                   Forfait de 50 % du coût
+ comportant principalement :                                                                        de l’astreinte
+ - 4 bassins de rétention                                                                           communale pour
+ - 1 système d’ouvrages de prise et         Surveillance                            Du 1erjanvier   surveillance et gestion
+ restitution pour gérer les arrivées         d’ouvrage                                   2021       des ouvrages
+                                                                    Prestations
+ d’eau dans ces bassins,                   en cas de crue                           pour prendre    hydrauliques du
+                                                                   d’entretien et
+ - peignes à embâcle,                       du Verderet,                              fin au plus   Verderet
+                                                                 d’investissemen
+ - un dégrilleur,                            astreinte et                           tard au terme   + coût complémentaire
+                                                                  t des ouvrages
+ - des systèmes d’ouvrages de mesure       interventions                              du mandat     à estimer après chaque
+ (pluviomètres, sondes…etc.)                 d’urgence                                 en cours     épisode d’inondation
+ alimentant un PC de crise situé dans                                                               ayant généré des
+ les ateliers municipaux de la                                                                      interventions de la
+ commune                                                                                            commune
+ Commune de Sassenage
+                                                                                                    Prise en charge par
+                                                                                                    GAM d’une
+ Peigne à embâcles du Pré des cuves      Entretien courant              -           Convention      intervention sur la base
+ du Furon                                  et post-crue                              annuelle       de coûts horaires et de
+                                                                                                    transport révisés
+                                                                                                    annuellement
+ Commune de Vizille
+                                            Surveillance,
+                                             astreinte et
+                                            intervention                                            50 % de l’astreinte
+                                          d’urgence en cas                                          + 100 % d’un ETP
+                                                                   Gestion et        1er janvier
+                                        de crue (Romanche,                                          d’astreinte
+                                                                  maintenance           2022
+                                         canal du Vernon et                                         + coût estimé
+ Vannes, dégrilleurs, grilles, noues                              de l’outil de           au
+                                           autres canaux),                                          d’intervention
+                                                                 programmation      31 décembre
+                                            intervention                                            + remboursement des
+                                                                  du dégrilleur         2026
+                                        courante (nettoyage,                                        dépenses de gestion
+                                             évacuation                                             des équipements
+                                            d’embâcles),
+                                             PC sécurité
+Source : conventions entre GAM et Eybens, Sassenage et Vizille pour la gestion des ouvrages hydrauliques.
+
+
+
+
+                                                            47
+                          GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+        5.2.2.2 L’importance indirecte de conventions entre le SYMBHI et l’État
+
+        Les modalités de transfert des digues domaniales ont été précisées par décret en 202377.
+L’EPCI n’est pas directement concerné par les digues domaniales situées dans le périmètre
+d’intervention du SYMBHI. Ce syndicat a conclu en 2024 une convention avec l’État
+propriétaire, relative à la mise à disposition des immeubles intégrés au système d’endiguement
+du Drac en rive droite. Elle concerne deux tronçons78 de la digue dite « de Grenoble », essentiels
+à la prévention des inondations au cœur de l’agglomération. L’autoroute A480, ouvrage
+contributif, a fait l’objet d’une convention entre le SYMBHI et l’AREA, concessionnaire.
+Concernant la portion entre « Pont-Rouge » et la confluence de l’Isère, des discussions sont en
+cours entre le SYMBHI et l’État pour un transfert après la réalisation des travaux du PAPI Drac.
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+        Depuis 2018, GAM a procédé à l’inventaire des nombreux ouvrages de protection
+contre les inondations pour les affluents de l’Isère, du Drac et de la Romanche. Plusieurs
+d’entre eux appelaient une adaptation de leur système d’endiguement, soumise à une procédure
+réglementaire. La demande formulée en vue d’obtenir l’autorisation de leur remise à niveau a
+été tardive. Le respect des échéances prescrites doit inviter GAM à mieux anticiper le délai de
+réalisation des études de danger nécessaires.
+       En méconnaissance de dispositions légales, la mise à disposition des ouvrages de
+protection communaux au bénéfice de l’EPCI n’a pas été formalisée pour l’ensemble des digues
+même si les ouvrages ont fait l’objet d’un recensement exhaustif.
+        Alors que la gestion des ouvrages relatifs aux principaux cours d’eau a été transférée
+par la métropole de Grenoble au SYMBHI, certains équipements hydrauliques relevant de
+celui-ci font l’objet d’une coopération opérationnelle et technique avec les services
+métropolitains. De façon analogue et pour un intérêt pratique, la gestion de certains ouvrages
+incombant en principe à l’EPCI est déléguée par convention à l’échelon communal.
+       En revanche, la prévention des inondations dans la métropole dépend pour partie des
+rapports contractuels entre le SYMBHI et l’État, propriétaire d’un linéaire conséquent de digue
+domaniale notamment le long du Drac.
+
+
+
+
+77
+   Cf. décret n° 2023-1074 du 21 novembre 2023 du 21 novembre 2023 relatif au transfert de la gestion des digues
+domaniales aux communes et groupements de collectivités territoriales compétents en matière de gestion des
+milieux aquatiques et de prévention des inondations.
+78
+   Secteur échangeur Bachelard - Eaux claires et secteur pont Esclangon - pont du Vercors.
+
+
+
+
+                                                      48
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+6 LE COÛT ET LE FINANCEMENT DE LA GEMAPI
+
+        La métropole de Grenoble a créé un budget annexe en 201979 pour la traçabilité des
+recettes et des dépenses relatives à la gestion des milieux aquatiques et à la prévention des
+inondations dont elle est devenue responsable. Elle a simultanément décidé de financer cette
+nouvelle politique par la taxe GEMAPI.
+
+
+6.1 Les dépenses de fonctionnement et d’investissement
+
+       La somme des dépenses réelles de fonctionnement et d’investissement exposées par
+GAM pour cette politique a oscillé entre 12 et 17 € par an et par habitant. Comparées au budget
+principal de la métropole (1,421 Md € en 2024, soit 3 158 € par habitant), la somme de ces
+dépenses n’en représente que 0,5 % environ. Les investissements GEMAPI représentaient en
+2024 moins de 2 % de l’investissement réalisé par GAM au budget principal et aux budgets
+annexes, hors remboursement du capital de la dette.
+
+
+6.1.1 Des contributions et des charges de personnel prédominantes
+
+        Les dépenses nettes de personnel, majorées de 53 % entre 2019 et 2024, ont entraîné
+une rigidification des charges d’exploitation du budget annexe. Dans l’organisation de GAM,
+les missions relatives au « grand cycle de l’eau » sont confiées à la direction du département de
+l’eau et, en son sein, au service « gestion territoriale de l’eau ». Ce dernier comptait deux agents
+à sa création en 2016. Sept agents du SIGREDA dissout ont été transférés à GAM et affectés à
+la protection de la ressource en eau80. Entre 2018 et 2021, neuf agents ont renforcé l’effectif.
+       Afin de répondre aux objectifs de la feuille de route GEMAPI et à la nécessité de
+renforcer la coordination interne et externe, GAM a depuis lors créé des emplois d’encadrement
+intermédiaire, de techniciens « rivières » (agent de catégorie B) et de chargés de projet. En
+2025, le service est composé de plus d’une vingtaine d’agents81.
+
+
+
+
+79
+   Cf. délibération 2018-06-80 du 6 juillet 2018. La préservation de la ressource relève d’un autre budget annexe.
+80
+   Gestion technique des réserves naturelles régionales du territoire, soutien technique de la commission locale de
+l’eau Drac Romanche.
+81
+   En réponse aux observations provisoires de la chambre, le président de GAM a précisé que consécutivement à
+l’acquisition et au déploiement de la compétence en matière de GEMAPI, neuf équivalents temps plein sont
+employés à la protection des inondations, dont un environ pour le pilotage opérationnel de la gestion de crise et
+deux autres sur emploi non pérenne pour l’instruction et la régularisation des systèmes d’endiguement, à l’origine
+d’obligations nouvelles de surveillance et d’entretien.
+
+
+
+
+                                                       49
+                                    GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+                                    Tableau n° 5 : Évolution des dépenses de personnel
+                                €                            2019        2020          2021          2022        2023        2024
+     Chapitre 012                                           725 766     755 562       903 214    954 063       1 123 177   1 141 625
+     Restitution de produits (c/70872)                                                                          30 00082     30 000
+     Dépenses nettes                                        725 766     755 562       903 214    954 063       1 093 177   1 111 625
+Source : compte administratif, compte financier unique du budget annexe GEMAPI.
+
+        Selon les informations du budget annexe, les charges à caractère général nécessitées par
+la GEMAPI se sont élevées en moyenne à 955 000 € par an sur la période. La métropole de
+Grenoble sollicite de nombreux prestataires externes par l’intermédiaire de procédures d’achat
+pluriannuelles ou non, le plus souvent par marché formalisé (études, entretien de la végétation
+en rive ou abattage d’arbres par exemple).
+
+               Tableau n° 6 : Évolution et répartition des charges à caractère général par nature
+                                €                             2019        2020          2021          2022       2023        2024
+     611 - Contrats de prestation de service                 531 282      80 950        45 434        64 592     51 663      77 827
+     615232 - Entretien, réparation des réseaux              144 777     143 520       132 714       216 626    128 279     202 373
+     61524 – Entretien des bois et forets                      4 054     166 877       277 255       266 376    376 402     350 311
+     617 - Études et recherches                              364 629     450 971       357 435       236 279    235 389     262 571
+     62871 - Remboursement de frais au budg. principal        64 899      62 315        80 099       116 271    127 310     110 635
+     Total                                                  1 109 641    904 633       892 937       900 144    919 043    1 003 177
+Source : compte administratif, compte financier unique du budget annexe GEMAPI.
+
+         Les autres dépenses de gestion agrègent notamment la contribution au SYMBHI et les
+intérêts de la dette. Leur montant cumulé, proche des deux autres postes principaux en 2023,
+s’est atténué en 2024.
+
+         Tableau n° 7 : Contributions versées par GAM aux différents organismes de regroupement
+         €            2018           2019         2020         2021             2022            2023            2024         2025
+ ADIDR                  -              -           -             -                -              -                -            -
+ SISTE                  -              -           -             -                -              -                -            -
+ SIGREDA               48 000          -           -             -                -              -                -            -
+ SYMBHI              239 821         239 995      930 265    1 039 122      1 082 977         1 041 561         936 299    1 224 056
+ EPTB                   -              -           -             -                -              -                -           21 505
+ Total               287 821         239 995      930 265    1 039 122      1 082 977         1 041 561         936 299    1 245 561
+Source : Grenoble-Alpes Métropole, grands livres du budget annexe GEMAPI.
+
+
+6.1.2 Des subventions d’équipement supérieures à l’investissement direct
+
+     Sur la période considérée, plus de 20 M€ d’investissement GEMAPI ont été réalisés par
+GAM. 60 % de ce montant procèdent de subventions d’investissement versées, notamment au
+
+
+82
+  Il s’agit du montant de la contribution annuelle de la région Auvergne Rhône Alpes pour les réserves naturelles
+régionales (RNR) titrée au budget annexe « eau potable » jusqu’en 2022 et reversée depuis par le budget principal.
+
+
+
+
+                                                                50
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+SYMBHI pour la réalisation des études et travaux conventionnés avec la métropole de
+Grenoble. Cette proportion a dépassé 85 % en 2019 et 2020.
+
+              Tableau n° 8 : Évolution et répartition des dépenses d’investissement par nature
+
+          €                2019          2020          2021          2022        2023       2024         Total
+
+ 2031 - Frais d’étude             0      104 122       182 680       110 637      60 040    222 089      679 568
+ 204 - Subvention
+                          4 635 536    2 503 151      1 436 879    1 167 341      67 711   2 013 918   11 824 536
+ d’équipement versées
+ 21 - Immobilisations
+                               3 124      69 026         83 158       15 037      58 969     91 894      321 208
+ corporelles
+ 23 - Immobilisations
+                           443 982       259 094       619 740     1 837 631   2 313 423   1 878 900    7 352 770
+ en cours
+         Total            5 082 642    2 935 393      2 322 457    3 130 646   2 500 143   4 206 801   20 178 082
+
+Source : compte administratif du budget annexe GEMAPI.
+
+        Pour la seconde moitié de la période examinée, ces montants sont inférieurs aux
+objectifs fixés en 2021. Leur réalisation dépend surtout du calendrier prévisionnel des études et
+travaux du maître d’ouvrage, d’éventuels aléas rencontrés pendant les aménagements et, le cas
+échéant, du rythme des appels de fonds conventionnés.
+
+ Tableau n° 9 : Subventions d’équipement au SYMBHI versées depuis le budget annexe GEMAPI
+  Organisme attributaire (€)           2019            2020           2021         2022       2023          2024
+           SYMBHI                  4 635 536       2 503 151      1 436 879    1 167 341    67 711      2 013 918
+Source : grands livres GAM du budget annexe GEMAPI.
+
+        Les principales dépenses d’investissement prévues pour la période 2021-2026
+consistaient en un peu moins de 50 M€, très majoritairement répartis en faveur de la lutte contre
+le risque d’inondation :
+• 23,35 M€ pour des travaux de prévention (dont Domeynon, Sonnant, Vernon et Lavanchon) ;
+• 21,25 M€ de contribution au SYMBHI (PAPI Drac et Romanche, systèmes d’endiguement) ;
+• 4,99 M€ pour des travaux de renaturation des milieux aquatiques ;
+• 1,70 M€ pour les réserves naturelles régionales.
+        La prospective exposée par GAM indiquait alors un pic de dépenses postérieur à 2024,
+en fonction du début incertain de nombreux travaux relatifs au lit du Drac, de la Romanche et
+du Domeynon. Le programme pluriannuel d’investissement (PPI) global de GAM pour la
+période plus longue 2021-2030 incluait de façon convergente 55,6 M€ de dépenses pour les
+projets GEMAPI avec une faible incidence budgétaire attendue en 2027 et 2028.
+        Selon le rapport de présentation du compte administratif 2024, ce montant comportait
+encore une incertitude quant au PAPI Drac, au plan de gestion des réserves naturelles régionales
+et aux investissements du SYMBHI. À la clôture de l’exercice 2024 et après mise à jour
+technique du programme pluriannuel d’investissement de GAM, son volet GEMAPI était
+réalisé à 22 % mais près de 60 % des dépenses prévues étaient différées entre 2028 et 2030.
+
+
+
+
+                                                          51
+                         GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+                       Graphique n° 3 : Évolution du programme pluriannuel
+                     d’investissement métropolitain GEMAPI et de sa réalisation
+
+
+
+
+Source : GAM, rapport de présentation des comptes 2024, annotations chambre régionale des comptes.
+
+       La métropole de Grenoble n’utilise pas la faculté de retracer par opération la prévision
+comme l’exécution budgétaire des études, des travaux et des subventions versées. Elle ne gère
+pas davantage ses engagements de dépenses ni de recettes par autorisation de programme. Le
+recours à cette modalité de prévision et de gestion faciliterait l’ajustement des montants inscrits
+au programme pluriannuel d’investissement, comme la connaissance permanente de l’état de
+financement de chaque projet. L’ordonnateur a fait part à la chambre de son intention de
+rechercher une présentation budgétaire mieux détaillée, en précisant le cas échéant les
+opérations et en étudiant l’opportunité de recourir à des autorisations de programme.
+       Eu égard à leur durée de réalisation, les travaux demeurent durablement inscrits en
+compte d’immobilisations en cours avant leur intégration définitive au patrimoine de GAM. Au
+cours de la période 2020-2024, une seule écriture a permis d’en solder une partie courant 2022.
+Dans le cadre de la contradiction avec la chambre, l’ordonnateur a indiqué l’apurement
+complémentaire d’immobilisations en cours à hauteur de 0,62 M€ en 2025, pour lesquelles
+l’amortissement a débuté en 2026.
+       La chambre rappelle que la mise en service des éléments d’actif doit entraîner leur
+comptabilisation parmi les immobilisations corporelles et déclencher leur amortissement
+prorata temporis par composant depuis l’application de la nomenclature M57. Le principe de
+cette modalité d’amortissement a été mis en œuvre par la métropole à compter de l’exercice
+2026. Une gestion annuelle rigoureuse est par conséquent requise sur ce point, en veillant à la
+cohérence avec l’information des entrées et sorties patrimoniales, annexée aux comptes.
+
+
+
+
+                                                    52
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       La régularité des procédures d’achat de prestations et de travaux n’a pas été contrôlée
+par la chambre. Sauf exception, les éléments examinés n’ont pas permis de distinguer les
+dépenses relevant de la gestion des milieux aquatiques ou de la prévention des inondations.
+
+
+6.2 Les ressources financières dévolues à la GEMAPI
+
+        La prise de compétence a entraîné pour GAM l’obligation de poursuivre les actions
+jusqu’alors menées par les communes, en prenant à sa charge les dépenses correspondantes et
+en recherchant les ressources financières nécessaires à leur mise en œuvre. GAM a notamment
+choisi de les fiscaliser pour partie puisqu’elle lève la taxe facultative GEMAPI autorisée par la
+loi en 2014 pour couvrir les dépenses de fonctionnement et d’investissement de gestion des
+cours d’eau, de prévention des inondations et de protection des milieux aquatiques.
+
+
+6.2.1 Une restitution incomplète d’attributions de compensation au budget annexe
+
+        Le transfert à GAM des charges supportées jusqu’alors par les communes a été soumis
+à l’avis de la commission locale d’évaluation des charges transférées (CLECT)83, laquelle s’est
+réunie à trois reprises afin de proposer le montant des attributions de compensation (AC)84. Il
+convenait d’identifier d’une part, les contributions des communes à leur syndicat de
+rattachement et à l’ADIDR85 au titre de la GEMAPI et, d’autre part, les charges liées à la gestion
+des ouvrages de protection gérés directement par les communes.
+       Les contributions financières des communes pour le SIL, le SIGREDA, le SITSE et
+l’ADIDR constituaient des dépenses de fonctionnement. Elles ont été évaluées en 2017 d’après
+la moyenne des contributions annuelles de 2014 à 2016. Une clause de revoyure était prévue
+courant 2018. Elle n’a pas donné lieu à modification des AC en fonctionnement86.
+        Le versement d’AC d’investissement est possible depuis 201687 à condition qu’une
+partie de son montant tienne compte des dépenses d’investissement liées au renouvellement des
+équipements transférés. Les communes de GAM, à l’exception de cinq d’entre elles88,
+contribuaient également au SYMBHI au titre de dépenses d’investissement historiques. L’AC
+correspondante a été définie sur la base de la moyenne décennale des contributions
+communales. Le montant des contributions pour les années 2019 et suivantes a été établi en
+fonction de la programmation pluriannuelle d’investissement du SYMBHI.
+      Les AC de fonctionnement pour la compétence en matière de GEMAPI sont enregistrées
+au budget principal de GAM, lequel reverse une contribution annuelle au budget annexe
+GEMAPI assortie le cas échéant d’une subvention d’équilibre. Tel que constaté parmi les
+
+
+83
+   Instituée par l’art. 1609 nonies C du CGI.
+84
+   Flux financiers entre un EPCI et ses communes membres, destinés à neutraliser l’incidence budgétaire des
+transferts de compétences.
+85
+   Cf. partie 2.3 du rapport.
+86
+   Seules les conditions financières du transfert des ouvrages de protection gérés par les communes ont été ajustées.
+87
+   L’article 81 de la loi du 29 décembre 2016 de finances rectificative pour 2016 introduit la possibilité de créer,
+sous certaines conditions, une attribution de compensation d’investissement.
+88
+   Communes précédemment membres de la communauté de communes du balcon sud de la Chartreuse (CCBSC) :
+Quaix-en-Chartreuse, Le Sappey-en-Chartreuse, Mont-Saint-Martin, Proveysieux et Sarcenas.
+
+
+
+
+                                                        53
+                            GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+recettes courantes au budget annexe depuis 2021, le montant issu d’une dotation en provenance
+du budget principal n’atteint toutefois pas le montant approuvé des AC de fonctionnement.
+
+      Tableau n° 10 : Montant comparé des AC GEMAPI et de leur reversement au budget annexe
+                      €                            2019         2020       2021        2022        2023        2024
+ Montant annuel d’AC                            891 222     891 222     891 222     891 222     891 222     891 222
+ Dotation issue      du   budget   principal
+                                               1 094 576   1 089 054    607 054     632 120     632 120     632 120
+ (cpte 74751)
+                                     Écart      203 354     197 832    - 284 102   - 259 102   - 259 102   - 259 102
+
+Source : délibération 2018 approuvant le total d’AC GEMAPI, calculs chambre régionale des comptes.
+
+       La métropole a donc choisi de ne pas reverser au budget annexe l’intégralité du montant
+des AC de fonctionnement que justifiait l’évaluation des charges transférées lors de
+l’acquisition de la compétence GEMAPI. La chambre considère que cette pratique devrait
+donner lieu à une information circonstanciée à destination des conseillers métropolitains mais
+aussi des communes membres de GAM. L’ordonnateur est par conséquent invité à renforcer la
+transparence relative à cette réalité financière annuelle.
+
+
+6.2.2 Des perspectives de mobilisation accrue de la taxe GEMAPI
+
+                                                 La taxe GEMAPI
+
+          La taxe GEMAPI89 a été conçue pour financer tout ou partie de l’entretien des cours d’eau, de
+      la restauration des milieux aquatiques, de la gestion des ouvrages de protection contre les crues
+      et de la mise en œuvre de plans de prévention, compte tenu du coût des équipements préventifs,
+      de leur durée de vie prévisionnelle et de l’ampleur des risques concernés.
+         Il s’agit d’un impôt de répartition, facultatif, additionnel et plafonné à 40 € par habitant.
+         Fixé pour une année, le montant dû est réparti entre les contribuables assujettis à l’impôt
+      foncier sur les propriétés bâties et non bâties, à la taxe d’habitation et à la cotisation foncière des
+      entreprises. Les bailleurs sociaux et leurs locataires en sont exonérés.
+
+       Instituée par GAM à compter de l’exercice 2018, la taxe GEMAPI a permis à la
+métropole de faire face à la rigidité des charges de fonctionnement et de réduire l’appel à
+l’emprunt90. Prélevée pendant trois exercices à un montant fixe, elle a ensuite été relevée chaque
+année depuis 2021. Comparé à cette référence initiale, l’accroissement du produit voté atteignait
+70 % en 2025. Le produit perçu subit toutefois une érosion, sous l’effet d’environ 100 000 € de
+dégrèvements fiscaux. La présentation des comptes 2023 et 2024 comporte des anomalies
+mineures liées au retraitement nécessaire à une mise en perspective historique.
+
+
+
+
+89
+     Article 1530 bis du code général des impôts.
+90
+     Outre la dette transférée par les syndicats intercommunaux, GAM a encaissé 2 M€ d’emprunt en 2019.
+
+
+
+
+                                                           54
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                          Tableau n° 11 : Produit de la taxe GEMAPI (milliers d’euros)
+                                                    2019        2020        2021       2022        2023        2024       2025
+ Produit voté                                        2 500       2 500       3 030      3 170       3 359       3 482      4 262
+             Montant voté par habitant91 (€)          5,46        5,49        6,63       6,92        7,30        7,54       9,20
+ Produit fiscal perçu (A)                            2 502       2 511       2 929      3 077       3 246       3 384      4 211
+ Compensation fiscale92 (B)                              -           -         132        132         132         132        132
+ Produit brut (C = A + B)                            2 502       2 511       3 061      3 209       3 378       3 516      4 343
+ Dégrèvements reversés (D)                              13          30          41         52          49          97        115
+ Produit net (E = A - D)                             2 489       2 481       2 888      3 025       3 197       3 287      4 096
+ Produit net hors compensation (F = E - B)           2 489       2 481       2 756      2 893       3 065       3 155      3 964
+Source : GAM (délibérations, comptes annuels), calculs chambre régionale des comptes.
+
+       La taxe représente près des trois-quarts des recettes de fonctionnement du budget
+annexe, composées pour le reste de la contribution procurée par le budget principal, de dotations
+de compensation attribuées par l’État et de participations diverses dont la rétribution d’une mise
+à disposition de locaux en faveur du SYMBHI.
+        Le produit fiscal net a généré jusqu’à 2024 une ressource d’autofinancement dont la
+corrélation avec l’évolution des dépenses d’investissement n’apparaît pas de façon évidente car
+face à l’augmentation graduelle du produit de la taxe, le total variable des appels de fonds du
+SYMBHI ont fait osciller les dépenses d’investissement dans de larges proportions d’un
+exercice à l’autre. Les comptes 2025 témoignent d’un taux d’autofinancement élevé, supérieur
+à 70 % de l’investissement annuel et complété par d’autres ressources propres dispensant du
+recours à l’emprunt.
+       L’augmentation du patrimoine de GAM, qui a atteint 20,911 M€ par l’intermédiaire du
+budget annexe, a été couverte à 85 % par le produit net cumulé de la taxe (17,744 M€). À
+l’exception de l’exercice 2023 marqué par un faible solde d’investissement négatif, la taxe
+GEMAPI a permis à la métropole de contenir son besoin ou son excédent de financement dans
+une étroite fourchette annuelle de + 200 à - 200 milliers d’euros pour cette politique, durant
+cinq des six exercices considérés.
+
+          Tableau n° 12 : Excédent ou besoin de financement annuel du budget annexe GEMAPI
+                   €                        2019             2020          2021           2022              2023          2024
+ Dépenses réelles de fonctionnement        2 217 978     2 788 598        3 033 975     3 182 921       3 299 189        3 382 563
+  Recettes réelles de fonctionnement       3 742 165     4 381 714        4 167 850     4 503 133       4 693 304        4 851 577
+               Solde Fonctionnement        1 524 187     1 593 116        1 133 875     1 320 212       1 394 115        1 469 014
+     Dépenses réelles d’investissement     5 083 506     3 062 240        2 480 627     3 269 144       2 642 135        4 373 423
+       % couvert par la taxe GEMAPI             49 %           81 %          122 %              93 %         126 %            77 %
+      Recettes réelles d’investissement    3 541 838     1 637 334        1 176 723     1 910 128       2 197 465        2 972 515
+                Solde Investissement      - 1 541 668   - 1 424 906      - 1 303 904   - 1 359 016      - 444 670       - 1 400 908
+Excédent ou besoin de financement            - 17 481        168 210      - 170 029       - 38 804          949 445         68 106
+Source : comptes administratifs du budget annexe GEMAPI.
+
+
+
+91
+   En fonction de la population DGF de l’exercice antérieur à la date du budget primitif.
+92
+   Consécutive à la réforme des bases des locaux industriels en 2021 (- 50 % de la valeur locative). Elle est établie
+en fonction du produit antérieur afin d’éviter la baisse du produit de la taxe GEMAPI ou la hausse de la pression
+fiscale pour maintenir ce produit mais prive le produit du dynamisme jusqu’alors tiré de l’assiette intégrale.
+
+
+
+
+                                                               55
+                      GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+        Les montants pluriannuels d’investissement prévus dans la mise à jour technique 2024
+du PPI invitent néanmoins à considérer le dimensionnement de la taxe comme insuffisant. Cette
+observation est formulée sous réserve de plusieurs hypothèses et d’une méthodologie de calcul
+à vérifier sur la durée.
+       Elle suppose en effet que :
+• les sommes du PPI soient inchangées, alors que GAM a entretemps procédé à leur révision ;
+• les bases fiscales soient annuellement revalorisées de 1,15 % ;
+• le produit de la taxe soit atténué par un montant de dégrèvement majoré de 50 % au terme de
+  cinq années de projection ;
+• les concours financiers à recevoir soient confirmés dans leur proportion constatée en 2024.
+      Par ailleurs, la projection établie par la chambre ne tient pas compte d’un éventuel
+supplément d’emprunt pour financer l’investissement.
+       Selon les hypothèses ainsi retenues par la chambre, la métropole devrait dégager près
+de 23,5 M€ supplémentaires par la taxe pour maintenir un même degré d’autofinancement des
+études et des travaux. La variation des charges et des autres produits de fonctionnement
+déterminerait l’évolution de l’épargne brute du budget annexe. Si une partie des 23,5 M€ devait
+être couverte par l’emprunt, les annuités entraîneraient une épargne brute diminuée et un
+moindre autofinancement disponible à plus long terme.
+        Selon cette prospective et hors nouveaux projets, le maintien de l’épargne nette positive
+au budget annexe impliquerait que la taxe soit réévaluée de 10,43 € par habitant dès 2026 et
+lissée au même niveau, c’est-à-dire plus que doublée (19,91 € par habitant) jusqu’en 2030.
+        Un scénario alternatif, strictement corrélé à l’évolution des montants annuels alors
+inscrits au PPI et en l’absence d’emprunt supplémentaire, se traduirait par une majoration de la
+taxe pour 4 € par habitant en 2026, complétée par 2 à 3 € en 2027 puis par 11 € de plus en 2028,
+jusqu’à atteindre en définitive près de 27 €. Cet impôt par tête refluerait les deux années
+suivantes, en-deçà respectivement de 25 € et de 20,5 € par habitant.
+       Sous réserve d’acceptabilité sociale, GAM disposerait encore d’une marge significative
+avant d’atteindre le plafond de la taxe GEMAPI. Dans les conditions envisagées par la chambre,
+sa capacité de mobilisation totale permettrait en 2028 à la métropole de couvrir au maximum
+près de 18 M€ de dépenses d’investissement sur l’exercice.
+        En réponse aux observations provisoires de la chambre, le président de la métropole
+indique prendre en considération le degré d’exécution des travaux prévus, ainsi que la mise à
+jour récurrente du programme pluriannuel d’investissement qui en résulte, afin de rechercher
+un équilibre à moyen-long terme entre les divers moyens de financement dont l’emprunt. Une
+augmentation du produit de la taxe GEMAPI a ainsi été délibérée en 2025 et en 2026.
+        Par ailleurs, l’ordonnateur estime qu’en fonction de la version la plus récente de la
+programmation arrêtée en milieu d’année 2026, les investissements à porter ne nécessiteront un
+accroissement de la taxe GEMAPI qu’à compter de 2030, parallèlement à la mobilisation
+d’emprunts. Il prévoit qu’à l’horizon 2035 et après réévaluation progressive, le montant de la
+taxe s’élèverait à 7 M€ courants (soit environ 15,4 € par habitant en fonction de la population
+2025) et l’encours de dette à 25,3 M€.
+
+
+
+
+                                               56
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+______________________ CONCLUSION INTERMÉDIAIRE ______________________
+
+       GAM s’est dotée d’un budget annexe pour isoler l’incidence budgétaire de sa
+compétence en matière de GEMAPI. Elle a simultanément fait le choix de recourir à la taxe
+GEMAPI pour atténuer son recours à l’emprunt, limité à 4,5 € par habitant. Elle dispose
+également de 0,6 M€ d’attributions de compensation par lesquelles les communes contribuent
+aux missions qu’elles ont transféré à la métropole, alors que ce montant devrait atteindre près
+de 0,9 M€. La différence alimente sans motif le budget principal.
+       À la faveur de l’effectif croissant mobilisé par la GEMAPI, les charges de personnel
+dépassent désormais les charges à caractère général de cette activité et avoisinent les
+contributions versées au SYMBHI. Face à ces facteurs de rigidité mais aussi pour couvrir un
+besoin de financement accru lié au montant annuel d’immobilisations et aux subventions
+d’équipement à destination principale du SYMBHI, la taxe locale instituée a aisément soutenu
+jusqu’en 2024 les investissements réalisés.
+        Sa réévaluation graduelle a procuré les ressources utiles pour contenir le besoin de
+financement annuel ou générer un surfinancement dans une proportion peu critiquable compte
+tenu de la variabilité des appels de fonds émis par le SYMBHI. Son rendement apparaît
+toutefois sous-dimensionné dans la perspective d’ambitieux projets (Drac, Romanche,
+Domeynon) venant à échéance ou repoussés sur la période 2026-2030. À moins d’un lissage
+prolongé de la décision fiscale, la chambre estime que sur la base du programme pluriannuel
+d’investissement porté à sa connaissance (version 2023) et sans emprunt supplémentaire, la
+taxe inférieure à 9,5 € par habitant en 2025 pourrait presque atteindre le triple de cette valeur
+en 2028.
+       En fonction de la mise à jour de la programmation d’investissement et des choix futurs
+quant au financement recherché, l’ordonnateur prévoit que la couverture des travaux engagés
+nécessitera une majoration graduelle de la taxe à partir de 2030. Elle s’élèverait à hauteur de
+15,4 € par habitant en 2035, en parallèle d’un recours supplémentaire à l’emprunt.
+
+
+
+
+                                               57
+                              GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+                                                    ANNEXES
+
+Annexe n° 1. Chaîne des responsabilités face au risque d’inondation ............................ 59
+Annexe n° 2. Articulation des principaux organismes compétents pour la
+            GEMAPI..................................................................................................... 60
+Annexe n° 3. Sous-bassins versants relevant d’une compétence en matière de
+            GEMAPI de plein exercice par Grenoble-Alpes Métropole ...................... 61
+Annexe n° 4. Composition statutaire de l’ETBT du bassin versant de l’Isère ............... 62
+Annexe n° 5. Fonctionnement des comités locaux métropolitains GEMAPI ................. 63
+
+
+
+
+                                                               58
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+                Annexe n° 1. Chaîne des responsabilités face au risque d’inondation
+
+
+
+
+Source : cabinet Landot et associés (GEMAPI et gestion du risque inondation à l’échelle du fleuve Charente).
+
+
+
+
+                                                      59
+                         GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+           Annexe n° 2. Articulation des principaux organismes compétents
+                                   pour la GEMAPI
+
+
+
+
+Source : Mettre en œuvre la GEMAPI, J. Graindorge, E. Landot (2020).
+
+
+
+
+                                                   60
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+          Annexe n° 3. Sous-bassins versants relevant d’une compétence
+      en matière de GEMAPI de plein exercice par Grenoble-Alpes Métropole
+
+
+
+
+             Sous bassin versant                              Principaux cours d’eau
+                                                   Ruisseau des Guiberts
+                                                   Ruisseau des Commirs
+                                                   Ruisseau de Cossey
+            Drac aval
+                                                   Ruisseau de Bessay
+                                                   Ruisseau des Arcelle
+                                                   Ruisseau de Lavanchon
+                                                   Ruisseau de Saint-Didier
+                                                   Ruisseau de Vernon
+                                                   Ruisseau de Prémol
+            Romanche
+                                                   Ruisseau des Mailles
+                                                   Ruisseau de Bruyant
+                                                   Le Grand Rif
+                                                   Le Domeynon
+                                                   Ruisseau du Rivet
+                                                   Le Sonnant
+                                                   Le Verderet
+            Grésivaudan
+                                                   Torrent du Garmond
+                                                   Torrent de Jaillières
+                                                   Le Charmeyran
+                                                   Le Souchet
+                                                   Le Vence
+                                                   La Loue
+                                                   Le Ténaison
+            Isère aval et bas Grésivaudan
+                                                   Le Ruisseau de Lanfrey
+                                                   Le Rif Tronchard
+                                                   Le Ruisset
+                                                   Le Furon
+            Vercors                                Petite Saône
+                                                   Grande Saône
+Source : délibération n° 2017-09-29-1 Grenoble-Alpes Métropole.
+
+
+
+
+                                                    61
+                          GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+    Annexe n° 4. Composition statutaire de l’ETBT du bassin versant de l’Isère
+
+
+
+
+L’EPTB Isère est composé de 15 membres répartis en 4 collèges.
+Le montant de la contribution des membres aux dépenses de l’EPTB Isère est fixé chaque année,
+au moment du vote du budget, par délibération du comité syndical. La contribution de chaque
+membre au financement des dépenses générales est fixée au prorata du nombre de voix dont il
+dispose au comité syndical.
+                                                                             % de voix    % de voix
+  Collège                                  Membres                            dans le     au comité
+                                                                              collège     syndical.
+
+              Département de la Savoie                                               40           18
+
+              Syndicat Mixte du Bassin Versant de l’Arly                             15         6,75
+   Collège    Syndicat mixte du Pays de Maurienne                                    15         6,75
+    de la
+   Savoie     Syndicat mixte de l’Isère et de l’Arc en Combe de Savoie               15         6,75
+
+              Assemblée du Pays Tarentaise Vanoise                                   15         6,75
+
+                                                                                    100           45
+
+              Département de l’Isère                                                 40           18
+   Collège    Syndicat Mixte des Bassins Hydrauliques de l’Isère                     33        14,85
+      de
+   l’Isère    Grenoble-Alpes Métropole                                               27        12,15
+
+                                                                                    100           45
+              Département des Hautes-Alpes                                           50          2,5
+  Collège
+              Syndicat Mixte de la Communauté Locale de l’Eau Drac Amont             25         1,25
+ des Hautes
+   Alpes      Communauté de communes du Briançonnais                                 25         1,25
+                                                                                    100            5
+              Département de la Drôme                                                30          1,5
+
+              Arche agglomération                                                    30          1,5
+   Collège
+    de la     Valence-Romans agglomération                                           30          1,5
+   Drôme
+              Syndicat Intercommunal d’Aménagement du Bassin de l’Herbasse           10          0,5
+
+                                                                                    100               5
+
+Source : Statuts EPTB.
+
+
+
+
+                                                           62
+   RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+
+
+
+       Annexe n° 5. Fonctionnement des comités locaux métropolitains GEMAPI
+
+
+
+
+Source : GAM.
+
+
+
+
+                                        63
+   GRENOBLE-ALPES MÉTROPOLE - LA PREVENTION DES INONDATIONS
+
+
+
+
+Chambre régionale des comptes Auvergne-Rhône-Alpes
+           124-126 boulevard Vivier Merle
+                     CS 23624
+               69503 LYON Cedex 03
+
+         auvergnerhonealpes@crtc.ccomptes.fr
+
+  https://www.ccomptes.fr/fr/crc-auvergne-rhone-alpes
+
+
+
+
+                        64
+
