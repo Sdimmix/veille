@@ -1017,5 +1017,48 @@
   "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/GER202656.pdf",
   "file": "2026-12-21_ccomptes_la-mobilisation-et-les-actions-du-programme-europeen-life-en-region-grand-est-re.txt",
   "chars": 186304
+ },
+ "/fr/publications/note-thematique-les-interventions-economiques-et-sociales-de-letat-specifiques-aux": {
+  "title": "Note thématique - Les interventions économiques et sociales de l’État spécifiques aux outre-mer",
+  "first_seen": "2026-12-22",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/20261122-note-structurelle-Outre-mer.pdf",
+  "file": "2026-12-22_ccomptes_note-thematique-les-interventions-economiques-et-sociales-de-l-etat-specifiques-.txt",
+  "chars": 84189
+ },
+ "/fr/publications/controle-coordonne-terre-demeraude-communaute-et-les-communes-de-cressia-orgelet": {
+  "title": "Contrôle coordonné Terre d'Emeraude Communauté et les communes de Cressia, Orgelet, Pimorin et Soucia (Jura)",
+  "first_seen": "2026-12-22",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BFR2026-51%20%C3%A0%2055.pdf",
+  "file": "2026-12-22_ccomptes_controle-coordonne-terre-d-emeraude-communaute-et-les-communes-de-cressia-orgele.txt",
+  "chars": 179440
+ },
+ "/fr/publications/sas-ecole-denseignement-superieure-consulaire-54-meurthe-et-moselle": {
+  "title": "SAS École d'enseignement supérieure consulaire 54 (Meurthe-et-Moselle)",
+  "first_seen": "2026-12-22",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/GER202653.pdf",
+  "file": "2026-12-22_ccomptes_sas-ecole-d-enseignement-superieure-consulaire-54-meurthe-et-moselle.txt",
+  "chars": 315238
+ },
+ "/fr/publications/centre-departemental-de-gestion-de-la-fonction-publique-territoriale-de-la-corse-du": {
+  "title": "Centre départemental de gestion de la fonction publique territoriale de la Corse-du-Sud",
+  "first_seen": "2026-12-22",
+  "pdf": null
+ },
+ "/fr/publications/communaute-dagglomeration-de-la-riviera-du-levant-guadeloupe-3": {
+  "title": "Communauté d'agglomération de la Riviera du Levant (Guadeloupe)",
+  "first_seen": "2026-12-22",
+  "pdf": null
+ },
+ "/fr/publications/syndicat-martiniquais-de-traitement-et-de-valorisation-des-dechets-smtvd-de-1": {
+  "title": "Syndicat martiniquais de traitement et de valorisation des déchets (SMTVD) de Martinique",
+  "first_seen": "2026-12-22",
+  "pdf": null
+ },
+ "/fr/publications/centre-hospitalier-de-guingamp-cotes-darmor-6": {
+  "title": "Centre hospitalier de Guingamp (Côtes-d'Armor)",
+  "first_seen": "2026-12-22",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/BRR2026-33.pdf",
+  "file": "2026-12-22_ccomptes_centre-hospitalier-de-guingamp-cotes-d-armor.txt",
+  "chars": 253059
  }
 }
