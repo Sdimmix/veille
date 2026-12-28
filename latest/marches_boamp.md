@@ -1,39 +1,81 @@
 # BOAMP - avis publiés depuis 3 jours
 
-500 avis. Champs disponibles : ['annonce_lie', 'annonces_anterieures', 'code_departement', 'code_departement_prestation', 'contractfolderid', 'criteres', 'datefindiffusion', 'datelimitereponse', 'dateparution', 'dc', 'descripteur_code', 'descripteur_libelle', 'donnees', 'etat', 'famille', 'famille_libelle', 'filename', 'gestion', 'id', 'idweb', 'marche_public_simplifie', 'marche_public_simplifie_label', 'nature', 'nature_categorise', 'nature_categorise_libelle', 'nature_libelle', 'nomacheteur', 'objet', 'perimetre', 'procedure_categorise', 'procedure_libelle', 'source_schema', 'sousnature', 'sousnature_libelle', 'soustype_procedure', 'titulaire', 'type_avis', 'type_marche', 'type_marche_facette', 'type_procedure', 'url_avis']
+303 avis. Champs disponibles : ['annonce_lie', 'annonces_anterieures', 'code_departement', 'code_departement_prestation', 'contractfolderid', 'criteres', 'datefindiffusion', 'datelimitereponse', 'dateparution', 'dc', 'descripteur_code', 'descripteur_libelle', 'donnees', 'etat', 'famille', 'famille_libelle', 'filename', 'gestion', 'id', 'idweb', 'marche_public_simplifie', 'marche_public_simplifie_label', 'nature', 'nature_categorise', 'nature_categorise_libelle', 'nature_libelle', 'nomacheteur', 'objet', 'perimetre', 'procedure_categorise', 'procedure_libelle', 'source_schema', 'sousnature', 'sousnature_libelle', 'soustype_procedure', 'titulaire', 'type_avis', 'type_marche', 'type_marche_facette', 'type_procedure', 'url_avis']
 
 
 ## A. Avis signalés (avenants, prestations intellectuelles, conseil, communication...)
 
+- {"dateparution": "2026-12-28", "nomacheteur": "CA Provence Verte", "objet": "M.2026-45 Fourniture et mise en oeuvre du stand de la Communauté d'Agglomération de la Provence Verte Foire de Brignoles - Edition 2027", "nature_categorise_libelle": "Résultat de marché/", "type_marche": null, "famille_libelle": "Marchés <90 k€ (MAPA)", "titulaire": ["SAS MANUGRAPH"], "code_departement": ["83"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125069", "idweb": "26-125069", "montants": ["valeur=59554.00"]}
+- {"dateparution": "2026-12-28", "nomacheteur": "Commune de Port de Bouc", "objet": "METAUX FERREUX", "nature_categorise_libelle": "Résultat de marché/", "type_marche": null, "famille_libelle": "Marchés <90 k€ (MAPA)", "titulaire": ["RICHARDSON"], "code_departement": ["13"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125075", "idweb": "26-125075", "montants": ["montantMaxiAnnuel=20000"]}
+- {"dateparution": "2026-12-28", "nomacheteur": "TRANSAMO MANDATAIRE DE LA COMMUNAUTE URBAINE CAEN LA MER", "objet": "Marché de prestations intellectuelles-Suivi écologique de chantier", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés entre 90 k€ et seuils européens", "titulaire": null, "code_departement": ["14"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125096", "idweb": "26-125096"}
 - {"dateparution": "2026-12-26", "nomacheteur": "Ile de France Mobilités", "objet": "2025-061 : Assistance à maîtrise d'ouvrage et contrôle travaux _ 2 lots", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["Groupement Emsée + Aimer FAIRE", "setec its", "EGIS RAIL", "EGIS CONSEIL", "BearingPoint France SAS", "setec its"], "code_departement": ["75"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125042", "idweb": "26-125042"}
 - {"dateparution": "2026-12-26", "nomacheteur": "Commune de Coulaines", "objet": "Prestations de tranquillité publique, de surveillances événementielles et de médiation sociale", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["72"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124888", "idweb": "26-124888"}
 - {"dateparution": "2026-12-26", "nomacheteur": "Communauté de communes LE GRESIVAUDAN", "objet": "Distribution du magazine intercommunal et de divers supports de communication sur le territoire de la communauté de communes Le Grésivaudan", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["GEO DIFFUSION / MLA-MG", "GEO DIFFUSION / MLA-MG", "GEO DIFFUSION / MLA-MG"], "code_departement": ["38"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124910", "idweb": "26-124910"}
+- {"dateparution": "2026-12-26", "nomacheteur": "CHU Lyon", "objet": "T26_5502 PRESTATIONS INTELLECTUELLES CONTROLE TECHNIQUE-COORDONNATEUR : SPS + SSI + ORDONNANCEMENT PILOTAGE ET COORDINATION DES DIVERS ETS DES HCL + Var + GHT VAL RHONE CENTRE + GCS BLANCHISSERIE", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["38", "42", "69", "83"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124993", "idweb": "26-124993"}
 - {"dateparution": "2026-12-26", "nomacheteur": "CONSEIL DEPARTEMENTAL DES PYRENEES-ORIENTALES", "objet": "MISSIONS D'ASSISTANCE A MAITRISE D'OUVRAGE POUR LA REALISATION D'ETUDES HYDRAULIQUES GEOMETRIQUES PAYSAGERES ET DE DOSSIERS REGLEMENTAIRES PAYSAGERS", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["66"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124934", "idweb": "26-124934"}
 - {"dateparution": "2026-12-26", "nomacheteur": "Etablissement public territorial Grand Orly Seine Bièvre", "objet": "Marché d'assistance à maitrise d'ouvrage pour la passation des marchés de collecte des déchets en porte-à-porte", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["94"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124941", "idweb": "26-124941"}
-- {"dateparution": "2026-12-26", "nomacheteur": "CHU Lyon", "objet": "T26_5502 PRESTATIONS INTELLECTUELLES CONTROLE TECHNIQUE-COORDONNATEUR : SPS + SSI + ORDONNANCEMENT PILOTAGE ET COORDINATION DES DIVERS ETS DES HCL + Var + GHT VAL RHONE CENTRE + GCS BLANCHISSERIE", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["38", "42", "69", "83"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124993", "idweb": "26-124993"}
 - {"dateparution": "2026-12-26", "nomacheteur": "SEM INNOVIA", "objet": "Assistance à maîtrise d'ouvrage ville durable et santé (AMO VDS) de la ZAC Presqu'île", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["38", "73", "26", "5"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125015", "idweb": "26-125015"}
 - {"dateparution": "2026-12-26", "nomacheteur": "Voies navigables de France", "objet": "Assistance à maîtrise d'ouvrage et appui technique opérationnel pour le compte de Voies navigables de France (VNF)", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["AXODYN", "AZALEO", "CAPGEMINI ENGINEERING RESEARCH AND DEVELOPMENT SAS (ALTRAN TECHNOLOGIES)", "NGen GROUP", "MCB & TP", "HORISIS CONSEIL"], "code_departement": ["62", "75"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124818", "idweb": "26-124818"}
 - {"dateparution": "2026-12-26", "nomacheteur": "Région des Pays de la Loire", "objet": "PRESTATIONS DE CONSEILS JURIDIQUES - Lot 1 : Conseil juridique en Droit public - Lot 2 : Conseil juridique en Droit privé - Lot 3 : Conseil juridique en Droit des marques", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["44", "49", "53", "72", "85"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124970", "idweb": "26-124970"}
 - {"dateparution": "2026-12-25", "nomacheteur": "Métropole de Lyon", "objet": "Accompagnement stratégique, conception et réalisation de supports de communication sur les politiques publiques liées à la mobilité", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["69"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124694", "idweb": "26-124694"}
 - {"dateparution": "2026-12-25", "nomacheteur": "FRANCÉCLAT", "objet": "Stratégie, conseils, conception, réalisation et mise en œuvre d'un plan de communication collective en faveur de la bijouterie-joaillerie, des arts de la table et de l'horlogerie", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["75"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124806", "idweb": "26-124806"}
 - {"dateparution": "2026-12-25", "nomacheteur": "CNOSF", "objet": "Prestations de conseil juridique", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["75"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124799", "idweb": "26-124799"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Ville de Saint-Maur-des-Fossés", "objet": "Prestation d'impression de supports de communication divers hors magazine municipal - lots 1 à 3", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["WESTGRAPHY", "GROUPE DES IMPRIMERIES MORAULT"], "code_departement": ["94"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124529", "idweb": "26-124529"}
-- {"dateparution": "2026-12-24", "nomacheteur": "SPL Régions Grand Ouest Ferroviaire", "objet": "Assistance à maîtrise d’ouvrage pour la stratégie et le programme d’acquisition de matériels roulants ferroviaires", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["GROUPEMENT CONJOINT TRANS-MISSIONS-PROSE-KCW-CLOIX&MENDES-GIL"], "code_departement": ["44", "49", "53", "72", "85"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124423", "idweb": "26-124423"}
-- {"dateparution": "2026-12-24", "nomacheteur": "ROUEN NORMANDIE EVENEMENTS", "objet": "Maintenance multitechnique et accord cadre plomberie événementielle pour le parc des expositions de ROUEN", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["DALKIA"], "code_departement": ["76"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124563", "idweb": "26-124563"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Office de Tourisme  Cap d'Agde Méditerranée", "objet": "STRATEGIE ET APPUI À LA COMMUNICATION DE L'OFFICE DE TOURISME CAP D'AGDE MEDITERRANEE", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["34", "75", "31", "30", "66"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124487", "idweb": "26-124487"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Toulouse Métropole", "objet": "26M0324AOO - ASSISTANCE A MAITRISE D'OUVRAGE POUR LA MISE EN OEUVRE DU SUIVI ANIMATION DE LA COPROPRIETE DUNANT", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["URBANIS"], "code_departement": ["31"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124203", "idweb": "26-124203"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Ville de Vanves (92)", "objet": "MISSION D'ASSISTANCE À MAÎTRISE D'OUVRAGE POUR L'ACCOMPAGNEMENT AU RÉAMÉNAGEMENT DU MARCHÉ COUVERT DE VANVES", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés entre 90 k€ et seuils européens", "titulaire": null, "code_departement": ["92"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124827", "idweb": "26-124827", "montants": ["valeur=55000"]}
-- {"dateparution": "2026-12-24", "nomacheteur": "Syndicat mixte SIZIAF", "objet": "Marché de communication", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés <90 k€ (MAPA)", "titulaire": null, "code_departement": ["62"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124816", "idweb": "26-124816"}
-- {"dateparution": "2026-12-24", "nomacheteur": "FRANCE TRAVAIL - IdF", "objet": "PRESTATION DE SERVICE SOCIALE AU BENEFICE DES AGENTS DE FRANCE TRAVAIL ILE DE FRANCE PUBLIC ET PRIVE", "nature_categorise_libelle": "Résultat de marché/", "type_marche": null, "famille_libelle": "Marchés <90 k€ (MAPA)", "titulaire": ["QUALISOCIAL", "QUALISOCIAL", "LUMANISY CARE", "QUALISOCIAL", "QUALISOCIAL", "LUMANISY CARE"], "code_departement": ["93", "75", "77", "92", "94", "95"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124881", "idweb": "26-124881", "montants": ["valeur=340148", "valeur=255112", "valeur=255112", "valeur=425184", "valeur=255112", "valeur=255112"]}
-- {"dateparution": "2026-12-24", "nomacheteur": "La Cali - Service commande publique", "objet": "Assistance à maîtrise d'ouvrage pour le suivi et le contrôle des contrats d’exploitation des services publics d'eau potable et d'assainissement collectif de La Cali", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["COLLECTIVITES CONSEILS"], "code_departement": ["33"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124626", "idweb": "26-124626"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Mairie de Chatuzange le Goubet", "objet": "Assistance à Maîtrise d'Ouvrage pour un Marché Public Global de Performances (M.P.G.P.) de rénovation de l'école primaire Marc-Antoine Ecole et Rosalie Jullien - Pizançon", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés entre 90 k€ et seuils européens", "titulaire": null, "code_departement": ["26"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125038", "idweb": "26-125038"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Ville Liévin", "objet": "Mission d'assistance à maîtrise d'ouvrage (AMO) pour l'évolution du Centre de Supervision Urbain (CSU)", "nature_categorise_libelle": "Résultat de marché/", "type_marche": null, "famille_libelle": "Marchés <90 k€ (MAPA)", "titulaire": ["Groupement ALTHING SAS (mandataire) et IN SITU ARCHITECTES SARL"], "code_departement": ["62"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124977", "idweb": "26-124977", "montants": ["valeur=20000"]}
-- {"dateparution": "2026-12-24", "nomacheteur": "Brest métropole", "objet": "Conseil et accompagnement stratégiques en communication publique", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["RIVACOM"], "code_departement": ["29"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124077", "idweb": "26-124077"}
-- {"dateparution": "2026-12-24", "nomacheteur": "VILLE DE SAINTE-MAXIME", "objet": "IMPRESSION, FAÇONNAGE ET FABRICATION DE SUPPORTS DE COMMUNICATION", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["LYSEANNE"], "code_departement": ["83"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124111", "idweb": "26-124111"}
-- {"dateparution": "2026-12-24", "nomacheteur": "Grand Port Maritime de Nantes Saint-Nazaire", "objet": "Assistance à maîtrise d'ouvrage en ingénierie contractuelle, infrastructure  et dragage dans le cadre du projet EOLE", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["EY", "ARTELIA SAS", "EFE Engineering - Eric FERNAGU"], "code_departement": ["44", "49", "85", "35"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124097", "idweb": "26-124097"}
 
 ## B. Tous les avis (objet seulement)
 
+- 2026-12-28 | VILLE DE SAINT ANDRÉ | TRAVAUX DE CONFORT ET DE FONCTIONNEMENT DE LA SALLE SEMI COUVERTE DU COLOSSE
+- 2026-12-28 | Mairie La Queue en Brie | Marché d'entretien, de vérification et de dépannage des équipements de cuisine, de buanderie et des extracteurs d'air.
+- 2026-12-28 | SGAMI NORD | AMO multitechnique pour l'hôtel de police d'Amiens
+- 2026-12-28 | CC du Warndt | Accord cadre à bons de commande en vue de la réalisation de travaux divers sur les réseaux d'eau potable de la Ville de Creutzwald et du SIEVHV, les réseaux d'assainissement de la CCW et du SMIASB
+- 2026-12-28 | Communauté d'agglomération du Boulonnais | Maintenance préventive et curative des systèmes intrusion, de vidéo-surveillance/protection et de contrôle d'accès des bâtiments de la Cab
+- 2026-12-28 | SEMSAMAR (973) | Accord cadre à bon de commande avec un maximum en quantité de 560 logements pour la  sécurisation anti-intrusion des logements vacants de la SEMSAMAR
+- 2026-12-28 | CA Provence Verte | M.2026-45 Fourniture et mise en oeuvre du stand de la Communauté d'Agglomération de la Provence Verte Foire de Brignoles - Edition 2027
+- 2026-12-28 | SDIS (976) | Réhabilitation de l'ancienne caserne de Pamandzi Lot 1 - Relance
+- 2026-12-28 | CA Douai | Marché de prestations de formations destinées aux agents fonctionnaires et contractuels  du ressort de la Cour d’appel de DOUAI
+- 2026-12-28 | Cnfpt - Direction de l'achat public | Réalisation d'actions de formation sur le thème « A4a - Santé, sécurité et conditions de travail » à destination des membres des Cst et leurs F3sct du Grand Est
+- 2026-12-28 | Hôpitaux Civils de Colmar (68) | Maintenance et travaux du système de contrôle d'accès
+- 2026-12-28 | Ville d&#039;Autun | Mission de maitrise d'œuvre relative à la rénovation énergétique des logements du R+2 et à la reprise des désordres d’infiltrations du passage couvert Balthus
+- 2026-12-28 | Communauté d'agglomération du Boulonnais | Aménagement cyclable Wimille Route de l'Aiglon
+- 2026-12-28 | Agence de Développement Economique de la Corse | Fournitures de mobiliers de bureau pour l'Agence de Développement Economique de la Corse
+- 2026-12-28 | Commune De Digne-Les-Bains | Contrats d'assurances risques statutaires pour les besoins de la Ville de Digne-Les-Bains
+- 2026-12-28 | Société Publique Locale Chambley - Madine | Prestations juridiques
+- 2026-12-28 | COMMUNAUTÉ DE COMMUNES MOSELLE ET MADON | FOURNITURE ET LIVRAISON D'UN AUTOBUS NEUF-.
+- 2026-12-28 | Mairie d'Ermont | Requalification du parking du Complexe Saint-Exupéry et création d'un plateau multisport
+- 2026-12-28 | Commune de Port de Bouc | METAUX FERREUX
+- 2026-12-28 | COMMUNAUTE DE COMMUNES DE COSTA VERDE | Fourniture de véhicules de collecte des ordures ménagères
+- 2026-12-28 | MAIRIE DE MARCHIENNES | TRAVAUX D'ENTRETIEN CURATIFS ET PREVENTIFS DU RESEAU D'ECLAIRAGE PUBLIC
+- 2026-12-28 | Mairie de Yutz | Aeroparc - Remplacement Et Automatisation Des Portails
+- 2026-12-28 | SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13) | DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3
+- 2026-12-28 | SIVOM DE LA COMMUNAUTE DU BETHUNOIS | Acquisition d'un camion benne neuf pour la compétence voirie entretien du pôle des services techniques du SIVOM de la Communauté du Béthunois
+- 2026-12-28 | Laval Agglomération | Études préalables et maîtrise d'œuvre pour la valorisation du biogaz de la station d'épuration de Laval
+- 2026-12-28 | Cté Cnes du Grand Pic St Loup | Prestation de collecte des colonnes d'apports volontaires pour le verre 2027
+- 2026-12-28 | Communauté d'agglomération du Boulonnais | Maintenance préventive et curative des ascenseurs
+- 2026-12-28 | Commune de Saint-Denis | Mission De Controle Technique  Reconstruction De L'Ecole Elementaire Bouvet
+- 2026-12-28 | Commune de Sannois | DELEGATION DE SERVICE PUBLIC DE LA HALLE ET MARCHE D’APPROVISIONNEMENT DE DETAIL CYRANO DE BERGERAC A SANNOIS
+- 2026-12-28 | Commune d'Osny | Maintenance et entretien des aires de jeux et des équipements sportifs de la ville d'Osny
+- 2026-12-28 | Mairie de Cernay | Services de téléphonie mobile
+- 2026-12-28 | Département de la Haute-Savoie | Sallanches - Réhabilitation d'un bâtiment afin d'accueillir le nouveau Pôle Médico-Social (Pms) - Relance des lots 02 et 16
+- 2026-12-28 | Sietrem | Travaux de construction d'un hangar pour le stockage des balles de matériaux issus du tri des emballages ménagers du centre de tri de Saint-Thibault-des-Vignes
+- 2026-12-28 | Ville de Nîmes (30) | Remplacement de la charpente-couverture du bâtiment "Mas des Ouvriers"
+- 2026-12-28 | Troyes Champagne Metropole | Accompagnement des ménages à la rénovation de l’habitat et gestion du Lieu d’Accueil Commun pour la demande de logement social-.
+- 2026-12-28 | Service départemental d&#039;incendie et de secours de la nièvre | Réaménagement des vestiaires et sanitaires hommes et femmes au Centre d'Incendie et de Secours de SAINT HONORE LES BAINS
+- 2026-12-28 | Ville de Bazoches les Gallerandes | Restructuration des locaux de la mairie de Bazoches-les-Gallerandes
+- 2026-12-28 | EVOLEA | Marché de travaux - Réhabilitation énergétique de 12 logements - Avenue de Beaubreuil - Saint-Pourçain-sur-Sioule
+- 2026-12-28 | Commune de Port de Bouc | Fourniture De Materiel De Plomberie
+- 2026-12-28 | TRANSAMO MANDATAIRE DE LA COMMUNAUTE URBAINE CAEN LA MER | Marché de prestations intellectuelles-Suivi écologique de chantier
+- 2026-12-28 | Agence de Développement Economique de la Corse | Achat de prestations d'agence de voyages pour l'agence de développement économique de la Corse
+- 2026-12-28 | CAISSE PRIMAIRE D'ASSURANCE MALADIE DE LA SEINE-SAINT-DENIS | MISSION DE MAITRISE D’ŒUVRE POUR LE REMPLACEMENT DU SYSTÈME DE SECURITE INCENDIE (SSI), DES PORTES COUPE-FEU ET MISE EN CONFORMITÉ DU COMPARTIMENTAGE INCENDIE DU SIÈGE DE LA CPAM 93
+- 2026-12-28 | Commune de Beaufort en Anjou | Travaux de reprise des concessions échues ou en état d'abandon des cimetières de la commune de Beaufort-en-Anjou : exhumations, mise en reliquaire et dépôt à l'ossuaire, démolition
+- 2026-12-28 | Communauté d'Agglomération Villefranche Beaujolais Saone | Travaux de renouvellement du réseau d'assainissement de la rue Etienne Poulet et Caroline Blondeau à Villefranche sur Saône
+- 2026-12-28 | Ville d'Ajaccio | îlots de fraîcheur des cours d'écoles : Revêtement de sol et arrosage automatique primaire
+- 2026-12-28 | Ville de Beaucaire (30) | Avis attribution - Travaux d’aménagement de la Place Georges Clémenceau de la commune de Beaucaire - Relance du lot n°3 : Fontaine
+- 2026-12-28 | COMMUNAUTE DE COMMUNES DE COSTA VERDE | Fourniture d'une unité véhicule léger de lavage des bacs roulants de collecte des ordures ménagère
+- 2026-12-28 | Hôpitaux Civils de Colmar (68) | Entretien et dépannage des installations frigorifiques aux Hôpitaux Civils de Colmar
+- 2026-12-28 | Mairie de Massy | Maintenance préventive et corrective des climatisations mobiles et fixes de la Ville de Massy
+- 2026-12-27 | EPT GPSO | PRESTATIONS DE SERVICES D'ASSURANCE EPT GRAND PARIS SEINE OUEST
+- 2026-12-27 | ESCOTA | Installation et exploitation d'ombrières photovoltaïques sur deux parkings de stockage poids lourds sur le réseau ESCOTA
+- 2026-12-27 | Ville de Tsingoni (976) | Elaboration guide interne de la commande publique  adapté pour  la commune de Tsingoni
+- 2026-12-27 | Ville de Chirongui (976) | TRAVAUX DE MISE AUX NORMES ET SECURISATION POST-CHIDO DE L’ECOLE ELEMENTAIRE POROANI 1
 - 2026-12-26 | SDIS (976) | Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance
 - 2026-12-26 | Ville de Strasbourg | Apprentissage du français à destination des parents d'élèves dans les écoles publiques de la ville de Strasbourg
 - 2026-12-26 | Service départemental d'incendie et de secours du Doubs (SDIS 25) | Exploitation et maintenance des installations de chauffage, eau chaude sanitaire, ventilation et climatisation des bâtiments du SDIS 25
@@ -69,14 +111,22 @@
 - 2026-12-26 | Communauté de communes Latitude Nord Gironde | Conception et aménagement de la zone d'activité économique dite "Latitude Dirigeables" dédiée à la filière Dirigeables de charges lourdes à Laruscade (33) - Lot 3 - Travaux de VRD et ouvrages de la ZA
 - 2026-12-26 | Région Auvergne-Rhône-Alpes ROUTES 3DS 
 Représentée par la DREAL Auvergne-Rhône-Alpes | RN209 - Contournement Nord Ouest de Vichy - Libération des emprises
-- 2026-12-26 | Communauté d'agglomération Gaillac Graulhet | Entretien et réparations des véhicules de la communauté d’agglomération Gaillac Graulhet
-- 2026-12-26 | Centre hospitalier du Mans | Fourniture de produits lessiviels et système de dosage pour le GHT72
-- 2026-12-26 | Ville de Bègles | Achat de fournitures scolaires de papeterie et matériels pédagogique
-- 2026-12-26 | Ville de Paris - DEVE | Fourniture et livraison d'oignons à fleurs pour le fleurissement de la ville de Paris
-- 2026-12-26 | Région Grand Est | Prestations de maintenance, de mise à jour (visuels), d'entretien et acquisition de poteaux d'arrêt de huit réseaux de transport « Fluo » de la Région Grand Est
-- 2026-12-26 | SDADD | Prestations d’actuariat en santé et prévoyance – des ministères sociaux
-- 2026-12-26 | Centrale d'achat d'amiens metropole | FOURNITURE ET LIVRAISON DE MATERIELS, EQUIPEMENTS ET MATERIAUX DE BÂTIMENTS ET DE GENIE CIVIL  - Relance des lots 1 et 2
 - 2026-12-26 | Ile de France Mobilités | 2025-061 : Assistance à maîtrise d'ouvrage et contrôle travaux _ 2 lots
+- 2026-12-26 | Région Grand Est | Prestations de maintenance, de mise à jour (visuels), d'entretien et acquisition de poteaux d'arrêt de huit réseaux de transport « Fluo » de la Région Grand Est
+- 2026-12-26 | Ville de Bègles | Achat de fournitures scolaires de papeterie et matériels pédagogique
+- 2026-12-26 | Centrale d'achat d'amiens metropole | FOURNITURE ET LIVRAISON DE MATERIELS, EQUIPEMENTS ET MATERIAUX DE BÂTIMENTS ET DE GENIE CIVIL  - Relance des lots 1 et 2
+- 2026-12-26 | Communauté d'agglomération Gaillac Graulhet | Entretien et réparations des véhicules de la communauté d’agglomération Gaillac Graulhet
+- 2026-12-26 | SDADD | Prestations d’actuariat en santé et prévoyance – des ministères sociaux
+- 2026-12-26 | Centre hospitalier du Mans | Fourniture de produits lessiviels et système de dosage pour le GHT72
+- 2026-12-26 | Ville de Paris - DEVE | Fourniture et livraison d'oignons à fleurs pour le fleurissement de la ville de Paris
+- 2026-12-26 | Métropole du Grand Nancy | Travaux d'entretien, grosses réparations et petits travaux sur le patrimoine de la Métropole du Grand Nancy, de la ville de Nancy et du Centre Communal d'Action Sociale (CCAS).-.
+- 2026-12-26 | COMMUNAUTE D'AGGLOMERATION DE MONTELIMAR AGGLOMERATION | Passation de marchés d'assurances pour les besoins des membres du groupement de commandes : MONTELIMAR AGGLOMERATION et Ville de MONTELIMAR
+- 2026-12-26 | Fonds de Garantie des Assurances Obligatoires de Dommages | Gestion active d'obligations « Investment Grade » et « High-Yield » libellées en dollar américain (USD) et intégrant des critères ESG
+- 2026-12-26 | Centre Hospitalier Intercommunal Nord Ardennes (08) | Construction d'un pôle oncologie
+- 2026-12-26 | Mairie du Kremlin-Bicêtre | Prestations de service de maitrise d'oeuvre pour les projets d'aménagements paysagers de l'espace public
+- 2026-12-26 | Groupement Hospitalier de Territoire Béarn et Soule | Location de matériels médicaux pour les établissements du  GHT Béarn et Soule y compris leurs services d'Hospitalisation  à Domicile (HAD)
+- 2026-12-26 | MAIRIE DE MALAKOFF | Services de location d'autocars avec chauffeur pour la Ville et le Centre Communal d'Action sociale de Malakoff
+- 2026-12-26 | Ecole des Mines de Paris | Mission de maîtrise d'oeuvre pour la réhabilitation du restaurant inter­entreprise (RIE) et du réaménagement du bâtiment G/H du Campus Pierre Laffitte du site de Sophia Antipolis de Mines Paris - P...
 - 2026-12-26 | Conseil départemental du Gard | Fourniture, accessoires et maintenance de matériels portatifs de métrologie pour l'assainissement
 - 2026-12-26 | Département du Var | PRESTATIONS DE MAINTENANCE POUR LE CURAGE, DÉSENGORGEMENT, POMPAGE DES RÉSEAUX D'EAUX PLUVIALES ET D'EAUX USÉES ET VIDANGE DES FOSSES CONCERNANT LE PATRIMOINE BÂTI DU DÉPARTEMENT DU VAR - 4 LOTS
 - 2026-12-26 | Brest métropole | Lavage et désinfection de conteneurs à déchets
@@ -90,14 +140,6 @@ Technologiques | Fourniture et livraison de Plats à texture modifiée, de sandw
 - 2026-12-26 | Département des Hauts-de-Seine | Marchés de travaux pour la requalification de la RD910 à Chaville et Sèvres (entre l'avenue de la division Leclerc à Sèvres et la rue des Marais à Viroflay)
 - 2026-12-26 | Manufactures nationales | MAINTENANCE DES INSTALLATIONS ET DES EQUIPEMENTS TECHNIQUES DU MUSÉE NATIONAL ADRIEN DUBOUCHE A LIMOGES
 - 2026-12-26 | Eurométropole de Strasbourg | Traitement d'appoint en location pour la station d'épuration de Plobsheim
-- 2026-12-26 | Mairie du Kremlin-Bicêtre | Prestations de service de maitrise d'oeuvre pour les projets d'aménagements paysagers de l'espace public
-- 2026-12-26 | Groupement Hospitalier de Territoire Béarn et Soule | Location de matériels médicaux pour les établissements du  GHT Béarn et Soule y compris leurs services d'Hospitalisation  à Domicile (HAD)
-- 2026-12-26 | MAIRIE DE MALAKOFF | Services de location d'autocars avec chauffeur pour la Ville et le Centre Communal d'Action sociale de Malakoff
-- 2026-12-26 | Fonds de Garantie des Assurances Obligatoires de Dommages | Gestion active d'obligations « Investment Grade » et « High-Yield » libellées en dollar américain (USD) et intégrant des critères ESG
-- 2026-12-26 | Centre Hospitalier Intercommunal Nord Ardennes (08) | Construction d'un pôle oncologie
-- 2026-12-26 | Métropole du Grand Nancy | Travaux d'entretien, grosses réparations et petits travaux sur le patrimoine de la Métropole du Grand Nancy, de la ville de Nancy et du Centre Communal d'Action Sociale (CCAS).-.
-- 2026-12-26 | COMMUNAUTE D'AGGLOMERATION DE MONTELIMAR AGGLOMERATION | Passation de marchés d'assurances pour les besoins des membres du groupement de commandes : MONTELIMAR AGGLOMERATION et Ville de MONTELIMAR
-- 2026-12-26 | Ecole des Mines de Paris | Mission de maîtrise d'oeuvre pour la réhabilitation du restaurant inter­entreprise (RIE) et du réaménagement du bâtiment G/H du Campus Pierre Laffitte du site de Sophia Antipolis de Mines Paris - P...
 - 2026-12-26 | PFC Brest | Fabrication de vêtements de haute visibilité/Brassards réfléchissants
 - 2026-12-26 | Commune de Coulaines | Prestations de tranquillité publique, de surveillances événementielles et de médiation sociale
 - 2026-12-26 | REGION CENTRE VAL DE LOIRE | Exploitation de services de transports scolaires - Transport des élèves à destination des établissements d'enseignement - Départements du Cher et de l'Indre
@@ -125,32 +167,32 @@ Technologiques | Fourniture et livraison de Plats à texture modifiée, de sandw
 - 2026-12-26 | Commune du Plessis-Trévise | Production et livraison de repas en liaison froide pour la petite enfance
 - 2026-12-26 | CHU RENNES | Vérification, maintenance et achat d’équipements et appareils de sécurité incendie pour les établissements du GHT Haute-Bretagne
 - 2026-12-26 | RENATER | FOURNITURE DE MATERIELS, EQUIPEMENTS ET COMPOSANTS DE RECHANGE RECONDITIONNÉS NECESSAIRES AU MAINTIEN EN CONDITION OPERATIONNELLE DU BACKBONE ET DES INFRASTRUCTURES RESEAU
-- 2026-12-26 | OPPIC | Opération Pompidou 2030
-- 2026-12-26 | CONSEIL DEPARTEMENTAL DES PYRENEES-ORIENTALES | MISSIONS D'ASSISTANCE A MAITRISE D'OUVRAGE POUR LA REALISATION D'ETUDES HYDRAULIQUES GEOMETRIQUES PAYSAGERES ET DE DOSSIERS REGLEMENTAIRES PAYSAGERS
-- 2026-12-26 | Etablissement public territorial Grand Orly Seine Bièvre | Marché d'assistance à maitrise d'ouvrage pour la passation des marchés de collecte des déchets en porte-à-porte
 - 2026-12-26 | Mairie de Villeneuve d'Ascq | Fourniture, livraison, installation, pose et maintenance d'équipements, de matériels et d'aménagements sportifs
 - 2026-12-26 | Ville de Saint Yrieix sur Charente | Fournitures de denrées alimentaires pour la restauration collective
-- 2026-12-26 | Agence nationale de l'habitat | 26DICOM02
 - 2026-12-26 | CHU Lyon | T26_5502 PRESTATIONS INTELLECTUELLES CONTROLE TECHNIQUE-COORDONNATEUR : SPS + SSI + ORDONNANCEMENT PILOTAGE ET COORDINATION DES DIVERS ETS DES HCL + Var + GHT VAL RHONE CENTRE + GCS BLANCHISSERIE
 - 2026-12-26 | Mairie de Choisy-le-Roi | Prestations de réparation et d'entretien des véhicules municipaux de la commune de Choisy-le-Roi
 - 2026-12-26 | Métropole de Lyon | Fourniture de pièces détachées et maintenance pour instrumentation et préleveurs ENDRESS HAUSER installés sur les divers sites du secteur assainissement et de l'Unité de Traitement et de Valorisation
+- 2026-12-26 | CONSEIL DEPARTEMENTAL DES PYRENEES-ORIENTALES | MISSIONS D'ASSISTANCE A MAITRISE D'OUVRAGE POUR LA REALISATION D'ETUDES HYDRAULIQUES GEOMETRIQUES PAYSAGERES ET DE DOSSIERS REGLEMENTAIRES PAYSAGERS
+- 2026-12-26 | Etablissement public territorial Grand Orly Seine Bièvre | Marché d'assistance à maitrise d'ouvrage pour la passation des marchés de collecte des déchets en porte-à-porte
 - 2026-12-26 | SEM INNOVIA | Assistance à maîtrise d'ouvrage ville durable et santé (AMO VDS) de la ZAC Presqu'île
 - 2026-12-26 | SDEA Alsace-Moselle | Accord-cadre à bons de commande mono-attributaire  Collecte et transport de graisses de stations d'épuration
 - 2026-12-26 | Ministeres economiques et financiers | ACCORD-CADRE RÉGIONAL RELATIF À LA COMMANDE DE JOUETS POUR LES ARBRES DE NOEL POUR LES ENFANTS DES AGENTS DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS EN REGION GRAND EST
-- 2026-12-26 | CHU BORDEAUX | Maintenances, acquisitions complémentaires et prestations associées pour le portail GHT : convergences et services au patient
+- 2026-12-26 | OPPIC | Opération Pompidou 2030
 - 2026-12-26 | EPIC Périmouv' | Réseau de transports publics Péribus : exploitation des lignes d'intérêt communautaire (LIC) de la Communauté d'Agglomération du Grand Périgueux
-- 2026-12-26 | ENSM. | Fourniture et rétrofit de bancs pédagogiques frigorifiques
-- 2026-12-26 | Sète agglopôle Méditerranée | Acquisition de pièces détachées,  maintenance (préventive / curative) et contrôle technique pour les véhicules de collecte des déchets de Sète agglopôle méditerranée
-- 2026-12-26 | ADVIVO | Maitrise d'OEuvre pour la construction d'un centre social et de 8 à 10 logements rue Jean Moulin 38200 VIENNE
+- 2026-12-26 | CHU BORDEAUX | Maintenances, acquisitions complémentaires et prestations associées pour le portail GHT : convergences et services au patient
+- 2026-12-26 | Agence nationale de l'habitat | 26DICOM02
 - 2026-12-26 | EPPDCSI - UNIVERSCIENCE Etablissement public à caractère industriel et commercial créé par décret interministériel du 3 décembre 2009 | Travaux des espaces tertiaires (bureaux) du Palais de la Découverte
 - 2026-12-26 | Grand port fluvio maritime de l'axe Seine - Direction territoriale du Havre | TRAVAUX DIVERS DE VOIRIES, TERRE-PLEINS ET RESEAUX SUR LE DOMAINE DE HAROPA PORT I LE HAVRE
 - 2026-12-26 | CONSEIL DEPARTEMENTAL DES PYRENEES-ORIENTALES | RELANCE DU LOT 09 PLANTES INTERIEURS - ACQUISITION DE FOURNITURES, DE PETITS MATERIELS ET D'OUTILLAGES POUR LES TRAVAUX EN REGIE DU DEPARTEMENT
-- 2026-12-26 | EFS PACA-Corse | Maitrise d'œuvre relative à l'aménagement d'un laboratoire de production de réactifs à Marseille 11e arrondissement
 - 2026-12-26 | Ville d'ANNECY | Entretien et maintenance des systèmes de sécurité incendie et des installations de désenfumage naturel et mécanique des bâtiments de la Ville d'Annecy
 - 2026-12-26 | Conseil Départemental du Nord | Travaux de réhabilitation du bâtiment « Les Eglantines » à l'EPDSAE de TRELON
-- 2026-12-26 | EFS ILE-DE-FRANCE | Nettoyage spécifique
+- 2026-12-26 | Sète agglopôle Méditerranée | Acquisition de pièces détachées,  maintenance (préventive / curative) et contrôle technique pour les véhicules de collecte des déchets de Sète agglopôle méditerranée
 - 2026-12-26 | Ville d'ANNECY | RELANCE : Prestations complémentaires sur les réseaux et réalisation de travaux topographiques - lot n°1
 - 2026-12-26 | Ville de Lyon | Réalisation d'enquêtes écoute habitants dans le cadre de la Convention Territoriale de Lyon
+- 2026-12-26 | EFS PACA-Corse | Maitrise d'œuvre relative à l'aménagement d'un laboratoire de production de réactifs à Marseille 11e arrondissement
+- 2026-12-26 | ADVIVO | Maitrise d'OEuvre pour la construction d'un centre social et de 8 à 10 logements rue Jean Moulin 38200 VIENNE
+- 2026-12-26 | EFS ILE-DE-FRANCE | Nettoyage spécifique
+- 2026-12-26 | ENSM. | Fourniture et rétrofit de bancs pédagogiques frigorifiques
 - 2026-12-26 | Département du Rhône | Pont de Belleville _ Surveillance par instrumentation de l'ouvrage
 - 2026-12-26 | Commune de Beaufort | FOURNITURE ET LIVRAISON D'UN TRACTEUR DE DENEIGEMENT
 - 2026-12-26 | Département de l'Ardèche | Entretiens des Installations CVC pour les Bâtiments et 22 Collèges du Département de l'Ardèche
@@ -289,262 +331,3 @@ DU GHT DROME ARDECHE VERCORS
 - 2026-12-25 | SPL LEVAPARC | ACCORD-CADRE DE PRESTATIONS D'ENTRETIEN DES INSTALLATIONS D'ASSAINISSSMENT DES PARCS DE STATIONNEMENT DE LA SPL LEVAPARC A LEVALLOIS-PERRET
 - 2026-12-25 | CNOSF | Prestations de conseil juridique
 - 2026-12-25 | Société Aéroportuaire Guadeloupe Pôle Caraibes (SAGPC) | MARCHE D'ASSISTANCE POUR DE L'INGENIERIE AEROPORTUAIRE - INFRASTRUCTURES AERONAUTIQUES ET EQUIPEMENTS - DE L'AEROPORT GUADELOUPE MARYSE CONDE
-- 2026-12-24 | VILLE DE SAINT NAZAIRE | Prestations d'études : analyse des besoins sociaux et études thématiques dans le domaine social
-- 2026-12-24 | LYCEE ROBERT SCHUMAN METZ | Maintenance Installations frigorifiques 2027
-- 2026-12-24 | VILLE DE CAPESTERRE DE MARIE GALANTE | Collecte et transport des algues sargasses échouées sur le littoral
-- 2026-12-24 | SDIS 13 | A661 à A662 - Réparation et/ou remplacement de pare-brise, de vitrage avec/ou sans pose de film transparent de sécurité ou de protection thermique sur les véhicules
-- 2026-12-24 | Saint-Nazaire Agglomération -  la CARENE | Prestation d'accompagnement à l'élaboration du nouveau schéma Enseignement Supérieur, Recherche, Innovation (ESRI) de la CARENE
-- 2026-12-24 | CLERMONT AUVERGNE METROPOLE | IMPRESSION ET LIVRAISON DU MAGAZINE MÉTROPOLE - RELANCE
-- 2026-12-24 | Communauté d'Agglomération Villefranche Beaujolais Saone | Collecte en porte à porte des ordures ménagères et des déchets recyclables
-- 2026-12-24 | Ville de Lorris | FOURNITURE D'ELECTRICITE POUR LES SITES DE LA COMMUNE DE LORRIS
-- 2026-12-24 | SDIS DE LA MOSELLE | Prestations de maintenance, de contrôles, de réparations et fourniture de pièces détachées pour les moyens élévateurs du SDIS de la Moselle
-- 2026-12-24 | MAIRIE DE ROMAINVILLE | Prestations de service pour la  propreté urbaine de la Ville de Romainville
-- 2026-12-24 | GRAND ANNECY | Renouvellement des systèmes d'information voyageurs du réseau de transport en commun du Grand Annecy
-- 2026-12-24 | Commune de Saint Jean de Monts (85) | Exploitation des installations de chauffage, eau chaude sanitaire, ventilation, traitement d'air et climatisation
-- 2026-12-24 | Département de la Savoie | Entretien, petits investissements et travaux d'urgence sur routes départementales et dépendances de la Maison Technique du Département Bassin Chambérien Combe de Savoie - secteur Combe de Savoie
-- 2026-12-24 | COMSOPGN | Acquisition d'une machine de fraisage et prestations associées dans le domaine de la micro-électronique pour l'IRCGN au sein de l'Unité Nationale de Police Judiciaire de la Gendarmerie Nationale
-- 2026-12-24 | VILLE DE SAINTE-MAXIME | ENTRETIEN DE L'ECLAIRAGE PUBLIC
-- 2026-12-24 | REGION BRETAGNE | Maintenance des systèmes de sécurité incendie (SSI) et de désenfumage pour les adhérents Breizh Achats
-- 2026-12-24 | Perpignan Méditerranée Métropole Communauté Urbaine | Accord cadre à bons de commande multi-attributaires relatif aux diagnostics et aux contrôles des réseaux humides de Perpignan Méditerranée Métropole Communauté Urbaine
-- 2026-12-24 | Mairie de Roissy-en-France | Renouvellement de la tribune téléscopique du centre culture de l'Orangerie
-- 2026-12-24 | Mairie de Sainte-Adresse | Marché de service relatif à la prestation d'assurance pour les besoins de la Ville de Sainte-Adresse -
-- 2026-12-24 | Nevers Agglomération | TRAITEMENT DES DECHETS VERTS ISSUS DES DECHETERIES DE NEVERS AGGLOMERATION
-- 2026-12-24 | PFC Sud | Nettoyage des locaux et de la vitrerie, des locaux de plonge, de restauration et prestations de plonge
-d’hébergement et d’hôtellerie pour Tarbes Ger et barèges relevant du
-GSC et du cercle de Toulouse
-- 2026-12-24 | Commune de Marmande | Marché d'assurances pour les besoins de la Commune de Marmande 2027-2030
-- 2026-12-24 | Communauté d'Agglomération Mont Saint-Michel Normandie | Marché de maîtrise d'oeuvre relatif à la réhabilitation de l'Accueil Collectif de Mineurs (ACM) "Le Nautilus" à Avranches
-- 2026-12-24 | Ville de Saint-Maur-des-Fossés | Prestation d'impression de supports de communication divers hors magazine municipal - lots 1 à 3
-- 2026-12-24 | Office d'Equipement Hydraulique de Corse | SECTORISATION METROLOGIQUE - SECTEUR PLAINE ORIENTALE SUD
-- 2026-12-24 | Mairie de Sainte-Adresse | Marché de service relatif à la prestation d'assurance "dommages aux biens et risques annexes" pour les besoins de la Ville de Sainte-Adresse
-- 2026-12-24 | CA La Porte du Hainaut | Fourniture de livres et autres documents sonores et vidéos pour les médiathèques communautaires de La Porte du Hainaut
-- 2026-12-24 | MAIRIE DE MACON | TRAVAUX D'ENTRETIEN DANS LES BATIMENTS COMMUNAUX ET LE CCAS DE LA VILLE DE MACON : LOTS VITRERIE, STORERIE, PLOMBERIE CHAUFFAGE, COUVERTURE ET SERRURERIE
-- 2026-12-24 | COMMUNAUTE DE COMMUNES DES LISIERES DE L'OISE | Prestations de services de contrôle des installations existantes d'assainissement non collectif, dans le cadre de mutations immobilières et de diagnostics ponctuels
-- 2026-12-24 | SPL Régions Grand Ouest Ferroviaire | Assistance à maîtrise d’ouvrage pour la stratégie et le programme d’acquisition de matériels roulants ferroviaires
-- 2026-12-24 | Ville de Saint-Cyr-en-Val | FOURNITURE ET LIVRAISON DE TITRES RESTAURANT POUR LA COMMUNE DE
-SAINT-CYR-EN-VAL (45590)
-- 2026-12-24 | Communauté d' Agglomération de Lens Lievin | Valorisation des ferrailles et des batteries issues des déchèteries
-- 2026-12-24 | Maison d'Enfants Les Tisserands (38) | MARCHE ASSURANCES DOMMAGES AUX BIENS/RC/FLOTTE AUTOMOBILES/CYBER RISQUES
-- 2026-12-24 | CA RODEZ AGGLOMERATION | FOURNITURE DE CARBURANT
-- 2026-12-24 | Communauté d' Agglomération de Lens Lievin | ACCORD-CADRE A BONS DE COMMANDE POUR LE GARDIENNAGE ET LA TELESURVEILLANCE DES SITES DE LA COMMUNAUTE D'AGGLOMERATION DE LENS-LIEVIN
-- 2026-12-24 | Commune de Parempuyre | Délégation de service public de type affermage pour la gestion et l’exploitation de l’établissement d’accueil du jeune enfant Le Petit prince » (multi accueil) à Parempuyre (Département 33 - Gironde)
-- 2026-12-24 | CRAIG - Centre Régional Auvergne-Rhône-Alpes de l Information Géographique | REALISATION D'UNE ORTHOPHOTOGRAPHIE HIVER, D'UN LEVER LIDAR ET D'UN PHOTOMAILLAGE 3D SUR LE TERRITOIRE DE LA METROPOLE DE LYON
-- 2026-12-24 | Agglomération Roissy Pays de France | Acquisition, maintenance de défibrillateurs
-- 2026-12-24 | CHU BESANCON FRANCHE-COMTE | Fourniture de produits d'hygiène hôteliers pour le GHT centre Franche-Comté
-- 2026-12-24 | CONSEIL RÉGIONAL DE LA REUNION | Prestations d'impression, de reprographie pour les services de la Région Réunion : Lot 2 : Impression et façonnage des plaquettes, flyers, livrets, brochures, affiches, rapports et de cartes  (rela...
-- 2026-12-24 | Ville d'Alès | Travaux d'achèvement de la façade métallique  - Réhabilitation de l'ensemble immobilier y compris parking des Halles de l'Abbaye d'Alès - Lot n°18 Pose façades métalliques
-- 2026-12-24 | AGENCE DE L’EAU ARTOIS - PICARDIE | Realisation d evaluations des politiques publiques de l agence de l eau Artois-Picardie
-- 2026-12-24 | Syndicat Mixte pour les Inondations, l'Aménagement et la Gestion de l'Eau (06) coordinateur d'un groupement de commande avec la Régie des Eaux Alpes Azur Mercantour (REAAM) | ACCORD-CADRE POUR L’ACQUISITION D’UNE SOLUTION OUVERTE DE PAIEMENT ET DE GESTION DES DÉPENSES DE MOBILITÉ POUR LA FLOTTE DE VÉHICULES DU SMIAGE ET DE LA REAAM
-- 2026-12-24 | COM COMMUNES CHATAIGNERAIE CANTALIENNE | Collecte, transport et traitement des déchets de déchèteries de la Communauté de communes de la Châtaigneraie cantalienne
-- 2026-12-24 | ROUEN NORMANDIE EVENEMENTS | Maintenance multitechnique et accord cadre plomberie événementielle pour le parc des expositions de ROUEN
-- 2026-12-24 | Commune de Cergy | Travaux d'installation de protections solaires et de brasseurs d'air plafonniers (BAP) dans les groupes scolaires de la ville de Cergy.
-- 2026-12-24 | Conseil départemental du Cantal | Maîtrise d'oeuvre relative à la réhabilitation et l'extension du Buron du Baguet
-- 2026-12-24 | Conseil départemental du Cantal | Mise aux normes du poste d'alimentation électrique de la prairie des Sagnes
-- 2026-12-24 | Ville du Havre | Fabrique quartier Sud - Déconstruction
-- 2026-12-24 | Montpellier Méditerranée Métropole | Travaux de remplacement complet de 21 ascenseurs et modernisation de 3 ascenseurs sur le site du Corum entre 2026 et 2029
-- 2026-12-24 | Sitreva | Assistance à la maîtrise d'ouvrage pour le suivi de la délégation de service public du centre de tri de Sitreva
-- 2026-12-24 | Cci Bordeaux Gironde | Travaux de remplacement de l'ascenseur Gabriel et prestations associées - Cci Bordeaux Gironde
-- 2026-12-24 | Grand Montauban Communauté d'Agglomeration | Travaux de création d'une passerelle piéton / cycle avenue Henri Dunant sur le Tescou à Montauban
-- 2026-12-24 | Métropole de Lyon DGEEP | TRAVAUX DE RENOVATION ET DE REMISE EN PEINTURE DU PONT DE L'UNIVERSITE - COMMUNE DE LYON (2ème et 7ème ARRONDISSEMENTS)
-- 2026-12-24 | Université de Rouen Normandie | Fourniture de produits d'entretien et services de blanchisserie
-- 2026-12-24 | Versailles Grand Parc | Sensibilisation des publics à la réduction des déchets et à la préservation de l'environnement
-- 2026-12-24 | Mairie de Saint Yrieix la Perche | Fourniture de carburants
-- 2026-12-24 | CH Verdun Saint-Mihiel | Transports sanitaires terrestres secondaires médicalisés/paramédicalisés, inter et intra hospitaliers, retour à domicile, pour le  CH Verdun Saint-Mihiel
-- 2026-12-24 | DÉPARTEMENT DE MAINE ET LOIRE | Fourniture et installation d’équipements de cuisine dans les collèges publics et sites départementaux de Maine-et-Loire – Lot 2 : Équipements « froid »
-- 2026-12-24 | Office de Tourisme  Cap d'Agde Méditerranée | STRATEGIE ET APPUI À LA COMMUNICATION DE L'OFFICE DE TOURISME CAP D'AGDE MEDITERRANEE
-- 2026-12-24 | CCAS de Plaisir | Organisation de séjours touristiques pour les seniors plaisirois
-- 2026-12-24 | ANGDM | Fourniture en mode SAAS, mise en oeuvre et maintien en condition opérationnelle d'une ou plusieurs solutions de paie, de gestion des temps et des activités et de gestion des talents
-- 2026-12-24 | CDGFPT 63 | Travaux d'extension du Centre de gestion - Travaux préalables de démolition (lot 1)
-- 2026-12-24 | Nantes Métropole | Prestations d'expertise et formation sur le logiciel QLIKSENSE pour le groupement de commandes Nantes Métropole, ville de Nantes et son CCAS
-- 2026-12-24 | Syndicat du Canal de Berry (18) | M-2026-02 - Valorisation de l'entrée Est de l'itinéraire Coeur de France à vélo-canal de Berry- Marseilles-lès-Aubigny
-- 2026-12-24 | Métropole du Grand Paris | Diagnostics de la vulnérabilité aux inondations sur les communes de la Métropole du Grand Paris
-- 2026-12-24 | Ministères sociaux, DFAS/SDADD | Fourniture de vêtements de représentation, de restauration et d’articles chaussants
-- 2026-12-24 | PFC Sud-Est | Prestations d’hébergement et de restauration en demi-pension « stages hiver » au profit du personnel militaire français ou étranger stagiaire du centre de montagne air (CMA) de Méribel les Allues (73)
-- 2026-12-24 | UG 06 | Marché de maîtrise d’œuvre 2026-22-PI-CSV
-- 2026-12-24 | Département des Landes | Fourniture de logiciels et de licences informatiques.
-- 2026-12-24 | REGION CENTRE VAL DE LOIRE | MARCHES DE SERVICE D'ASSURANCE
-- 2026-12-24 | Mairie de Courchevel | Achat d'un véhicule d'intervention incendie mousse
-- 2026-12-24 | Département de Vaucluse | Fourniture, pose et maintenance de la signalétique interne et externe des bâtiments du Département de Vaucluse
-- 2026-12-24 | CA Provence Verte | M.2026-35-MARCHE DE COLLECTE DES ENCOMBRANTS MENAGERS EN PORTE A PORTE SUR RENDEZ-VOUS
-- 2026-12-24 | Ville de Caluire et Cuire | MAINTENANCE DES SYSTÈMES DE SÉCURITÉ INCENDIE ET DE DÉSENFUMAGE
-- 2026-12-24 | Toulouse Métropole | 26M0324AOO - ASSISTANCE A MAITRISE D'OUVRAGE POUR LA MISE EN OEUVRE DU SUIVI ANIMATION DE LA COPROPRIETE DUNANT
-- 2026-12-24 | Agence de l'eau RMC | PROGRAMME DE SURVEILLANCE LITTORAL ET MARIN PAR AVION DE LA REGION OCCITANIE, PROVENCE ALPES COTE D’AZUR ET CORSE
-- 2026-12-24 | SDIS 14 | EMISSION, FOURNITURE ET LIVRAISON DE TITRES RESTAURANT 
-POUR LE SDIS DU CALVADOS
-- 2026-12-24 | Communauté d'agglomération Privas Centre Ardèche | Acquisition de cartes accréditives et distribution de carburants pour la Communauté d'Agglomération Privas Centre Ardèche (CAPCA) et le Centre Intercommunal d'Action Sociale (CIAS)
-- 2026-12-24 | Com com Thiers Dore et Montagne | ACCORD-CADRE POUR L'ÉMISSION DE TITRES RESTAURANT
-- 2026-12-24 | COMMUNE DE PETIT-CAUX | Fourniture et livraison de titres restaurant au bénéfice des agents de la Ville de Petit-Caux et du CCAS de la ville de PETIT-CAUX
-- 2026-12-24 | Centre Hospitalier de Cayenne "Andrée ROSEMON" | RELANCE DE LA CONSULTATION ACQUISITION, LOCATION?MAINTENANCE ET FOURNITURE DE CONSOMMABLES CAPTIFS D'ÉQUIPEMENTS DE THÉRAPIE À PRESSION NÉGATIVE ET PRESTATIONS ASSOCIÉES
-- 2026-12-24 | CCAS DE FONTAINEBLEAU | PRESTATION DE RESTAURATION POUR LA RÉSIDENCE AUTONOMIE ET LA MAISON DE L'ENFANCE
-CCAS DE FONTAINEBLEAU
-- 2026-12-24 | Thionville Fensch Agglomération | Prestations de gardiennage et de sécurité
-- 2026-12-24 | SYNDICAT MIXTE OUVERT POUR LA RESTAURATION COLLECTIVE | FOURNITURE ET LIVRAISON DE PRODUITS ALIMENTAIRES POUR LA CUISINE DES SAVEURS A NEVERS (17 LOTS)
-- 2026-12-24 | Communauté d'agglomération Rochefort Océan | Traitement des déchets issus des déchèteries de la CARO et de la déchèterie municipale de Rochefort
-- 2026-12-24 | Communauté d'agglomération du Grand Cahors | EXPLOITATION DU RESEAU DE TRANSPORT PUBLIC URBAIN EVIDENCE
-- 2026-12-24 | SEMITAN, mandataire de Nantes Métropole | Travaux de Signalisation ferroviaire dans le cadre de la création de la voie Z Tertre Optimisée sur la ligne 1 du tramway nantais
-- 2026-12-24 | 060-DDFIP | Marché de phase comminatoire amiable pour la DDFiP de l'Oise
-- 2026-12-24 | Communauté de Communes du Golfe de Saint-Tropez | FOURNITURE DE CARBURANTS ET SERVICES ASSOCIES
-- 2026-12-24 | COMMUNE DE LA MADELEINE | ENTRETIEN ET REPARATIONS DES VEHICULES, ENGINS SPECIAUX ET REMORQUES
-- 2026-12-24 | Conseil Départemental de la Corrèze | Prestations topographiques et foncières / marquage et piquetage des réseaux -  2027/2031 (2026AFF058)
-- 2026-12-24 | MAIRIE D'AUTRANS-MEAUDRE EN VERCORS | Prestations d'assurances pour la commune d'Autrans-Méaudre en Vercors
-- 2026-12-24 | Collectivité européenne d Alsace | MISSION MOE POUR PROGRAMMATION REALISATION TRAVAUX ENTRETIEN CHATEAU DU HAUT-KOENIGSBOURG
-- 2026-12-24 | PREFECTURE 77 | Travaux d’aménagement du site de relogement de la cité administrative à Chaussy sis au 3 Place Arthur Chaussy, 77000 Melun
-- 2026-12-24 | Ville de Vanves (92) | MISSION D'ASSISTANCE À MAÎTRISE D'OUVRAGE POUR L'ACCOMPAGNEMENT AU RÉAMÉNAGEMENT DU MARCHÉ COUVERT DE VANVES
-- 2026-12-24 | SGAM EST | 2026SGAMI57029 - École Nationale de Police (ENP) de Sens (89) - Bâtiment W - Réfection de la toiture
-- 2026-12-24 | Syndicat mixte SIZIAF | Marché de communication
-- 2026-12-24 | MUSEE NATIONAL PICASSO PARIS | Marché public de prestation d'assurances
-- 2026-12-24 | Sytral Mobilités - Transport | Prestations techniques, d'aménagement pour les évènements de Sytral Mobilités
-- 2026-12-24 | Ville Amiens | Animations et scénographies du Marché de Noël 2026
-- 2026-12-24 | Conseil départemental de l'Hérault | Service de mission d'expertise hydrométéorologique
-- 2026-12-24 | FRANCE TRAVAIL - IdF | PRESTATION DE SERVICE SOCIALE AU BENEFICE DES AGENTS DE FRANCE TRAVAIL ILE DE FRANCE PUBLIC ET PRIVE
-- 2026-12-24 | MAIRIE DE COUTRAS | [Relance] Marché public de maîtrise d'œuvre pour la rénovation de la piste de Rink-Hockey de la patinoire Milou Ducourtioux à Coutras
-- 2026-12-24 | Chac Alès-Cévennes | Création de 2 places de Sspi déportée et passage de la Sspi centrale aux brancards bâtiment Mco du Ch Ales Cevennes
-- 2026-12-24 | Conseil Départemental des Landes | COMMUNE DE MEES (40) - AMENAGEMENTS DE SECURITE ET COUCHE DE ROULEMENT DE LA RD170 AVENUE DE L'OCEAN
-- 2026-12-24 | Ville de Tourcoing | Marché de travaux et de maintenance des ascenseurs de la Ville de Tourcoing
-- 2026-12-24 | Roannais Agglomeration | Acquisition De Produits D'Hygiene Et D'Entretien Pour Les Besoins Des Services De Roannais Agglomeration
-- 2026-12-24 | Commune de Marmande | Remplacement du système de ventilation et traitement climatique des Archives municipales de Marmande
-- 2026-12-24 | VILLE DE CHELLES | TRAVAUX DE CONSTRUCTION ET D'AMENAGEMENT DE VESTIAIRES EN BATIMENTS MODULAIRES AU STADE MAURICE GROUSELLE
-- 2026-12-24 | Conseil Départemental de la Corrèze | Modernisation du collège René Perrot à Merlines - Relance suite à déclaration sans suite - lot 12 Chauffage - Ventilation - Plomberie
-- 2026-12-24 | Syndicat Audois D'Energies Et Du Numerique | Marché de complétude et de consolidation du réseau Ftth & déploiement de la vidéoprotection urbaine
-- 2026-12-24 | SYNDICAT MIXTE des PORTS de PECHE-PLAISANCE de CORNOUAILLE | Travaux de création d'espaces de travail pour les pêcheurs dans la criée de Concarneau - relance
-- 2026-12-24 | Commune de Cayenne | Création d'une voie d'accès à la Parcelle Cadastrée Am 959 Secteur Mission Locale N'Zila/Mirza
-- 2026-12-24 | Ville de Marseille | Marché de Fourniture et livraison de substrats et de supports de culture pour la Ville de Marseille
-- 2026-12-24 | Syndicat du Haut Rhone | Création de mares dans le cadre du marathon de la Biodiversité
-- 2026-12-24 | LE PECQ (COMMUNE) | Fourniture et livraison de produits, de matériaux et de petit outillage pour l'entretien des terrains de sport, des espaces verts et la propreté urbaine
-- 2026-12-24 | CAISSE FRANCAIS DE L ETRANGER | TRAVAUX POUR LA RÉHABILITATION DU BÂTIMENT A DE LA CAISSE DES FRANÇAIS DE L’ÉTRANGER
-- 2026-12-24 | Gip Sargasses - Prévention et Gestion des Sargasses en Martinique | Location longue durée de véhicules pour le compte du Gip Sargasses Martinique
-- 2026-12-24 | Cté de Cnes de l'Ouest Guyanais | ELABORATION DU SCHEMA DE DEVELOPPEMENT TOURISTIQUE DE L'OUEST GUYANAIS POUR LA PERIODE 2027-2040
-- 2026-12-24 | Centre Hospitalier de Lens | 2026-104 - Acquisition, hébergement, infogérance et maintenance du Système d'Archivage Électronique (SAE) pour les Hôpitaux publics de l'Artois
-- 2026-12-24 | CENTRE POMPIDOU | Prestations d’interprétation simultanée ou consécutive destinées aux publics des manifestations programmées par le Centre Pompidou
-- 2026-12-24 | Ville d'Échirolles | MAINTENANCE PRÉVENTIVE ET CORRECTIVE DES MENUISERIES EXTÉRIEURES ET DES FERMETURES INDUSTRIELLES  DE LA VILLE
-- 2026-12-24 | CLERMONT AUVERGNE METROPOLE | FOURNITURE ET GESTION D'ABONNEMENTS A DES JOURNAUX, REVUES ET PERIODIQUES FRANÇAIS ET ÉTRANGERS SUR SUPPORT PAPIER RELANCE
-- 2026-12-24 | Ville de Lorris | FOURNITURE DE GAZ NATUREL POUR LES SITES DE LA COMMUNE DE LORRIS
-- 2026-12-24 | ENS LOUIS-LUMIERE | Matériels de prise de vue (caméras et optiques) pour activités d'enseignement
-- 2026-12-24 | Voies Navigables de France - DTCB | Réalisation des 4 études de dangers des barrages de Torcy Le Neuf, Torcy Le Vieux, Berthaud, Montaubry
-- 2026-12-24 | MINISTERE DE LA CULTURE | DGMIC- Données d'enquêtes sur panel de consommateurs sur les achats de livre neufs et d'occasion
-- 2026-12-24 | Ville de Saint Etienne | Diffusion des magazines municipal et métropolitain
-- 2026-12-24 | Institut Maupertuis | Fourniture de trois lasers de puissance pour le soudage et la fabrication additive
-- 2026-12-24 | SYNDICAT DE L'EAU DU DUNKERQUOIS | Maîtrise d’œuvre relative à l’étude et au suivi des travaux de construction de deux ouvrages d’équilibre du réseau d’eau industrielle
-- 2026-12-24 | CA RODEZ AGGLOMERATION | ENTRETIEN ET AMENAGEMENT DES ESPACES VERTS
-- 2026-12-24 | Service Départemental d'Incendie et de Secours des Pyrénées-Orientales | MAINTENANCE DES MOYENS DE SECOURS ET MATÉRIELS DE DÉSENFUMAGE
-- 2026-12-24 | Ville de Pantin | REALISATION DE DIAGNOSTICS DE POLLUTION DES SOLS ET GESTION DES SITES ET SOLS POLLUES
-- 2026-12-24 | Grand port fluvio maritime de l'axe Seine - Direction territoriale du Havre | DETECTION DES RESEAUX DIVERS
-- 2026-12-24 | Métropole européenne de Lille | Travaux de réfection de bandes de drainage du tunnel du métro - Lille Grand Palais
-- 2026-12-24 | EPNAK | Passation de marchés d'assurances pour les besoins d'EPNAK - Dommages aux biens
-- 2026-12-24 | Chartres Amenagement (28) | Marché de programmation pour la reprise de la ZAC du Plateau Nord Est à Chartres
-- 2026-12-24 | Département de la Savoie | Inspections détaillées des PPHM et Evaluation IQOA des murs de soutènements du réseau routier départemental
-- 2026-12-24 | Communauté d'Agglomération Mont Saint-Michel Normandie | Réalisation d’études de restauration de la continuité écologique et réduction de la vulnérabilité aux inondations sur les bassins versants de la Sélune et de la Sée
-- 2026-12-24 | Ville de Saint Barthélemy d'Anjou (49) | Marché Assurances des Risques Statutaires des agents affiliés CNRACL pour la commune de Saint-Barthélemy-d'Anjou et son CCAS
-- 2026-12-24 | Office d'Equipement Hydraulique de Corse | DIAGNOSTIC EXHAUSTIF DU BARRAGE ORTOLU - INSPECTIONS SPECIALISEES
-- 2026-12-24 | Union des Groupements d'Achats Publics | Rayonnages, luminaires et panneaux acoustiques en acquisition avec exécution des prestations annexes
-- 2026-12-24 | Ville de Toulon | Appel d'offres ouvert en vue d'un accord-cadre à commandes de fourniture de textiles et de linge de maison destinés aux enfants accueillis dans les structures de la Ville de Toulon
-- 2026-12-24 | Commune de Plabennec | Services d'assurances pour la commune de Plabennec
-- 2026-12-24 | CA Mont Saint Michel - Normandie | Moe STEP Sartilly
-- 2026-12-24 | SGAR PFRA OCCITANIE | CONTRÔLE TECHNIQUE ET COORDINATION SANTÉ PROTECTION SECURITE   POUR LE COMPTE DES SERVICES DE L’ÉTAT ET OPÉRATEURS PUBLICS RÉGION OCCITANIE
-- 2026-12-24 | La Roche-sur-Yon Agglomération | EXPLOITATION, ENTRETIEN, MAINTENANCE ET SUIVI DES INSTALLATIONS D'ASSAINISSEMENT COLLECTIF DE LA ROCHE-SUR-YON AGGLOMERATION
-- 2026-12-24 | Ville de Paris - DFA- SDA | Fourniture de vélos avec ou sans assistance électrique et de trottinettes électriques
-- 2026-12-24 | Commune de MARNAZ | CONCOURS RESTREINT DE MAITRISE D'OEUVRE SUR ESQUISSE Construction du Centre Technique Municipal de la Commune de Marnaz
-- 2026-12-24 | Société d'Économie mixte des Transports en commun de l'Agglomération Mancelle | Prestations de services d'assurance
-- 2026-12-24 | Etat - Ministère de l'Économie et des Finances | Marché de Maîtrise d’oeuvre (mission complète incluant OPC) pour des travaux de réhabilitation et extension pour la BSI de Montpellier
-- 2026-12-24 | Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer | CONCOURS DE MAÎTRISE OEUVRE POUR L'OPERATION  "CONSTRUCTION DU BÂTIMENT VILLE HÔPITAL" AU PROFIT DU CENTRE HOSPITALIER INTERCOMMUNAL BRIGNOLES-LE LUC EN PROVENCE
-- 2026-12-24 | Conseil départemental de la Haute-Garonne | TRAVAUX DE REALISATION D'AMENAGEMENTS CYCLABLES ET MODES ACTIFS
-- 2026-12-24 | Communauté de Communes du Genevois | Acquisition, livraison et maintenance de deux camions de collecte des déchets type grue
-- 2026-12-24 | Conseil Départemental de l'Essonne | Travaux d'entretien et de grosses réparations de REVÊTEMENT DE SOL pour les bâtiments à usage du Département de l'Essonne - 3 lots
-- 2026-12-24 | Communauté d&#039;Agglomération Paris-Vallée de la Marne | 26083 à 26087 - Maintenance des installations de sécurité incendie de la Communauté d’Agglomération Paris - Vallée de la Marne (CAPVM)
-- 2026-12-24 | CHU BORDEAUX | DMS d'électrophysiologie pour service de cardiologie interventionnelle avec MAD d'équipement au profit du groupement régional de commandes GCS Nouvelle Aquitaine
-- 2026-12-24 | La Cali - Service commande publique | Assistance à maîtrise d'ouvrage pour le suivi et le contrôle des contrats d’exploitation des services publics d'eau potable et d'assainissement collectif de La Cali
-- 2026-12-24 | SDIS du Gard (30) | DISPOSITIFS MEDICAUX STERILES (DMS) ET NON STERILES FOURNITURES DE CONSOMMABLES POUR EQUIPEMENTS BIOMEDICAUX MATERIELS D'IMMOBILISATION EN 3 LOTS
-- 2026-12-24 | Chac Alès-Cévennes | Restructuration du service de gastro-entérologie du Centre Hospitalier Alès Cévennes
-- 2026-12-24 | Régie du SDDEA | Travaux de réhabilitation du ponceau Huot  sur le Triffoire à Bréviandes-.
-- 2026-12-24 | VILLE DE MEAUX | Travaux d'amélioration des installations thermiques du centre culturel Charles Beauchart, théâtre et médiathèque du Luxembourg 77100 MEAUX - Remplacement de 3 CTA et installation de PAC Air / Eau.
-- 2026-12-24 | CNRS Délégation Côte d'Azur | La présente consultation porte sur l'acquisition d'un navire professionnel pour la plongée scientifique et la petite pêche pour le compte de l'IMEV (CNRS délégation côte d'Azur) et l'EMBRC-France.
-- 2026-12-24 | Communauté d'Agglomération du Grand Périgueux | Construction d'un pôle enfance sur la commune de Savignac Les Eglises
-Lot 1a "Vrd - Terrain multisport" et lot 1b "Espaces verts"
-- 2026-12-24 | Institut public de Cancérologie Strauss Europe | Prestation de transports sanitaires de patients relevant de l'article 80
-- 2026-12-24 | VILLE DE BOUGUENAIS | ACHAT ET MAINTENANCE DE VIDEO-PROJECTEURS INTERACTIFS (VP) POUR LES ECOLES DE LA VILLE DE BOUGUENAIS
-- 2026-12-24 | CPCAM DES BOUCHES-DU-RHONE | MAPA N° 26.742.46 : Réaménagement du site d'Aubagne Tourtelle et divers sites de la CPCAM des BDR
-- 2026-12-24 | Mairie de RONCHIN | Mission de Maîtrise d'oeuvre pour la réalisation d'îlots de fraîcheurs et la construction d'une extension Ecoles Jean Moulin et René Coty - Parc Saint Pol
-- 2026-12-24 | Ville d'Eyguières | Travaux De Réhabilitation De La Piscine Communale
-- 2026-12-24 | Ville de Migennes | Réhabilitation et fusion des écoles Paul Verlaine et Paul Bert à Migennes
-- 2026-12-24 | Département de l'Ardèche | Accord cadre à bons de commande pour la sécurisation de divers bâtiments départementaux
-- 2026-12-24 | Mairie de Chatuzange le Goubet | Assistance à Maîtrise d'Ouvrage pour un Marché Public Global de Performances (M.P.G.P.) de rénovation de l'école primaire Marc-Antoine Ecole et Rosalie Jullien - Pizançon
-- 2026-12-24 | Communauté Paris-Saclay | Travaux d'entretien, de création des espaces verts sur le territoire de la Communauté d'agglomération Paris - Saclay (Secteur C)
-- 2026-12-24 | Ville Liévin | Mission d'assistance à maîtrise d'ouvrage (AMO) pour l'évolution du Centre de Supervision Urbain (CSU)
-- 2026-12-24 | CENTRE POMPIDOU | 26-CP06-121-CS - Concession de services pour l'exploitation du café au sein du Centre Pompidou francilien
-- 2026-12-24 | ILE DE FRANCE MOBILITES | Concession de service public pour l'exploitation de lignes de tramways T3a, T3b et T10 en Île-de-France – DSP n°50
-- 2026-12-24 | EHPAD RESIDENCE DE LA MOSSIG | PRESTATION DE RESTAURATION COLLECTIVE AVEC CONFECTION DES REPAS SUR PLACE - EHPAD RESIDENCE DE LA MOSSIG
-- 2026-12-24 | GRENOBLE ALPES METROPOLE | Actions de prévention et de gestion de proximité des biodéchets
-- 2026-12-24 | MAIRIE  DE VILLARS | Fournitures de repas dans les restaurants scolaires et les crèches de la commune
-- 2026-12-24 | EFS ILE-DE-FRANCE | Fourniture de surgélateurs à plasma et travaux et services associés pour l’activité de préparation de produits sanguins labile
-- 2026-12-24 | Angers Loire Metropole (49) | Marchés de fournitures, de travaux et de prestations de services pour les aires de jeux de plein air
-- 2026-12-24 | Département de l&#039;Yonne | FOURNITURE ET LIVRAISON DE PRODUITS DE MARQUAGE ROUTIER POUR LES ÉQUIPES DU CONSEIL DÉPARTEMENTAL DE L'YONNE
-- 2026-12-24 | Ministères sociaux, DFAS/SDADD | Prestations de transport par taxi des personnes relevant des ministères sociaux, de la DRIEETS et de l’ARS
-- 2026-12-24 | Commune d'Évry-Courcouronnes | Nettoiement des Espaces Publics de la Ville d'Evry-Courcouronnes
-- 2026-12-24 | CCI REUNION | Fourniture et pose de modulaires sur la commune de St Benoit de la Réunion - N°2426SGIMO25
-- 2026-12-24 | Ville de Clamart | Mission relative à l'accompagnement, la commercialisation et l'intermédiation pour la cession de biens immobiliers appartenant à la Ville de Clamart
-- 2026-12-24 | CLERMONT AUVERGNE METROPOLE | MISSION D'ACCOMPAGNEMENT A L’ÉLABORATION D'UNE POLITIQUE MÉTROPOLITAINE DE L’HABITAT ET DU LOGEMENT
-PROGRAMME LOCAL DE L’HABITAT 2029-2034
-- 2026-12-24 | GHU APHP Centre Université Paris Cité | Maintenance préventive et corrective des systèmes de désenfumage naturel et mécanique et des asservissements de sécurité incendie pour les sites hospitaliers du GHU AP-HP Centre Université Paris Cité.
-- 2026-12-24 | Caisse des écoles du 19e | Fourniture de produits surgelés, à l'exception des poissons
-- 2026-12-24 | Ville d'Elancourt | EXTENSION ET MAINTIEN EN CONDITION OPÉRATIONNELLE DU SYSTÈME DE VIDÉOPROTECTION DE LA VILLE D'ÉLANCOURT ET DE SON RÉSEAU DE TRANSMISSION ASSOCIÉ
-- 2026-12-24 | Mairie de Combs-la-Ville | Services de transport collectif
-- 2026-12-24 | Régie du SDDEA | Accord-cadre relatif à la  maîtrise d'œuvre pour les  travaux d'eau potable et  d'assainissement collectif-.
-- 2026-12-24 | AUDENCIA EESC | Accord-cadre composite mono-attributaire portant sur la fourniture, la mise en oeuvre et la tierce maintenance applicative d'une solution de marketing multicanal
-- 2026-12-24 | SHEMA | Construction d'un ensemble immobilier à destination de bureaux sur la ZAC  des Fourches à Cherbourg (50).Ensemble de bureaux représente une surface d'environ 8900m² à destination d'Orano Aval du Futur
-- 2026-12-24 | VILLE DE NICE | Achat de places d'accueil pour la Direction de la Famille
-- 2026-12-24 | Ville de Nîmes | Mission de coordinateur et de suivi des animations du plan de sauvegarde des copropriétés de la galerie Richard Wagner - Quartier Pissevin – Valdegour à Nîmes
-- 2026-12-24 | Brest métropole | Conseil et accompagnement stratégiques en communication publique
-- 2026-12-24 | Office d'Equipement Hydraulique de Corse | LOCATION DE VEHICULES POUR LES BESOINS DE SERVICE DE L'OEHC
-- 2026-12-24 | UNIVERSITE GRENOBLE ALPES, 1180 avenue Centrale 38400 SAINT MARTIN D'HERES Mandataire agissant au nom et pour le compte du pouvoir adjudicateur : SAEM TERRITOIRES 38, représenté par son Directeur Général Délégué. | Marché d'OPC pour la réhabilitation du bâtiment Jean Roget  à la Tronche (38)
-- 2026-12-24 | SDIS 44 Loire Atlantique | Maintenance préventive, corrective et curative des portes sectionnelles et portails des SDIS 44 et CR Département 44
-- 2026-12-24 | Ville de Pibrac | Marché public de services relatifs aux contrats d'assurances de la Ville de PIBRAC
-- 2026-12-24 | Conseil Départemental du Pas-de-Calais | Mise à disposition de personnel pour la réalisation de prestations de nettoyage à assurer sur les sites du Département du Pas-de-Calais
-- 2026-12-24 | GRAND ANNECY | Réception, tri et conditionnement, en vue de leur valorisation, des cartons issus de la collecte sélective sur le territoire du Grand Annecy
-- 2026-12-24 | VILLE DE SAINTE-MAXIME | IMPRESSION, FAÇONNAGE ET FABRICATION DE SUPPORTS DE COMMUNICATION
-- 2026-12-24 | Mairie de Perpignan | Accord-cadre relatif à des prestations de désherbage et de nettoyage des voiries - marché réservé
-- 2026-12-24 | Ville de Bourg-en-Bresse | Fourniture de matériel de scénographie pour la Tannerie de la ville de Bourg-en-Bresse
-- 2026-12-24 | Ville de Loos | Achat de végétaux
-- 2026-12-24 | COMMUNE DE PETIT-CAUX | Achat d'Equipements de Protection Individuels
-- 2026-12-24 | Commune de Mougins | Entretien et rénovation des feux tricolores et de la signalisation renforcée sur la commune de Mougins
-- 2026-12-24 | Commune de Montrevault sur Èvre | Prestation d'assurance des risques statutaires pour la commune de Montrevault-sur-Èvre
-- 2026-12-24 | GIE AG2R | Distributeurs de boissons et de snacking
-- 2026-12-24 | CSTA. | Fourniture de tests de détection d'eau dans le carburéacteur
-- 2026-12-24 | Ville de Reims | Acquisition, mise en place, hébergement, maintenance et support d’un système de réservation, de vente et de contrôle d’accès de la billetterie des établissements culturels et prestations associées …
-- 2026-12-24 | Grand Port Maritime de Nantes Saint-Nazaire | Assistance à maîtrise d'ouvrage en ingénierie contractuelle, infrastructure  et dragage dans le cadre du projet EOLE
-- 2026-12-24 | COMMUNAUTE D'AGGLOMERATION PARIS-SACLAY | Fourniture de licences et expertise pour la mise en œuvre de la plateforme de données de l'Agglomération
-- 2026-12-24 | CHU BORDEAUX | Prestation d'assurance construction pour les travaux de LESCURE au profit du Centre Hospitalier Charles Perrens
-Assurance Dommage-ouvrage & Constructeurs Non Réalisateur
-Tout risque chantier
-- 2026-12-24 | Syctom : Agence métropolitaine des déchets | FOURNITURE DE CARTES RESTAURANT POUR LE PERSONNEL DU SYCTOM
-- 2026-12-24 | Régie des Transports Métropolitains (RTM) | MISE A DISPOSITION D'UN OUTIL NUMERIQUE POUR MESURER LA QUALITE DE VIE ET DES CONDITIONS DE TRAVAIL DES SALARIES DU GROUPE RTM
-- 2026-12-24 | Centrale d'achat Dijon Métropole | CENTRALE D'ACHAT - RELANCE Lot 8 - Fourniture de vêtements de travail, accessoires, armes de Police Municipale, A.S.V.P., brigade verte et sécurécole
-- 2026-12-24 | Communauté d'Agglomération du Grand Périgueux | Services d'assurances pour la Communauté d'Agglomération du Grand Périgueux
-- 2026-12-24 | METEO-FRANCE | Maintenance préventive et corrective multi-technique sur le site de la Météopole de Toulouse
-- 2026-12-24 | Conseil départemental des Landes | Conception, fourniture, exploitation et maintenance de pilotes mobiles de traitement des micropolluants
-- 2026-12-24 | 31 CHU | FOURNITURE ET LIVRAISON D’ETIQUETTES ADHESIVES
-- 2026-12-24 | Ville de Levallois | ACQUISITON DE MOBILIERS POUR LE FUTUR GROUPE SCOLAIRE ANATOLE FRANCE A LEVALLOIS
-- 2026-12-24 | Ville de Manosque | VALORISATION DES BOUES DE STATIONS D'EPURATION
-- 2026-12-24 | DAPSA | Conception et fourniture d’un kit unique MEDEVAC pour transport collectif terrestre au profit des établissements du Service de Santé des Armées.
-- 2026-12-24 | CD des A-M - Secrétariat Général | 2026A0293 Conception, réalisation, aménagement, montage et démontage du stand du Département des Alpes-Maritimes à l’occasion du Salon International de l'Intelligence Artificielle de Cannes - WAICF...
-- 2026-12-24 | GUSTAVE ROUSSY | GUSTAVE ROUSSY _ Marché de travaux pour la construction du Nouveau Bâtiment de Recherche (N.B.R.)_lot 1 GO
-- 2026-12-24 | DREAL PACA | Actualisations de l’analyse des effets combinés (AAEC) du programme de décarbonation et de réindustrialisation de la zone industrialo-portuaire de Fos et du pourtour de l’étang de Berre
-- 2026-12-24 | Cté Cnes du Grand Pic St Loup | Travaux de rénovation architecturale et scénographique de la Halle du Verre Claret
-- 2026-12-24 | 31 CHU | Dévoiement des réseaux préalable à la construction du Grand Hôpital Régional des Enfants (GHRE), site de Purpan (opération n° P2032)
-- 2026-12-24 | Conseil Départemental des Landes | COMMUNE DE AUDON (40) - AMÉNAGEMENTS DE SECURITE SUR LA RD07 ROUTE DE MONTFORT
-- 2026-12-24 | Amiens Métropole | Prestations de sensibilisation et d'éducation à l'environnement et à la transition écologique pour le jeune public du territoire métropolitain
-- 2026-12-24 | SGAM EST DAGF BCP | Caserne Fort des Justices - 25000 Besançon - Travaux de rénovation énergétique - consultation n°2026SGAMI57025
-- 2026-12-24 | CHD Vendée | Construction du nouvel hôpital de proximité de Noirmoutier
-- 2026-12-24 | COMMUNE DE VENTABREN | DÉLÉGATION DE SERVICE PUBLIC RELATIVE À LA GESTION ET À L'EXPLOITATION  DU MULTI-ACCUEIL "LES FARFADETS"
-- 2026-12-24 | COMMUNAUTÉ DE COMMUNES MAD ET MOSELLE | Service de transport à la demande avec un impact limité sur l’environnement-.
-- 2026-12-24 | Conseil Départemental d'Ille et Vilaine | AMENAGEMENT INTERIEUR ET EXTERIEUR DES VEHICULES DU DEPARTEMENT
-- 2026-12-24 | Ville de Sevran | Travaux d'entretien, d'aménagement et de réfection des espaces publics et de la voirie
-- 2026-12-24 | VILLE DE MONTELIMAR | Fourniture et la mise en ordre de marche des équipements vidéo et les prestations associées pour l'extension du réseau de vidéoprotection
-- 2026-12-24 | MAIRIE DE ROMAINVILLE | Travaux d'injection des carrières et de réalisation de pieux de fondation en vue de la régénération et du confortement des sols d'anciennes carrières
-- 2026-12-24 | HUS-Etablissement support du GHT 10 | Acquisition d'un système de tri automatisé de linge sale à la Blanchisserie des Hôpitaux Universitaires de Strasbourg
-- 2026-12-24 | Communauté de Communes Parthenay Gâtine | Fourniture et installation de systèmes de rafraichissement dans les établissements scolaires
-- 2026-12-24 | SDADD | Prestation de conciergerie par casiers connectés au bénéfice des agents de l'actuel site Duquesne et du futur site Simone Veil
-- 2026-12-24 | DEPARTEMENT DU MAINE ET LOIRE | Location de matériels avec chauffeur pour l'exécution de diverses prestations d'entretien des routes départementales de Maine-et-Loire et de leurs abords
-- 2026-12-24 | PETR du Pays de Verdun | Déploiement d'un réseau de points-nœuds sur une large partie du Département de la Meuse
-- 2026-12-24 | Département du Finistère | Travaux d'entretien et de rénovation de façades et de toitures des bâtiments du Conseil départemental du Finistère.
-- 2026-12-24 | Conseil Départemental de l'Essonne | Contrat de mandat relatif à l'achat et la gestion d'espaces publicitaires média et hors média
-- 2026-12-24 | Etablissement Public Territorial Plaine Commune | Evolutions applicatives et maintien en conditions opérationnelles du logiciel libre « Bien VU » pour la gestion des signalements avec son framework Lutèce
