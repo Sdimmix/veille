@@ -1086,5 +1086,19 @@
   "title": "Syndicat mixte de gestion de l'eau et de l'assainissement de Guadeloupe (SMGEAG)",
   "first_seen": "2026-12-30",
   "pdf": null
+ },
+ "/fr/publications/commune-dhornaing-nord-2": {
+  "title": "Commune d'Hornaing (Nord)",
+  "first_seen": "2026-12-31",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/HFA2026-035.pdf",
+  "file": "2026-12-31_ccomptes_commune-d-hornaing-nord.txt",
+  "chars": 22212
+ },
+ "/fr/publications/commune-de-noyon-oise-8": {
+  "title": "Commune de Noyon (Oise)",
+  "first_seen": "2026-12-31",
+  "pdf": "https://www.ccomptes.fr/sites/default/files/2026-12/HFA2026-036.pdf",
+  "file": "2026-12-31_ccomptes_commune-de-noyon-oise.txt",
+  "chars": 7960
  }
 }
