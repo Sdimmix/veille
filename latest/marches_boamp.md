@@ -1,6 +1,6 @@
 # BOAMP - avis publiés depuis 3 jours
 
-500 avis. Champs disponibles : ['annonce_lie', 'annonces_anterieures', 'code_departement', 'code_departement_prestation', 'contractfolderid', 'criteres', 'datefindiffusion', 'datelimitereponse', 'dateparution', 'dc', 'descripteur_code', 'descripteur_libelle', 'donnees', 'etat', 'famille', 'famille_libelle', 'filename', 'gestion', 'id', 'idweb', 'marche_public_simplifie', 'marche_public_simplifie_label', 'nature', 'nature_categorise', 'nature_categorise_libelle', 'nature_libelle', 'nomacheteur', 'objet', 'perimetre', 'procedure_categorise', 'procedure_libelle', 'source_schema', 'sousnature', 'sousnature_libelle', 'soustype_procedure', 'titulaire', 'type_avis', 'type_marche', 'type_marche_facette', 'type_procedure', 'url_avis']
+486 avis. Champs disponibles : ['annonce_lie', 'annonces_anterieures', 'code_departement', 'code_departement_prestation', 'contractfolderid', 'criteres', 'datefindiffusion', 'datelimitereponse', 'dateparution', 'dc', 'descripteur_code', 'descripteur_libelle', 'donnees', 'etat', 'famille', 'famille_libelle', 'filename', 'gestion', 'id', 'idweb', 'marche_public_simplifie', 'marche_public_simplifie_label', 'nature', 'nature_categorise', 'nature_categorise_libelle', 'nature_libelle', 'nomacheteur', 'objet', 'perimetre', 'procedure_categorise', 'procedure_libelle', 'source_schema', 'sousnature', 'sousnature_libelle', 'soustype_procedure', 'titulaire', 'type_avis', 'type_marche', 'type_marche_facette', 'type_procedure', 'url_avis']
 
 
 ## A. Avis signalés (avenants, prestations intellectuelles, conseil, communication...)
@@ -21,7 +21,6 @@
 - {"dateparution": "2026-12-30", "nomacheteur": "Département du Val-de-Marne", "objet": "Accord-cadre de prestations intellectuelles - Modèles prospectifs et études de déplacements pour le Département du Val-de-Marne", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["94"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125247", "idweb": "26-125247"}
 - {"dateparution": "2026-12-30", "nomacheteur": "Commune de La Valette du Var", "objet": "Marché de services d'assurances", "nature_categorise_libelle": "Résultat de marché/", "type_marche": null, "famille_libelle": "Marchés <90 k€ (MAPA)", "titulaire": ["AURA COURTAGE"], "code_departement": ["83"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125712", "idweb": "26-125712", "montants": ["valeur=14000"]}
 - {"dateparution": "2026-12-30", "nomacheteur": "DESTINATION RENNES", "objet": "Prestations techniques et de services audiovisuels pour l'activité évènementielle du Couvent des Jacobins", "nature_categorise_libelle": "Résultat de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": ["AIMMOTION SPECTA", "AIMMOTION SPECTA"], "code_departement": ["35"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125283", "idweb": "26-125283"}
-- {"dateparution": "2026-12-29", "nomacheteur": "RÉGION RÉUNION", "objet": "Assistance à Maîtrise d’Ouvrage (AMO) pour la mise en place de la stratégie de communication du projet Réunion Express 2027-2028 : 3 lots", "nature_categorise_libelle": "Avis de marché/", "type_marche": ["SERVICES"], "famille_libelle": "Marchés européens", "titulaire": null, "code_departement": ["974"], "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125211", "idweb": "26-125211"}
 
 ## B. Tous les avis (objet seulement)
 
@@ -529,17 +528,3 @@ Lot n°1 : Couronneries - Buxerolles
 - 2026-12-30 | Conseil départemental du Val-d'Oise | Marché n°2026pa06006600 - Arrangement du programme Emtn du Départemental du Val d'Oise
 - 2026-12-30 | Mairie du Lamentin | Realisation De Travaux D'Infrastructures De Proximite
 - 2026-12-30 | VILLE DE CHATEAUROUX | Le marché a pour objet la fourniture, l'installation et le raccordement électrique de brasseurs d’air pour les écoles et sites de la petite enfance de la Ville de Châteauroux
-- 2026-12-29 | COMMUNAUTÉ DE COMMUNES LOCHES SUD TOURAINE | Concession de service public pour l'exploitation du parc aquatique NATUREO à Loches
-- 2026-12-29 | Communauté de Communes du Piémont Cévenol | Prestations de services de transport des déchets verts et des ordures ménagères résiduelles de la Communauté de communes du Piémont Cévenol
-- 2026-12-29 | Ville de Clamart | Fourniture de jeux/jouets
-- 2026-12-29 | RÉGION RÉUNION | Assistance à Maîtrise d’Ouvrage (AMO) pour la mise en place de la stratégie de communication du projet Réunion Express 2027-2028 : 3 lots
-- 2026-12-29 | Communauté d'agglomération du Boulonnais | LOCATION DE MATERIELS ROULANTS POUR LA COLLECTE DES DECHETS MENAGERS
-- 2026-12-29 | VILLE DE BUSSY-SAINT-GEORGES | Fournitures et livraison de matériels techniques pour les besoins de la ville de Bussy-Saint-Georges
-- 2026-12-29 | CDC Isle Double Landais | Marché de service d'assurances - Relance suite lot infructueux
-- 2026-12-29 | CA Mont Saint Michel - Normandie | Prestations de tri, de valorisation et de traitement des déchets ménagers et assimilés
-- 2026-12-29 | DEPARTEMENT DU TARN | Marchés d'assurances pour les besoins du département du TARN
-- 2026-12-29 | CA Mont Saint Michel - Normandie | Prestations d'entretien des chemins de randonnée et des espaces naturels situés sur les sites touristiques relevant de la compétence de la Communauté d'Agglomération Mont Saint-Michel Normandie
-- 2026-12-29 | Tribunal Administratif de Grenoble | Maîtrise d'oeuvre en vue de l'aménagement d'un passage souterrain à gabarit réduit sous la voie ferrée au droit du PN76
-- 2026-12-29 | Ville de Vidauban | prestation de nettoyage manuel et mécanisé des rues
-- 2026-12-29 | FRANCE TRAVAIL | Marché de prestation d’accompagnement à la mobilité géographique dans le cadre du projet Erasmus+ au bénéfice des demandeurs d’emploi de la région Normandie
-- 2026-12-29 | Commune Les Belleville | Maitrise d'oeuvre pour la restructuration de la garderie ESF des Menuires
